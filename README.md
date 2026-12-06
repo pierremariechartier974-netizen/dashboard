@@ -1,4 +1,6 @@
-# Dashboard biais macro : Or, EUR/USD, DAX + BTC
+# Dashboard biais macro : Or, EUR/USD, DAX + BTC + scanner
+
+Le **scanner** (`scanner/index.html`, en ligne sur `…/scanner/`) affiche le verrou news (calendrier Forex Factory), le contexte calculé de l'actif, prépare la consigne d'analyse pour Claude et vérifie le plan proposé (R/R, obstacles, annonces, taille). Le contexte de tous les actifs est publié dans `data.json` par `context.js`, à chaque exécution du workflow (toutes les heures).
 
 Le dashboard BTC (gamma, VPIN, biais, carte des niveaux) est dans `btc/index.html`. En ligne, il est servi à l'adresse `…/btc/`. Il se connecte lui-même à Deribit et Binance, sans passer par le script.
 

@@ -126,6 +126,47 @@ def h1_bars(name, ticker, dec, offset=0.0):
         return None
 
 
+# ---------------------------------------------------------------- calendrier économique
+CURS = {"USD", "EUR", "GBP", "JPY", "CNY", "CHF", "CAD", "AUD"}
+
+
+def calendar():
+    """Annonces de la semaine en cours et de la suivante (flux public Forex Factory)."""
+    ev, ok = [], 0
+    for wk in ("thisweek", "nextweek"):
+        try:
+            for e in get(f"https://nfs.faireconomy.media/ff_calendar_{wk}.json", timeout=15).json():
+                if e.get("impact") not in ("High", "Medium") or e.get("country") not in CURS:
+                    continue
+                t = pd.Timestamp(e["date"]).tz_convert("UTC")
+                ev.append({"t": int(t.timestamp() * 1000), "cur": e["country"], "imp": e["impact"], "title": e.get("title", ""),
+                           "fc": e.get("forecast", ""), "prev": e.get("previous", "")})
+            ok += 1
+        except Exception as e:  # noqa
+            err = type(e).__name__
+    ev.sort(key=lambda x: x["t"])
+    log("Calendrier économique (Forex Factory)", ok > 0, f"{len(ev)} annonces" if ok else err)
+    return ev
+
+
+# ---------------------------------------------------------------- BTC (Deribit + Yahoo)
+def btc_block():
+    out = {}
+    try:
+        rows = get("https://www.deribit.com/api/v2/public/get_book_summary_by_currency?currency=BTC&kind=option", timeout=20).json()["result"]
+        idx = get("https://www.deribit.com/api/v2/public/get_index_price?index_name=btc_usd", timeout=15).json()["result"]["index_price"]
+        out["opts"] = [[r["instrument_name"], round(r.get("open_interest") or 0, 2), round(r.get("mark_iv") or 0, 2), round(r.get("underlying_price") or 0, 1)]
+                       for r in rows if (r.get("open_interest") or 0) > 0]
+        out["spot"] = float(idx)
+        log("Options BTC (Deribit)", True, f"{len(out['opts'])} options")
+    except Exception as e:  # noqa
+        log("Options BTC (Deribit)", False, type(e).__name__)
+    out["h1"] = h1_bars("BTC", "BTC-USD", 0)
+    if not out.get("spot") and out["h1"]:
+        out["spot"] = out["h1"][-1][4]
+    return out
+
+
 # ---------------------------------------------------------------- COT (CFTC)
 def cot(code, dataset, long_key, short_key, label):
     url = (f"https://publicreporting.cftc.gov/resource/{dataset}.json"
@@ -325,6 +366,8 @@ def build_live():
             out["assets"][k]["h1"] = v
             if k == "xau" and off:
                 out["assets"][k]["h1_note"] = f"bougies du future GC décalées de {fr(off, 2, True)} $ pour coller au spot"
+    out["calendar"] = calendar()
+    out["btc"] = btc_block()
     out["status"] = STATUS
     return out
 
@@ -435,6 +478,15 @@ def build_demo():
             bars.append([t0 + i * 3600000, round(o, dec), round(hi, dec), round(lo, dec), round(c, dec)]); p = c
         k_ = a["price"] / bars[-1][4]
         a["h1"] = [[b[0]] + [round(v * k_, dec) for v in b[1:]] for b in bars]
+    now_ms = int(datetime.now(timezone.utc).timestamp() * 1000)
+    out["calendar"] = [{"t": now_ms + m * 60000, "cur": c, "imp": i, "title": t, "fc": "", "prev": ""} for m, c, i, t in
+                       [(-90, "EUR", "Medium", "German Factory Orders m/m"), (10, "USD", "High", "Non-Farm Employment Change"), (10, "USD", "High", "Unemployment Rate"),
+                        (180, "USD", "Medium", "ISM Services PMI"), (1500, "EUR", "High", "Main Refinancing Rate"), (2900, "USD", "High", "Federal Funds Rate")]]
+    bb, p = [], 96000.0
+    for i in range(1000):
+        o = p; c = o * math.exp(random.gauss(0, 0.006)); bb.append([t0 + i * 3600000, round(o), round(max(o, c) * 1.002), round(min(o, c) * 0.998), round(c)]); p = c
+    out["btc"] = {"spot": bb[-1][4], "h1": bb, "opts": [[f"BTC-{d}-{K}-{t}", oi, 50 + 100 * math.log(K / bb[-1][4]) ** 2, bb[-1][4]] for d in ("27DEC26", "29JAN27")
+                  for K in range(int(bb[-1][4] * 0.8) // 2000 * 2000, int(bb[-1][4] * 1.2), 2000) for t, oi in (("C", 300 * math.exp(-math.log(K / bb[-1][4]) ** 2 / 0.01) * (1.5 if K > bb[-1][4] else 0.5)), ("P", 300 * math.exp(-math.log(K / bb[-1][4]) ** 2 / 0.01) * (1.5 if K < bb[-1][4] else 0.5)))]}
     return out
 
 
@@ -453,6 +505,14 @@ def main():
     os.makedirs(a.out, exist_ok=True)
     with open(os.path.join(a.out, "index.html"), "w", encoding="utf-8") as f:
         f.write(html)
+    with open(os.path.join(a.out, "raw.json"), "w", encoding="utf-8") as f:
+        json.dump(data, f, ensure_ascii=False, separators=(",", ":"))
+    for sub in ("scanner",):
+        src = os.path.join(here, sub, "index.html")
+        if os.path.exists(src):
+            os.makedirs(os.path.join(a.out, sub), exist_ok=True)
+            with open(os.path.join(a.out, sub, "index.html"), "w", encoding="utf-8") as f:
+                f.write(open(src, encoding="utf-8").read().replace("/*__SDO__*/", sdo))
     btc = os.path.join(here, "btc", "index.html")
     if os.path.exists(btc):
         os.makedirs(os.path.join(a.out, "btc"), exist_ok=True)

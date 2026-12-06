@@ -2,7 +2,7 @@ name: Mise à jour du dashboard
 
 on:
   schedule:
-    - cron: "17 5,9,13,17,21 * * 1-5"   # 5 fois par jour en semaine (UTC)
+    - cron: "17 * * * *"                 # toutes les heures, 7 jours sur 7
   workflow_dispatch:                    # bouton « Run workflow » pour lancer à la main
   push:
     branches: [main]                    # redéploie à chaque modification des fichiers
@@ -26,6 +26,7 @@ jobs:
           python-version: "3.12"
       - run: pip install -r requirements.txt
       - run: python macro_dashboard.py --out site
+      - run: node context.js site
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site

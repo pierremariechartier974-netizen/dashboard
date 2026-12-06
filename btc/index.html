@@ -50,6 +50,7 @@ button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid 
   <div id="warn"></div>
   <h1 id="title">Chargement des données BTC…</h1>
   <p class="lead" id="lead">Lecture des options, du perpétuel, des futures et du DVOL sur Deribit.</p>
+  <p id="newsBar" style="margin:12px 0 0;font-size:15px;color:var(--lime)"></p>
   <ul class="play" id="play"></ul>
   <div id="zoneAlert"></div>
   <div class="kpis" id="kpis"></div>
@@ -485,6 +486,10 @@ document.addEventListener('visibilitychange',()=>{if(!document.hidden&&st.auto&&
   const lab=()=>{$('rAlert').textContent=R.alerts?'Alertes : activées':'Activer les alertes'};lab();
   $('rAlert').onclick=async()=>{if(R.alerts){R.alerts=false;lab();upd();return}if(typeof Notification==='undefined'){$('rAlert').textContent='Notifications non disponibles ici';return}
     try{const p=await Notification.requestPermission();R.alerts=p==='granted';$('rAlert').textContent=R.alerts?'Alertes : activées':'Notifications refusées par le navigateur'}catch(e){$('rAlert').textContent='Notifications non disponibles ici'}save()};})();
+let NEWS=[];const loadNews=()=>fetch('../data.json',{cache:'no-store'}).then(r=>r.json()).then(j=>{NEWS=(j.annonces||[]).filter(e=>e.devise==='USD'&&e.impact==='fort').map(e=>({...e,t:Date.parse(e.heure_utc)}))}).catch(()=>{});
+const newsBar=()=>{const now=Date.now(),lk=NEWS.find(e=>now>=e.t-9e5&&now<=e.t+9e5),nx=NEWS.find(e=>e.t>now),el=$('newsBar');if(!el)return;
+  el.innerHTML=(lk?`<b style="background:var(--neg);color:#200;padding:2px 8px;border-radius:6px">Pas de trade</b> ${esc(lk.annonce)} à ${esc(lk.heure_reunion)}`:nx?`${nx.t-now<36e5?'<b style="background:var(--flip);color:#1d1600;padding:2px 8px;border-radius:6px">Annonce dans moins d\'une heure</b> ':'Prochaine annonce USD forte : '}${esc(nx.annonce)}, ${esc(nx.heure_reunion)}`:'')+' · <a href="../scanner/" style="color:var(--lime)">Scanner</a> · <a href="../" style="color:var(--lime)">Macro</a>'};
+loadNews().then(newsBar);setInterval(newsBar,30000);setInterval(loadNews,6e5);
 buildMan();boot();
 }
 </script>

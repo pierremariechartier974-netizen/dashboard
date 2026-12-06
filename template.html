@@ -188,7 +188,7 @@ function analyze(opts,spot){const by=new Map;let total=0;for(const o of opts){co
 const G=D.gld?{spot:D.gld.spot,chain:D.gld.opts.map(([e,K,t,oi,iv])=>({e,K,t,oi,iv,T:Math.max((e-Date.now())/YR,1/8760)})).filter(o=>o.e>Date.now())}:null;
 const gs={exp:'all',rng:0.1,res:null,ratio:D.gld&&D.gld.ratio,cur:null,lv:null};
 
-function renderTabs(){const c=cur();$('tabs').innerHTML=TABS.map(t=>`<a href="#${t[0]}"${t===c?' aria-current="page"':''}${D.assets[t[1]]?'':' style="opacity:.4;pointer-events:none"'}>${t[2]}</a>`).join('')+'<a href="btc/">BTC (gamma, VPIN)</a>'}
+function renderTabs(){const c=cur();$('tabs').innerHTML=TABS.map(t=>`<a href="#${t[0]}"${t===c?' aria-current="page"':''}${D.assets[t[1]]?'':' style="opacity:.4;pointer-events:none"'}>${t[2]}</a>`).join('')+'<a href="btc/">BTC (gamma, VPIN)</a><a href="scanner/">Scanner</a>'}
 
 function bias(k,A){const auto=A.signals.length?A.signals.reduce((a,s)=>a+s.s,0)/A.signals.length:0,m=man[k],set=m!=null&&m!=='';return{auto,m:set?+m:null,tot:set?0.5*+m+0.5*auto:auto}}
 
@@ -203,6 +203,8 @@ function render(){const c=cur();if(!c){$('title').textContent='Aucune donnée de
   if(k==='xau'&&gs.res){const r=gs.res;pl.push(`Gamma GLD ${r.total>=0?'positif : range plus probable, murs à respecter':'négatif : mouvements amplifiés, cassures plus probables'}${r.flip?`, flip vers ${fx(toX(r.flip),0)} $`:''}.`)}
   {const S_=sdoFor(k),sd=S_&&S_.res;if(sd&&sd.zones.length){const P=curBy[k]||A.price,nz=[...sd.zones].sort((a,b)=>Math.abs((a.lo+a.hi)/2-P)-Math.abs((b.lo+b.hi)/2-P))[0];pl.push(`Zone SDO la plus proche : ${nz.type==='supply'?'supply':'demand'} ${nz.tf} ${fx(nz.lo,A.dec)} – ${fx(nz.hi,A.dec)} (${sg(((nz.type==='supply'?nz.lo:nz.hi)/P-1)*100,2,' %')}).`)}}
   if(man.event)pl.push('Événement macro majeur dans les 48 h : réduire la taille.');
+  {const C=(D.calendar||[]).filter(e=>e.imp==='High'&&({xau:['USD'],eur:['EUR','USD'],dax:['EUR','USD']}[k]||['USD']).includes(e.cur)),now=Date.now(),lk=C.find(e=>now>=e.t-9e5&&now<=e.t+9e5),nx=C.find(e=>e.t>now),hm=t=>new Date(t).toLocaleString('fr-FR',{weekday:'short',hour:'2-digit',minute:'2-digit',timeZone:'Indian/Reunion'});
+   if(lk)pl.unshift(`PAS DE TRADE : ${lk.cur} ${lk.title} à ${hm(lk.t)} (fenêtre de 15 min avant et après).`);else if(nx)pl.unshift(`${nx.t-now<36e5?'ATTENTION, annonce dans moins d\'une heure : ':'Prochaine annonce forte : '}${nx.cur} ${nx.title}, ${hm(nx.t)}.`)}
   $('play').innerHTML=pl.map(x=>`<li>${esc(x)}</li>`).join('');
   const k6=[['Prix',fx(A.price,dec),A.price_src||''],['1 jour',sg(A.ch1d,2,' %'),''],['1 mois',sg(A.ch1m,1,' %'),''],['Signaux',sg(B.auto,2),A.signals.length+' signaux'],['Ta lecture',B.m==null?'—':sg(B.m,0),B.m==null?'non renseignée':''],['Biais final',sg(B.tot,2),L]];
   if(k==='xau'&&gs.res){const r=gs.res;k6.splice(1,0,['Gamma flip',r.flip?fx(toX(r.flip),0):'—',r.flip?sg((r.flip/G.spot-1)*100,1,' %'):''],...(()=>{const L=gs.lv,best=a=>a&&a.length?a.reduce((x,y)=>y.share>x.share?y:x):null,cw=L&&best(L.R),pw=L&&best(L.S);return[['Call wall',cw?fx(cw.X,0):'—',cw?cw.name+' · GLD '+fx(cw.K,1):''],['Put wall',pw?fx(pw.X,0):'—',pw?pw.name+' · GLD '+fx(pw.K,1):'']]})())}

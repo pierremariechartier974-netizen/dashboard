@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Scanner SDO</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: poste de pilotage avant un trade, direct, verdict d'abord
+   IDEA: la check-list d'avant-vol d'un pilote : feu vert ou rouge, puis les points à valider
+   PICTURE: le feu news (compte à rebours) et le verdict GO / NO GO en grand
+   COLOUR and TYPE: vert profond, blanc, lime ; corail pour le rouge, jaune pour l'attente ; Inter Tight + Inter
+   LAYOUT: actif et feu news en tête, contexte, consigne pour Claude, vérificateur de plan */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0b1412);--ink:light-dark(#0f1a17,#e9f2ee);--mute:light-dark(#5b6b66,#93a59f);--line:light-dark(#dfe7e3,#22332e);--card:light-dark(#f3f8f5,#111d1a);--g:#00463c;--lime:#e6f5c8;--pos:light-dark(#0f8a5f,#7fd6a6);--neg:#ff6f59;--wait:#f2c94c}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;line-height:1.05;text-wrap:balance;margin:0}
+.band{padding:clamp(22px,4vw,48px) max(5vw,16px)}.wrap{max-width:1100px;margin:0 auto}
+button,select,input,textarea{font:inherit;font-size:16px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+button,select,input{min-height:44px;padding:0 14px}textarea{padding:10px 12px;width:100%}
+button{cursor:pointer}button.pri{background:var(--g);color:#fff;border-color:var(--g);font-weight:600}
+:focus-visible{outline:3px solid var(--pos);outline-offset:2px}
+.num{font-variant-numeric:tabular-nums;white-space:nowrap}.note{color:var(--mute);font-size:14px;margin:0 0 12px}
+.sec h2{font-size:clamp(22px,2.6vw,28px);margin-bottom:6px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{background:var(--g);color:#fff}
+.nav{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}.nav a{color:var(--lime);font-size:14px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px}
+.tabs button{background:transparent;color:#fff;border:1px solid rgba(230,245,200,.4);border-radius:99px;font-weight:600}
+.tabs button[aria-pressed=true]{background:var(--lime);color:var(--g);border-color:var(--lime)}
+.light{display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;align-items:center;margin-top:26px}
+.lamp{width:clamp(64px,10vw,92px);aspect-ratio:1;border-radius:50%;box-shadow:inset 0 -8px 16px rgba(0,0,0,.25),0 0 0 6px rgba(255,255,255,.08)}
+.lamp.go{background:radial-gradient(circle at 35% 30%,#d9ffe9,#2fbf7a 55%,#10734a)}.lamp.warn{background:radial-gradient(circle at 35% 30%,#fff6d6,#f2c94c 55%,#a7801b)}.lamp.stop{background:radial-gradient(circle at 35% 30%,#ffe0da,#ff6f59 55%,#b23a28)}
+.top h1{font-size:clamp(26px,4vw,44px)}.lead{color:var(--lime);margin:8px 0 0;font-size:16px;max-width:66ch}
+.cd{font:700 clamp(22px,3vw,30px) "Inter Tight",sans-serif;font-variant-numeric:tabular-nums}
+.pricebar{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:20px;font-size:14px;color:var(--lime)}.pricebar b{color:#fff;font-size:18px}
+</style>
+<header class="band top"><div class="wrap">
+  <div class="nav"><a href="../">← Dashboard macro</a><a href="../btc/">Dashboard BTC</a></div>
+  <div class="tabs" id="tabs" role="group" aria-label="Actif"></div>
+  <div class="light"><div class="lamp warn" id="lamp" aria-hidden="true"></div>
+    <div><h1 id="title">Chargement du contexte…</h1><p class="lead" id="lead"></p></div></div>
+  <div class="pricebar" id="pricebar"></div>
+</div></header>
+
+<style>
+.ev{display:grid;gap:6px;margin:0;padding:0;list-style:none}
+.ev li{display:grid;grid-template-columns:11em 3.4em minmax(0,1fr) auto;gap:10px;align-items:baseline;padding:8px 10px;border-radius:10px;background:var(--card);font-size:15px}
+.ev .hi{color:var(--neg);font-weight:700}.ev .md{color:light-dark(#9a7400,var(--wait));font-weight:600}.ev li.now{outline:2px solid var(--neg)}
+.ev li>span:first-child{white-space:nowrap}@media(max-width:600px){.ev li{grid-template-columns:9.5em 3em minmax(0,1fr)}.ev li span:last-child{grid-column:1/-1;color:var(--mute)}}
+.ctx{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px}
+.box{background:var(--card);border-radius:14px;padding:14px 16px}.box h3{font-size:17px;margin-bottom:8px}
+.box ul{margin:0;padding-left:18px;font-size:14px}.box li{margin-bottom:4px}
+.up{color:var(--neg)}.dn{color:var(--pos)}
+</style>
+<section class="band sec"><div class="wrap">
+  <h2>Annonces économiques</h2>
+  <p class="note" id="newsNote"></p>
+  <ul class="ev" id="ev"></ul>
+</div></section>
+
+<section class="band sec" style="padding-top:0"><div class="wrap">
+  <h2>Contexte de l'actif</h2>
+  <p class="note" id="ctxNote"></p>
+  <div class="ctx" id="ctx"></div>
+</div></section>
+
+<style>
+.steps{display:grid;gap:10px;margin:10px 0 16px;padding-left:22px}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:end}
+.row label{display:grid;gap:4px;font-size:13px;color:var(--mute)}
+.chk{display:inline-flex;gap:6px;align-items:center;font-size:15px;color:var(--ink);min-height:44px}.chk input{width:20px;height:20px;min-height:0}
+#prompt{height:160px;font-size:13px;font-family:ui-monospace,Menlo,monospace}
+</style>
+<section class="band sec" style="border-top:1px solid var(--line)"><div class="wrap">
+  <h2>1. Analyse du graphe par Claude</h2>
+  <p class="note">Le scanner prépare tout le contexte du moment. Claude lit tes captures et applique ta stratégie.</p>
+  <ol class="steps">
+    <li>Fais tes captures (idéalement H4, H1, M15 et M5) avec l'axe des prix visible.</li>
+    <li>Appuie sur <b>Copier la consigne</b>, puis sur <b>Ouvrir Claude</b>.</li>
+    <li>Dans Claude, colle la consigne, ajoute tes captures et envoie. Avec le skill « scanner-sdo », une photo et le mot « scan » suffisent.</li>
+    <li>Colle la réponse de Claude dans l'étape 2 pour vérifier le plan.</li>
+  </ol>
+  <div class="row">
+    <span class="chk"><input type="checkbox" id="tH4" checked>H4</span><span class="chk"><input type="checkbox" id="tH1" checked>H1</span><span class="chk"><input type="checkbox" id="tM15" checked>M15</span><span class="chk"><input type="checkbox" id="tM5" checked>M5</span>
+    <label>Autre actif (si « Autre »)<input id="other" placeholder="ex. XAGUSD, NAS100"></label>
+  </div>
+  <div class="row" style="margin:14px 0"><button class="pri" id="bCopy">Copier la consigne</button><a id="bOpen" href="https://claude.ai/new" target="_blank" rel="noopener"><button>Ouvrir Claude</button></a><span class="note" id="copyMsg" style="margin:0"></span></div>
+  <details><summary style="cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:600">Voir la consigne</summary><textarea id="prompt" readonly></textarea></details>
+</div></section>
+
+<style>
+.verdict{display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px;align-items:center;margin:18px 0;padding:16px;border-radius:14px;background:var(--card)}
+.verdict .big{font:700 clamp(30px,5vw,46px) "Inter Tight",sans-serif;padding:6px 16px;border-radius:12px;white-space:nowrap}
+.v-go{background:var(--pos);color:#fff}.v-wait{background:var(--wait);color:#2a2000}.v-no{background:var(--neg);color:#2a0700}
+.checks{list-style:none;margin:0;padding:0;display:grid;gap:6px}.checks li{display:grid;grid-template-columns:1.6em minmax(0,1fr);font-size:15px}
+.ok::before{content:"✓";color:var(--pos);font-weight:700}.ko::before{content:"✕";color:var(--neg);font-weight:700}.wn::before{content:"!";color:light-dark(#9a7400,var(--wait));font-weight:700}
+table{width:100%;border-collapse:collapse;font-size:15px}th,td{padding:8px 6px;border-bottom:1px solid var(--line);text-align:right}th:first-child,td:first-child{text-align:left}th{color:var(--mute);font-size:13px;font-weight:600}
+#paste{height:110px}
+.plan input{width:130px}
+</style>
+<section class="band sec" style="border-top:1px solid var(--line)"><div class="wrap">
+  <h2>2. Vérification du plan</h2>
+  <p class="note">Colle la réponse de Claude : la ligne qui commence par « PLAN| » est lue automatiquement. Tu peux aussi saisir les prix à la main. Le scanner recalcule le R/R et la taille, et cherche les obstacles et les annonces.</p>
+  <textarea id="paste" placeholder="Colle ici la réponse de Claude"></textarea>
+  <div class="row plan" style="margin-top:12px">
+    <label>Sens<select id="pDir"><option value="1">Achat</option><option value="-1">Vente</option></select></label>
+    <label>Entrée<input id="pE" inputmode="decimal"></label><label>Stop<input id="pSL" inputmode="decimal"></label>
+    <label>TP1<input id="pT1" inputmode="decimal"></label><label>TP2<input id="pT2" inputmode="decimal"></label><label>TP3<input id="pT3" inputmode="decimal"></label>
+  </div>
+  <div class="row" style="margin-top:12px">
+    <label>Compte<select id="rAcct"><option value="10000">FTMO 10 000 $</option><option value="50000">Upcomers 50 000 $</option><option value="100000">PTB 100 000 $ (or)</option><option value="custom">Autre</option></select></label>
+    <label>Capital ($)<input type="number" id="rCap" style="width:120px"></label><label>Risque (%)<input type="number" id="rPct" step="0.1" style="width:90px"></label>
+    <label>R/R minimum<input type="number" id="rMin" step="0.5" style="width:90px"></label><label id="csL">Taille d'un lot<input type="number" id="rCs" step="any" style="width:120px"></label>
+  </div>
+  <div class="verdict" id="verdict" hidden><span class="big" id="vBig"></span><div><b id="vTxt"></b><div class="note" id="vSub" style="margin:4px 0 0"></div></div></div>
+  <div id="planOut"></div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap"><details><summary style="cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:600">Sources et limites</summary>
+<ul class="note" style="font-size:14px">
+  <li>Contexte (zones SDO, gamma, liquidité, biais, annonces) recalculé chaque heure par GitHub, à partir de Yahoo Finance, du CBOE, de Deribit, de la CFTC, de la BCE, du Trésor US et du calendrier Forex Factory (impacts forts et moyens).</li>
+  <li>Prix live indicatifs : Binance (BTCUSDT, PAXGUSDT pour l'or, EURUSDT pour l'euro). Il n'y a pas de flux gratuit pour le DAX : saisis ton prix. Les prix de ton broker peuvent différer de quelques points.</li>
+  <li>Règle news : pas de trade de 15 min avant à 15 min après une annonce à fort impact sur une devise de l'actif ; pas de trade le jour d'une décision de la Fed.</li>
+  <li>Aucun outil ne garantit un taux de réussite. Le scanner filtre les mauvais trades ; la décision et l'exécution restent les tiennes.</li>
+</ul></details></div></section>
+
+<script>
+/*__SDO__*/
+</script>
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
+const fx=(v,d)=>v==null||!isFinite(v)?'—':(+v).toLocaleString('fr-FR',{minimumFractionDigits:d,maximumFractionDigits:d});
+const num=s=>{const v=parseFloat(String(s||'').replace(/\s| /g,'').replace(',','.'));return isFinite(v)?v:null};
+const AS=[['XAUUSD','Or','PAXGUSDT',100,'Onces par lot',2],['EURUSD','EUR/USD','EURUSDT',100000,'Unités par lot (EUR)',5],['GER40','DAX',null,1,'€ par point et par lot',1],['BTCUSD','BTC','BTCUSDT',1,'BTC par lot',0],['AUTRE','Autre',null,1,'Valeur d\'un point par lot ($)',2]];
+let D=null,cur='XAUUSD',live={},S={};
+try{S=JSON.parse(localStorage.getItem('scanner')||'{}')}catch(e){}S.risk=S.risk||{};const save=()=>{try{localStorage.setItem('scanner',JSON.stringify(S))}catch(e){}};
+if(S.cur)cur=S.cur;
+const asset=()=>AS.find(a=>a[0]===cur),A=()=>D&&D.actifs&&D.actifs[cur]||null;
+const RK=()=>{const a=asset();return S.risk[cur]=Object.assign({acct:cur==='XAUUSD'?'100000':'10000',cap:cur==='XAUUSD'?100000:10000,pct:1,min:2,cs:a[3]},S.risk[cur]||{})};
+const price=()=>num($('myPrice')&&$('myPrice').value)||live[cur]||(A()&&A().prix_reference)||null;
+
+/* ---------- news ---------- */
+const nyDay=t=>new Intl.DateTimeFormat('en-CA',{timeZone:'America/New_York'}).format(t);
+function curs(){const a=A();return a?a.devises_annonces:['USD']}
+function newsState(){const r=D?D.regles_news:{avertissement_avant_min:60,pas_de_trade_avant_min:15,pas_de_trade_apres_min:15},now=Date.now(),cs=curs();
+  const ev=(D?D.annonces:[]).map(e=>({...e,t:Date.parse(e.heure_utc)})).filter(e=>cs.includes(e.devise));
+  const fed=ev.find(e=>/Federal Funds Rate|FOMC Statement/i.test(e.annonce)&&nyDay(e.t)===nyDay(now));
+  const hi=ev.filter(e=>e.impact==='fort'),lock=hi.find(e=>now>=e.t-r.pas_de_trade_avant_min*6e4&&now<=e.t+r.pas_de_trade_apres_min*6e4),nxt=hi.find(e=>e.t>now);
+  const warn=nxt&&nxt.t-now<=r.avertissement_avant_min*6e4;
+  return{ev,fed,lock,nxt,warn,r,state:fed||lock?'stop':warn?'warn':'go'}}
+const cd=ms=>{const s=Math.max(0,Math.round(ms/1000)),h=Math.floor(s/3600),m=Math.floor(s%3600/60),x=s%60;return(h?h+' h ':'')+String(m).padStart(h?2:1,'0')+' min '+String(x).padStart(2,'0')+' s'};
+function renderNews(){const N=newsState(),now=Date.now(),a=asset();
+  $('lamp').className='lamp '+N.state;
+  let t,l;if(N.fed){t=`${a[1]} : pas de trade aujourd'hui`;l=`Décision de la Fed aujourd'hui (${N.fed.heure_reunion}, heure de La Réunion). Ta règle : pas de trading les jours de Fed.`}
+  else if(N.lock){const after=now>N.lock.t;t=after?`${a[1]} : pas de trade, annonce en cours`:`${a[1]} : pas de trade, annonce dans ${cd(N.lock.t-now)}`;l=`${N.lock.devise} · ${N.lock.annonce} à ${N.lock.heure_reunion}. Reprise possible ${N.r.pas_de_trade_apres_min} min après, à ${new Date(N.lock.t+N.r.pas_de_trade_apres_min*6e4).toLocaleTimeString('fr-FR',{hour:'2-digit',minute:'2-digit',timeZone:'Indian/Reunion'})}.`}
+  else if(N.warn){t=`${a[1]} : attention, annonce dans ${cd(N.nxt.t-now)}`;l=`${N.nxt.devise} · ${N.nxt.annonce} à ${N.nxt.heure_reunion}. Pas de nouvelle entrée à partir de ${N.r.pas_de_trade_avant_min} min avant ; sécurise les positions ouvertes.`}
+  else{t=`${a[1]} : feu vert côté annonces`;l=N.nxt?`Prochaine annonce à fort impact (${N.nxt.devise}) : ${N.nxt.annonce}, ${N.nxt.heure_reunion}, dans ${cd(N.nxt.t-now)}.`:'Aucune annonce à fort impact prévue sur les devises de cet actif dans les 7 jours.'}
+  $('title').textContent=t;$('lead').textContent=l;
+  const up=N.ev.filter(e=>e.t>now-36e5&&e.t<now+48*36e5).slice(0,14);
+  $('newsNote').textContent=`Devises suivies pour ${a[1]} : ${curs().join(', ')}. Impact fort en rouge, moyen en jaune. Prochaines 48 h, heure de La Réunion.`;
+  $('ev').innerHTML=up.map(e=>{const lk=e.impact==='fort'&&now>=e.t-N.r.pas_de_trade_avant_min*6e4&&now<=e.t+N.r.pas_de_trade_apres_min*6e4;return`<li class="${lk?'now':''}"><span class="num">${esc(e.heure_reunion)}</span><span class="${e.impact==='fort'?'hi':'md'}">${esc(e.devise)}</span><span>${esc(e.annonce)}</span><span class="num" style="color:var(--mute);font-size:13px">${e.t>now?'dans '+esc(cd(e.t-now)):'passée'}${e.prevision?' · prév. '+esc(e.prevision):''}</span></li>`}).join('')||'<li><span></span><span></span><span>Aucune annonce dans les 48 h.</span></li>'}
+
+/* ---------- prix live ---------- */
+async function pollLive(){for(const a of AS){if(!a[2])continue;try{const r=await fetch('https://api.binance.com/api/v3/ticker/price?symbol='+a[2]);if(r.ok){const j=await r.json();live[a[0]]=+j.price}}catch(e){}}renderPrice()}
+function renderPrice(){const a=A(),ref=a&&a.prix_reference,d=asset()[5];
+  if(!$('myPrice')){$('pricebar').innerHTML=`<span>Prix live <b class="num" id="lp">—</b> <span id="ls"></span></span><span>Référence de la mise à jour <b class="num" id="rp">—</b></span><label style="display:inline-flex;gap:8px;align-items:center">Ton prix <input id="myPrice" inputmode="decimal" style="width:130px;min-height:38px"></label>`;
+    $('myPrice').oninput=e=>{S['p_'+cur]=e.target.value;save();renderCtx();buildPrompt();check()}}
+  $('lp').textContent=live[cur]?fx(live[cur],d):'—';$('ls').textContent=live[cur]?`(${asset()[2]}, indicatif)`:'(pas de flux gratuit)';$('rp').textContent=fx(ref,d);
+  if(document.activeElement!==$('myPrice'))$('myPrice').value=S['p_'+cur]||''}
+/* ---------- contexte ---------- */
+function levelsList(){const a=A();if(!a)return[];const L=[];
+  (a.sdo?a.sdo.zones:[]).forEach(z=>L.push({p:z.type==='supply'?z.bas:z.haut,lo:z.bas,hi:z.haut,kind:z.type==='supply'?'R':'S',txt:`${z.type==='supply'?'Supply':'Demand'} ${z.tf}${z.fraiche?' fraîche':''}${z.fvg?' · FVG':''}`,src:'sdo'}));
+  (a.gamma?a.gamma.murs:[]).forEach(w=>L.push({p:w.prix,lo:w.prix,hi:w.prix,kind:w.name[0]==='R'?'R':'S',txt:`${w.name} gamma · ${w.gamma_au_niveau}`,src:'gamma'}));
+  (a.sdo?a.sdo.liquidite:[]).forEach(q=>L.push({p:q.prix,lo:q.prix,hi:q.prix,kind:'L',txt:`${q.nom} · ${q.description}`,src:'liq'}));
+  if(a.gamma&&a.gamma.flip)L.push({p:a.gamma.flip,lo:a.gamma.flip,hi:a.gamma.flip,kind:'F',txt:'Gamma flip',src:'gamma'});
+  return L}
+function renderCtx(){const a=A(),d=asset()[5],P=price();
+  if(!a){$('ctxNote').textContent=cur==='AUTRE'?'Pas de contexte calculé pour un autre actif : Claude se basera sur tes captures et sur les annonces en dollars.':'Contexte indisponible pour cet actif.';$('ctx').innerHTML='';return}
+  $('ctxNote').textContent=`Mis à jour le ${new Date(D.genere_le).toLocaleString('fr-FR',{timeZone:'Indian/Reunion'})} (heure de La Réunion). Distances depuis ${num($('myPrice')&&$('myPrice').value)?'ton prix':live[cur]?'le prix live':'la référence'} : ${fx(P,d)}.`;
+  const L=levelsList().sort((x,y)=>y.p-x.p),dist=p=>P?((p/P-1)*100).toLocaleString('fr-FR',{maximumFractionDigits:2,signDisplay:'always'})+' %':'';
+  const b=a.biais;
+  $('ctx').innerHTML=`<div class="box"><h3>Biais : ${esc(b?b.lecture:'—')}${b?' ('+esc(fx(b.score,2))+')':''}</h3><ul>${(b?b.signaux:[]).map(s=>`<li>${esc(s)}</li>`).join('')}</ul></div>`+
+   (a.gamma?`<div class="box"><h3>Gamma : ${esc(a.gamma.regime)}</h3><ul><li>Flip : ${fx(a.gamma.flip,d)} ${esc(dist(a.gamma.flip))}</li>${a.gamma.murs.map(w=>`<li>${esc(w.name)} ${esc(w.kind)} : ${fx(w.prix,d)} (${esc(dist(w.prix))}), ${esc(w.gamma_au_niveau)}</li>`).join('')}</ul></div>`:'')+
+   `<div class="box"><h3>Niveaux SDO et liquidité</h3><ul>${L.filter(l=>l.src!=='gamma').map(l=>`<li class="${l.kind==='R'?'up':l.kind==='S'?'dn':''}">${esc(l.txt)} : ${l.lo!==l.hi?fx(l.lo,d)+' – '+fx(l.hi,d):fx(l.p,d)} (${esc(dist(l.p))})</li>`).join('')||'<li>Aucune zone</li>'}</ul></div>`}
+
+/* ---------- consigne pour Claude ---------- */
+function buildPrompt(){const a=A(),N=newsState(),tfs=['H4','H1','M15','M5'].filter(t=>$('t'+t).checked),name=cur==='AUTRE'?($('other').value||'actif à préciser'):cur,R=RK();
+  const ctx=a?JSON.stringify({actif:cur,prix_live_indicatif:live[cur]||null,ton_prix:num($('myPrice')&&$('myPrice').value),...a},null,0):'aucun contexte calculé';
+  const news=N.fed?`JOUR DE DÉCISION FED : pas de trade aujourd'hui.`:N.lock?`ANNONCE EN COURS OU IMMINENTE : ${N.lock.annonce} (${N.lock.devise}) à ${N.lock.heure_reunion}. Pas de nouvelle entrée.`:N.nxt?`Prochaine annonce à fort impact : ${N.nxt.annonce} (${N.nxt.devise}) à ${N.nxt.heure_reunion}.`:'Aucune annonce à fort impact dans les 7 jours.';
+  const t=`Tu es mon analyste de trading. Analyse mes captures de graphe ${name} (${tfs.join(', ')||'unités de temps à lire sur les captures'}) et propose un plan, ou aucun trade.
+
+MA STRATÉGIE (SDO + framework Casper)
+1. Météo : type de marché (tendance, range), liquidité visible (equal highs/lows, trendlines, plus hauts/bas de session).
+2. News : ${news}
+3. Top-down : biais et order blocks en H4 puis H1, affinage en M15, M5 (et M1 si visible). Les grandes unités de temps décident du sens, les petites du timing.
+4. Deux scénarios : l'un vers la liquidité du haut (BSL), l'autre vers celle du bas (SSL).
+5. Confirmations exigées, au moins 3 : prix dans une zone SDO ou un order block de l'unité de temps haute, sweep de liquidité, CHoCH en M5, imbalance (FVG) qui tient, clôture de bougie dans le sens du trade, confluence avec un mur gamma, alignement avec le biais.
+6. Go / no-go : moins de 3 confirmations, R/R < ${R.min} sur TP2, obstacle avant TP2 ou annonce imminente → AUCUN trade.
+7. Stop derrière l'order block ou la zone (pas au milieu). TP1 = 1R (25 %, puis break-even après BOS), TP2 ≥ ${R.min}R (50 à 60 %), TP3 sur la liquidité opposée ou l'OTE inverse 0,618–0,786 (reliquat).
+Sessions (heure de La Réunion, UTC+4) : Asie 04h–12h, Londres 11h–20h, kill zone de Londres 11h–14h (London reversal), New York 16h–01h. Risque : ${R.pct} % par trade.
+
+CONTEXTE CALCULÉ (zones SDO H1/H4, murs gamma des options, liquidité, biais macro) :
+${ctx}
+
+CONSIGNES
+- Lis les prix sur l'axe des captures. Si un prix est illisible, dis-le ; n'invente aucun niveau.
+- Croise ce que tu vois avec le contexte calculé. Signale tout écart entre les prix de ma plateforme et la référence.
+- Réponds en français, court et structuré : biais par unité de temps, zones clés, scénario retenu, confirmations présentes ou manquantes, plan (entrée, stop, TP1 à TP3, R/R), invalidation.
+- Termine par une seule ligne exactement au format :
+PLAN|${name}|ACHAT ou VENTE ou AUCUN|entrée|stop|TP1|TP2|TP3|confiance 0-100
+(avec des points comme séparateurs décimaux, et AUCUN suivi de cases vides si pas de trade).`;
+  $('prompt').value=t;const q=encodeURIComponent(t);$('bOpen').href=q.length<7500?'https://claude.ai/new?q='+q:'https://claude.ai/new';return t}
+
+/* ---------- vérification ---------- */
+function parsePlan(txt){const m=/PLAN\|[^|\n]*\|\s*(ACHAT|VENTE|AUCUN)\s*\|([^\n]*)/i.exec(txt||'');if(!m)return null;const f=m[2].split('|').map(num);return{dir:/ACHAT/i.test(m[1])?1:/VENTE/i.test(m[1])?-1:0,e:f[0],sl:f[1],tp:[f[2],f[3],f[4]],conf:f[5]}}
+function check(){const P=parsePlan($('paste').value);if(P&&P.dir){$('pDir').value=String(P.dir);[['pE',P.e],['pSL',P.sl],['pT1',P.tp[0]],['pT2',P.tp[1]],['pT3',P.tp[2]]].forEach(([id,v])=>{if(v!=null)$(id).value=String(v).replace('.',',')})}
+  const out=$('planOut'),V=$('verdict');if(P&&P.dir===0){V.hidden=false;$('vBig').className='big v-no';$('vBig').textContent='AUCUN';$('vTxt').textContent='Claude ne retient pas de trade.';$('vSub').textContent='Pas de setup valide selon ta stratégie : attends une meilleure configuration.';out.innerHTML='';return}
+  const dir=+$('pDir').value,e=num($('pE').value),sl=num($('pSL').value),tps=['pT1','pT2','pT3'].map(id=>num($(id).value)),R=RK(),d=asset()[5];
+  if(e==null||sl==null||!tps.some(x=>x!=null)){V.hidden=true;out.innerHTML='';return}
+  const risk=Math.abs(e-sl),eurq=cur==='GER40'?((D&&D.actifs.EURUSD&&D.actifs.EURUSD.prix_reference)||1.08):1,usd=R.cap*R.pct/100,lots=usd/eurq/(risk*R.cs);
+  const C=[];const add=(st,t)=>C.push([st,t]);
+  if((e-sl)*dir<=0)add('ko','Le stop est du mauvais côté de l\'entrée.');
+  const bad=tps.filter(t=>t!=null&&(t-e)*dir<=0);if(bad.length)add('ko','Un TP est du mauvais côté de l\'entrée.');
+  const rr=tps.map(t=>t==null?null:Math.abs(t-e)/risk),rr2=rr[1]!=null?rr[1]:rr.filter(x=>x!=null).pop();
+  add(rr2>=R.min-0.05?'ok':'ko',`R/R sur TP2 : ${fx(rr2,2)} (minimum ${R.min}).`);
+  const N=newsState();if(N.fed)add('ko','Jour de décision de la Fed : pas de trade.');else if(N.lock)add('ko',`Annonce ${N.lock.devise} ${N.lock.annonce} à ${N.lock.heure_reunion} : fenêtre interdite.`);else if(N.warn)add('wn',`Annonce ${N.nxt.devise} ${N.nxt.annonce} dans ${cd(N.nxt.t-Date.now())} : la position doit être protégée avant.`);else add('ok','Pas d\'annonce à fort impact dans l\'heure.');
+  const L=levelsList(),tgt=tps[1]!=null?tps[1]:tps.filter(x=>x!=null).pop();
+  const obst=L.filter(l=>(l.kind==='R'&&dir>0||l.kind==='S'&&dir<0||l.kind==='F')&&((dir>0&&l.lo>e+risk*0.2&&l.lo<tgt)||(dir<0&&l.hi<e-risk*0.2&&l.hi>tgt)));
+  if(obst.length)add('wn',`Obstacle avant TP2 : ${obst.map(o=>o.txt+' '+fx(o.p,d)).slice(0,3).join(' ; ')}. Prévois une sortie partielle avant.`);else if(L.length)add('ok','Pas de zone opposée ni de mur gamma avant TP2.');
+  const zone=L.find(l=>l.src==='sdo'&&(dir>0?l.kind==='S':l.kind==='R')&&e>=l.lo-risk*0.3&&e<=l.hi+risk*0.3);
+  if(zone)add('ok',`Entrée dans une zone ${zone.txt} (${fx(zone.lo,d)} – ${fx(zone.hi,d)}).`);else if(L.length)add('wn','Entrée hors des zones SDO calculées : vérifie l\'order block sur ton graphe.');
+  if(zone){const g=L.find(l=>l.src==='gamma'&&l.kind===zone.kind&&l.p>=zone.lo-risk&&l.p<=zone.hi+risk);if(g)add('ok','Confluence avec un mur gamma : '+g.txt+'.')}
+  if(zone&&(dir>0?sl<zone.lo:sl>zone.hi))add('ok','Stop derrière la zone.');else if(zone)add('wn','Stop à l\'intérieur de la zone : risque de mèche.');
+  const b=A()&&A().biais;if(b){const bd=b.score>=0.35?1:b.score<=-0.35?-1:0;add(bd===0?'wn':bd===dir?'ok':'wn',bd===0?'Biais macro neutre.':bd===dir?'Dans le sens du biais macro.':'Contre le biais macro : taille réduite ou confirmation supplémentaire.')}
+  const h=+new Date().toLocaleString('en-GB',{hour:'2-digit',hour12:false,timeZone:'Indian/Reunion'});add(h>=11&&h<14?'ok':'wn',h>=11&&h<14?'Kill zone de Londres en cours.':'Hors kill zone de Londres (11h–14h) : setup moins prioritaire.');
+  const ko=C.filter(c=>c[0]==='ko').length,wn=C.filter(c=>c[0]==='wn').length,okc=C.filter(c=>c[0]==='ok').length;
+  const vd=ko?'NO GO':wn>2?'ATTENDRE':'GO';V.hidden=false;$('vBig').className='big '+(vd==='GO'?'v-go':vd==='ATTENDRE'?'v-wait':'v-no');$('vBig').textContent=vd;
+  $('vTxt').textContent=vd==='GO'?`${okc} points validés : plan exécutable si ta confirmation M5 est là.`:vd==='ATTENDRE'?`${wn} points à surveiller : attends une confirmation supplémentaire.`:`${ko} point(s) bloquant(s) : ne pas entrer.`;
+  $('vSub').textContent=P&&P.conf!=null?`Confiance annoncée par Claude : ${P.conf} / 100.`:'';
+  out.innerHTML=`<ul class="checks">${C.map(c=>`<li class="${c[0]}"><span>${esc(c[1])}</span></li>`).join('')}</ul>
+  <div style="overflow-x:auto;margin-top:16px"><table><thead><tr><th>Niveau</th><th>Prix</th><th>Distance</th><th>R</th><th>Part conseillée</th></tr></thead><tbody>
+  <tr><td>Entrée</td><td class="num">${fx(e,d)}</td><td></td><td></td><td class="num">${fx(lots,lots<1?3:2)} lot · ${fx(usd,0)} $ de risque</td></tr>
+  <tr><td>Stop</td><td class="num">${fx(sl,d)}</td><td class="num">${fx(risk,d)}</td><td class="num">−1</td><td></td></tr>
+  ${tps.map((t,i)=>t==null?'':`<tr><td>TP${i+1}</td><td class="num">${fx(t,d)}</td><td class="num">${fx(Math.abs(t-e),d)}</td><td class="num">${fx(rr[i],2)}</td><td>${['25 % puis break-even','50 à 60 %','reliquat'][i]}</td></tr>`).join('')}
+  </tbody></table></div>`}
+
+/* ---------- interface ---------- */
+function renderTabs(){$('tabs').innerHTML=AS.map(a=>`<button aria-pressed="${a[0]===cur}" data-k="${a[0]}">${a[1]}</button>`).join('');$('tabs').querySelectorAll('button').forEach(b=>b.onclick=()=>{cur=b.dataset.k;S.cur=cur;save();all()})}
+function fillRisk(){const R=RK(),a=asset();$('rAcct').value=R.acct;$('rCap').value=R.cap;$('rPct').value=R.pct;$('rMin').value=R.min;$('rCs').value=R.cs;$('csL').firstChild.textContent=a[4]}
+function all(){renderTabs();renderPrice();renderNews();renderCtx();fillRisk();buildPrompt();check()}
+['rCap','rPct','rMin','rCs'].forEach(id=>$(id).oninput=e=>{const v=num(e.target.value);if(v>0){const R=RK(),k={rCap:'cap',rPct:'pct',rMin:'min',rCs:'cs'}[id];R[k]=v;if(k==='cap'){R.acct=['10000','50000','100000'].includes(String(v))?String(v):'custom';$('rAcct').value=R.acct}save();buildPrompt();check()}});
+$('rAcct').onchange=e=>{const R=RK();R.acct=e.target.value;if(R.acct!=='custom'){R.cap=+R.acct;$('rCap').value=R.cap}save();check()};
+['tH4','tH1','tM15','tM5','other'].forEach(id=>$(id).addEventListener('input',buildPrompt));
+['paste','pDir','pE','pSL','pT1','pT2','pT3'].forEach(id=>$(id).addEventListener('input',()=>{if(id!=='paste'&&$('paste').value)$('paste').value='';check()}));
+$('bCopy').onclick=async()=>{const t=buildPrompt();try{await navigator.clipboard.writeText(t);$('copyMsg').textContent='Consigne copiée. Ouvre Claude et colle-la avec tes captures.'}catch(e){$('prompt').closest('details').open=true;$('prompt').select();$('copyMsg').textContent='Copie automatique refusée : sélectionne le texte de la consigne et copie-le.'}};
+all();
+fetch('../data.json',{cache:'no-store'}).then(r=>r.json()).then(j=>{D=j;all()}).catch(()=>{$('title').textContent='Contexte indisponible';$('lead').textContent='Le fichier de contexte n\'a pas pu être chargé. Le scanner fonctionne en mode dégradé (sans niveaux ni annonces).'});
+pollLive();setInterval(pollLive,15000);setInterval(()=>{renderNews()},1000);setInterval(()=>fetch('../data.json',{cache:'no-store'}).then(r=>r.json()).then(j=>{D=j;renderCtx();buildPrompt()}).catch(()=>{}),600000);
+}
+</script>
+</body>
+</html>
