@@ -121,7 +121,7 @@ async function tg(text) {
     try { const u = await (await fetch(`https://api.telegram.org/bot${tok}/getUpdates`)).json(); const m = (u.result || []).map(x => x.message || x.channel_post).filter(Boolean).pop(); if (m) { chat = String(m.chat.id); fs.writeFileSync(CHAT, chat); await send(tok, chat, 'Scanner SDO connecté. Tu recevras ici les setups des kill zones de Londres (11h-14h) et US (16h-19h), et le BTC le week-end.'); } } catch (e) { }
     if (!chat) { console.error('[telegram] aucun chat trouvé : envoie /start à ton bot'); return; }
   }
-  await send(tok, chat, text);
+  if (text) await send(tok, chat, text);
 }
 async function send(tok, chat, text) { try { const r = await fetch(`https://api.telegram.org/bot${tok}/sendMessage`, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ chat_id: chat, text, disable_web_page_preview: true }) }); if (!r.ok) console.error('[telegram]', r.status, await r.text()); } catch (e) { console.error('[telegram]', e.message); } }
 
@@ -146,6 +146,8 @@ async function send(tok, chat, text) { try { const r = await fetch(`https://api.
       `Prix Yahoo en léger différé : vérifie ta plateforme et ta confirmation M5 avant d'entrer.`,
       'Scanner : https://pierremariechartier974-netizen.github.io/dashboard/scanner/'].join('\n'));
   }
+  if (process.env.TELEGRAM_TOKEN && !process.env.TELEGRAM_CHAT_ID && !fs.existsSync(CHAT)) await tg(null);
+  if (process.env.TELEGRAM_TEST === 'true') msgs.push('Test du scanner SDO : la liaison GitHub → Telegram fonctionne.');
   for (const m of msgs) await tg(m);
   const closed = hist.filter(h => h.statut === 'clos' && h.issue !== 'expiré');
   status.stats = { signaux: hist.length, clos: closed.length, gagnants: closed.filter(h => h.r > 0).length, r_total: +closed.reduce((a, h) => a + h.r, 0).toFixed(2) };
