@@ -32,7 +32,7 @@ for (const sym of Object.keys(IN)) {
       lastKey[key] = t;
       const o = ENGINE.simulate(m5.slice(i + 1, i + 1 + 288), c, 288);
       if (!o) continue;
-      samples.push({ actif: sym, t, dir: c.dir, strict: c.strict, base: c.base, contre: c.against, f: c.f, ...o });
+      samples.push({ actif: sym, t, hr: hourR(t), dir: c.dir, strict: c.strict, base: c.base, contre: c.against, f: c.f, ...o });
     }
   }
   console.error(`${sym} : ${evals} passages simulés, ${samples.filter(s => s.actif === sym).length} setups`);
@@ -40,17 +40,17 @@ for (const sym of Object.keys(IN)) {
 
 /* ---------- 2. statistiques ---------- */
 const stat = arr => { const n = arr.length, w = arr.filter(s => s.gagnant).length, R = arr.reduce((a, s) => a + s.r, 0); return { n, reussite: n ? +(w / n).toFixed(3) : null, r_moyen: n ? +(R / n).toFixed(3) : null, r_total: +R.toFixed(2), stops: arr.filter(s => s.issue === 'stop').length }; };
-const live = s => s.strict && (s.f.kz_londres || s.f.kz_us);
+const live = s => s.strict && (s.hr >= 11 && s.hr < 14 || s.hr >= 16 || s.hr < 1); /* kill zone de Londres + session de New York */
 const report = { genere_le: new Date().toISOString(), periode: null, regles: {}, par_actif: {}, par_session: {}, par_confirmation: [], par_nombre: {}, modele: null, limites: [] };
 const ts = samples.map(s => s.t); if (ts.length) report.periode = { debut: new Date(Math.min(...ts)).toISOString().slice(0, 10), fin: new Date(Math.max(...ts)).toISOString().slice(0, 10) };
 report.regles = { scanner_en_direct: stat(samples.filter(live)), regles_strictes_toutes_heures: stat(samples.filter(s => s.strict)), tous_les_setups: stat(samples) };
 for (const a of Object.keys(IN)) report.par_actif[a] = { direct: stat(samples.filter(s => s.actif === a && live(s))), tous: stat(samples.filter(s => s.actif === a)) };
-report.par_session = { kill_zone_londres: stat(samples.filter(s => s.f.kz_londres)), kill_zone_us: stat(samples.filter(s => s.f.kz_us)), hors_kill_zone: stat(samples.filter(s => !s.f.kz_londres && !s.f.kz_us)) };
+report.par_session = { kill_zone_londres: stat(samples.filter(s => s.f.kz_londres)), kill_zone_us: stat(samples.filter(s => s.f.kz_us)), new_york_apres_19h: stat(samples.filter(s => s.hr >= 19 || s.hr < 1)), hors_horaires: stat(samples.filter(s => !(s.hr >= 11 && s.hr < 14 || s.hr >= 16 || s.hr < 1))) };
 const LAB = { achat: 'Achat (vs vente)', zone_h4: 'Zone H4', zone_fraiche: 'Zone fraîche', zone_fvg: 'FVG dans la zone', zone_h1_h4: 'Zone vue en H1 et H4', sweep: 'Sweep de liquidité', sweep_asie: 'Sweep du range asiatique', sweep_jour: 'Sweep PDH/PDL', sweep_semaine: 'Sweep PWH/PWL', sweep_eq: 'Sweep equal highs/lows', fvg_m5: 'FVG M5', htf_aligne: 'Structure H4/H1 alignée', htf_contre: 'Structure H4/H1 contraire', kz_londres: 'Kill zone de Londres', kz_us: 'Kill zone US' };
 for (const k of Object.keys(LAB)) { const a = samples.filter(s => s.f[k]), b = samples.filter(s => !s.f[k]); if (a.length >= 5) report.par_confirmation.push({ variable: k, libelle: LAB[k], avec: stat(a), sans: stat(b), ecart_r: a.length && b.length ? +(stat(a).r_moyen - stat(b).r_moyen).toFixed(3) : null }); }
 report.par_confirmation.sort((x, y) => (y.ecart_r || 0) - (x.ecart_r || 0));
 { const sorted = samples.slice().sort((a, b) => a.t - b.t), cut = sorted[Math.floor(sorted.length * 0.7)] ? sorted[Math.floor(sorted.length * 0.7)].t : 0;
-  const V = { 'Règles d\'origine (toutes heures)': s => s.base, 'Origine + FVG M5 obligatoire': s => s.base && s.f.fvg_m5, 'Origine + pas de sweep PDH/PDL': s => s.base && !s.f.sweep_jour, 'Règles actuelles : FVG M5 + pas de sweep PDH/PDL (toutes heures)': s => s.strict, 'Règles actuelles, kill zones seulement (scanner en direct)': live };
+  const V = { 'Règles d\'origine (toutes heures)': s => s.base, 'Origine + FVG M5 obligatoire': s => s.base && s.f.fvg_m5, 'Origine + pas de sweep PDH/PDL': s => s.base && !s.f.sweep_jour, 'Règles actuelles : FVG M5 + pas de sweep PDH/PDL (toutes heures)': s => s.strict, 'Règles actuelles, horaires du scanner (Londres 11h-14h + New York 16h-01h)': live };
   report.variantes = Object.entries(V).map(([k, fn]) => ({ variante: k, tout: stat(samples.filter(fn)), periode_recente: stat(samples.filter(s => s.t >= cut && fn(s))) })); }
 for (let n = 0; n <= 5; n++) { const a = samples.filter(s => s.f.nb_confirmations === n); if (a.length) report.par_nombre[n] = stat(a); }
 

@@ -1,14 +1,14 @@
 #!/usr/bin/env python3
 """Récupère les données du scan automatique et les écrit dans un fichier JSON pour scan.js.
 
-Fenêtres (heure de La Réunion) : kill zone de Londres 11h-14h, kill zone US 16h-19h.
+Fenêtres (heure de La Réunion) : kill zone de Londres 11h-14h, session de New York 16h-01h.
 Semaine : or, EURUSD, DAX, BTC. Week-end : BTC seulement.
 Hors fenêtre, ne récupère que les actifs qui ont un signal encore ouvert (suivi des résultats).
 
 Usage : python scan_fetch.py <sortie.json> [--force]
 """
 import json, os, sys
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
 import macro_dashboard as M
@@ -16,7 +16,7 @@ import macro_dashboard as M
 ASSETS = {  # symbole : (ticker Yahoo M5/H1, décimales)
     "XAUUSD": ("GC=F", 2), "EURUSD": ("EURUSD=X", 5), "GER40": ("^GDAXI", 1), "BTCUSD": ("BTC-USD", 0),
 }
-WINDOWS = [(11, 14, "kill zone de Londres"), (16, 19, "kill zone US")]
+WINDOWS = [(11, 14, "kill zone de Londres"), (16, 24, "session de New York"), (0, 1, "session de New York")]
 PAGES = "https://pierremariechartier974-netizen.github.io/dashboard/data.json"
 
 
@@ -38,7 +38,7 @@ def main():
     out_path = sys.argv[1] if len(sys.argv) > 1 else "/tmp/scan_in.json"
     force = "--force" in sys.argv
     now = datetime.now(ZoneInfo("Indian/Reunion"))
-    weekend = now.weekday() >= 5
+    weekend = (now - timedelta(hours=1)).weekday() >= 5  # 00h-01h appartient encore à la session de la veille
     win = next((w for w in WINDOWS if w[0] <= now.hour < w[1]), None)
     try:
         hist = json.load(open(os.path.join("signals", "history.json"), encoding="utf-8"))
