@@ -32,7 +32,7 @@ for (const sym of Object.keys(IN)) {
       lastKey[key] = t;
       const o = ENGINE.simulate(m5.slice(i + 1, i + 1 + 288), c, 288);
       if (!o) continue;
-      samples.push({ actif: sym, t, dir: c.dir, strict: c.strict, contre: c.against, f: c.f, ...o });
+      samples.push({ actif: sym, t, dir: c.dir, strict: c.strict, base: c.base, contre: c.against, f: c.f, ...o });
     }
   }
   console.error(`${sym} : ${evals} passages simulés, ${samples.filter(s => s.actif === sym).length} setups`);
@@ -50,7 +50,7 @@ const LAB = { achat: 'Achat (vs vente)', zone_h4: 'Zone H4', zone_fraiche: 'Zone
 for (const k of Object.keys(LAB)) { const a = samples.filter(s => s.f[k]), b = samples.filter(s => !s.f[k]); if (a.length >= 5) report.par_confirmation.push({ variable: k, libelle: LAB[k], avec: stat(a), sans: stat(b), ecart_r: a.length && b.length ? +(stat(a).r_moyen - stat(b).r_moyen).toFixed(3) : null }); }
 report.par_confirmation.sort((x, y) => (y.ecart_r || 0) - (x.ecart_r || 0));
 { const sorted = samples.slice().sort((a, b) => a.t - b.t), cut = sorted[Math.floor(sorted.length * 0.7)] ? sorted[Math.floor(sorted.length * 0.7)].t : 0;
-  const V = { 'Règles actuelles (toutes heures)': s => s.strict, '+ FVG M5 obligatoire': s => s.strict && s.f.fvg_m5, '+ pas de sweep PDH/PDL': s => s.strict && !s.f.sweep_jour, '+ FVG M5 et pas de sweep PDH/PDL': s => s.strict && s.f.fvg_m5 && !s.f.sweep_jour, 'Kill zones seulement (règles actuelles)': live };
+  const V = { 'Règles d\'origine (toutes heures)': s => s.base, 'Origine + FVG M5 obligatoire': s => s.base && s.f.fvg_m5, 'Origine + pas de sweep PDH/PDL': s => s.base && !s.f.sweep_jour, 'Règles actuelles : FVG M5 + pas de sweep PDH/PDL (toutes heures)': s => s.strict, 'Règles actuelles, kill zones seulement (scanner en direct)': live };
   report.variantes = Object.entries(V).map(([k, fn]) => ({ variante: k, tout: stat(samples.filter(fn)), periode_recente: stat(samples.filter(s => s.t >= cut && fn(s))) })); }
 for (let n = 0; n <= 5; n++) { const a = samples.filter(s => s.f.nb_confirmations === n); if (a.length) report.par_nombre[n] = stat(a); }
 

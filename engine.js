@@ -76,7 +76,7 @@ var ENGINE = (function () {
         penetration: dir > 0 ? (zone.hi - exP) / Math.max(1e-9, zone.hi - zone.lo) : (exP - zone.lo) / Math.max(1e-9, zone.hi - zone.lo), nb_confirmations: extra.length
       };
       cands.push({ dir: dir, zone: zone, e: e, sl: sl, tp1: tp1, tp2: tp2, tp3: tp3, risk: risk, conf: conf.concat(extra), score: 2 + extra.length, rr3: Math.abs(tp3.p - e) / risk,
-        strict: extra.length >= 2 && !against, against: against, f: f });
+        base: extra.length >= 2 && !against, strict: extra.length >= 2 && !against && fvg && !/^PD[HL]$/.test(lt), against: against, f: f });
     }
     return { cands: cands, why: why, price: P };
   }

@@ -8,7 +8,7 @@ Un script Python récupère des données gratuites (FRED, BCE, CFTC, CBOE, Yahoo
 
 ## Scan automatique et alertes Telegram
 
-`scan.yml` tourne toutes les 15 minutes. Pendant les kill zones de Londres (11h–14h) et US (16h–19h, heure de La Réunion), et le week-end pour le BTC, `scan_fetch.py` récupère les bougies M5 et H1, puis `scan.js` cherche un setup : prix dans une zone SDO, CHoCH M5 récent, au moins deux confirmations de plus (sweep de liquidité, FVG, structure H4, biais macro, mur gamma, zone H4), R/R d'au moins 2 sans obstacle avant TP2, et pas d'annonce forte (30 min avant, 15 min après). Les signaux et leurs résultats sont enregistrés dans `signals/history.json` et envoyés sur Telegram.
+`scan.yml` tourne toutes les 15 minutes. Pendant les kill zones de Londres (11h–14h) et US (16h–19h, heure de La Réunion), et le week-end pour le BTC, `scan_fetch.py` récupère les bougies M5 et H1, puis `scan.js` cherche un setup : prix dans une zone SDO, CHoCH M5 récent, au moins deux confirmations de plus (sweep de liquidité, FVG, structure H4, biais macro, mur gamma, zone H4), dont obligatoirement un FVG M5, et pas de setup sur un sweep PDH/PDL (règles ajustées le 6 décembre 2026 d'après le backtest), R/R d'au moins 2 sans obstacle avant TP2, et pas d'annonce forte (30 min avant, 15 min après). Les signaux et leurs résultats sont enregistrés dans `signals/history.json` et envoyés sur Telegram.
 
 Configuration de Telegram : crée un bot avec @BotFather, ajoute son token dans Settings → Secrets and variables → Actions → New repository secret, sous le nom `TELEGRAM_TOKEN`, puis envoie `/start` à ton bot. Le scanner trouve tout seul ta conversation au passage suivant.
 

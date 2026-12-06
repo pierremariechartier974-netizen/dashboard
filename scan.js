@@ -29,7 +29,7 @@ function detect(sym, A, ctx, news) {
   const hr = +new Date(now).toLocaleString('en-GB', { hour: '2-digit', hour12: false, timeZone: 'Indian/Reunion' });
   const r = ENGINE.findSetups(m5, sd, { bias4: ENGINE.lastBOS(SDO.resample(h1, 4), 2), bias1: ENGINE.lastBOS(h1, 3), mb: macro && macro.biais ? macro.biais.score : 0, walls: macro && macro.gamma ? macro.gamma.murs : [], minRR: MIN_RR, hourReunion: hr });
   const why = r.why.slice();
-  r.cands.forEach(c => { if (c.against) why.push('contre la structure HTF et le biais macro'); else if (!c.strict) why.push(`setup ${c.dir > 0 ? 'achat' : 'vente'} avec seulement ${c.f.nb_confirmations} confirmation(s) en plus`); });
+  r.cands.forEach(c => { const sd_ = c.dir > 0 ? 'achat' : 'vente'; if (c.against) why.push('contre la structure HTF et le biais macro'); else if (!c.base) why.push(`setup ${sd_} avec seulement ${c.f.nb_confirmations} confirmation(s) en plus`); else if (!c.f.fvg_m5) why.push(`setup ${sd_} écarté : pas de FVG M5`); else if (c.f.sweep_jour) why.push(`setup ${sd_} écarté : sweep PDH/PDL (perdant en backtest)`); });
   let best = r.cands.filter(c => c.strict);
   if (MODEL && (MODEL.actif || MODEL.affichage)) best.forEach(c => c.p = ENGINE.predict(MODEL, c.f));
   if (MODEL && MODEL.actif) {
