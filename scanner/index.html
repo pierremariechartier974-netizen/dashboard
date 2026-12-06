@@ -293,7 +293,7 @@ fetch('../data.json',{cache:'no-store'}).then(r=>r.json()).then(j=>{D=j;all()}).
 const RAW='https://raw.githubusercontent.com/pierremariechartier974-netizen/dashboard/main/signals/';
 async function loadAuto(){try{const[hs,st]=await Promise.all([fetch(RAW+'history.json?'+Date.now()).then(r=>r.ok?r.json():[]),fetch(RAW+'status.json?'+Date.now()).then(r=>r.ok?r.json():null)]);
   const hm=t=>new Date(t).toLocaleString('fr-FR',{weekday:'short',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit',timeZone:'Indian/Reunion'});
-  $('autoNote').textContent=st?`Dernier passage : ${hm(st.le)}${st.fenetre?' ('+st.fenetre+')':' (hors kill zone)'}. Scan toutes les 15 min pendant les kill zones de Londres (11h–14h) et US (16h–19h), le BTC aussi le week-end. Alertes envoyées sur Telegram.`:'Le scan automatique n\'a pas encore tourné.';
+  $('autoNote').textContent=st?`Dernier passage : ${hm(st.le)}${st.fenetre?' ('+st.fenetre+')':' (hors kill zone)'}. Scan toutes les 15 min pendant les kill zones de Londres (11h–14h) et la session de New York (16h–01h), le BTC aussi le week-end. Alertes envoyées sur Telegram.`:'Le scan automatique n\'a pas encore tourné.';
   $('autoSt').innerHTML=st&&st.actifs?Object.entries(st.actifs).map(([k,v])=>`<li><b>${esc(k)}</b> : ${esc(v)}</li>`).join(''):'';
   const cl=hs.filter(x=>x.statut==='clos'&&x.issue!=='expiré'),w=cl.filter(x=>x.r>0).length,R=cl.reduce((a,x)=>a+x.r,0);
   $('autoStats').innerHTML=[['Signaux',hs.length],['Clos',cl.length],['Réussite',cl.length?Math.round(w/cl.length*100)+' %':'—'],['Résultat',cl.length?(R>=0?'+':'')+fx(R,2)+' R':'—'],['Moyenne',cl.length?fx(R/cl.length,2)+' R':'—']].map(([a,b])=>`<div><b>${a}</b><span class="num">${esc(b)}</span></div>`).join('');
