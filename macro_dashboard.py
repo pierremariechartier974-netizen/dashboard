@@ -151,6 +151,32 @@ def gld_chain():
         return None
 
 
+def gold_spot():
+    """Prix spot de l'or (XAUUSD), et le cours de GLD au même moment pour le ratio de conversion."""
+    spot, src = None, None
+    for label, fn in [
+        ("Swissquote", lambda: (lambda q: (q["bid"] + q["ask"]) / 2)(get("https://forex-data-feed.swissquote.com/public-quotes/bboquotes/instrument/XAU/USD", timeout=12).json()[0]["spreadProfilePrices"][0])),
+        ("goldprice.org", lambda: float(get("https://data-asg.goldprice.org/dbXRates/USD", timeout=12).json()["items"][0]["xauPrice"])),
+        ("Stooq", lambda: float(from_stooq("xauusd").iloc[-1])),
+    ]:
+        try:
+            v = float(fn())
+            if v > 100:
+                spot, src = v, label
+                break
+        except Exception:  # noqa
+            continue
+    gld = None
+    try:
+        import yfinance as yf
+        hh = yf.Ticker("GLD").history(period="5d", interval="1m")
+        gld = float(hh["Close"].dropna().iloc[-1])
+    except Exception:  # noqa
+        pass
+    log("Or spot (ratio GLD)", spot is not None, f"{src}, GLD {gld}" if spot else "spot indisponible, conversion via le future GC")
+    return spot, src, gld
+
+
 def gld_yahoo(max_days=120):
     import yfinance as yf
     t = yf.Ticker("GLD")
@@ -262,7 +288,12 @@ def build_live():
         "gold": cot("088691", "72hh-3qpy", "m_money_positions_long", "m_money_positions_short", "Or (gérants)"),
         "eur": cot("099741", "gpe5-46if", "lev_money_positions_long", "lev_money_positions_short", "Euro FX (fonds à levier)"),
     }
-    return assemble(S, C, gld_chain())
+    G = gld_chain()
+    if G:
+        sp, src, gnow = gold_spot()
+        if sp:
+            G.update({"xau_spot": sp, "spot_src": src, "gld_now": gnow or G["spot"]})
+    return assemble(S, C, G)
 
 
 def assemble(S, C, G):
@@ -315,7 +346,12 @@ def assemble(S, C, G):
     gld = None
     if G:
         xau = A.get("xau", {}).get("price")
-        gld = {**G, "ratio": (xau / G["spot"]) if xau else None}
+        if G.get("xau_spot"):
+            gld = {**G, "ratio": G["xau_spot"] / G["gld_now"], "ratio_src": f"or spot {G['spot_src']} / GLD"}
+            A["xau"]["price"] = G["xau_spot"]
+            A["xau"]["price_src"] = f"spot ({G['spot_src']})"
+        else:
+            gld = {**G, "ratio": (xau / G["spot"]) if xau else None, "ratio_src": "future GC / GLD (légère prime sur le spot)"}
     return {"generated": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "status": STATUS, "macro": macro, "assets": A, "gld": gld}
 
 
@@ -354,7 +390,7 @@ def build_demo():
             iv = 0.17 + 0.6 * m * m - 0.03 * m
             opts.append([exp, K, "C", round(base * (1.4 if m > 0 else 0.6)), round(iv, 4)])
             opts.append([exp, K, "P", round(base * (1.3 if m < 0 else 0.5)), round(iv + 0.01, 4)])
-    G = {"spot": spot, "asof": now.strftime("%Y-%m-%d %H:%M UTC"), "opts": opts}
+    G = {"spot": spot, "asof": now.strftime("%Y-%m-%d %H:%M UTC"), "opts": opts, "xau_spot": float(S["xau"].iloc[-1]) * 0.996, "spot_src": "démo", "gld_now": spot}
     STATUS.append({"src": "Mode démo", "ok": True, "msg": "données synthétiques"})
     return assemble(S, C, G)
 
