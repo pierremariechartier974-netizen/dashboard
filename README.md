@@ -1,1 +1,37 @@
-# dashboard
+# Dashboard biais macro : Or, EUR/USD, DAX + BTC
+
+Le dashboard BTC (gamma, VPIN, biais, carte des niveaux) est dans `btc/index.html`. En ligne, il est servi à l'adresse `…/btc/`. Il se connecte lui-même à Deribit et Binance, sans passer par le script.
+
+Un script Python récupère des données gratuites (FRED, BCE, CFTC, CBOE, Yahoo Finance, Stooq), calcule un biais par actif et le gamma de l'or via les options GLD, puis génère une page `site/index.html`.
+
+## 1. Sur ton ordinateur
+
+```bash
+pip install -r requirements.txt
+python macro_dashboard.py          # écrit site/index.html
+python macro_dashboard.py --demo   # pour tester l'affichage sans internet
+```
+
+Ouvre ensuite `site/index.html` dans Chrome. Le terminal affiche les sources qui ont répondu (OK) ou échoué (ÉCHEC).
+
+## 2. Sur ton téléphone, mis à jour automatiquement (GitHub, gratuit)
+
+1. Crée un compte sur github.com, puis un dépôt **public** (bouton « New repository »), par exemple `macro-dashboard`.
+2. Sur la page du dépôt : « Add file » → « Upload files ». Glisse **tout le contenu** de ce dossier, y compris le dossier `.github`. Si le dossier caché `.github` n'apparaît pas, crée le fichier à la main : « Add file » → « Create new file », nom `.github/workflows/update.yml`, puis colle son contenu.
+3. Onglet **Settings** → **Pages** → « Source » : choisis **GitHub Actions**.
+4. Onglet **Actions** → « Mise à jour du dashboard » → **Run workflow**.
+5. Au bout de 2 à 3 minutes, ta page est en ligne à l'adresse `https://<ton-pseudo>.github.io/macro-dashboard/`. Ajoute-la à l'écran d'accueil de ton téléphone.
+
+Ensuite, elle se met à jour toute seule 5 fois par jour en semaine. Tu peux changer les horaires dans `update.yml`, à la ligne `cron`, en heure UTC (La Réunion = UTC+4).
+
+## 3. Alternative sans GitHub : Netlify Drop
+
+Lance le script sur ton ordinateur, puis glisse le dossier `site` sur app.netlify.com/drop. Il faudra recommencer à chaque mise à jour.
+
+## Ce qu'il faut savoir
+
+- **Gamma de l'or** : options sur l'ETF GLD (open interest de la veille), converties en prix de l'or. Les options COMEX, plus grosses, ne sont pas incluses. Saisis ton prix XAUUSD dans la page pour caler les niveaux sur ton broker.
+- **Pas de gamma pour l'EUR/USD et le DAX** : les données gratuites seraient trompeuses.
+- **Yahoo Finance bloque parfois les serveurs GitHub.** Le script bascule alors sur Stooq ou FRED. Les sources en échec sont listées en bas de la page.
+- **Ta lecture et la case « événement »** sont enregistrées dans le navigateur de chaque appareil.
+- Les seuils des signaux sont dans `macro_dashboard.py`, fonction `assemble`.

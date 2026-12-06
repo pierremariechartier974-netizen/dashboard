@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Biais macro XAU EUR DAX</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: desk de trading, factuel, chiffres d'abord
+   IDEA: une fiche de contexte par actif, lue avant la séance
+   PICTURE: prix et moyennes mobiles, jauge de biais, gamma GLD converti en XAU
+   COLOUR and TYPE: vert profond, blanc, lime, corail pour le baissier ; Inter Tight + Inter
+   LAYOUT: onglets d'actifs, constat en tête, signaux, puis gamma pour l'or */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0b1412);--ink:light-dark(#0f1a17,#e9f2ee);--mute:light-dark(#5b6b66,#93a59f);--line:light-dark(#dfe7e3,#22332e);--card:light-dark(#f3f8f5,#111d1a);--g:#00463c;--lime:#e6f5c8;--pos:light-dark(#0f8a5f,#7fd6a6);--neg:#ff6f59;--flip:#c9a400}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;line-height:1.05;text-wrap:balance;margin:0}
+.band{padding:clamp(24px,4vw,56px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+.fig{position:relative;min-height:320px}.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.scroll{overflow-x:auto}
+button,select,input{font:inherit;font-size:16px;min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:0 14px}
+button,select{cursor:pointer}
+button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(--pos);outline-offset:2px}
+.num{font-variant-numeric:tabular-nums;white-space:nowrap}.p{color:var(--pos)}.n{color:var(--neg)}
+.sec h2{font-size:clamp(22px,2.4vw,28px);margin-bottom:4px}.note{color:var(--mute);font-size:14px;margin:0 0 12px}
+table{width:100%;border-collapse:collapse;font-size:14px}th,td{padding:8px 6px;border-bottom:1px solid var(--line);text-align:right;vertical-align:top}
+th:first-child,td:first-child{text-align:left}th{font-weight:600;color:var(--mute);font-size:13px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<style>
+.top{background:var(--g);color:#fff}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
+.tabs a{color:#fff;text-decoration:none;min-height:44px;display:inline-flex;align-items:center;padding:0 18px;border-radius:99px;border:1px solid rgba(230,245,200,.4);font-weight:600}
+.tabs a[aria-current=page]{background:var(--lime);color:var(--g);border-color:var(--lime)}
+.meta{font-size:14px;color:var(--lime);margin-bottom:14px}
+.top h1{font-size:clamp(28px,4.4vw,50px);max-width:24ch}
+.lead{max-width:68ch;margin:14px 0 0;font-size:17px}
+.play{color:var(--lime);max-width:70ch;margin:10px 0 0;padding-left:20px;font-size:15px}.play li{margin-bottom:4px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));margin-top:26px;border-top:1px solid rgba(230,245,200,.35)}
+.kpi{padding:14px 16px 4px 0}.kpi b{display:block;font:600 13px Inter,sans-serif;color:var(--lime)}
+.kpi span{font:700 clamp(21px,2.4vw,28px) "Inter Tight",sans-serif}.kpi small{display:block;font-size:13px;color:var(--lime)}
+.warn{background:var(--neg);color:#200;padding:10px 14px;border-radius:10px;margin-bottom:16px;font-size:15px}
+</style>
+<header class="band top"><div class="wrap">
+  <nav class="tabs" id="tabs" aria-label="Actifs"></nav>
+  <div class="meta" id="meta"></div>
+  <div id="warn"></div>
+  <h1 id="title">Chargement…</h1>
+  <p class="lead" id="lead"></p>
+  <ul class="play" id="play"></ul>
+  <div class="kpis" id="kpis"></div>
+</div></header>
+
+<style>
+.strip{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.strip div{background:var(--card);border-radius:12px;padding:10px 14px}.strip b{display:block;font-size:13px;color:var(--mute);font-weight:600}
+.strip span{font:700 20px "Inter Tight",sans-serif}.strip small{display:block;font-size:13px;color:var(--mute)}
+</style>
+<section class="band" style="padding-bottom:0"><div class="wrap">
+  <h3 style="font-size:18px;margin-bottom:10px">Contexte macro commun</h3>
+  <div class="strip" id="strip"></div>
+</div></section>
+
+<style>
+.two{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(20px,3vw,40px)}
+@media(max-width:900px){.two{grid-template-columns:minmax(0,1fr)}}
+.meter{position:relative;height:14px;border-radius:7px;background:linear-gradient(90deg,var(--neg),var(--line) 50%,var(--pos));margin:26px 0 8px}
+.meter i{position:absolute;top:-8px;width:4px;height:30px;background:var(--ink);border-radius:2px;transform:translateX(-50%)}
+.mscale{display:flex;justify-content:space-between;font-size:13px;color:var(--mute)}
+.sbar{display:inline-block;width:70px;height:8px;background:var(--line);border-radius:4px;position:relative;vertical-align:middle}.sbar i{position:absolute;top:0;height:8px;border-radius:4px}
+.man{display:grid;gap:12px;margin-top:14px}.man label{display:grid;gap:4px;font-size:14px;color:var(--mute)}
+.chk{display:flex!important;gap:10px;align-items:center;color:var(--ink)!important}.chk input{width:22px;height:22px;min-height:0}
+#pfig{min-height:300px}#cfig{min-height:200px}
+</style>
+<section class="band sec"><div class="wrap two">
+  <div>
+    <h2>Prix et tendance</h2>
+    <p class="note">Cours journalier sur un an, avec moyennes mobiles 50 jours (pointillés) et 200 jours (trait fin).</p>
+    <div class="fig" id="pfig"><svg id="svgP" role="img" aria-label="Prix"></svg></div>
+    <div id="cotBox"></div>
+  </div>
+  <div>
+    <h2>Biais</h2>
+    <p class="note">Moyenne des signaux automatiques. Si tu renseignes ta lecture, elle compte pour moitié.</p>
+    <div class="meter" id="meter"><i style="left:50%"></i></div>
+    <div class="mscale"><span>Baissier</span><span>Neutre</span><span>Haussier</span></div>
+    <div class="man" id="man"></div>
+  </div>
+</div></section>
+
+<section class="band sec" style="padding-top:0"><div class="wrap">
+  <h2>Signaux</h2>
+  <p class="note">Chaque signal est noté de −2 à +2. Variations sur 1 mois (21 séances).</p>
+  <div class="scroll"><table class="stack" id="sig"><thead><tr><th>Signal</th><th>Valeur</th><th style="text-align:left">Lecture</th><th>Score</th></tr></thead><tbody></tbody></table></div>
+</div></section>
+
+<style>
+.ctrl{display:flex;flex-wrap:wrap;gap:10px;align-items:end;margin-bottom:16px}.ctrl label{display:grid;gap:4px;font-size:13px;color:var(--mute)}
+.ctrl input{width:160px}
+#bars{min-height:400px}#prof{min-height:280px}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:13px;color:var(--mute);margin-top:8px}.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+</style>
+<section class="band sec" id="gsec" style="border-top:1px solid var(--line);display:none"><div class="wrap">
+  <h2>Gamma de l'or, via les options GLD</h2>
+  <p class="note" id="gnote"></p>
+  <div class="ctrl">
+    <label>Échéances<select id="fExp"></select></label>
+    <label>Plage<select id="fRng"><option value="0.05">± 5 %</option><option value="0.1" selected>± 10 %</option><option value="0.2">± 20 %</option></select></label>
+    <label>Ton prix XAUUSD (optionnel)<input id="xin" inputmode="decimal" placeholder="ex. 4125,50"></label>
+  </div>
+  <div class="fig" id="bars"><svg id="svgB" role="img" aria-label="GEX par strike"></svg></div>
+  <div class="legend"><span><i style="background:var(--pos)"></i>GEX positif</span><span><i style="background:var(--neg)"></i>GEX négatif</span><span><i style="background:var(--ink)"></i>Spot</span><span><i style="background:var(--flip)"></i>Gamma flip</span></div>
+  <h3 style="font-size:20px;margin:28px 0 4px">Profil gamma selon le prix</h3>
+  <div class="fig" id="prof"><svg id="svgG" role="img" aria-label="Profil gamma"></svg></div>
+</div></section>
+
+<style>details{border-top:1px solid var(--line);padding-top:16px;max-width:80ch}summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}details li{margin-bottom:6px}</style>
+<section class="band" style="padding-top:0"><div class="wrap">
+<details><summary>Sources, méthode et limites</summary><ul id="srcList"></ul><ul>
+  <li><b>Biais :</b> moyenne des scores automatiques (de −2 à +2). Si ta lecture est renseignée : 50 % ta lecture, 50 % les signaux. Les seuils sont dans le script <code>macro_dashboard.py</code>, fonction <code>assemble</code>.</li>
+  <li><b>COT :</b> CFTC, publié le vendredi pour les positions du mardi. L'indice compare la position nette à son min et son max sur 3 ans. Gérants (managed money) pour l'or, fonds à levier pour l'euro. Pas de COT pour le DAX, coté sur Eurex.</li>
+  <li><b>Gamma or :</b> options sur l'ETF GLD (CBOE, différé 15 min, open interest de la clôture précédente), converties en prix de l'or par le ratio or / GLD. Les options COMEX, plus importantes, ne sont pas incluses. Hypothèse dealers longs calls / courts puts. Pas de gamma pour l'EUR/USD et le DAX : les données gratuites seraient trompeuses.</li>
+  <li>C'est un outil de contexte, pas un signal d'entrée.</li>
+</ul></details>
+</div></section>
+
+<script>
+{
+const D=/*__DATA__*/null;
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
+const fx=(v,d)=>v==null?'—':v.toLocaleString('fr-FR',{minimumFractionDigits:d,maximumFractionDigits:d});
+const sg=(v,d=1,u='')=>v==null?'—':(v>=0?'+':'−')+fx(Math.abs(v),d)+u;
+const TABS=[['or','xau','Or'],['eurusd','eur','EUR/USD'],['dax','dax','DAX']];
+const lab=x=>x>=1?'haussier':x>=0.35?'légèrement haussier':x>-0.35?'neutre':x>-1?'légèrement baissier':'baissier';
+let man={};try{man=JSON.parse(localStorage.getItem('macrodash')||'{}')}catch(e){}
+const save=()=>{try{localStorage.setItem('macrodash',JSON.stringify(man))}catch(e){}};
+const cur=()=>{const h=location.hash.slice(1);return TABS.find(t=>t[0]===h&&D.assets[t[1]])||TABS.find(t=>D.assets[t[1]])};
+
+/* gamma */
+const YR=365*24*3600e3;
+function gam(S,K,T,v){const s=v*Math.sqrt(T),d1=(Math.log(S/K)+0.5*v*v*T)/s;return Math.exp(-d1*d1/2)/2.5066282746310002/(S*s)}
+const gex=(o,S)=>(o.t==='C'?1:-1)*gam(S,o.K,o.T,o.iv)*o.oi*100*S*S*0.01;
+function analyze(opts,spot){const by=new Map;let total=0;for(const o of opts){const g=gex(o,spot);total+=g;let e=by.get(o.K);if(!e){e={K:o.K,c:0,p:0};by.set(o.K,e)}o.t==='C'?e.c+=g:e.p+=g}
+  const strikes=[...by.values()].sort((a,b)=>a.K-b.K);let cw=null,pw=null;for(const e of strikes){if(!cw||e.c>cw.c)cw=e;if(!pw||e.p<pw.p)pw=e}
+  const N=141,lo=spot*0.8,hi=spot*1.2,pts=[];for(let i=0;i<N;i++){const x=lo+(hi-lo)*i/(N-1);let y=0;for(const o of opts)y+=gex(o,x);pts.push({x,y})}
+  let flip=null;for(let i=1;i<N;i++){const a=pts[i-1],b=pts[i];if((a.y<0)!==(b.y<0)){const x=a.x+(b.x-a.x)*(-a.y)/(b.y-a.y);if(flip===null||Math.abs(x-spot)<Math.abs(flip-spot))flip=x}}
+  return{strikes,total,cw:cw&&cw.c>0?cw.K:null,pw:pw&&pw.p<0?pw.K:null,pts,flip}}
+const G=D.gld?{spot:D.gld.spot,chain:D.gld.opts.map(([e,K,t,oi,iv])=>({e,K,t,oi,iv,T:Math.max((e-Date.now())/YR,1/8760)})).filter(o=>o.e>Date.now())}:null;
+const gs={exp:'all',rng:0.1,res:null,ratio:D.gld&&D.gld.ratio};
+
+function renderTabs(){const c=cur();$('tabs').innerHTML=TABS.map(t=>`<a href="#${t[0]}"${t===c?' aria-current="page"':''}${D.assets[t[1]]?'':' style="opacity:.4;pointer-events:none"'}>${t[2]}</a>`).join('')+'<a href="btc/">BTC (gamma, VPIN)</a>'}
+
+function bias(k,A){const auto=A.signals.length?A.signals.reduce((a,s)=>a+s.s,0)/A.signals.length:0,m=man[k],set=m!=null&&m!=='';return{auto,m:set?+m:null,tot:set?0.5*+m+0.5*auto:auto}}
+
+function render(){const c=cur();if(!c){$('title').textContent='Aucune donnée de prix';return}const[hash,k,short]=c,A=D.assets[k],B=bias(k,A),L=lab(B.tot),dec=A.dec;
+  renderTabs();
+  const gen=new Date(D.generated);$('meta').textContent=(D.demo?'Données d\'exemple · ':'')+'Mis à jour le '+gen.toLocaleString('fr-FR')+' · cours du '+A.date;
+  const bad=D.status.filter(s=>!s.ok);$('warn').innerHTML=D.demo?'<div class="warn">Mode démo : données synthétiques, pour vérifier l\'affichage.</div>':bad.length?`<div class="warn">${bad.length} source(s) indisponible(s) : ${esc(bad.map(s=>s.src).join(', '))}. Les signaux concernés sont absents.</div>`:'';
+  $('title').textContent=`${A.name} : biais ${L}`;
+  const drv=[...A.signals].filter(s=>s.s).sort((a,b)=>Math.abs(b.s)-Math.abs(a.s)).slice(0,2);
+  $('lead').textContent=drv.length?'Principaux moteurs : '+drv.map(s=>s.n.replace(/ \(.*\)$/,'').toLowerCase()+' ('+s.r.charAt(0).toLowerCase()+s.r.slice(1)+')').join(' ; ')+'.':'Aucun signal ne se détache : contexte neutre.';
+  const pl=[];if(B.m==null)pl.push('Ta lecture n\'est pas renseignée : le biais repose sur les signaux automatiques.');else if(Math.sign(B.m)&&Math.sign(B.auto)&&Math.sign(B.m)!==Math.sign(Math.round(B.auto*3)))pl.push('Ta lecture et les signaux divergent : prudence sur la taille.');
+  if(k==='xau'&&gs.res){const r=gs.res;pl.push(`Gamma GLD ${r.total>=0?'positif : range plus probable, murs à respecter':'négatif : mouvements amplifiés, cassures plus probables'}${r.flip?`, flip vers ${fx(toX(r.flip),0)} $`:''}.`)}
+  if(man.event)pl.push('Événement macro majeur dans les 48 h : réduire la taille.');
+  $('play').innerHTML=pl.map(x=>`<li>${esc(x)}</li>`).join('');
+  const k6=[['Prix',fx(A.price,dec),''],['1 jour',sg(A.ch1d,2,' %'),''],['1 mois',sg(A.ch1m,1,' %'),''],['Signaux',sg(B.auto,2),A.signals.length+' signaux'],['Ta lecture',B.m==null?'—':sg(B.m,0),B.m==null?'non renseignée':''],['Biais final',sg(B.tot,2),L]];
+  if(k==='xau'&&gs.res){const r=gs.res;k6.splice(1,0,['Gamma flip',r.flip?fx(toX(r.flip),0):'—',r.flip?sg((r.flip/G.spot-1)*100,1,' %'):''],['Call wall',r.cw?fx(toX(r.cw),0):'—','GLD '+(r.cw??'—')],['Put wall',r.pw?fx(toX(r.pw),0):'—','GLD '+(r.pw??'—')])}
+  $('kpis').innerHTML=k6.map(([a,b,c])=>`<div class="kpi"><b>${a}</b><span class="num">${esc(b)}</span><small>${esc(c)}&nbsp;</small></div>`).join('');
+  $('strip').innerHTML=D.macro.map(m=>`<div><b>${esc(m.n)}</b><span class="num">${esc(m.v)}</span><small>${esc(m.ch)}</small></div>`).join('')||'<div>Indisponible</div>';
+  $('meter').querySelector('i').style.left=(50+B.tot/2*50)+'%';
+  const bar=s=>`<span class="sbar"><i style="${s>=0?'left:50%':'right:50%'};width:${Math.abs(s)*25}%;background:${s>=0?'var(--pos)':'var(--neg)'}"></i></span> <span class="num">${s>0?'+':s<0?'−':''}${Math.abs(s)}</span>`;
+  $('sig').tBodies[0].innerHTML=A.signals.map(s=>`<tr><td>${esc(s.n)}</td><td class="num">${esc(s.v)}</td><td style="text-align:left">${esc(s.r)}</td><td>${bar(s.s)}</td></tr>`).join('')||'<tr><td colspan="4">Aucun signal</td></tr>';
+  const opts=[['','Non renseignée'],['2','Très haussière (+2)'],['1','Haussière (+1)'],['0','Neutre (0)'],['-1','Baissière (−1)'],['-2','Très baissière (−2)']];
+  $('man').innerHTML=`<label>Ta lecture sur ${esc(short)} (banques centrales, actualité, ton analyse)<select id="mSel">${opts.map(([v,t])=>`<option value="${v}">${t}</option>`).join('')}</select></label><label class="chk"><input type="checkbox" id="evt">Événement majeur dans les 48 h (FOMC, BCE, CPI, NFP…)</label>`;
+  $('mSel').value=man[k]==null?'':String(man[k]);$('mSel').onchange=e=>{if(e.target.value==='')delete man[k];else man[k]=+e.target.value;save();render()};
+  $('evt').checked=!!man.event;$('evt').onchange=e=>{man.event=e.target.checked;save();render()};
+  $('cotBox').innerHTML=A.cot?`<h3 style="font-size:18px;margin:24px 0 4px">COT : ${esc(A.cot.label)}</h3><p class="note">Position nette en contrats sur 3 ans. Dernier rapport : ${esc(A.cot.date)}, indice ${fx(A.cot.idx,0)} / 100.</p><div class="fig" id="cfig"><svg id="svgC" role="img" aria-label="COT"></svg></div>`:'';
+  $('gsec').style.display=k==='xau'&&G?'':'none';
+  drawP();drawC();if(k==='xau'&&G)drawGamma()}
+
+function axisY(s,m,W,y,mn,mx,d,narrow){let o='';for(let i=0;i<=4;i++){const v=mn+(mx-mn)*i/4;o+=`<line x1="${m.l}" x2="${W-m.r}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)"/>`+(narrow?'':`<text x="${m.l-8}" y="${y(v)+4}" text-anchor="end" font-size="12" fill="var(--mute)">${fx(v,d)}</text>`)}return o}
+function drawP(){const c=cur();if(!c)return;const A=D.assets[c[1]],svg=$('svgP'),W=svg.clientWidth,H=svg.clientHeight,narrow=W<520,m={l:narrow?8:70,r:12,t:14,b:28},se=A.series,n=se.length;
+  const all=se.map(s=>s[1]).concat(A.ma50.filter(v=>v!=null),A.ma200.filter(v=>v!=null));let mn=Math.min(...all),mx=Math.max(...all);const pd=(mx-mn)*0.06;mn-=pd;mx+=pd;
+  const x=i=>m.l+i/(n-1)*(W-m.l-m.r),y=v=>m.t+(mx-v)/(mx-mn)*(H-m.t-m.b),path=a=>{let s='',pen=false;a.forEach((v,i)=>{if(v==null){pen=false;return}s+=(pen?'L':'M')+x(i).toFixed(1)+','+y(v).toFixed(1);pen=true});return s};
+  let s=axisY('',m,W,y,mn,mx,A.dec>2?3:A.dec,narrow);
+  s+=`<path d="${path(A.ma200)}" fill="none" stroke="var(--mute)" stroke-width="1.2"/><path d="${path(A.ma50)}" fill="none" stroke="var(--mute)" stroke-width="1.5" stroke-dasharray="5 4"/><path d="${path(se.map(q=>q[1]))}" fill="none" stroke="var(--pos)" stroke-width="2"/>`;
+  let last='';se.forEach((q,i)=>{const mo=q[0].slice(0,7);if(mo!==last){last=mo;if(i>3&&(!narrow||+mo.slice(5)%3===1))s+=`<text x="${Math.min(W-20,x(i))}" y="${H-8}" text-anchor="middle" font-size="12" fill="var(--mute)">${new Date(q[0]).toLocaleDateString('fr-FR',{month:'short'})}</text>`}});
+  svg.innerHTML=s}
+function drawC(){const svg=$('svgC');if(!svg)return;const c=cur(),A=D.assets[c[1]],h=A.cot.hist,W=svg.clientWidth,H=svg.clientHeight,narrow=W<520,m={l:narrow?8:70,r:12,t:10,b:24};
+  let mn=Math.min(0,...h.map(q=>q[1])),mx=Math.max(0,...h.map(q=>q[1]));const x=i=>m.l+i/(h.length-1)*(W-m.l-m.r),y=v=>m.t+(mx-v)/((mx-mn)||1)*(H-m.t-m.b);
+  let s=axisY('',m,W,y,mn,mx,0,narrow)+`<line x1="${m.l}" x2="${W-m.r}" y1="${y(0)}" y2="${y(0)}" stroke="var(--mute)"/>`;
+  s+=`<path d="${h.map((q,i)=>(i?'L':'M')+x(i).toFixed(1)+','+y(q[1]).toFixed(1)).join('')}" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="${x(h.length-1)}" cy="${y(h[h.length-1][1])}" r="4" fill="var(--pos)"/>`;
+  [0,Math.floor(h.length/2),h.length-1].forEach(i=>s+=`<text x="${Math.min(W-34,Math.max(m.l+30,x(i)))}" y="${H-6}" text-anchor="middle" font-size="12" fill="var(--mute)">${esc(h[i][0].slice(0,7))}</text>`);svg.innerHTML=s}
+
+/* gamma or */
+const toX=k=>gs.ratio?k*gs.ratio:k;
+function fillExp(){const ex=[...new Set(G.chain.map(o=>o.e))].sort((a,b)=>a-b),now=Date.now(),sel=$('fExp');
+  sel.innerHTML=[['all','Toutes'],['7','≤ 7 jours'],['35','≤ 35 jours'],['90','≤ 90 jours']].map(([v,l])=>`<option value="${v}">${l}</option>`).join('')+ex.map(e=>`<option value="e${e}">${new Date(e).toLocaleDateString('fr-FR',{day:'numeric',month:'short',timeZone:'UTC'})} (${Math.round((e-now)/864e5)} j)</option>`).join('');sel.value=gs.exp}
+function computeG(){if(!G)return;const now=Date.now();let o=G.chain;if(/^\d+$/.test(gs.exp))o=o.filter(q=>q.e-now<=+gs.exp*864e5);else if(gs.exp[0]==='e')o=o.filter(q=>q.e===+gs.exp.slice(1));gs.res=analyze(o,G.spot)}
+function drawGamma(){const r=gs.res;if(!r)return;
+  $('gnote').textContent=`GLD à ${fx(G.spot,2)} $ au moment de la mise à jour${D.gld.asof?' ('+D.gld.asof+')':''}. Niveaux convertis en XAUUSD avec un ratio de ${gs.ratio?fx(gs.ratio,4):'—'} (${$('xin').value?'calculé avec ton prix':'or spot / GLD'}). Barres en M$ de delta GLD à couvrir pour 1 % de mouvement.`;
+  const svg=$('svgB'),W=svg.clientWidth,H=svg.clientHeight,S=G.spot,narrow=W<520,lo=S*(1-gs.rng),hi=S*(1+gs.rng),ks=r.strikes.filter(e=>e.K>=lo&&e.K<=hi),m={l:narrow?8:64,r:12,t:60,b:30};
+  if(!ks.length){svg.innerHTML='';return}const vals=ks.map(e=>e.c+e.p);let mx=Math.max(0,...vals),mn=Math.min(0,...vals);const pad=(mx-mn)*0.08||1;mx+=pad;mn-=pad;
+  const x=K=>m.l+(K-lo)/(hi-lo)*(W-m.l-m.r),y=v=>m.t+(mx-v)/(mx-mn)*(H-m.t-m.b);let gap=Infinity;for(let i=1;i<ks.length;i++)gap=Math.min(gap,x(ks[i].K)-x(ks[i-1].K));const bw=Math.max(2,Math.min(20,(isFinite(gap)?gap:16)*0.72));
+  const mf=v=>(v>=0?'+':'−')+fx(Math.abs(v)/1e6,1)+' M$';let s='';for(let i=0;i<=4;i++){const v=mn+(mx-mn)*i/4;s+=`<line x1="${m.l}" x2="${W-m.r}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)"/>`+(narrow?'':`<text x="${m.l-8}" y="${y(v)+4}" text-anchor="end" font-size="12" fill="var(--mute)">${mf(v)}</text>`)}
+  s+=`<line x1="${m.l}" x2="${W-m.r}" y1="${y(0)}" y2="${y(0)}" stroke="var(--mute)"/>`;
+  for(const e of ks){const v=e.c+e.p,y0=y(0),y1=y(v);s+=`<rect x="${x(e.K)-bw/2}" y="${Math.min(y0,y1)}" width="${bw}" height="${Math.max(1,Math.abs(y1-y0))}" rx="2" fill="${v>=0?'var(--pos)':'var(--neg)'}"><title>GLD ${e.K} ≈ XAU ${fx(toX(e.K),0)} · net ${mf(v)}</title></rect>`}
+  const nt=narrow?4:7;for(let i=0;i<=nt;i++){const K=lo+(hi-lo)*i/nt;s+=`<text x="${Math.min(W-24,Math.max(24,x(K)))}" y="${H-8}" text-anchor="middle" font-size="12" fill="var(--mute)">${fx(toX(K),0)}</text>`}
+  const mk=[[S,'Spot','currentColor','']];if(r.flip&&r.flip>=lo&&r.flip<=hi)mk.push([r.flip,'Flip','var(--flip)','5 4']);if(r.cw&&r.cw>=lo&&r.cw<=hi)mk.push([r.cw,'Call wall','var(--pos)','2 3']);if(r.pw&&r.pw>=lo&&r.pw<=hi)mk.push([r.pw,'Put wall','var(--neg)','2 3']);
+  mk.sort((a,b)=>a[0]-b[0]);const rows=[-1e9,-1e9,-1e9];for(const[v,l,c,d]of mk){const X=x(v);let row=rows.findIndex(q=>X-q>(narrow?80:96));if(row<0)row=2;rows[row]=X;const ly=13+row*16;
+    s+=`<line x1="${X}" x2="${X}" y1="${ly+6}" y2="${H-m.b}" stroke="${c}" stroke-width="${l==='Spot'?2:1.5}" stroke-dasharray="${d}"/><text x="${Math.min(W-44,Math.max(40,X))}" y="${ly}" text-anchor="middle" font-size="12" font-weight="600" fill="${c}">${l} ${fx(toX(v),0)}</text>`}
+  svg.innerHTML=s;
+  const g=$('svgG'),W2=g.clientWidth,H2=g.clientHeight,p=r.pts,m2={l:narrow?8:64,r:12,t:22,b:28};let a=Math.max(0,...p.map(q=>q.y)),b=Math.min(0,...p.map(q=>q.y));const pd=(a-b)*0.08||1;a+=pd;b-=pd;
+  const x2=v=>m2.l+(v-p[0].x)/(p[p.length-1].x-p[0].x)*(W2-m2.l-m2.r),y2=v=>m2.t+(a-v)/(a-b)*(H2-m2.t-m2.b),z=y2(0);
+  const line=p.map((q,i)=>(i?'L':'M')+x2(q.x).toFixed(1)+','+y2(q.y).toFixed(1)).join(''),area=line+`L${x2(p[p.length-1].x)},${z}L${x2(p[0].x)},${z}Z`;
+  let t=`<defs><clipPath id="gu"><rect x="0" y="0" width="${W2}" height="${z}"/></clipPath><clipPath id="gd"><rect x="0" y="${z}" width="${W2}" height="${H2}"/></clipPath></defs>`;
+  t+=`<path d="${area}" fill="var(--pos)" opacity=".25" clip-path="url(#gu)"/><path d="${area}" fill="var(--neg)" opacity=".3" clip-path="url(#gd)"/><line x1="${m2.l}" x2="${W2-m2.r}" y1="${z}" y2="${z}" stroke="var(--mute)"/><path d="${line}" fill="none" stroke="currentColor" stroke-width="2"/>`;
+  t+=`<line x1="${x2(S)}" x2="${x2(S)}" y1="${m2.t}" y2="${H2-m2.b}" stroke="currentColor"/><text x="${Math.min(W2-40,x2(S)+4)}" y="${m2.t-6}" font-size="12" font-weight="600" fill="currentColor">Spot</text>`;
+  if(r.flip)t+=`<circle cx="${x2(r.flip)}" cy="${z}" r="5" fill="var(--flip)"/><text x="${x2(r.flip)-10}" y="${z+(r.total>=0?18:-10)}" text-anchor="end" font-size="12" font-weight="600" fill="var(--flip)">Flip ${fx(toX(r.flip),0)}</text>`;
+  for(let i=0;i<=(narrow?4:6);i++){const v=p[0].x+(p[p.length-1].x-p[0].x)*i/(narrow?4:6);t+=`<text x="${Math.min(W2-24,Math.max(24,x2(v)))}" y="${H2-8}" text-anchor="middle" font-size="12" fill="var(--mute)">${fx(toX(v),0)}</text>`}
+  g.innerHTML=t}
+
+$('srcList').innerHTML=D.status.map(s=>`<li>${s.ok?'✓':'✗'} ${esc(s.src)}${s.msg?' : '+esc(s.msg):''}</li>`).join('');
+if(G){fillExp();$('fExp').onchange=e=>{gs.exp=e.target.value;computeG();render()};$('fRng').onchange=e=>{gs.rng=+e.target.value;drawGamma()};
+  $('xin').oninput=e=>{const v=parseFloat(e.target.value.replace(/\s/g,'').replace(',','.'));gs.ratio=v>0?v/G.spot:D.gld.ratio;render()};computeG()}
+window.addEventListener('hashchange',render);
+let rt=0;const ro=new ResizeObserver(()=>{cancelAnimationFrame(rt);rt=requestAnimationFrame(()=>{drawP();drawC();if(G&&cur()&&cur()[1]==='xau')drawGamma()})});ro.observe(document.body);
+render();
+}
+</script>
+</body>
+</html>

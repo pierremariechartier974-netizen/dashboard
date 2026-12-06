@@ -1,0 +1,334 @@
+#!/usr/bin/env python3
+"""Dashboard biais macro XAUUSD / EURUSD / DAX + gamma de l'or via les options GLD.
+
+Usage :
+    python macro_dashboard.py              # récupère les données et écrit site/index.html
+    python macro_dashboard.py --out docs   # autre dossier de sortie
+    python macro_dashboard.py --demo       # données d'exemple, sans internet
+
+Sources (gratuites, sans clé) :
+    CBOE (options GLD, différé 15 min, open interest de la veille), FRED (taux US, taux réels,
+    dollar, VIX, S&P 500 en repli), BCE (taux 10 ans zone euro AAA), CFTC (COT), Yahoo Finance
+    via yfinance et Stooq pour les prix.
+"""
+import argparse, io, json, math, os, random, re, sys
+from datetime import datetime, timedelta, timezone
+
+import pandas as pd
+import requests
+
+UA = {"User-Agent": "Mozilla/5.0 (macro-dashboard)"}
+TIMEOUT = 25
+STATUS = []
+
+
+def log(src, ok, msg=""):
+    STATUS.append({"src": src, "ok": bool(ok), "msg": msg})
+    print(("OK   " if ok else "ÉCHEC"), src, msg, file=sys.stderr)
+
+
+def get(url, **kw):
+    r = requests.get(url, headers=UA, timeout=TIMEOUT, **kw)
+    r.raise_for_status()
+    return r
+
+
+# ---------------------------------------------------------------- séries de prix
+def from_yf(ticker):
+    import yfinance as yf  # optionnel
+    df = yf.download(ticker, period="2y", interval="1d", progress=False, auto_adjust=False)
+    if df is None or df.empty:
+        raise ValueError("vide")
+    s = df["Close"]
+    if isinstance(s, pd.DataFrame):
+        s = s.iloc[:, 0]
+    s = s.dropna()
+    s.index = pd.to_datetime(s.index).tz_localize(None)
+    return s
+
+
+def from_stooq(sym):
+    r = get(f"https://stooq.com/q/d/l/?s={sym}&i=d")
+    df = pd.read_csv(io.StringIO(r.text))
+    if "Close" not in df:
+        raise ValueError("format")
+    s = pd.Series(df["Close"].values, index=pd.to_datetime(df["Date"])).dropna()
+    return s[s.index >= s.index.max() - pd.Timedelta(days=730)]
+
+
+def from_fred(sid):
+    r = get(f"https://fred.stlouisfed.org/graph/fredgraph.csv?id={sid}")
+    df = pd.read_csv(io.StringIO(r.text))
+    s = pd.to_numeric(df.iloc[:, 1], errors="coerce")
+    s.index = pd.to_datetime(df.iloc[:, 0])
+    s = s.dropna()
+    return s[s.index >= s.index.max() - pd.Timedelta(days=730)]
+
+
+def from_ecb_10y():
+    start = (datetime.now(timezone.utc) - timedelta(days=730)).strftime("%Y-%m-%d")
+    r = get("https://data-api.ecb.europa.eu/service/data/YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_10Y"
+            f"?format=csvdata&startPeriod={start}")
+    df = pd.read_csv(io.StringIO(r.text))
+    s = pd.Series(pd.to_numeric(df["OBS_VALUE"], errors="coerce").values, index=pd.to_datetime(df["TIME_PERIOD"]))
+    return s.dropna().sort_index()
+
+
+def series(name, tries):
+    """tries : liste de (libellé, fonction sans argument). Renvoie la première série valide."""
+    errs = []
+    for label, fn in tries:
+        try:
+            s = fn()
+            if len(s) > 60:
+                log(name, True, label)
+                return s.sort_index()
+            errs.append(f"{label}: trop court")
+        except Exception as e:  # noqa
+            errs.append(f"{label}: {type(e).__name__}")
+    log(name, False, " ; ".join(errs))
+    return None
+
+
+# ---------------------------------------------------------------- COT (CFTC)
+def cot(code, dataset, long_key, short_key, label):
+    url = (f"https://publicreporting.cftc.gov/resource/{dataset}.json"
+           f"?$where=cftc_contract_market_code='{code}'&$order=report_date_as_yyyy_mm_dd DESC&$limit=160")
+    try:
+        rows = get(url).json()
+        if not rows:
+            raise ValueError("vide")
+        def pick(row, frag):
+            for k in row:
+                if k.startswith(frag):
+                    return float(row[k])
+            raise KeyError(frag)
+        net = [pick(r, long_key) - pick(r, short_key) for r in rows]
+        oi = [float(r.get("open_interest_all", 0) or 0) for r in rows]
+        dates = [r["report_date_as_yyyy_mm_dd"][:10] for r in rows]
+        lo, hi = min(net), max(net)
+        idx = 100 * (net[0] - lo) / (hi - lo) if hi > lo else 50
+        d4 = net[0] - net[4] if len(net) > 4 else 0
+        log(f"COT {label}", True, dates[0])
+        return {"label": label, "date": dates[0], "net": net[0], "idx": idx, "d4": d4,
+                "d4pct": 100 * d4 / oi[0] if oi[0] else 0,
+                "hist": [[d, n] for d, n in zip(dates[::-1], net[::-1])]}
+    except Exception as e:  # noqa
+        log(f"COT {label}", False, type(e).__name__)
+        return None
+
+
+# ---------------------------------------------------------------- options GLD (CBOE)
+SYM = re.compile(r"^GLD(\d{6})([CP])(\d{8})$")
+
+
+def gld_chain():
+    try:
+        j = get("https://cdn.cboe.com/api/global/delayed_quotes/options/GLD.json").json()
+        d = j["data"]
+        spot = float(d.get("current_price") or d.get("close"))
+        out = []
+        for o in d["options"]:
+            m = SYM.match(o["option"])
+            if not m:
+                continue
+            oi = float(o.get("open_interest") or 0)
+            iv = float(o.get("iv") or 0)
+            if oi <= 0 or not (0 < iv < 5):
+                continue
+            exp = datetime.strptime(m.group(1), "%y%m%d").replace(hour=21, tzinfo=timezone.utc)
+            out.append([int(exp.timestamp() * 1000), int(m.group(3)) / 1000, m.group(2), oi, round(iv, 4)])
+        if not out:
+            raise ValueError("chaîne vide")
+        log("Options GLD (CBOE)", True, f"{len(out)} options")
+        return {"spot": spot, "asof": j.get("timestamp") or d.get("last_trade_time") or "", "opts": out}
+    except Exception as e:  # noqa
+        log("Options GLD (CBOE)", False, type(e).__name__)
+        return None
+
+
+# ---------------------------------------------------------------- calculs
+def fr(x, d=1, sign=False):
+    s = f"{x:+,.{d}f}" if sign else f"{x:,.{d}f}"
+    return s.replace(",", " ").replace(".", ",").replace("-", "−")
+
+
+def sc(v, th):
+    return -2 if v < th[0] else -1 if v < th[1] else 0 if v < th[2] else 1 if v < th[3] else 2
+
+
+def chg(s, n=21, pct=True):
+    if s is None or len(s) <= n:
+        return None
+    a, b = float(s.iloc[-1]), float(s.iloc[-1 - n])
+    return (a / b - 1) * 100 if pct else a - b
+
+
+def trend_signal(s):
+    p, m50, m200 = float(s.iloc[-1]), float(s.tail(50).mean()), float(s.tail(200).mean())
+    sc_ = (1 if p > m50 else -1) + (1 if p > m200 else -1)
+    r = {2: "Au-dessus des moyennes 50 et 200 jours : tendance haussière",
+         -2: "Sous les moyennes 50 et 200 jours : tendance baissière"}.get(sc_, "Entre ses moyennes : tendance indécise")
+    return {"n": "Tendance (prix vs MM50 / MM200)", "v": f"{fr((p/m50-1)*100,1,True)} % / {fr((p/m200-1)*100,1,True)} %", "s": sc_, "r": r}
+
+
+def cot_signal(c, name):
+    if not c:
+        return None
+    s = (1 if c["d4"] > 0 else -1 if c["d4"] < 0 else 0)
+    note = "achats nets sur 4 semaines" if c["d4"] > 0 else "ventes nettes sur 4 semaines"
+    if c["idx"] > 85:
+        s -= 1; note += ", position déjà très chargée à l'achat (risque de débouclage)"
+    elif c["idx"] < 15:
+        s += 1; note += ", position très chargée à la vente (potentiel de rachat)"
+    return {"n": f"COT {name} ({c['date']})", "v": f"indice {fr(c['idx'],0)} / 100, {fr(c['d4pct'],1,True)} % de l'OI",
+            "s": max(-2, min(2, s)), "r": note[0].upper() + note[1:]}
+
+
+def asset_block(name, s, dec, signals, cotd):
+    tail = s.tail(260)
+    return {
+        "name": name, "dec": dec, "price": float(s.iloc[-1]), "date": s.index[-1].strftime("%Y-%m-%d"),
+        "ch1d": chg(s, 1), "ch1m": chg(s, 21),
+        "series": [[d.strftime("%Y-%m-%d"), round(float(v), 5)] for d, v in tail.items()],
+        "ma50": [round(float(v), 5) if not math.isnan(v) else None for v in s.rolling(50).mean().tail(260)],
+        "ma200": [round(float(v), 5) if not math.isnan(v) else None for v in s.rolling(200).mean().tail(260)],
+        "signals": [x for x in signals if x], "cot": cotd,
+    }
+
+
+def build_live():
+    S = {
+        "xau": series("Or XAUUSD", [("Stooq xauusd", lambda: from_stooq("xauusd")), ("Yahoo GC=F", lambda: from_yf("GC=F"))]),
+        "eur": series("EURUSD", [("Yahoo EURUSD=X", lambda: from_yf("EURUSD=X")), ("Stooq eurusd", lambda: from_stooq("eurusd")), ("FRED DEXUSEU", lambda: from_fred("DEXUSEU"))]),
+        "dax": series("DAX", [("Yahoo ^GDAXI", lambda: from_yf("^GDAXI")), ("Stooq ^dax", lambda: from_stooq("^dax"))]),
+        "dxy": series("Dollar", [("Yahoo DX-Y.NYB", lambda: from_yf("DX-Y.NYB")), ("FRED DTWEXBGS (dollar large)", lambda: from_fred("DTWEXBGS"))]),
+        "vix": series("VIX", [("FRED VIXCLS", lambda: from_fred("VIXCLS")), ("Yahoo ^VIX", lambda: from_yf("^VIX"))]),
+        "spx": series("S&P 500", [("Yahoo ^GSPC", lambda: from_yf("^GSPC")), ("FRED SP500", lambda: from_fred("SP500"))]),
+        "us10": series("Taux US 10 ans", [("FRED DGS10", lambda: from_fred("DGS10"))]),
+        "real": series("Taux réel US 10 ans", [("FRED DFII10", lambda: from_fred("DFII10"))]),
+        "ea10": series("Taux 10 ans zone euro AAA", [("BCE", from_ecb_10y)]),
+    }
+    C = {
+        "gold": cot("088691", "72hh-3qpy", "m_money_positions_long", "m_money_positions_short", "Or (gérants)"),
+        "eur": cot("099741", "gpe5-46if", "lev_money_positions_long", "lev_money_positions_short", "Euro FX (fonds à levier)"),
+    }
+    return assemble(S, C, gld_chain())
+
+
+def assemble(S, C, G):
+    def sig(key, n, unit, fn, pct=True, days=21, mult=1):
+        s = S.get(key)
+        d = chg(s, days, pct)
+        if d is None:
+            return None
+        d *= mult
+        sc_, r = fn(d)
+        return {"n": n, "v": f"{fr(float(s.iloc[-1]), 2)} ({fr(d, 1 if pct else 0, True)}{unit} sur 1 mois)", "s": sc_, "r": r}
+
+    real = lambda: sig("real", "Taux réel US 10 ans", " pb", lambda d: (-sc(d, [-25, -8, 8, 25]), "En baisse : soutien pour l'or" if d < -8 else "En hausse : vent contraire pour l'or" if d > 8 else "Stable"), pct=False, mult=100)
+    dxy = lambda: sig("dxy", "Dollar", " %", lambda d: (-sc(d, [-2, -0.5, 0.5, 2]), "Dollar en baisse : favorable" if d < -0.5 else "Dollar en hausse : défavorable" if d > 0.5 else "Dollar stable"))
+    vix_gold = lambda: sig("vix", "VIX (aversion au risque)", " pts", lambda d: (1 if d > 2 else -1 if d < -2 else 0, "Stress en hausse : demande de refuge" if d > 2 else "Stress en baisse : moins de demande de refuge" if d < -2 else "Stable"), pct=False)
+    vix_dax = lambda: sig("vix", "VIX (aversion au risque)", " pts", lambda d: (-sc(d, [-6, -2, 2, 6]), "Stress en hausse : défavorable aux actions" if d > 2 else "Stress en baisse : favorable aux actions" if d < -2 else "Stable"), pct=False)
+    spx_eur = lambda: sig("spx", "S&P 500 (appétit pour le risque)", " %", lambda d: (max(-1, min(1, sc(d, [-5, -2, 2, 5]))), "Risk-on : léger soutien à l'euro" if d > 2 else "Risk-off : léger soutien au dollar" if d < -2 else "Neutre"))
+    spx_dax = lambda: sig("spx", "S&P 500 (appétit pour le risque)", " %", lambda d: (sc(d, [-5, -2, 2, 5]), "Wall Street en hausse : entraîne le DAX" if d > 2 else "Wall Street en baisse : pèse sur le DAX" if d < -2 else "Neutre"))
+    ea_dax = lambda: sig("ea10", "Taux 10 ans zone euro", " pb", lambda d: (max(-1, min(1, -sc(d, [-30, -10, 10, 30]))), "Taux en hausse : pèsent sur les valorisations" if d > 10 else "Taux en baisse : soutien" if d < -10 else "Stables"), pct=False, mult=100)
+    eur_dax = lambda: sig("eur", "EURUSD (exportateurs)", " %", lambda d: (-1 if d > 2 else 1 if d < -2 else 0, "Euro fort : pénalise les exportateurs" if d > 2 else "Euro faible : soutien aux exportateurs" if d < -2 else "Neutre"))
+
+    def spread():
+        a, b = S.get("us10"), S.get("ea10")
+        if a is None or b is None:
+            return None
+        sp = (a - b.reindex(a.index, method="ffill")).dropna()
+        d = chg(sp, 21, False)
+        if d is None:
+            return None
+        d *= 100
+        return {"n": "Écart de taux 10 ans US − zone euro", "v": f"{fr(float(sp.iloc[-1]), 2)} pt ({fr(d, 0, True)} pb sur 1 mois)", "s": -sc(d, [-25, -8, 8, 25]),
+                "r": "L'écart se resserre : favorable à l'euro" if d < -8 else "L'écart s'élargit : favorable au dollar" if d > 8 else "Écart stable"}
+
+    A = {}
+    if S.get("xau") is not None:
+        A["xau"] = asset_block("Or (XAUUSD)", S["xau"], 2, [trend_signal(S["xau"]), real(), dxy(), vix_gold(), cot_signal(C.get("gold"), "or")], C.get("gold"))
+    if S.get("eur") is not None:
+        A["eur"] = asset_block("EUR/USD", S["eur"], 5, [trend_signal(S["eur"]), spread(), spx_eur(), cot_signal(C.get("eur"), "euro")], C.get("eur"))
+    if S.get("dax") is not None:
+        A["dax"] = asset_block("DAX 40", S["dax"], 0, [trend_signal(S["dax"]), spx_dax(), vix_dax(), ea_dax(), eur_dax()], None)
+
+    macro = []
+    for key, n, unit, pct, mult in [("dxy", "Dollar", " %", True, 1), ("us10", "Taux US 10 ans", " pb", False, 100), ("real", "Taux réel US 10 ans", " pb", False, 100),
+                                    ("ea10", "Taux 10 ans zone euro", " pb", False, 100), ("vix", "VIX", " pts", False, 1), ("spx", "S&P 500", " %", True, 1)]:
+        s = S.get(key)
+        if s is not None:
+            d = chg(s, 21, pct) * mult
+            macro.append({"n": n, "v": fr(float(s.iloc[-1]), 2), "ch": f"{fr(d, 1 if pct or unit==' pts' else 0, True)}{unit} sur 1 mois"})
+
+    gld = None
+    if G:
+        xau = A.get("xau", {}).get("price")
+        gld = {**G, "ratio": (xau / G["spot"]) if xau else None}
+    return {"generated": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "status": STATUS, "macro": macro, "assets": A, "gld": gld}
+
+
+# ---------------------------------------------------------------- démo hors ligne
+def build_demo():
+    random.seed(3)
+    idx = pd.bdate_range(end=datetime.now(), periods=520)
+
+    def walk(p0, vol, drift=0.0):
+        v, out = p0, []
+        for _ in idx:
+            v *= math.exp(random.gauss(drift, vol)); out.append(v)
+        return pd.Series(out, index=idx)
+
+    def lvl(p0, vol):
+        v, out = p0, []
+        for _ in idx:
+            v += random.gauss(0, vol); out.append(v)
+        return pd.Series(out, index=idx)
+
+    S = {"xau": walk(2400, 0.009, 0.0009), "eur": walk(1.08, 0.004), "dax": walk(18000, 0.009, 0.0004), "dxy": walk(104, 0.003),
+         "vix": lvl(16, 0.6).clip(lower=10), "spx": walk(5400, 0.008, 0.0005), "us10": lvl(4.2, 0.04), "real": lvl(1.9, 0.035), "ea10": lvl(2.6, 0.03)}
+    for k in S:
+        log(k, True, "démo")
+    hist = lambda base: [[(datetime.now() - timedelta(weeks=155 - i)).strftime("%Y-%m-%d"), base + random.gauss(0, base * 0.2)] for i in range(156)]
+    C = {"gold": {"label": "Or (gérants)", "date": datetime.now().strftime("%Y-%m-%d"), "net": 180000, "idx": 78, "d4": 12000, "d4pct": 2.3, "hist": hist(150000)},
+         "eur": {"label": "Euro FX (fonds à levier)", "date": datetime.now().strftime("%Y-%m-%d"), "net": -15000, "idx": 32, "d4": -6000, "d4pct": -0.8, "hist": hist(-10000)}}
+    spot = float(S["xau"].iloc[-1]) / 10.85
+    now = datetime.now(timezone.utc)
+    opts = []
+    for d in [3, 10, 17, 31, 45, 80, 108, 199]:
+        exp = int((now + timedelta(days=d)).replace(hour=21, minute=0, second=0, microsecond=0).timestamp() * 1000)
+        for K in range(int(spot * 0.75), int(spot * 1.25), 1 if abs(d) < 40 else 5):
+            m = math.log(K / spot)
+            base = math.exp(-m * m / 0.012) * 4000 * (2.2 if K % 10 == 0 else 1) / math.sqrt(d) * (0.6 + random.random() * 0.8)
+            iv = 0.17 + 0.6 * m * m - 0.03 * m
+            opts.append([exp, K, "C", round(base * (1.4 if m > 0 else 0.6)), round(iv, 4)])
+            opts.append([exp, K, "P", round(base * (1.3 if m < 0 else 0.5)), round(iv + 0.01, 4)])
+    G = {"spot": spot, "asof": now.strftime("%Y-%m-%d %H:%M UTC"), "opts": opts}
+    STATUS.append({"src": "Mode démo", "ok": True, "msg": "données synthétiques"})
+    return assemble(S, C, G)
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--out", default="site")
+    ap.add_argument("--demo", action="store_true")
+    a = ap.parse_args()
+    data = build_demo() if a.demo else build_live()
+    data["demo"] = bool(a.demo)
+    here = os.path.dirname(os.path.abspath(__file__))
+    tpl = open(os.path.join(here, "template.html"), encoding="utf-8").read()
+    payload = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+    html = tpl.replace("/*__DATA__*/null", payload)
+    os.makedirs(a.out, exist_ok=True)
+    with open(os.path.join(a.out, "index.html"), "w", encoding="utf-8") as f:
+        f.write(html)
+    ok = sum(s["ok"] for s in STATUS)
+    print(f"Écrit {a.out}/index.html ({ok}/{len(STATUS)} sources OK)", file=sys.stderr)
+    if not data["assets"]:
+        sys.exit("Aucune série de prix récupérée : rien à afficher.")
+
+
+if __name__ == "__main__":
+    main()
