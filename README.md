@@ -30,6 +30,8 @@ Lance le script sur ton ordinateur, puis glisse le dossier `site` sur app.netlif
 
 ## Ce qu'il faut savoir
 
+- **Zones SDO** (`sdo.js`) : order blocks après BOS en H1 et H4 sur 60 jours de bougies H1, FVG, zones fraîches ou retestées, et liquidité (PDH/PDL, PWH/PWL, range asiatique 04h-12h heure de La Réunion, equal highs/lows). Le même moteur sert pour l'or, l'EUR/USD, le DAX et le BTC.
+
 - **Gamma de l'or** : options sur l'ETF GLD (open interest de la veille), converties en prix de l'or. Les options COMEX, plus grosses, ne sont pas incluses. Saisis ton prix XAUUSD dans la page pour caler les niveaux sur ton broker.
 - **Pas de gamma pour l'EUR/USD et le DAX** : les données gratuites seraient trompeuses.
 - **Yahoo Finance bloque parfois les serveurs GitHub.** Le script bascule alors sur Stooq ou FRED. Les sources en échec sont listées en bas de la page.

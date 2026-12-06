@@ -102,6 +102,34 @@ th:first-child,td:first-child{text-align:left}th{font-weight:600;color:var(--mut
   <div class="scroll"><table class="stack" id="sig"><thead><tr><th>Signal</th><th>Valeur</th><th style="text-align:left">Lecture</th><th>Score</th></tr></thead><tbody></tbody></table></div>
 </div></section>
 
+<section class="band sec" id="lvsec" style="padding-top:0"><div class="wrap">
+  <style>
+  .risk{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:end;margin:6px 0 16px;padding:14px;border-radius:12px;background:var(--card)}
+  .risk label{display:grid;gap:4px;font-size:13px;color:var(--mute)}.risk input{width:120px}.risk .chk{display:flex;gap:8px;align-items:center;color:var(--ink);font-size:14px}.risk .chk input{width:22px;height:22px;min-height:0}
+  .lv td{vertical-align:middle}.lv .spot td{background:var(--card);font-weight:600}.lv .info td{color:var(--mute)}.lv tr.hot td{background:color-mix(in srgb,var(--flip) 16%,transparent)}
+  .tag{display:inline-block;padding:2px 8px;border-radius:99px;font-size:12px;font-weight:600;white-space:nowrap}
+  .tR{background:color-mix(in srgb,var(--neg) 18%,transparent);color:light-dark(#b23a28,#ff9b8a)}.tS{background:color-mix(in srgb,var(--pos) 18%,transparent);color:var(--pos)}.src{font-size:11px;color:var(--mute);font-weight:600;margin-left:4px}
+  .fb{display:inline-block;width:56px;height:8px;border-radius:4px;background:var(--line);position:relative;vertical-align:middle;margin-right:6px}.fb i{position:absolute;left:0;top:0;height:8px;border-radius:4px;background:currentColor}
+  .ctx{font-size:13px;color:var(--mute)}.alert{background:var(--flip);color:#1d1600;border-radius:10px;padding:10px 14px;margin:14px 0 0;font-size:15px;max-width:80ch}
+  </style>
+  <h2>Carte des niveaux : points d'entrée potentiels</h2>
+  <p class="note" id="lvNote"></p>
+  <h3 style="font-size:18px;margin:18px 0 4px" id="hTitle">Zones SDO et liquidité en H1</h3>
+  <div class="fig" id="hfig" style="min-height:360px"><svg id="svgH" role="img" aria-label="Zones SDO en H1"></svg></div>
+  <div class="legend"><span><i style="background:var(--neg);opacity:.5"></i>Supply</span><span><i style="background:var(--pos);opacity:.5"></i>Demand</span><span><i style="background:var(--mute)"></i>Liquidité (PDH/PDL, PWH/PWL, range asiatique, EQH/EQL)</span><span><i style="background:var(--flip)"></i>Prix</span></div>
+  <div class="risk" style="margin-top:18px">
+    <label>Prix actuel sur ta plateforme<input id="xin" inputmode="decimal" placeholder="optionnel"></label>
+    <label>Compte<select id="rAcct"><option value="100000">PTB 100 000 $</option><option value="10000">FTMO 10 000 $</option><option value="50000">Upcomers 50 000 $</option><option value="custom">Autre</option></select></label>
+    <label>Capital ($)<input type="number" id="rCap" min="100" step="100"></label>
+    <label>Risque par trade (%)<input type="number" id="rPct" min="0.1" max="5" step="0.1"></label>
+    <label>R/R minimum<input type="number" id="rMin" min="1" max="10" step="0.5"></label>
+    <label><span id="csLab">Onces par lot</span><input type="number" id="rOz" min="0.01" step="any"></label>
+    <label class="chk"><input type="checkbox" id="rHide">Masquer les plans sous le R/R minimum</label>
+  </div>
+  <div class="scroll"><table class="stack lv" id="lv"><thead><tr><th>Niveau</th><th>Prix</th><th>Distance</th><th>Force</th><th style="text-align:left">Scénario</th><th>Entrée</th><th>Stop</th><th>TP au R/R mini</th><th>R/R potentiel</th><th>Taille</th><th style="text-align:left">Contexte</th></tr></thead><tbody></tbody></table></div>
+</div></section>
+
+
 <style>
 .ctrl{display:flex;flex-wrap:wrap;gap:10px;align-items:end;margin-bottom:16px}.ctrl label{display:grid;gap:4px;font-size:13px;color:var(--mute)}
 .ctrl input{width:160px}
@@ -114,32 +142,12 @@ th:first-child,td:first-child{text-align:left}th{font-weight:600;color:var(--mut
   <div class="ctrl">
     <label>Échéances<select id="fExp"></select></label>
     <label>Plage<select id="fRng"><option value="0.05">± 5 %</option><option value="0.1" selected>± 10 %</option><option value="0.2">± 20 %</option></select></label>
-    <label>Prix XAUUSD actuel sur ta plateforme<input id="xin" inputmode="decimal" placeholder="ex. 4125,50"></label>
   </div>
   <div class="fig" id="bars"><svg id="svgB" role="img" aria-label="GEX par strike"></svg></div>
   <div class="legend"><span><i style="background:var(--pos)"></i>GEX positif</span><span><i style="background:var(--neg)"></i>GEX négatif</span><span><i style="background:var(--ink)"></i>Spot</span><span><i style="background:var(--flip)"></i>Gamma flip</span></div>
   <h3 style="font-size:20px;margin:28px 0 4px">Profil gamma selon le prix</h3>
   <div class="fig" id="prof"><svg id="svgG" role="img" aria-label="Profil gamma"></svg></div>
-  <style>
-  .risk{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:end;margin:6px 0 16px;padding:14px;border-radius:12px;background:var(--card)}
-  .risk label{display:grid;gap:4px;font-size:13px;color:var(--mute)}.risk input{width:120px}.risk .chk{display:flex;gap:8px;align-items:center;color:var(--ink);font-size:14px}.risk .chk input{width:22px;height:22px;min-height:0}
-  .lv td{vertical-align:middle}.lv .spot td{background:var(--card);font-weight:600}.lv .info td{color:var(--mute)}.lv tr.hot td{background:color-mix(in srgb,var(--flip) 16%,transparent)}
-  .tag{display:inline-block;padding:2px 8px;border-radius:99px;font-size:12px;font-weight:600;white-space:nowrap}
-  .tS{background:color-mix(in srgb,var(--neg) 18%,transparent);color:light-dark(#b23a28,#ff9b8a)}.tR{background:color-mix(in srgb,var(--pos) 18%,transparent);color:var(--pos)}
-  .fb{display:inline-block;width:56px;height:8px;border-radius:4px;background:var(--line);position:relative;vertical-align:middle;margin-right:6px}.fb i{position:absolute;left:0;top:0;height:8px;border-radius:4px;background:currentColor}
-  .ctx{font-size:13px;color:var(--mute)}.alert{background:var(--flip);color:#1d1600;border-radius:10px;padding:10px 14px;margin:14px 0 0;font-size:15px;max-width:80ch}
-  </style>
-  <h3 style="font-size:22px;margin:32px 0 4px">Carte des niveaux : points d'entrée potentiels</h3>
-  <p class="note" id="lvNote"></p>
-  <div class="risk">
-    <label>Compte<select id="rAcct"><option value="100000">PTB 100 000 $</option><option value="10000">FTMO 10 000 $</option><option value="50000">Upcomers 50 000 $</option><option value="custom">Autre</option></select></label>
-    <label>Capital ($)<input type="number" id="rCap" min="100" step="100"></label>
-    <label>Risque par trade (%)<input type="number" id="rPct" min="0.1" max="5" step="0.1"></label>
-    <label>R/R minimum<input type="number" id="rMin" min="1" max="10" step="0.5"></label>
-    <label>Onces par lot<input type="number" id="rOz" min="1" step="1"></label>
-    <label class="chk"><input type="checkbox" id="rHide">Masquer les plans sous le R/R minimum</label>
-  </div>
-  <div class="scroll"><table class="stack lv" id="lv"><thead><tr><th>Niveau</th><th>Prix</th><th>Distance</th><th>Force</th><th style="text-align:left">Scénario</th><th>Entrée</th><th>Stop</th><th>TP au R/R mini</th><th>R/R potentiel</th><th>Taille</th><th style="text-align:left">Contexte</th></tr></thead><tbody></tbody></table></div>
+
 </div></section>
 
 <style>details{border-top:1px solid var(--line);padding-top:16px;max-width:80ch}summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}details li{margin-bottom:6px}</style>
@@ -152,6 +160,9 @@ th:first-child,td:first-child{text-align:left}th{font-weight:600;color:var(--mut
 </ul></details>
 </div></section>
 
+<script>
+/*__SDO__*/
+</script>
 <script>
 {
 const D=/*__DATA__*/null;
@@ -176,7 +187,6 @@ function analyze(opts,spot){const by=new Map;let total=0;for(const o of opts){co
   return{strikes,total,cw:cw&&cw.c>0?cw.K:null,pw:pw&&pw.p<0?pw.K:null,pts,flip}}
 const G=D.gld?{spot:D.gld.spot,chain:D.gld.opts.map(([e,K,t,oi,iv])=>({e,K,t,oi,iv,T:Math.max((e-Date.now())/YR,1/8760)})).filter(o=>o.e>Date.now())}:null;
 const gs={exp:'all',rng:0.1,res:null,ratio:D.gld&&D.gld.ratio,cur:null,lv:null};
-const RK=Object.assign({acct:'100000',cap:100000,pct:1,min:2,oz:100,hide:false},man.risk||{});man.risk=RK;
 
 function renderTabs(){const c=cur();$('tabs').innerHTML=TABS.map(t=>`<a href="#${t[0]}"${t===c?' aria-current="page"':''}${D.assets[t[1]]?'':' style="opacity:.4;pointer-events:none"'}>${t[2]}</a>`).join('')+'<a href="btc/">BTC (gamma, VPIN)</a>'}
 
@@ -191,6 +201,7 @@ function render(){const c=cur();if(!c){$('title').textContent='Aucune donnée de
   $('lead').textContent=drv.length?'Principaux moteurs : '+drv.map(s=>s.n.replace(/ \(.*\)$/,'').toLowerCase()+' ('+s.r.charAt(0).toLowerCase()+s.r.slice(1)+')').join(' ; ')+'.':'Aucun signal ne se détache : contexte neutre.';
   const pl=[];if(B.m==null)pl.push('Ta lecture n\'est pas renseignée : le biais repose sur les signaux automatiques.');else if(Math.sign(B.m)&&Math.sign(B.auto)&&Math.sign(B.m)!==Math.sign(Math.round(B.auto*3)))pl.push('Ta lecture et les signaux divergent : prudence sur la taille.');
   if(k==='xau'&&gs.res){const r=gs.res;pl.push(`Gamma GLD ${r.total>=0?'positif : range plus probable, murs à respecter':'négatif : mouvements amplifiés, cassures plus probables'}${r.flip?`, flip vers ${fx(toX(r.flip),0)} $`:''}.`)}
+  {const S_=sdoFor(k),sd=S_&&S_.res;if(sd&&sd.zones.length){const P=curBy[k]||A.price,nz=[...sd.zones].sort((a,b)=>Math.abs((a.lo+a.hi)/2-P)-Math.abs((b.lo+b.hi)/2-P))[0];pl.push(`Zone SDO la plus proche : ${nz.type==='supply'?'supply':'demand'} ${nz.tf} ${fx(nz.lo,A.dec)} – ${fx(nz.hi,A.dec)} (${sg(((nz.type==='supply'?nz.lo:nz.hi)/P-1)*100,2,' %')}).`)}}
   if(man.event)pl.push('Événement macro majeur dans les 48 h : réduire la taille.');
   $('play').innerHTML=pl.map(x=>`<li>${esc(x)}</li>`).join('');
   const k6=[['Prix',fx(A.price,dec),A.price_src||''],['1 jour',sg(A.ch1d,2,' %'),''],['1 mois',sg(A.ch1m,1,' %'),''],['Signaux',sg(B.auto,2),A.signals.length+' signaux'],['Ta lecture',B.m==null?'—':sg(B.m,0),B.m==null?'non renseignée':''],['Biais final',sg(B.tot,2),L]];
@@ -206,7 +217,7 @@ function render(){const c=cur();if(!c){$('title').textContent='Aucune donnée de
   $('evt').checked=!!man.event;$('evt').onchange=e=>{man.event=e.target.checked;save();render()};
   $('cotBox').innerHTML=A.cot?`<h3 style="font-size:18px;margin:24px 0 4px">COT : ${esc(A.cot.label)}</h3><p class="note">Position nette en contrats sur 3 ans. Dernier rapport : ${esc(A.cot.date)}, indice ${fx(A.cot.idx,0)} / 100.</p><div class="fig" id="cfig"><svg id="svgC" role="img" aria-label="COT"></svg></div>`:'';
   $('gsec').style.display=k==='xau'&&G?'':'none';
-  drawP();drawC();if(k==='xau'&&G){drawGamma();renderLevels(B)}else $('zoneAlert').innerHTML=''}
+  drawP();drawC();if(k==='xau'&&G)drawGamma();renderLevels(k,B)}
 
 function axisY(s,m,W,y,mn,mx,d,narrow){let o='';for(let i=0;i<=4;i++){const v=mn+(mx-mn)*i/4;o+=`<line x1="${m.l}" x2="${W-m.r}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)"/>`+(narrow?'':`<text x="${m.l-8}" y="${y(v)+4}" text-anchor="end" font-size="12" fill="var(--mute)">${fx(v,d)}</text>`)}return o}
 function drawP(){const c=cur();if(!c)return;const A=D.assets[c[1]],svg=$('svgP'),W=svg.clientWidth,H=svg.clientHeight,narrow=W<520,m={l:narrow?8:70,r:12,t:14,b:28},se=A.series,n=se.length;
@@ -240,23 +251,53 @@ function levels(){const r=gs.res,S=G.spot,tol=S*0.012;if(!r)return null;gs.iv=at
     else if(pos)Object.assign(l,{dir:-1,scen:'Rejet probable',how:'Vente sur réaction',lo:X-z,hi:X+z,stop:X+s});
     else Object.assign(l,{dir:1,scen:'Cassure possible',how:'Achat si clôture au-dessus de la zone',lo:X+z,hi:X+z,stop:X-z})}
   return{R,S:Sp,z,dm,marks:all.map(l=>l.X).concat(r.flip?[toX(r.flip)]:[])}}
-function plan(l){const L=gs.lv,e=(l.lo+l.hi)/2,risk=Math.max(0.01,Math.abs(e-l.stop)),usdRisk=RK.cap*RK.pct/100;
-  const tg=L.marks.filter(k=>l.dir>0?k>e+risk*0.3:k<e-risk*0.3).sort((a,b)=>l.dir>0?a-b:b-a).filter((k,i,a)=>!i||Math.abs(k-a[i-1])>L.dm*0.2).slice(0,3).map(k=>({k,rr:Math.abs(k-e)/risk}));
-  const max=tg.length?tg[tg.length-1]:null,first=tg[0]||null;
-  return{e,risk,usdRisk,tp:e+l.dir*RK.min*risk,tg,max,ok:!max||max.rr>=RK.min-0.05,obst:first&&first.rr<RK.min-0.05?first:null,lots:usdRisk/(risk*RK.oz)}}
-function zoneState(l,P){const z=gs.lv.z;if(l.lo===l.hi)return Math.abs(P-l.lo)<=z?'in':Math.abs(P-l.X)<=gs.lv.dm*0.35?'near':'';return P>=l.lo-z*0.15&&P<=l.hi+z*0.15?'in':Math.abs(P-l.X)<=gs.lv.dm*0.35?'near':''}
-function renderLevels(B){const L=gs.lv;if(!L){$('zoneAlert').innerHTML='';return}const P=gs.cur||spotX(),bd=B.tot>=0.35?1:B.tot<=-0.35?-1:0,f2=x=>fx(x,2),lt=x=>fx(x,x<1?2:2);
-  $('lvNote').textContent=`Niveaux en XAUUSD. Zone d'entrée = niveau ± ${f2(L.z)} $ (15 % du mouvement quotidien attendu, ${f2(L.dm)} $, tiré de la vol implicite ATM de GLD à ${fx(gs.iv*100,1)} %). Stop à 40 % de ce mouvement. Taille calculée pour risquer ${fx(RK.pct,1)} % de ${fx(RK.cap,0)} $, soit ${fx(RK.cap*RK.pct/100,0)} $. Distances mesurées depuis ${gs.cur?'ton prix':'le spot de la mise à jour'} (${f2(P)} $). Toujours attendre ta confirmation (structure, bougie de rejet).`;
-  const alerts=[];const row=l=>{const Pl=plan(l),zs=zoneState(l,P),ctx=[];
-    if(Pl.obst)ctx.push(`Obstacle à ${fx(Pl.obst.rr,1)} R (${f2(Pl.obst.k)}) avant le TP ${fx(RK.min,1)} R`);if(bd)ctx.push(l.dir===bd?'Dans le sens du biais':'Contre le biais');
-    const pot=Pl.max?(Pl.max.rr>=RK.min-0.05?`${fx(RK.min,1)} à ${fx(Pl.max.rr,1)} R`:`max ${fx(Pl.max.rr,1)} R`):`${fx(RK.min,1)} R et plus`,sub=Pl.tg.map(t=>`${fx(t.rr,1)} R → ${f2(t.k)}`).join('<br>')||'aucun niveau au-delà';
-    if(zs==='in'&&Pl.ok&&gs.cur)alerts.push(`Prix dans la zone ${l.name} (${f2(l.X)}) : ${l.scen.toLowerCase()}, ${l.how.toLowerCase()}. R/R potentiel ${pot}. Stop ${f2(l.stop)}, TP ${fx(RK.min,1)} R ${f2(Pl.tp)}, ${lt(Pl.lots)} lot pour ${fx(Pl.usdRisk,0)} $ de risque.${Pl.obst?` Attention : obstacle à ${fx(Pl.obst.rr,1)} R avant le TP.`:''}`);
-    if(!Pl.ok&&RK.hide)return null;const en=l.lo===l.hi?(l.dir>0?'> ':'< ')+f2(l.lo):f2(l.lo)+' – '+f2(l.hi);
-    return{K:l.X,html:`<tr class="${zs==='in'?'hot':''}"><td><span class="tag t${l.kind}">${l.name} · ${l.kind==='R'?'call wall':'put wall'}</span>${zs==='in'?'<br><b style="color:var(--flip)">Prix dans la zone</b>':zs==='near'?'<br><span class="ctx">Prix proche</span>':''}</td><td class="num">${f2(l.X)}</td><td class="num">${sg((l.X/P-1)*100,2,' %')}</td><td class="num" style="color:${l.kind==='R'?'var(--pos)':'var(--neg)'}"><span class="fb"><i style="width:${Math.round(l.share*100)}%"></i></span>${l.share>=0.7?'forte':l.share>=0.4?'moyenne':'faible'}</td><td style="text-align:left"><b>${l.scen}</b><br><span class="ctx">${l.how} · gamma ${l.g>=0?'positif':'négatif'} · GLD ${fx(l.K,1)}</span></td><td class="num">${en}</td><td class="num">${f2(l.stop)}<br><span class="ctx">écart ${f2(Pl.risk)} $</span></td><td class="num">${f2(Pl.tp)}</td><td class="num ${Pl.ok?'p':'n'}"><b>${pot}</b><br><span class="ctx">${sub}</span></td><td class="num">${lt(Pl.lots)} lot</td><td style="text-align:left" class="ctx">${esc(ctx.join(' · ')||'—')}</td></tr>`}};
-  const rows=[...L.R,...L.S].map(row).filter(Boolean);const r=gs.res;if(r.flip)rows.push({K:toX(r.flip),html:`<tr class="info"><td>Gamma flip</td><td class="num">${f2(toX(r.flip))}</td><td class="num">${sg((toX(r.flip)/P-1)*100,2,' %')}</td><td></td><td style="text-align:left" colspan="7">Pivot : au-dessus, marché amorti ; en dessous, mouvements amplifiés</td></tr>`});
-  rows.push({K:P,html:`<tr class="spot"><td>${gs.cur?'Ton prix':'Spot (mise à jour)'}</td><td class="num">${f2(P)}</td><td></td><td></td><td style="text-align:left" colspan="7">${gs.cur?'Prix saisi':'Prix au moment de la mise à jour : saisis ton prix actuel pour des distances et des alertes à jour'}</td></tr>`});
-  $('lv').tBodies[0].innerHTML=rows.sort((a,b)=>b.K-a.K).map(x=>x.html).join('');
-  $('zoneAlert').innerHTML=alerts.map(a=>`<div class="alert"><b>Point de retournement atteint.</b> ${esc(a)}</div>`).join('')}
+const INST={xau:{d:2,cs:100,csL:'Onces par lot',acct:'100000'},eur:{d:5,cs:100000,csL:'Unités par lot (EUR)',acct:'10000'},dax:{d:1,cs:1,csL:'€ par point et par lot',acct:'10000',eurq:true}};
+man.risk2=man.risk2||{};if(man.risk&&!man.risk2.xau)man.risk2.xau=man.risk;delete man.risk;
+const rk=k=>{const I=INST[k];return man.risk2[k]=Object.assign({acct:I.acct,cap:+I.acct,pct:1,min:2,oz:I.cs,hide:false},man.risk2[k]||{})};
+const curBy={},sdoC={};
+function sdoFor(k){if(k in sdoC)return sdoC[k];const A=D.assets[k];if(!A||!A.h1||typeof SDO==='undefined')return sdoC[k]=null;const bars=A.h1.map(a=>({t:a[0],o:a[1],h:a[2],l:a[3],c:a[4]}));let res=null;try{res=SDO.analyze(bars,A.price)}catch(e){}return sdoC[k]={bars,res}}
+function buildLevels(k){const A=D.assets[k],S=sdoFor(k),sd=S&&S.res,gl=k==='xau'&&G&&gs.res?gs.lv:null;
+  const dm=gl?gl.dm:(sd?sd.atrD:A.price*0.01),z=dm*0.15,buf=sd?sd.atr*0.1:dm*0.03,L=[];
+  if(gl){gl.R.forEach(l=>L.push({...l,src:'gamma',tag:l.name+' · call wall'}));gl.S.forEach(l=>L.push({...l,src:'gamma',tag:l.name+' · put wall'}))}
+  const cnt={};if(sd)sd.zones.forEach(zn=>{const sup=zn.type==='supply',X=sup?zn.lo:zn.hi,base=(sup?'Supply ':'Demand ')+zn.tf;cnt[base]=(cnt[base]||0)+1;
+    const o={src:'sdo',kind:sup?'R':'S',name:base+(cnt[base]>1?' #'+cnt[base]:''),X,lo:zn.lo,hi:zn.hi,e:X,dir:sup?-1:1,stop:sup?zn.hi+buf:zn.lo-buf,share:zn.q/4,zn,
+      scen:base+(zn.fresh?' fraîche':' retestée '+zn.touches+'×'),how:(sup?'Vente':'Achat')+' au retour dans la zone, après CHoCH M5',detail:['OB après BOS',zn.fvg?'FVG':null,zn.multi?'H1 + H4':null].filter(Boolean).join(' · ')};
+    if(gl){const c=[...gl.R,...gl.S].find(g=>g.X>=zn.lo-z&&g.X<=zn.hi+z);if(c){o.conf=c.name;o.share=Math.min(1,o.share+0.25)}o.g=gAtP(gs.res.pts,(zn.lo+zn.hi)/2/(gs.ratio||1))}
+    o.tag=o.name;L.push(o)});
+  const marks=L.map(l=>l.X).concat(sd?sd.liq.map(q=>q.p):[]).concat(gl&&gs.res.flip?[toX(gs.res.flip)]:[]);
+  return{L,liq:sd?sd.liq:[],dm,z,marks,sd,bars:S&&S.bars}}
+function plan(l,LV,R,k){const e=l.e!=null?l.e:(l.lo+l.hi)/2,risk=Math.max(1e-9,Math.abs(e-l.stop)),usdRisk=R.cap*R.pct/100;
+  const tg=LV.marks.filter(m=>l.dir>0?m>e+risk*0.3:m<e-risk*0.3).sort((a,b)=>l.dir>0?a-b:b-a).filter((m,i,a)=>!i||Math.abs(m-a[i-1])>LV.dm*0.15).slice(0,3).map(m=>({k:m,rr:Math.abs(m-e)/risk}));
+  const max=tg.length?tg[tg.length-1]:null,first=tg[0]||null,fx_=INST[k].eurq?(D.assets.eur?D.assets.eur.price:1.08):1;
+  return{e,risk,usdRisk,tp:e+l.dir*R.min*risk,tg,max,ok:!max||max.rr>=R.min-0.05,obst:first&&first.rr<R.min-0.05?first:null,lots:usdRisk/fx_/(risk*R.oz)}}
+function zoneState(l,P,LV){if(l.lo===l.hi)return Math.abs(P-l.lo)<=LV.z?'in':Math.abs(P-l.X)<=LV.dm*0.35?'near':'';const m=LV.dm*0.02;return P>=l.lo-m&&P<=l.hi+m?'in':Math.abs(P-l.X)<=LV.dm*0.35?'near':''}
+function renderLevels(k,B){const LV=buildLevels(k),R=rk(k),I=INST[k],A=D.assets[k],P=curBy[k]||A.price,bd=B.tot>=0.35?1:B.tot<=-0.35?-1:0,f=x=>fx(x,I.d),lt=x=>fx(x,x<0.1?3:2);LV.P=P;st_lv[k]=LV;
+  $('csLab').textContent=I.csL;$('xin').value=curBy[k]?String(curBy[k]).replace('.',','):'';$('rAcct').value=R.acct;$('rCap').value=R.cap;$('rPct').value=R.pct;$('rMin').value=R.min;$('rOz').value=R.oz;$('rHide').checked=R.hide;
+  $('lvNote').textContent=(k==='xau'?`Deux sources : murs gamma des options GLD et zones SDO. `:`Zones SDO (supply / demand, order blocks). `)+`SDO : order block après BOS, détecté en H1 et H4 sur 60 jours, zone invalidée si une clôture la traverse. Entrée au bord de la zone, stop derrière la zone (+ 10 % de l'ATR H1), puis confirmation CHoCH en M5. Mouvement quotidien de référence : ${f(LV.dm)}. Taille pour risquer ${fx(R.pct,1)} % de ${fx(R.cap,0)} $ (${fx(R.cap*R.pct/100,0)} $). Distances depuis ${curBy[k]?'ton prix':'le dernier cours de la mise à jour'} (${f(P)}).${A.h1_note?' Or : '+A.h1_note+'.':''}`;
+  const alerts=[];const row=l=>{const Pl=plan(l,LV,R,k),zs=zoneState(l,P,LV),ctx=[];
+    if(Pl.obst)ctx.push(`Obstacle à ${fx(Pl.obst.rr,1)} R (${f(Pl.obst.k)}) avant le TP ${fx(R.min,1)} R`);if(l.conf)ctx.push('Confluence gamma '+l.conf);if(l.src==='sdo'&&l.g!=null&&l.g<0)ctx.push('Gamma négatif : risque de traversée');if(bd)ctx.push(l.dir===bd?'Dans le sens du biais':'Contre le biais');
+    const pot=Pl.max?(Pl.max.rr>=R.min-0.05?`${fx(R.min,1)} à ${fx(Pl.max.rr,1)} R`:`max ${fx(Pl.max.rr,1)} R`):`${fx(R.min,1)} R et plus`,sub=Pl.tg.map(t=>`${fx(t.rr,1)} R → ${f(t.k)}`).join('<br>')||'aucun niveau au-delà';
+    if(zs==='in'&&Pl.ok&&curBy[k])alerts.push(`Prix dans la zone ${l.tag} (${f(l.lo)}${l.lo!==l.hi?' – '+f(l.hi):''}) : ${l.how.toLowerCase()}. R/R potentiel ${pot}. Stop ${f(l.stop)}, TP ${fx(R.min,1)} R ${f(Pl.tp)}, ${lt(Pl.lots)} lot pour ${fx(Pl.usdRisk,0)} $ de risque.${Pl.obst?` Attention : obstacle à ${fx(Pl.obst.rr,1)} R avant le TP.`:''}`);
+    if(!Pl.ok&&R.hide)return null;const en=l.src==='sdo'?f(l.lo)+' – '+f(l.hi):l.lo===l.hi?(l.dir>0?'> ':'< ')+f(l.lo):f(l.lo)+' – '+f(l.hi);
+    return{K:l.X,html:`<tr class="${zs==='in'?'hot':''}"><td><span class="tag t${l.kind}">${esc(l.tag)}</span><span class="src">${l.src==='sdo'?'SDO':'gamma'}</span>${zs==='in'?'<br><b style="color:var(--flip)">Prix dans la zone</b>':zs==='near'?'<br><span class="ctx">Prix proche</span>':''}</td><td class="num">${f(l.X)}</td><td class="num">${sg((l.X/P-1)*100,2,' %')}</td><td class="num" style="color:${l.kind==='R'?'var(--neg)':'var(--pos)'}"><span class="fb"><i style="width:${Math.round(l.share*100)}%"></i></span>${l.share>=0.7?'forte':l.share>=0.45?'moyenne':'faible'}</td><td style="text-align:left"><b>${esc(l.scen)}</b><br><span class="ctx">${esc(l.how)}${l.detail?' · '+esc(l.detail):''}${l.src==='gamma'?` · gamma ${l.g>=0?'positif':'négatif'} · GLD ${fx(l.K,1)}`:''}</span></td><td class="num">${en}</td><td class="num">${f(l.stop)}<br><span class="ctx">écart ${f(Pl.risk)}</span></td><td class="num">${f(Pl.tp)}</td><td class="num ${Pl.ok?'p':'n'}"><b>${pot}</b><br><span class="ctx">${sub}</span></td><td class="num">${lt(Pl.lots)} lot</td><td style="text-align:left" class="ctx">${esc(ctx.join(' · ')||'—')}</td></tr>`}};
+  const rows=LV.L.map(row).filter(Boolean);
+  LV.liq.forEach(q=>rows.push({K:q.p,html:`<tr class="info"><td>${esc(q.name)}</td><td class="num">${f(q.p)}</td><td class="num">${sg((q.p/P-1)*100,2,' %')}</td><td></td><td style="text-align:left" colspan="7">${esc(q.label)} : liquidité ${q.side==='haut'?'BSL':'SSL'}, cible ou zone de chasse aux stops</td></tr>`}));
+  if(k==='xau'&&gs.res&&gs.res.flip)rows.push({K:toX(gs.res.flip),html:`<tr class="info"><td>Gamma flip</td><td class="num">${f(toX(gs.res.flip))}</td><td class="num">${sg((toX(gs.res.flip)/P-1)*100,2,' %')}</td><td></td><td style="text-align:left" colspan="7">Pivot : au-dessus, marché amorti ; en dessous, mouvements amplifiés</td></tr>`});
+  rows.push({K:P,html:`<tr class="spot"><td>${curBy[k]?'Ton prix':'Dernier cours'}</td><td class="num">${f(P)}</td><td></td><td></td><td style="text-align:left" colspan="7">${curBy[k]?'Prix saisi':'Cours de la mise à jour : saisis ton prix actuel pour des distances et des alertes à jour'}</td></tr>`});
+  $('lv').tBodies[0].innerHTML=LV.L.length||LV.liq.length?rows.sort((a,b)=>b.K-a.K).map(x=>x.html).join(''):'<tr><td colspan="11">Bougies H1 indisponibles : pas de zones SDO pour cet actif.</td></tr>';
+  $('zoneAlert').innerHTML=alerts.map(a=>`<div class="alert"><b>Point de retournement atteint.</b> ${esc(a)}</div>`).join('');drawH(k)}
+const st_lv={};
+function drawH(k){const LV=st_lv[k],svg=$('svgH'),W=svg.clientWidth,H=svg.clientHeight;if(!LV||!LV.bars){svg.innerHTML=`<text x="${W/2}" y="${H/2}" text-anchor="middle" fill="var(--mute)">Bougies H1 indisponibles</text>`;return}
+  const I=INST[k],bs=LV.bars.slice(-140),narrow=W<520,m={l:narrow?8:72,r:narrow?44:70,t:12,b:26},n=bs.length;
+  let mn=Math.min(...bs.map(b=>b.l)),mx=Math.max(...bs.map(b=>b.h));const sd=LV.L.filter(l=>l.src==='sdo');sd.forEach(l=>{mn=Math.min(mn,l.lo);mx=Math.max(mx,l.hi)});LV.liq.forEach(q=>{if(q.p>mn-(mx-mn)*0.3&&q.p<mx+(mx-mn)*0.3){mn=Math.min(mn,q.p);mx=Math.max(mx,q.p)}});const pd=(mx-mn)*0.05;mn-=pd;mx+=pd;
+  const cw=(W-m.l-m.r)/n,x=i=>m.l+(i+0.5)*cw,y=v=>m.t+(mx-v)/(mx-mn)*(H-m.t-m.b),t0=bs[0].t;
+  let s='';for(let i=0;i<=4;i++){const v=mn+(mx-mn)*i/4;s+=`<line x1="${m.l}" x2="${W-m.r}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)"/>`+(narrow?'':`<text x="${m.l-8}" y="${y(v)+4}" text-anchor="end" font-size="12" fill="var(--mute)">${fx(v,I.d>2?4:I.d)}</text>`)}
+  for(const l of sd){const xi=Math.max(0,bs.findIndex(b=>b.t>=l.zn.t));const X0=l.zn.t<t0?m.l:x(xi)-cw/2,c=l.kind==='R'?'var(--neg)':'var(--pos)';s+=`<rect x="${X0}" y="${y(l.hi)}" width="${W-m.r-X0}" height="${Math.max(2,y(l.lo)-y(l.hi))}" fill="${c}" opacity="${l.zn.fresh?.22:.12}"/><text x="${X0+4}" y="${y(l.hi)+12}" font-size="11" font-weight="600" fill="${c}">${esc(l.name)}${l.conf?' + '+esc(l.conf):''}</text>`}
+  for(const q of LV.liq){if(q.p<mn||q.p>mx)continue;s+=`<line x1="${m.l}" x2="${W-m.r}" y1="${y(q.p)}" y2="${y(q.p)}" stroke="var(--mute)" stroke-dasharray="4 4"/><text x="${W-m.r+4}" y="${y(q.p)+4}" font-size="11" fill="var(--mute)">${esc(q.name)}</text>`}
+  bs.forEach((b,i)=>{const up=b.c>=b.o,c=up?'var(--pos)':'var(--neg)';s+=`<line x1="${x(i)}" x2="${x(i)}" y1="${y(b.h)}" y2="${y(b.l)}" stroke="${c}"/><rect x="${x(i)-Math.max(1,cw*0.35)}" y="${y(Math.max(b.o,b.c))}" width="${Math.max(2,cw*0.7)}" height="${Math.max(1,Math.abs(y(b.o)-y(b.c)))}" fill="${c}"/>`});
+  const P=LV.P;if(P>mn&&P<mx)s+=`<line x1="${m.l}" x2="${W-m.r}" y1="${y(P)}" y2="${y(P)}" stroke="var(--flip)" stroke-width="1.5"/>`;
+  let lastD='';bs.forEach((b,i)=>{const d=new Date(b.t).toISOString().slice(0,10);if(d!==lastD){lastD=d;if(i>2&&(!narrow||new Date(b.t).getUTCDay()%2))s+=`<text x="${Math.min(W-m.r-14,x(i))}" y="${H-8}" text-anchor="middle" font-size="12" fill="var(--mute)">${new Date(b.t).toLocaleDateString('fr-FR',{day:'numeric',month:'short'})}</text>`}});
+  svg.innerHTML=s}
 function drawGamma(){const r=gs.res;if(!r)return;
   $('gnote').textContent=`GLD à ${fx(G.spot,2)} $ au moment de la mise à jour${D.gld.asof?' ('+D.gld.asof+')':''}. Niveaux convertis en XAUUSD avec un ratio de ${gs.ratio?fx(gs.ratio,4):'—'} (${esc(D.gld.ratio_src||'or / GLD')}). Barres en M$ de delta GLD à couvrir pour 1 % de mouvement.`;
   const svg=$('svgB'),W=svg.clientWidth,H=svg.clientHeight,S=G.spot,narrow=W<520,lo=S*(1-gs.rng),hi=S*(1+gs.rng),ks=r.strikes.filter(e=>e.K>=lo&&e.K<=hi),m={l:narrow?8:64,r:12,t:60,b:30};
@@ -269,7 +310,7 @@ function drawGamma(){const r=gs.res;if(!r)return;
   const mk=[[S,'Spot','currentColor','']];if(r.flip&&r.flip>=lo&&r.flip<=hi)mk.push([r.flip,'Flip','var(--flip)','5 4']);if(r.cw&&r.cw>=lo&&r.cw<=hi)mk.push([r.cw,'Call wall','var(--pos)','2 3']);if(r.pw&&r.pw>=lo&&r.pw<=hi)mk.push([r.pw,'Put wall','var(--neg)','2 3']);
   mk.sort((a,b)=>a[0]-b[0]);const rows=[-1e9,-1e9,-1e9];for(const[v,l,c,d]of mk){const X=x(v);let row=rows.findIndex(q=>X-q>(narrow?80:96));if(row<0)row=2;rows[row]=X;const ly=13+row*16;
     s+=`<line x1="${X}" x2="${X}" y1="${ly+6}" y2="${H-m.b}" stroke="${c}" stroke-width="${l==='Spot'?2:1.5}" stroke-dasharray="${d}"/><text x="${Math.min(W-44,Math.max(40,X))}" y="${ly}" text-anchor="middle" font-size="12" font-weight="600" fill="${c}">${l} ${fx(toX(v),0)}</text>`}
-  let bands='';if(gs.lv)for(const l of[...gs.lv.R,...gs.lv.S]){if(l.K<lo||l.K>hi)continue;const zg=gs.lv.z/(gs.ratio||1),c=l.kind==='R'?'var(--pos)':'var(--neg)';bands+=`<rect x="${x(l.K-zg)}" y="${m.t}" width="${Math.max(3,x(l.K+zg)-x(l.K-zg))}" height="${H-m.t-m.b}" fill="${c}" opacity=".1"/><text x="${x(l.K)}" y="${H-m.b-6}" text-anchor="middle" font-size="11" font-weight="600" fill="${c}">${l.name}</text>`}
+  let bands='';if(gs.lv)for(const l of[...gs.lv.R,...gs.lv.S]){if(l.K<lo||l.K>hi)continue;const zg=gs.lv.z/(gs.ratio||1),c=l.kind==='R'?'var(--neg)':'var(--pos)';bands+=`<rect x="${x(l.K-zg)}" y="${m.t}" width="${Math.max(3,x(l.K+zg)-x(l.K-zg))}" height="${H-m.t-m.b}" fill="${c}" opacity=".1"/><text x="${x(l.K)}" y="${H-m.b-6}" text-anchor="middle" font-size="11" font-weight="600" fill="${c}">${l.name}</text>`}
   svg.innerHTML=bands+s;
   const g=$('svgG'),W2=g.clientWidth,H2=g.clientHeight,p=r.pts,m2={l:narrow?8:64,r:12,t:22,b:28};let a=Math.max(0,...p.map(q=>q.y)),b=Math.min(0,...p.map(q=>q.y));const pd=(a-b)*0.08||1;a+=pd;b-=pd;
   const x2=v=>m2.l+(v-p[0].x)/(p[p.length-1].x-p[0].x)*(W2-m2.l-m2.r),y2=v=>m2.t+(a-v)/(a-b)*(H2-m2.t-m2.b),z=y2(0);
@@ -283,12 +324,14 @@ function drawGamma(){const r=gs.res;if(!r)return;
 
 $('srcList').innerHTML=D.status.map(s=>`<li>${s.ok?'✓':'✗'} ${esc(s.src)}${s.msg?' : '+esc(s.msg):''}</li>`).join('');
 if(G){fillExp();$('fExp').onchange=e=>{gs.exp=e.target.value;computeG();render()};$('fRng').onchange=e=>{gs.rng=+e.target.value;drawGamma()};
-  $('xin').oninput=e=>{const v=parseFloat(e.target.value.replace(/\s/g,'').replace(',','.'));gs.cur=v>100?v:null;render()};computeG();
-  const acct=$('rAcct');acct.value=RK.acct;$('rCap').value=RK.cap;$('rPct').value=RK.pct;$('rMin').value=RK.min;$('rOz').value=RK.oz;$('rHide').checked=RK.hide;
-  const upd=()=>{save();render()},num=(id,k,mn)=>{$(id).oninput=e=>{const v=parseFloat(String(e.target.value).replace(',','.'));if(v>=mn){RK[k]=v;if(k==='cap'){RK.acct=['100000','10000','50000'].includes(String(v))?String(v):'custom';acct.value=RK.acct}upd()}}};
-  num('rCap','cap',100);num('rPct','pct',0.05);num('rMin','min',0.5);num('rOz','oz',1);acct.onchange=()=>{RK.acct=acct.value;if(acct.value!=='custom'){RK.cap=+acct.value;$('rCap').value=RK.cap}upd()};$('rHide').onchange=e=>{RK.hide=e.target.checked;upd()}}
+  computeG()}
+{const ck=()=>cur()[1],upd=()=>{save();render()};
+  $('xin').oninput=e=>{const v=parseFloat(e.target.value.replace(/\s/g,'').replace(',','.'));curBy[ck()]=v>0?v:null;render()};
+  const num=(id,key,mn)=>{$(id).oninput=e=>{const v=parseFloat(String(e.target.value).replace(',','.'));if(v>=mn){const R=rk(ck());R[key]=v;if(key==='cap'){R.acct=['100000','10000','50000'].includes(String(v))?String(v):'custom';$('rAcct').value=R.acct}save();render()}}};
+  num('rCap','cap',100);num('rPct','pct',0.05);num('rMin','min',0.5);num('rOz','oz',0.0001);
+  $('rAcct').onchange=e=>{const R=rk(ck());R.acct=e.target.value;if(R.acct!=='custom'){R.cap=+R.acct;$('rCap').value=R.cap}upd()};$('rHide').onchange=e=>{rk(ck()).hide=e.target.checked;upd()}}
 window.addEventListener('hashchange',render);
-let rt=0;const ro=new ResizeObserver(()=>{cancelAnimationFrame(rt);rt=requestAnimationFrame(()=>{drawP();drawC();if(G&&cur()&&cur()[1]==='xau')drawGamma()})});ro.observe(document.body);
+let rt=0;const ro=new ResizeObserver(()=>{cancelAnimationFrame(rt);rt=requestAnimationFrame(()=>{drawP();drawC();if(G&&cur()&&cur()[1]==='xau')drawGamma();if(cur())drawH(cur()[1])})});ro.observe(document.body);
 render();
 }
 </script>

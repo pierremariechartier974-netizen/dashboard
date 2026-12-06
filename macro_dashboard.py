@@ -105,6 +105,27 @@ def series(name, tries):
     return None
 
 
+def h1_bars(name, ticker, dec, offset=0.0):
+    """Bougies H1 des 60 derniers jours (Yahoo), en [t_ms, o, h, l, c]."""
+    try:
+        import yfinance as yf
+        df = yf.download(ticker, period="60d", interval="1h", progress=False, auto_adjust=False)
+        if df is None or df.empty:
+            raise ValueError("vide")
+        if isinstance(df.columns, pd.MultiIndex):
+            df.columns = df.columns.get_level_values(0)
+        df = df.dropna(subset=["Open", "High", "Low", "Close"])
+        idx = pd.to_datetime(df.index)
+        idx = idx.tz_convert("UTC") if idx.tz is not None else idx.tz_localize("UTC")
+        out = [[int(t.timestamp() * 1000)] + [round(float(v) + offset, dec) for v in (r.Open, r.High, r.Low, r.Close)]
+               for t, r in zip(idx, df.itertuples())]
+        log(f"H1 {name}", True, f"Yahoo {ticker}, {len(out)} bougies")
+        return out
+    except Exception as e:  # noqa
+        log(f"H1 {name}", False, type(e).__name__)
+        return None
+
+
 # ---------------------------------------------------------------- COT (CFTC)
 def cot(code, dataset, long_key, short_key, label):
     url = (f"https://publicreporting.cftc.gov/resource/{dataset}.json"
@@ -289,11 +310,23 @@ def build_live():
         "eur": cot("099741", "gpe5-46if", "lev_money_positions_long", "lev_money_positions_short", "Euro FX (fonds à levier)"),
     }
     G = gld_chain()
+    sp = None
     if G:
         sp, src, gnow = gold_spot()
         if sp:
             G.update({"xau_spot": sp, "spot_src": src, "gld_now": gnow or G["spot"]})
-    return assemble(S, C, G)
+    off = 0.0
+    if sp and S.get("xau") is not None:
+        off = sp - float(S["xau"].iloc[-1])  # écart spot / future GC, appliqué aux bougies H1 du future
+    H = {"xau": h1_bars("Or", "GC=F", 2, off), "eur": h1_bars("EURUSD", "EURUSD=X", 5), "dax": h1_bars("DAX", "^GDAXI", 1)}
+    out = assemble(S, C, G)
+    for k, v in H.items():
+        if v and k in out["assets"]:
+            out["assets"][k]["h1"] = v
+            if k == "xau" and off:
+                out["assets"][k]["h1_note"] = f"bougies du future GC décalées de {fr(off, 2, True)} $ pour coller au spot"
+    out["status"] = STATUS
+    return out
 
 
 def assemble(S, C, G):
@@ -392,7 +425,17 @@ def build_demo():
             opts.append([exp, K, "P", round(base * (1.3 if m < 0 else 0.5)), round(iv + 0.01, 4)])
     G = {"spot": spot, "asof": now.strftime("%Y-%m-%d %H:%M UTC"), "opts": opts, "xau_spot": float(S["xau"].iloc[-1]) * 0.996, "spot_src": "démo", "gld_now": spot}
     STATUS.append({"src": "Mode démo", "ok": True, "msg": "données synthétiques"})
-    return assemble(S, C, G)
+    out = assemble(S, C, G)
+    t0 = int((datetime.now(timezone.utc) - timedelta(days=60)).timestamp() // 3600 * 3600 * 1000)
+    for k, dec in (("xau", 2), ("eur", 5), ("dax", 1)):
+        a = out["assets"][k]; p = a["price"] * 0.97; bars = []
+        for i in range(60 * 24):
+            o = p; c = o * math.exp(random.gauss(0, 0.0022 if k != "eur" else 0.0009) + math.sin(i / 90) * 0.0004)
+            hi = max(o, c) * (1 + abs(random.gauss(0, 0.0008))); lo = min(o, c) * (1 - abs(random.gauss(0, 0.0008)))
+            bars.append([t0 + i * 3600000, round(o, dec), round(hi, dec), round(lo, dec), round(c, dec)]); p = c
+        k_ = a["price"] / bars[-1][4]
+        a["h1"] = [[b[0]] + [round(v * k_, dec) for v in b[1:]] for b in bars]
+    return out
 
 
 def main():
@@ -405,10 +448,16 @@ def main():
     here = os.path.dirname(os.path.abspath(__file__))
     tpl = open(os.path.join(here, "template.html"), encoding="utf-8").read()
     payload = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
-    html = tpl.replace("/*__DATA__*/null", payload)
+    sdo = open(os.path.join(here, "sdo.js"), encoding="utf-8").read()
+    html = tpl.replace("/*__DATA__*/null", payload).replace("/*__SDO__*/", sdo)
     os.makedirs(a.out, exist_ok=True)
     with open(os.path.join(a.out, "index.html"), "w", encoding="utf-8") as f:
         f.write(html)
+    btc = os.path.join(here, "btc", "index.html")
+    if os.path.exists(btc):
+        os.makedirs(os.path.join(a.out, "btc"), exist_ok=True)
+        with open(os.path.join(a.out, "btc", "index.html"), "w", encoding="utf-8") as f:
+            f.write(open(btc, encoding="utf-8").read().replace("/*__SDO__*/", sdo))
     ok = sum(s["ok"] for s in STATUS)
     print(f"Écrit {a.out}/index.html ({ok}/{len(STATUS)} sources OK)", file=sys.stderr)
     if not data["assets"]:

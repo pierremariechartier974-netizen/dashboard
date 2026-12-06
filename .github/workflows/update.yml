@@ -26,7 +26,6 @@ jobs:
           python-version: "3.12"
       - run: pip install -r requirements.txt
       - run: python macro_dashboard.py --out site
-      - run: mkdir -p site/btc && cp btc/index.html site/btc/index.html
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
