@@ -1,16 +1,16 @@
 {
- "genere_le": "2026-12-06T15:06:08.139Z",
+ "genere_le": "2026-12-06T15:09:26.545Z",
  "periode": {
   "debut": "2026-09-15",
   "fin": "2026-12-06"
  },
  "regles": {
   "scanner_en_direct": {
-   "n": 33,
-   "reussite": 0.303,
-   "r_moyen": 0.29,
-   "r_total": 9.57,
-   "stops": 12
+   "n": 48,
+   "reussite": 0.271,
+   "r_moyen": 0.199,
+   "r_total": 9.56,
+   "stops": 19
   },
   "regles_strictes_toutes_heures": {
    "n": 92,
@@ -30,11 +30,11 @@
  "par_actif": {
   "XAUUSD": {
    "direct": {
-    "n": 9,
-    "reussite": 0.222,
-    "r_moyen": 0.231,
-    "r_total": 2.07,
-    "stops": 3
+    "n": 12,
+    "reussite": 0.167,
+    "r_moyen": 0.027,
+    "r_total": 0.32,
+    "stops": 5
    },
    "tous": {
     "n": 55,
@@ -46,11 +46,11 @@
   },
   "EURUSD": {
    "direct": {
-    "n": 8,
-    "reussite": 0.375,
-    "r_moyen": 0.431,
-    "r_total": 3.45,
-    "stops": 3
+    "n": 14,
+    "reussite": 0.357,
+    "r_moyen": 0.542,
+    "r_total": 7.59,
+    "stops": 4
    },
    "tous": {
     "n": 53,
@@ -62,11 +62,11 @@
   },
   "GER40": {
    "direct": {
-    "n": 8,
-    "reussite": 0.375,
-    "r_moyen": 0.218,
-    "r_total": 1.74,
-    "stops": 4
+    "n": 10,
+    "reussite": 0.4,
+    "r_moyen": 0.209,
+    "r_total": 2.09,
+    "stops": 5
    },
    "tous": {
     "n": 24,
@@ -78,11 +78,11 @@
   },
   "BTCUSD": {
    "direct": {
-    "n": 8,
-    "reussite": 0.25,
-    "r_moyen": 0.288,
-    "r_total": 2.3,
-    "stops": 2
+    "n": 12,
+    "reussite": 0.167,
+    "r_moyen": -0.037,
+    "r_total": -0.45,
+    "stops": 5
    },
    "tous": {
     "n": 55,
@@ -108,12 +108,19 @@
    "r_total": -5.84,
    "stops": 24
   },
-  "hors_kill_zone": {
-   "n": 126,
-   "reussite": 0.27,
-   "r_moyen": 0.049,
-   "r_total": 6.13,
-   "stops": 62
+  "new_york_apres_19h": {
+   "n": 36,
+   "reussite": 0.194,
+   "r_moyen": -0.054,
+   "r_total": -1.94,
+   "stops": 18
+  },
+  "hors_horaires": {
+   "n": 90,
+   "reussite": 0.3,
+   "r_moyen": 0.09,
+   "r_total": 8.07,
+   "stops": 44
   }
  },
  "par_confirmation": [
@@ -613,22 +620,22 @@
    }
   },
   {
-   "variante": "Règles actuelles, kill zones seulement (scanner en direct)",
+   "variante": "Règles actuelles, horaires du scanner (Londres 11h-14h + New York 16h-01h)",
    "tout": {
-    "n": 33,
-    "reussite": 0.303,
-    "r_moyen": 0.29,
-    "r_total": 9.57,
-    "stops": 12
+    "n": 48,
+    "reussite": 0.271,
+    "r_moyen": 0.199,
+    "r_total": 9.56,
+    "stops": 19
    },
    "periode_recente": {
-    "n": 11,
-    "reussite": 0.455,
-    "r_moyen": 0.583,
-    "r_total": 6.41,
+    "n": 13,
+    "reussite": 0.462,
+    "r_moyen": 0.662,
+    "r_total": 8.61,
     "stops": 3
    }
   }
  ],
- "duree_s": 1
+ "duree_s": 0.8
 }
