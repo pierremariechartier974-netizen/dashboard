@@ -1,0 +1,35 @@
+name: Backtest et modèle
+
+on:
+  schedule:
+    - cron: "41 19 * * 6"   # chaque samedi (23h41 à La Réunion) : nouveau backtest et réentraînement
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: scan
+  cancel-in-progress: false
+
+jobs:
+  backtest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: python backtest_fetch.py /tmp/bt.json
+      - run: node backtest.js /tmp/bt.json
+      - name: Enregistrer le rapport et le modèle
+        run: |
+          git config user.name "scanner-sdo"
+          git config user.email "scanner-sdo@users.noreply.github.com"
+          git add signals
+          if ! git diff --cached --quiet; then
+            git commit -m "Backtest : nouveau rapport et modèle"
+            git pull --rebase -q && git push -q
+          fi

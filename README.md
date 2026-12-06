@@ -12,6 +12,10 @@ Un script Python récupère des données gratuites (FRED, BCE, CFTC, CBOE, Yahoo
 
 Configuration de Telegram : crée un bot avec @BotFather, ajoute son token dans Settings → Secrets and variables → Actions → New repository secret, sous le nom `TELEGRAM_TOKEN`, puis envoie `/start` à ton bot. Le scanner trouve tout seul ta conversation au passage suivant.
 
+## Backtest et modèle
+
+`backtest.yml` (chaque samedi, ou à la main) rejoue le scanner sur 60 jours de M5 et 2 ans de H1 (`backtest_fetch.py` puis `backtest.js`). Il mesure le taux de TP2 et le R moyen par actif, par session et par confirmation, et entraîne une régression logistique validée en walk-forward (70 % entraînement, 30 % test). Le modèle (`signals/model.json`) n'est activé que s'il améliore le R moyen d'au moins 0,1 R sur la période de test, avec au moins 15 trades. Une fois activé, il filtre les signaux du scan et ajoute la probabilité estimée aux alertes Telegram.
+
 ## 1. Sur ton ordinateur
 
 ```bash

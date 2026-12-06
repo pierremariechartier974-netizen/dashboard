@@ -16,69 +16,31 @@ const fmt = (v, d) => v == null ? '—' : (+v).toLocaleString('fr-FR', { minimum
 const hm = t => new Date(t).toLocaleString('fr-FR', { weekday: 'short', hour: '2-digit', minute: '2-digit', timeZone: 'Indian/Reunion' });
 const toBars = a => (a || []).map(x => ({ t: x[0], o: x[1], h: x[2], l: x[3], c: x[4] }));
 
-/* ---------- structure ---------- */
-function atr(B, n = 14) { let a = null; for (let i = 0; i < B.length; i++) { const tr = i ? Math.max(B[i].h - B[i].l, Math.abs(B[i].h - B[i - 1].c), Math.abs(B[i].l - B[i - 1].c)) : B[i].h - B[i].l; a = a === null ? tr : (a * (n - 1) + tr) / n; } return a; }
-function lastBOS(B, k) { /* direction du dernier break of structure : 1 haussier, -1 baissier, 0 aucun */
-  let sh = -1, sl = -1, dir = 0, shU = true, slU = true; const isH = i => { for (let x = i - k; x <= i + k; x++) if (x !== i && x >= 0 && x < B.length && B[x].h > B[i].h) return false; return true; }, isL = i => { for (let x = i - k; x <= i + k; x++) if (x !== i && x >= 0 && x < B.length && B[x].l < B[i].l) return false; return true; };
-  for (let i = 0; i < B.length; i++) { const p = i - k; if (p >= k) { if (isH(p)) { sh = p; shU = false; } if (isL(p)) { sl = p; slU = false; } } if (!shU && B[i].c > B[sh].h) { shU = true; dir = 1; } if (!slU && B[i].c < B[sl].l) { slU = true; dir = -1; } }
-  return dir;
-}
-
-/* ---------- détection d'un setup ---------- */
+/* ---------- détection d'un setup (moteur partagé avec le backtest) ---------- */
+const ENGINE = require('./engine.js');
+const MODEL = fs.existsSync(path.join(DIR, 'model.json')) ? JSON.parse(fs.readFileSync(path.join(DIR, 'model.json'), 'utf8')) : null;
 function detect(sym, A, ctx, news) {
-  const m5 = toBars(A.m5), h1 = toBars(A.h1), d = A.decimales, C = CFG[sym], why = [];
+  const m5 = toBars(A.m5), h1 = toBars(A.h1), d = A.decimales, C = CFG[sym];
   if (m5.length < 60 || h1.length < 200) return { reason: 'données insuffisantes' };
   if (now - m5[m5.length - 1].t > 40 * 60e3) return { reason: 'marché fermé ou données en retard' };
   const P = m5[m5.length - 1].c, sd = SDO.analyze(h1, P);
   if (!sd) return { reason: 'zones SDO indisponibles' };
-  const aH1 = sd.atr, aD = sd.atrD, h4 = SDO.resample(h1, 4), bias4 = lastBOS(h4, 2), bias1 = lastBOS(h1, 3);
-  const macro = ctx && ctx.actifs && ctx.actifs[sym] ? ctx.actifs[sym] : null, mb = macro && macro.biais ? macro.biais.score : 0, walls = macro && macro.gamma ? macro.gamma.murs : [];
-  const n = m5.length, W = 24;
-  const best = [];
-  for (const dir of [1, -1]) {
-    /* 1. extrême récent (sweep) */
-    let ex = n - W; for (let i = n - W; i < n; i++) if (dir > 0 ? m5[i].l < m5[ex].l : m5[i].h > m5[ex].h) ex = i;
-    const exP = dir > 0 ? m5[ex].l : m5[ex].h;
-    /* 2. zone SDO touchée par cet extrême */
-    const zone = sd.zones.find(z => z.type === (dir > 0 ? 'demand' : 'supply') && (dir > 0 ? exP <= z.hi + 0.1 * aH1 && exP >= z.lo - 0.5 * aH1 : exP >= z.lo - 0.1 * aH1 && exP <= z.hi + 0.5 * aH1));
-    if (!zone) { why.push(dir > 0 ? 'aucune demand touchée' : 'aucune supply touchée'); continue; }
-    /* 3. CHoCH M5 : clôture au-delà du dernier swing opposé formé avant l'extrême, dans les 30 dernières minutes */
-    let sw = -1; for (let i = ex - 2; i >= Math.max(2, ex - 30); i--) { let ok = true; for (let x = i - 2; x <= i + 2; x++) if (x !== i && (dir > 0 ? m5[x].h > m5[i].h : m5[x].l < m5[i].l)) ok = false; if (ok) { sw = i; break; } }
-    if (sw < 0) { why.push('pas de swing M5 de référence'); continue; }
-    const lvl = dir > 0 ? m5[sw].h : m5[sw].l;
-    let ch = -1; for (let i = ex + 1; i < n; i++) if (dir > 0 ? m5[i].c > lvl : m5[i].c < lvl) { ch = i; break; }
-    if (ch < 0) { why.push(`${dir > 0 ? 'demand' : 'supply'} ${zone.tf} touchée, CHoCH M5 pas encore validé`); continue; }
-    if (ch < n - 6) { why.push('CHoCH M5 trop ancien (plus de 30 min)'); continue; }
-    if (dir > 0 ? P < lvl - 0.2 * aH1 : P > lvl + 0.2 * aH1) { why.push('CHoCH effacé'); continue; }
-    /* 4. confirmations */
-    const conf = [`Prix dans ${dir > 0 ? 'demand' : 'supply'} ${zone.tf}${zone.fresh ? ' fraîche' : ''} (${fmt(zone.lo, d)} – ${fmt(zone.hi, d)})`, `CHoCH M5 au-dessus de ${fmt(lvl, d)}`.replace('au-dessus de', dir > 0 ? 'au-dessus de' : 'sous')];
-    const extra = [];
-    const liq = sd.liq.find(q => q.side === (dir > 0 ? 'bas' : 'haut') && (dir > 0 ? exP < q.p && P > q.p : exP > q.p && P < q.p));
-    if (liq) extra.push(`Sweep de liquidité ${liq.name} (${fmt(liq.p, d)})`);
-    for (let j = ex + 1; j < ch && j + 1 < n; j++) if (dir > 0 ? m5[j + 1].l > m5[j - 1].h : m5[j + 1].h < m5[j - 1].l) { extra.push('FVG M5 dans l\'impulsion'); break; }
-    if ((bias4 || bias1) === dir) extra.push(`Structure ${bias4 ? 'H4' : 'H1'} dans le sens du trade`);
-    if (mb * dir >= 0.35) extra.push('Biais macro aligné');
-    const gw = walls.find(w => (dir > 0 ? w.name[0] === 'S' : w.name[0] === 'R') && w.prix >= zone.lo - 0.15 * aD && w.prix <= zone.hi + 0.15 * aD);
-    if (gw) extra.push(`Confluence gamma ${gw.name} (${fmt(gw.prix, d)})`);
-    if (zone.tf === 'H4' || zone.multi) extra.push('Zone H4');
-    if ((bias4 || bias1) === -dir && mb * dir <= -0.35) { why.push('contre la structure HTF et le biais macro'); continue; }
-    if (extra.length < 2) { why.push(`setup ${dir > 0 ? 'achat' : 'vente'} avec seulement ${extra.length} confirmation(s) en plus`); continue; }
-    /* 5. plan */
-    const e = P, buf = 0.1 * aH1; let sl = dir > 0 ? exP - buf : exP + buf; let risk = Math.abs(e - sl);
-    if (risk < 0.15 * aH1) { risk = 0.15 * aH1; sl = e - dir * risk; }
-    if (risk > 1.5 * aH1) { why.push('stop trop large (entrée tardive)'); continue; }
-    const obst = [...sd.zones.filter(z => z.type === (dir > 0 ? 'supply' : 'demand')).map(z => ({ p: dir > 0 ? z.lo : z.hi, n: `${dir > 0 ? 'supply' : 'demand'} ${z.tf}` })),
-      ...walls.filter(w => w.name[0] === (dir > 0 ? 'R' : 'S')).map(w => ({ p: w.prix, n: `mur gamma ${w.name}` }))].filter(o => dir > 0 ? o.p > e : o.p < e).sort((a, b) => dir * (a.p - b.p));
-    const tp1 = e + dir * risk, tp2 = e + dir * MIN_RR * risk;
-    if (obst[0] && (dir > 0 ? obst[0].p < tp2 : obst[0].p > tp2)) { why.push(`obstacle (${obst[0].n} ${fmt(obst[0].p, d)}) avant TP2`); continue; }
-    const tgts = sd.liq.filter(q => q.side === (dir > 0 ? 'haut' : 'bas') && (dir > 0 ? q.p > tp2 : q.p < tp2) && (!obst[0] || (dir > 0 ? q.p < obst[0].p : q.p > obst[0].p))).map(q => ({ p: q.p, n: q.name })).sort((a, b) => dir * (a.p - b.p));
-    let tp3 = tgts.length ? tgts[tgts.length - 1] : obst[0] ? { p: obst[0].p - dir * 0.05 * risk, n: 'avant ' + obst[0].n } : { p: e + dir * 3 * risk, n: '3R' };
-    if (Math.abs(tp3.p - e) < MIN_RR * risk * 1.2) tp3 = { p: e + dir * 3 * risk, n: '3R' };
-    const usd = C.cap * RISK_PCT / 100, eurusd = ctx && ctx.actifs && ctx.actifs.EURUSD ? ctx.actifs.EURUSD.prix_reference : 1.08, lots = usd / (C.eur ? eurusd : 1) / (risk * C.cs);
-    best.push({ dir, zone, e, sl, tp1, tp2, tp3, risk, lots, usd, conf: conf.concat(extra), score: 2 + extra.length, rr3: Math.abs(tp3.p - e) / risk });
+  const macro = ctx && ctx.actifs && ctx.actifs[sym] ? ctx.actifs[sym] : null;
+  const hr = +new Date(now).toLocaleString('en-GB', { hour: '2-digit', hour12: false, timeZone: 'Indian/Reunion' });
+  const r = ENGINE.findSetups(m5, sd, { bias4: ENGINE.lastBOS(SDO.resample(h1, 4), 2), bias1: ENGINE.lastBOS(h1, 3), mb: macro && macro.biais ? macro.biais.score : 0, walls: macro && macro.gamma ? macro.gamma.murs : [], minRR: MIN_RR, hourReunion: hr });
+  const why = r.why.slice();
+  r.cands.forEach(c => { if (c.against) why.push('contre la structure HTF et le biais macro'); else if (!c.strict) why.push(`setup ${c.dir > 0 ? 'achat' : 'vente'} avec seulement ${c.f.nb_confirmations} confirmation(s) en plus`); });
+  let best = r.cands.filter(c => c.strict);
+  if (MODEL && MODEL.actif) {
+    best.forEach(c => c.p = ENGINE.predict(MODEL, c.f));
+    const low = best.filter(c => c.p < MODEL.seuil); low.forEach(c => why.push(`setup filtré par le modèle (probabilité ${Math.round(c.p * 100)} %)`));
+    best = best.filter(c => c.p >= MODEL.seuil);
   }
   if (!best.length) return { reason: why.length ? why.slice(0, 2).join(' ; ') : 'aucun setup', prix: P };
-  const s = best.sort((a, b) => b.score - a.score)[0];
+  const s = best.sort((a, b) => (b.p || 0) - (a.p || 0) || b.score - a.score)[0];
+  s.conf = s.conf.map(t => t.replace(/(\d+\.\d+)/g, m => fmt(+m, d)));
+  const usd = C.cap * RISK_PCT / 100, eurusd = ctx && ctx.actifs && ctx.actifs.EURUSD ? ctx.actifs.EURUSD.prix_reference : 1.08;
+  s.usd = usd; s.lots = usd / (C.eur ? eurusd : 1) / (s.risk * C.cs);
   if (news.lock) return { reason: `setup trouvé mais annonce ${news.lock.cur} ${news.lock.title} à ${hm(news.lock.t)} : pas de trade`, prix: P };
   return { setup: s, prix: P, d };
 }
@@ -135,13 +97,13 @@ async function send(tok, chat, text) { try { const r = await fetch(`https://api.
     if (!r.setup) { status.actifs[sym] = r.reason; continue; }
     const s = r.setup, d = r.d, key = `${sym}|${s.dir}|${s.zone.lo.toFixed(d)}`;
     if (hist.some(h => h.cle === key && now - h.t < 4 * 36e5)) { status.actifs[sym] = 'setup déjà signalé'; continue; }
-    const rec = { cle: key, t: now, symbole: sym, sens: s.dir > 0 ? 'ACHAT' : 'VENTE', entree: +s.e.toFixed(d), stop: +s.sl.toFixed(d), tp1: +s.tp1.toFixed(d), tp2: +s.tp2.toFixed(d), tp3: +s.tp3.p.toFixed(d), cible3: s.tp3.n, lots: +s.lots.toFixed(s.lots < 1 ? 3 : 2), confirmations: s.conf, score: s.score, fenetre: IN.fenetre, statut: 'ouvert', etapes: 0 };
+    const rec = { cle: key, t: now, symbole: sym, sens: s.dir > 0 ? 'ACHAT' : 'VENTE', entree: +s.e.toFixed(d), stop: +s.sl.toFixed(d), tp1: +s.tp1.toFixed(d), tp2: +s.tp2.toFixed(d), tp3: +s.tp3.p.toFixed(d), cible3: s.tp3.n, lots: +s.lots.toFixed(s.lots < 1 ? 3 : 2), confirmations: s.conf, score: s.score, proba: s.p != null ? +s.p.toFixed(3) : null, variables: s.f, fenetre: IN.fenetre, statut: 'ouvert', etapes: 0 };
     hist.push(rec); status.actifs[sym] = `SIGNAL ${rec.sens}`;
     const C = CFG[sym];
     msgs.push([`${C.name} : ${rec.sens} (${s.score} confirmations)`, '',
       `Entrée ≈ ${fmt(rec.entree, d)}`, `Stop ${fmt(rec.stop, d)} (écart ${fmt(s.risk, d)})`, `TP1 ${fmt(rec.tp1, d)} : 1R, 25 % puis break-even`, `TP2 ${fmt(rec.tp2, d)} : ${MIN_RR}R, 50 à 60 %`, `TP3 ${fmt(rec.tp3, d)} : ${fmt(s.rr3, 1)}R (${s.tp3.n}), reliquat`,
       `Taille ${fmt(rec.lots, rec.lots < 1 ? 3 : 2)} lot pour ${fmt(s.usd, 0)} $ de risque (${C.acct})`, '',
-      ...s.conf.map(c => '• ' + c), '',
+      ...s.conf.map(c => '• ' + c), ...(s.p != null ? [`• Probabilité estimée par le modèle : ${Math.round(s.p * 100)} % (moyenne historique ${Math.round(MODEL.base * 100)} %)`] : []), '',
       N.next ? `Prochaine annonce forte ${N.next.cur} : ${N.next.title}, ${hm(N.next.t)}` : 'Pas d\'annonce forte prévue',
       `Prix Yahoo en léger différé : vérifie ta plateforme et ta confirmation M5 avant d'entrer.`,
       'Scanner : https://pierremariechartier974-netizen.github.io/dashboard/scanner/'].join('\n'));
