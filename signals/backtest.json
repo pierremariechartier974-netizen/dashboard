@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-06T14:22:45.238Z",
+ "genere_le": "2026-12-06T14:23:59.890Z",
  "periode": {
   "debut": "2026-09-15",
   "fin": "2026-12-06"
@@ -422,7 +422,7 @@
   }
  },
  "modele": {
-  "actif": true,
+  "actif": false,
   "echantillons": {
    "entrainement": 128,
    "test": 56
@@ -452,7 +452,7 @@
    }
   },
   "gain_r_moyen": 0.117,
-  "decision": "Modèle activé : il améliore le R moyen des signaux sur la période de test.",
+  "decision": "Modèle en observation : la probabilité est affichée dans les alertes, mais il ne filtre pas encore (gain sur le test +0.12 R sur 15 trades ; il faut au moins +0,15 R sur 30 trades).",
   "importance": [
    {
     "variable": "achat",
@@ -543,5 +543,92 @@
   "Exécution simulée au cours de clôture, sans spread ni glissement.",
   "Une bougie qui touche le stop et un TP compte comme un stop (prudent)."
  ],
- "duree_s": 0.8
+ "variantes": [
+  {
+   "variante": "Règles actuelles (toutes heures)",
+   "tout": {
+    "n": 125,
+    "reussite": 0.272,
+    "r_moyen": 0.092,
+    "r_total": 11.45,
+    "stops": 58
+   },
+   "periode_recente": {
+    "n": 37,
+    "reussite": 0.351,
+    "r_moyen": 0.259,
+    "r_total": 9.58,
+    "stops": 15
+   }
+  },
+  {
+   "variante": "+ FVG M5 obligatoire",
+   "tout": {
+    "n": 110,
+    "reussite": 0.273,
+    "r_moyen": 0.121,
+    "r_total": 13.35,
+    "stops": 49
+   },
+   "periode_recente": {
+    "n": 33,
+    "reussite": 0.364,
+    "r_moyen": 0.34,
+    "r_total": 11.23,
+    "stops": 12
+   }
+  },
+  {
+   "variante": "+ pas de sweep PDH/PDL",
+   "tout": {
+    "n": 105,
+    "reussite": 0.286,
+    "r_moyen": 0.16,
+    "r_total": 16.76,
+    "stops": 45
+   },
+   "periode_recente": {
+    "n": 30,
+    "reussite": 0.367,
+    "r_moyen": 0.388,
+    "r_total": 11.63,
+    "stops": 10
+   }
+  },
+  {
+   "variante": "+ FVG M5 et pas de sweep PDH/PDL",
+   "tout": {
+    "n": 91,
+    "reussite": 0.286,
+    "r_moyen": 0.194,
+    "r_total": 17.66,
+    "stops": 37
+   },
+   "periode_recente": {
+    "n": 27,
+    "reussite": 0.37,
+    "r_moyen": 0.455,
+    "r_total": 12.28,
+    "stops": 8
+   }
+  },
+  {
+   "variante": "Kill zones seulement (règles actuelles)",
+   "tout": {
+    "n": 46,
+    "reussite": 0.261,
+    "r_moyen": 0.037,
+    "r_total": 1.68,
+    "stops": 23
+   },
+   "periode_recente": {
+    "n": 11,
+    "reussite": 0.455,
+    "r_moyen": 0.567,
+    "r_total": 6.23,
+    "stops": 3
+   }
+  }
+ ],
+ "duree_s": 1.3
 }
