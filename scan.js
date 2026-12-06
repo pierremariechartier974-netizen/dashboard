@@ -119,7 +119,7 @@ async function tg(text) {
   let chat = process.env.TELEGRAM_CHAT_ID || (fs.existsSync(CHAT) ? fs.readFileSync(CHAT, 'utf8').trim() : '');
   if (!chat) {
     try { const u = await (await fetch(`https://api.telegram.org/bot${tok}/getUpdates`)).json(); const m = (u.result || []).map(x => x.message || x.channel_post).filter(Boolean).pop(); if (m) { chat = String(m.chat.id); fs.writeFileSync(CHAT, chat); await send(tok, chat, 'Scanner SDO connecté. Tu recevras ici les setups des kill zones de Londres (11h-14h) et US (16h-19h), et le BTC le week-end.'); } } catch (e) { }
-    if (!chat) { console.error('[telegram] aucun chat trouvé : envoie /start à ton bot'); return; }
+    if (!chat) { try { const me = await (await fetch(`https://api.telegram.org/bot${tok}/getMe`)).json(); const up = await (await fetch(`https://api.telegram.org/bot${tok}/getUpdates`)).json(); console.error('[telegram] diagnostic : getMe', me.ok ? '@' + me.result.username : 'ERREUR ' + me.description, '· getUpdates', up.ok ? (up.result || []).length + ' message(s)' : 'ERREUR ' + up.description); } catch (e) { console.error('[telegram] diagnostic impossible', e.message); } console.error('[telegram] aucun chat trouvé : envoie /start à ton bot'); return; }
   }
   if (text) await send(tok, chat, text);
 }
