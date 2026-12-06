@@ -27,8 +27,8 @@ def log(src, ok, msg=""):
     print(("OK   " if ok else "ÉCHEC"), src, msg, file=sys.stderr)
 
 
-def get(url, **kw):
-    r = requests.get(url, headers=UA, timeout=TIMEOUT, **kw)
+def get(url, timeout=TIMEOUT, headers=None, **kw):
+    r = requests.get(url, headers={**UA, **(headers or {})}, timeout=timeout, **kw)
     r.raise_for_status()
     return r
 
@@ -57,12 +57,27 @@ def from_stooq(sym):
 
 
 def from_fred(sid):
-    r = get(f"https://fred.stlouisfed.org/graph/fredgraph.csv?id={sid}")
+    r = get(f"https://fred.stlouisfed.org/graph/fredgraph.csv?id={sid}", timeout=12)
     df = pd.read_csv(io.StringIO(r.text))
     s = pd.to_numeric(df.iloc[:, 1], errors="coerce")
     s.index = pd.to_datetime(df.iloc[:, 0])
     s = s.dropna()
     return s[s.index >= s.index.max() - pd.Timedelta(days=730)]
+
+
+def from_treasury(kind):
+    """Taux 10 ans du Trésor américain (kind='nominal' ou 'real'), en %."""
+    typ = "daily_treasury_yield_curve" if kind == "nominal" else "daily_treasury_real_yield_curve"
+    parts = []
+    y = datetime.now(timezone.utc).year
+    for yr in (y - 1, y):
+        r = get("https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/"
+                f"{yr}/all?type={typ}&field_tdr_date_value={yr}&page&_format=csv")
+        df = pd.read_csv(io.StringIO(r.text))
+        col = next(c for c in df.columns if c.strip().upper() == "10 YR")
+        parts.append(pd.Series(pd.to_numeric(df[col], errors="coerce").values, index=pd.to_datetime(df["Date"], format="%m/%d/%Y")))
+    s = pd.concat(parts).dropna().sort_index()
+    return s[~s.index.duplicated(keep="last")]
 
 
 def from_ecb_10y():
@@ -124,7 +139,44 @@ SYM = re.compile(r"^GLD(\d{6})([CP])(\d{8})$")
 
 def gld_chain():
     try:
-        j = get("https://cdn.cboe.com/api/global/delayed_quotes/options/GLD.json").json()
+        return gld_cboe()
+    except Exception as e:  # noqa
+        err = type(e).__name__
+    try:
+        g = gld_yahoo()
+        log("Options GLD", True, f"Yahoo, {len(g['opts'])} options (CBOE : {err})")
+        return g
+    except Exception as e:  # noqa
+        log("Options GLD", False, f"CBOE : {err} ; Yahoo : {type(e).__name__}")
+        return None
+
+
+def gld_yahoo(max_days=120):
+    import yfinance as yf
+    t = yf.Ticker("GLD")
+    h = t.history(period="5d")
+    spot = float(h["Close"].dropna().iloc[-1])
+    now = datetime.now(timezone.utc)
+    out = []
+    for ds in t.options:
+        exp = datetime.strptime(ds, "%Y-%m-%d").replace(hour=21, tzinfo=timezone.utc)
+        if (exp - now).days > max_days:
+            break
+        ch = t.option_chain(ds)
+        for df, typ in ((ch.calls, "C"), (ch.puts, "P")):
+            for _, r in df.iterrows():
+                oi, iv = float(r.get("openInterest") or 0), float(r.get("impliedVolatility") or 0)
+                if oi > 0 and 0.02 < iv < 5 and not math.isnan(oi):
+                    out.append([int(exp.timestamp() * 1000), float(r["strike"]), typ, oi, round(iv, 4)])
+    if not out:
+        raise ValueError("chaîne vide")
+    return {"spot": spot, "asof": now.strftime("%Y-%m-%d %H:%M UTC") + " (Yahoo)", "opts": out}
+
+
+def gld_cboe():
+    if True:
+        j = get("https://cdn.cboe.com/api/global/delayed_quotes/options/GLD.json",
+                headers={"Referer": "https://www.cboe.com/", "Origin": "https://www.cboe.com", "Accept": "application/json"}).json()
         d = j["data"]
         spot = float(d.get("current_price") or d.get("close"))
         out = []
@@ -140,11 +192,8 @@ def gld_chain():
             out.append([int(exp.timestamp() * 1000), int(m.group(3)) / 1000, m.group(2), oi, round(iv, 4)])
         if not out:
             raise ValueError("chaîne vide")
-        log("Options GLD (CBOE)", True, f"{len(out)} options")
+        log("Options GLD", True, f"CBOE, {len(out)} options")
         return {"spot": spot, "asof": j.get("timestamp") or d.get("last_trade_time") or "", "opts": out}
-    except Exception as e:  # noqa
-        log("Options GLD (CBOE)", False, type(e).__name__)
-        return None
 
 
 # ---------------------------------------------------------------- calculs
@@ -205,8 +254,8 @@ def build_live():
         "dxy": series("Dollar", [("Yahoo DX-Y.NYB", lambda: from_yf("DX-Y.NYB")), ("FRED DTWEXBGS (dollar large)", lambda: from_fred("DTWEXBGS"))]),
         "vix": series("VIX", [("FRED VIXCLS", lambda: from_fred("VIXCLS")), ("Yahoo ^VIX", lambda: from_yf("^VIX"))]),
         "spx": series("S&P 500", [("Yahoo ^GSPC", lambda: from_yf("^GSPC")), ("FRED SP500", lambda: from_fred("SP500"))]),
-        "us10": series("Taux US 10 ans", [("FRED DGS10", lambda: from_fred("DGS10"))]),
-        "real": series("Taux réel US 10 ans", [("FRED DFII10", lambda: from_fred("DFII10"))]),
+        "us10": series("Taux US 10 ans", [("Trésor US", lambda: from_treasury("nominal")), ("FRED DGS10", lambda: from_fred("DGS10"))]),
+        "real": series("Taux réel US 10 ans", [("Trésor US", lambda: from_treasury("real")), ("FRED DFII10", lambda: from_fred("DFII10"))]),
         "ea10": series("Taux 10 ans zone euro AAA", [("BCE", from_ecb_10y)]),
     }
     C = {
