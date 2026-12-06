@@ -49,6 +49,9 @@ report.par_session = { kill_zone_londres: stat(samples.filter(s => s.f.kz_londre
 const LAB = { achat: 'Achat (vs vente)', zone_h4: 'Zone H4', zone_fraiche: 'Zone fraîche', zone_fvg: 'FVG dans la zone', zone_h1_h4: 'Zone vue en H1 et H4', sweep: 'Sweep de liquidité', sweep_asie: 'Sweep du range asiatique', sweep_jour: 'Sweep PDH/PDL', sweep_semaine: 'Sweep PWH/PWL', sweep_eq: 'Sweep equal highs/lows', fvg_m5: 'FVG M5', htf_aligne: 'Structure H4/H1 alignée', htf_contre: 'Structure H4/H1 contraire', kz_londres: 'Kill zone de Londres', kz_us: 'Kill zone US' };
 for (const k of Object.keys(LAB)) { const a = samples.filter(s => s.f[k]), b = samples.filter(s => !s.f[k]); if (a.length >= 5) report.par_confirmation.push({ variable: k, libelle: LAB[k], avec: stat(a), sans: stat(b), ecart_r: a.length && b.length ? +(stat(a).r_moyen - stat(b).r_moyen).toFixed(3) : null }); }
 report.par_confirmation.sort((x, y) => (y.ecart_r || 0) - (x.ecart_r || 0));
+{ const sorted = samples.slice().sort((a, b) => a.t - b.t), cut = sorted[Math.floor(sorted.length * 0.7)] ? sorted[Math.floor(sorted.length * 0.7)].t : 0;
+  const V = { 'Règles actuelles (toutes heures)': s => s.strict, '+ FVG M5 obligatoire': s => s.strict && s.f.fvg_m5, '+ pas de sweep PDH/PDL': s => s.strict && !s.f.sweep_jour, '+ FVG M5 et pas de sweep PDH/PDL': s => s.strict && s.f.fvg_m5 && !s.f.sweep_jour, 'Kill zones seulement (règles actuelles)': live };
+  report.variantes = Object.entries(V).map(([k, fn]) => ({ variante: k, tout: stat(samples.filter(fn)), periode_recente: stat(samples.filter(s => s.t >= cut && fn(s))) })); }
 for (let n = 0; n <= 5; n++) { const a = samples.filter(s => s.f.nb_confirmations === n); if (a.length) report.par_nombre[n] = stat(a); }
 
 /* ---------- 3. modèle : régression logistique, validation walk-forward ---------- */
@@ -70,16 +73,16 @@ if (rows.length >= 80) {
   for (let q = 0; q <= 0.7; q += 0.05) { const th = ps[Math.floor(q * (ps.length - 1))], sel = train.filter(s => prob(M, s) >= th); const r = stat(sel).r_moyen; if (sel.length >= 0.3 * train.length && r > best.r) best = { seuil: th, r }; }
   const tStrict = test.filter(s => s.strict), tStrictM = tStrict.filter(s => prob(M, s) >= best.seuil), tAllM = test.filter(s => prob(M, s) >= best.seuil);
   const A = stat(tStrict), C = stat(tStrictM), B = stat(tAllM), gain = C.n && A.n ? C.r_moyen - A.r_moyen : null;
-  const actif = gain != null && gain >= 0.1 && C.n >= 15 && C.r_moyen > 0;
+  const actif = gain != null && gain >= 0.15 && C.n >= 30 && C.r_moyen > 0; /* filtre seulement avec une preuve solide ; sinon la probabilité est juste affichée */
   const FM = fit(rows);
   const imp = FM.variables.map((k, j) => ({ variable: k, poids: +FM.poids[j].toFixed(3) })).sort((a, b) => Math.abs(b.poids) - Math.abs(a.poids));
-  const model = { ...FM, seuil: +best.seuil.toFixed(4), actif, base: stat(rows.filter(s => s.strict)).reussite || stat(rows).reussite, entraine_le: new Date().toISOString(), echantillons: rows.length };
+  const model = { ...FM, seuil: +best.seuil.toFixed(4), actif, affichage: true, base: stat(rows.filter(s => s.strict)).reussite || stat(rows).reussite, entraine_le: new Date().toISOString(), echantillons: rows.length };
   fs.writeFileSync(path.join(OUT, 'model.json'), JSON.stringify(model));
   report.modele = { actif, echantillons: { entrainement: train.length, test: test.length }, seuil: model.seuil,
     test: { regles_seules: A, regles_plus_modele: C, modele_sur_tous_les_setups: B }, gain_r_moyen: gain != null ? +gain.toFixed(3) : null,
-    decision: actif ? 'Modèle activé : il améliore le R moyen des signaux sur la période de test.' : 'Modèle non activé : pas d\'amélioration suffisante et fiable sur la période de test (gain < 0,1 R ou moins de 15 trades).',
+    decision: actif ? 'Modèle activé comme filtre : il améliore nettement le R moyen sur la période de test.' : `Modèle en observation : la probabilité est affichée dans les alertes, mais il ne filtre pas encore (gain sur le test ${gain != null ? (gain >= 0 ? '+' : '') + gain.toFixed(2) + ' R' : 'non mesurable'} sur ${C.n} trades ; il faut au moins +0,15 R sur 30 trades).`,
     importance: imp };
-} else report.modele = { actif: false, decision: `Pas assez de setups pour entraîner un modèle (${rows.length}, minimum 80).` };
+} else report.modele = { actif: false, affichage: false, decision: `Pas assez de setups pour entraîner un modèle (${rows.length}, minimum 80).` };
 report.limites = ['Historique M5 limité à 60 jours (Yahoo).', 'Biais macro et gamma absents du backtest : pas d\'historique gratuit.', 'Annonces économiques non filtrées dans le passé.', 'Exécution simulée au cours de clôture, sans spread ni glissement.', 'Une bougie qui touche le stop et un TP compte comme un stop (prudent).'];
 report.duree_s = +((Date.now() - T0) / 1000).toFixed(1);
 fs.writeFileSync(path.join(OUT, 'backtest.json'), JSON.stringify(report, null, 1));

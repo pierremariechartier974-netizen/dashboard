@@ -31,8 +31,8 @@ function detect(sym, A, ctx, news) {
   const why = r.why.slice();
   r.cands.forEach(c => { if (c.against) why.push('contre la structure HTF et le biais macro'); else if (!c.strict) why.push(`setup ${c.dir > 0 ? 'achat' : 'vente'} avec seulement ${c.f.nb_confirmations} confirmation(s) en plus`); });
   let best = r.cands.filter(c => c.strict);
+  if (MODEL && (MODEL.actif || MODEL.affichage)) best.forEach(c => c.p = ENGINE.predict(MODEL, c.f));
   if (MODEL && MODEL.actif) {
-    best.forEach(c => c.p = ENGINE.predict(MODEL, c.f));
     const low = best.filter(c => c.p < MODEL.seuil); low.forEach(c => why.push(`setup filtré par le modèle (probabilité ${Math.round(c.p * 100)} %)`));
     best = best.filter(c => c.p >= MODEL.seuil);
   }
@@ -103,7 +103,7 @@ async function send(tok, chat, text) { try { const r = await fetch(`https://api.
     msgs.push([`${C.name} : ${rec.sens} (${s.score} confirmations)`, '',
       `Entrée ≈ ${fmt(rec.entree, d)}`, `Stop ${fmt(rec.stop, d)} (écart ${fmt(s.risk, d)})`, `TP1 ${fmt(rec.tp1, d)} : 1R, 25 % puis break-even`, `TP2 ${fmt(rec.tp2, d)} : ${MIN_RR}R, 50 à 60 %`, `TP3 ${fmt(rec.tp3, d)} : ${fmt(s.rr3, 1)}R (${s.tp3.n}), reliquat`,
       `Taille ${fmt(rec.lots, rec.lots < 1 ? 3 : 2)} lot pour ${fmt(s.usd, 0)} $ de risque (${C.acct})`, '',
-      ...s.conf.map(c => '• ' + c), ...(s.p != null ? [`• Probabilité estimée par le modèle : ${Math.round(s.p * 100)} % (moyenne historique ${Math.round(MODEL.base * 100)} %)`] : []), '',
+      ...s.conf.map(c => '• ' + c), ...(s.p != null ? [`• Probabilité de TP2 estimée par le modèle : ${Math.round(s.p * 100)} % (moyenne historique ${Math.round(MODEL.base * 100)} %)${MODEL.actif ? '' : ', modèle en observation'}`] : []), '',
       N.next ? `Prochaine annonce forte ${N.next.cur} : ${N.next.title}, ${hm(N.next.t)}` : 'Pas d\'annonce forte prévue',
       `Prix Yahoo en léger différé : vérifie ta plateforme et ta confirmation M5 avant d'entrer.`,
       'Scanner : https://pierremariechartier974-netizen.github.io/dashboard/scanner/'].join('\n'));
