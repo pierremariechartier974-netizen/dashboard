@@ -16,7 +16,8 @@ import macro_dashboard as M
 ASSETS = {  # symbole : (ticker Yahoo M5/H1, décimales)
     "XAUUSD": ("GC=F", 2), "EURUSD": ("EURUSD=X", 5), "GER40": ("^GDAXI", 1), "BTCUSD": ("BTC-USD", 0),
 }
-WINDOWS = [(4, 11, "session asiatique"), (11, 14, "kill zone de Londres"), (15.5, 16, "briefing avant New York"), (16, 24, "session de New York"), (0, 1, "session de New York")]
+# (début, fin, nom, setups) : hors kill zone de Londres l'après-midi, seules les zones sont envoyées (setups perdants en backtest)
+WINDOWS = [(4, 11, "session asiatique", True), (11, 14, "kill zone de Londres", True), (14, 16, "session de Londres (après-midi)", False), (16, 24, "session de New York", True), (0, 1, "session de New York", True)]
 PAGES = "https://pierremariechartier974-netizen.github.io/dashboard/data.json"
 
 
@@ -49,7 +50,7 @@ def main():
     active = [] if not (win or force) else (["BTCUSD"] if weekend else list(ASSETS))
     wanted = sorted(set(active) | open_syms)
     data = {"maintenant": int(now.timestamp() * 1000), "fenetre": win[2] if win else None, "week_end": weekend,
-            "actifs_scannes": active, "actifs": {}, "annonces": [], "contexte": None}
+            "actifs_scannes": active, "setups": bool(win[3]) if win else bool(force), "actifs": {}, "annonces": [], "contexte": None}
     if not wanted:
         json.dump(data, open(out_path, "w"))
         print(f"Hors fenêtre ({now:%H:%M} à La Réunion) et aucun signal ouvert : rien à faire.", file=sys.stderr)

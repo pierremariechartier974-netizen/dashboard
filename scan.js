@@ -130,8 +130,29 @@ function openings(msgs) {
     }
   }
 }
+/* alerte quand le prix arrive sur une zone, pendant toutes les sessions suivies (une fois par zone et par jour) */
+function zoneAlerts(msgs) {
+  for (const sym of IN.actifs_scannes || []) {
+    const X = sdFor(sym); if (!X || !X.sd) continue;
+    const A = IN.actifs[sym]; if (!A || now - A.m5[A.m5.length - 1][0] > 40 * 60e3) continue;
+    const { sd, P, d } = X, a = sd.atr, C = CFG[sym], ctx = IN.contexte && IN.contexte.actifs ? IN.contexte.actifs[sym] : null;
+    const asie = {}; sd.liq.forEach(q => { if (q.name === 'AH' || q.name === 'AL') asie[q.name] = q.p; });
+    for (const z of sd.zones) {
+      const sup = z.type === 'supply', dist = sup ? z.lo - P : P - z.hi, inside = P >= z.lo && P <= z.hi;
+      if (!inside && (dist < 0 || dist > 0.3 * a)) continue;
+      const key = `${jourR(now)}|zone|${sym}|${z.type}|${z.lo.toFixed(d)}`; if (ETAT[key]) continue; ETAT[key] = now;
+      const plus = [z.fresh ? 'zone fraîche' : `retestée ${z.touches}×`, z.fvg ? 'FVG' : null, z.multi ? 'vue en H1 et H4' : null,
+        [asie.AH, asie.AL].some(p => p && p >= z.lo - 0.25 * a && p <= z.hi + 0.25 * a) ? 'alignée sur le haut/bas asiatique' : null,
+        ctx && ctx.gamma ? (ctx.gamma.murs.find(w => w.prix >= z.lo - 0.15 * sd.atrD && w.prix <= z.hi + 0.15 * sd.atrD) || {}).name ? 'confluence gamma' : null : null].filter(Boolean);
+      const stop = sup ? z.hi + 0.1 * a : z.lo - 0.1 * a, e = sup ? z.lo : z.hi, risk = Math.abs(e - stop), tp2 = e + (sup ? -2 : 2) * risk, bias = ctx && ctx.biais ? ctx.biais.score : 0;
+      msgs.push([`${C.name} : prix ${inside ? 'dans' : 'proche de'} la ${sup ? 'supply' : 'demand'} ${z.tf} ${fmt(z.lo, d)} – ${fmt(z.hi, d)} (prix ${fmt(P, d)})`, plus.length ? 'Atouts : ' + plus.join(', ') : '',
+        `Scénario : ${sup ? 'vente' : 'achat'} seulement après un CHoCH M5 dans la zone, idéalement avec un FVG M5.`, `Repères : entrée ≈ ${fmt(e, d)}, stop ≈ ${fmt(stop, d)}, TP 2R ≈ ${fmt(tp2, d)}.`,
+        bias * (sup ? -1 : 1) <= -0.35 ? 'Attention : contre le biais macro.' : '', IN.setups === false ? 'Hors des horaires de signaux automatiques : à toi de valider sur ta plateforme.' : 'Le scan t\'enverra le signal complet si le setup se confirme.'].filter(Boolean).join('\n'));
+    }
+  }
+}
 function briefing(msgs) {
-  const mn = hhmm(now), sess = mn >= 630 && mn < 660 ? { k: 'londres', n: 'kill zone de Londres (11h–14h)' } : mn >= 930 && mn < 960 ? { k: 'newyork', n: 'session de New York (16h–01h)' } : null;
+  const mn = hhmm(now), sess = mn >= 240 && mn < 270 ? { k: 'asie', n: 'session asiatique (04h–11h)' } : mn >= 630 && mn < 660 ? { k: 'londres', n: 'kill zone de Londres (11h–14h)' } : mn >= 930 && mn < 960 ? { k: 'newyork', n: 'session de New York (16h–01h)' } : null;
   if (!sess) return; const key = `${jourR(now)}|briefing|${sess.k}`; if (ETAT[key]) return;
   const lines = [`Briefing avant la ${sess.n}`, ''];
   for (const sym of IN.actifs_scannes || []) {
@@ -151,9 +172,9 @@ function briefing(msgs) {
 }
 
 (async () => {
-  const status = { le: now, fenetre: IN.fenetre, actifs: {} }, msgs = [];
+  const status = { le: now, fenetre: IN.fenetre, setups: IN.setups !== false, actifs: {} }, msgs = [];
   for (const s of hist.filter(x => x.statut === 'ouvert')) { const r = track(s); if (r) msgs.push(`${CFG[s.symbole].name} ${s.sens} du ${hm(s.t)} : ${r.msg}${s.statut === 'clos' ? ` (${s.r > 0 ? '+' : ''}${fmt(s.r, 2)} R)` : ''}`); }
-  for (const sym of IN.actifs_scannes || []) {
+  for (const sym of IN.setups === false ? [] : IN.actifs_scannes || []) {
     const A = IN.actifs[sym]; if (!A) { status.actifs[sym] = 'bougies indisponibles'; continue; }
     const N = newsFor(sym), r = detect(sym, A, IN.contexte, N);
     if (!r.setup) { status.actifs[sym] = r.reason; continue; }
@@ -170,7 +191,9 @@ function briefing(msgs) {
       `Prix Yahoo en léger différé : vérifie ta plateforme et ta confirmation M5 avant d'entrer.`,
       'Scanner : https://pierremariechartier974-netizen.github.io/dashboard/scanner/'].join('\n'));
   }
+  if (IN.setups === false) for (const sym of IN.actifs_scannes || []) status.actifs[sym] = 'zones seulement (pas de signaux automatiques à cette heure)';
   try { briefing(msgs); } catch (e) { console.error('[briefing]', e.message); }
+  try { zoneAlerts(msgs); } catch (e) { console.error('[zones]', e.message); }
   try { openings(msgs); } catch (e) { console.error('[opening]', e.message); }
   for (const k of Object.keys(ETAT)) if (now - (Object.values(ETAT[k]).find(v => typeof v === 'number') || ETAT[k]) > 7 * 864e5) delete ETAT[k];
   fs.writeFileSync(ETAT_F, JSON.stringify(ETAT));
