@@ -65,6 +65,10 @@ function choch(B, from, k = 2) {
           `Stop ${fmt(sl)} (écart ${fmt(risk)}, contre ${fmt(risk0)} au signal).`,
           `TP1 ${fmt(S.tp1)} (${rr(S.tp1).toFixed(1)} R) · TP2 ${fmt(S.tp2)} (${rr(S.tp2).toFixed(1)} R) · TP3 ${fmt(S.tp3)} (${rr(S.tp3).toFixed(1)} R)`,
           lots ? `Taille ≈ ${lots.toFixed(lots < 1 ? 3 : 2)} lot pour garder 1 % de risque avec ce stop.` : `Garde 1 % de risque : ajuste la taille au nouvel écart de stop.`, 'Prix Yahoo en léger différé : vérifie sur ta plateforme.'].join('\n'));
+        try {
+          const EX = require('./executor.js');
+          if (EX.CONF.actif) { const r = await EX.execute(S, { e, sl, tp1: S.tp1, tp2: S.tp2, tp3: S.tp3 }); await tg(r.ok ? `Ordre passé automatiquement (compte ${EX.CONF.compte_reel ? 'RÉEL' : 'démo'} ${EX.CONF.compte_id}) : ${r.msg}` : `Pas d'ordre automatique : ${r.msg}.`); }
+        } catch (err) { await tg(`Exécution automatique impossible : ${err.message}${/TOKEN|token/.test(err.message) ? '. Le jeton cTrader a sans doute expiré : refais l\'étape « Playground » et mets à jour le secret CTRADER_ACCESS_TOKEN.' : ''}`); }
         return;
       }
     }

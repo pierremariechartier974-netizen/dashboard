@@ -173,7 +173,8 @@ function briefing(msgs) {
 
 (async () => {
   const status = { le: now, fenetre: IN.fenetre, setups: IN.setups !== false, actifs: {} }, msgs = [];
-  for (const s of hist.filter(x => x.statut === 'ouvert')) { const r = track(s); if (r) msgs.push(`${CFG[s.symbole].name} ${s.sens} du ${hm(s.t)} : ${r.msg}${s.statut === 'clos' ? ` (${s.r > 0 ? '+' : ''}${fmt(s.r, 2)} R)` : ''}`); }
+  const toBE = [];
+  for (const s of hist.filter(x => x.statut === 'ouvert')) { const before = s.etapes || 0; const r = track(s); if (before < 1 && (s.etapes || 0) >= 1 && s.statut === 'ouvert') toBE.push(s); if (r) msgs.push(`${CFG[s.symbole].name} ${s.sens} du ${hm(s.t)} : ${r.msg}${s.statut === 'clos' ? ` (${s.r > 0 ? '+' : ''}${fmt(s.r, 2)} R)` : ''}`); }
   for (const sym of IN.setups === false ? [] : IN.actifs_scannes || []) {
     const A = IN.actifs[sym]; if (!A) { status.actifs[sym] = 'bougies indisponibles'; continue; }
     const N = newsFor(sym), r = detect(sym, A, IN.contexte, N);
@@ -199,12 +200,14 @@ function briefing(msgs) {
   fs.writeFileSync(ETAT_F, JSON.stringify(ETAT));
   if (process.env.TELEGRAM_TOKEN && !process.env.TELEGRAM_CHAT_ID && !fs.existsSync(CHAT)) await tg(null);
   if (process.env.TELEGRAM_TEST === 'true') msgs.push('Test du scanner SDO : la liaison GitHub → Telegram fonctionne.');
+  try { const EX = require('./executor.js'); if (EX.ready()) for (const s of toBE) { const n = await EX.breakEven(s.cle); if (n) msgs.push(`${CFG[s.symbole].name} ${s.sens} : TP1 atteint, stop déplacé au point d'entrée sur ${n} position(s) du compte ${EX.CONF.compte_reel ? 'réel' : 'démo'}.`); } } catch (e) { msgs.push('Break-even automatique impossible : ' + e.message); }
   for (const m of msgs) await tg(m);
   /* lance la veille M5 / M3 / M1 pour chaque nouveau signal (workflow veille.yml) */
   for (const s of hist.filter(x => x.statut === 'ouvert' && x.t >= now - 20 * 6e4 && !x.veille)) {
     s.veille = now;
     if (!process.env.GITHUB_TOKEN || !process.env.GITHUB_REPOSITORY) { console.error('[veille] pas de jeton GitHub'); continue; }
-    const sig = { cle: s.cle, symbole: s.symbole, sens: s.sens, entree: s.entree, stop: s.stop, tp1: s.tp1, tp2: s.tp2, tp3: s.tp3, zone: s.zone, fvg: s.fvg, decalage: s.decalage, t: s.t, lots: s.lots, type: s.type || 'SDO' };
+    const sig = { cle: s.cle, symbole: s.symbole, sens: s.sens, entree: s.entree, stop: s.stop, tp1: s.tp1, tp2: s.tp2, tp3: s.tp3, zone: s.zone, fvg: s.fvg, decalage: s.decalage, t: s.t, lots: s.lots, type: s.type || 'SDO',
+      annonces: (IN.annonces || []).filter(e => e.imp === 'High' && CFG[s.symbole].curs.includes(e.cur) && e.t > now - 15 * 6e4 && e.t < now + 3 * 36e5).map(e => e.t), eurusd: IN.contexte && IN.contexte.actifs && IN.contexte.actifs.EURUSD ? IN.contexte.actifs.EURUSD.prix_reference : 1.08 };
     try { const r = await fetch(`https://api.github.com/repos/${process.env.GITHUB_REPOSITORY}/actions/workflows/veille.yml/dispatches`, { method: 'POST', headers: { authorization: 'Bearer ' + process.env.GITHUB_TOKEN, accept: 'application/vnd.github+json', 'content-type': 'application/json' }, body: JSON.stringify({ ref: 'main', inputs: { signal: JSON.stringify(sig) } }) }); console.error('[veille]', s.symbole, r.status); } catch (e) { console.error('[veille]', e.message); }
   }
   const closed = hist.filter(h => h.statut === 'clos' && h.issue !== 'expiré');

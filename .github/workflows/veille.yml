@@ -8,7 +8,7 @@ on:
         required: true
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   veille:
@@ -16,8 +16,24 @@ jobs:
     timeout-minutes: 70
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
       - run: node veille.js "$SIGNAL"
         env:
           SIGNAL: ${{ inputs.signal }}
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          CTRADER_CLIENT_ID: ${{ secrets.CTRADER_CLIENT_ID }}
+          CTRADER_CLIENT_SECRET: ${{ secrets.CTRADER_CLIENT_SECRET }}
+          CTRADER_ACCESS_TOKEN: ${{ secrets.CTRADER_ACCESS_TOKEN }}
+      - name: Enregistrer les exécutions
+        if: always()
+        run: |
+          git config user.name "scanner-sdo"
+          git config user.email "scanner-sdo@users.noreply.github.com"
+          git add signals/executions.json 2>/dev/null || true
+          if ! git diff --cached --quiet; then
+            git commit -m "Exécution : nouvel ordre"
+            for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
+          fi

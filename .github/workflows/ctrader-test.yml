@@ -1,0 +1,33 @@
+name: Test cTrader
+
+on:
+  workflow_dispatch:
+    inputs:
+      action:
+        description: "Test à lancer"
+        type: choice
+        options: [comptes, symboles, ordre_test]
+        default: comptes
+      compte:
+        description: "Numéro du compte cTrader (pour symboles et ordre_test)"
+        required: false
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: node ctrader_test.js "${{ inputs.action }}" "${{ inputs.compte }}"
+        env:
+          CTRADER_CLIENT_ID: ${{ secrets.CTRADER_CLIENT_ID }}
+          CTRADER_CLIENT_SECRET: ${{ secrets.CTRADER_CLIENT_SECRET }}
+          CTRADER_ACCESS_TOKEN: ${{ secrets.CTRADER_ACCESS_TOKEN }}
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}

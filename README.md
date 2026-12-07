@@ -54,3 +54,7 @@ Lance le script sur ton ordinateur, puis glisse le dossier `site` sur app.netlif
 - **Yahoo Finance bloque parfois les serveurs GitHub.** Le script bascule alors sur Stooq ou FRED. Les sources en échec sont listées en bas de la page.
 - **Ta lecture et la case « événement »** sont enregistrées dans le navigateur de chaque appareil.
 - Les seuils des signaux sont dans `macro_dashboard.py`, fonction `assemble`.
+
+## Exécution automatique sur cTrader (compte démo d'abord)
+
+`ctrader.js` (Open API, JSON sur WebSocket), `executor.js` (ordres et garde-fous) et `execution.json` (réglages). Quand la veille trouve une « entrée propre », le bot ouvre 3 positions (25 / 55 / 20 %) avec le même stop et les TP1/TP2/TP3, pour 1 % du solde du compte. Après le TP1, le scan déplace le stop au point d'entrée. Garde-fous : compte démo uniquement tant que `demo_seulement` est vrai, 3 trades par jour au maximum, arrêt après 2 stops consécutifs, perte du jour limitée à 2 %, pas d'ordre autour des annonces fortes. Secrets GitHub nécessaires : `CTRADER_CLIENT_ID`, `CTRADER_CLIENT_SECRET`, `CTRADER_ACCESS_TOKEN`. Le workflow « Test cTrader » vérifie la liaison (comptes, symboles, ordre test sur démo).

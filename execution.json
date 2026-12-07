@@ -1,0 +1,18 @@
+{
+  "actif": false,
+  "compte_id": null,
+  "compte_reel": false,
+  "demo_seulement": true,
+  "risque_pct": 1,
+  "max_trades_jour": 3,
+  "stop_apres_sl_consecutifs": 2,
+  "perte_max_jour_pct": 2,
+  "repartition": [0.25, 0.55, 0.2],
+  "actifs_autorises": ["XAUUSD", "EURUSD", "GER40", "BTCUSD"],
+  "symboles": {
+    "XAUUSD": ["XAUUSD", "GOLD", "XAUUSD.cash"],
+    "EURUSD": ["EURUSD"],
+    "GER40": ["GER40", "GER40.cash", "DE40", "DAX40", "GER30", "DE30"],
+    "BTCUSD": ["BTCUSD", "BTCUSDT", "BITCOIN"]
+  }
+}
