@@ -11,8 +11,8 @@
    "libelle": "pas de : Sweep PDH/PDL"
   }
  ],
- "mis_a_jour_le": "2026-12-07T04:04:19.285Z",
- "version_variables": 2,
+ "mis_a_jour_le": "2026-12-07T04:21:38.848Z",
+ "version_variables": 3,
  "versions": [
   {
    "date": "2026-12-06",
@@ -43,6 +43,29 @@
     "r_moyen": 0.53,
     "r_total": 2.65,
     "stops": 2
+   },
+   "motif": "refusées : pas assez meilleures sur la période de test"
+  },
+  {
+   "date": "2026-12-07",
+   "proposees": [
+    "pas de : Sweep de liquidité",
+    "Pente EMA50 H4 dans le sens requis"
+   ],
+   "adoptees": false,
+   "test_actuelles": {
+    "n": 42,
+    "reussite": 0.286,
+    "r_moyen": 0.016,
+    "r_total": 0.68,
+    "stops": 23
+   },
+   "test_proposees": {
+    "n": 20,
+    "reussite": 0.2,
+    "r_moyen": -0.214,
+    "r_total": -4.28,
+    "stops": 13
    },
    "motif": "refusées : pas assez meilleures sur la période de test"
   }
