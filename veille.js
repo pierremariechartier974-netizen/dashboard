@@ -13,8 +13,15 @@ const sleep = ms => new Promise(r => setTimeout(r, ms));
 
 async function tg(text) {
   const tok = process.env.TELEGRAM_TOKEN, f = path.join('signals', 'telegram_chat.txt'), chat = process.env.TELEGRAM_CHAT_ID || (fs.existsSync(f) ? fs.readFileSync(f, 'utf8').trim() : '');
-  console.error('[message]', text.split('\n')[0]); if (!tok || !chat) return;
-  try { await fetch(`https://api.telegram.org/bot${tok}/sendMessage`, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ chat_id: chat, text, disable_web_page_preview: true }) }); } catch (e) { console.error(e.message); }
+  console.error('[message]', text.split('\n')[0]); if (!tok || !chat) { console.error('[telegram] pas de token ou de chat'); return false; }
+  /* envoi vérifié : jusqu'à 4 essais, le résultat est écrit dans le journal du workflow */
+  for (let i = 1; i <= 4; i++) {
+    try { const r = await fetch(`https://api.telegram.org/bot${tok}/sendMessage`, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ chat_id: chat, text, disable_web_page_preview: true }) }); const j = await r.json().catch(() => ({}));
+      if (r.ok && j.ok) { console.error('[telegram] envoyé (message', j.result && j.result.message_id, ')'); return true; } console.error('[telegram] échec', r.status, j.description || ''); }
+    catch (e) { console.error('[telegram] erreur', e.message); }
+    await new Promise(r => setTimeout(r, 3000 * i));
+  }
+  return false;
 }
 async function m1() {
   for (const host of ['query1', 'query2']) {
@@ -40,7 +47,7 @@ function choch(B, from, k = 2) {
 
 (async () => {
   if (!ticker) return console.error('Signal invalide');
-  const r0 = Math.abs(S.entree - S.stop), ideal = S.fvg || S.zone || (dir < 0 ? [S.entree, S.entree + 0.35 * r0] : [S.entree - 0.35 * r0, S.entree]), src = S.fvg ? 'FVG M5' : S.type === 'OR' ? 'autour du 50 % de l\'OPR' : 'zone du signal', risk0 = Math.abs(S.entree - S.stop), nm = NAME[S.symbole] || S.symbole;
+  const r0 = Math.abs(S.entree - S.stop), ideal = S.zone && S.fvg ? [Math.min(S.zone[0], S.fvg[0]), Math.max(S.zone[1], S.fvg[1])] : S.zone || S.fvg || (dir < 0 ? [S.entree, S.entree + 0.35 * r0] : [S.entree - 0.35 * r0, S.entree]), src = S.zone ? 'zone complète' : S.fvg ? 'FVG M5' : S.type === 'OR' ? 'autour du 50 % de l\'OPR' : 'zone du signal', risk0 = Math.abs(S.entree - S.stop), nm = NAME[S.symbole] || S.symbole;
   console.error('[veille]', nm, S.sens, 'zone', ideal, src);
   let inZone = -1, said = false, last = 0, k = 0, parti = false;
   while (Date.now() - T0 < DUREE) {
@@ -50,10 +57,10 @@ function choch(B, from, k = 2) {
     for (; k < B.length; k++) {
       const b = B[k];
       if (dir < 0 ? b.c > S.stop : b.c < S.stop) { await tg(`Setup annulé · ${nm} ${S.sens} : clôture au-delà de l'invalidation (${fmt(S.stop)}) avant confirmation. Pas de trade.\nSi une bougie H1 clôture au-delà de la zone, elle passe en zone flip (ancienne ${dir < 0 ? 'supply, support' : 'demand, résistance'}) : je la garde en mémoire et je te la ressignale si le prix revient la tester.`); return; }
-      if (inZone < 0 && (dir < 0 ? b.l <= S.tp1 : b.h >= S.tp1)) { if (!parti) { parti = true; await tg(`${nm} ${S.sens} : le prix est parti (${fmt(S.tp1)} atteint) sans revenir dans la zone d'entrée. Ne cours pas après : je reste en veille jusqu'à la fin de la session au cas où il revient dans la zone.`); } continue; }
+      if (inZone < 0 && (dir < 0 ? b.l <= S.tp1 : b.h >= S.tp1)) { parti = true; continue; }
       if (inZone < 0 && (dir < 0 ? b.h >= ideal[0] : b.l <= ideal[1])) inZone = k;
     }
-    if (inZone >= 0 && !said) { said = true; await tg(`${nm} ${S.sens} : prix dans la zone d'entrée (${fmt(ideal[0])} – ${fmt(ideal[1])}). Pas encore confirmé : j'attends le CHoCH M1.`); }
+    if (inZone >= 0 && !said) { said = true; console.error('[veille] prix dans la zone d\'entrée'); }
     if (inZone >= 0) {
       const c1 = choch(B, inZone);
       if (c1) {
@@ -65,7 +72,7 @@ function choch(B, from, k = 2) {
         const risk = Math.abs(e - sl), rr = t => Math.abs(t - e) / risk, lots = S.lots ? S.lots * risk0 / risk : null;
         const tp1 = e + dir * risk, tp2 = rr(S.tp2) >= 2 && (dir > 0 ? S.tp2 > e : S.tp2 < e) ? S.tp2 : e + dir * 2 * risk, tp3 = (dir > 0 ? S.tp3 > tp2 : S.tp3 < tp2) ? S.tp3 : null;
         const pr = v => +v.toFixed(d);
-        await tg([`${dir > 0 ? '🟢 BUY NOW' : '🔴 SELL NOW'} · ${nm} (${S.symbole})`, 'Signal confirmé M1', '',
+        await tg([`${dir > 0 ? '🟢🟢 BUY NOW 🟢🟢' : '🔴🔴 SELL NOW 🔴🔴'}`, `${nm} (${S.symbole}) : ${dir > 0 ? 'ACHÈTE' : 'VENDS'} MAINTENANT`, 'Confirmé en M1', '',
           `Entrée ≈ ${fmt(e)}`, `Stop ${fmt(sl)} (écart ${fmt(risk)})`,
           `TP1 ${fmt(tp1)} : 1R, 25 % puis break-even`, `TP2 ${fmt(tp2)} : ${rr(tp2).toFixed(1).replace('.', ',')}R, 50 à 60 %`, tp3 ? `TP3 ${fmt(tp3)} : ${rr(tp3).toFixed(1).replace('.', ',')}R${S.cible3 ? ' (' + S.cible3 + ')' : ''}, reliquat` : 'TP3 : laisse courir le reliquat sur la prochaine liquidité',
           lots ? `Taille ≈ ${lots.toFixed(lots < 1 ? 3 : 2)} lot pour 1 % de risque${S.compte ? ' (' + S.compte + ')' : ''}` : 'Taille : 1 % de risque sur cet écart de stop', '',

@@ -100,6 +100,17 @@ const jourR = t => new Intl.DateTimeFormat('en-CA', { timeZone: 'Indian/Reunion'
 const hhmm = t => { const p = new Intl.DateTimeFormat('en-GB', { timeZone: 'Indian/Reunion', hour: '2-digit', minute: '2-digit', hour12: false }).formatToParts(t); return (+p.find(x => x.type === 'hour').value % 24) * 60 + +p.find(x => x.type === 'minute').value; };
 const sdCache = {};
 function sdFor(sym) { if (sym in sdCache) return sdCache[sym]; const A = IN.actifs[sym]; if (!A || !A.h1 || !A.m5 || A.m5.length < 2) return sdCache[sym] = null; const h1 = toBars(A.h1), P = A.m5[A.m5.length - 1][4]; return sdCache[sym] = { sd: SDO.analyze(h1, P), P, d: A.decimales }; }
+
+/* mémoire des zones déjà signalées : une zone qui recoupe une zone déjà envoyée (même actif, même sens) n'est pas renvoyée.
+   Clés : zv|actif|type|bas|haut (message envoyé, 5 jours) et vz|actif|type|bas|haut|fin (veille en cours jusqu'à fin) */
+function recoupe(prefix, sym, type, lo, hi, tol, maxAge) {
+  return Object.keys(ETAT).some(k => {
+    const p = k.split('|'); if (p[0] !== prefix || p[1] !== sym || p[2] !== type) return false;
+    const a = +p[3], b = +p[4]; if (!isFinite(a) || !isFinite(b)) return false;
+    if (prefix === 'vz' ? now > +p[5] : now - ETAT[k] > maxAge) return false;
+    return lo <= b + tol && hi >= a - tol;
+  });
+}
 const POTS = [];
 /* session en cours : la veille dure jusqu'à sa fin ; un même setup n'est proposé qu'une fois par session */
 const SESS = (IN.sessions || []).find(s => now >= s.debut && now < s.fin) || null;
@@ -148,7 +159,7 @@ function zoneAlerts(msgs) {
     for (const z of sd.zones) {
       const sup = z.type === 'supply', dist = sup ? z.lo - P : P - z.hi, inside = P >= z.lo && P <= z.hi;
       if (!inside && (dist < 0 || dist > 0.3 * a)) continue;
-      const key = `zone|${sym}|${z.type}|${z.lo.toFixed(d)}`; if (ETAT[key] && now - ETAT[key] < MEMOIRE_J * 864e5) continue;
+      const key = `zv|${sym}|${z.type}|${z.lo.toFixed(d)}|${z.hi.toFixed(d)}`; if (recoupe('zv', sym, z.type, z.lo, z.hi, 0.1 * a, MEMOIRE_J * 864e5)) continue;
       /* note de la zone (mêmes critères que les setups) : seules les zones 4 et 5 étoiles sont envoyées */
       const dirZ = sup ? -1 : 1, FB = ENGINE.fibCheck(z, dirZ, sd); if (z.flip && !FB.hit) continue;
       const h1b = toBars(A.h1 || []), b4 = h1b.length > 200 ? ENGINE.lastBOS(SDO.resample(h1b, 4), 2) : 0, I = h1b.length > 200 ? ENGINE.htf(h1b, SDO.resample(h1b, 4)) : null;
@@ -162,9 +173,9 @@ function zoneAlerts(msgs) {
         [asie.AH, asie.AL].some(p => p && p >= z.lo - 0.25 * a && p <= z.hi + 0.25 * a) ? 'alignée sur le haut/bas asiatique' : null,
         ctx && ctx.gamma ? (ctx.gamma.murs.find(w => w.prix >= z.lo - 0.15 * sd.atrD && w.prix <= z.hi + 0.15 * sd.atrD) || {}).name ? 'confluence gamma' : null : null].filter(Boolean);
       const stop = sup ? z.hi + 0.1 * a : z.lo - 0.1 * a, e = sup ? z.lo : z.hi, risk = Math.abs(e - stop), tp2 = e + (sup ? -2 : 2) * risk, bias = ctx && ctx.biais ? ctx.biais.score : 0;
-      msgs.push([`ZONE ${ETz.txt} · ${C.name} : prix ${inside ? 'dans' : 'proche de'} la ${z.flip ? 'zone flip (' + (sup ? 'résistance' : 'support') + ')' : sup ? 'supply' : 'demand'} ${z.tf} ${fmt(z.lo, d)} – ${fmt(z.hi, d)} (prix ${fmt(P, d)})`, `Note ${ETz.n}/5 : ${ETz.raisons.join(', ')}`, plus.length ? 'Atouts : ' + plus.join(', ') : '', ...IMz.lignes.map(l => '◦ ' + l),
+      msgs.push([`⚠️ ZONE EN APPROCHE ${ETz.txt} · ${C.name} ${sup ? 'VENTE' : 'ACHAT'}`, `ATTENTE DE CONFIRMATION, ne rentre pas encore.`, '', `Prix ${inside ? 'dans' : 'proche de'} la ${z.flip ? 'zone flip (' + (sup ? 'résistance' : 'support') + ')' : sup ? 'supply' : 'demand'} ${z.tf} ${fmt(z.lo, d)} – ${fmt(z.hi, d)} (prix ${fmt(P, d)})`, `Note ${ETz.n}/5 : ${ETz.raisons.join(', ')}`, plus.length ? 'Atouts : ' + plus.join(', ') : '', ...IMz.lignes.map(l => '◦ ' + l),
         `Scénario : ${sup ? 'vente' : 'achat'} seulement après un CHoCH M5 dans la zone, idéalement avec un FVG M5.`, `Repères : entrée ≈ ${fmt(e, d)}, stop ≈ ${fmt(stop, d)}, TP 2R ≈ ${fmt(tp2, d)}.`,
-        bias * (sup ? -1 : 1) <= -0.35 ? 'Attention : contre le biais macro.' : '', IN.setups === false ? 'Hors des horaires de signaux automatiques : à toi de valider sur ta plateforme.' : 'Pas encore de setup : si un CHoCH M5 apparaît dans la zone, je t\'envoie le setup potentiel. Je ne te renverrai pas cette zone.'].filter(Boolean).join('\n'));
+        bias * (sup ? -1 : 1) <= -0.35 ? 'Attention : contre le biais macro.' : '', IN.setups === false ? 'Hors des horaires de signaux automatiques : à toi de valider sur ta plateforme.' : 'Je surveille la réaction en M5, M3 et M1. Quand c\'est le moment, tu recevras un message 🟢 BUY NOW ou 🔴 SELL NOW. Je ne te renverrai pas cette zone.'].filter(Boolean).join('\n'));
     }
   }
 }
@@ -210,17 +221,21 @@ function briefing(msgs) {
     const ET = ENGINE.etoiles(s.f);
     if (ET.n < MIN_ETOILES) { status.actifs[sym] = `setup ${s.dir > 0 ? 'achat' : 'vente'} ${ET.n}/5 non envoyé (minimum ${MIN_ETOILES}/5)${ET.raisons.length ? ' : ' + ET.raisons.join(', ') : ''}`; continue; }
     /* une zone déjà proposée n'est pas renvoyée tant qu'elle n'a pas été confirmée ou cassée (mémoire de quelques jours) */
-    const pk = `potentiel|${key}`;
-    if (hist.some(h => h.cle === key && now - h.t < 4 * 36e5) || (ETAT[pk] && now - ETAT[pk] < MEMOIRE_J * 864e5)) { status.actifs[sym] = 'setup déjà proposé sur cette zone : pas de doublon'; continue; }
-    ETAT[pk] = now; ETAT[`zone|${sym}|${s.zone.type || (s.dir > 0 ? 'demand' : 'supply')}|${s.zone.lo.toFixed(d)}`] = now; /* pas d'alerte de zone en doublon */
+    const ztype = s.dir > 0 ? 'demand' : 'supply', zlo = s.zone.lo, zhi = s.zone.hi, tolZ = 0.1 * (s.risk || 0);
+    /* une seule veille à la fois sur une même zone, et pas de nouvelle veille sur une zone déjà confirmée récemment */
+    if (recoupe('vz', sym, ztype, zlo, zhi, tolZ, 0) || hist.some(h => h.symbole === sym && h.zone && (h.sens === 'ACHAT') === (s.dir > 0) && now - h.t < 12 * 36e5 && zlo <= h.zone[1] && zhi >= h.zone[0])) { status.actifs[sym] = 'veille déjà en cours ou signal déjà donné sur cette zone'; continue; }
+    const dejaAnnoncee = recoupe('zv', sym, ztype, zlo, zhi, tolZ, MEMOIRE_J * 864e5);
+    ETAT[`vz|${sym}|${ztype}|${zlo.toFixed(d)}|${zhi.toFixed(d)}|${FIN_VEILLE}`] = now;
+    if (!dejaAnnoncee) ETAT[`zv|${sym}|${ztype}|${zlo.toFixed(d)}|${zhi.toFixed(d)}`] = now;
     const rec = { cle: key, t: now, symbole: sym, sens: s.dir > 0 ? 'ACHAT' : 'VENTE', entree: +s.e.toFixed(d), stop: +s.sl.toFixed(d), tp1: +s.tp1.toFixed(d), tp2: +s.tp2.toFixed(d), tp3: +s.tp3.p.toFixed(d), cible3: s.tp3.n, lots: +s.lots.toFixed(s.lots < 1 ? 3 : 2), zone: [+s.zone.lo.toFixed(d), +s.zone.hi.toFixed(d)], fvg: s.fvgZone ? [+s.fvgZone.lo.toFixed(d), +s.fvgZone.hi.toFixed(d)] : null, decalage: A.decalage || 0, confirmations: s.conf, indicateurs: s.ind || [], v: ENGINE.FEATVER, score: s.score, proba: s.p != null ? +s.p.toFixed(3) : null, variables: s.f, fenetre: IN.fenetre, compte: CFG[sym].acct, usd: s.usd, fin_veille: FIN_VEILLE };
-    status.actifs[sym] = `SETUP POTENTIEL ${rec.sens} (veille en cours)`;
+    status.actifs[sym] = `zone ${rec.sens} annoncée, veille M1 en cours`;
     const C = CFG[sym], ideal = rec.fvg || rec.zone;
     rec.etoiles = ET.n;
-    msgs.push([`SETUP POTENTIEL ${ET.txt} · ${C.name} ${rec.sens}`, `Note ${ET.n}/5 : ${ET.raisons.join(', ')}`, '',
+    if (dejaAnnoncee) { status.actifs[sym] = `réaction sur la zone déjà annoncée : veille M1 lancée (${rec.sens})`; POTS.push(rec); continue; }
+    msgs.push([`⚠️ ZONE ${ET.txt} · ${C.name} ${rec.sens}`, `ATTENTE DE CONFIRMATION, ne rentre pas encore.`, `Note ${ET.n}/5 : ${ET.raisons.join(', ')}`, '',
       `${rec.sens === 'VENTE' ? 'Supply' : 'Demand'} ${s.zone.tf} ${fmt(rec.zone[0], d)} – ${fmt(rec.zone[1], d)} avec CHoCH M5 : le setup se forme, rien n'est encore confirmé.`,
       ...s.conf.map(c => '• ' + c), ...(s.ind || []).map(c => '◦ ' + c), ...(s.p != null ? [`• Probabilité de TP2 estimée par le modèle : ${Math.round(s.p * 100)} % (moyenne historique ${Math.round(MODEL.base * 100)} %)${MODEL.actif ? '' : ', modèle en observation'}`] : []), '',
-      `Je surveille maintenant en M5, M3 et M1 jusqu'à la fin de la session (${hFin}).`, `Signal ${rec.sens} complet (entrée, stop, TP, taille) seulement si le prix revient dans la zone d'entrée ${fmt(ideal[0], d)} – ${fmt(ideal[1], d)} (${rec.fvg ? 'FVG M5' : 'zone'}) et qu'un CHoCH M1 confirme.`,
+      `Je surveille maintenant en M5, M3 et M1 jusqu'à la fin de la session (${hFin}).`, `Tu recevras 🟢 BUY NOW ou 🔴 SELL NOW (entrée, stop, TP, taille) seulement après un CHoCH M1 dans la zone ${fmt(Math.min(ideal[0], rec.zone[0]), d)} – ${fmt(Math.max(ideal[1], rec.zone[1]), d)}.`,
       `Invalidation : clôture ${rec.sens === 'VENTE' ? 'au-dessus de' : 'sous'} ${fmt(rec.stop, d)}.`,
       N.next ? `Prochaine annonce forte ${N.next.cur} : ${N.next.title}, ${hm(N.next.t)}` : 'Pas d\'annonce forte prévue'].join('\n'));
     POTS.push(rec);
