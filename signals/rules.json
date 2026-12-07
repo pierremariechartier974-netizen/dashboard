@@ -16,7 +16,7 @@
    "libelle": "pas de : Réaction au haut/bas asiatique seule (sans zone SDO)"
   }
  ],
- "mis_a_jour_le": "2026-12-07T04:21:38.848Z",
+ "mis_a_jour_le": "2026-12-07T04:22:51.609Z",
  "version_variables": 3,
  "versions": [
   {
@@ -82,6 +82,29 @@
     "pas de : Réaction au haut/bas asiatique seule (sans zone SDO)"
    ],
    "motif": "ajout : le haut/bas asiatique sert de confluence avec une zone SDO (+0,18 R d'écart) ; seul, il est perdant (−0,12 R sur 67 setups)"
+  },
+  {
+   "date": "2026-12-07",
+   "proposees": [
+    "pas de : Sweep de liquidité",
+    "Pente EMA50 H4 dans le sens requis"
+   ],
+   "adoptees": false,
+   "test_actuelles": {
+    "n": 31,
+    "reussite": 0.355,
+    "r_moyen": 0.244,
+    "r_total": 7.56,
+    "stops": 14
+   },
+   "test_proposees": {
+    "n": 20,
+    "reussite": 0.2,
+    "r_moyen": -0.214,
+    "r_total": -4.28,
+    "stops": 13
+   },
+   "motif": "refusées : pas assez meilleures sur la période de test"
   }
  ]
 }

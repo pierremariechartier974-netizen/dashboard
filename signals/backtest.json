@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-07T04:21:38.835Z",
+ "genere_le": "2026-12-07T04:22:51.598Z",
  "echantillons": {
   "archive": 256,
   "utilisables": 249,
@@ -527,11 +527,11 @@
  "par_actif": {
   "EURUSD": {
    "direct": {
-    "n": 31,
-    "reussite": 0.29,
-    "r_moyen": 0.378,
-    "r_total": 11.71,
-    "stops": 9
+    "n": 27,
+    "reussite": 0.296,
+    "r_moyen": 0.382,
+    "r_total": 10.32,
+    "stops": 8
    },
    "tous": {
     "n": 63,
@@ -543,11 +543,11 @@
   },
   "GER40": {
    "direct": {
-    "n": 14,
-    "reussite": 0.357,
-    "r_moyen": 0.071,
-    "r_total": 0.99,
-    "stops": 8
+    "n": 10,
+    "reussite": 0.4,
+    "r_moyen": 0.209,
+    "r_total": 2.09,
+    "stops": 5
    },
    "tous": {
     "n": 31,
@@ -559,11 +559,11 @@
   },
   "XAUUSD": {
    "direct": {
-    "n": 30,
-    "reussite": 0.333,
-    "r_moyen": 0.174,
-    "r_total": 5.23,
-    "stops": 14
+    "n": 24,
+    "reussite": 0.292,
+    "r_moyen": 0.128,
+    "r_total": 3.06,
+    "stops": 11
    },
    "tous": {
     "n": 72,
@@ -575,11 +575,11 @@
   },
   "BTCUSD": {
    "direct": {
-    "n": 36,
-    "reussite": 0.194,
-    "r_moyen": -0.177,
-    "r_total": -6.39,
-    "stops": 21
+    "n": 25,
+    "reussite": 0.24,
+    "r_moyen": -0.018,
+    "r_total": -0.45,
+    "stops": 12
    },
    "tous": {
     "n": 83,
@@ -593,7 +593,8 @@
  "regles": {
   "en_place": [
    "FVG M5 requis",
-   "pas de : Sweep PDH/PDL"
+   "pas de : Sweep PDH/PDL",
+   "pas de : Réaction au haut/bas asiatique seule (sans zone SDO)"
   ],
   "adoptees_cette_semaine": false,
   "proposees": [
@@ -609,11 +610,11 @@
     "stops": 36
    },
    "regles_precedentes": {
-    "n": 42,
-    "reussite": 0.286,
-    "r_moyen": 0.016,
-    "r_total": 0.68,
-    "stops": 23
+    "n": 31,
+    "reussite": 0.355,
+    "r_moyen": 0.244,
+    "r_total": 7.56,
+    "stops": 14
    },
    "regles_proposees": {
     "n": 20,
@@ -624,18 +625,18 @@
    }
   },
   "scanner_en_direct": {
-   "n": 111,
-   "reussite": 0.279,
-   "r_moyen": 0.104,
-   "r_total": 11.55,
-   "stops": 52
+   "n": 86,
+   "reussite": 0.291,
+   "r_moyen": 0.175,
+   "r_total": 15.03,
+   "stops": 36
   },
   "toutes_heures": {
-   "n": 143,
-   "reussite": 0.287,
-   "r_moyen": 0.085,
-   "r_total": 12.11,
-   "stops": 69
+   "n": 111,
+   "reussite": 0.297,
+   "r_moyen": 0.161,
+   "r_total": 17.9,
+   "stops": 48
   },
   "tous_les_setups": {
    "n": 249,
@@ -658,22 +659,22 @@
   },
   "test": {
    "regles_seules": {
-    "n": 39,
-    "reussite": 0.308,
-    "r_moyen": 0.062,
-    "r_total": 2.43,
-    "stops": 21
+    "n": 28,
+    "reussite": 0.393,
+    "r_moyen": 0.333,
+    "r_total": 9.31,
+    "stops": 12
    },
    "regles_plus_modele": {
-    "n": 10,
-    "reussite": 0.3,
-    "r_moyen": 0.151,
-    "r_total": 1.51,
-    "stops": 5
+    "n": 8,
+    "reussite": 0.375,
+    "r_moyen": 0.439,
+    "r_total": 3.51,
+    "stops": 3
    }
   },
-  "gain_r_moyen": 0.089,
-  "decision": "Modèle en observation : probabilité affichée dans les alertes, sans filtrage (gain sur le test +0.09 R sur 10 trades ; il faut au moins +0,15 R sur 30 trades).",
+  "gain_r_moyen": 0.106,
+  "decision": "Modèle en observation : probabilité affichée dans les alertes, sans filtrage (gain sur le test +0.11 R sur 8 trades ; il faut au moins +0,15 R sur 30 trades).",
   "importance": [
    {
     "variable": "ema50_h1_aligne",
@@ -840,5 +841,5 @@
   "Annonces économiques non filtrées dans le passé.",
   "Exécution simulée au cours de clôture, sans spread ni glissement ; une bougie qui touche le stop et un TP compte comme un stop."
  ],
- "duree_s": 8
+ "duree_s": 7.9
 }
