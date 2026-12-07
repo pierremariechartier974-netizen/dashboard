@@ -62,8 +62,8 @@ var ENGINE = (function () {
       var liq = null;
       for (i = 0; i < sd.liq.length; i++) { var q = sd.liq[i]; if (q.side === (dir > 0 ? 'bas' : 'haut') && (dir > 0 ? exP < q.p && P > q.p : exP > q.p && P < q.p)) { liq = q; break; } }
       if (liq) extra.push('Sweep de liquidité ' + liq.name);
-      var fvg = false;
-      for (var j = ex + 1; j < ch && j + 1 < n; j++) if (dir > 0 ? m5[j + 1].l > m5[j - 1].h : m5[j + 1].h < m5[j - 1].l) { fvg = true; break; }
+      var fvg = false, fvgZ = null;
+      for (var j = ex + 1; j < ch && j + 1 < n; j++) if (dir > 0 ? m5[j + 1].l > m5[j - 1].h : m5[j + 1].h < m5[j - 1].l) { fvg = true; fvgZ = dir > 0 ? { lo: m5[j - 1].h, hi: m5[j + 1].l } : { lo: m5[j + 1].h, hi: m5[j - 1].l }; break; }
       if (fvg) extra.push('FVG M5 dans l\'impulsion');
       if (hbias === dir) extra.push('Structure ' + (ctx.bias4 ? 'H4' : 'H1') + ' dans le sens du trade');
       if (mb * dir >= 0.35) extra.push('Biais macro aligné');
@@ -107,7 +107,7 @@ var ENGINE = (function () {
       };
       if (f.confluence_asie) extra.push('Zone alignée sur le haut ou le bas asiatique'), f.nb_confirmations = extra.length;
       var bad = passes(f, ctx.rules);
-      cands.push({ dir: dir, zone: zone, e: e, sl: sl, tp1: tp1, tp2: tp2, tp3: tp3, risk: risk, conf: conf.concat(extra), ind: ind, score: 2 + extra.length, rr3: Math.abs(tp3.p - e) / risk,
+      cands.push({ dir: dir, zone: zone, fvgZone: fvgZ, e: e, sl: sl, tp1: tp1, tp2: tp2, tp3: tp3, risk: risk, conf: conf.concat(extra), ind: ind, score: 2 + extra.length, rr3: Math.abs(tp3.p - e) / risk,
         base: extra.length >= 2 && !against, strict: extra.length >= 2 && !against && !bad, echec: bad, against: against, f: f });
     }
     return { cands: cands, why: why, price: P };

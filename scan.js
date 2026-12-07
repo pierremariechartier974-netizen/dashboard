@@ -121,7 +121,7 @@ function openings(msgs) {
         const obst = X.sd.zones.filter(z => z.type === (P_.dir > 0 ? 'supply' : 'demand')).map(z => P_.dir > 0 ? z.lo : z.hi).filter(p => P_.dir > 0 ? p > P_.e && p < P_.tp2 : p < P_.e && p > P_.tp2);
         const usd = C.cap * RISK_PCT / 100, eurusd = IN.contexte && IN.contexte.actifs && IN.contexte.actifs.EURUSD ? IN.contexte.actifs.EURUSD.prix_reference : 1.08, lots = usd / (C.eur ? eurusd : 1) / (P_.risk * C.cs);
         const rec = { cle: key, type: 'OR', t: B[st.idxEntree].t + 5 * 6e4, symbole: sym, sens: P_.dir > 0 ? 'ACHAT' : 'VENTE', entree: +P_.e.toFixed(d), stop: +P_.sl.toFixed(d), tp1: +P_.tp1.toFixed(d), tp2: +P_.tp2.toFixed(d), tp3: +P_.tp3.p.toFixed(d), cible3: P_.tp3.n,
-          lots: +lots.toFixed(lots < 1 ? 3 : 2), confirmations: [`OPR (${o.nom}) : impulsion ${sens}`, `Retour au 50 % (${fmt(st.mid, d)})`], fenetre: o.nom, statut: 'ouvert', etapes: 0, v: ENGINE.FEATVER };
+          lots: +lots.toFixed(lots < 1 ? 3 : 2), zone: P_.dir > 0 ? [+(st.mid - 0.2 * st.range).toFixed(d), +(st.mid + 0.05 * st.range).toFixed(d)] : [+(st.mid - 0.05 * st.range).toFixed(d), +(st.mid + 0.2 * st.range).toFixed(d)], fvg: null, decalage: IN.actifs[sym].decalage || 0, confirmations: [`OPR (${o.nom}) : impulsion ${sens}`, `Retour au 50 % (${fmt(st.mid, d)})`], fenetre: o.nom, statut: 'ouvert', etapes: 0, v: ENGINE.FEATVER };
         hist.push(rec);
         msgs.push([`${C.name} · ${o.nom} : retour au 50 % touché, ${rec.sens}`, '', `Entrée ${fmt(rec.entree, d)} (50 % de l'OR)`, `Stop ${fmt(rec.stop, d)} (au-delà de l'OR, écart ${fmt(P_.risk, d)})`,
           `TP1 ${fmt(rec.tp1, d)} : 1R, 25 % puis break-even`, `TP2 ${fmt(rec.tp2, d)} : 2R, 50 à 60 %`, `TP3 ${fmt(rec.tp3, d)} : ${fmt(P_.rr3, 1)}R (extension de l'OR)`, `Taille ${fmt(rec.lots, rec.lots < 1 ? 3 : 2)} lot pour ${fmt(usd, 0)} $ de risque (${C.acct})`,
@@ -180,7 +180,7 @@ function briefing(msgs) {
     if (!r.setup) { status.actifs[sym] = r.reason; continue; }
     const s = r.setup, d = r.d, key = `${sym}|${s.dir}|${s.zone.lo.toFixed(d)}`;
     if (hist.some(h => h.cle === key && now - h.t < 4 * 36e5)) { status.actifs[sym] = 'setup déjà signalé'; continue; }
-    const rec = { cle: key, t: now, symbole: sym, sens: s.dir > 0 ? 'ACHAT' : 'VENTE', entree: +s.e.toFixed(d), stop: +s.sl.toFixed(d), tp1: +s.tp1.toFixed(d), tp2: +s.tp2.toFixed(d), tp3: +s.tp3.p.toFixed(d), cible3: s.tp3.n, lots: +s.lots.toFixed(s.lots < 1 ? 3 : 2), confirmations: s.conf, indicateurs: s.ind || [], v: ENGINE.FEATVER, score: s.score, proba: s.p != null ? +s.p.toFixed(3) : null, variables: s.f, fenetre: IN.fenetre, statut: 'ouvert', etapes: 0 };
+    const rec = { cle: key, t: now, symbole: sym, sens: s.dir > 0 ? 'ACHAT' : 'VENTE', entree: +s.e.toFixed(d), stop: +s.sl.toFixed(d), tp1: +s.tp1.toFixed(d), tp2: +s.tp2.toFixed(d), tp3: +s.tp3.p.toFixed(d), cible3: s.tp3.n, lots: +s.lots.toFixed(s.lots < 1 ? 3 : 2), zone: [+s.zone.lo.toFixed(d), +s.zone.hi.toFixed(d)], fvg: s.fvgZone ? [+s.fvgZone.lo.toFixed(d), +s.fvgZone.hi.toFixed(d)] : null, decalage: A.decalage || 0, confirmations: s.conf, indicateurs: s.ind || [], v: ENGINE.FEATVER, score: s.score, proba: s.p != null ? +s.p.toFixed(3) : null, variables: s.f, fenetre: IN.fenetre, statut: 'ouvert', etapes: 0 };
     hist.push(rec); status.actifs[sym] = `SIGNAL ${rec.sens}`;
     const C = CFG[sym];
     msgs.push([`${C.name} : ${rec.sens} (${s.score} confirmations)`, '',
@@ -200,6 +200,13 @@ function briefing(msgs) {
   if (process.env.TELEGRAM_TOKEN && !process.env.TELEGRAM_CHAT_ID && !fs.existsSync(CHAT)) await tg(null);
   if (process.env.TELEGRAM_TEST === 'true') msgs.push('Test du scanner SDO : la liaison GitHub → Telegram fonctionne.');
   for (const m of msgs) await tg(m);
+  /* lance la veille M5 / M3 / M1 pour chaque nouveau signal (workflow veille.yml) */
+  for (const s of hist.filter(x => x.statut === 'ouvert' && x.t >= now - 20 * 6e4 && !x.veille)) {
+    s.veille = now;
+    if (!process.env.GITHUB_TOKEN || !process.env.GITHUB_REPOSITORY) { console.error('[veille] pas de jeton GitHub'); continue; }
+    const sig = { cle: s.cle, symbole: s.symbole, sens: s.sens, entree: s.entree, stop: s.stop, tp1: s.tp1, tp2: s.tp2, tp3: s.tp3, zone: s.zone, fvg: s.fvg, decalage: s.decalage, t: s.t, lots: s.lots, type: s.type || 'SDO' };
+    try { const r = await fetch(`https://api.github.com/repos/${process.env.GITHUB_REPOSITORY}/actions/workflows/veille.yml/dispatches`, { method: 'POST', headers: { authorization: 'Bearer ' + process.env.GITHUB_TOKEN, accept: 'application/vnd.github+json', 'content-type': 'application/json' }, body: JSON.stringify({ ref: 'main', inputs: { signal: JSON.stringify(sig) } }) }); console.error('[veille]', s.symbole, r.status); } catch (e) { console.error('[veille]', e.message); }
+  }
   const closed = hist.filter(h => h.statut === 'clos' && h.issue !== 'expiré');
   status.stats = { signaux: hist.length, clos: closed.length, gagnants: closed.filter(h => h.r > 0).length, r_total: +closed.reduce((a, h) => a + h.r, 0).toFixed(2) };
   fs.writeFileSync(HIST, JSON.stringify(hist.slice(-500), null, 1));
