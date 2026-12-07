@@ -46,6 +46,7 @@ function choch(B, from, k = 2) {
 }
 
 (async () => {
+  if (S.test) { const ok = await tg('Test de la veille : les messages BUY NOW / SELL NOW arrivent bien ici ✅'); console.error('[test] résultat', ok); if (!ok) process.exitCode = 1; return; }
   if (!ticker) return console.error('Signal invalide');
   const r0 = Math.abs(S.entree - S.stop), ideal = S.zone && S.fvg ? [Math.min(S.zone[0], S.fvg[0]), Math.max(S.zone[1], S.fvg[1])] : S.zone || S.fvg || (dir < 0 ? [S.entree, S.entree + 0.35 * r0] : [S.entree - 0.35 * r0, S.entree]), src = S.zone ? 'zone complète' : S.fvg ? 'FVG M5' : S.type === 'OR' ? 'autour du 50 % de l\'OPR' : 'zone du signal', risk0 = Math.abs(S.entree - S.stop), nm = NAME[S.symbole] || S.symbole;
   console.error('[veille]', nm, S.sens, 'zone', ideal, src);
