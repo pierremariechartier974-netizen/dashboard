@@ -16,8 +16,8 @@
    "libelle": "pas de : Réaction au haut/bas asiatique seule (sans zone SDO)"
   }
  ],
- "mis_a_jour_le": "2026-12-07T10:20:49.349Z",
- "version_variables": 4,
+ "mis_a_jour_le": "2026-12-07T10:49:47.012Z",
+ "version_variables": 5,
  "versions": [
   {
    "date": "2026-12-06",
@@ -127,6 +127,29 @@
     "r_moyen": -0.051,
     "r_total": -0.71,
     "stops": 7
+   },
+   "motif": "refusées : pas assez meilleures sur la période de test"
+  },
+  {
+   "date": "2026-12-07",
+   "proposees": [
+    "Zone H4 requis",
+    "Structure H4/H1 alignée requis"
+   ],
+   "adoptees": false,
+   "test_actuelles": {
+    "n": 32,
+    "reussite": 0.25,
+    "r_moyen": 0.08,
+    "r_total": 2.57,
+    "stops": 15
+   },
+   "test_proposees": {
+    "n": 11,
+    "reussite": 0.091,
+    "r_moyen": -0.559,
+    "r_total": -6.15,
+    "stops": 8
    },
    "motif": "refusées : pas assez meilleures sur la période de test"
   }
