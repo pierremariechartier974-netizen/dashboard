@@ -13,7 +13,7 @@ permissions:
 jobs:
   veille:
     runs-on: ubuntu-latest
-    timeout-minutes: 70
+    timeout-minutes: 330
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4

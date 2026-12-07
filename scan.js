@@ -98,7 +98,10 @@ const jourR = t => new Intl.DateTimeFormat('en-CA', { timeZone: 'Indian/Reunion'
 const hhmm = t => { const p = new Intl.DateTimeFormat('en-GB', { timeZone: 'Indian/Reunion', hour: '2-digit', minute: '2-digit', hour12: false }).formatToParts(t); return (+p.find(x => x.type === 'hour').value % 24) * 60 + +p.find(x => x.type === 'minute').value; };
 const sdCache = {};
 function sdFor(sym) { if (sym in sdCache) return sdCache[sym]; const A = IN.actifs[sym]; if (!A || !A.h1 || !A.m5 || A.m5.length < 2) return sdCache[sym] = null; const h1 = toBars(A.h1), P = A.m5[A.m5.length - 1][4]; return sdCache[sym] = { sd: SDO.analyze(h1, P), P, d: A.decimales }; }
-const POTS = []; /* setups potentiels à confirmer par la veille M5/M3/M1 */
+const POTS = [];
+/* session en cours : la veille dure jusqu'à sa fin ; un même setup n'est proposé qu'une fois par session */
+const SESS = (IN.sessions || []).find(s => now >= s.debut && now < s.fin) || null;
+const FIN_VEILLE = SESS ? SESS.fin : now + 60 * 6e4, hFin = new Date(FIN_VEILLE).toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit', timeZone: 'Indian/Reunion' }).replace(':', 'h'); /* setups potentiels à confirmer par la veille M5/M3/M1 */
 function openings(msgs) {
   const wd = new Date(now).getUTCDay(); if (wd === 0 || wd === 6) return;
   for (const o of OPENING.OPENS) {
@@ -123,10 +126,10 @@ function openings(msgs) {
         const usd = C.cap * RISK_PCT / 100, eurusd = IN.contexte && IN.contexte.actifs && IN.contexte.actifs.EURUSD ? IN.contexte.actifs.EURUSD.prix_reference : 1.08, lots = usd / (C.eur ? eurusd : 1) / (P_.risk * C.cs);
         const rec = { cle: key, type: 'OR', t: B[st.idxEntree].t + 5 * 6e4, symbole: sym, sens: P_.dir > 0 ? 'ACHAT' : 'VENTE', entree: +P_.e.toFixed(d), stop: +P_.sl.toFixed(d), tp1: +P_.tp1.toFixed(d), tp2: +P_.tp2.toFixed(d), tp3: +P_.tp3.p.toFixed(d), cible3: P_.tp3.n,
           lots: +lots.toFixed(lots < 1 ? 3 : 2), zone: P_.dir > 0 ? [+(st.mid - 0.2 * st.range).toFixed(d), +(st.mid + 0.05 * st.range).toFixed(d)] : [+(st.mid - 0.05 * st.range).toFixed(d), +(st.mid + 0.2 * st.range).toFixed(d)], fvg: null, decalage: IN.actifs[sym].decalage || 0, confirmations: [`OPR (${o.nom}) : impulsion ${sens}`, `Retour au 50 % (${fmt(st.mid, d)})`], fenetre: o.nom, statut: 'ouvert', etapes: 0, v: ENGINE.FEATVER };
-        rec.t = now; rec.compte = C.acct; rec.usd = usd; POTS.push(rec);
+        rec.t = now; rec.compte = C.acct; rec.usd = usd; rec.fin_veille = Math.min(FIN_VEILLE, now + 2 * 36e5); POTS.push(rec);
         msgs.push([`SETUP POTENTIEL · ${C.name} ${rec.sens} (OPR ${o.nom})`, '', `Retour au 50 % de l'OR touché (${fmt(st.mid, d)}), impulsion ${sens}.`,
           obst.length ? `Attention : zone opposée à ${fmt(obst[0], d)} avant le TP2` : 'Pas de zone opposée avant le TP2', '',
-          `Je surveille en M5, M3 et M1 pendant 60 min. Signal ${rec.sens} complet seulement si un CHoCH M1 confirme la reprise ${sens} depuis ${fmt(rec.zone[0], d)} – ${fmt(rec.zone[1], d)}.`,
+          `Je surveille en M5, M3 et M1 jusqu'à ${new Date(rec.fin_veille).toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit', timeZone: 'Indian/Reunion' }).replace(':', 'h')}. Signal ${rec.sens} complet seulement si un CHoCH M1 confirme la reprise ${sens} depuis ${fmt(rec.zone[0], d)} – ${fmt(rec.zone[1], d)}.`,
           `Invalidation : clôture ${rec.sens === 'VENTE' ? 'au-dessus de' : 'sous'} ${fmt(rec.stop, d)}.`].join('\n'));
       }
     }
@@ -187,16 +190,16 @@ function briefing(msgs) {
     const N = newsFor(sym), r = detect(sym, A, IN.contexte, N);
     if (!r.setup) { status.actifs[sym] = r.reason; continue; }
     const s = r.setup, d = r.d, key = `${sym}|${s.dir}|${s.zone.lo.toFixed(d)}`;
-    const pk = `${jourR(now)}|potentiel|${key}`;
-    if (hist.some(h => h.cle === key && now - h.t < 4 * 36e5) || Object.keys(ETAT).some(k => k.endsWith('|potentiel|' + key) && now - ETAT[k] < 4 * 36e5)) { status.actifs[sym] = 'setup déjà signalé'; continue; }
+    const pk = `${SESS ? SESS.debut : jourR(now)}|potentiel|${key}`;
+    if (hist.some(h => h.cle === key && now - h.t < 4 * 36e5) || ETAT[pk]) { status.actifs[sym] = 'setup déjà proposé pendant cette session (veille en cours ou terminée)'; continue; }
     ETAT[pk] = now; ETAT[`${jourR(now)}|zone|${sym}|${s.zone.type || (s.dir > 0 ? 'demand' : 'supply')}|${s.zone.lo.toFixed(d)}`] = now; /* pas d'alerte de zone en doublon */
-    const rec = { cle: key, t: now, symbole: sym, sens: s.dir > 0 ? 'ACHAT' : 'VENTE', entree: +s.e.toFixed(d), stop: +s.sl.toFixed(d), tp1: +s.tp1.toFixed(d), tp2: +s.tp2.toFixed(d), tp3: +s.tp3.p.toFixed(d), cible3: s.tp3.n, lots: +s.lots.toFixed(s.lots < 1 ? 3 : 2), zone: [+s.zone.lo.toFixed(d), +s.zone.hi.toFixed(d)], fvg: s.fvgZone ? [+s.fvgZone.lo.toFixed(d), +s.fvgZone.hi.toFixed(d)] : null, decalage: A.decalage || 0, confirmations: s.conf, indicateurs: s.ind || [], v: ENGINE.FEATVER, score: s.score, proba: s.p != null ? +s.p.toFixed(3) : null, variables: s.f, fenetre: IN.fenetre, compte: CFG[sym].acct, usd: s.usd };
+    const rec = { cle: key, t: now, symbole: sym, sens: s.dir > 0 ? 'ACHAT' : 'VENTE', entree: +s.e.toFixed(d), stop: +s.sl.toFixed(d), tp1: +s.tp1.toFixed(d), tp2: +s.tp2.toFixed(d), tp3: +s.tp3.p.toFixed(d), cible3: s.tp3.n, lots: +s.lots.toFixed(s.lots < 1 ? 3 : 2), zone: [+s.zone.lo.toFixed(d), +s.zone.hi.toFixed(d)], fvg: s.fvgZone ? [+s.fvgZone.lo.toFixed(d), +s.fvgZone.hi.toFixed(d)] : null, decalage: A.decalage || 0, confirmations: s.conf, indicateurs: s.ind || [], v: ENGINE.FEATVER, score: s.score, proba: s.p != null ? +s.p.toFixed(3) : null, variables: s.f, fenetre: IN.fenetre, compte: CFG[sym].acct, usd: s.usd, fin_veille: FIN_VEILLE };
     status.actifs[sym] = `SETUP POTENTIEL ${rec.sens} (veille en cours)`;
     const C = CFG[sym], ideal = rec.fvg || rec.zone;
     msgs.push([`SETUP POTENTIEL · ${C.name} ${rec.sens}`, '',
       `${rec.sens === 'VENTE' ? 'Supply' : 'Demand'} ${s.zone.tf} ${fmt(rec.zone[0], d)} – ${fmt(rec.zone[1], d)} avec CHoCH M5 : le setup se forme, rien n'est encore confirmé.`,
       ...s.conf.map(c => '• ' + c), ...(s.ind || []).map(c => '◦ ' + c), ...(s.p != null ? [`• Probabilité de TP2 estimée par le modèle : ${Math.round(s.p * 100)} % (moyenne historique ${Math.round(MODEL.base * 100)} %)${MODEL.actif ? '' : ', modèle en observation'}`] : []), '',
-      `Je surveille maintenant en M5, M3 et M1 pendant 60 min.`, `Signal ${rec.sens} complet (entrée, stop, TP, taille) seulement si le prix revient dans la zone d'entrée ${fmt(ideal[0], d)} – ${fmt(ideal[1], d)} (${rec.fvg ? 'FVG M5' : 'zone'}) et qu'un CHoCH M1 confirme.`,
+      `Je surveille maintenant en M5, M3 et M1 jusqu'à la fin de la session (${hFin}).`, `Signal ${rec.sens} complet (entrée, stop, TP, taille) seulement si le prix revient dans la zone d'entrée ${fmt(ideal[0], d)} – ${fmt(ideal[1], d)} (${rec.fvg ? 'FVG M5' : 'zone'}) et qu'un CHoCH M1 confirme.`,
       `Invalidation : clôture ${rec.sens === 'VENTE' ? 'au-dessus de' : 'sous'} ${fmt(rec.stop, d)}.`,
       N.next ? `Prochaine annonce forte ${N.next.cur} : ${N.next.title}, ${hm(N.next.t)}` : 'Pas d\'annonce forte prévue'].join('\n'));
     POTS.push(rec);

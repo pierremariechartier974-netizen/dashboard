@@ -1,11 +1,13 @@
 #!/usr/bin/env node
-/* Veille de confirmation après un SETUP POTENTIEL : surveille le prix minute par minute (M1, M3, M5) pendant 60 minutes
+/* Veille de confirmation après un SETUP POTENTIEL : surveille le prix minute par minute (M1, M3, M5) jusqu'à la fin de la session
    pour proposer l'entrée la plus propre : retour dans la zone idéale (FVG M5 ou zone), puis CHoCH M1.
    Usage : node veille.js '<signal JSON>'   (lancé par le workflow veille.yml) */
 const fs = require('fs'), path = require('path');
 const S = JSON.parse(process.argv[2] || process.env.SIGNAL || '{}');
 const TK = { XAUUSD: ['GC=F', 2], EURUSD: ['EURUSD=X', 5], GER40: ['^GDAXI', 1], BTCUSD: ['BTC-USD', 0] }, NAME = { XAUUSD: 'Or', EURUSD: 'EUR/USD', GER40: 'DAX', BTCUSD: 'BTC' };
-const [ticker, d] = TK[S.symbole] || [null, 2], dir = S.sens === 'ACHAT' ? 1 : -1, DUREE = 60 * 6e4, T0 = Date.now();
+const [ticker, d] = TK[S.symbole] || [null, 2], dir = S.sens === 'ACHAT' ? 1 : -1, T0 = Date.now();
+/* la veille dure jusqu'à la fin de la session en cours (au moins 60 min, au plus 5 h 15) */
+const DUREE = Math.min(315 * 6e4, Math.max(60 * 6e4, (S.fin_veille || 0) - T0));
 const fmt = v => v == null ? '—' : (+v).toLocaleString('fr-FR', { minimumFractionDigits: d, maximumFractionDigits: d });
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 
@@ -40,16 +42,16 @@ function choch(B, from, k = 2) {
   if (!ticker) return console.error('Signal invalide');
   const r0 = Math.abs(S.entree - S.stop), ideal = S.fvg || S.zone || (dir < 0 ? [S.entree, S.entree + 0.35 * r0] : [S.entree - 0.35 * r0, S.entree]), src = S.fvg ? 'FVG M5' : S.type === 'OR' ? 'autour du 50 % de l\'OPR' : 'zone du signal', risk0 = Math.abs(S.entree - S.stop), nm = NAME[S.symbole] || S.symbole;
   console.error('[veille]', nm, S.sens, 'zone', ideal, src);
-  let inZone = -1, said = false, last = 0;
+  let inZone = -1, said = false, last = 0, k = 0, parti = false;
   while (Date.now() - T0 < DUREE) {
     const all = await m1(); if (!all) { await sleep(60e3); continue; }
     const B = all.filter(b => b.t >= S.t - 5 * 6e4); if (!B.length) { await sleep(60e3); continue; }
     if (B[B.length - 1].t === last) { await sleep(45e3); continue; } last = B[B.length - 1].t;
-    for (let i = 0; i < B.length; i++) {
-      const b = B[i];
-      if (dir < 0 ? b.c > S.stop : b.c < S.stop) { await tg(`Setup annulé · ${nm} ${S.sens} : clôture au-delà de l'invalidation (${fmt(S.stop)}) avant confirmation. Pas de trade.`); return; }
-      if (inZone < 0 && (dir < 0 ? b.l <= S.tp1 : b.h >= S.tp1)) { await tg(`Setup annulé · ${nm} ${S.sens} : le prix est parti (${fmt(S.tp1)} atteint) sans revenir dans la zone d'entrée. Ne cours pas après.`); return; }
-      if (inZone < 0 && (dir < 0 ? b.h >= ideal[0] : b.l <= ideal[1])) inZone = i;
+    for (; k < B.length; k++) {
+      const b = B[k];
+      if (dir < 0 ? b.c > S.stop : b.c < S.stop) { await tg(`Setup annulé · ${nm} ${S.sens} : clôture au-delà de l'invalidation (${fmt(S.stop)}) avant confirmation. Pas de trade.\nSi une bougie H1 clôture au-delà de la zone, elle passe en zone flip (ancienne ${dir < 0 ? 'supply, support' : 'demand, résistance'}) : je la garde en mémoire et je te la ressignale si le prix revient la tester.`); return; }
+      if (inZone < 0 && (dir < 0 ? b.l <= S.tp1 : b.h >= S.tp1)) { if (!parti) { parti = true; await tg(`${nm} ${S.sens} : le prix est parti (${fmt(S.tp1)} atteint) sans revenir dans la zone d'entrée. Ne cours pas après : je reste en veille jusqu'à la fin de la session au cas où il revient dans la zone.`); } continue; }
+      if (inZone < 0 && (dir < 0 ? b.h >= ideal[0] : b.l <= ideal[1])) inZone = k;
     }
     if (inZone >= 0 && !said) { said = true; await tg(`${nm} ${S.sens} : prix dans la zone d'entrée (${fmt(ideal[0])} – ${fmt(ideal[1])}). Pas encore confirmé : j'attends le CHoCH M1.`); }
     if (inZone >= 0) {
@@ -83,5 +85,5 @@ function choch(B, from, k = 2) {
     }
     await sleep(60e3);
   }
-  await tg(`Setup annulé · ${nm} ${S.sens} : pas de confirmation en 60 min. ${inZone >= 0 ? 'Le prix est venu dans la zone sans CHoCH M1.' : 'Le prix n\'est pas revenu dans la zone d\'entrée.'} Pas de trade.`);
+  await tg(`Setup annulé · ${nm} ${S.sens} : pas de confirmation avant la fin de la veille (${Math.round(DUREE / 6e4)} min). ${inZone >= 0 ? 'Le prix est venu dans la zone sans CHoCH M1.' : 'Le prix n\'est pas revenu dans la zone d\'entrée.'} Pas de trade. La zone reste en mémoire : si elle est encore valable à la prochaine session, je pourrai la ressignaler.`);
 })();

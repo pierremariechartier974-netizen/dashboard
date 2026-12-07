@@ -47,21 +47,28 @@ var SDO = (function () {
         zones.push(mk(B, atr, ob2, i, 'supply', tf));
       }
     }
-    /* mitigation et retests */
-    for (j = 0; j < zones.length; j++) {
-      var z = zones[j], inside = false; z.touches = 0; z.valid = true;
-      for (i = z.bos + 1; i < n; i++) {
+    /* mitigation et retests ; une zone cassée par une clôture devient une zone flip (supply cassée -> support, demand cassée -> résistance) */
+    var flips = [], maxAge = tf === 'H4' ? 60 : 240; /* flips gardées environ 10 jours */
+    var mitigate = function (z) {
+      var inside = false; z.touches = 0; z.valid = true;
+      for (var i = z.bos + 1; i < n; i++) {
         var b = B[i];
         if (z.type === 'demand') {
-          if (b.c < z.lo) { z.valid = false; break; }
+          if (b.c < z.lo) { z.valid = false; z.casse = i; break; }
           var t = b.l <= z.hi; if (t && !inside) z.touches++; inside = t;
         } else {
-          if (b.c > z.hi) { z.valid = false; break; }
+          if (b.c > z.hi) { z.valid = false; z.casse = i; break; }
           var t2 = b.h >= z.lo; if (t2 && !inside) z.touches++; inside = t2;
         }
       }
       z.fresh = z.touches === 0;
+    };
+    for (j = 0; j < zones.length; j++) {
+      var z = zones[j]; mitigate(z);
+      if (!z.valid && n - z.casse <= maxAge) flips.push({ type: z.type === 'demand' ? 'supply' : 'demand', tf: tf, lo: z.lo, hi: z.hi, t: B[z.casse].t, ob: z.ob, bos: z.casse, fvg: false, flip: true, origine: z.type });
     }
+    flips.forEach(mitigate);
+    zones = zones.concat(flips);
     return { zones: zones.filter(function (z) { return z.valid; }), atr: atr[n - 1] };
   }
   function mk(B, atr, ob, bos, type, tf) {
@@ -106,10 +113,23 @@ var SDO = (function () {
     if (eh) liq.push(eh); if (el) liq.push(el);
     return liq;
   }
+  /* jambes d'impulsion récentes pour le Fibonacci : haussière (dernier creux -> plus haut atteint depuis) et baissière */
+  function legs(B, tf, k, atr) {
+    var n = B.length, out = [], i, x, lastL = -1, lastH = -1;
+    for (i = n - 1 - k; i >= k && (lastL < 0 || lastH < 0); i--) {
+      var isL = true, isH = true;
+      for (x = i - k; x <= i + k; x++) { if (x === i) continue; if (B[x].l < B[i].l) isL = false; if (B[x].h > B[i].h) isH = false; }
+      if (isL && lastL < 0) lastL = i; if (isH && lastH < 0) lastH = i;
+    }
+    if (lastL >= 0) { var hi = -Infinity, ih = lastL; for (i = lastL; i < n; i++) if (B[i].h > hi) { hi = B[i].h; ih = i; } if (hi - B[lastL].l >= 2 * atr && ih > lastL) out.push({ tf: tf, sens: 1, lo: B[lastL].l, hi: hi }); }
+    if (lastH >= 0) { var lo = Infinity, il = lastH; for (i = lastH; i < n; i++) if (B[i].l < lo) { lo = B[i].l; il = i; } if (B[lastH].h - lo >= 2 * atr && il > lastH) out.push({ tf: tf, sens: -1, lo: lo, hi: B[lastH].h }); }
+    return out;
+  }
   function analyze(h1, price) {
     if (!h1 || h1.length < 120) return null;
     var H1 = detect(h1, 'H1', 3), H4b = resample(h1, 4), H4 = detect(H4b, 'H4', 2), D1 = resample(h1, 24), atrD = atrSeries(D1, 14).pop();
     var all = H4.zones.concat(H1.zones).map(function (z) { z.q = (z.tf === 'H4' ? 2 : 1) + (z.fresh ? 1 : 0) + (z.fvg ? 1 : 0); return z; });
+    var fib = legs(H4b, 'H4', 2, H4.atr).concat(legs(h1, 'H1', 3, H1.atr));
     /* fusion des zones qui se chevauchent (même sens) : on garde la meilleure, élargie */
     all.sort(function (a, b) { return b.q - a.q || b.t - a.t; });
     var kept = [];
@@ -120,7 +140,7 @@ var SDO = (function () {
     var range = 4 * atrD;
     var dem = kept.filter(function (z) { return z.type === 'demand' && z.lo < price && price - z.hi < range; }).sort(function (a, b) { return b.hi - a.hi; }).slice(0, 3);
     var sup = kept.filter(function (z) { return z.type === 'supply' && z.hi > price && z.lo - price < range; }).sort(function (a, b) { return a.lo - b.lo; }).slice(0, 3);
-    return { atr: H1.atr, atrD: atrD, zones: sup.concat(dem), liq: liquidity(h1, H1.atr) };
+    return { atr: H1.atr, atrD: atrD, zones: sup.concat(dem), liq: liquidity(h1, H1.atr), fib: fib };
   }
   return { analyze: analyze, resample: resample };
 })();
