@@ -92,6 +92,7 @@ async function send(tok, chat, text) { try { const r = await fetch(`https://api.
 /* ---------- principal ---------- */
 /* ---------- Opening Range et briefing avant les kill zones ---------- */
 const OPENING = require('./opening.js');
+const BT = fs.existsSync(path.join(DIR, 'backtest.json')) ? JSON.parse(fs.readFileSync(path.join(DIR, 'backtest.json'), 'utf8')) : {};
 const ETAT_F = path.join(DIR, 'etat.json'), ETAT = fs.existsSync(ETAT_F) ? JSON.parse(fs.readFileSync(ETAT_F, 'utf8')) : {};
 const jourR = t => new Intl.DateTimeFormat('en-CA', { timeZone: 'Indian/Reunion' }).format(t);
 const hhmm = t => { const p = new Intl.DateTimeFormat('en-GB', { timeZone: 'Indian/Reunion', hour: '2-digit', minute: '2-digit', hour12: false }).formatToParts(t); return (+p.find(x => x.type === 'hour').value % 24) * 60 + +p.find(x => x.type === 'minute').value; };
@@ -110,10 +111,12 @@ function openings(msgs) {
         E.defini = now;
         if (st.phase === 'trop_etroit' || st.phase === 'sans_impulsion') msgs.push(`${C.name} · ${o.nom} : pas de setup OPR aujourd'hui (${st.phase === 'trop_etroit' ? 'range des 15 premières minutes trop étroit' : 'pas d\'impulsion nette'}). OR ${fmt(st.lo, d)} – ${fmt(st.hi, d)}.`);
         else msgs.push([`${C.name} · ${o.nom} : OPR (Opening Range) défini`, `Impulsion ${sens} sur les 15 premières minutes : haut ${fmt(st.hi, d)}, bas ${fmt(st.lo, d)}.`,
-          `Scénario : retour au 50 % (${fmt(st.mid, d)}) dans les 30 prochaines minutes, puis reprise ${sens}.`, `Invalidation : clôture M5 ${st.dir > 0 ? 'sous ' + fmt(st.lo, d) : 'au-dessus de ' + fmt(st.hi, d)}.`].join('\n'));
+          `Scénario : retour au 50 % (${fmt(st.mid, d)}) dans les 30 prochaines minutes, puis reprise ${sens}.`, ...(() => { const bt = (BT.opening_range || []).find(x => x.ouverture === o.nom && x.actif === sym); return bt && bt.resultats.n ? [`Backtest de cet OPR : retour au 50 % dans ${Math.round((bt.frequence_retour || 0) * 100)} % des cas, ${bt.resultats.n} trades, ${bt.resultats.r_moyen > 0 ? '+' : ''}${fmt(bt.resultats.r_moyen, 2)} R en moyenne.`] : []; })(), `Invalidation : clôture M5 ${st.dir > 0 ? 'sous ' + fmt(st.lo, d) : 'au-dessus de ' + fmt(st.hi, d)}.`].join('\n'));
       }
       if (st.phase === 'retour_50' && !E.retour) {
         E.retour = now; const P_ = st.plan, N = newsFor(sym);
+        const bt = (BT.opening_range || []).find(x => x.ouverture === o.nom && x.actif === sym);
+        if (bt && bt.resultats.n >= 15 && bt.resultats.r_moyen <= 0) { msgs.push(`${C.name} · ${o.nom} : retour au 50 % touché (${fmt(st.mid, d)}), mais cet OPR est négatif en backtest (${fmt(bt.resultats.r_moyen, 2)} R sur ${bt.resultats.n} trades) : pas de signal, information seulement.`); continue; }
         if (N.lock) { msgs.push(`${C.name} · ${o.nom} : retour au 50 % touché, mais annonce ${N.lock.cur} ${N.lock.title} à ${hm(N.lock.t)} : pas de trade.`); continue; }
         const obst = X.sd.zones.filter(z => z.type === (P_.dir > 0 ? 'supply' : 'demand')).map(z => P_.dir > 0 ? z.lo : z.hi).filter(p => P_.dir > 0 ? p > P_.e && p < P_.tp2 : p < P_.e && p > P_.tp2);
         const usd = C.cap * RISK_PCT / 100, eurusd = IN.contexte && IN.contexte.actifs && IN.contexte.actifs.EURUSD ? IN.contexte.actifs.EURUSD.prix_reference : 1.08, lots = usd / (C.eur ? eurusd : 1) / (P_.risk * C.cs);

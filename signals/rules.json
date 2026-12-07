@@ -9,6 +9,11 @@
    "v": "sweep_jour",
    "val": 0,
    "libelle": "pas de : Sweep PDH/PDL"
+  },
+  {
+   "v": "zone_asie",
+   "val": 0,
+   "libelle": "pas de : Réaction au haut/bas asiatique seule (sans zone SDO)"
   }
  ],
  "mis_a_jour_le": "2026-12-07T04:21:38.848Z",
@@ -68,6 +73,15 @@
     "stops": 13
    },
    "motif": "refusées : pas assez meilleures sur la période de test"
+  },
+  {
+   "date": "2026-12-07",
+   "conditions": [
+    "FVG M5 requis",
+    "pas de : Sweep PDH/PDL",
+    "pas de : Réaction au haut/bas asiatique seule (sans zone SDO)"
+   ],
+   "motif": "ajout : le haut/bas asiatique sert de confluence avec une zone SDO (+0,18 R d'écart) ; seul, il est perdant (−0,12 R sur 67 setups)"
   }
  ]
 }
