@@ -4,7 +4,7 @@
    Écrit : signals/backtest.json (rapport), signals/rules.json (règles apprises + historique des versions),
            signals/samples.json (archive cumulative des setups), signals/model.json (modèle ML). */
 const fs = require('fs'), path = require('path');
-const SDO = require('./sdo.js'), ENGINE = require('./engine.js');
+const SDO = require('./sdo.js'), ENGINE = require('./engine.js'), OPENING = require('./opening.js');
 const IN = JSON.parse(fs.readFileSync(process.argv[2] || '/tmp/bt.json', 'utf8'));
 const OUT = 'signals'; fs.mkdirSync(OUT, { recursive: true });
 const rd = (f, d) => { try { return JSON.parse(fs.readFileSync(path.join(OUT, f), 'utf8')); } catch (e) { return d; } };
@@ -57,7 +57,7 @@ const stat = arr => { const n = arr.length, w = arr.filter(s => s.gagnant).lengt
 const ok = (s, rules) => s.base && !ENGINE.passes(s.f, rules);
 const LAB = { zone_h4: 'Zone H4', zone_fraiche: 'Zone fraîche', zone_fvg: 'FVG dans la zone', zone_h1_h4: 'Zone vue en H1 et H4', sweep: 'Sweep de liquidité', sweep_asie: 'Sweep du range asiatique', sweep_jour: 'Sweep PDH/PDL',
   sweep_semaine: 'Sweep PWH/PWL', sweep_eq: 'Sweep equal highs/lows', fvg_m5: 'FVG M5', htf_aligne: 'Structure H4/H1 alignée', htf_contre: 'Structure H4/H1 contraire', kz_londres: 'Kill zone de Londres', kz_us: 'Kill zone US (16h-19h)',
-  session_asie: 'Session asiatique', rsi_m5_extreme: 'RSI M5 extrême au sweep', rsi_divergence: 'Divergence RSI M5', rsi_h1_pullback: 'RSI H1 en repli', ema50_h1_aligne: 'Prix du bon côté de l\'EMA50 H1',
+  session_asie: 'Session asiatique', zone_asie: 'Réaction au haut/bas asiatique', confluence_asie: 'Zone alignée sur le haut/bas asiatique', rsi_m5_extreme: 'RSI M5 extrême au sweep', rsi_divergence: 'Divergence RSI M5', rsi_h1_pullback: 'RSI H1 en repli', ema50_h1_aligne: 'Prix du bon côté de l\'EMA50 H1',
   ema200_h1_aligne: 'Prix du bon côté de l\'EMA200 H1', ema20_50_aligne: 'EMA20/EMA50 H1 alignées', ema50_h4_pente: 'Pente EMA50 H4 dans le sens', ema_dans_zone: 'EMA50 H1 dans la zone', achat: 'Achat (vs vente)' };
 const label = (v, val) => (val ? '' : 'pas de : ') + (LAB[v] || v) + (val ? ' requis' : '');
 const report = { genere_le: new Date().toISOString(), echantillons: { archive: all.length, utilisables: S.length, nouveaux_backtest: fresh.length, signaux_reels: S.filter(s => s.src === 'direct').length } };
@@ -118,6 +118,29 @@ if (S.length >= 80) {
     decision: actif ? 'Modèle activé comme filtre : il améliore nettement le R moyen sur la période de test.' : `Modèle en observation : probabilité affichée dans les alertes, sans filtrage (gain sur le test ${gain != null ? (gain >= 0 ? '+' : '') + gain.toFixed(2) + ' R' : 'non mesurable'} sur ${C.n} trades ; il faut au moins +0,15 R sur 30 trades).`,
     importance: FM.variables.map((k, j) => ({ variable: k, libelle: LAB[k] || k, poids: +FM.poids[j].toFixed(3) })).sort((a, b) => Math.abs(b.poids) - Math.abs(a.poids)).slice(0, 10) };
 } else report.modele = { actif: false, affichage: false, decision: `Pas assez de setups pour entraîner un modèle (${S.length}, minimum 80).` };
+/* ---------- 6. Opening Range : retour au 50 % puis continuation ---------- */
+report.opening_range = [];
+for (const o of OPENING.OPENS) for (const sym of o.actifs) {
+  if (!IN[sym]) continue;
+  const m5 = toBars(IN[sym].m5), h1 = toBars(IN[sym].h1), days = [...new Set(m5.map(b => new Intl.DateTimeFormat('en-CA', { timeZone: o.tz }).format(b.t)))];
+  let jours = 0, impulsions = 0, retours = 0; const trades = [];
+  for (const day of days) {
+    const ts = OPENING.openTs(o, Date.parse(day + 'T12:00:00Z')), wd = new Date(ts).getUTCDay(); if (wd === 0 || wd === 6) continue;
+    const i0 = m5.findIndex(b => b.t >= ts - 6e4); if (i0 < 0 || m5[i0].t !== ts) continue;
+    const hk = h1.filter(b => b.t + 36e5 <= ts).slice(-300); if (hk.length < 50) continue;
+    let a = null; for (let i = hk.length - 14; i < hk.length; i++) { const tr = Math.max(hk[i].h - hk[i].l, Math.abs(hk[i].h - hk[i - 1].c), Math.abs(hk[i].l - hk[i - 1].c)); a = a === null ? tr : (a * 13 + tr) / 14; }
+    jours++;
+    const win = m5.slice(i0, i0 + 9 + 12), st = OPENING.state(win, ts, a);
+    if (st.phase === 'trop_etroit' || st.phase === 'sans_impulsion' || st.phase === 'avant' || st.phase === 'en cours') continue;
+    impulsions++;
+    if (st.phase !== 'retour_50') continue;
+    retours++;
+    const P = st.plan, idx = i0 + st.idxEntree + 1, r = ENGINE.simulate(m5.slice(idx, idx + 288), { dir: P.dir, e: P.e, sl: P.sl, tp1: P.tp1, tp2: P.tp2, tp3: P.tp3, risk: P.risk, rr3: P.rr3 }, 288);
+    if (r && r.issue !== 'expiré') trades.push(r);
+  }
+  report.opening_range.push({ ouverture: o.nom, actif: sym, jours, impulsions_nettes: impulsions, retours_au_50: retours, frequence_retour: impulsions ? +(retours / impulsions).toFixed(2) : null, resultats: stat(trades) });
+}
+
 report.limites = ['L\'archive grossit chaque semaine : les conclusions deviennent plus fiables avec le temps.', 'Biais macro et gamma absents du backtest (pas d\'historique gratuit), mais présents dans les signaux réels.', 'Annonces économiques non filtrées dans le passé.', 'Exécution simulée au cours de clôture, sans spread ni glissement ; une bougie qui touche le stop et un TP compte comme un stop.'];
 report.duree_s = +((Date.now() - T0) / 1000).toFixed(1);
 fs.writeFileSync(path.join(OUT, 'backtest.json'), JSON.stringify(report, null, 1));

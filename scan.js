@@ -90,6 +90,63 @@ async function tg(text) {
 async function send(tok, chat, text) { try { const r = await fetch(`https://api.telegram.org/bot${tok}/sendMessage`, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ chat_id: chat, text, disable_web_page_preview: true }) }); if (!r.ok) console.error('[telegram]', r.status, await r.text()); } catch (e) { console.error('[telegram]', e.message); } }
 
 /* ---------- principal ---------- */
+/* ---------- Opening Range et briefing avant les kill zones ---------- */
+const OPENING = require('./opening.js');
+const ETAT_F = path.join(DIR, 'etat.json'), ETAT = fs.existsSync(ETAT_F) ? JSON.parse(fs.readFileSync(ETAT_F, 'utf8')) : {};
+const jourR = t => new Intl.DateTimeFormat('en-CA', { timeZone: 'Indian/Reunion' }).format(t);
+const hhmm = t => { const p = new Intl.DateTimeFormat('en-GB', { timeZone: 'Indian/Reunion', hour: '2-digit', minute: '2-digit', hour12: false }).formatToParts(t); return (+p.find(x => x.type === 'hour').value % 24) * 60 + +p.find(x => x.type === 'minute').value; };
+const sdCache = {};
+function sdFor(sym) { if (sym in sdCache) return sdCache[sym]; const A = IN.actifs[sym]; if (!A || !A.h1 || !A.m5 || A.m5.length < 2) return sdCache[sym] = null; const h1 = toBars(A.h1), P = A.m5[A.m5.length - 1][4]; return sdCache[sym] = { sd: SDO.analyze(h1, P), P, d: A.decimales }; }
+function openings(msgs) {
+  const wd = new Date(now).getUTCDay(); if (wd === 0 || wd === 6) return;
+  for (const o of OPENING.OPENS) {
+    const ts = OPENING.openTs(o, now); if (now < ts + 14 * 6e4 || now > ts + 75 * 6e4) continue;
+    for (const sym of o.actifs) {
+      const X = sdFor(sym); if (!X || !X.sd) continue;
+      const B = toBars(IN.actifs[sym].m5), st = OPENING.state(B, ts, X.sd.atr), d = X.d, key = `${jourR(ts)}|${o.cle}|${sym}`, E = ETAT[key] = ETAT[key] || {}, C = CFG[sym];
+      if (st.phase === 'avant' || st.phase === 'en cours') continue;
+      const sens = st.dir > 0 ? 'haussière' : 'baissière';
+      if (!E.defini) {
+        E.defini = now;
+        if (st.phase === 'trop_etroit' || st.phase === 'sans_impulsion') msgs.push(`${C.name} · ${o.nom} : pas de setup OPR aujourd'hui (${st.phase === 'trop_etroit' ? 'range des 15 premières minutes trop étroit' : 'pas d\'impulsion nette'}). OR ${fmt(st.lo, d)} – ${fmt(st.hi, d)}.`);
+        else msgs.push([`${C.name} · ${o.nom} : OPR (Opening Range) défini`, `Impulsion ${sens} sur les 15 premières minutes : haut ${fmt(st.hi, d)}, bas ${fmt(st.lo, d)}.`,
+          `Scénario : retour au 50 % (${fmt(st.mid, d)}) dans les 30 prochaines minutes, puis reprise ${sens}.`, `Invalidation : clôture M5 ${st.dir > 0 ? 'sous ' + fmt(st.lo, d) : 'au-dessus de ' + fmt(st.hi, d)}.`].join('\n'));
+      }
+      if (st.phase === 'retour_50' && !E.retour) {
+        E.retour = now; const P_ = st.plan, N = newsFor(sym);
+        if (N.lock) { msgs.push(`${C.name} · ${o.nom} : retour au 50 % touché, mais annonce ${N.lock.cur} ${N.lock.title} à ${hm(N.lock.t)} : pas de trade.`); continue; }
+        const obst = X.sd.zones.filter(z => z.type === (P_.dir > 0 ? 'supply' : 'demand')).map(z => P_.dir > 0 ? z.lo : z.hi).filter(p => P_.dir > 0 ? p > P_.e && p < P_.tp2 : p < P_.e && p > P_.tp2);
+        const usd = C.cap * RISK_PCT / 100, eurusd = IN.contexte && IN.contexte.actifs && IN.contexte.actifs.EURUSD ? IN.contexte.actifs.EURUSD.prix_reference : 1.08, lots = usd / (C.eur ? eurusd : 1) / (P_.risk * C.cs);
+        const rec = { cle: key, type: 'OR', t: B[st.idxEntree].t + 5 * 6e4, symbole: sym, sens: P_.dir > 0 ? 'ACHAT' : 'VENTE', entree: +P_.e.toFixed(d), stop: +P_.sl.toFixed(d), tp1: +P_.tp1.toFixed(d), tp2: +P_.tp2.toFixed(d), tp3: +P_.tp3.p.toFixed(d), cible3: P_.tp3.n,
+          lots: +lots.toFixed(lots < 1 ? 3 : 2), confirmations: [`OPR (${o.nom}) : impulsion ${sens}`, `Retour au 50 % (${fmt(st.mid, d)})`], fenetre: o.nom, statut: 'ouvert', etapes: 0, v: ENGINE.FEATVER };
+        hist.push(rec);
+        msgs.push([`${C.name} · ${o.nom} : retour au 50 % touché, ${rec.sens}`, '', `Entrée ${fmt(rec.entree, d)} (50 % de l'OR)`, `Stop ${fmt(rec.stop, d)} (au-delà de l'OR, écart ${fmt(P_.risk, d)})`,
+          `TP1 ${fmt(rec.tp1, d)} : 1R, 25 % puis break-even`, `TP2 ${fmt(rec.tp2, d)} : 2R, 50 à 60 %`, `TP3 ${fmt(rec.tp3, d)} : ${fmt(P_.rr3, 1)}R (extension de l'OR)`, `Taille ${fmt(rec.lots, rec.lots < 1 ? 3 : 2)} lot pour ${fmt(usd, 0)} $ de risque (${C.acct})`,
+          obst.length ? `Attention : zone opposée à ${fmt(obst[0], d)} avant le TP2` : 'Pas de zone opposée avant le TP2', 'Attends une bougie M5 qui repart dans le sens de l\'impulsion avant d\'entrer.'].join('\n'));
+      }
+    }
+  }
+}
+function briefing(msgs) {
+  const mn = hhmm(now), sess = mn >= 630 && mn < 660 ? { k: 'londres', n: 'kill zone de Londres (11h–14h)' } : mn >= 930 && mn < 960 ? { k: 'newyork', n: 'session de New York (16h–01h)' } : null;
+  if (!sess) return; const key = `${jourR(now)}|briefing|${sess.k}`; if (ETAT[key]) return;
+  const lines = [`Briefing avant la ${sess.n}`, ''];
+  for (const sym of IN.actifs_scannes || []) {
+    const X = sdFor(sym); if (!X || !X.sd) continue; const d = X.d, P = X.P, C = CFG[sym], ctx = IN.contexte && IN.contexte.actifs ? IN.contexte.actifs[sym] : null;
+    const lv = [];
+    X.sd.zones.forEach(z => lv.push({ p: z.type === 'supply' ? z.lo : z.hi, t: `${z.type === 'supply' ? 'supply' : 'demand'} ${z.tf} ${fmt(z.lo, d)}–${fmt(z.hi, d)}`, s: z.type === 'supply' ? 1 : -1 }));
+    X.sd.liq.filter(q => ['AH', 'AL', 'PDH', 'PDL', 'EQH', 'EQL'].includes(q.name)).forEach(q => lv.push({ p: q.p, t: `${{ AH: 'haut asiatique', AL: 'bas asiatique', PDH: 'PDH', PDL: 'PDL', EQH: 'EQH', EQL: 'EQL' }[q.name]} ${fmt(q.p, d)}`, s: q.p > P ? 1 : -1 }));
+    if (ctx && ctx.gamma) ctx.gamma.murs.forEach(w => lv.push({ p: w.prix, t: `${w.name} gamma ${fmt(w.prix, d)}`, s: w.prix > P ? 1 : -1 }));
+    const up = lv.filter(l => l.p > P).sort((a, b) => a.p - b.p).slice(0, 4), dn = lv.filter(l => l.p <= P).sort((a, b) => b.p - a.p).slice(0, 4);
+    lines.push(`${C.name} ${fmt(P, d)}${ctx && ctx.biais ? ' · biais ' + ctx.biais.lecture : ''}`, `  Au-dessus : ${up.map(l => l.t).join(' · ') || '—'}`, `  En dessous : ${dn.map(l => l.t).join(' · ') || '—'}`, '');
+  }
+  const N = (IN.annonces || []).filter(e => e.imp === 'High' && e.t > now && e.t < now + 10 * 36e5);
+  lines.push(N.length ? 'Annonces fortes à venir : ' + N.map(e => `${e.cur} ${e.title} ${hm(e.t)}`).join(' ; ') : 'Pas d\'annonce forte dans les 10 prochaines heures.');
+  const opens = OPENING.OPENS.map(o => ({ o, ts: OPENING.openTs(o, now) })).filter(x => x.ts > now && x.ts < now + 4 * 36e5);
+  if (opens.length) lines.push('Ouvertures : ' + opens.map(x => `${x.o.nom} à ${new Date(x.ts).toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit', timeZone: 'Indian/Reunion' })}`).join(' ; ') + ' (OPR suivi en direct).');
+  if (lines.length > 3) { msgs.unshift(lines.join('\n')); ETAT[key] = now; }
+}
+
 (async () => {
   const status = { le: now, fenetre: IN.fenetre, actifs: {} }, msgs = [];
   for (const s of hist.filter(x => x.statut === 'ouvert')) { const r = track(s); if (r) msgs.push(`${CFG[s.symbole].name} ${s.sens} du ${hm(s.t)} : ${r.msg}${s.statut === 'clos' ? ` (${s.r > 0 ? '+' : ''}${fmt(s.r, 2)} R)` : ''}`); }
@@ -110,6 +167,10 @@ async function send(tok, chat, text) { try { const r = await fetch(`https://api.
       `Prix Yahoo en léger différé : vérifie ta plateforme et ta confirmation M5 avant d'entrer.`,
       'Scanner : https://pierremariechartier974-netizen.github.io/dashboard/scanner/'].join('\n'));
   }
+  try { briefing(msgs); } catch (e) { console.error('[briefing]', e.message); }
+  try { openings(msgs); } catch (e) { console.error('[opening]', e.message); }
+  for (const k of Object.keys(ETAT)) if (now - (Object.values(ETAT[k]).find(v => typeof v === 'number') || ETAT[k]) > 7 * 864e5) delete ETAT[k];
+  fs.writeFileSync(ETAT_F, JSON.stringify(ETAT));
   if (process.env.TELEGRAM_TOKEN && !process.env.TELEGRAM_CHAT_ID && !fs.existsSync(CHAT)) await tg(null);
   if (process.env.TELEGRAM_TEST === 'true') msgs.push('Test du scanner SDO : la liaison GitHub → Telegram fonctionne.');
   for (const m of msgs) await tg(m);

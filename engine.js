@@ -27,21 +27,28 @@ var ENGINE = (function () {
     return { rsi: r[r.length - 1], ema20: emaLast(c1, 20), ema50: emaLast(c1, 50), ema200: emaLast(c1, 200), pente_h4: e4now - e4prev }; }
   var DEFAULT_RULES = [{ v: 'fvg_m5', val: 1 }, { v: 'sweep_jour', val: 0 }];
   function passes(f, rules) { for (var i = 0; i < (rules || DEFAULT_RULES).length; i++) { var r = (rules || DEFAULT_RULES)[i]; if ((+f[r.v] || 0) !== r.val) return r; } return null; }
-  var FEATVER = 2;
+  var FEATVER = 3;
   var FEATS = ['achat', 'zone_h4', 'zone_fraiche', 'zone_fvg', 'zone_h1_h4', 'zone_qualite', 'sweep', 'sweep_asie', 'sweep_jour', 'sweep_semaine', 'sweep_eq',
     'fvg_m5', 'htf_aligne', 'htf_contre', 'biais_macro_aligne', 'gamma_confluence', 'kz_londres', 'kz_us', 'session_asie', 'stop_atr', 'vol_jour_pct', 'penetration', 'nb_confirmations',
-    'rsi_m5_extreme', 'rsi_divergence', 'rsi_h1_pullback', 'ema50_h1_aligne', 'ema200_h1_aligne', 'ema20_50_aligne', 'ema50_h4_pente', 'ema_dans_zone'];
+    'rsi_m5_extreme', 'rsi_divergence', 'rsi_h1_pullback', 'ema50_h1_aligne', 'ema200_h1_aligne', 'ema20_50_aligne', 'ema50_h4_pente', 'ema_dans_zone', 'zone_asie', 'confluence_asie'];
 
   function findSetups(m5, sd, ctx) {
     var why = [], cands = [], n = m5.length, W = 24, aH1 = sd.atr, aD = sd.atrD, P = m5[n - 1].c, minRR = ctx.minRR || 2;
     var walls = ctx.walls || [], mb = ctx.mb || 0, hbias = ctx.bias4 || ctx.bias1 || 0;
     var hr = ctx.hourReunion;
+    /* après la session asiatique (Londres, New York), le haut et le bas asiatiques deviennent des zones de réaction */
+    var asie = {}, zones = sd.zones.slice();
+    sd.liq.forEach(function (q) { if (q.name === 'AH' || q.name === 'AL') asie[q.name] = q.p; });
+    if (hr >= 11 || hr < 1) {
+      if (asie.AH) zones.push({ type: 'supply', tf: 'Asie', lo: asie.AH - 0.15 * aH1, hi: asie.AH + 0.1 * aH1, fresh: true, fvg: false, q: 2, asie: true, nom: 'haut asiatique' });
+      if (asie.AL) zones.push({ type: 'demand', tf: 'Asie', lo: asie.AL - 0.1 * aH1, hi: asie.AL + 0.15 * aH1, fresh: true, fvg: false, q: 2, asie: true, nom: 'bas asiatique' });
+    }
     for (var dir = 1; dir >= -1; dir -= 2) {
       var ex = n - W, i, x;
       for (i = n - W; i < n; i++) if (dir > 0 ? m5[i].l < m5[ex].l : m5[i].h > m5[ex].h) ex = i;
       var exP = dir > 0 ? m5[ex].l : m5[ex].h;
       var zone = null;
-      for (i = 0; i < sd.zones.length; i++) { var z = sd.zones[i]; if (z.type === (dir > 0 ? 'demand' : 'supply') && (dir > 0 ? exP <= z.hi + 0.1 * aH1 && exP >= z.lo - 0.5 * aH1 : exP >= z.lo - 0.1 * aH1 && exP <= z.hi + 0.5 * aH1)) { zone = z; break; } }
+      for (i = 0; i < zones.length; i++) { var z = zones[i]; if (z.type === (dir > 0 ? 'demand' : 'supply') && (dir > 0 ? exP <= z.hi + 0.1 * aH1 && exP >= z.lo - 0.5 * aH1 : exP >= z.lo - 0.1 * aH1 && exP <= z.hi + 0.5 * aH1)) { zone = z; break; } }
       if (!zone) { why.push(dir > 0 ? 'aucune demand touchée' : 'aucune supply touchée'); continue; }
       var sw = -1;
       for (i = ex - 2; i >= Math.max(2, ex - 30); i--) { var ok = true; for (x = i - 2; x <= i + 2; x++) if (x !== i && (dir > 0 ? m5[x].h > m5[i].h : m5[x].l < m5[i].l)) ok = false; if (ok) { sw = i; break; } }
@@ -51,7 +58,7 @@ var ENGINE = (function () {
       if (ch < 0) { why.push((dir > 0 ? 'demand ' : 'supply ') + zone.tf + ' touchée, CHoCH M5 pas encore validé'); continue; }
       if (ch < n - 6) { why.push('CHoCH M5 trop ancien (plus de 30 min)'); continue; }
       if (dir > 0 ? P < lvl - 0.2 * aH1 : P > lvl + 0.2 * aH1) { why.push('CHoCH effacé'); continue; }
-      var conf = ['Prix dans ' + (dir > 0 ? 'demand ' : 'supply ') + zone.tf + (zone.fresh ? ' fraîche' : '') + ' (' + zone.lo + ' – ' + zone.hi + ')', 'CHoCH M5 ' + (dir > 0 ? 'au-dessus de ' : 'sous ') + lvl], extra = [];
+      var conf = [zone.asie ? 'Réaction au ' + zone.nom + ' (' + (dir > 0 ? asie.AL : asie.AH) + ')' : 'Prix dans ' + (dir > 0 ? 'demand ' : 'supply ') + zone.tf + (zone.fresh ? ' fraîche' : '') + ' (' + zone.lo + ' – ' + zone.hi + ')', 'CHoCH M5 ' + (dir > 0 ? 'au-dessus de ' : 'sous ') + lvl], extra = [];
       var liq = null;
       for (i = 0; i < sd.liq.length; i++) { var q = sd.liq[i]; if (q.side === (dir > 0 ? 'bas' : 'haut') && (dir > 0 ? exP < q.p && P > q.p : exP > q.p && P < q.p)) { liq = q; break; } }
       if (liq) extra.push('Sweep de liquidité ' + liq.name);
@@ -95,8 +102,10 @@ var ENGINE = (function () {
         kz_londres: hr >= 11 && hr < 14 ? 1 : 0, kz_us: hr >= 16 && hr < 19 ? 1 : 0, stop_atr: risk / aH1, vol_jour_pct: aD / P * 100,
         penetration: dir > 0 ? (zone.hi - exP) / Math.max(1e-9, zone.hi - zone.lo) : (exP - zone.lo) / Math.max(1e-9, zone.hi - zone.lo), nb_confirmations: extra.length,
         session_asie: hr >= 4 && hr < 11 ? 1 : 0, rsi_m5_extreme: rExt ? 1 : 0, rsi_divergence: rDiv ? 1 : 0, rsi_h1_pullback: iH.pull ? 1 : 0, ema50_h1_aligne: iH.e50 ? 1 : 0,
-        ema200_h1_aligne: iH.e200 ? 1 : 0, ema20_50_aligne: iH.x ? 1 : 0, ema50_h4_pente: iH.slope ? 1 : 0, ema_dans_zone: iH.inz ? 1 : 0
+        ema200_h1_aligne: iH.e200 ? 1 : 0, ema20_50_aligne: iH.x ? 1 : 0, ema50_h4_pente: iH.slope ? 1 : 0, ema_dans_zone: iH.inz ? 1 : 0,
+        zone_asie: zone.asie ? 1 : 0, confluence_asie: !zone.asie && [asie.AH, asie.AL].some(function (p) { return p && p >= zone.lo - 0.25 * aH1 && p <= zone.hi + 0.25 * aH1; }) ? 1 : 0
       };
+      if (f.confluence_asie) extra.push('Zone alignée sur le haut ou le bas asiatique'), f.nb_confirmations = extra.length;
       var bad = passes(f, ctx.rules);
       cands.push({ dir: dir, zone: zone, e: e, sl: sl, tp1: tp1, tp2: tp2, tp3: tp3, risk: risk, conf: conf.concat(extra), ind: ind, score: 2 + extra.length, rr3: Math.abs(tp3.p - e) / risk,
         base: extra.length >= 2 && !against, strict: extra.length >= 2 && !against && !bad, echec: bad, against: against, f: f });

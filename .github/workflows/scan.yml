@@ -2,7 +2,8 @@ name: Scan automatique
 
 on:
   schedule:
-    - cron: "*/15 * * * *"   # toutes les 15 min ; le script ne scanne que pendant les kill zones
+    - cron: "*/15 * * * *"   # toutes les 15 min ; le script ne scanne que pendant les sessions suivies
+    - cron: "5,10,20,25,35,40,50,55 7-9,13-15 * * 1-5"   # toutes les 5 min autour des ouvertures (Opening Range)
   workflow_dispatch:
     inputs:
       force:

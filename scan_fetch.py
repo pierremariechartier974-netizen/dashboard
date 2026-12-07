@@ -16,7 +16,7 @@ import macro_dashboard as M
 ASSETS = {  # symbole : (ticker Yahoo M5/H1, décimales)
     "XAUUSD": ("GC=F", 2), "EURUSD": ("EURUSD=X", 5), "GER40": ("^GDAXI", 1), "BTCUSD": ("BTC-USD", 0),
 }
-WINDOWS = [(4, 11, "session asiatique"), (11, 14, "kill zone de Londres"), (16, 24, "session de New York"), (0, 1, "session de New York")]
+WINDOWS = [(4, 11, "session asiatique"), (11, 14, "kill zone de Londres"), (15.5, 16, "briefing avant New York"), (16, 24, "session de New York"), (0, 1, "session de New York")]
 PAGES = "https://pierremariechartier974-netizen.github.io/dashboard/data.json"
 
 
@@ -39,7 +39,8 @@ def main():
     force = "--force" in sys.argv
     now = datetime.now(ZoneInfo("Indian/Reunion"))
     weekend = (now - timedelta(hours=1)).weekday() >= 5  # 00h-01h appartient encore à la session de la veille
-    win = next((w for w in WINDOWS if w[0] <= now.hour < w[1]), None)
+    hh = now.hour + now.minute / 60
+    win = next((w for w in WINDOWS if w[0] <= hh < w[1]), None)
     try:
         hist = json.load(open(os.path.join("signals", "history.json"), encoding="utf-8"))
     except Exception:  # noqa
