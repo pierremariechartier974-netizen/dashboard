@@ -81,7 +81,7 @@ var ENGINE = (function () {
       if (rExt) ind.push('RSI M5 ' + (dir > 0 ? 'en survente (< 30)' : 'en surachat (> 70)') + ' au sweep');
       if (rDiv) ind.push('Divergence RSI M5 ' + (dir > 0 ? 'haussière' : 'baissière'));
       var zm = (zone.lo + zone.hi) / 2, iH = I ? { pull: dir > 0 ? I.rsi < 45 : I.rsi > 55, e50: dir > 0 ? P > I.ema50 : P < I.ema50, e200: dir > 0 ? P > I.ema200 : P < I.ema200, x: dir > 0 ? I.ema20 > I.ema50 : I.ema20 < I.ema50, slope: I.pente_h4 * dir > 0, inz: Math.abs(I.ema50 - zm) <= 0.5 * aH1 + (zone.hi - zone.lo) / 2 } : {};
-      if (I) { ind.push('RSI H1 ' + Math.round(I.rsi) + (iH.pull ? ' (repli favorable)' : '')); if (iH.e50) ind.push('Prix ' + (dir > 0 ? 'au-dessus' : 'sous') + ' de l\'EMA50 H1'); if (iH.e200) ind.push('Prix ' + (dir > 0 ? 'au-dessus' : 'sous') + ' de l\'EMA200 H1'); if (iH.slope) ind.push('EMA50 H4 orientée dans le sens du trade'); if (iH.inz) ind.push('EMA50 H1 dans la zone'); }
+      if (I) { ind.push('RSI H1 ' + Math.round(I.rsi) + (iH.pull ? ' (repli favorable)' : '')); if (iH.e50) ind.push('Prix ' + (dir > 0 ? 'au-dessus de' : 'sous') + ' l\'EMA50 H1'); if (iH.e200) ind.push('Prix ' + (dir > 0 ? 'au-dessus de' : 'sous') + ' l\'EMA200 H1'); if (iH.slope) ind.push('EMA50 H4 orientée dans le sens du trade'); if (iH.inz) ind.push('EMA50 H1 dans la zone'); }
       /* plan */
       var e = P, buf = 0.1 * aH1, sl = dir > 0 ? exP - buf : exP + buf, risk = Math.abs(e - sl);
       if (risk < 0.15 * aH1) { risk = 0.15 * aH1; sl = e - dir * risk; }
@@ -128,7 +128,7 @@ var ENGINE = (function () {
   }
 
   function featureVector(f) { return FEATS.map(function (k) { return +f[k] || 0; }); }
-  function predict(model, f) { if (!model || !model.poids) return null; var x = featureVector(f), z = model.biais; for (var i = 0; i < x.length; i++) z += model.poids[i] * ((x[i] - model.moyenne[i]) / (model.ecart[i] || 1)); return 1 / (1 + Math.exp(-z)); }
+  function predict(model, f) { if (!model || !model.poids) return null; var vars = model.variables || FEATS, z = model.biais; for (var i = 0; i < vars.length; i++) z += model.poids[i] * (((+f[vars[i]] || 0) - model.moyenne[i]) / (model.ecart[i] || 1)); return isFinite(z) ? 1 / (1 + Math.exp(-z)) : null; }
 
   return { htf: htf, passes: passes, DEFAULT_RULES: DEFAULT_RULES, FEATVER: FEATVER, rsiSeries: rsiSeries, lastBOS: lastBOS, findSetups: findSetups, simulate: simulate, FEATS: FEATS, featureVector: featureVector, predict: predict };
 })();
