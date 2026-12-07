@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-/* Veille d'entrée après un signal : surveille le prix minute par minute (M1, M3, M5) pendant 60 minutes
+/* Veille de confirmation après un SETUP POTENTIEL : surveille le prix minute par minute (M1, M3, M5) pendant 60 minutes
    pour proposer l'entrée la plus propre : retour dans la zone idéale (FVG M5 ou zone), puis CHoCH M1.
    Usage : node veille.js '<signal JSON>'   (lancé par le workflow veille.yml) */
 const fs = require('fs'), path = require('path');
@@ -39,7 +39,7 @@ function choch(B, from, k = 2) {
 (async () => {
   if (!ticker) return console.error('Signal invalide');
   const r0 = Math.abs(S.entree - S.stop), ideal = S.fvg || S.zone || (dir < 0 ? [S.entree, S.entree + 0.35 * r0] : [S.entree - 0.35 * r0, S.entree]), src = S.fvg ? 'FVG M5' : S.type === 'OR' ? 'autour du 50 % de l\'OPR' : 'zone du signal', risk0 = Math.abs(S.entree - S.stop), nm = NAME[S.symbole] || S.symbole;
-  await tg([`Veille d'entrée lancée : ${nm} ${S.sens} (60 min)`, `Zone d'entrée idéale : ${fmt(ideal[0])} – ${fmt(ideal[1])} (${src}).`, `J'attends un retour dans cette zone puis un CHoCH en M1 pour une entrée plus propre que le prix du signal (${fmt(S.entree)}).`].join('\n'));
+  console.error('[veille]', nm, S.sens, 'zone', ideal, src);
   let inZone = -1, said = false, last = 0;
   while (Date.now() - T0 < DUREE) {
     const all = await m1(); if (!all) { await sleep(60e3); continue; }
@@ -47,32 +47,41 @@ function choch(B, from, k = 2) {
     if (B[B.length - 1].t === last) { await sleep(45e3); continue; } last = B[B.length - 1].t;
     for (let i = 0; i < B.length; i++) {
       const b = B[i];
-      if (dir < 0 ? b.c > S.stop : b.c < S.stop) { await tg(`${nm} ${S.sens} : clôture au-delà du stop (${fmt(S.stop)}) avant l'entrée propre. Setup invalidé, pas d'entrée.`); return; }
-      if (inZone < 0 && (dir < 0 ? b.l <= S.tp1 : b.h >= S.tp1)) { await tg(`${nm} ${S.sens} : le prix a atteint le TP1 (${fmt(S.tp1)}) sans revenir dans la zone d'entrée. Ne cours pas après : setup manqué.`); return; }
+      if (dir < 0 ? b.c > S.stop : b.c < S.stop) { await tg(`Setup annulé · ${nm} ${S.sens} : clôture au-delà de l'invalidation (${fmt(S.stop)}) avant confirmation. Pas de trade.`); return; }
+      if (inZone < 0 && (dir < 0 ? b.l <= S.tp1 : b.h >= S.tp1)) { await tg(`Setup annulé · ${nm} ${S.sens} : le prix est parti (${fmt(S.tp1)} atteint) sans revenir dans la zone d'entrée. Ne cours pas après.`); return; }
       if (inZone < 0 && (dir < 0 ? b.h >= ideal[0] : b.l <= ideal[1])) inZone = i;
     }
-    if (inZone >= 0 && !said) { said = true; await tg(`${nm} ${S.sens} : prix dans la zone d'entrée idéale (${fmt(ideal[0])} – ${fmt(ideal[1])}). Attends le CHoCH M1, je te préviens.`); }
+    if (inZone >= 0 && !said) { said = true; await tg(`${nm} ${S.sens} : prix dans la zone d'entrée (${fmt(ideal[0])} – ${fmt(ideal[1])}). Pas encore confirmé : j'attends le CHoCH M1.`); }
     if (inZone >= 0) {
       const c1 = choch(B, inZone);
       if (c1) {
         const B3 = resample(B.slice(inZone), 3), c3 = choch(B3, 0), B5 = resample(B.slice(inZone), 5), c5 = choch(B5, 0);
-        const rng = B.slice(-30).map(b => b.h - b.l).sort((a, b) => a - b)[15] || risk0 * 0.05, e = B[c1.i].c;
+        const rng = B.slice(-30).map(b => b.h - b.l).sort((a, b) => a - b)[15] || risk0 * 0.05;
+        let e = B[c1.i].c;
         let sl = c1.extreme - dir * Math.max(rng * 0.5, risk0 * 0.05); if (dir < 0 ? sl > S.stop : sl < S.stop) sl = S.stop;
+        e = +e.toFixed(d); sl = +sl.toFixed(d);
         const risk = Math.abs(e - sl), rr = t => Math.abs(t - e) / risk, lots = S.lots ? S.lots * risk0 / risk : null;
-        await tg([`ENTRÉE PROPRE ${nm} ${S.sens} : ≈ ${fmt(e)}`, '',
-          `CHoCH M1 ${dir < 0 ? 'sous' : 'au-dessus de'} ${fmt(c1.lvl)} après ${dir < 0 ? 'le plus haut' : 'le plus bas'} ${fmt(c1.extreme)}.`,
-          `Confirmation M3 : ${c3 ? 'oui' : 'pas encore'} · M5 : ${c5 ? 'oui' : 'pas encore'}.`,
-          `Stop ${fmt(sl)} (écart ${fmt(risk)}, contre ${fmt(risk0)} au signal).`,
-          `TP1 ${fmt(S.tp1)} (${rr(S.tp1).toFixed(1)} R) · TP2 ${fmt(S.tp2)} (${rr(S.tp2).toFixed(1)} R) · TP3 ${fmt(S.tp3)} (${rr(S.tp3).toFixed(1)} R)`,
-          lots ? `Taille ≈ ${lots.toFixed(lots < 1 ? 3 : 2)} lot pour garder 1 % de risque avec ce stop.` : `Garde 1 % de risque : ajuste la taille au nouvel écart de stop.`, 'Prix Yahoo en léger différé : vérifie sur ta plateforme.'].join('\n'));
+        const tp1 = e + dir * risk, tp2 = rr(S.tp2) >= 2 && (dir > 0 ? S.tp2 > e : S.tp2 < e) ? S.tp2 : e + dir * 2 * risk, tp3 = (dir > 0 ? S.tp3 > tp2 : S.tp3 < tp2) ? S.tp3 : null;
+        const pr = v => +v.toFixed(d);
+        await tg([`SIGNAL CONFIRMÉ · ${nm} ${S.sens}`, '',
+          `Entrée ≈ ${fmt(e)}`, `Stop ${fmt(sl)} (écart ${fmt(risk)})`,
+          `TP1 ${fmt(tp1)} : 1R, 25 % puis break-even`, `TP2 ${fmt(tp2)} : ${rr(tp2).toFixed(1).replace('.', ',')}R, 50 à 60 %`, tp3 ? `TP3 ${fmt(tp3)} : ${rr(tp3).toFixed(1).replace('.', ',')}R${S.cible3 ? ' (' + S.cible3 + ')' : ''}, reliquat` : 'TP3 : laisse courir le reliquat sur la prochaine liquidité',
+          lots ? `Taille ≈ ${lots.toFixed(lots < 1 ? 3 : 2)} lot pour 1 % de risque${S.compte ? ' (' + S.compte + ')' : ''}` : 'Taille : 1 % de risque sur cet écart de stop', '',
+          `Confirmation : CHoCH M1 ${dir < 0 ? 'sous' : 'au-dessus de'} ${fmt(c1.lvl)} après ${dir < 0 ? 'le plus haut' : 'le plus bas'} ${fmt(c1.extreme)} · M3 ${c3 ? 'oui' : 'pas encore'} · M5 ${c5 ? 'oui' : 'pas encore'}.`,
+          ...(S.confirmations || []).map(c => '• ' + c),
+          'Prix Yahoo en léger différé : vérifie sur ta plateforme avant d\'entrer.'].join('\n'));
+        /* enregistre le signal confirmé : le scanner le suit (TP, break-even, stop) et l'apprentissage l'utilise */
+        const rec = { ...S, t: B[c1.i].t + 6e4, t_potentiel: S.t, entree: pr(e), stop: pr(sl), tp1: pr(tp1), tp2: pr(tp2), tp3: pr(tp3 || tp2), lots: lots ? +lots.toFixed(lots < 1 ? 3 : 2) : S.lots, confirme: { m1: true, m3: !!c3, m5: !!c5 }, statut: 'ouvert', etapes: 0 };
+        delete rec.annonces; delete rec.eurusd;
+        try { fs.mkdirSync(path.join('signals', 'confirmes'), { recursive: true }); fs.writeFileSync(path.join('signals', 'confirmes', String(S.cle).replace(/[^A-Za-z0-9._-]+/g, '_') + '_' + rec.t + '.json'), JSON.stringify(rec, null, 1)); } catch (err) { console.error(err.message); }
         try {
           const EX = require('./executor.js');
-          if (EX.CONF.actif) { const r = await EX.execute(S, { e, sl, tp1: S.tp1, tp2: S.tp2, tp3: S.tp3 }); await tg(r.ok ? `Ordre passé automatiquement (compte ${EX.CONF.compte_reel ? 'RÉEL' : 'démo'} ${EX.CONF.compte_id}) : ${r.msg}` : `Pas d'ordre automatique : ${r.msg}.`); }
+          if (EX.CONF.actif) { const r = await EX.execute(rec, { e, sl, tp1, tp2, tp3: tp3 || tp2 }); await tg(r.ok ? `Ordre passé automatiquement (compte ${EX.CONF.compte_reel ? 'RÉEL' : 'démo'} ${EX.CONF.compte_id}) : ${r.msg}` : `Pas d'ordre automatique : ${r.msg}.`); }
         } catch (err) { await tg(`Exécution automatique impossible : ${err.message}${/TOKEN|token/.test(err.message) ? '. Le jeton cTrader a sans doute expiré : refais l\'étape « Playground » et mets à jour le secret CTRADER_ACCESS_TOKEN.' : ''}`); }
         return;
       }
     }
     await sleep(60e3);
   }
-  await tg(`${nm} ${S.sens} : fin de la veille (60 min) sans entrée propre. ${inZone >= 0 ? 'Le prix est venu dans la zone sans CHoCH M1.' : 'Le prix n\'est pas revenu dans la zone d\'entrée.'} Pas d'entrée conseillée.`);
+  await tg(`Setup annulé · ${nm} ${S.sens} : pas de confirmation en 60 min. ${inZone >= 0 ? 'Le prix est venu dans la zone sans CHoCH M1.' : 'Le prix n\'est pas revenu dans la zone d\'entrée.'} Pas de trade.`);
 })();

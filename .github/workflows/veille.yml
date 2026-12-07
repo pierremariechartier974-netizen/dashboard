@@ -33,6 +33,7 @@ jobs:
           git config user.name "scanner-sdo"
           git config user.email "scanner-sdo@users.noreply.github.com"
           git add signals/executions.json 2>/dev/null || true
+          git add signals/confirmes 2>/dev/null || true
           if ! git diff --cached --quiet; then
             git commit -m "Exécution : nouvel ordre"
             for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
