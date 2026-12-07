@@ -11,7 +11,7 @@ const hist = fs.existsSync(HIST) ? JSON.parse(fs.readFileSync(HIST, 'utf8')) : [
 const now = IN.maintenant || Date.now();
 const CFG = { XAUUSD: { name: 'Or', cap: 100000, acct: 'PTB 100 000 $', cs: 100, curs: ['USD'] }, EURUSD: { name: 'EUR/USD', cap: 10000, acct: 'FTMO 10 000 $', cs: 100000, curs: ['EUR', 'USD'] },
   GER40: { name: 'DAX', cap: 10000, acct: 'FTMO 10 000 $', cs: 1, curs: ['EUR', 'USD'], eur: true }, BTCUSD: { name: 'BTC', cap: 10000, acct: 'FTMO 10 000 $', cs: 1, curs: ['USD'] } };
-const RISK_PCT = 1, MIN_RR = 2, NEWS_BEFORE = 30, NEWS_AFTER = 15, EXPIRE_H = 24;
+const RISK_PCT = 1, MIN_RR = 2, MIN_ETOILES = 4, MEMOIRE_J = 5, NEWS_BEFORE = 30, NEWS_AFTER = 15, EXPIRE_H = 24;
 const fmt = (v, d) => v == null ? '—' : (+v).toLocaleString('fr-FR', { minimumFractionDigits: d, maximumFractionDigits: d });
 const hm = t => new Date(t).toLocaleString('fr-FR', { weekday: 'short', hour: '2-digit', minute: '2-digit', timeZone: 'Indian/Reunion' });
 const toBars = a => (a || []).map(x => ({ t: x[0], o: x[1], h: x[2], l: x[3], c: x[4] }));
@@ -115,14 +115,15 @@ function openings(msgs) {
       const sens = st.dir > 0 ? 'haussière' : 'baissière';
       if (!E.defini) {
         E.defini = now;
-        if (st.phase === 'trop_etroit' || st.phase === 'sans_impulsion') msgs.push(`${C.name} · ${o.nom} : pas de setup OPR aujourd'hui (${st.phase === 'trop_etroit' ? 'range des 15 premières minutes trop étroit' : 'pas d\'impulsion nette'}). OR ${fmt(st.lo, d)} – ${fmt(st.hi, d)}.`);
+        const btO = (BT.opening_range || []).find(x => x.ouverture === o.nom && x.actif === sym), utile = !(btO && btO.resultats.n >= 15 && btO.resultats.r_moyen <= 0);
+        if (st.phase === 'trop_etroit' || st.phase === 'sans_impulsion' || !utile) { /* pas de message : rien d'exploitable */ }
         else msgs.push([`${C.name} · ${o.nom} : OPR (Opening Range) défini`, `Impulsion ${sens} sur les 15 premières minutes : haut ${fmt(st.hi, d)}, bas ${fmt(st.lo, d)}.`,
           `Scénario : retour au 50 % (${fmt(st.mid, d)}) dans les 30 prochaines minutes, puis reprise ${sens}.`, ...(() => { const bt = (BT.opening_range || []).find(x => x.ouverture === o.nom && x.actif === sym); return bt && bt.resultats.n ? [`Backtest de cet OPR : retour au 50 % dans ${Math.round((bt.frequence_retour || 0) * 100)} % des cas, ${bt.resultats.n} trades, ${bt.resultats.r_moyen > 0 ? '+' : ''}${fmt(bt.resultats.r_moyen, 2)} R en moyenne.`] : []; })(), `Invalidation : clôture M5 ${st.dir > 0 ? 'sous ' + fmt(st.lo, d) : 'au-dessus de ' + fmt(st.hi, d)}.`].join('\n'));
       }
       if (st.phase === 'retour_50' && !E.retour) {
         E.retour = now; const P_ = st.plan, N = newsFor(sym);
         const bt = (BT.opening_range || []).find(x => x.ouverture === o.nom && x.actif === sym);
-        if (bt && bt.resultats.n >= 15 && bt.resultats.r_moyen <= 0) { msgs.push(`${C.name} · ${o.nom} : retour au 50 % touché (${fmt(st.mid, d)}), mais cet OPR est négatif en backtest (${fmt(bt.resultats.r_moyen, 2)} R sur ${bt.resultats.n} trades) : pas de signal, information seulement.`); continue; }
+        if (bt && bt.resultats.n >= 15 && bt.resultats.r_moyen <= 0) continue; /* OPR négatif en backtest : pas de message */
         if (N.lock) { msgs.push(`${C.name} · ${o.nom} : retour au 50 % touché, mais annonce ${N.lock.cur} ${N.lock.title} à ${hm(N.lock.t)} : pas de trade.`); continue; }
         const obst = X.sd.zones.filter(z => z.type === (P_.dir > 0 ? 'supply' : 'demand')).map(z => P_.dir > 0 ? z.lo : z.hi).filter(p => P_.dir > 0 ? p > P_.e && p < P_.tp2 : p < P_.e && p > P_.tp2);
         const usd = C.cap * RISK_PCT / 100, eurusd = IN.contexte && IN.contexte.actifs && IN.contexte.actifs.EURUSD ? IN.contexte.actifs.EURUSD.prix_reference : 1.08, lots = usd / (C.eur ? eurusd : 1) / (P_.risk * C.cs);
@@ -147,14 +148,23 @@ function zoneAlerts(msgs) {
     for (const z of sd.zones) {
       const sup = z.type === 'supply', dist = sup ? z.lo - P : P - z.hi, inside = P >= z.lo && P <= z.hi;
       if (!inside && (dist < 0 || dist > 0.3 * a)) continue;
-      const key = `${jourR(now)}|zone|${sym}|${z.type}|${z.lo.toFixed(d)}`; if (ETAT[key]) continue; ETAT[key] = now;
+      const key = `zone|${sym}|${z.type}|${z.lo.toFixed(d)}`; if (ETAT[key] && now - ETAT[key] < MEMOIRE_J * 864e5) continue;
+      /* note de la zone (mêmes critères que les setups) : seules les zones 4 et 5 étoiles sont envoyées */
+      const dirZ = sup ? -1 : 1, FB = ENGINE.fibCheck(z, dirZ, sd); if (z.flip && !FB.hit) continue;
+      const h1b = toBars(A.h1 || []), b4 = h1b.length > 200 ? ENGINE.lastBOS(SDO.resample(h1b, 4), 2) : 0, I = h1b.length > 200 ? ENGINE.htf(h1b, SDO.resample(h1b, 4)) : null;
+      const IMz = ENGINE.intermarket(sym, toBars(A.m5), dirZ, null, CORR), bz = ctx && ctx.biais ? ctx.biais.score : 0;
+      const gz = ctx && ctx.gamma ? ctx.gamma.murs.find(w => (sup ? w.name[0] === 'R' : w.name[0] === 'S') && w.prix >= z.lo - 0.15 * sd.atrD && w.prix <= z.hi + 0.15 * sd.atrD) : null;
+      const ETz = ENGINE.etoiles({ zone_h4: z.tf === 'H4' ? 1 : 0, zone_h1_h4: z.multi ? 1 : 0, zone_fraiche: z.fresh ? 1 : 0, zone_fvg: z.fvg ? 1 : 0, zone_fib: FB.hit ? 1 : 0, htf_aligne: b4 === dirZ ? 1 : 0, htf_contre: b4 === -dirZ ? 1 : 0,
+        ema50_h1_aligne: I ? (dirZ > 0 ? P > I.ema50 : P < I.ema50) ? 1 : 0 : 0, inter_aligne: IMz.aligne, inter_contre: IMz.contre, biais_macro_aligne: bz * dirZ >= 0.35 ? 1 : 0, gamma_confluence: gz ? 1 : 0 });
+      if (ETz.n < MIN_ETOILES) continue;
+      ETAT[key] = now;
       const plus = [z.fresh ? 'zone fraîche' : `retestée ${z.touches}×`, z.fvg ? 'FVG' : null, z.multi ? 'vue en H1 et H4' : null,
         [asie.AH, asie.AL].some(p => p && p >= z.lo - 0.25 * a && p <= z.hi + 0.25 * a) ? 'alignée sur le haut/bas asiatique' : null,
         ctx && ctx.gamma ? (ctx.gamma.murs.find(w => w.prix >= z.lo - 0.15 * sd.atrD && w.prix <= z.hi + 0.15 * sd.atrD) || {}).name ? 'confluence gamma' : null : null].filter(Boolean);
       const stop = sup ? z.hi + 0.1 * a : z.lo - 0.1 * a, e = sup ? z.lo : z.hi, risk = Math.abs(e - stop), tp2 = e + (sup ? -2 : 2) * risk, bias = ctx && ctx.biais ? ctx.biais.score : 0;
-      msgs.push([`${C.name} : prix ${inside ? 'dans' : 'proche de'} la ${sup ? 'supply' : 'demand'} ${z.tf} ${fmt(z.lo, d)} – ${fmt(z.hi, d)} (prix ${fmt(P, d)})`, plus.length ? 'Atouts : ' + plus.join(', ') : '',
+      msgs.push([`ZONE ${ETz.txt} · ${C.name} : prix ${inside ? 'dans' : 'proche de'} la ${z.flip ? 'zone flip (' + (sup ? 'résistance' : 'support') + ')' : sup ? 'supply' : 'demand'} ${z.tf} ${fmt(z.lo, d)} – ${fmt(z.hi, d)} (prix ${fmt(P, d)})`, `Note ${ETz.n}/5 : ${ETz.raisons.join(', ')}`, plus.length ? 'Atouts : ' + plus.join(', ') : '', ...IMz.lignes.map(l => '◦ ' + l),
         `Scénario : ${sup ? 'vente' : 'achat'} seulement après un CHoCH M5 dans la zone, idéalement avec un FVG M5.`, `Repères : entrée ≈ ${fmt(e, d)}, stop ≈ ${fmt(stop, d)}, TP 2R ≈ ${fmt(tp2, d)}.`,
-        bias * (sup ? -1 : 1) <= -0.35 ? 'Attention : contre le biais macro.' : '', IN.setups === false ? 'Hors des horaires de signaux automatiques : à toi de valider sur ta plateforme.' : 'Le scan t\'enverra le signal complet si le setup se confirme.'].filter(Boolean).join('\n'));
+        bias * (sup ? -1 : 1) <= -0.35 ? 'Attention : contre le biais macro.' : '', IN.setups === false ? 'Hors des horaires de signaux automatiques : à toi de valider sur ta plateforme.' : 'Pas encore de setup : si un CHoCH M5 apparaît dans la zone, je t\'envoie le setup potentiel. Je ne te renverrai pas cette zone.'].filter(Boolean).join('\n'));
     }
   }
 }
@@ -197,13 +207,17 @@ function briefing(msgs) {
     const N = newsFor(sym), r = detect(sym, A, IN.contexte, N);
     if (!r.setup) { status.actifs[sym] = r.reason; continue; }
     const s = r.setup, d = r.d, key = `${sym}|${s.dir}|${s.zone.lo.toFixed(d)}`;
-    const pk = `${SESS ? SESS.debut : jourR(now)}|potentiel|${key}`;
-    if (hist.some(h => h.cle === key && now - h.t < 4 * 36e5) || ETAT[pk]) { status.actifs[sym] = 'setup déjà proposé pendant cette session (veille en cours ou terminée)'; continue; }
-    ETAT[pk] = now; ETAT[`${jourR(now)}|zone|${sym}|${s.zone.type || (s.dir > 0 ? 'demand' : 'supply')}|${s.zone.lo.toFixed(d)}`] = now; /* pas d'alerte de zone en doublon */
+    const ET = ENGINE.etoiles(s.f);
+    if (ET.n < MIN_ETOILES) { status.actifs[sym] = `setup ${s.dir > 0 ? 'achat' : 'vente'} ${ET.n}/5 non envoyé (minimum ${MIN_ETOILES}/5)${ET.raisons.length ? ' : ' + ET.raisons.join(', ') : ''}`; continue; }
+    /* une zone déjà proposée n'est pas renvoyée tant qu'elle n'a pas été confirmée ou cassée (mémoire de quelques jours) */
+    const pk = `potentiel|${key}`;
+    if (hist.some(h => h.cle === key && now - h.t < 4 * 36e5) || (ETAT[pk] && now - ETAT[pk] < MEMOIRE_J * 864e5)) { status.actifs[sym] = 'setup déjà proposé sur cette zone : pas de doublon'; continue; }
+    ETAT[pk] = now; ETAT[`zone|${sym}|${s.zone.type || (s.dir > 0 ? 'demand' : 'supply')}|${s.zone.lo.toFixed(d)}`] = now; /* pas d'alerte de zone en doublon */
     const rec = { cle: key, t: now, symbole: sym, sens: s.dir > 0 ? 'ACHAT' : 'VENTE', entree: +s.e.toFixed(d), stop: +s.sl.toFixed(d), tp1: +s.tp1.toFixed(d), tp2: +s.tp2.toFixed(d), tp3: +s.tp3.p.toFixed(d), cible3: s.tp3.n, lots: +s.lots.toFixed(s.lots < 1 ? 3 : 2), zone: [+s.zone.lo.toFixed(d), +s.zone.hi.toFixed(d)], fvg: s.fvgZone ? [+s.fvgZone.lo.toFixed(d), +s.fvgZone.hi.toFixed(d)] : null, decalage: A.decalage || 0, confirmations: s.conf, indicateurs: s.ind || [], v: ENGINE.FEATVER, score: s.score, proba: s.p != null ? +s.p.toFixed(3) : null, variables: s.f, fenetre: IN.fenetre, compte: CFG[sym].acct, usd: s.usd, fin_veille: FIN_VEILLE };
     status.actifs[sym] = `SETUP POTENTIEL ${rec.sens} (veille en cours)`;
     const C = CFG[sym], ideal = rec.fvg || rec.zone;
-    msgs.push([`SETUP POTENTIEL · ${C.name} ${rec.sens}`, '',
+    rec.etoiles = ET.n;
+    msgs.push([`SETUP POTENTIEL ${ET.txt} · ${C.name} ${rec.sens}`, `Note ${ET.n}/5 : ${ET.raisons.join(', ')}`, '',
       `${rec.sens === 'VENTE' ? 'Supply' : 'Demand'} ${s.zone.tf} ${fmt(rec.zone[0], d)} – ${fmt(rec.zone[1], d)} avec CHoCH M5 : le setup se forme, rien n'est encore confirmé.`,
       ...s.conf.map(c => '• ' + c), ...(s.ind || []).map(c => '◦ ' + c), ...(s.p != null ? [`• Probabilité de TP2 estimée par le modèle : ${Math.round(s.p * 100)} % (moyenne historique ${Math.round(MODEL.base * 100)} %)${MODEL.actif ? '' : ', modèle en observation'}`] : []), '',
       `Je surveille maintenant en M5, M3 et M1 jusqu'à la fin de la session (${hFin}).`, `Signal ${rec.sens} complet (entrée, stop, TP, taille) seulement si le prix revient dans la zone d'entrée ${fmt(ideal[0], d)} – ${fmt(ideal[1], d)} (${rec.fvg ? 'FVG M5' : 'zone'}) et qu'un CHoCH M1 confirme.`,

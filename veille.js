@@ -85,5 +85,5 @@ function choch(B, from, k = 2) {
     }
     await sleep(60e3);
   }
-  await tg(`Setup annulé · ${nm} ${S.sens} : pas de confirmation avant la fin de la veille (${Math.round(DUREE / 6e4)} min). ${inZone >= 0 ? 'Le prix est venu dans la zone sans CHoCH M1.' : 'Le prix n\'est pas revenu dans la zone d\'entrée.'} Pas de trade. La zone reste en mémoire : si elle est encore valable à la prochaine session, je pourrai la ressignaler.`);
+  await tg(`Setup annulé · ${nm} ${S.sens} : pas de confirmation avant la fin de la veille (${Math.round(DUREE / 6e4)} min). ${inZone >= 0 ? 'Le prix est venu dans la zone sans CHoCH M1.' : 'Le prix n\'est pas revenu dans la zone d\'entrée.'} Pas de trade. Je ne te renverrai pas cette zone, sauf si elle est cassée puis retestée en zone flip.`);
 })();
