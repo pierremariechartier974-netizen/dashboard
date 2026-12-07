@@ -18,6 +18,7 @@ const toBars = a => (a || []).map(x => ({ t: x[0], o: x[1], h: x[2], l: x[3], c:
 
 /* ---------- détection d'un setup (moteur partagé avec le backtest) ---------- */
 const ENGINE = require('./engine.js');
+const RULES = fs.existsSync(path.join(DIR, 'rules.json')) ? JSON.parse(fs.readFileSync(path.join(DIR, 'rules.json'), 'utf8')).conditions : ENGINE.DEFAULT_RULES;
 const MODEL = fs.existsSync(path.join(DIR, 'model.json')) ? JSON.parse(fs.readFileSync(path.join(DIR, 'model.json'), 'utf8')) : null;
 function detect(sym, A, ctx, news) {
   const m5 = toBars(A.m5), h1 = toBars(A.h1), d = A.decimales, C = CFG[sym];
@@ -27,9 +28,10 @@ function detect(sym, A, ctx, news) {
   if (!sd) return { reason: 'zones SDO indisponibles' };
   const macro = ctx && ctx.actifs && ctx.actifs[sym] ? ctx.actifs[sym] : null;
   const hr = +new Date(now).toLocaleString('en-GB', { hour: '2-digit', hour12: false, timeZone: 'Indian/Reunion' });
-  const r = ENGINE.findSetups(m5, sd, { bias4: ENGINE.lastBOS(SDO.resample(h1, 4), 2), bias1: ENGINE.lastBOS(h1, 3), mb: macro && macro.biais ? macro.biais.score : 0, walls: macro && macro.gamma ? macro.gamma.murs : [], minRR: MIN_RR, hourReunion: hr });
+  const h4 = SDO.resample(h1, 4);
+  const r = ENGINE.findSetups(m5, sd, { bias4: ENGINE.lastBOS(h4, 2), bias1: ENGINE.lastBOS(h1, 3), mb: macro && macro.biais ? macro.biais.score : 0, walls: macro && macro.gamma ? macro.gamma.murs : [], minRR: MIN_RR, hourReunion: hr, ind: ENGINE.htf(h1, h4), rules: RULES });
   const why = r.why.slice();
-  r.cands.forEach(c => { const sd_ = c.dir > 0 ? 'achat' : 'vente'; if (c.against) why.push('contre la structure HTF et le biais macro'); else if (!c.base) why.push(`setup ${sd_} avec seulement ${c.f.nb_confirmations} confirmation(s) en plus`); else if (!c.f.fvg_m5) why.push(`setup ${sd_} écarté : pas de FVG M5`); else if (c.f.sweep_jour) why.push(`setup ${sd_} écarté : sweep PDH/PDL (perdant en backtest)`); });
+  r.cands.forEach(c => { const sd_ = c.dir > 0 ? 'achat' : 'vente'; if (c.against) why.push('contre la structure HTF et le biais macro'); else if (!c.base) why.push(`setup ${sd_} avec seulement ${c.f.nb_confirmations} confirmation(s) en plus`); else if (c.echec) why.push(`setup ${sd_} écarté par les règles apprises : ${c.echec.libelle || c.echec.v}`); });
   let best = r.cands.filter(c => c.strict);
   if (MODEL && (MODEL.actif || MODEL.affichage)) best.forEach(c => c.p = ENGINE.predict(MODEL, c.f));
   if (MODEL && MODEL.actif) {
@@ -80,7 +82,7 @@ async function tg(text) {
   const tok = process.env.TELEGRAM_TOKEN; if (!tok) { console.error('[telegram] pas de token :', text.split('\n')[0]); return; }
   let chat = process.env.TELEGRAM_CHAT_ID || (fs.existsSync(CHAT) ? fs.readFileSync(CHAT, 'utf8').trim() : '');
   if (!chat) {
-    try { const u = await (await fetch(`https://api.telegram.org/bot${tok}/getUpdates`)).json(); const m = (u.result || []).map(x => x.message || x.channel_post).filter(Boolean).pop(); if (m) { chat = String(m.chat.id); fs.writeFileSync(CHAT, chat); await send(tok, chat, 'Scanner SDO connecté. Tu recevras ici les setups de la kill zone de Londres (11h-14h) et de la session de New York (16h-01h), et le BTC le week-end.'); } } catch (e) { }
+    try { const u = await (await fetch(`https://api.telegram.org/bot${tok}/getUpdates`)).json(); const m = (u.result || []).map(x => x.message || x.channel_post).filter(Boolean).pop(); if (m) { chat = String(m.chat.id); fs.writeFileSync(CHAT, chat); await send(tok, chat, 'Scanner SDO connecté. Tu recevras ici les setups de la session asiatique (04h-11h), de la kill zone de Londres (11h-14h) et de la session de New York (16h-01h), et le BTC le week-end.'); } } catch (e) { }
     if (!chat) { try { const me = await (await fetch(`https://api.telegram.org/bot${tok}/getMe`)).json(); const up = await (await fetch(`https://api.telegram.org/bot${tok}/getUpdates`)).json(); console.error('[telegram] diagnostic : getMe', me.ok ? '@' + me.result.username : 'ERREUR ' + me.description, '· getUpdates', up.ok ? (up.result || []).length + ' message(s)' : 'ERREUR ' + up.description); } catch (e) { console.error('[telegram] diagnostic impossible', e.message); } console.error('[telegram] aucun chat trouvé : envoie /start à ton bot'); return; }
   }
   if (text) await send(tok, chat, text);
@@ -97,13 +99,13 @@ async function send(tok, chat, text) { try { const r = await fetch(`https://api.
     if (!r.setup) { status.actifs[sym] = r.reason; continue; }
     const s = r.setup, d = r.d, key = `${sym}|${s.dir}|${s.zone.lo.toFixed(d)}`;
     if (hist.some(h => h.cle === key && now - h.t < 4 * 36e5)) { status.actifs[sym] = 'setup déjà signalé'; continue; }
-    const rec = { cle: key, t: now, symbole: sym, sens: s.dir > 0 ? 'ACHAT' : 'VENTE', entree: +s.e.toFixed(d), stop: +s.sl.toFixed(d), tp1: +s.tp1.toFixed(d), tp2: +s.tp2.toFixed(d), tp3: +s.tp3.p.toFixed(d), cible3: s.tp3.n, lots: +s.lots.toFixed(s.lots < 1 ? 3 : 2), confirmations: s.conf, score: s.score, proba: s.p != null ? +s.p.toFixed(3) : null, variables: s.f, fenetre: IN.fenetre, statut: 'ouvert', etapes: 0 };
+    const rec = { cle: key, t: now, symbole: sym, sens: s.dir > 0 ? 'ACHAT' : 'VENTE', entree: +s.e.toFixed(d), stop: +s.sl.toFixed(d), tp1: +s.tp1.toFixed(d), tp2: +s.tp2.toFixed(d), tp3: +s.tp3.p.toFixed(d), cible3: s.tp3.n, lots: +s.lots.toFixed(s.lots < 1 ? 3 : 2), confirmations: s.conf, indicateurs: s.ind || [], v: ENGINE.FEATVER, score: s.score, proba: s.p != null ? +s.p.toFixed(3) : null, variables: s.f, fenetre: IN.fenetre, statut: 'ouvert', etapes: 0 };
     hist.push(rec); status.actifs[sym] = `SIGNAL ${rec.sens}`;
     const C = CFG[sym];
     msgs.push([`${C.name} : ${rec.sens} (${s.score} confirmations)`, '',
       `Entrée ≈ ${fmt(rec.entree, d)}`, `Stop ${fmt(rec.stop, d)} (écart ${fmt(s.risk, d)})`, `TP1 ${fmt(rec.tp1, d)} : 1R, 25 % puis break-even`, `TP2 ${fmt(rec.tp2, d)} : ${MIN_RR}R, 50 à 60 %`, `TP3 ${fmt(rec.tp3, d)} : ${fmt(s.rr3, 1)}R (${s.tp3.n}), reliquat`,
       `Taille ${fmt(rec.lots, rec.lots < 1 ? 3 : 2)} lot pour ${fmt(s.usd, 0)} $ de risque (${C.acct})`, '',
-      ...s.conf.map(c => '• ' + c), ...(s.p != null ? [`• Probabilité de TP2 estimée par le modèle : ${Math.round(s.p * 100)} % (moyenne historique ${Math.round(MODEL.base * 100)} %)${MODEL.actif ? '' : ', modèle en observation'}`] : []), '',
+      ...s.conf.map(c => '• ' + c), ...(s.ind || []).map(c => '◦ ' + c), ...(s.p != null ? [`• Probabilité de TP2 estimée par le modèle : ${Math.round(s.p * 100)} % (moyenne historique ${Math.round(MODEL.base * 100)} %)${MODEL.actif ? '' : ', modèle en observation'}`] : []), '',
       N.next ? `Prochaine annonce forte ${N.next.cur} : ${N.next.title}, ${hm(N.next.t)}` : 'Pas d\'annonce forte prévue',
       `Prix Yahoo en léger différé : vérifie ta plateforme et ta confirmation M5 avant d'entrer.`,
       'Scanner : https://pierremariechartier974-netizen.github.io/dashboard/scanner/'].join('\n'));

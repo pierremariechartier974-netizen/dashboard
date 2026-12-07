@@ -8,11 +8,14 @@ Un script Python récupère des données gratuites (FRED, BCE, CFTC, CBOE, Yahoo
 
 ## Scan automatique et alertes Telegram
 
-`scan.yml` tourne toutes les 15 minutes. Pendant la kill zone de Londres (11h–14h) et la session de New York (16h–01h, heure de La Réunion), et le week-end pour le BTC, `scan_fetch.py` récupère les bougies M5 et H1, puis `scan.js` cherche un setup : prix dans une zone SDO, CHoCH M5 récent, au moins deux confirmations de plus (sweep de liquidité, FVG, structure H4, biais macro, mur gamma, zone H4), dont obligatoirement un FVG M5, et pas de setup sur un sweep PDH/PDL (règles ajustées le 6 décembre 2026 d'après le backtest), R/R d'au moins 2 sans obstacle avant TP2, et pas d'annonce forte (30 min avant, 15 min après). Les signaux et leurs résultats sont enregistrés dans `signals/history.json` et envoyés sur Telegram.
+`scan.yml` tourne toutes les 15 minutes. Pendant la session asiatique (04h–11h), la kill zone de Londres (11h–14h) et la session de New York (16h–01h, heure de La Réunion), et le week-end pour le BTC, `scan_fetch.py` récupère les bougies M5 et H1, puis `scan.js` cherche un setup : prix dans une zone SDO, CHoCH M5 récent, au moins deux confirmations de plus (sweep de liquidité, FVG, structure H4, biais macro, mur gamma, zone H4), dont obligatoirement un FVG M5, et pas de setup sur un sweep PDH/PDL (règles ajustées le 6 décembre 2026 d'après le backtest), R/R d'au moins 2 sans obstacle avant TP2, et pas d'annonce forte (30 min avant, 15 min après). Les signaux et leurs résultats sont enregistrés dans `signals/history.json` et envoyés sur Telegram.
 
 Configuration de Telegram : crée un bot avec @BotFather, ajoute son token dans Settings → Secrets and variables → Actions → New repository secret, sous le nom `TELEGRAM_TOKEN`, puis envoie `/start` à ton bot. Le scanner trouve tout seul ta conversation au passage suivant.
 
-## Backtest et modèle
+## Backtest, règles apprises et modèle
+
+Chaque samedi, `backtest.js` rejoue le scanner, ajoute les nouveaux setups (et les signaux réels clos) à l'archive `signals/samples.json`, puis cherche pas à pas les conditions qui améliorent le R moyen (structure SDO, sweeps, FVG, RSI M5/H1, EMA 20/50/200 H1, pente EMA50 H4, sessions). Les règles proposées ne remplacent celles en place (`signals/rules.json`, avec l'historique des versions) que si elles font mieux sur la période de test, jamais vue pendant la sélection.
+
 
 `backtest.yml` (chaque samedi, ou à la main) rejoue le scanner sur 60 jours de M5 et 2 ans de H1 (`backtest_fetch.py` puis `backtest.js`). Il mesure le taux de TP2 et le R moyen par actif, par session et par confirmation, et entraîne une régression logistique validée en walk-forward (70 % entraînement, 30 % test). Le modèle (`signals/model.json`) n'est activé que s'il améliore le R moyen d'au moins 0,1 R sur la période de test, avec au moins 15 trades. Une fois activé, il filtre les signaux du scan et ajoute la probabilité estimée aux alertes Telegram.
 

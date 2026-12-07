@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Récupère les données du scan automatique et les écrit dans un fichier JSON pour scan.js.
 
-Fenêtres (heure de La Réunion) : kill zone de Londres 11h-14h, session de New York 16h-01h.
+Fenêtres (heure de La Réunion) : session asiatique 04h-11h, kill zone de Londres 11h-14h, session de New York 16h-01h.
 Semaine : or, EURUSD, DAX, BTC. Week-end : BTC seulement.
 Hors fenêtre, ne récupère que les actifs qui ont un signal encore ouvert (suivi des résultats).
 
@@ -16,7 +16,7 @@ import macro_dashboard as M
 ASSETS = {  # symbole : (ticker Yahoo M5/H1, décimales)
     "XAUUSD": ("GC=F", 2), "EURUSD": ("EURUSD=X", 5), "GER40": ("^GDAXI", 1), "BTCUSD": ("BTC-USD", 0),
 }
-WINDOWS = [(11, 14, "kill zone de Londres"), (16, 24, "session de New York"), (0, 1, "session de New York")]
+WINDOWS = [(4, 11, "session asiatique"), (11, 14, "kill zone de Londres"), (16, 24, "session de New York"), (0, 1, "session de New York")]
 PAGES = "https://pierremariechartier974-netizen.github.io/dashboard/data.json"
 
 

@@ -1,61 +1,104 @@
 #!/usr/bin/env node
-/* Backtest du scanner SDO et entraînement du modèle.
-   Usage : node backtest.js <historique.json>  ->  signals/backtest.json (rapport) et signals/model.json (modèle) */
+/* Backtest du scanner SDO, apprentissage continu des règles et entraînement du modèle.
+   Usage : node backtest.js <historique.json>
+   Écrit : signals/backtest.json (rapport), signals/rules.json (règles apprises + historique des versions),
+           signals/samples.json (archive cumulative des setups), signals/model.json (modèle ML). */
 const fs = require('fs'), path = require('path');
 const SDO = require('./sdo.js'), ENGINE = require('./engine.js');
 const IN = JSON.parse(fs.readFileSync(process.argv[2] || '/tmp/bt.json', 'utf8'));
 const OUT = 'signals'; fs.mkdirSync(OUT, { recursive: true });
+const rd = (f, d) => { try { return JSON.parse(fs.readFileSync(path.join(OUT, f), 'utf8')); } catch (e) { return d; } };
 const toBars = a => a.map(x => ({ t: x[0], o: x[1], h: x[2], l: x[3], c: x[4] }));
 const hourR = t => (new Date(t).getUTCHours() + 4) % 24;
-const T0 = Date.now();
+const inHours = hr => (hr >= 4 && hr < 14) || hr >= 16 || hr < 1; /* Asie + kill zone de Londres + session de New York */
+const T0 = Date.now(), V = ENGINE.FEATVER;
+const RULES = rd('rules.json', null), CUR = RULES && RULES.conditions ? RULES.conditions : ENGINE.DEFAULT_RULES;
 
-/* ---------- 1. rejouer le scanner ---------- */
-const samples = [];
+/* ---------- 1. rejouer le scanner sur l'historique ---------- */
+const fresh = [];
 for (const sym of Object.keys(IN)) {
   const m5 = toBars(IN[sym].m5), h1all = toBars(IN[sym].h1);
-  let hIdx = 0, sd = null, b4 = 0, b1 = 0, lastKey = {}, evals = 0;
+  let hIdx = 0, sd = null, b4 = 0, b1 = 0, ind = null, lastKey = {}, evals = 0;
   for (let i = 60; i < m5.length - 12; i += 3) {
-    const t = m5[i].t + 5 * 60e3; /* instant de clôture de la bougie i */
-    if (m5[i].t - m5[i - 24].t > 3 * 36e5) continue; /* trou de cotation (week-end, nuit du DAX) */
+    const t = m5[i].t + 5 * 60e3;
+    if (m5[i].t - m5[i - 24].t > 3 * 36e5) continue;
     let k = hIdx; while (k < h1all.length && h1all[k].t + 36e5 <= t) k++;
     if (k !== hIdx || !sd) {
       hIdx = k; if (hIdx < 300) continue;
-      const h1 = h1all.slice(Math.max(0, hIdx - 1000), hIdx);
-      sd = SDO.analyze(h1, m5[i].c); b4 = ENGINE.lastBOS(SDO.resample(h1, 4), 2); b1 = ENGINE.lastBOS(h1, 3);
+      const h1 = h1all.slice(Math.max(0, hIdx - 1000), hIdx), h4 = SDO.resample(h1, 4);
+      sd = SDO.analyze(h1, m5[i].c); b4 = ENGINE.lastBOS(h4, 2); b1 = ENGINE.lastBOS(h1, 3); ind = ENGINE.htf(h1, h4);
     }
     if (!sd) continue;
     evals++;
-    const r = ENGINE.findSetups(m5.slice(i - 59, i + 1), sd, { bias4: b4, bias1: b1, mb: 0, walls: [], minRR: 2, hourReunion: hourR(t) });
+    const r = ENGINE.findSetups(m5.slice(i - 59, i + 1), sd, { bias4: b4, bias1: b1, mb: 0, walls: [], minRR: 2, hourReunion: hourR(t), ind, rules: CUR });
     for (const c of r.cands) {
       const key = c.dir + '|' + c.zone.lo.toFixed(5);
       if (lastKey[key] && t - lastKey[key] < 4 * 36e5) continue;
       lastKey[key] = t;
       const o = ENGINE.simulate(m5.slice(i + 1, i + 1 + 288), c, 288);
       if (!o) continue;
-      samples.push({ actif: sym, t, hr: hourR(t), dir: c.dir, strict: c.strict, base: c.base, contre: c.against, f: c.f, ...o });
+      fresh.push({ id: `${sym}|${t}|${c.dir}`, v: V, src: 'backtest', actif: sym, t, hr: hourR(t), dir: c.dir, base: c.base, contre: c.against, f: c.f, ...o });
     }
   }
-  console.error(`${sym} : ${evals} passages simulés, ${samples.filter(s => s.actif === sym).length} setups`);
+  console.error(`${sym} : ${evals} passages simulés, ${fresh.filter(s => s.actif === sym).length} setups`);
 }
 
-/* ---------- 2. statistiques ---------- */
-const stat = arr => { const n = arr.length, w = arr.filter(s => s.gagnant).length, R = arr.reduce((a, s) => a + s.r, 0); return { n, reussite: n ? +(w / n).toFixed(3) : null, r_moyen: n ? +(R / n).toFixed(3) : null, r_total: +R.toFixed(2), stops: arr.filter(s => s.issue === 'stop').length }; };
-const live = s => s.strict && (s.hr >= 11 && s.hr < 14 || s.hr >= 16 || s.hr < 1); /* kill zone de Londres + session de New York */
-const report = { genere_le: new Date().toISOString(), periode: null, regles: {}, par_actif: {}, par_session: {}, par_confirmation: [], par_nombre: {}, modele: null, limites: [] };
-const ts = samples.map(s => s.t); if (ts.length) report.periode = { debut: new Date(Math.min(...ts)).toISOString().slice(0, 10), fin: new Date(Math.max(...ts)).toISOString().slice(0, 10) };
-report.regles = { scanner_en_direct: stat(samples.filter(live)), regles_strictes_toutes_heures: stat(samples.filter(s => s.strict)), tous_les_setups: stat(samples) };
-for (const a of Object.keys(IN)) report.par_actif[a] = { direct: stat(samples.filter(s => s.actif === a && live(s))), tous: stat(samples.filter(s => s.actif === a)) };
-report.par_session = { kill_zone_londres: stat(samples.filter(s => s.f.kz_londres)), kill_zone_us: stat(samples.filter(s => s.f.kz_us)), new_york_apres_19h: stat(samples.filter(s => s.hr >= 19 || s.hr < 1)), hors_horaires: stat(samples.filter(s => !(s.hr >= 11 && s.hr < 14 || s.hr >= 16 || s.hr < 1))) };
-const LAB = { achat: 'Achat (vs vente)', zone_h4: 'Zone H4', zone_fraiche: 'Zone fraîche', zone_fvg: 'FVG dans la zone', zone_h1_h4: 'Zone vue en H1 et H4', sweep: 'Sweep de liquidité', sweep_asie: 'Sweep du range asiatique', sweep_jour: 'Sweep PDH/PDL', sweep_semaine: 'Sweep PWH/PWL', sweep_eq: 'Sweep equal highs/lows', fvg_m5: 'FVG M5', htf_aligne: 'Structure H4/H1 alignée', htf_contre: 'Structure H4/H1 contraire', kz_londres: 'Kill zone de Londres', kz_us: 'Kill zone US' };
-for (const k of Object.keys(LAB)) { const a = samples.filter(s => s.f[k]), b = samples.filter(s => !s.f[k]); if (a.length >= 5) report.par_confirmation.push({ variable: k, libelle: LAB[k], avec: stat(a), sans: stat(b), ecart_r: a.length && b.length ? +(stat(a).r_moyen - stat(b).r_moyen).toFixed(3) : null }); }
-report.par_confirmation.sort((x, y) => (y.ecart_r || 0) - (x.ecart_r || 0));
-{ const sorted = samples.slice().sort((a, b) => a.t - b.t), cut = sorted[Math.floor(sorted.length * 0.7)] ? sorted[Math.floor(sorted.length * 0.7)].t : 0;
-  const V = { 'Règles d\'origine (toutes heures)': s => s.base, 'Origine + FVG M5 obligatoire': s => s.base && s.f.fvg_m5, 'Origine + pas de sweep PDH/PDL': s => s.base && !s.f.sweep_jour, 'Règles actuelles : FVG M5 + pas de sweep PDH/PDL (toutes heures)': s => s.strict, 'Règles actuelles, horaires du scanner (Londres 11h-14h + New York 16h-01h)': live };
-  report.variantes = Object.entries(V).map(([k, fn]) => ({ variante: k, tout: stat(samples.filter(fn)), periode_recente: stat(samples.filter(s => s.t >= cut && fn(s))) })); }
-for (let n = 0; n <= 5; n++) { const a = samples.filter(s => s.f.nb_confirmations === n); if (a.length) report.par_nombre[n] = stat(a); }
+/* ---------- 2. archive cumulative : on garde tout ce qui a été vu, au-delà des 60 jours de Yahoo ---------- */
+const arch = new Map(rd('samples.json', []).map(s => [s.id, s]));
+for (const s of fresh) arch.set(s.id, s);
+for (const h of rd('history.json', [])) /* signaux réels clos du scan en direct */
+  if (h.statut === 'clos' && h.issue !== 'expiré' && h.variables) arch.set(`live|${h.t}|${h.symbole}`, { id: `live|${h.t}|${h.symbole}`, v: h.v || 1, src: 'direct', actif: h.symbole, t: h.t, hr: hourR(h.t), dir: h.sens === 'ACHAT' ? 1 : -1, base: true, contre: false, f: h.variables, r: h.r, gagnant: (h.etapes || 0) >= 2 ? 1 : 0, issue: h.issue });
+const all = [...arch.values()].sort((a, b) => a.t - b.t);
+fs.writeFileSync(path.join(OUT, 'samples.json'), JSON.stringify(all));
+const S = all.filter(s => s.v === V && s.issue !== 'expiré'); /* même version des variables */
 
-/* ---------- 3. modèle : régression logistique, validation walk-forward ---------- */
-const FE = ENGINE.FEATS.filter(k => !['biais_macro_aligne', 'gamma_confluence'].includes(k)); /* pas d'historique gratuit pour ces deux-là */
+/* ---------- 3. statistiques ---------- */
+const stat = arr => { const n = arr.length, w = arr.filter(s => s.gagnant).length, R = arr.reduce((a, s) => a + s.r, 0); return { n, reussite: n ? +(w / n).toFixed(3) : null, r_moyen: n ? +(R / n).toFixed(3) : null, r_total: +R.toFixed(2), stops: arr.filter(s => s.issue === 'stop').length }; };
+const ok = (s, rules) => s.base && !ENGINE.passes(s.f, rules);
+const LAB = { zone_h4: 'Zone H4', zone_fraiche: 'Zone fraîche', zone_fvg: 'FVG dans la zone', zone_h1_h4: 'Zone vue en H1 et H4', sweep: 'Sweep de liquidité', sweep_asie: 'Sweep du range asiatique', sweep_jour: 'Sweep PDH/PDL',
+  sweep_semaine: 'Sweep PWH/PWL', sweep_eq: 'Sweep equal highs/lows', fvg_m5: 'FVG M5', htf_aligne: 'Structure H4/H1 alignée', htf_contre: 'Structure H4/H1 contraire', kz_londres: 'Kill zone de Londres', kz_us: 'Kill zone US (16h-19h)',
+  session_asie: 'Session asiatique', rsi_m5_extreme: 'RSI M5 extrême au sweep', rsi_divergence: 'Divergence RSI M5', rsi_h1_pullback: 'RSI H1 en repli', ema50_h1_aligne: 'Prix du bon côté de l\'EMA50 H1',
+  ema200_h1_aligne: 'Prix du bon côté de l\'EMA200 H1', ema20_50_aligne: 'EMA20/EMA50 H1 alignées', ema50_h4_pente: 'Pente EMA50 H4 dans le sens', ema_dans_zone: 'EMA50 H1 dans la zone', achat: 'Achat (vs vente)' };
+const label = (v, val) => (val ? '' : 'pas de : ') + (LAB[v] || v) + (val ? ' requis' : '');
+const report = { genere_le: new Date().toISOString(), echantillons: { archive: all.length, utilisables: S.length, nouveaux_backtest: fresh.length, signaux_reels: S.filter(s => s.src === 'direct').length } };
+const ts = S.map(s => s.t); if (ts.length) report.periode = { debut: new Date(Math.min(...ts)).toISOString().slice(0, 10), fin: new Date(Math.max(...ts)).toISOString().slice(0, 10) };
+report.par_confirmation = Object.keys(LAB).map(k => { const a = S.filter(s => s.f[k]), b = S.filter(s => !s.f[k]); return a.length >= 5 && b.length >= 5 ? { variable: k, libelle: LAB[k], avec: stat(a), sans: stat(b), ecart_r: +(stat(a).r_moyen - stat(b).r_moyen).toFixed(3) } : null; }).filter(Boolean).sort((x, y) => y.ecart_r - x.ecart_r);
+report.par_session = { session_asiatique: stat(S.filter(s => s.hr >= 4 && s.hr < 11)), kill_zone_londres: stat(S.filter(s => s.hr >= 11 && s.hr < 14)), new_york_16h_19h: stat(S.filter(s => s.hr >= 16 && s.hr < 19)), new_york_19h_01h: stat(S.filter(s => s.hr >= 19 || s.hr < 1)), hors_horaires: stat(S.filter(s => !inHours(s.hr))) };
+report.par_actif = {}; for (const a of [...new Set(S.map(s => s.actif))]) report.par_actif[a] = { direct: stat(S.filter(s => s.actif === a && ok(s, CUR) && inHours(s.hr))), tous: stat(S.filter(s => s.actif === a)) };
+
+/* ---------- 4. apprentissage des règles (sélection pas à pas, validation walk-forward) ---------- */
+const pool = S.filter(s => s.base), cut = Math.floor(pool.length * 0.7), train = pool.slice(0, cut), test = pool.slice(cut);
+const CAND = Object.keys(LAB).filter(k => k !== 'achat' && k !== 'kz_londres' && k !== 'kz_us');
+const shrunk = arr => arr.reduce((a, s) => a + s.r, 0) / (arr.length + 10); /* R moyen tiré vers 0 pour les petits échantillons */
+let learned = [], curScore = shrunk(train);
+const minN = Math.max(15, Math.round(train.length * 0.25));
+for (let step = 0; step < 4; step++) {
+  let best = null;
+  for (const v of CAND) for (const val of [1, 0]) {
+    if (learned.some(c => c.v === v)) continue;
+    const rules = learned.concat([{ v, val }]), sel = train.filter(s => !ENGINE.passes(s.f, rules));
+    if (sel.length < minN) continue;
+    const sc = shrunk(sel); if (!best || sc > best.sc) best = { v, val, sc };
+  }
+  if (!best || best.sc < curScore + 0.02) break;
+  learned.push({ v: best.v, val: best.val }); curScore = best.sc;
+}
+learned = learned.map(c => ({ ...c, libelle: label(c.v, c.val) }));
+const ev = rules => ({ entrainement: stat(train.filter(s => !ENGINE.passes(s.f, rules))), test: stat(test.filter(s => !ENGINE.passes(s.f, rules))) });
+const evCur = ev(CUR), evNew = ev(learned), evBase = ev([]);
+const same = JSON.stringify(learned.map(c => [c.v, c.val]).sort()) === JSON.stringify(CUR.map(c => [c.v, c.val]).sort());
+const adopt = !same && learned.length > 0 && evNew.test.n >= 8 && evNew.test.r_moyen > 0 && evNew.test.r_moyen >= (evCur.test.r_moyen || 0) + 0.05;
+const finalRules = (adopt ? learned : CUR).map(c => ({ v: c.v, val: c.val, libelle: c.libelle || label(c.v, c.val) }));
+const versions = (RULES && RULES.versions) || [{ date: '2026-12-06', conditions: ENGINE.DEFAULT_RULES.map(c => label(c.v, c.val)), motif: 'règles initiales choisies d\'après le premier backtest' }];
+versions.push({ date: new Date().toISOString().slice(0, 10), proposees: learned.map(c => c.libelle), adoptees: adopt, test_actuelles: evCur.test, test_proposees: evNew.test, motif: adopt ? 'adoptées : meilleur R moyen sur la période de test' : same ? 'identiques aux règles en place' : 'refusées : pas assez meilleures sur la période de test' });
+fs.writeFileSync(path.join(OUT, 'rules.json'), JSON.stringify({ conditions: finalRules, mis_a_jour_le: new Date().toISOString(), version_variables: V, versions: versions.slice(-30) }, null, 1));
+report.regles = { en_place: finalRules.map(c => c.libelle), adoptees_cette_semaine: adopt, proposees: learned.map(c => c.libelle),
+  comparaison_test: { sans_filtre: evBase.test, regles_precedentes: evCur.test, regles_proposees: evNew.test },
+  scanner_en_direct: stat(S.filter(s => ok(s, finalRules) && inHours(s.hr))), toutes_heures: stat(S.filter(s => ok(s, finalRules))), tous_les_setups: stat(S),
+  echantillons: { entrainement: train.length, test: test.length } };
+
+/* ---------- 5. modèle ML (en observation tant que la preuve est faible) ---------- */
+const FE = ENGINE.FEATS.filter(k => !['biais_macro_aligne', 'gamma_confluence'].includes(k));
 function fit(rows, l2 = 0.05, iters = 1500, lr = 0.1) {
   const X = rows.map(s => FE.map(k => +s.f[k] || 0)), y = rows.map(s => s.gagnant), m = FE.length;
   const mean = FE.map((_, j) => X.reduce((a, x) => a + x[j], 0) / X.length), sd = FE.map((_, j) => Math.sqrt(X.reduce((a, x) => a + (x[j] - mean[j]) ** 2, 0) / X.length) || 1);
@@ -64,26 +107,18 @@ function fit(rows, l2 = 0.05, iters = 1500, lr = 0.1) {
   return { variables: FE, moyenne: mean, ecart: sd, poids: w, biais: b };
 }
 const prob = (M, s) => { let z = M.biais; M.variables.forEach((k, j) => { z += M.poids[j] * (((+s.f[k] || 0) - M.moyenne[j]) / (M.ecart[j] || 1)); }); return 1 / (1 + Math.exp(-z)); };
-const rows = samples.filter(s => s.issue !== 'expiré').sort((a, b) => a.t - b.t);
-if (rows.length >= 80) {
-  const cut = Math.floor(rows.length * 0.7), train = rows.slice(0, cut), test = rows.slice(cut);
-  const M = fit(train);
-  /* seuil choisi sur l'entraînement uniquement : meilleur R moyen en gardant au moins 30 % des setups */
-  const ps = train.map(s => prob(M, s)).sort((a, b) => a - b); let best = { seuil: 0, r: -9 };
-  for (let q = 0; q <= 0.7; q += 0.05) { const th = ps[Math.floor(q * (ps.length - 1))], sel = train.filter(s => prob(M, s) >= th); const r = stat(sel).r_moyen; if (sel.length >= 0.3 * train.length && r > best.r) best = { seuil: th, r }; }
-  const tStrict = test.filter(s => s.strict), tStrictM = tStrict.filter(s => prob(M, s) >= best.seuil), tAllM = test.filter(s => prob(M, s) >= best.seuil);
-  const A = stat(tStrict), C = stat(tStrictM), B = stat(tAllM), gain = C.n && A.n ? C.r_moyen - A.r_moyen : null;
-  const actif = gain != null && gain >= 0.15 && C.n >= 30 && C.r_moyen > 0; /* filtre seulement avec une preuve solide ; sinon la probabilité est juste affichée */
-  const FM = fit(rows);
-  const imp = FM.variables.map((k, j) => ({ variable: k, poids: +FM.poids[j].toFixed(3) })).sort((a, b) => Math.abs(b.poids) - Math.abs(a.poids));
-  const model = { ...FM, seuil: +best.seuil.toFixed(4), actif, affichage: true, base: stat(rows.filter(s => s.strict)).reussite || stat(rows).reussite, entraine_le: new Date().toISOString(), echantillons: rows.length };
-  fs.writeFileSync(path.join(OUT, 'model.json'), JSON.stringify(model));
-  report.modele = { actif, echantillons: { entrainement: train.length, test: test.length }, seuil: model.seuil,
-    test: { regles_seules: A, regles_plus_modele: C, modele_sur_tous_les_setups: B }, gain_r_moyen: gain != null ? +gain.toFixed(3) : null,
-    decision: actif ? 'Modèle activé comme filtre : il améliore nettement le R moyen sur la période de test.' : `Modèle en observation : la probabilité est affichée dans les alertes, mais il ne filtre pas encore (gain sur le test ${gain != null ? (gain >= 0 ? '+' : '') + gain.toFixed(2) + ' R' : 'non mesurable'} sur ${C.n} trades ; il faut au moins +0,15 R sur 30 trades).`,
-    importance: imp };
-} else report.modele = { actif: false, affichage: false, decision: `Pas assez de setups pour entraîner un modèle (${rows.length}, minimum 80).` };
-report.limites = ['Historique M5 limité à 60 jours (Yahoo).', 'Biais macro et gamma absents du backtest : pas d\'historique gratuit.', 'Annonces économiques non filtrées dans le passé.', 'Exécution simulée au cours de clôture, sans spread ni glissement.', 'Une bougie qui touche le stop et un TP compte comme un stop (prudent).'];
+if (S.length >= 80) {
+  const c2 = Math.floor(S.length * 0.7), tr = S.slice(0, c2), te = S.slice(c2), M = fit(tr);
+  const ps = tr.map(s => prob(M, s)).sort((a, b) => a - b); let best = { seuil: 0, r: -9 };
+  for (let q = 0; q <= 0.7; q += 0.05) { const th = ps[Math.floor(q * (ps.length - 1))], sel = tr.filter(s => prob(M, s) >= th); const r = stat(sel).r_moyen; if (sel.length >= 0.3 * tr.length && r > best.r) best = { seuil: th, r }; }
+  const A = stat(te.filter(s => ok(s, finalRules))), C = stat(te.filter(s => ok(s, finalRules) && prob(M, s) >= best.seuil)), gain = A.n && C.n ? C.r_moyen - A.r_moyen : null;
+  const actif = gain != null && gain >= 0.15 && C.n >= 30 && C.r_moyen > 0, FM = fit(S);
+  fs.writeFileSync(path.join(OUT, 'model.json'), JSON.stringify({ ...FM, seuil: +best.seuil.toFixed(4), actif, affichage: true, base: stat(S.filter(s => ok(s, finalRules))).reussite || stat(S).reussite, entraine_le: new Date().toISOString(), echantillons: S.length }));
+  report.modele = { actif, affichage: true, echantillons: { entrainement: tr.length, test: te.length }, test: { regles_seules: A, regles_plus_modele: C }, gain_r_moyen: gain != null ? +gain.toFixed(3) : null,
+    decision: actif ? 'Modèle activé comme filtre : il améliore nettement le R moyen sur la période de test.' : `Modèle en observation : probabilité affichée dans les alertes, sans filtrage (gain sur le test ${gain != null ? (gain >= 0 ? '+' : '') + gain.toFixed(2) + ' R' : 'non mesurable'} sur ${C.n} trades ; il faut au moins +0,15 R sur 30 trades).`,
+    importance: FM.variables.map((k, j) => ({ variable: k, libelle: LAB[k] || k, poids: +FM.poids[j].toFixed(3) })).sort((a, b) => Math.abs(b.poids) - Math.abs(a.poids)).slice(0, 10) };
+} else report.modele = { actif: false, affichage: false, decision: `Pas assez de setups pour entraîner un modèle (${S.length}, minimum 80).` };
+report.limites = ['L\'archive grossit chaque semaine : les conclusions deviennent plus fiables avec le temps.', 'Biais macro et gamma absents du backtest (pas d\'historique gratuit), mais présents dans les signaux réels.', 'Annonces économiques non filtrées dans le passé.', 'Exécution simulée au cours de clôture, sans spread ni glissement ; une bougie qui touche le stop et un TP compte comme un stop.'];
 report.duree_s = +((Date.now() - T0) / 1000).toFixed(1);
 fs.writeFileSync(path.join(OUT, 'backtest.json'), JSON.stringify(report, null, 1));
-console.error(`Backtest : ${samples.length} setups · direct ${JSON.stringify(report.regles.scanner_en_direct)} · modèle ${report.modele.actif ? 'ACTIVÉ' : 'non activé'} · ${report.duree_s} s`);
+console.error(`Backtest : ${fresh.length} nouveaux setups, archive ${all.length} · règles en place : ${finalRules.map(c => c.libelle).join(', ')} · ${adopt ? 'NOUVELLES RÈGLES ADOPTÉES' : 'règles conservées'} · direct ${JSON.stringify(report.regles.scanner_en_direct)} · ${report.duree_s} s`);
