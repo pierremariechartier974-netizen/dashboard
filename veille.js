@@ -38,7 +38,7 @@ function choch(B, from, k = 2) {
 
 (async () => {
   if (!ticker) return console.error('Signal invalide');
-  const ideal = S.fvg || S.zone, src = S.fvg ? 'FVG M5' : S.type === 'OR' ? 'autour du 50 % de l\'OPR' : 'zone du signal', risk0 = Math.abs(S.entree - S.stop), nm = NAME[S.symbole] || S.symbole;
+  const r0 = Math.abs(S.entree - S.stop), ideal = S.fvg || S.zone || (dir < 0 ? [S.entree, S.entree + 0.35 * r0] : [S.entree - 0.35 * r0, S.entree]), src = S.fvg ? 'FVG M5' : S.type === 'OR' ? 'autour du 50 % de l\'OPR' : 'zone du signal', risk0 = Math.abs(S.entree - S.stop), nm = NAME[S.symbole] || S.symbole;
   await tg([`Veille d'entrée lancée : ${nm} ${S.sens} (60 min)`, `Zone d'entrée idéale : ${fmt(ideal[0])} – ${fmt(ideal[1])} (${src}).`, `J'attends un retour dans cette zone puis un CHoCH en M1 pour une entrée plus propre que le prix du signal (${fmt(S.entree)}).`].join('\n'));
   let inZone = -1, said = false, last = 0;
   while (Date.now() - T0 < DUREE) {
