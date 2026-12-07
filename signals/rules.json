@@ -16,8 +16,8 @@
    "libelle": "pas de : Réaction au haut/bas asiatique seule (sans zone SDO)"
   }
  ],
- "mis_a_jour_le": "2026-12-07T04:22:51.609Z",
- "version_variables": 3,
+ "mis_a_jour_le": "2026-12-07T10:20:49.349Z",
+ "version_variables": 4,
  "versions": [
   {
    "date": "2026-12-06",
@@ -103,6 +103,30 @@
     "r_moyen": -0.214,
     "r_total": -4.28,
     "stops": 13
+   },
+   "motif": "refusées : pas assez meilleures sur la période de test"
+  },
+  {
+   "date": "2026-12-07",
+   "proposees": [
+    "pas de : Zone dans l'OTE Fibonacci 61,8–78,6 %",
+    "pas de : EMA50 H1 dans la zone",
+    "pas de : Sweep PDH/PDL"
+   ],
+   "adoptees": false,
+   "test_actuelles": {
+    "n": 35,
+    "reussite": 0.257,
+    "r_moyen": 0.057,
+    "r_total": 2,
+    "stops": 17
+   },
+   "test_proposees": {
+    "n": 14,
+    "reussite": 0.214,
+    "r_moyen": -0.051,
+    "r_total": -0.71,
+    "stops": 7
    },
    "motif": "refusées : pas assez meilleures sur la période de test"
   }
