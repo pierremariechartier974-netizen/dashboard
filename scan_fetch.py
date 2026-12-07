@@ -16,8 +16,25 @@ import macro_dashboard as M
 ASSETS = {  # symbole : (ticker Yahoo M5/H1, décimales)
     "XAUUSD": ("GC=F", 2), "EURUSD": ("EURUSD=X", 5), "GER40": ("^GDAXI", 1), "BTCUSD": ("BTC-USD", 0),
 }
-# (début, fin, nom, setups) : hors kill zone de Londres l'après-midi, seules les zones sont envoyées (setups perdants en backtest)
-WINDOWS = [(4, 11, "session asiatique", True), (11, 14, "kill zone de Londres", True), (14, 16, "session de Londres (après-midi)", False), (16, 24, "session de New York", True), (0, 1, "session de New York", True)]
+# Sessions calées sur l'heure locale des places (changements d'heure de Londres et New York pris en compte).
+# (clé, nom, setups) ; hors kill zone de Londres l'après-midi, seules les zones sont envoyées (setups perdants en backtest)
+UTC, LON, NYC, REU = ZoneInfo("UTC"), ZoneInfo("Europe/London"), ZoneInfo("America/New_York"), ZoneInfo("Indian/Reunion")
+
+
+def sessions_du_jour(now):
+    """Sessions de la journée de trading en cours (bornes en timestamps ms), dans l'ordre."""
+    d = (now.astimezone(NYC) + timedelta(hours=7)).date()  # la journée de trading démarre à 17h New York
+    at = lambda tz, h, m=0, dd=d: int(datetime(dd.year, dd.month, dd.day, h, m, tzinfo=tz).timestamp() * 1000)
+    lon8, lon11, ny8, ny17 = at(LON, 8), at(LON, 11), at(NYC, 8), at(NYC, 17)
+    asie = at(UTC, 0)
+    return [
+        {"k": "asie", "nom": "session asiatique", "debut": asie, "fin": lon8, "setups": True},
+        {"k": "londres", "nom": "kill zone de Londres", "debut": lon8, "fin": lon11, "setups": True},
+        {"k": "londres_pm", "nom": "session de Londres (après-midi)", "debut": lon11, "fin": ny8, "setups": False},
+        {"k": "newyork", "nom": "session de New York", "debut": ny8, "fin": ny17, "setups": True},
+    ]
+
+
 PAGES = "https://pierremariechartier974-netizen.github.io/dashboard/data.json"
 
 
@@ -38,19 +55,23 @@ def m5_bars(ticker, dec, offset=0.0):
 def main():
     out_path = sys.argv[1] if len(sys.argv) > 1 else "/tmp/scan_in.json"
     force = "--force" in sys.argv
-    now = datetime.now(ZoneInfo("Indian/Reunion"))
-    weekend = (now - timedelta(hours=1)).weekday() >= 5  # 00h-01h appartient encore à la session de la veille
-    hh = now.hour + now.minute / 60
-    win = next((w for w in WINDOWS if w[0] <= hh < w[1]), None)
+    now = datetime.now(REU)
+    ny = now.astimezone(NYC)
+    weekend = ny.weekday() == 5 or (ny.weekday() == 4 and ny.hour >= 17) or (ny.weekday() == 6 and ny.hour < 17)
+    ms = int(now.timestamp() * 1000)
+    S = sessions_du_jour(now)
+    cur = next((s for s in S if s["debut"] <= ms < s["fin"]), None)
+    pre = next((s for s in S if s["debut"] - 35 * 60000 <= ms < s["debut"]), None)  # briefing avant l'ouverture
+    win = (cur["debut"], cur["fin"], cur["nom"], cur["setups"]) if cur else None
     try:
         hist = json.load(open(os.path.join("signals", "history.json"), encoding="utf-8"))
     except Exception:  # noqa
         hist = []
     open_syms = {s["symbole"] for s in hist if s.get("statut") == "ouvert"}
-    active = [] if not (win or force) else (["BTCUSD"] if weekend else list(ASSETS))
+    active = [] if not (win or pre or force) else (["BTCUSD"] if weekend else list(ASSETS))
     wanted = sorted(set(active) | open_syms)
     data = {"maintenant": int(now.timestamp() * 1000), "fenetre": win[2] if win else None, "week_end": weekend,
-            "actifs_scannes": active, "setups": bool(win[3]) if win else bool(force), "actifs": {}, "annonces": [], "contexte": None}
+            "actifs_scannes": active, "setups": bool(win[3]) if win else bool(force), "sessions": S, "actifs": {}, "annonces": [], "contexte": None}
     if not wanted:
         json.dump(data, open(out_path, "w"))
         print(f"Hors fenêtre ({now:%H:%M} à La Réunion) et aucun signal ouvert : rien à faire.", file=sys.stderr)

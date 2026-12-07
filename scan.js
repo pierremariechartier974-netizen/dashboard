@@ -82,7 +82,7 @@ async function tg(text) {
   const tok = process.env.TELEGRAM_TOKEN; if (!tok) { console.error('[telegram] pas de token :', text.split('\n')[0]); return; }
   let chat = process.env.TELEGRAM_CHAT_ID || (fs.existsSync(CHAT) ? fs.readFileSync(CHAT, 'utf8').trim() : '');
   if (!chat) {
-    try { const u = await (await fetch(`https://api.telegram.org/bot${tok}/getUpdates`)).json(); const m = (u.result || []).map(x => x.message || x.channel_post).filter(Boolean).pop(); if (m) { chat = String(m.chat.id); fs.writeFileSync(CHAT, chat); await send(tok, chat, 'Scanner SDO connecté. Tu recevras ici les setups de la session asiatique (04h-11h), de la kill zone de Londres (11h-14h) et de la session de New York (16h-01h), et le BTC le week-end.'); } } catch (e) { }
+    try { const u = await (await fetch(`https://api.telegram.org/bot${tok}/getUpdates`)).json(); const m = (u.result || []).map(x => x.message || x.channel_post).filter(Boolean).pop(); if (m) { chat = String(m.chat.id); fs.writeFileSync(CHAT, chat); await send(tok, chat, 'Scanner SDO connecté. Tu recevras ici les setups de la session asiatique, de la kill zone de Londres et de la session de New York (horaires ajustés aux changements d\'heure de Londres et New York), et le BTC le week-end.'); } } catch (e) { }
     if (!chat) { try { const me = await (await fetch(`https://api.telegram.org/bot${tok}/getMe`)).json(); const up = await (await fetch(`https://api.telegram.org/bot${tok}/getUpdates`)).json(); console.error('[telegram] diagnostic : getMe', me.ok ? '@' + me.result.username : 'ERREUR ' + me.description, '· getUpdates', up.ok ? (up.result || []).length + ' message(s)' : 'ERREUR ' + up.description); } catch (e) { console.error('[telegram] diagnostic impossible', e.message); } console.error('[telegram] aucun chat trouvé : envoie /start à ton bot'); return; }
   }
   if (text) await send(tok, chat, text);
@@ -154,9 +154,11 @@ function zoneAlerts(msgs) {
   }
 }
 function briefing(msgs) {
-  const mn = hhmm(now), sess = mn >= 240 && mn < 270 ? { k: 'asie', n: 'session asiatique (04h–11h)' } : mn >= 630 && mn < 660 ? { k: 'londres', n: 'kill zone de Londres (11h–14h)' } : mn >= 930 && mn < 960 ? { k: 'newyork', n: 'session de New York (16h–01h)' } : null;
-  if (!sess) return; const key = `${jourR(now)}|briefing|${sess.k}`; if (ETAT[key]) return;
-  const lines = [`Briefing avant la ${sess.n}`, ''];
+  /* briefing 30 min avant chaque session ; s'il a été manqué (scanner arrêté), rattrapage dans les 2 premières heures */
+  const hR = t => new Date(t).toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit', timeZone: 'Indian/Reunion' }).replace(':', 'h');
+  const S_ = (IN.sessions || []).filter(s => s.k !== 'londres_pm').find(s => now >= s.debut - 35 * 6e4 && now < Math.min(s.fin, s.debut + 2 * 36e5));
+  if (!S_) return; const sess = { k: S_.k, n: `${S_.nom} (${hR(S_.debut)}–${hR(S_.fin)})` }; const key = `${jourR(S_.debut)}|briefing|${sess.k}`; if (ETAT[key]) return;
+  const lines = [now < S_.debut ? `Briefing avant la ${sess.n}` : `Briefing ${sess.n}, session en cours`, ''];
   for (const sym of IN.actifs_scannes || []) {
     const X = sdFor(sym); if (!X || !X.sd) continue; const d = X.d, P = X.P, C = CFG[sym], ctx = IN.contexte && IN.contexte.actifs ? IN.contexte.actifs[sym] : null;
     const lv = [];
