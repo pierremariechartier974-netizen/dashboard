@@ -20,6 +20,8 @@ const toBars = a => (a || []).map(x => ({ t: x[0], o: x[1], h: x[2], l: x[3], c:
 const ENGINE = require('./engine.js');
 const RULES = fs.existsSync(path.join(DIR, 'rules.json')) ? JSON.parse(fs.readFileSync(path.join(DIR, 'rules.json'), 'utf8')).conditions : ENGINE.DEFAULT_RULES;
 const MODEL = fs.existsSync(path.join(DIR, 'model.json')) ? JSON.parse(fs.readFileSync(path.join(DIR, 'model.json'), 'utf8')) : null;
+/* séries intermarché (DXY, taux 10 ans, S&P 500, Nasdaq, VIX) en M5 */
+const CORR = {}; for (const [k, v] of Object.entries(IN.correlations || {})) CORR[k] = toBars(v);
 function detect(sym, A, ctx, news) {
   const m5 = toBars(A.m5), h1 = toBars(A.h1), d = A.decimales, C = CFG[sym];
   if (m5.length < 60 || h1.length < 200) return { reason: 'données insuffisantes' };
@@ -29,7 +31,7 @@ function detect(sym, A, ctx, news) {
   const macro = ctx && ctx.actifs && ctx.actifs[sym] ? ctx.actifs[sym] : null;
   const hr = +new Date(now).toLocaleString('en-GB', { hour: '2-digit', hour12: false, timeZone: 'Indian/Reunion' });
   const h4 = SDO.resample(h1, 4);
-  const r = ENGINE.findSetups(m5, sd, { bias4: ENGINE.lastBOS(h4, 2), bias1: ENGINE.lastBOS(h1, 3), mb: macro && macro.biais ? macro.biais.score : 0, walls: macro && macro.gamma ? macro.gamma.murs : [], minRR: MIN_RR, hourReunion: hr, ind: ENGINE.htf(h1, h4), rules: RULES });
+  const r = ENGINE.findSetups(m5, sd, { bias4: ENGINE.lastBOS(h4, 2), bias1: ENGINE.lastBOS(h1, 3), mb: macro && macro.biais ? macro.biais.score : 0, walls: macro && macro.gamma ? macro.gamma.murs : [], minRR: MIN_RR, hourReunion: hr, ind: ENGINE.htf(h1, h4), rules: RULES, sym, corr: CORR });
   const why = r.why.slice();
   r.cands.forEach(c => { const sd_ = c.dir > 0 ? 'achat' : 'vente'; if (c.against) why.push('contre la structure HTF et le biais macro'); else if (!c.base) why.push(`setup ${sd_} avec seulement ${c.f.nb_confirmations} confirmation(s) en plus`); else if (c.echec) why.push(`setup ${sd_} écarté par les règles apprises : ${c.echec.libelle || c.echec.v}`); });
   let best = r.cands.filter(c => c.strict);
@@ -171,6 +173,11 @@ function briefing(msgs) {
     const up = lv.filter(l => l.p > P).sort((a, b) => a.p - b.p).slice(0, 4), dn = lv.filter(l => l.p <= P).sort((a, b) => b.p - a.p).slice(0, 4);
     lines.push(`${C.name} ${fmt(P, d)}${ctx && ctx.biais ? ' · biais ' + ctx.biais.lecture : ''}`, `  Au-dessus : ${up.map(l => l.t).join(' · ') || '—'}`, `  En dessous : ${dn.map(l => l.t).join(' · ') || '—'}`, '');
   }
+  /* intermarché : où en sont le DXY, les taux, les indices US et le VIX sur les 3 dernières heures */
+  const im = Object.keys(ENGINE.NOMS).map(k => { const B = CORR[k]; if (!B || B.length < 40) return null; const j = ENGINE.idxAt(B, now); if (j < 37 || now - B[j].t > 2 * 36e5) return null; const mv = ENGINE.zmove(B, j, 36); if (!mv) return null;
+    const sens = Math.abs(mv.z) < 0.5 ? 'stable' : mv.z > 0 ? 'en hausse' : 'en baisse';
+    return k === 'US10Y' ? `Taux 10 ans US ${sens}` : `${ENGINE.NOMS[k]} ${fmt(B[j].c, 2)} (${mv.pct > 0 ? '+' : ''}${fmt(mv.pct, 2)} %, ${sens})`; }).filter(Boolean);
+  if (im.length) { lines.push('Intermarché sur 3 h : ' + im.join(' · ')); const dxy = CORR.DXY && ENGINE.idxAt(CORR.DXY, now) > 37 ? ENGINE.zmove(CORR.DXY, ENGINE.idxAt(CORR.DXY, now), 36) : null; if (dxy && Math.abs(dxy.z) >= 1) lines.push(`→ Dollar ${dxy.z > 0 ? 'fort : pression baissière sur l\'or et l\'EUR/USD' : 'faible : soutien pour l\'or et l\'EUR/USD'}.`); lines.push(''); }
   const N = (IN.annonces || []).filter(e => e.imp === 'High' && e.t > now && e.t < now + 10 * 36e5);
   lines.push(N.length ? 'Annonces fortes à venir : ' + N.map(e => `${e.cur} ${e.title} ${hm(e.t)}`).join(' ; ') : 'Pas d\'annonce forte dans les 10 prochaines heures.');
   const opens = OPENING.OPENS.map(o => ({ o, ts: OPENING.openTs(o, now) })).filter(x => x.ts > now && x.ts < now + 4 * 36e5);

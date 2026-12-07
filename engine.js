@@ -27,10 +27,56 @@ var ENGINE = (function () {
     return { rsi: r[r.length - 1], ema20: emaLast(c1, 20), ema50: emaLast(c1, 50), ema200: emaLast(c1, 200), pente_h4: e4now - e4prev }; }
   var DEFAULT_RULES = [{ v: 'fvg_m5', val: 1 }, { v: 'sweep_jour', val: 0 }];
   function passes(f, rules) { for (var i = 0; i < (rules || DEFAULT_RULES).length; i++) { var r = (rules || DEFAULT_RULES)[i]; if ((+f[r.v] || 0) !== r.val) return r; } return null; }
-  var FEATVER = 4;
+  var FEATVER = 5;
   var FEATS = ['achat', 'zone_h4', 'zone_fraiche', 'zone_fvg', 'zone_h1_h4', 'zone_qualite', 'sweep', 'sweep_asie', 'sweep_jour', 'sweep_semaine', 'sweep_eq',
     'fvg_m5', 'htf_aligne', 'htf_contre', 'biais_macro_aligne', 'gamma_confluence', 'kz_londres', 'kz_us', 'session_asie', 'stop_atr', 'vol_jour_pct', 'penetration', 'nb_confirmations',
-    'rsi_m5_extreme', 'rsi_divergence', 'rsi_h1_pullback', 'ema50_h1_aligne', 'ema200_h1_aligne', 'ema20_50_aligne', 'ema50_h4_pente', 'ema_dans_zone', 'zone_asie', 'confluence_asie', 'zone_flip', 'zone_fib', 'zone_ote'];
+    'rsi_m5_extreme', 'rsi_divergence', 'rsi_h1_pullback', 'ema50_h1_aligne', 'ema200_h1_aligne', 'ema20_50_aligne', 'ema50_h4_pente', 'ema_dans_zone', 'zone_asie', 'confluence_asie', 'zone_flip', 'zone_fib', 'zone_ote', 'inter_aligne', 'inter_contre', 'smt_dxy'];
+
+
+  /* ---------- intermarché : DXY, taux 10 ans US, S&P 500, Nasdaq ----------
+     Corrélations attendues (signe) ; le poids réel dépend de la corrélation mesurée sur les 3 derniers jours en M5. */
+  var DRIVERS = {
+    XAUUSD: [['DXY', -1], ['US10Y', -1], ['SPX', 0]],
+    EURUSD: [['DXY', -1], ['US10Y', -1], ['SPX', 0]],
+    GER40: [['SPX', 1], ['NDX', 1], ['DXY', 0]],
+    BTCUSD: [['NDX', 1], ['SPX', 1], ['DXY', -1]]
+  };
+  var NOMS = { DXY: 'DXY', US10Y: 'Taux 10 ans US', SPX: 'S&P 500', NDX: 'Nasdaq 100', VIX: 'VIX' };
+  function idxAt(B, t) { var lo = 0, hi = B.length - 1, r = -1; while (lo <= hi) { var m = (lo + hi) >> 1; if (B[m].t <= t) { r = m; lo = m + 1; } else hi = m - 1; } return r; }
+  function rets(B, a, b) { var o = {}; for (var i = Math.max(1, a); i <= b; i++) o[B[i].t] = Math.log(B[i].c / B[i - 1].c); return o; }
+  function corr(A, Bm) { var xs = [], ys = []; for (var k in A) if (k in Bm) { xs.push(A[k]); ys.push(Bm[k]); } var n = xs.length; if (n < 60) return null; var mx = 0, my = 0, i; for (i = 0; i < n; i++) { mx += xs[i]; my += ys[i]; } mx /= n; my /= n; var sxy = 0, sxx = 0, syy = 0; for (i = 0; i < n; i++) { sxy += (xs[i] - mx) * (ys[i] - my); sxx += (xs[i] - mx) * (xs[i] - mx); syy += (ys[i] - my) * (ys[i] - my); } return sxx && syy ? sxy / Math.sqrt(sxx * syy) : null; }
+  /* move normalisé : variation sur n bougies M5 divisée par l'écart type des variations de même durée */
+  function zmove(B, j, n) { if (j - n < 0) return null; var ch = Math.log(B[j].c / B[j - n].c), v = [], i; for (i = Math.max(n, j - 600); i <= j; i += n) v.push(Math.log(B[i].c / B[i - n].c)); if (v.length < 8) return null; var m = v.reduce(function (a, b) { return a + b; }, 0) / v.length, s = Math.sqrt(v.reduce(function (a, b) { return a + (b - m) * (b - m); }, 0) / v.length); return s ? { z: ch / s, pct: ch * 100 } : null; }
+  function intermarket(sym, m5, dir, exIdx, corrData, longM5) {
+    var D = DRIVERS[sym], out = { score: 0, lignes: [], aligne: 0, contre: 0, smt: 0, poids: 0 };
+    if (!D || !corrData) return out;
+    var L = longM5 || m5, n = m5.length, t = m5[n - 1].t, own = rets(L, L.length - 864, L.length - 1), sum = 0, w = 0;
+    D.forEach(function (d) {
+      var B = corrData[d[0]]; if (!B || !B.length) return;
+      var j = idxAt(B, t); if (j < 40 || t - B[j].t > 45 * 6e4) return; /* marché du corrélé fermé ou données en retard */
+      var rho = corr(own, rets(B, j - 864, j)), mv = zmove(B, j, 12); if (!mv) return;
+      var sign = d[1] || (rho != null && Math.abs(rho) >= 0.3 ? (rho > 0 ? 1 : -1) : 0);
+      var weight = sign && rho != null ? Math.max(0, sign * rho) : 0;
+      var c = sign * dir * mv.z; /* > 0 : le corrélé pousse dans le sens du trade */
+      if (weight >= 0.15) { sum += weight * Math.max(-2, Math.min(2, c)); w += weight; }
+      var pts = d[0] === 'US10Y' ? (Math.abs(mv.z) < 0.5 ? 'stable' : mv.z > 0 ? 'en hausse' : 'en baisse') : (mv.pct > 0 ? '+' : '') + mv.pct.toFixed(2).replace('.', ',') + ' %';
+      out.lignes.push(NOMS[d[0]] + ' ' + pts + ' sur 1 h' + (rho != null ? ', corrélation ' + rho.toFixed(2).replace('.', ',') : '') + (weight >= 0.15 ? (c > 0.5 ? ' : favorable' : c < -0.5 ? ' : défavorable' : ' : neutre') : ' : lien faible en ce moment'));
+      /* SMT : l'actif fait un nouvel extrême au sweep mais le DXY (corrélé inverse) ne confirme pas */
+      if (d[0] === 'DXY' && sign < 0 && exIdx != null && exIdx >= 30) {
+        var te = m5[exIdx].t, je = idxAt(B, te), jp = idxAt(B, m5[exIdx - 24].t), pv = exIdx - 24, i;
+        for (i = exIdx - 24; i <= exIdx - 4; i++) if (dir > 0 ? m5[i].l < m5[pv].l : m5[i].h > m5[pv].h) pv = i;
+        var jv = idxAt(B, m5[pv].t);
+        if (je > 2 && jv > 2 && jp >= 0 && (dir > 0 ? m5[exIdx].l < m5[pv].l : m5[exIdx].h > m5[pv].h)) {
+          var hiE = -Infinity, loE = Infinity, hiV = -Infinity, loV = Infinity;
+          for (i = je - 2; i <= je; i++) { hiE = Math.max(hiE, B[i].h); loE = Math.min(loE, B[i].l); }
+          for (i = jv - 2; i <= jv; i++) { hiV = Math.max(hiV, B[i].h); loV = Math.min(loV, B[i].l); }
+          if (dir > 0 ? hiE < hiV : loE > loV) { out.smt = 1; out.lignes.push('SMT : nouvel extrême sur l\'actif, le DXY ne confirme pas'); }
+        }
+      }
+    });
+    if (w > 0) { out.score = sum / w; out.poids = w; out.aligne = out.score >= 0.5 ? 1 : 0; out.contre = out.score <= -0.5 ? 1 : 0; }
+    return out;
+  }
 
   function findSetups(m5, sd, ctx) {
     var why = [], cands = [], n = m5.length, W = 24, aH1 = sd.atr, aD = sd.atrD, P = m5[n - 1].c, minRR = ctx.minRR || 2;
@@ -70,6 +116,9 @@ var ENGINE = (function () {
       var liq = null;
       for (i = 0; i < sd.liq.length; i++) { var q = sd.liq[i]; if (q.side === (dir > 0 ? 'bas' : 'haut') && (dir > 0 ? exP < q.p && P > q.p : exP > q.p && P < q.p)) { liq = q; break; } }
       if (liq) extra.push('Sweep de liquidité ' + liq.name);
+      var IM = intermarket(ctx.sym, m5, dir, ex, ctx.corr, ctx.m5long);
+      if (IM.aligne) extra.push('Intermarché aligné (DXY, taux, indices)');
+      if (IM.smt) extra.push('Divergence SMT avec le DXY');
       if (fibHit) extra.push((oteHit ? 'Zone dans l\'OTE Fibonacci (61,8–78,6 %)' : 'Zone dans le retracement Fibonacci 50–88,6 %') + ' de la jambe ' + fibHit.tf + ' ' + (dir > 0 ? 'haussière' : 'baissière'));
       var fvg = false, fvgZ = null;
       for (var j = ex + 1; j < ch && j + 1 < n; j++) if (dir > 0 ? m5[j + 1].l > m5[j - 1].h : m5[j + 1].h < m5[j - 1].l) { fvg = true; fvgZ = dir > 0 ? { lo: m5[j - 1].h, hi: m5[j + 1].l } : { lo: m5[j + 1].h, hi: m5[j - 1].l }; break; }
@@ -91,6 +140,7 @@ var ENGINE = (function () {
       if (rDiv) ind.push('Divergence RSI M5 ' + (dir > 0 ? 'haussière' : 'baissière'));
       var zm = (zone.lo + zone.hi) / 2, iH = I ? { pull: dir > 0 ? I.rsi < 45 : I.rsi > 55, e50: dir > 0 ? P > I.ema50 : P < I.ema50, e200: dir > 0 ? P > I.ema200 : P < I.ema200, x: dir > 0 ? I.ema20 > I.ema50 : I.ema20 < I.ema50, slope: I.pente_h4 * dir > 0, inz: Math.abs(I.ema50 - zm) <= 0.5 * aH1 + (zone.hi - zone.lo) / 2 } : {};
       if (I) { ind.push('RSI H1 ' + Math.round(I.rsi) + (iH.pull ? ' (repli favorable)' : '')); if (iH.e50) ind.push('Prix ' + (dir > 0 ? 'au-dessus de' : 'sous') + ' l\'EMA50 H1'); if (iH.e200) ind.push('Prix ' + (dir > 0 ? 'au-dessus de' : 'sous') + ' l\'EMA200 H1'); if (iH.slope) ind.push('EMA50 H4 orientée dans le sens du trade'); if (iH.inz) ind.push('EMA50 H1 dans la zone'); }
+      IM.lignes.forEach(function (l) { ind.push(l); });
       /* plan */
       var e = P, buf = 0.1 * aH1, sl = dir > 0 ? exP - buf : exP + buf, risk = Math.abs(e - sl);
       if (risk < 0.15 * aH1) { risk = 0.15 * aH1; sl = e - dir * risk; }
@@ -113,7 +163,8 @@ var ENGINE = (function () {
         session_asie: hr >= 4 && hr < 11 ? 1 : 0, rsi_m5_extreme: rExt ? 1 : 0, rsi_divergence: rDiv ? 1 : 0, rsi_h1_pullback: iH.pull ? 1 : 0, ema50_h1_aligne: iH.e50 ? 1 : 0,
         ema200_h1_aligne: iH.e200 ? 1 : 0, ema20_50_aligne: iH.x ? 1 : 0, ema50_h4_pente: iH.slope ? 1 : 0, ema_dans_zone: iH.inz ? 1 : 0,
         zone_asie: zone.asie ? 1 : 0, confluence_asie: !zone.asie && [asie.AH, asie.AL].some(function (p) { return p && p >= zone.lo - 0.25 * aH1 && p <= zone.hi + 0.25 * aH1; }) ? 1 : 0,
-        zone_flip: zone.flip ? 1 : 0, zone_fib: fibHit ? 1 : 0, zone_ote: oteHit ? 1 : 0
+        zone_flip: zone.flip ? 1 : 0, zone_fib: fibHit ? 1 : 0, zone_ote: oteHit ? 1 : 0,
+        inter_aligne: IM.aligne, inter_contre: IM.contre, smt_dxy: IM.smt
       };
       if (f.confluence_asie) extra.push('Zone alignée sur le haut ou le bas asiatique'), f.nb_confirmations = extra.length;
       var bad = passes(f, ctx.rules);
@@ -140,6 +191,6 @@ var ENGINE = (function () {
   function featureVector(f) { return FEATS.map(function (k) { return +f[k] || 0; }); }
   function predict(model, f) { if (!model || !model.poids) return null; var vars = model.variables || FEATS, z = model.biais; for (var i = 0; i < vars.length; i++) z += model.poids[i] * (((+f[vars[i]] || 0) - model.moyenne[i]) / (model.ecart[i] || 1)); return isFinite(z) ? 1 / (1 + Math.exp(-z)) : null; }
 
-  return { htf: htf, passes: passes, DEFAULT_RULES: DEFAULT_RULES, FEATVER: FEATVER, rsiSeries: rsiSeries, lastBOS: lastBOS, findSetups: findSetups, simulate: simulate, FEATS: FEATS, featureVector: featureVector, predict: predict };
+  return { htf: htf, passes: passes, DEFAULT_RULES: DEFAULT_RULES, FEATVER: FEATVER, rsiSeries: rsiSeries, lastBOS: lastBOS, findSetups: findSetups, simulate: simulate, FEATS: FEATS, featureVector: featureVector, predict: predict, intermarket: intermarket, DRIVERS: DRIVERS, NOMS: NOMS, idxAt: idxAt, zmove: zmove };
 })();
 if (typeof module !== 'undefined') module.exports = ENGINE;
