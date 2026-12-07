@@ -63,7 +63,7 @@ function choch(B, from, k = 2) {
         const risk = Math.abs(e - sl), rr = t => Math.abs(t - e) / risk, lots = S.lots ? S.lots * risk0 / risk : null;
         const tp1 = e + dir * risk, tp2 = rr(S.tp2) >= 2 && (dir > 0 ? S.tp2 > e : S.tp2 < e) ? S.tp2 : e + dir * 2 * risk, tp3 = (dir > 0 ? S.tp3 > tp2 : S.tp3 < tp2) ? S.tp3 : null;
         const pr = v => +v.toFixed(d);
-        await tg([`SIGNAL CONFIRMÉ · ${nm} ${S.sens}`, '',
+        await tg([`${dir > 0 ? '🟢 BUY NOW' : '🔴 SELL NOW'} · ${nm} (${S.symbole})`, 'Signal confirmé M1', '',
           `Entrée ≈ ${fmt(e)}`, `Stop ${fmt(sl)} (écart ${fmt(risk)})`,
           `TP1 ${fmt(tp1)} : 1R, 25 % puis break-even`, `TP2 ${fmt(tp2)} : ${rr(tp2).toFixed(1).replace('.', ',')}R, 50 à 60 %`, tp3 ? `TP3 ${fmt(tp3)} : ${rr(tp3).toFixed(1).replace('.', ',')}R${S.cible3 ? ' (' + S.cible3 + ')' : ''}, reliquat` : 'TP3 : laisse courir le reliquat sur la prochaine liquidité',
           lots ? `Taille ≈ ${lots.toFixed(lots < 1 ? 3 : 2)} lot pour 1 % de risque${S.compte ? ' (' + S.compte + ')' : ''}` : 'Taille : 1 % de risque sur cet écart de stop', '',
