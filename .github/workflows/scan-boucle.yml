@@ -1,0 +1,48 @@
+name: Scanner en continu
+
+# Les déclenchements planifiés de GitHub (cron) sont très irréguliers sur les petits dépôts :
+# ce workflow tourne donc en boucle (un scan toutes les 5 minutes pendant ~5 h 30),
+# puis se relance lui-même. Les crons ci-dessous ne servent que de filet de sécurité
+# si la chaîne s'interrompt ; le groupe de concurrence empêche deux boucles en parallèle.
+
+on:
+  schedule:
+    - cron: "7 */3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: scan-boucle
+  cancel-in-progress: false
+
+jobs:
+  boucle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Scans toutes les 5 minutes
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          CTRADER_CLIENT_ID: ${{ secrets.CTRADER_CLIENT_ID }}
+          CTRADER_CLIENT_SECRET: ${{ secrets.CTRADER_CLIENT_SECRET }}
+          CTRADER_ACCESS_TOKEN: ${{ secrets.CTRADER_ACCESS_TOKEN }}
+        run: bash scan_boucle.sh
+      - name: Relancer la boucle
+        if: always()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh workflow run scan-boucle.yml --ref main -R "$GITHUB_REPOSITORY" || true

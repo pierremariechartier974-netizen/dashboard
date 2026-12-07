@@ -1,0 +1,27 @@
+#!/usr/bin/env bash
+# Boucle de scan : un passage toutes les 5 minutes pendant ~5 h 30, puis le workflow se relance.
+# Le dashboard (Pages) est aussi redéployé environ toutes les heures.
+set -u
+git config user.name "scanner-sdo"
+git config user.email "scanner-sdo@users.noreply.github.com"
+DEBUT=$(date +%s); DUREE=$((330 * 60)); DERNIER_DASH=0
+while [ $(( $(date +%s) - DEBUT )) -lt $DUREE ]; do
+  git pull -q --rebase || git reset -q --hard origin/main
+  if python scan_fetch.py /tmp/scan_in.json; then
+    node scan.js /tmp/scan_in.json || echo "scan.js en erreur"
+  else
+    echo "scan_fetch en erreur"
+  fi
+  git add signals
+  if ! git diff --cached --quiet; then
+    git commit -q -m "Scan : mise à jour des signaux"
+    for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done
+  fi
+  # redéploie le dashboard toutes les heures (les crons GitHub sont irréguliers)
+  if [ $(( $(date +%s) - DERNIER_DASH )) -ge 3500 ]; then
+    gh workflow run update.yml --ref main -R "$GITHUB_REPOSITORY" >/dev/null 2>&1 && DERNIER_DASH=$(date +%s)
+  fi
+  # attend le prochain multiple de 5 minutes (+20 s pour laisser les bougies se clôturer)
+  MAINTENANT=$(date +%s); PROCHAIN=$(( (MAINTENANT / 300 + 1) * 300 + 20 ))
+  sleep $(( PROCHAIN - MAINTENANT ))
+done
