@@ -111,7 +111,7 @@ function recoupe(prefix, sym, type, lo, hi, tol, maxAge) {
     return lo <= b + tol && hi >= a - tol;
   });
 }
-const POTS = [];
+const POTS = [], ENG = {};
 /* session en cours : la veille dure jusqu'à sa fin ; un même setup n'est proposé qu'une fois par session */
 const SESS = (IN.sessions || []).find(s => now >= s.debut && now < s.fin) || null;
 const FIN_VEILLE = SESS ? SESS.fin : now + 60 * 6e4, hFin = new Date(FIN_VEILLE).toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit', timeZone: 'Indian/Reunion' }).replace(':', 'h'); /* setups potentiels à confirmer par la veille M5/M3/M1 */
@@ -150,17 +150,28 @@ function openings(msgs) {
   }
 }
 /* alerte quand le prix arrive sur une zone, pendant toutes les sessions suivies (une fois par zone et par jour) */
-function zoneAlerts(msgs) {
+/* Zones : un seul message à l'ENTRÉE dans une zone 4-5 étoiles, puis la veille M5/M3/M1 lance BUY NOW / SELL NOW si la réaction se confirme.
+   Épisode de zone (ETAT ep|actif|type|bas|haut) : ouvert à l'entrée, fermé quand le prix sort de la zone (réaction > 0,5 ATR H1) ou la casse.
+   Une zone qui recoupe un épisode ouvert, ou fermé depuis moins de 3 h, ne redéclenche rien. */
+function zoneAlerts(msgs, status) {
   for (const sym of IN.actifs_scannes || []) {
     const X = sdFor(sym); if (!X || !X.sd) continue;
     const A = IN.actifs[sym]; if (!A || now - A.m5[A.m5.length - 1][0] > 40 * 60e3) continue;
     const { sd, P, d } = X, a = sd.atr, C = CFG[sym], ctx = IN.contexte && IN.contexte.actifs ? IN.contexte.actifs[sym] : null;
+    /* 1. mise à jour des épisodes ouverts : sortie de zone ou cassure */
+    for (const k of Object.keys(ETAT)) {
+      const p = k.split('|'); if (p[0] !== 'ep' || p[1] !== sym || ETAT[k].sortie) continue;
+      const lo = +p[3], hi = +p[4], dem = p[2] === 'demand';
+      if (dem ? P > hi + 0.5 * a : P < lo - 0.5 * a) ETAT[k].sortie = now, ETAT[k].issue = 'réaction';
+      else if (dem ? P < lo - 0.1 * a : P > hi + 0.1 * a) ETAT[k].sortie = now, ETAT[k].issue = 'cassée';
+    }
+    const actif = (type, lo, hi) => Object.keys(ETAT).some(k => { const p = k.split('|'); if (p[0] !== 'ep' || p[1] !== sym || p[2] !== type) return false;
+      const E = ETAT[k]; if (E.sortie && now - E.sortie > 3 * 36e5) return false; return lo <= +p[4] + 0.1 * a && hi >= +p[3] - 0.1 * a; });
     const asie = {}; sd.liq.forEach(q => { if (q.name === 'AH' || q.name === 'AL') asie[q.name] = q.p; });
+    /* 2. entrée dans une nouvelle zone */
     for (const z of sd.zones) {
-      const sup = z.type === 'supply', dist = sup ? z.lo - P : P - z.hi, inside = P >= z.lo && P <= z.hi;
-      if (!inside && (dist < 0 || dist > 0.3 * a)) continue;
-      const key = `zv|${sym}|${z.type}|${z.lo.toFixed(d)}|${z.hi.toFixed(d)}`; if (recoupe('zv', sym, z.type, z.lo, z.hi, 0.1 * a, MEMOIRE_J * 864e5)) continue;
-      /* note de la zone (mêmes critères que les setups) : seules les zones 4 et 5 étoiles sont envoyées */
+      const sup = z.type === 'supply', inside = P >= z.lo - 0.05 * a && P <= z.hi + 0.05 * a;
+      if (!inside || actif(z.type, z.lo, z.hi)) continue;
       const dirZ = sup ? -1 : 1, FB = ENGINE.fibCheck(z, dirZ, sd); if (z.flip && !FB.hit) continue;
       const h1b = toBars(A.h1 || []), b4 = h1b.length > 200 ? ENGINE.lastBOS(SDO.resample(h1b, 4), 2) : 0, I = h1b.length > 200 ? ENGINE.htf(h1b, SDO.resample(h1b, 4)) : null;
       const IMz = ENGINE.intermarket(sym, toBars(A.m5), dirZ, null, CORR), bz = ctx && ctx.biais ? ctx.biais.score : 0;
@@ -168,14 +179,30 @@ function zoneAlerts(msgs) {
       const ETz = ENGINE.etoiles({ zone_h4: z.tf === 'H4' ? 1 : 0, zone_h1_h4: z.multi ? 1 : 0, zone_fraiche: z.fresh ? 1 : 0, zone_fvg: z.fvg ? 1 : 0, zone_fib: FB.hit ? 1 : 0, htf_aligne: b4 === dirZ ? 1 : 0, htf_contre: b4 === -dirZ ? 1 : 0,
         ema50_h1_aligne: I ? (dirZ > 0 ? P > I.ema50 : P < I.ema50) ? 1 : 0 : 0, inter_aligne: IMz.aligne, inter_contre: IMz.contre, biais_macro_aligne: bz * dirZ >= 0.35 ? 1 : 0, gamma_confluence: gz ? 1 : 0 });
       if (ETz.n < MIN_ETOILES) continue;
-      ETAT[key] = now;
+      ETAT[`ep|${sym}|${z.type}|${z.lo.toFixed(d)}|${z.hi.toFixed(d)}`] = { entree: now };
+      /* plan de référence : stop au-delà de la zone, cibles sur la liquidité opposée (la veille resserre le stop sur la structure M1) */
+      const stop = sup ? z.hi + 0.1 * a : z.lo - 0.1 * a, risk = Math.abs(P - stop);
+      const cibles = sd.liq.filter(q => sup ? q.p < P - 0.5 * a : q.p > P + 0.5 * a).map(q => q.p).sort((x, y) => sup ? y - x : x - y);
+      const tp1 = P + dirZ * risk, tp2 = cibles[0] != null ? cibles[0] : P + dirZ * 2 * risk, tp3 = cibles[1] != null ? cibles[1] : P + dirZ * 3 * risk;
+      const usd = C.cap * RISK_PCT / 100, eurusd = ctx && IN.contexte.actifs.EURUSD ? IN.contexte.actifs.EURUSD.prix_reference : 1.08, lots = usd / (C.eur ? eurusd : 1) / (risk * C.cs);
+      const E = ENG[sym] && (ENG[sym].s.dir === dirZ) && ENG[sym].s.zone.lo <= z.hi && ENG[sym].s.zone.hi >= z.lo ? ENG[sym].s : null;
+      const sens = sup ? 'VENTE' : 'ACHAT', fin = SESS ? SESS.fin : now + 3 * 36e5;
       const plus = [z.fresh ? 'zone fraîche' : `retestée ${z.touches}×`, z.fvg ? 'FVG' : null, z.multi ? 'vue en H1 et H4' : null,
-        [asie.AH, asie.AL].some(p => p && p >= z.lo - 0.25 * a && p <= z.hi + 0.25 * a) ? 'alignée sur le haut/bas asiatique' : null,
-        ctx && ctx.gamma ? (ctx.gamma.murs.find(w => w.prix >= z.lo - 0.15 * sd.atrD && w.prix <= z.hi + 0.15 * sd.atrD) || {}).name ? 'confluence gamma' : null : null].filter(Boolean);
-      const stop = sup ? z.hi + 0.1 * a : z.lo - 0.1 * a, e = sup ? z.lo : z.hi, risk = Math.abs(e - stop), tp2 = e + (sup ? -2 : 2) * risk, bias = ctx && ctx.biais ? ctx.biais.score : 0;
-      msgs.push([`⚠️ ZONE EN APPROCHE ${ETz.txt} · ${C.name} ${sup ? 'VENTE' : 'ACHAT'}`, `ATTENTE DE CONFIRMATION, ne rentre pas encore.`, '', `Prix ${inside ? 'dans' : 'proche de'} la ${z.flip ? 'zone flip (' + (sup ? 'résistance' : 'support') + ')' : sup ? 'supply' : 'demand'} ${z.tf} ${fmt(z.lo, d)} – ${fmt(z.hi, d)} (prix ${fmt(P, d)})`, `Note ${ETz.n}/5 : ${ETz.raisons.join(', ')}`, plus.length ? 'Atouts : ' + plus.join(', ') : '', ...IMz.lignes.map(l => '◦ ' + l),
-        `Scénario : ${sup ? 'vente' : 'achat'} seulement après un CHoCH M5 dans la zone, idéalement avec un FVG M5.`, `Repères : entrée ≈ ${fmt(e, d)}, stop ≈ ${fmt(stop, d)}, TP 2R ≈ ${fmt(tp2, d)}.`,
-        bias * (sup ? -1 : 1) <= -0.35 ? 'Attention : contre le biais macro.' : '', IN.setups === false ? 'Hors des horaires de signaux automatiques : à toi de valider sur ta plateforme.' : 'Je surveille la réaction en M5, M3 et M1. Quand c\'est le moment, tu recevras un message 🟢 BUY NOW ou 🔴 SELL NOW. Je ne te renverrai pas cette zone.'].filter(Boolean).join('\n'));
+        FB.hit ? (FB.ote ? 'OTE Fibonacci 61,8–78,6 %' : 'retracement Fibonacci 50–88,6 %') : null,
+        [asie.AH, asie.AL].some(p => p && p >= z.lo - 0.25 * a && p <= z.hi + 0.25 * a) ? 'alignée sur le haut/bas asiatique' : null, gz ? 'confluence gamma' : null].filter(Boolean);
+      msgs.push([`📍 DANS LA ZONE ${ETz.txt} · ${C.name} ${sens}`, `ATTENTE DE CONFIRMATION : ne rentre pas encore.`, '',
+        `${z.flip ? 'Zone flip ' + z.tf + ' (' + (sup ? 'résistance' : 'support') + ')' : (sup ? 'Supply ' : 'Demand ') + z.tf} ${fmt(z.lo, d)} – ${fmt(z.hi, d)}, prix ${fmt(P, d)}`,
+        `Note ${ETz.n}/5 : ${ETz.raisons.join(', ')}`, plus.length ? 'Atouts : ' + plus.join(', ') : '', ...IMz.lignes.map(l => '◦ ' + l),
+        bz * dirZ <= -0.35 ? 'Attention : contre le biais macro.' : '', '',
+        `Je surveille la réaction en M5, M3 et M1 jusqu'à ${new Date(fin).toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit', timeZone: 'Indian/Reunion' }).replace(':', 'h')}.`,
+        `Dès que c'est confirmé, tu reçois 🟢🟢 BUY NOW ou 🔴🔴 SELL NOW avec l'entrée, le stop, les TP et la taille.`,
+        `Zone invalidée si clôture ${sup ? 'au-dessus de' : 'sous'} ${fmt(stop, d)}.`].filter((l, i, arr) => l !== '' || (arr[i - 1] !== '' && i > 0)).join('\n'));
+      const rec = { cle: `${sym}|${dirZ}|${z.lo.toFixed(d)}`, t: now, symbole: sym, sens, entree: +P.toFixed(d), stop: +stop.toFixed(d), tp1: +tp1.toFixed(d), tp2: +tp2.toFixed(d), tp3: +tp3.toFixed(d), cible3: 'liquidité',
+        lots: +lots.toFixed(lots < 1 ? 3 : 2), zone: [+z.lo.toFixed(d), +z.hi.toFixed(d)], fvg: null, decalage: A.decalage || 0, confirmations: [`${z.flip ? 'Zone flip' : sup ? 'Supply' : 'Demand'} ${z.tf} ${fmt(z.lo, d)} – ${fmt(z.hi, d)} (${ETz.n}/5)`, ...ETz.raisons, ...(E ? E.conf : [])],
+        indicateurs: IMz.lignes, v: ENGINE.FEATVER, variables: E ? E.f : null, etoiles: ETz.n, fenetre: IN.fenetre, compte: C.acct, usd, fin_veille: fin, type: 'ZONE' };
+      POTS.push(rec);
+      status.actifs[sym] = `dans la zone ${sens} ${fmt(z.lo, d)} – ${fmt(z.hi, d)} : veille M1 lancée`;
+      break; /* une zone à la fois par actif */
     }
   }
 }
@@ -220,29 +247,12 @@ function briefing(msgs) {
     const s = r.setup, d = r.d, key = `${sym}|${s.dir}|${s.zone.lo.toFixed(d)}`;
     const ET = ENGINE.etoiles(s.f);
     if (ET.n < MIN_ETOILES) { status.actifs[sym] = `setup ${s.dir > 0 ? 'achat' : 'vente'} ${ET.n}/5 non envoyé (minimum ${MIN_ETOILES}/5)${ET.raisons.length ? ' : ' + ET.raisons.join(', ') : ''}`; continue; }
-    /* une zone déjà proposée n'est pas renvoyée tant qu'elle n'a pas été confirmée ou cassée (mémoire de quelques jours) */
-    const ztype = s.dir > 0 ? 'demand' : 'supply', zlo = s.zone.lo, zhi = s.zone.hi, tolZ = 0.1 * (s.risk || 0);
-    /* une seule veille à la fois sur une même zone, et pas de nouvelle veille sur une zone déjà confirmée récemment */
-    if (recoupe('vz', sym, ztype, zlo, zhi, tolZ, 0) || hist.some(h => h.symbole === sym && h.zone && (h.sens === 'ACHAT') === (s.dir > 0) && now - h.t < 12 * 36e5 && zlo <= h.zone[1] && zhi >= h.zone[0])) { status.actifs[sym] = 'veille déjà en cours ou signal déjà donné sur cette zone'; continue; }
-    const dejaAnnoncee = recoupe('zv', sym, ztype, zlo, zhi, tolZ, MEMOIRE_J * 864e5);
-    ETAT[`vz|${sym}|${ztype}|${zlo.toFixed(d)}|${zhi.toFixed(d)}|${FIN_VEILLE}`] = now;
-    if (!dejaAnnoncee) ETAT[`zv|${sym}|${ztype}|${zlo.toFixed(d)}|${zhi.toFixed(d)}`] = now;
-    const rec = { cle: key, t: now, symbole: sym, sens: s.dir > 0 ? 'ACHAT' : 'VENTE', entree: +s.e.toFixed(d), stop: +s.sl.toFixed(d), tp1: +s.tp1.toFixed(d), tp2: +s.tp2.toFixed(d), tp3: +s.tp3.p.toFixed(d), cible3: s.tp3.n, lots: +s.lots.toFixed(s.lots < 1 ? 3 : 2), zone: [+s.zone.lo.toFixed(d), +s.zone.hi.toFixed(d)], fvg: s.fvgZone ? [+s.fvgZone.lo.toFixed(d), +s.fvgZone.hi.toFixed(d)] : null, decalage: A.decalage || 0, confirmations: s.conf, indicateurs: s.ind || [], v: ENGINE.FEATVER, score: s.score, proba: s.p != null ? +s.p.toFixed(3) : null, variables: s.f, fenetre: IN.fenetre, compte: CFG[sym].acct, usd: s.usd, fin_veille: FIN_VEILLE };
-    status.actifs[sym] = `zone ${rec.sens} annoncée, veille M1 en cours`;
-    const C = CFG[sym], ideal = rec.fvg || rec.zone;
-    rec.etoiles = ET.n;
-    if (dejaAnnoncee) { status.actifs[sym] = `réaction sur la zone déjà annoncée : veille M1 lancée (${rec.sens})`; POTS.push(rec); continue; }
-    msgs.push([`⚠️ ZONE ${ET.txt} · ${C.name} ${rec.sens}`, `ATTENTE DE CONFIRMATION, ne rentre pas encore.`, `Note ${ET.n}/5 : ${ET.raisons.join(', ')}`, '',
-      `${rec.sens === 'VENTE' ? 'Supply' : 'Demand'} ${s.zone.tf} ${fmt(rec.zone[0], d)} – ${fmt(rec.zone[1], d)} avec CHoCH M5 : le setup se forme, rien n'est encore confirmé.`,
-      ...s.conf.map(c => '• ' + c), ...(s.ind || []).map(c => '◦ ' + c), ...(s.p != null ? [`• Probabilité de TP2 estimée par le modèle : ${Math.round(s.p * 100)} % (moyenne historique ${Math.round(MODEL.base * 100)} %)${MODEL.actif ? '' : ', modèle en observation'}`] : []), '',
-      `Je surveille maintenant en M5, M3 et M1 jusqu'à la fin de la session (${hFin}).`, `Tu recevras 🟢 BUY NOW ou 🔴 SELL NOW (entrée, stop, TP, taille) seulement après un CHoCH M1 dans la zone ${fmt(Math.min(ideal[0], rec.zone[0]), d)} – ${fmt(Math.max(ideal[1], rec.zone[1]), d)}.`,
-      `Invalidation : clôture ${rec.sens === 'VENTE' ? 'au-dessus de' : 'sous'} ${fmt(rec.stop, d)}.`,
-      N.next ? `Prochaine annonce forte ${N.next.cur} : ${N.next.title}, ${hm(N.next.t)}` : 'Pas d\'annonce forte prévue'].join('\n'));
-    POTS.push(rec);
+    /* le setup moteur (CHoCH M5) sert d'information : le message part à l'entrée dans la zone, le signal vient de la veille M1 */
+    ENG[sym] = { s, ET, d }; status.actifs[sym] = `setup moteur ${s.dir > 0 ? 'achat' : 'vente'} ${ET.n}/5 (information, le signal vient de la veille)`;
   }
   if (IN.setups === false) for (const sym of IN.actifs_scannes || []) status.actifs[sym] = 'zones seulement (pas de signaux automatiques à cette heure)';
   try { briefing(msgs); } catch (e) { console.error('[briefing]', e.message); }
-  try { zoneAlerts(msgs); } catch (e) { console.error('[zones]', e.message); }
+  try { zoneAlerts(msgs, status); } catch (e) { console.error('[zones]', e.message); }
   try { openings(msgs); } catch (e) { console.error('[opening]', e.message); }
   for (const k of Object.keys(ETAT)) if (now - (Object.values(ETAT[k]).find(v => typeof v === 'number') || ETAT[k]) > 7 * 864e5) delete ETAT[k];
   fs.writeFileSync(ETAT_F, JSON.stringify(ETAT));

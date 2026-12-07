@@ -57,7 +57,7 @@ function choch(B, from, k = 2) {
     if (B[B.length - 1].t === last) { await sleep(45e3); continue; } last = B[B.length - 1].t;
     for (; k < B.length; k++) {
       const b = B[k];
-      if (dir < 0 ? b.c > S.stop : b.c < S.stop) { await tg(`Setup annulé · ${nm} ${S.sens} : clôture au-delà de l'invalidation (${fmt(S.stop)}) avant confirmation. Pas de trade.\nSi une bougie H1 clôture au-delà de la zone, elle passe en zone flip (ancienne ${dir < 0 ? 'supply, support' : 'demand, résistance'}) : je la garde en mémoire et je te la ressignale si le prix revient la tester.`); return; }
+      if (dir < 0 ? b.c > S.stop : b.c < S.stop) { await tg(`Pas de signal · ${nm} ${S.sens} : clôture au-delà de l'invalidation (${fmt(S.stop)}) avant confirmation. Pas de trade.\nSi une bougie H1 clôture au-delà de la zone, elle passe en zone flip (ancienne ${dir < 0 ? 'supply, support' : 'demand, résistance'}) : je la garde en mémoire et je te la ressignale si le prix revient la tester.`); return; }
       if (inZone < 0 && (dir < 0 ? b.l <= S.tp1 : b.h >= S.tp1)) { parti = true; continue; }
       if (inZone < 0 && (dir < 0 ? b.h >= ideal[0] : b.l <= ideal[1])) inZone = k;
     }
@@ -93,5 +93,5 @@ function choch(B, from, k = 2) {
     }
     await sleep(60e3);
   }
-  await tg(`Setup annulé · ${nm} ${S.sens} : pas de confirmation avant la fin de la veille (${Math.round(DUREE / 6e4)} min). ${inZone >= 0 ? 'Le prix est venu dans la zone sans CHoCH M1.' : 'Le prix n\'est pas revenu dans la zone d\'entrée.'} Pas de trade. Je ne te renverrai pas cette zone, sauf si elle est cassée puis retestée en zone flip.`);
+  await tg(`Pas de signal · ${nm} ${S.sens} : pas de confirmation avant la fin de la veille (${Math.round(DUREE / 6e4)} min). ${inZone >= 0 ? 'Le prix est venu dans la zone sans CHoCH M1.' : 'Le prix n\'est pas revenu dans la zone d\'entrée.'} Pas de trade. Je ne te renverrai pas cette zone, sauf si elle est cassée puis retestée en zone flip.`);
 })();
