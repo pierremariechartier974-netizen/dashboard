@@ -678,5 +678,100 @@
   "issue": "stop",
   "r": -1,
   "clos_le": 1796755821500
+ },
+ {
+  "cle": "XAUUSD|1|3737.26",
+  "t": 1796757840000,
+  "symbole": "XAUUSD",
+  "sens": "ACHAT",
+  "entree": 3770.45,
+  "stop": 3756.61,
+  "tp1": 3784.29,
+  "tp2": 3798.13,
+  "tp3": 3818.43,
+  "cible3": "liquidité",
+  "lots": 0.036,
+  "zone": [
+   3737.26,
+   3778.1
+  ],
+  "fvg": null,
+  "decalage": 0,
+  "confirmations": [
+   "Zone flip H4 3 737,26 – 3 778,10 (4/5)",
+   "zone de qualité",
+   "Fibonacci",
+   "tendance alignée"
+  ],
+  "indicateurs": [
+   "DXY +0,01 % sur 1 h, corrélation -0,47 : neutre",
+   "Taux 10 ans US stable sur 1 h, corrélation -0,18 : neutre",
+   "S&P 500 +0,21 % sur 1 h, corrélation 0,30 : favorable"
+  ],
+  "v": 6,
+  "variables": {
+   "zone_h4": 1,
+   "zone_h1_h4": 1,
+   "zone_fraiche": 0,
+   "zone_fvg": 0,
+   "zone_fib": 1,
+   "htf_aligne": 1,
+   "htf_contre": 0,
+   "ema50_h1_aligne": 1,
+   "inter_aligne": 0,
+   "inter_contre": 0,
+   "biais_macro_aligne": 0,
+   "gamma_confluence": 0,
+   "achat": 1,
+   "zone_flip": 1
+  },
+  "etoiles": 4,
+  "fenetre": "session de New York",
+  "compte": "Upcomers 5 000 $",
+  "usd": 50,
+  "fin_veille": 1796767200000,
+  "type": "ZONE",
+  "source": "Capital.com",
+  "epic": "GOLD",
+  "liq": [
+   {
+    "name": "PDH",
+    "p": 3823.22
+   },
+   {
+    "name": "PDL",
+    "p": 3747.49
+   },
+   {
+    "name": "PWH",
+    "p": 3818.43
+   },
+   {
+    "name": "PWL",
+    "p": 3570.83
+   },
+   {
+    "name": "AH",
+    "p": 3793.34
+   },
+   {
+    "name": "AL",
+    "p": 3761.59
+   },
+   {
+    "name": "EQL",
+    "p": 3630.71
+   }
+  ],
+  "atr": 16.597196490684233,
+  "eurusd": 1.08707,
+  "t_potentiel": 1796753121578,
+  "confirme": {
+   "m1": true,
+   "m3": true,
+   "m5": true
+  },
+  "statut": "ouvert",
+  "etapes": 0
  }
 ]
