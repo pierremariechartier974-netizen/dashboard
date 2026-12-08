@@ -38,10 +38,44 @@ async function m1oanda() {
   }
   return null;
 }
+/* Swissquote (or, EUR/USD) : prix en direct toutes les 5 s, bougies M1 construites ici ; l'historique avant le démarrage vient de Yahoo */
+const SQ_INST = { XAUUSD: 'XAU/USD', EURUSD: 'EUR/USD' }[S.symbole], LIVE = []; let yCache = null, yT = 0, sqErr = 0, HIST = null;
+async function sqPoll() {
+  if (!SQ_INST || sqErr > 20) return false;
+  try {
+    const r = await fetch(`https://forex-data-feed.swissquote.com/public-quotes/bboquotes/instrument/${SQ_INST}`, { headers: { 'user-agent': 'Mozilla/5.0' } });
+    if (!r.ok) { sqErr++; return false; }
+    const j = await r.json(), best = j.reduce((a, b) => (b.ts || 0) > (a.ts || 0) ? b : a), q = best.spreadProfilePrices[0], p = (+q.bid + +q.ask) / 2;
+    if (!isFinite(p)) return false;
+    const k = Math.floor(Date.now() / 6e4) * 6e4, l = LIVE[LIVE.length - 1];
+    if (l && l.t === k) { l.h = Math.max(l.h, p); l.l = Math.min(l.l, p); l.c = p; } else LIVE.push({ t: k, o: p, h: p, l: p, c: p });
+    sqErr = 0; return true;
+  } catch (e) { sqErr++; return false; }
+}
 async function m1() {
+  if (SQ_INST && !(OA_TOK && OA_INST)) {
+    const ok = await sqPoll();
+    if (ok || LIVE.length) {
+      if (SOURCE !== 'Swissquote') { SOURCE = 'Swissquote'; console.error('[veille] source Swissquote en direct', SQ_INST); }
+      const k = Math.floor(Date.now() / 6e4) * 6e4, done = LIVE.filter(b => b.t < k); /* seulement les bougies M1 clôturées */
+      /* historique Yahoo figé dès la première bougie en direct clôturée (les index de la veille restent stables) */
+      if (!HIST && (!yCache || Date.now() - yT > 60e3)) { const y = await m1yahoo(); if (y) { yCache = y; yT = Date.now(); } }
+      if (!HIST && done.length) {
+        const t0 = done[0].t, hb = (yCache || []).filter(b => b.t < t0).map(b => ({ ...b }));
+        HIST = hb;
+      }
+      return (HIST || []).concat(done);
+    }
+  }
+  return m1autres();
+}
+async function m1autres() {
   const oa = await m1oanda(); if (oa && oa.length) { if (SOURCE !== 'OANDA') { SOURCE = 'OANDA'; console.error('[veille] source OANDA', OA_INST); } return oa; }
   if (S.source === 'OANDA' && S.symbole === 'XAUUSD') return null; /* le future Yahoo n'est pas au même prix que le comptant OANDA */
   if (SOURCE !== 'Yahoo') { SOURCE = 'Yahoo'; console.error('[veille] source Yahoo (secours)'); }
+  return m1yahoo();
+}
+async function m1yahoo() {
   for (const host of ['query1', 'query2']) {
     try {
       const r = await fetch(`https://${host}.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(ticker)}?interval=1m&range=1d`, { headers: { 'user-agent': 'Mozilla/5.0' } });
@@ -72,7 +106,7 @@ function choch(B, from, k = 2) {
   while (Date.now() - T0 < DUREE) {
     const all = await m1(); if (!all) { await sleep(60e3); continue; }
     const B = all.filter(b => b.t >= S.t - 5 * 6e4); if (!B.length) { await sleep(60e3); continue; }
-    if (B[B.length - 1].t === last) { await sleep(SOURCE === 'OANDA' ? 8e3 : 45e3); continue; } last = B[B.length - 1].t;
+    if (B[B.length - 1].t === last) { await sleep(SOURCE === 'OANDA' ? 8e3 : SOURCE === 'Swissquote' ? 5e3 : 45e3); continue; } last = B[B.length - 1].t;
     for (; k < B.length; k++) {
       const b = B[k];
       if (dir < 0 ? b.c > S.stop : b.c < S.stop) { await tg(`Pas de signal · ${nm} ${S.sens} : clôture au-delà de l'invalidation (${fmt(S.stop)}) avant confirmation. Pas de trade.\nSi une bougie H1 clôture au-delà de la zone, elle passe en zone flip (ancienne ${dir < 0 ? 'supply, support' : 'demand, résistance'}) : je la garde en mémoire et je te la ressignale si le prix revient la tester.`); return; }
@@ -97,7 +131,7 @@ function choch(B, from, k = 2) {
           lots ? `Taille ≈ ${lots.toFixed(lots < 1 ? 3 : 2)} lot pour 1 % de risque${S.compte ? ' (' + S.compte + ')' : ''}` : 'Taille : 1 % de risque sur cet écart de stop', '',
           `Confirmation : CHoCH M1 ${dir < 0 ? 'sous' : 'au-dessus de'} ${fmt(c1.lvl)} après ${dir < 0 ? 'le plus haut' : 'le plus bas'} ${fmt(c1.extreme)} · M3 ${c3 ? 'oui' : 'pas encore'} · M5 ${c5 ? 'oui' : 'pas encore'}.`,
           ...(S.confirmations || []).map(c => '• ' + c),
-          SOURCE === 'OANDA' ? 'Prix OANDA en temps réel : vérifie l\'écart avec ta plateforme avant d\'entrer.' : 'Prix Yahoo en différé : vérifie sur ta plateforme avant d\'entrer.'].join('\n'));
+          SOURCE === 'OANDA' || SOURCE === 'Swissquote' ? `Prix ${SOURCE} en temps réel : vérifie l\'écart avec ta plateforme avant d\'entrer.` : 'Prix Yahoo en différé : vérifie sur ta plateforme avant d\'entrer.'].join('\n'));
         /* enregistre le signal confirmé : le scanner le suit (TP, break-even, stop) et l'apprentissage l'utilise */
         const rec = { ...S, t: B[c1.i].t + 6e4, t_potentiel: S.t, entree: pr(e), stop: pr(sl), tp1: pr(tp1), tp2: pr(tp2), tp3: pr(tp3 || tp2), lots: lots ? +lots.toFixed(lots < 1 ? 3 : 2) : S.lots, confirme: { m1: true, m3: !!c3, m5: !!c5 }, statut: 'ouvert', etapes: 0 };
         delete rec.annonces; delete rec.eurusd;

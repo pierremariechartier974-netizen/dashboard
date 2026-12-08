@@ -36,6 +36,40 @@ def sessions_du_jour(now):
     ]
 
 
+# Prix au comptant en temps réel (Swissquote, sans compte) pour corriger le retard de Yahoo (10 min sur l'or)
+SQ = {"XAUUSD": "XAU/USD", "EURUSD": "EUR/USD"}
+
+
+def swissquote(sym):
+    import requests
+    r = requests.get(f"https://forex-data-feed.swissquote.com/public-quotes/bboquotes/instrument/{SQ[sym]}", timeout=10, headers={"user-agent": "Mozilla/5.0"})
+    r.raise_for_status()
+    best = max(r.json(), key=lambda x: x.get("ts", 0))
+    q = best["spreadProfilePrices"][0]
+    return (float(q["bid"]) + float(q["ask"])) / 2, int(best.get("ts", 0))
+
+
+def prix_live(sym, bars, dec):
+    """Ajoute le prix Swissquote comme bougie M5 en cours (le scan voit le prix réel, pas le prix Yahoo différé)."""
+    if sym not in SQ or not bars:
+        return None
+    try:
+        p, ts = swissquote(sym)
+        now = (ts * 1000 if 0 < ts < 1e12 else ts) or int(datetime.now(UTC).timestamp() * 1000)
+        if abs(p / bars[-1][4] - 1) > 0.03:  # garde-fou : écart anormal avec la dernière bougie
+            return None
+        t = now // 300000 * 300000
+        if t > bars[-1][0]:
+            bars.append([t, round(p, dec), round(p, dec), round(p, dec), round(p, dec)])
+        else:
+            b = bars[-1]
+            b[2], b[3], b[4] = round(max(b[2], p), dec), round(min(b[3], p), dec), round(p, dec)
+        return round(p, dec)
+    except Exception as e:  # noqa
+        print(f"{sym} : Swissquote indisponible ({type(e).__name__})", file=sys.stderr)
+        return None
+
+
 PAGES = "https://pierremariechartier974-netizen.github.io/dashboard/data.json"
 
 
@@ -138,7 +172,10 @@ def main():
                 print(f"{sym} : OANDA indisponible ({type(e).__name__}: {str(e)[:80]}), secours Yahoo", file=sys.stderr)
         o = off if sym == "XAUUSD" else 0.0
         try:
-            data["actifs"][sym] = {"m5": m5_bars(tk, dec, o), "h1": M.h1_bars(sym, tk, dec, o) if sym in active else None, "decimales": dec, "decalage": o, "source": "Yahoo"}
+            bars = m5_bars(tk, dec, o)
+            live = prix_live(sym, bars, dec)
+            data["actifs"][sym] = {"m5": bars, "h1": M.h1_bars(sym, tk, dec, o) if sym in active else None, "decimales": dec, "decalage": o,
+                                   "source": "Yahoo + Swissquote (prix en direct)" if live else "Yahoo", "prix_live": live}
         except Exception as e:  # noqa
             print(f"{sym} : bougies indisponibles ({type(e).__name__})", file=sys.stderr)
     if active:
