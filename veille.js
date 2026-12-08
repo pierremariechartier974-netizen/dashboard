@@ -52,7 +52,31 @@ async function sqPoll() {
     sqErr = 0; return true;
   } catch (e) { sqErr++; return false; }
 }
+/* Capital.com (si les secrets existent et que le scan l'a utilisé) : bougies M1 clôturées, lues toutes les 5 s */
+const CAPB = process.env.CAPITAL_BASE || 'https://demo-api-capital.backend-capital.com', CAP_OK = ['CAPITAL_API_KEY', 'CAPITAL_IDENTIFIER', 'CAPITAL_API_PASSWORD'].every(k => (process.env[k] || '').trim());
+let CAPS = null, capErr = 0;
+async function capLogin() {
+  const r = await fetch(`${CAPB}/api/v1/session`, { method: 'POST', headers: { 'X-CAP-API-KEY': process.env.CAPITAL_API_KEY.trim(), 'content-type': 'application/json' },
+    body: JSON.stringify({ identifier: process.env.CAPITAL_IDENTIFIER.trim(), password: process.env.CAPITAL_API_PASSWORD.trim(), encryptedPassword: false }) });
+  if (!r.ok) throw new Error('connexion Capital.com ' + r.status);
+  CAPS = { cst: r.headers.get('cst'), xst: r.headers.get('x-security-token') };
+}
+async function m1capital() {
+  if (!CAP_OK || !S.epic || capErr > 10) return null;
+  try {
+    if (!CAPS) await capLogin();
+    let r = await fetch(`${CAPB}/api/v1/prices/${S.epic}?resolution=MINUTE&max=400`, { headers: { CST: CAPS.cst, 'X-SECURITY-TOKEN': CAPS.xst } });
+    if (r.status === 401) { await capLogin(); r = await fetch(`${CAPB}/api/v1/prices/${S.epic}?resolution=MINUTE&max=400`, { headers: { CST: CAPS.cst, 'X-SECURITY-TOKEN': CAPS.xst } }); }
+    if (!r.ok) { capErr++; return null; }
+    const j = await r.json(), k = Math.floor(Date.now() / 6e4) * 6e4, mid = x => x.ask != null ? (+x.bid + +x.ask) / 2 : +x.bid;
+    capErr = 0;
+    return (j.prices || []).map(b => ({ t: Date.parse(b.snapshotTimeUTC.slice(0, 19) + 'Z'), o: mid(b.openPrice), h: mid(b.highPrice), l: mid(b.lowPrice), c: mid(b.closePrice) })).filter(b => b.t < k); /* bougies clôturées */
+  } catch (e) { capErr++; console.error('[capital]', e.message); return null; }
+}
 async function m1() {
+  const cp = await m1capital();
+  if (cp && cp.length) { if (SOURCE !== 'Capital.com') { SOURCE = 'Capital.com'; console.error('[veille] source Capital.com', S.epic); } return cp; }
+  if (S.source === 'Capital.com' && (S.symbole === 'XAUUSD' || S.symbole === 'GER40')) { await sleep(5e3); return null; } /* pas de mélange avec des prix d'une autre source */
   if (SQ_INST && !(OA_TOK && OA_INST)) {
     const ok = await sqPoll();
     if (ok || LIVE.length) {
@@ -106,7 +130,7 @@ function choch(B, from, k = 2) {
   while (Date.now() - T0 < DUREE) {
     const all = await m1(); if (!all) { await sleep(60e3); continue; }
     const B = all.filter(b => b.t >= S.t - 5 * 6e4); if (!B.length) { await sleep(60e3); continue; }
-    if (B[B.length - 1].t === last) { await sleep(SOURCE === 'OANDA' ? 8e3 : SOURCE === 'Swissquote' ? 5e3 : 45e3); continue; } last = B[B.length - 1].t;
+    if (B[B.length - 1].t === last) { await sleep(SOURCE === 'OANDA' ? 8e3 : SOURCE === 'Swissquote' || SOURCE === 'Capital.com' ? 5e3 : 45e3); continue; } last = B[B.length - 1].t;
     for (; k < B.length; k++) {
       const b = B[k];
       if (dir < 0 ? b.c > S.stop : b.c < S.stop) { await tg(`Pas de signal · ${nm} ${S.sens} : clôture au-delà de l'invalidation (${fmt(S.stop)}) avant confirmation. Pas de trade.\nSi une bougie H1 clôture au-delà de la zone, elle passe en zone flip (ancienne ${dir < 0 ? 'supply, support' : 'demand, résistance'}) : je la garde en mémoire et je te la ressignale si le prix revient la tester.`); return; }
@@ -131,7 +155,7 @@ function choch(B, from, k = 2) {
           lots ? `Taille ≈ ${lots.toFixed(lots < 1 ? 3 : 2)} lot pour 1 % de risque${S.compte ? ' (' + S.compte + ')' : ''}` : 'Taille : 1 % de risque sur cet écart de stop', '',
           `Confirmation : CHoCH M1 ${dir < 0 ? 'sous' : 'au-dessus de'} ${fmt(c1.lvl)} après ${dir < 0 ? 'le plus haut' : 'le plus bas'} ${fmt(c1.extreme)} · M3 ${c3 ? 'oui' : 'pas encore'} · M5 ${c5 ? 'oui' : 'pas encore'}.`,
           ...(S.confirmations || []).map(c => '• ' + c),
-          SOURCE === 'OANDA' || SOURCE === 'Swissquote' ? `Prix ${SOURCE} en temps réel : vérifie l\'écart avec ta plateforme avant d\'entrer.` : 'Prix Yahoo en différé : vérifie sur ta plateforme avant d\'entrer.'].join('\n'));
+          SOURCE === 'OANDA' || SOURCE === 'Swissquote' || SOURCE === 'Capital.com' ? `Prix ${SOURCE} en temps réel : vérifie l\'écart avec ta plateforme avant d\'entrer.` : 'Prix Yahoo en différé : vérifie sur ta plateforme avant d\'entrer.'].join('\n'));
         /* enregistre le signal confirmé : le scanner le suit (TP, break-even, stop) et l'apprentissage l'utilise */
         const rec = { ...S, t: B[c1.i].t + 6e4, t_potentiel: S.t, entree: pr(e), stop: pr(sl), tp1: pr(tp1), tp2: pr(tp2), tp3: pr(tp3 || tp2), lots: lots ? +lots.toFixed(lots < 1 ? 3 : 2) : S.lots, confirme: { m1: true, m3: !!c3, m5: !!c5 }, statut: 'ouvert', etapes: 0 };
         delete rec.annonces; delete rec.eurusd;

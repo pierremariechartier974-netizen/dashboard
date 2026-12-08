@@ -13,6 +13,7 @@ from zoneinfo import ZoneInfo
 
 import macro_dashboard as M
 import oanda as OA
+import capital as CAP
 
 ASSETS = {  # symbole : (ticker Yahoo M5/H1, décimales)
     "XAUUSD": ("GC=F", 2), "EURUSD": ("EURUSD=X", 5), "GER40": ("^GDAXI", 1), "BTCUSD": ("BTC-USD", 0),
@@ -113,6 +114,12 @@ def correlations(period="5d"):
                 out[k] = rows
         except Exception as e:  # noqa
             print(f"{k} indisponible ({type(e).__name__})", file=sys.stderr)
+    if CAP.actif():  # S&P 500 et Nasdaq en temps réel chez Capital.com
+        for k in ("SPX", "NDX"):
+            try:
+                out[k] = CAP.candles(k, "MINUTE_5", 1000, 2)
+            except Exception as e:  # noqa
+                print(f"{k} Capital.com indisponible ({type(e).__name__})", file=sys.stderr)
     if OA.actif():  # S&P 500, Nasdaq et 10 ans US en temps réel chez OANDA
         for k, inst in OA.CORRELES.items():
             try:
@@ -151,7 +158,7 @@ def main():
     except Exception as e:  # noqa
         print("Contexte data.json indisponible :", type(e).__name__, file=sys.stderr)
     off = 0.0
-    if "XAUUSD" in wanted and not OA.actif():
+    if "XAUUSD" in wanted:
         sp, _, _ = M.gold_spot()
         try:
             import yfinance as yf
@@ -161,6 +168,14 @@ def main():
             off = 0.0
     for sym in wanted:
         tk, dec = ASSETS[sym]
+        # Capital.com en priorité (temps réel, DAX 24 h/24), puis OANDA, puis Yahoo + Swissquote
+        if CAP.actif() and sym in CAP.CANDIDATS:
+            try:
+                data["actifs"][sym] = {"m5": CAP.candles(sym, "MINUTE_5", 1000, dec), "h1": CAP.candles(sym, "HOUR", 1000, dec) if sym in active else None,
+                                       "decimales": dec, "decalage": 0.0, "source": "Capital.com", "epic": CAP.epic(sym)}
+                continue
+            except Exception as e:  # noqa
+                print(f"{sym} : Capital.com indisponible ({type(e).__name__}: {str(e)[:100]}), secours", file=sys.stderr)
         # OANDA en priorité (temps réel, prix au comptant, DAX 24 h/24) ; Yahoo en secours
         if OA.actif() and sym in OA.INSTRUMENTS:
             try:

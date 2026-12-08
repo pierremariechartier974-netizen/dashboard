@@ -24,6 +24,9 @@ jobs:
           SIGNAL: ${{ inputs.signal }}
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           OANDA_TOKEN: ${{ secrets.OANDA_TOKEN }}
+          CAPITAL_API_KEY: ${{ secrets.CAPITAL_API_KEY }}
+          CAPITAL_IDENTIFIER: ${{ secrets.CAPITAL_IDENTIFIER }}
+          CAPITAL_API_PASSWORD: ${{ secrets.CAPITAL_API_PASSWORD }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           CTRADER_CLIENT_ID: ${{ secrets.CTRADER_CLIENT_ID }}
           CTRADER_CLIENT_SECRET: ${{ secrets.CTRADER_CLIENT_SECRET }}
