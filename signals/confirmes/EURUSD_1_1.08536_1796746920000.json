@@ -1,0 +1,96 @@
+{
+ "cle": "EURUSD|1|1.08536",
+ "t": 1796746920000,
+ "symbole": "EURUSD",
+ "sens": "ACHAT",
+ "entree": 1.08737,
+ "stop": 1.08578,
+ "tp1": 1.08896,
+ "tp2": 1.09055,
+ "tp3": 1.09055,
+ "cible3": "liquidité",
+ "lots": 0.314,
+ "zone": [
+  1.08536,
+  1.08735
+ ],
+ "fvg": null,
+ "decalage": 0,
+ "confirmations": [
+  "Zone flip H4 1,08536 – 1,08735 (5/5)",
+  "zone de qualité",
+  "Fibonacci",
+  "tendance alignée",
+  "intermarché"
+ ],
+ "indicateurs": [
+  "DXY -0,10 % sur 1 h, corrélation -0,96 : favorable",
+  "Taux 10 ans US en baisse sur 1 h, corrélation -0,44 : favorable",
+  "S&P 500 -0,46 % sur 1 h, corrélation 0,00 : lien faible en ce moment"
+ ],
+ "v": 6,
+ "variables": {
+  "zone_h4": 1,
+  "zone_h1_h4": 0,
+  "zone_fraiche": 0,
+  "zone_fvg": 0,
+  "zone_fib": 1,
+  "htf_aligne": 1,
+  "htf_contre": 0,
+  "ema50_h1_aligne": 1,
+  "inter_aligne": 1,
+  "inter_contre": 0,
+  "biais_macro_aligne": 0,
+  "gamma_confluence": 0,
+  "achat": 1,
+  "zone_flip": 1
+ },
+ "etoiles": 5,
+ "fenetre": "session de New York",
+ "compte": "Upcomers 5 000 $",
+ "usd": 50,
+ "fin_veille": 1796767200000,
+ "type": "ZONE",
+ "source": "Capital.com",
+ "epic": "EURUSD",
+ "liq": [
+  {
+   "name": "PDH",
+   "p": 1.08784
+  },
+  {
+   "name": "PDL",
+   "p": 1.08163
+  },
+  {
+   "name": "PWH",
+   "p": 1.0933
+  },
+  {
+   "name": "PWL",
+   "p": 1.07899
+  },
+  {
+   "name": "AH",
+   "p": 1.08773
+  },
+  {
+   "name": "AL",
+   "p": 1.08596
+  },
+  {
+   "name": "EQH",
+   "p": 1.08773
+  }
+ ],
+ "atr": 0.0012293536610286245,
+ "eurusd": 1.08731,
+ "t_potentiel": 1796745921566,
+ "confirme": {
+  "m1": true,
+  "m3": true,
+  "m5": true
+ },
+ "statut": "ouvert",
+ "etapes": 0
+}
