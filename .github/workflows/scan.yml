@@ -35,6 +35,11 @@ jobs:
         with:
           node-version: "22"
       - run: python scan_fetch.py /tmp/scan_in.json ${{ inputs.force && '--force' || '' }}
+        env:
+          CAPITAL_API_KEY: ${{ secrets.CAPITAL_API_KEY }}
+          CAPITAL_IDENTIFIER: ${{ secrets.CAPITAL_IDENTIFIER }}
+          CAPITAL_API_PASSWORD: ${{ secrets.CAPITAL_API_PASSWORD }}
+          OANDA_TOKEN: ${{ secrets.OANDA_TOKEN }}
       - run: node scan.js /tmp/scan_in.json
         env:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
