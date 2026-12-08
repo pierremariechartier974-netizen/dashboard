@@ -1,23 +1,24 @@
 {
  "conditions": [
   {
-   "v": "fvg_m5",
-   "val": 1,
-   "libelle": "FVG M5 requis"
+   "v": "zone_ote",
+   "val": 0,
+   "libelle": "pas de : Zone dans l'OTE Fibonacci 61,8–78,6 %"
   },
   {
-   "v": "sweep_jour",
+   "v": "smt_dxy",
    "val": 0,
-   "libelle": "pas de : Sweep PDH/PDL"
+   "libelle": "pas de : Divergence SMT avec le DXY"
   },
   {
-   "v": "zone_asie",
+   "v": "zone_h1_h4",
    "val": 0,
-   "libelle": "pas de : Réaction au haut/bas asiatique seule (sans zone SDO)"
+   "libelle": "pas de : Zone vue en H1 et H4"
   }
  ],
- "mis_a_jour_le": "2026-12-07T10:49:47.012Z",
- "version_variables": 5,
+ "mis_a_jour_le": "2026-12-08T16:00:04.373Z",
+ "version_variables": 6,
+ "gestion_liquidite": "stop_au_dela",
  "versions": [
   {
    "date": "2026-12-06",
@@ -152,6 +153,30 @@
     "stops": 8
    },
    "motif": "refusées : pas assez meilleures sur la période de test"
+  },
+  {
+   "date": "2026-12-08",
+   "proposees": [
+    "pas de : Zone dans l'OTE Fibonacci 61,8–78,6 %",
+    "pas de : Divergence SMT avec le DXY",
+    "pas de : Zone vue en H1 et H4"
+   ],
+   "adoptees": true,
+   "test_actuelles": {
+    "n": 33,
+    "reussite": 0.273,
+    "r_moyen": 0.008,
+    "r_total": 0.25,
+    "stops": 18
+   },
+   "test_proposees": {
+    "n": 16,
+    "reussite": 0.313,
+    "r_moyen": 0.118,
+    "r_total": 1.89,
+    "stops": 8
+   },
+   "motif": "adoptées : meilleur R moyen sur la période de test"
   }
  ]
 }
