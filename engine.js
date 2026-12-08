@@ -27,10 +27,10 @@ var ENGINE = (function () {
     return { rsi: r[r.length - 1], ema20: emaLast(c1, 20), ema50: emaLast(c1, 50), ema200: emaLast(c1, 200), pente_h4: e4now - e4prev }; }
   var DEFAULT_RULES = [{ v: 'fvg_m5', val: 1 }, { v: 'sweep_jour', val: 0 }];
   function passes(f, rules) { for (var i = 0; i < (rules || DEFAULT_RULES).length; i++) { var r = (rules || DEFAULT_RULES)[i]; if ((+f[r.v] || 0) !== r.val) return r; } return null; }
-  var FEATVER = 5;
+  var FEATVER = 6;
   var FEATS = ['achat', 'zone_h4', 'zone_fraiche', 'zone_fvg', 'zone_h1_h4', 'zone_qualite', 'sweep', 'sweep_asie', 'sweep_jour', 'sweep_semaine', 'sweep_eq',
     'fvg_m5', 'htf_aligne', 'htf_contre', 'biais_macro_aligne', 'gamma_confluence', 'kz_londres', 'kz_us', 'session_asie', 'stop_atr', 'vol_jour_pct', 'penetration', 'nb_confirmations',
-    'rsi_m5_extreme', 'rsi_divergence', 'rsi_h1_pullback', 'ema50_h1_aligne', 'ema200_h1_aligne', 'ema20_50_aligne', 'ema50_h4_pente', 'ema_dans_zone', 'zone_asie', 'confluence_asie', 'zone_flip', 'zone_fib', 'zone_ote', 'inter_aligne', 'inter_contre', 'smt_dxy'];
+    'rsi_m5_extreme', 'rsi_divergence', 'rsi_h1_pullback', 'ema50_h1_aligne', 'ema200_h1_aligne', 'ema20_50_aligne', 'ema50_h4_pente', 'ema_dans_zone', 'zone_asie', 'confluence_asie', 'zone_flip', 'zone_fib', 'zone_ote', 'inter_aligne', 'inter_contre', 'smt_dxy', 'liq_proche'];
 
 
   /* ---------- intermarché : DXY, taux 10 ans US, S&P 500, Nasdaq ----------
@@ -101,6 +101,16 @@ var ENGINE = (function () {
     return { n: n, txt: '★★★★★'.slice(0, n) + '☆☆☆☆☆'.slice(0, 5 - n), raisons: r };
   }
 
+  function liqProche(sd, m5, dir, sl, aH1) {
+    var best = null, win = m5.slice(-60);
+    (sd.liq || []).forEach(function (q) {
+      var d = dir > 0 ? sl - q.p : q.p - sl; if (d < -0.3 * aH1 || d > 0.5 * aH1) return; /* entre 0,3 ATR avant et 0,5 ATR après le stop */
+      var pris = win.some(function (b) { return dir > 0 ? b.l < q.p : b.h > q.p; }); if (pris) return;
+      if (!best || Math.abs(d) < Math.abs(dir > 0 ? sl - best.p : best.p - sl)) best = q;
+    });
+    return best;
+  }
+
   function findSetups(m5, sd, ctx) {
     var why = [], cands = [], n = m5.length, W = 24, aH1 = sd.atr, aD = sd.atrD, P = m5[n - 1].c, minRR = ctx.minRR || 2;
     var walls = ctx.walls || [], mb = ctx.mb || 0, hbias = ctx.bias4 || ctx.bias1 || 0;
@@ -162,6 +172,8 @@ var ENGINE = (function () {
       /* plan */
       var e = P, buf = 0.1 * aH1, sl = dir > 0 ? exP - buf : exP + buf, risk = Math.abs(e - sl);
       if (risk < 0.15 * aH1) { risk = 0.15 * aH1; sl = e - dir * risk; }
+      /* liquidité non prise juste au-delà du stop (bas/haut asiatique, PDH/PDL, PWH/PWL, equal lows/highs) : risque de mèche qui sort le stop */
+      var pool = liqProche(sd, m5, dir, sl, aH1);
       if (risk > 1.5 * aH1) { why.push('stop trop large (entrée tardive)'); continue; }
       var obst = sd.zones.filter(function (z) { return z.type === (dir > 0 ? 'supply' : 'demand'); }).map(function (z) { return { p: dir > 0 ? z.lo : z.hi, n: (dir > 0 ? 'supply ' : 'demand ') + z.tf }; })
         .concat(walls.filter(function (w) { return w.name[0] === (dir > 0 ? 'R' : 'S'); }).map(function (w) { return { p: w.prix, n: 'mur gamma ' + w.name }; }))
@@ -182,11 +194,11 @@ var ENGINE = (function () {
         ema200_h1_aligne: iH.e200 ? 1 : 0, ema20_50_aligne: iH.x ? 1 : 0, ema50_h4_pente: iH.slope ? 1 : 0, ema_dans_zone: iH.inz ? 1 : 0,
         zone_asie: zone.asie ? 1 : 0, confluence_asie: !zone.asie && [asie.AH, asie.AL].some(function (p) { return p && p >= zone.lo - 0.25 * aH1 && p <= zone.hi + 0.25 * aH1; }) ? 1 : 0,
         zone_flip: zone.flip ? 1 : 0, zone_fib: fibHit ? 1 : 0, zone_ote: oteHit ? 1 : 0,
-        inter_aligne: IM.aligne, inter_contre: IM.contre, smt_dxy: IM.smt
+        inter_aligne: IM.aligne, inter_contre: IM.contre, smt_dxy: IM.smt, liq_proche: pool ? 1 : 0
       };
       if (f.confluence_asie) extra.push('Zone alignée sur le haut ou le bas asiatique'), f.nb_confirmations = extra.length;
       var bad = passes(f, ctx.rules);
-      cands.push({ dir: dir, zone: zone, fvgZone: fvgZ, e: e, sl: sl, tp1: tp1, tp2: tp2, tp3: tp3, risk: risk, conf: conf.concat(extra), ind: ind, score: 2 + extra.length, rr3: Math.abs(tp3.p - e) / risk,
+      cands.push({ pool: pool, aH1: aH1, dir: dir, zone: zone, fvgZone: fvgZ, e: e, sl: sl, tp1: tp1, tp2: tp2, tp3: tp3, risk: risk, conf: conf.concat(extra), ind: ind, score: 2 + extra.length, rr3: Math.abs(tp3.p - e) / risk,
         base: extra.length >= 2 && !against, strict: extra.length >= 2 && !against && !bad, echec: bad, against: against, f: f });
     }
     return { cands: cands, why: why, price: P };
@@ -206,9 +218,31 @@ var ENGINE = (function () {
     return { etapes: st, issue: ev, r: ev === 'stop' ? -1 : R[st], gagnant: st >= 2 ? 1 : 0, barres: i };
   }
 
+  /* variantes de gestion quand une liquidité non prise est collée au stop :
+     'stop_au_dela' = stop sous la liquidité (taille réduite, 1 % de risque) ; 'attendre_sweep' = pas d'entrée tant que la liquidité
+     n'est pas balayée puis récupérée (entrée à la clôture de récupération, stop sous la mèche) ; trade manqué si TP1 touché avant */
+  function variantesLiquidite(B, s, maxBars) {
+    if (!s.pool) return null;
+    var dir = s.dir, a = s.aH1, lvl = s.pool.p, out = {};
+    var mk = function (e, sl, tp3p) { var risk = Math.abs(e - sl), t3 = (dir > 0 ? tp3p > e + 2 * risk : tp3p < e - 2 * risk) ? tp3p : e + dir * 3 * risk;
+      return { dir: dir, e: e, sl: sl, risk: risk, tp1: e + dir * risk, tp2: e + dir * 2 * risk, tp3: { p: t3 }, rr3: Math.abs(t3 - e) / risk }; };
+    var sA = mk(s.e, lvl - dir * 0.15 * a, s.tp3.p), oA = simulate(B, sA, maxBars); out.stop_au_dela = oA ? { r: oA.r, gagnant: oA.gagnant } : null;
+    var i, sw = -1, n = Math.min(B.length, 48), ext;
+    for (i = 0; i < n; i++) {
+      var b = B[i];
+      if (sw < 0 && (dir > 0 ? b.h >= s.tp1 : b.l <= s.tp1)) { out.attendre_sweep = { r: 0, gagnant: 0, manque: 1 }; return out; }
+      if (sw < 0 && (dir > 0 ? b.l < lvl : b.h > lvl)) { sw = i; ext = dir > 0 ? b.l : b.h; }
+      if (sw >= 0) { ext = dir > 0 ? Math.min(ext, b.l) : Math.max(ext, b.h);
+        if (i - sw > 6) break;
+        if (dir > 0 ? b.c > lvl : b.c < lvl) { var sB = mk(b.c, ext - dir * 0.1 * a, s.tp3.p), oB = simulate(B.slice(i + 1), sB, maxBars); out.attendre_sweep = oB ? { r: oB.r, gagnant: oB.gagnant, manque: 0 } : null; return out; } }
+    }
+    out.attendre_sweep = { r: 0, gagnant: 0, manque: 1 };
+    return out;
+  }
+
   function featureVector(f) { return FEATS.map(function (k) { return +f[k] || 0; }); }
   function predict(model, f) { if (!model || !model.poids) return null; var vars = model.variables || FEATS, z = model.biais; for (var i = 0; i < vars.length; i++) z += model.poids[i] * (((+f[vars[i]] || 0) - model.moyenne[i]) / (model.ecart[i] || 1)); return isFinite(z) ? 1 / (1 + Math.exp(-z)) : null; }
 
-  return { htf: htf, passes: passes, DEFAULT_RULES: DEFAULT_RULES, FEATVER: FEATVER, rsiSeries: rsiSeries, lastBOS: lastBOS, findSetups: findSetups, simulate: simulate, FEATS: FEATS, featureVector: featureVector, predict: predict, intermarket: intermarket, etoiles: etoiles, fibCheck: fibCheck, DRIVERS: DRIVERS, NOMS: NOMS, idxAt: idxAt, zmove: zmove };
+  return { htf: htf, passes: passes, DEFAULT_RULES: DEFAULT_RULES, FEATVER: FEATVER, rsiSeries: rsiSeries, lastBOS: lastBOS, findSetups: findSetups, simulate: simulate, FEATS: FEATS, featureVector: featureVector, predict: predict, intermarket: intermarket, etoiles: etoiles, fibCheck: fibCheck, liqProche: liqProche, variantesLiquidite: variantesLiquidite, DRIVERS: DRIVERS, NOMS: NOMS, idxAt: idxAt, zmove: zmove };
 })();
 if (typeof module !== 'undefined') module.exports = ENGINE;

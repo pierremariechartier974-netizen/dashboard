@@ -38,7 +38,10 @@ for (const sym of Object.keys(IN).filter(k => !k.startsWith('_'))) {
       lastKey[key] = t;
       const o = ENGINE.simulate(m5.slice(i + 1, i + 1 + 288), c, 288);
       if (!o) continue;
-      fresh.push({ id: `${sym}|${t}|${c.dir}`, v: V, src: 'backtest', actif: sym, t, hr: hourR(t), dir: c.dir, base: c.base, contre: c.against, f: c.f, ...o });
+      const VL = ENGINE.variantesLiquidite(m5.slice(i + 1, i + 1 + 288), c, 288);
+      /* mèche : stoppé puis TP2 atteint ensuite (le stop a été chassé) */
+      let meche = 0; if (o.issue === 'stop') { const fut = m5.slice(i + 1, i + 1 + 288); meche = fut.some(b => c.dir > 0 ? b.h >= c.tp2 : b.l <= c.tp2) ? 1 : 0; }
+      fresh.push({ id: `${sym}|${t}|${c.dir}`, v: V, src: 'backtest', actif: sym, t, hr: hourR(t), dir: c.dir, base: c.base, contre: c.against, f: c.f, ...o, meche, vl: VL });
     }
   }
   console.error(`${sym} : ${evals} passages simulés, ${fresh.filter(s => s.actif === sym).length} setups`);
@@ -55,16 +58,26 @@ const S = all.filter(s => s.v === V && s.issue !== 'expiré'); /* même version 
 
 /* ---------- 3. statistiques ---------- */
 const stat = arr => { const n = arr.length, w = arr.filter(s => s.gagnant).length, R = arr.reduce((a, s) => a + s.r, 0); return { n, reussite: n ? +(w / n).toFixed(3) : null, r_moyen: n ? +(R / n).toFixed(3) : null, r_total: +R.toFixed(2), stops: arr.filter(s => s.issue === 'stop').length }; };
+let GESTION_LIQ = null;
 const ok = (s, rules) => s.base && !ENGINE.passes(s.f, rules);
 const LAB = { zone_h4: 'Zone H4', zone_fraiche: 'Zone fraîche', zone_fvg: 'FVG dans la zone', zone_h1_h4: 'Zone vue en H1 et H4', sweep: 'Sweep de liquidité', sweep_asie: 'Sweep du range asiatique', sweep_jour: 'Sweep PDH/PDL',
   sweep_semaine: 'Sweep PWH/PWL', sweep_eq: 'Sweep equal highs/lows', fvg_m5: 'FVG M5', htf_aligne: 'Structure H4/H1 alignée', htf_contre: 'Structure H4/H1 contraire', kz_londres: 'Kill zone de Londres', kz_us: 'Kill zone US (16h-19h)',
-  session_asie: 'Session asiatique', zone_asie: 'Réaction au haut/bas asiatique', confluence_asie: 'Zone alignée sur le haut/bas asiatique', zone_flip: 'Zone flip (ancienne zone cassée)', zone_fib: 'Zone dans le retracement Fibonacci 50–88,6 %', zone_ote: 'Zone dans l\'OTE Fibonacci 61,8–78,6 %', inter_aligne: 'Intermarché aligné (DXY, taux, indices)', inter_contre: 'Intermarché contre le trade', smt_dxy: 'Divergence SMT avec le DXY', rsi_m5_extreme: 'RSI M5 extrême au sweep', rsi_divergence: 'Divergence RSI M5', rsi_h1_pullback: 'RSI H1 en repli', ema50_h1_aligne: 'Prix du bon côté de l\'EMA50 H1',
+  session_asie: 'Session asiatique', zone_asie: 'Réaction au haut/bas asiatique', confluence_asie: 'Zone alignée sur le haut/bas asiatique', zone_flip: 'Zone flip (ancienne zone cassée)', zone_fib: 'Zone dans le retracement Fibonacci 50–88,6 %', zone_ote: 'Zone dans l\'OTE Fibonacci 61,8–78,6 %', inter_aligne: 'Intermarché aligné (DXY, taux, indices)', inter_contre: 'Intermarché contre le trade', smt_dxy: 'Divergence SMT avec le DXY', liq_proche: 'Liquidité non prise collée au stop', rsi_m5_extreme: 'RSI M5 extrême au sweep', rsi_divergence: 'Divergence RSI M5', rsi_h1_pullback: 'RSI H1 en repli', ema50_h1_aligne: 'Prix du bon côté de l\'EMA50 H1',
   ema200_h1_aligne: 'Prix du bon côté de l\'EMA200 H1', ema20_50_aligne: 'EMA20/EMA50 H1 alignées', ema50_h4_pente: 'Pente EMA50 H4 dans le sens', ema_dans_zone: 'EMA50 H1 dans la zone', achat: 'Achat (vs vente)' };
 const label = (v, val) => (val ? '' : 'pas de : ') + (LAB[v] || v) + (val ? ' requis' : '');
 const report = { genere_le: new Date().toISOString(), echantillons: { archive: all.length, utilisables: S.length, nouveaux_backtest: fresh.length, signaux_reels: S.filter(s => s.src === 'direct').length } };
 const ts = S.map(s => s.t); if (ts.length) report.periode = { debut: new Date(Math.min(...ts)).toISOString().slice(0, 10), fin: new Date(Math.max(...ts)).toISOString().slice(0, 10) };
 report.par_confirmation = Object.keys(LAB).map(k => { const a = S.filter(s => s.f[k]), b = S.filter(s => !s.f[k]); return a.length >= 5 && b.length >= 5 ? { variable: k, libelle: LAB[k], avec: stat(a), sans: stat(b), ecart_r: +(stat(a).r_moyen - stat(b).r_moyen).toFixed(3) } : null; }).filter(Boolean).sort((x, y) => y.ecart_r - x.ecart_r);
 report.par_session = { session_asiatique: stat(S.filter(s => s.hr >= 4 && s.hr < 11)), kill_zone_londres: stat(S.filter(s => s.hr >= 11 && s.hr < 14)), new_york_16h_19h: stat(S.filter(s => s.hr >= 16 && s.hr < 19)), new_york_19h_01h: stat(S.filter(s => s.hr >= 19 || s.hr < 1)), hors_horaires: stat(S.filter(s => !inHours(s.hr))) };
+/* gestion de la liquidité collée au stop : base vs stop au-delà vs attendre le sweep (setups 4-5 étoiles retenus par les règles) */
+{ const sel = S.filter(s => ok(s, CUR) && ENGINE.etoiles(s.f).n >= 4), avec = sel.filter(s => s.f.liq_proche && s.vl), sans = sel.filter(s => !s.f.liq_proche);
+  const m = (arr, g) => arr.length ? +(arr.reduce((a, s) => a + g(s), 0) / arr.length).toFixed(3) : null;
+  const L = { setups: sel.length, sans_liquidite_collee: stat(sans), avec_liquidite_collee: stat(avec), stops_chasses: avec.filter(s => s.meche).length,
+    variantes: { rien: m(avec, s => s.r), stop_au_dela: m(avec.filter(s => s.vl.stop_au_dela), s => s.vl.stop_au_dela.r), attendre_sweep: m(avec.filter(s => s.vl.attendre_sweep), s => s.vl.attendre_sweep.r) },
+    sweep_manques: avec.filter(s => s.vl.attendre_sweep && s.vl.attendre_sweep.manque).length };
+  const v = L.variantes, prev = (rd('rules.json', {}) || {}).gestion_liquidite || 'attendre_sweep';
+  let choix = prev; if (avec.length >= 15) { const best = Object.entries(v).filter(([, x]) => x != null).sort((a, b) => b[1] - a[1])[0]; if (best && best[1] - (v[prev] ?? -9) >= 0.05) choix = best[0]; }
+  L.choix = choix; L.precedent = prev; report.liquidite = L; GESTION_LIQ = choix; }
 report.par_actif = {}; for (const a of [...new Set(S.map(s => s.actif))]) report.par_actif[a] = { direct: stat(S.filter(s => s.actif === a && ok(s, CUR) && inHours(s.hr))), tous: stat(S.filter(s => s.actif === a)) };
 
 /* ---------- 4. apprentissage des règles (sélection pas à pas, validation walk-forward) ---------- */
@@ -92,7 +105,7 @@ const adopt = !same && learned.length > 0 && evNew.test.n >= 8 && evNew.test.r_m
 const finalRules = (adopt ? learned : CUR).map(c => ({ v: c.v, val: c.val, libelle: c.libelle || label(c.v, c.val) }));
 const versions = (RULES && RULES.versions) || [{ date: '2026-12-06', conditions: ENGINE.DEFAULT_RULES.map(c => label(c.v, c.val)), motif: 'règles initiales choisies d\'après le premier backtest' }];
 versions.push({ date: new Date().toISOString().slice(0, 10), proposees: learned.map(c => c.libelle), adoptees: adopt, test_actuelles: evCur.test, test_proposees: evNew.test, motif: adopt ? 'adoptées : meilleur R moyen sur la période de test' : same ? 'identiques aux règles en place' : 'refusées : pas assez meilleures sur la période de test' });
-fs.writeFileSync(path.join(OUT, 'rules.json'), JSON.stringify({ conditions: finalRules, mis_a_jour_le: new Date().toISOString(), version_variables: V, versions: versions.slice(-30) }, null, 1));
+fs.writeFileSync(path.join(OUT, 'rules.json'), JSON.stringify({ conditions: finalRules, mis_a_jour_le: new Date().toISOString(), version_variables: V, gestion_liquidite: GESTION_LIQ || 'attendre_sweep', versions: versions.slice(-30) }, null, 1));
 report.regles = { en_place: finalRules.map(c => c.libelle), adoptees_cette_semaine: adopt, proposees: learned.map(c => c.libelle),
   comparaison_test: { sans_filtre: evBase.test, regles_precedentes: evCur.test, regles_proposees: evNew.test },
   scanner_en_direct: stat(S.filter(s => ok(s, finalRules) && inHours(s.hr))), toutes_heures: stat(S.filter(s => ok(s, finalRules))), tous_les_setups: stat(S),
