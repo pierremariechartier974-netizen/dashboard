@@ -70,7 +70,7 @@ const ts = S.map(s => s.t); if (ts.length) report.periode = { debut: new Date(Ma
 report.par_confirmation = Object.keys(LAB).map(k => { const a = S.filter(s => s.f[k]), b = S.filter(s => !s.f[k]); return a.length >= 5 && b.length >= 5 ? { variable: k, libelle: LAB[k], avec: stat(a), sans: stat(b), ecart_r: +(stat(a).r_moyen - stat(b).r_moyen).toFixed(3) } : null; }).filter(Boolean).sort((x, y) => y.ecart_r - x.ecart_r);
 report.par_session = { session_asiatique: stat(S.filter(s => s.hr >= 4 && s.hr < 11)), kill_zone_londres: stat(S.filter(s => s.hr >= 11 && s.hr < 14)), new_york_16h_19h: stat(S.filter(s => s.hr >= 16 && s.hr < 19)), new_york_19h_01h: stat(S.filter(s => s.hr >= 19 || s.hr < 1)), hors_horaires: stat(S.filter(s => !inHours(s.hr))) };
 /* gestion de la liquidité collée au stop : base vs stop au-delà vs attendre le sweep (setups 4-5 étoiles retenus par les règles) */
-{ const sel = S.filter(s => ok(s, CUR) && ENGINE.etoiles(s.f).n >= 4), avec = sel.filter(s => s.f.liq_proche && s.vl), sans = sel.filter(s => !s.f.liq_proche);
+{ const sel = S.filter(s => s.base && ENGINE.etoiles(s.f).n >= 4), avec = sel.filter(s => s.f.liq_proche && s.vl), sans = sel.filter(s => !s.f.liq_proche);
   const m = (arr, g) => arr.length ? +(arr.reduce((a, s) => a + g(s), 0) / arr.length).toFixed(3) : null;
   const L = { setups: sel.length, sans_liquidite_collee: stat(sans), avec_liquidite_collee: stat(avec), stops_chasses: avec.filter(s => s.meche).length,
     variantes: { rien: m(avec, s => s.r), stop_au_dela: m(avec.filter(s => s.vl.stop_au_dela), s => s.vl.stop_au_dela.r), attendre_sweep: m(avec.filter(s => s.vl.attendre_sweep), s => s.vl.attendre_sweep.r) },
