@@ -69,9 +69,9 @@ async function executeCapital(sig, plan, now) {
   const deal = (c.affectedDeals || [])[0] || {};
   if (c.dealStatus !== 'ACCEPTED') return { ok: false, msg: `ordre refusé par Capital.com (${c.dealStatus || '?'} ${c.reason || ''})` };
   const rec = { cle: sig.cle, t: now, symbole: sig.symbole, sens: sig.sens, broker: 'capital', compte: acc.id, epic: sig.epic, entree_prevue: plan.e, prix: c.level || px, stop, tp, taille: T.taille,
-    dealId: deal.dealId || c.dealId, dealReference: c.dealReference, risque: +(T.taille * R * fx).toFixed(2), devise: acc.devise, solde: acc.solde };
+    dealId: deal.dealId || c.dealId, dealReference: c.dealReference, garanti: !!c.garanti, risque: +(T.taille * R * fx).toFixed(2), devise: acc.devise, solde: acc.solde };
   const ex = readJ(LOG, []); ex.push(rec); fs.writeFileSync(LOG, JSON.stringify(ex.slice(-300), null, 1));
-  return { ok: true, rec, msg: `${sig.sens} ${T.taille} ${sig.epic} à ${rec.prix}, stop ${rec.stop}, TP ${tp} (${CONF.tp_r || 2}R), risque ≈ ${rec.risque} ${acc.devise} (${CONF.risque_pct} % de ${acc.solde.toFixed(0)} ${acc.devise})` };
+  return { ok: true, rec, msg: `${sig.sens} ${T.taille} ${sig.epic} à ${rec.prix}, stop ${rec.stop}, TP ${tp} (${CONF.tp_r || 2}R), risque ≈ ${rec.risque} ${acc.devise} (${CONF.risque_pct} % de ${acc.solde.toFixed(0)} ${acc.devise})${c.garanti ? ', stop garanti (imposé par le compte)' : ''}` };
 }
 
 /* après le TP1 : stop au point d'entrée sur les positions restantes */
@@ -81,7 +81,7 @@ async function breakEven(cle) {
   if (rec.broker === 'capital') {
     if (CONF.break_even_a_1r === false) return null;
     const p = (await CAPX.positions()).find(x => x.position && x.position.dealId === rec.dealId); if (!p) { rec.be = Date.now(); rec.ferme = true; fs.writeFileSync(LOG, JSON.stringify(ex, null, 1)); return null; }
-    await CAPX.stopAuPrix(rec.dealId, p.position.level, p.position.profitLevel || rec.tp);
+    await CAPX.stopAuPrix(rec.dealId, p.position.level, p.position.profitLevel || rec.tp, rec.garanti);
     rec.be = Date.now(); fs.writeFileSync(LOG, JSON.stringify(ex, null, 1)); return 1;
   }
   const c = await CT.session(CONF.compte_id, !!CONF.compte_reel);

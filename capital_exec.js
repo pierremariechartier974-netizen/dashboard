@@ -31,10 +31,14 @@ async function compte() {
 
 /* ouvre une position au marché avec stop et TP ; renvoie la confirmation */
 async function ouvrir(epic, sens, taille, stop, tp) {
-  const o = await api('POST', '/api/v1/positions', { epic, direction: sens === 'ACHAT' ? 'BUY' : 'SELL', size: taille, stopLevel: stop, profitLevel: tp, guaranteedStop: false });
+  const corps = g => ({ epic, direction: sens === 'ACHAT' ? 'BUY' : 'SELL', size: taille, stopLevel: stop, profitLevel: tp, guaranteedStop: g });
+  let o;
+  /* si le compte impose le stop garanti (réglage Capital.com), on le demande ; sinon stop normal */
+  try { o = await api('POST', '/api/v1/positions', corps(false)); }
+  catch (e) { if (!/guaranteed-stop-loss\.required/.test(e.message)) throw e; o = await api('POST', '/api/v1/positions', corps(true)); o.garanti = true; }
   for (let i = 0; i < 6; i++) {
     await sleep(700);
-    try { const c = await api('GET', `/api/v1/confirms/${o.dealReference}`); if (c.dealStatus) return c; } catch (e) { }
+    try { const c = await api('GET', `/api/v1/confirms/${o.dealReference}`); if (c.dealStatus) { c.garanti = !!o.garanti; return c; } } catch (e) { }
   }
   return { dealReference: o.dealReference, dealStatus: 'INCONNU' };
 }
@@ -48,6 +52,6 @@ async function taille(epic, risque, dist, fx) {
 }
 
 async function positions() { const j = await api('GET', '/api/v1/positions'); return j.positions || []; }
-async function stopAuPrix(dealId, stop, tp) { return api('PUT', `/api/v1/positions/${dealId}`, { stopLevel: stop, profitLevel: tp }); }
+async function stopAuPrix(dealId, stop, tp, g) { return api('PUT', `/api/v1/positions/${dealId}`, g ? { stopLevel: stop, profitLevel: tp, guaranteedStop: true } : { stopLevel: stop, profitLevel: tp }); }
 
 module.exports = { ready, estDemo, login, compte, ouvrir, taille, positions, stopAuPrix };
