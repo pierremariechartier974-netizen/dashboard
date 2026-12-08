@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-08T16:07:05.298Z",
+ "genere_le": "2026-12-08T16:10:50.174Z",
  "echantillons": {
   "archive": 435,
   "utilisables": 336,
@@ -658,35 +658,35 @@
   }
  },
  "liquidite": {
-  "setups": 10,
+  "setups": 100,
   "sans_liquidite_collee": {
-   "n": 9,
-   "reussite": 0.667,
-   "r_moyen": 1.109,
-   "r_total": 9.98,
-   "stops": 3
+   "n": 58,
+   "reussite": 0.31,
+   "r_moyen": 0.227,
+   "r_total": 13.14,
+   "stops": 26
   },
   "avec_liquidite_collee": {
-   "n": 1,
-   "reussite": 0,
-   "r_moyen": -1,
-   "r_total": -1,
-   "stops": 1
+   "n": 42,
+   "reussite": 0.262,
+   "r_moyen": -0.005,
+   "r_total": -0.2,
+   "stops": 21
   },
-  "stops_chasses": 0,
+  "stops_chasses": 7,
   "variantes": {
-   "rien": -1,
-   "stop_au_dela": -1,
-   "attendre_sweep": 0
+   "rien": -0.005,
+   "stop_au_dela": -0.065,
+   "attendre_sweep": -0.024
   },
-  "sweep_manques": 1,
+  "sweep_manques": 33,
   "marges": {
-   "0.15": -1,
-   "0.3": -1,
-   "0.5": -1
+   "0.15": -0.015,
+   "0.3": 0.128,
+   "0.5": 0.029
   },
   "marge_retenue": 0.3,
-  "choix": "stop_au_dela",
+  "choix": "rien",
   "precedent": "stop_au_dela"
  },
  "par_actif": {
@@ -1006,5 +1006,5 @@
   "Annonces économiques non filtrées dans le passé.",
   "Exécution simulée au cours de clôture, sans spread ni glissement ; une bougie qui touche le stop et un TP compte comme un stop."
  ],
- "duree_s": 6.4
+ "duree_s": 8.8
 }

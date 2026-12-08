@@ -16,9 +16,9 @@
    "libelle": "pas de : Zone vue en H1 et H4"
   }
  ],
- "mis_a_jour_le": "2026-12-08T16:07:05.400Z",
+ "mis_a_jour_le": "2026-12-08T16:10:50.183Z",
  "version_variables": 6,
- "gestion_liquidite": "stop_au_dela",
+ "gestion_liquidite": "rien",
  "marge_liquidite_atr": 0.3,
  "versions": [
   {
@@ -178,6 +178,29 @@
     "stops": 8
    },
    "motif": "adoptées : meilleur R moyen sur la période de test"
+  },
+  {
+   "date": "2026-12-08",
+   "proposees": [
+    "Zone flip (ancienne zone cassée) requis",
+    "EMA20/EMA50 H1 alignées requis"
+   ],
+   "adoptees": false,
+   "test_actuelles": {
+    "n": 20,
+    "reussite": 0.25,
+    "r_moyen": 0.208,
+    "r_total": 4.16,
+    "stops": 7
+   },
+   "test_proposees": {
+    "n": 14,
+    "reussite": 0,
+    "r_moyen": -0.554,
+    "r_total": -7.75,
+    "stops": 9
+   },
+   "motif": "refusées : pas assez meilleures sur la période de test"
   },
   {
    "date": "2026-12-08",
