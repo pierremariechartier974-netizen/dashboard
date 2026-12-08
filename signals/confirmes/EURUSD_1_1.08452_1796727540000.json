@@ -1,0 +1,49 @@
+{
+ "cle": "EURUSD|1|1.08452",
+ "t": 1796727540000,
+ "symbole": "EURUSD",
+ "sens": "ACHAT",
+ "entree": 1.08553,
+ "stop": 1.08492,
+ "tp1": 1.08614,
+ "tp2": 1.08773,
+ "tp3": 1.08773,
+ "cible3": "liquidité",
+ "lots": 1.63,
+ "zone": [
+  1.08452,
+  1.08621
+ ],
+ "fvg": null,
+ "decalage": 0,
+ "confirmations": [
+  "Zone flip H1 1,08452 – 1,08621 (4/5)",
+  "Fibonacci",
+  "tendance alignée",
+  "intermarché"
+ ],
+ "indicateurs": [
+  "DXY -0,05 % sur 1 h, corrélation -0,97 : favorable",
+  "Taux 10 ans US stable sur 1 h, corrélation -0,45 : neutre",
+  "S&P 500 -0,20 % sur 1 h, corrélation 0,01 : lien faible en ce moment"
+ ],
+ "v": 5,
+ "variables": null,
+ "etoiles": 4,
+ "fenetre": "kill zone de Londres",
+ "compte": "FTMO 10 000 $",
+ "usd": 100,
+ "fin_veille": 1796727600000,
+ "type": "ZONE",
+ "source": "Capital.com",
+ "epic": "EURUSD",
+ "eurusd": 1.08542,
+ "t_potentiel": 1796725821331,
+ "confirme": {
+  "m1": true,
+  "m3": true,
+  "m5": false
+ },
+ "statut": "ouvert",
+ "etapes": 0
+}
