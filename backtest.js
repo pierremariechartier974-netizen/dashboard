@@ -77,6 +77,7 @@ report.par_session = { session_asiatique: stat(S.filter(s => s.hr >= 4 && s.hr <
     sweep_manques: avec.filter(s => s.vl.attendre_sweep && s.vl.attendre_sweep.manque).length,
     marges: Object.fromEntries([0.15, 0.3, 0.5].map(mg => [mg, m(avec.filter(s => s.vl['stop_au_dela_' + mg]), s => s.vl['stop_au_dela_' + mg].r)])) };
   { const mm = Object.entries(L.marges).filter(([, x]) => x != null).sort((a, b) => b[1] - a[1])[0]; MARGE_LIQ = mm && avec.length >= 15 ? +mm[0] : 0.3; L.marge_retenue = MARGE_LIQ; }
+  if (L.marges[MARGE_LIQ] != null) L.variantes.stop_au_dela = L.marges[MARGE_LIQ];
   const v = L.variantes, prev = (rd('rules.json', {}) || {}).gestion_liquidite || 'attendre_sweep';
   let choix = prev; if (avec.length >= 15) { const best = Object.entries(v).filter(([, x]) => x != null).sort((a, b) => b[1] - a[1])[0]; if (best && best[1] - (v[prev] ?? -9) >= 0.05) choix = best[0]; }
   L.choix = choix; L.precedent = prev; report.liquidite = L; GESTION_LIQ = choix; }
