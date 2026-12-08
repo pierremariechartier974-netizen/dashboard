@@ -276,5 +276,54 @@
   "issue": "stop",
   "r": -1,
   "clos_le": 1796729720799
+ },
+ {
+  "cle": "GER40|1|25731.0",
+  "t": 1796739900000,
+  "symbole": "GER40",
+  "sens": "ACHAT",
+  "entree": 25794.6,
+  "stop": 25774.5,
+  "tp1": 25814.7,
+  "tp2": 25839.2,
+  "tp3": 25935.7,
+  "cible3": "liquidité",
+  "lots": 2.29,
+  "zone": [
+   25731,
+   25785
+  ],
+  "fvg": null,
+  "decalage": 0,
+  "confirmations": [
+   "Zone flip H1 25 731,0 – 25 785,0 (4/5)",
+   "Fibonacci",
+   "tendance alignée",
+   "biais macro"
+  ],
+  "indicateurs": [
+   "S&P 500 -0,08 % sur 1 h, corrélation 0,69 : neutre",
+   "Nasdaq 100 -0,14 % sur 1 h, corrélation 0,63 : défavorable",
+   "DXY -0,04 % sur 1 h, corrélation 0,05 : lien faible en ce moment"
+  ],
+  "v": 5,
+  "variables": null,
+  "etoiles": 4,
+  "fenetre": "session de New York",
+  "compte": "Upcomers 5 000 $",
+  "usd": 50,
+  "fin_veille": 1796767200000,
+  "type": "ZONE",
+  "source": "Capital.com",
+  "epic": "DE40",
+  "eurusd": 1.08589,
+  "t_potentiel": 1796739621260,
+  "confirme": {
+   "m1": true,
+   "m3": false,
+   "m5": false
+  },
+  "statut": "ouvert",
+  "etapes": 0
  }
 ]
