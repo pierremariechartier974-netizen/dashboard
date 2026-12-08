@@ -158,11 +158,11 @@ function choch(B, from, k = 2) {
           SOURCE === 'OANDA' || SOURCE === 'Swissquote' || SOURCE === 'Capital.com' ? `Prix ${SOURCE} en temps réel : vérifie l\'écart avec ta plateforme avant d\'entrer.` : 'Prix Yahoo en différé : vérifie sur ta plateforme avant d\'entrer.'].join('\n'));
         /* enregistre le signal confirmé : le scanner le suit (TP, break-even, stop) et l'apprentissage l'utilise */
         const rec = { ...S, t: B[c1.i].t + 6e4, t_potentiel: S.t, entree: pr(e), stop: pr(sl), tp1: pr(tp1), tp2: pr(tp2), tp3: pr(tp3 || tp2), lots: lots ? +lots.toFixed(lots < 1 ? 3 : 2) : S.lots, confirme: { m1: true, m3: !!c3, m5: !!c5 }, statut: 'ouvert', etapes: 0 };
-        delete rec.annonces; delete rec.eurusd;
+        delete rec.annonces;
         try { fs.mkdirSync(path.join('signals', 'confirmes'), { recursive: true }); fs.writeFileSync(path.join('signals', 'confirmes', String(S.cle).replace(/[^A-Za-z0-9._-]+/g, '_') + '_' + rec.t + '.json'), JSON.stringify(rec, null, 1)); } catch (err) { console.error(err.message); }
         try {
           const EX = require('./executor.js');
-          if (EX.CONF.actif) { const r = await EX.execute(rec, { e, sl, tp1, tp2, tp3: tp3 || tp2 }); await tg(r.ok ? `Ordre passé automatiquement (compte ${EX.CONF.compte_reel ? 'RÉEL' : 'démo'} ${EX.CONF.compte_id}) : ${r.msg}` : `Pas d'ordre automatique : ${r.msg}.`); }
+          if (EX.CONF.actif) { const r = await EX.execute(rec, { e, sl, tp1, tp2, tp3: tp3 || tp2 }); await tg(r.ok ? `🤖 Ordre passé automatiquement sur le compte démo ${EX.CONF.broker === 'capital' ? 'Capital.com' : 'cTrader ' + EX.CONF.compte_id} : ${r.msg}` : `🤖 Pas d'ordre automatique : ${r.msg}.`); }
         } catch (err) { await tg(`Exécution automatique impossible : ${err.message}${/TOKEN|token/.test(err.message) ? '. Le jeton cTrader a sans doute expiré : refais l\'étape « Playground » et mets à jour le secret CTRADER_ACCESS_TOKEN.' : ''}`); }
         return;
       }

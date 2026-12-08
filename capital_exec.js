@@ -1,0 +1,53 @@
+/* Exécution sur Capital.com (API publique, compte DÉMO uniquement).
+   Secrets : CAPITAL_API_KEY, CAPITAL_IDENTIFIER, CAPITAL_API_PASSWORD. */
+const BASE = process.env.CAPITAL_BASE || 'https://demo-api-capital.backend-capital.com';
+let S = null;
+const ready = () => ['CAPITAL_API_KEY', 'CAPITAL_IDENTIFIER', 'CAPITAL_API_PASSWORD'].every(k => (process.env[k] || '').trim());
+const estDemo = () => BASE.includes('demo-api');
+
+async function login() {
+  const r = await fetch(`${BASE}/api/v1/session`, { method: 'POST', headers: { 'X-CAP-API-KEY': process.env.CAPITAL_API_KEY.trim(), 'content-type': 'application/json' },
+    body: JSON.stringify({ identifier: process.env.CAPITAL_IDENTIFIER.trim(), password: process.env.CAPITAL_API_PASSWORD.trim(), encryptedPassword: false }) });
+  if (!r.ok) throw new Error(`connexion Capital.com refusée (${r.status})`);
+  S = { cst: r.headers.get('cst'), xst: r.headers.get('x-security-token') };
+}
+async function api(method, p, body) {
+  if (!S) await login();
+  for (let i = 0; i < 2; i++) {
+    const r = await fetch(BASE + p, { method, headers: { CST: S.cst, 'X-SECURITY-TOKEN': S.xst, 'content-type': 'application/json' }, body: body ? JSON.stringify(body) : undefined });
+    if (r.status === 401 && i === 0) { await login(); continue; }
+    const j = await r.json().catch(() => ({}));
+    if (!r.ok) throw new Error(`${method} ${p} : ${r.status} ${j.errorCode || ''}`);
+    return j;
+  }
+}
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+
+async function compte() {
+  const j = await api('GET', '/api/v1/accounts'), a = (j.accounts || []).find(x => x.preferred) || (j.accounts || [])[0];
+  if (!a) throw new Error('aucun compte Capital.com');
+  return { id: a.accountId, devise: a.currency, solde: +(a.balance && (a.balance.balance ?? a.balance.available)) };
+}
+
+/* ouvre une position au marché avec stop et TP ; renvoie la confirmation */
+async function ouvrir(epic, sens, taille, stop, tp) {
+  const o = await api('POST', '/api/v1/positions', { epic, direction: sens === 'ACHAT' ? 'BUY' : 'SELL', size: taille, stopLevel: stop, profitLevel: tp, guaranteedStop: false });
+  for (let i = 0; i < 6; i++) {
+    await sleep(700);
+    try { const c = await api('GET', `/api/v1/confirms/${o.dealReference}`); if (c.dealStatus) return c; } catch (e) { }
+  }
+  return { dealReference: o.dealReference, dealStatus: 'INCONNU' };
+}
+
+/* taille pour risquer `risque` (devise du compte) avec un stop à `dist` points ; 1 unité = 1 unité de devise de cotation par point */
+async function taille(epic, risque, dist, fx) {
+  const m = await api('GET', `/api/v1/markets/${epic}`), dr = m.dealingRules || {};
+  const min = +(dr.minDealSize && dr.minDealSize.value) || 0.01, step = +(dr.minSizeIncrement && dr.minSizeIncrement.value) || min;
+  const brut = risque / fx / dist, t = Math.floor(brut / step + 1e-9) * step;
+  return { taille: +t.toFixed(6), min, step, brut, devise: m.instrument && m.instrument.currency, bid: m.snapshot && m.snapshot.bid, offer: m.snapshot && m.snapshot.offer };
+}
+
+async function positions() { const j = await api('GET', '/api/v1/positions'); return j.positions || []; }
+async function stopAuPrix(dealId, stop, tp) { return api('PUT', `/api/v1/positions/${dealId}`, { stopLevel: stop, profitLevel: tp }); }
+
+module.exports = { ready, estDemo, login, compte, ouvrir, taille, positions, stopAuPrix };

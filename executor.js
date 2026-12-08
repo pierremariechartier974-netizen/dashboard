@@ -1,16 +1,17 @@
-/* Exécution automatique des signaux sur cTrader, avec garde-fous.
+/* Exécution automatique des signaux (Capital.com démo ou cTrader), avec garde-fous.
    Configuration : execution.json (à la racine). Journal : signals/executions.json. */
 const fs = require('fs'), path = require('path'), CT = require('./ctrader.js');
 const CONF = JSON.parse(fs.readFileSync(path.join(__dirname, 'execution.json'), 'utf8'));
 const LOG = path.join('signals', 'executions.json');
 const readJ = (f, d) => { try { return JSON.parse(fs.readFileSync(f, 'utf8')); } catch (e) { return d; } };
 const jour = t => new Intl.DateTimeFormat('en-CA', { timeZone: 'Indian/Reunion' }).format(t);
-const ready = () => CONF.actif && CONF.compte_id && process.env.CTRADER_CLIENT_ID && process.env.CTRADER_CLIENT_SECRET && process.env.CTRADER_ACCESS_TOKEN;
+const CAPX = require('./capital_exec.js'), CAPITAL = CONF.broker === 'capital';
+const ready = () => CAPITAL ? CONF.actif && CAPX.ready() : CONF.actif && CONF.compte_id && process.env.CTRADER_CLIENT_ID && process.env.CTRADER_CLIENT_SECRET && process.env.CTRADER_ACCESS_TOKEN;
 
 /* garde-fous : renvoie une raison de refus, ou null */
 function guards(sig, now) {
   if (!CONF.actif) return 'exécution automatique désactivée (execution.json)';
-  if (!ready()) return 'connexion cTrader non configurée (secrets ou compte manquants)';
+  if (!ready()) return CAPITAL ? 'connexion Capital.com non configurée (secrets manquants)' : 'connexion cTrader non configurée (secrets ou compte manquants)';
   if (!(CONF.actifs_autorises || []).includes(sig.symbole)) return `${sig.symbole} n'est pas dans la liste des actifs autorisés`;
   const ex = readJ(LOG, []), today = ex.filter(e => jour(e.t) === jour(now));
   if (today.length >= CONF.max_trades_jour) return `limite de ${CONF.max_trades_jour} trades par jour atteinte`;
@@ -26,6 +27,7 @@ function guards(sig, now) {
 
 async function execute(sig, plan, now = Date.now()) {
   const why = guards(sig, now); if (why) return { ok: false, msg: why };
+  if (CAPITAL) return executeCapital(sig, plan, now);
   const live = !!CONF.compte_reel;
   if (!live) { const acc = (await CT.accounts()).find(a => String(a.ctidTraderAccountId) === String(CONF.compte_id)); if (!acc) return { ok: false, msg: 'compte introuvable avec ce jeton' }; if (acc.isLive && CONF.demo_seulement) return { ok: false, msg: 'ce compte est un compte RÉEL : refusé (demo_seulement = true)' }; }
   const c = await CT.session(CONF.compte_id, live);
@@ -49,10 +51,39 @@ async function execute(sig, plan, now = Date.now()) {
   } finally { c.close(); }
 }
 
+/* Capital.com : une seule position, TP unique à `tp_r` R (2 par défaut), stop du signal ; break-even à 1R géré par le scan */
+async function executeCapital(sig, plan, now) {
+  if (!CAPX.estDemo() || CONF.compte_reel) return { ok: false, msg: 'Capital.com : exécution limitée au compte démo' };
+  if (!sig.epic) return { ok: false, msg: 'marché Capital.com inconnu pour ce signal (scan sur une autre source)' };
+  const acc = await CAPX.compte(), dist = Math.abs(plan.e - plan.sl), dir = sig.sens === 'ACHAT' ? 1 : -1;
+  const risque = acc.solde * CONF.risque_pct / 100, eurusd = sig.eurusd || 1.08;
+  const T0 = await CAPX.taille(sig.epic, risque, dist, 1), fx = T0.devise === acc.devise ? 1 : T0.devise === 'EUR' && acc.devise === 'USD' ? eurusd : T0.devise === 'USD' && acc.devise === 'EUR' ? 1 / eurusd : 1;
+  const T = fx === 1 ? T0 : await CAPX.taille(sig.epic, risque, dist, fx);
+  if (T.taille < T.min) return { ok: false, msg: `risque de ${risque.toFixed(0)} ${acc.devise} trop faible : il faudrait ${T.brut.toFixed(3)} unités, minimum ${T.min} sur ${sig.epic}` };
+  /* niveaux recalés sur le prix d'exécution probable (offre à l'achat, bid à la vente) */
+  const px = dir > 0 ? +T.offer || plan.e : +T.bid || plan.e, stop = plan.sl, R = Math.abs(px - stop);
+  if (dir > 0 ? px <= stop : px >= stop) return { ok: false, msg: 'le prix a déjà dépassé le stop' };
+  const d = sig.symbole === 'EURUSD' ? 5 : sig.symbole === 'BTCUSD' ? 0 : sig.symbole === 'GER40' ? 1 : 2;
+  const tp = +(px + dir * (CONF.tp_r || 2) * R).toFixed(d);
+  const c = await CAPX.ouvrir(sig.epic, sig.sens, T.taille, +stop.toFixed(d), tp);
+  const deal = (c.affectedDeals || [])[0] || {};
+  if (c.dealStatus !== 'ACCEPTED') return { ok: false, msg: `ordre refusé par Capital.com (${c.dealStatus || '?'} ${c.reason || ''})` };
+  const rec = { cle: sig.cle, t: now, symbole: sig.symbole, sens: sig.sens, broker: 'capital', compte: acc.id, epic: sig.epic, entree_prevue: plan.e, prix: c.level || px, stop, tp, taille: T.taille,
+    dealId: deal.dealId || c.dealId, dealReference: c.dealReference, risque: +(T.taille * R * fx).toFixed(2), devise: acc.devise, solde: acc.solde };
+  const ex = readJ(LOG, []); ex.push(rec); fs.writeFileSync(LOG, JSON.stringify(ex.slice(-300), null, 1));
+  return { ok: true, rec, msg: `${sig.sens} ${T.taille} ${sig.epic} à ${rec.prix}, stop ${rec.stop}, TP ${tp} (${CONF.tp_r || 2}R), risque ≈ ${rec.risque} ${acc.devise} (${CONF.risque_pct} % de ${acc.solde.toFixed(0)} ${acc.devise})` };
+}
+
 /* après le TP1 : stop au point d'entrée sur les positions restantes */
 async function breakEven(cle) {
   if (!ready()) return null;
   const ex = readJ(LOG, []), rec = ex.find(e => e.cle === cle && !e.be); if (!rec) return null;
+  if (rec.broker === 'capital') {
+    if (CONF.break_even_a_1r === false) return null;
+    const p = (await CAPX.positions()).find(x => x.position && x.position.dealId === rec.dealId); if (!p) { rec.be = Date.now(); rec.ferme = true; fs.writeFileSync(LOG, JSON.stringify(ex, null, 1)); return null; }
+    await CAPX.stopAuPrix(rec.dealId, p.position.level, p.position.profitLevel || rec.tp);
+    rec.be = Date.now(); fs.writeFileSync(LOG, JSON.stringify(ex, null, 1)); return 1;
+  }
   const c = await CT.session(CONF.compte_id, !!CONF.compte_reel);
   try {
     const pos = (await CT.positions(c, CONF.compte_id)).filter(p => p.tradeData && p.tradeData.label === rec.label);
