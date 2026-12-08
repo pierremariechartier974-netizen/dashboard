@@ -1,0 +1,23 @@
+name: Analyse à la demande
+on:
+  workflow_dispatch:
+    inputs:
+      actif: { description: "XAUUSD, EURUSD, GER40 ou BTCUSD", default: "GER40" }
+jobs:
+  a:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -r requirements.txt
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - name: Analyse
+        env:
+          CAPITAL_API_KEY: ${{ secrets.CAPITAL_API_KEY }}
+          CAPITAL_IDENTIFIER: ${{ secrets.CAPITAL_IDENTIFIER }}
+          CAPITAL_API_PASSWORD: ${{ secrets.CAPITAL_API_PASSWORD }}
+        run: |
+          python scan_fetch.py /tmp/in.json --force
+          node analyse.js /tmp/in.json ${{ inputs.actif }}
