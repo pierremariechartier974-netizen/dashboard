@@ -38,6 +38,7 @@ jobs:
       - run: node scan.js /tmp/scan_in.json
         env:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          OANDA_TOKEN: ${{ secrets.OANDA_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           TELEGRAM_TEST: ${{ inputs.test_telegram }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

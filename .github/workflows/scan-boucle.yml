@@ -35,6 +35,7 @@ jobs:
       - name: Scans toutes les 5 minutes
         env:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          OANDA_TOKEN: ${{ secrets.OANDA_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           CTRADER_CLIENT_ID: ${{ secrets.CTRADER_CLIENT_ID }}

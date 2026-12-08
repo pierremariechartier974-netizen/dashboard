@@ -12,6 +12,7 @@ from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
 import macro_dashboard as M
+import oanda as OA
 
 ASSETS = {  # symbole : (ticker Yahoo M5/H1, décimales)
     "XAUUSD": ("GC=F", 2), "EURUSD": ("EURUSD=X", 5), "GER40": ("^GDAXI", 1), "BTCUSD": ("BTC-USD", 0),
@@ -78,6 +79,12 @@ def correlations(period="5d"):
                 out[k] = rows
         except Exception as e:  # noqa
             print(f"{k} indisponible ({type(e).__name__})", file=sys.stderr)
+    if OA.actif():  # S&P 500, Nasdaq et 10 ans US en temps réel chez OANDA
+        for k, inst in OA.CORRELES.items():
+            try:
+                out[k] = OA.candles(inst, "M5", 1500, 5, inverse=(k == "US10Y"))
+            except Exception as e:  # noqa
+                print(f"{k} OANDA indisponible ({type(e).__name__})", file=sys.stderr)
     return out
 
 
@@ -110,7 +117,7 @@ def main():
     except Exception as e:  # noqa
         print("Contexte data.json indisponible :", type(e).__name__, file=sys.stderr)
     off = 0.0
-    if "XAUUSD" in wanted:
+    if "XAUUSD" in wanted and not OA.actif():
         sp, _, _ = M.gold_spot()
         try:
             import yfinance as yf
@@ -120,9 +127,18 @@ def main():
             off = 0.0
     for sym in wanted:
         tk, dec = ASSETS[sym]
+        # OANDA en priorité (temps réel, prix au comptant, DAX 24 h/24) ; Yahoo en secours
+        if OA.actif() and sym in OA.INSTRUMENTS:
+            try:
+                inst = OA.INSTRUMENTS[sym]
+                data["actifs"][sym] = {"m5": OA.candles(inst, "M5", 1500, dec), "h1": OA.candles(inst, "H1", 1500, dec) if sym in active else None,
+                                       "decimales": dec, "decalage": 0.0, "source": "OANDA", "instrument_oanda": inst}
+                continue
+            except Exception as e:  # noqa
+                print(f"{sym} : OANDA indisponible ({type(e).__name__}: {str(e)[:80]}), secours Yahoo", file=sys.stderr)
         o = off if sym == "XAUUSD" else 0.0
         try:
-            data["actifs"][sym] = {"m5": m5_bars(tk, dec, o), "h1": M.h1_bars(sym, tk, dec, o) if sym in active else None, "decimales": dec, "decalage": o}
+            data["actifs"][sym] = {"m5": m5_bars(tk, dec, o), "h1": M.h1_bars(sym, tk, dec, o) if sym in active else None, "decimales": dec, "decalage": o, "source": "Yahoo"}
         except Exception as e:  # noqa
             print(f"{sym} : bougies indisponibles ({type(e).__name__})", file=sys.stderr)
     if active:

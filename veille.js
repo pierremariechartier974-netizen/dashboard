@@ -23,7 +23,25 @@ async function tg(text) {
   }
   return false;
 }
+/* M1 : OANDA en priorité (temps réel, bougies clôturées seulement), Yahoo en secours */
+const OA_INST = { XAUUSD: 'XAU_USD', EURUSD: 'EUR_USD', GER40: 'DE30_EUR' }[S.symbole], OA_TOK = (process.env.OANDA_TOKEN || '').trim();
+let OA_HOST = null, SOURCE = null;
+async function m1oanda() {
+  if (!OA_TOK || !OA_INST) return null;
+  for (const host of OA_HOST ? [OA_HOST] : ['https://api-fxpractice.oanda.com', 'https://api-fxtrade.oanda.com']) {
+    try {
+      const r = await fetch(`${host}/v3/instruments/${OA_INST}/candles?granularity=M1&count=500&price=M`, { headers: { authorization: 'Bearer ' + OA_TOK, 'accept-datetime-format': 'UNIX' } });
+      if (r.status === 401) continue; if (!r.ok) return null; OA_HOST = host;
+      const j = await r.json();
+      return (j.candles || []).filter(c => c.complete).map(c => ({ t: Math.round(+c.time * 1000), o: +c.mid.o, h: +c.mid.h, l: +c.mid.l, c: +c.mid.c }));
+    } catch (e) { return null; }
+  }
+  return null;
+}
 async function m1() {
+  const oa = await m1oanda(); if (oa && oa.length) { if (SOURCE !== 'OANDA') { SOURCE = 'OANDA'; console.error('[veille] source OANDA', OA_INST); } return oa; }
+  if (S.source === 'OANDA' && S.symbole === 'XAUUSD') return null; /* le future Yahoo n'est pas au même prix que le comptant OANDA */
+  if (SOURCE !== 'Yahoo') { SOURCE = 'Yahoo'; console.error('[veille] source Yahoo (secours)'); }
   for (const host of ['query1', 'query2']) {
     try {
       const r = await fetch(`https://${host}.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(ticker)}?interval=1m&range=1d`, { headers: { 'user-agent': 'Mozilla/5.0' } });
@@ -54,7 +72,7 @@ function choch(B, from, k = 2) {
   while (Date.now() - T0 < DUREE) {
     const all = await m1(); if (!all) { await sleep(60e3); continue; }
     const B = all.filter(b => b.t >= S.t - 5 * 6e4); if (!B.length) { await sleep(60e3); continue; }
-    if (B[B.length - 1].t === last) { await sleep(45e3); continue; } last = B[B.length - 1].t;
+    if (B[B.length - 1].t === last) { await sleep(SOURCE === 'OANDA' ? 8e3 : 45e3); continue; } last = B[B.length - 1].t;
     for (; k < B.length; k++) {
       const b = B[k];
       if (dir < 0 ? b.c > S.stop : b.c < S.stop) { await tg(`Pas de signal · ${nm} ${S.sens} : clôture au-delà de l'invalidation (${fmt(S.stop)}) avant confirmation. Pas de trade.\nSi une bougie H1 clôture au-delà de la zone, elle passe en zone flip (ancienne ${dir < 0 ? 'supply, support' : 'demand, résistance'}) : je la garde en mémoire et je te la ressignale si le prix revient la tester.`); return; }
@@ -79,7 +97,7 @@ function choch(B, from, k = 2) {
           lots ? `Taille ≈ ${lots.toFixed(lots < 1 ? 3 : 2)} lot pour 1 % de risque${S.compte ? ' (' + S.compte + ')' : ''}` : 'Taille : 1 % de risque sur cet écart de stop', '',
           `Confirmation : CHoCH M1 ${dir < 0 ? 'sous' : 'au-dessus de'} ${fmt(c1.lvl)} après ${dir < 0 ? 'le plus haut' : 'le plus bas'} ${fmt(c1.extreme)} · M3 ${c3 ? 'oui' : 'pas encore'} · M5 ${c5 ? 'oui' : 'pas encore'}.`,
           ...(S.confirmations || []).map(c => '• ' + c),
-          'Prix Yahoo en léger différé : vérifie sur ta plateforme avant d\'entrer.'].join('\n'));
+          SOURCE === 'OANDA' ? 'Prix OANDA en temps réel : vérifie l\'écart avec ta plateforme avant d\'entrer.' : 'Prix Yahoo en différé : vérifie sur ta plateforme avant d\'entrer.'].join('\n'));
         /* enregistre le signal confirmé : le scanner le suit (TP, break-even, stop) et l'apprentissage l'utilise */
         const rec = { ...S, t: B[c1.i].t + 6e4, t_potentiel: S.t, entree: pr(e), stop: pr(sl), tp1: pr(tp1), tp2: pr(tp2), tp3: pr(tp3 || tp2), lots: lots ? +lots.toFixed(lots < 1 ? 3 : 2) : S.lots, confirme: { m1: true, m3: !!c3, m5: !!c5 }, statut: 'ouvert', etapes: 0 };
         delete rec.annonces; delete rec.eurusd;
