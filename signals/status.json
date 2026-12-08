@@ -1,11 +1,11 @@
 {
- "le": 1796751020871,
+ "le": 1796751321423,
  "fenetre": "session de New York",
  "setups": true,
  "actifs": {
   "XAUUSD": "demand H4 touchée, CHoCH M5 pas encore validé ; aucune supply touchée",
-  "EURUSD": "aucune demand touchée ; supply H1 touchée, CHoCH M5 pas encore validé",
-  "GER40": "demand H4 touchée, CHoCH M5 pas encore validé ; aucune supply touchée",
+  "EURUSD": "CHoCH M5 trop ancien (plus de 30 min) ; supply H1 touchée, CHoCH M5 pas encore validé",
+  "GER40": "dans la zone ACHAT 25 701,0 – 25 888,3 : veille M1 lancée",
   "BTCUSD": "obstacle (supply H4) avant TP2 ; aucune supply touchée"
  },
  "sources": {
