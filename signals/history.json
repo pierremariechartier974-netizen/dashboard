@@ -175,5 +175,51 @@
   "issue": "break-even après TP1",
   "r": 0.25,
   "clos_le": 1796656821608
+ },
+ {
+  "cle": "XAUUSD|1|3724.38",
+  "t": 1796687700000,
+  "symbole": "XAUUSD",
+  "sens": "ACHAT",
+  "entree": 3779.18,
+  "stop": 3772.2,
+  "tp1": 3786.16,
+  "tp2": 3793.14,
+  "tp3": 3816.57,
+  "cible3": "liquidité",
+  "lots": 1.43,
+  "zone": [
+   3724.38,
+   3776.98
+  ],
+  "fvg": null,
+  "decalage": -26.625,
+  "confirmations": [
+   "Zone flip H4 3 724,38 – 3 776,98 (4/5)",
+   "zone de qualité",
+   "Fibonacci",
+   "tendance alignée"
+  ],
+  "indicateurs": [
+   "DXY +0,03 % sur 1 h, corrélation -0,43 : défavorable",
+   "Taux 10 ans US en baisse sur 1 h, corrélation -0,19 : favorable",
+   "S&P 500 -0,07 % sur 1 h, corrélation 0,32 : neutre"
+  ],
+  "v": 5,
+  "variables": null,
+  "etoiles": 4,
+  "fenetre": null,
+  "compte": "PTB 100 000 $",
+  "usd": 1000,
+  "fin_veille": 1796698220794,
+  "type": "ZONE",
+  "t_potentiel": 1796687420794,
+  "confirme": {
+   "m1": true,
+   "m3": false,
+   "m5": false
+  },
+  "statut": "ouvert",
+  "etapes": 0
  }
 ]
