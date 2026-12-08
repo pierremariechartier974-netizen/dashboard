@@ -9,8 +9,10 @@ const DIR = 'signals', HIST = path.join(DIR, 'history.json'), STAT = path.join(D
 fs.mkdirSync(DIR, { recursive: true });
 const hist = fs.existsSync(HIST) ? JSON.parse(fs.readFileSync(HIST, 'utf8')) : [];
 const now = IN.maintenant || Date.now();
-const CFG = { XAUUSD: { name: 'Or', cap: 100000, acct: 'PTB 100 000 $', cs: 100, curs: ['USD'] }, EURUSD: { name: 'EUR/USD', cap: 10000, acct: 'FTMO 10 000 $', cs: 100000, curs: ['EUR', 'USD'] },
-  GER40: { name: 'DAX', cap: 10000, acct: 'FTMO 10 000 $', cs: 1, curs: ['EUR', 'USD'], eur: true }, BTCUSD: { name: 'BTC', cap: 10000, acct: 'FTMO 10 000 $', cs: 1, curs: ['USD'] } };
+/* base des signaux : compte Upcomers 5 000 $ (1 % de risque par trade, perte maximale 3 % par jour) */
+const BASE = { nom: 'Upcomers 5 000 $', cap: 5000, perte_max_jour_pct: 3 };
+const CFG = { XAUUSD: { name: 'Or', cap: BASE.cap, acct: BASE.nom, cs: 100, curs: ['USD'] }, EURUSD: { name: 'EUR/USD', cap: BASE.cap, acct: BASE.nom, cs: 100000, curs: ['EUR', 'USD'] },
+  GER40: { name: 'DAX', cap: BASE.cap, acct: BASE.nom, cs: 1, curs: ['EUR', 'USD'], eur: true }, BTCUSD: { name: 'BTC', cap: BASE.cap, acct: BASE.nom, cs: 1, curs: ['USD'] } };
 const RISK_PCT = 1, MIN_RR = 2, MIN_ETOILES = 4, MEMOIRE_J = 5, NEWS_BEFORE = 30, NEWS_AFTER = 15, EXPIRE_H = 24;
 const fmt = (v, d) => v == null ? '—' : (+v).toLocaleString('fr-FR', { minimumFractionDigits: d, maximumFractionDigits: d });
 const hm = t => new Date(t).toLocaleString('fr-FR', { weekday: 'short', hour: '2-digit', minute: '2-digit', timeZone: 'Indian/Reunion' });

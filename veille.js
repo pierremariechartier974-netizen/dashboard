@@ -11,6 +11,16 @@ const DUREE = Math.min(315 * 6e4, Math.max(60 * 6e4, (S.fin_veille || 0) - T0));
 const fmt = v => v == null ? '—' : (+v).toLocaleString('fr-FR', { minimumFractionDigits: d, maximumFractionDigits: d });
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 
+/* bilan du jour (heure de La Réunion) à partir des signaux suivis par le scanner, en % du compte (1 R = 1 %) */
+function limiteJour() {
+  const jour = t => new Date(t).toLocaleDateString('fr-FR', { timeZone: 'Indian/Reunion' }), auj = jour(Date.now());
+  let H = []; try { H = JSON.parse(fs.readFileSync(path.join('signals', 'history.json'), 'utf8')); } catch (e) { }
+  try { for (const f of fs.readdirSync(path.join('signals', 'confirmes'))) { const r = JSON.parse(fs.readFileSync(path.join('signals', 'confirmes', f), 'utf8')); if (!H.some(x => x.cle === r.cle && x.t === r.t)) H.push(r); } } catch (e) { }
+  const perte = H.filter(x => x.statut === 'clos' && x.clos_le && jour(x.clos_le) === auj).reduce((a, x) => a + (+x.r || 0), 0);
+  const ouvert = H.filter(x => x.statut === 'ouvert' && !x.etapes && Date.now() - x.t < 24 * 36e5).length;
+  return { perte, ouvert, bloque: perte - ouvert - 1 <= -3 + 1e-9 };
+}
+
 async function tg(text) {
   const tok = process.env.TELEGRAM_TOKEN, f = path.join('signals', 'telegram_chat.txt'), chat = process.env.TELEGRAM_CHAT_ID || (fs.existsSync(f) ? fs.readFileSync(f, 'utf8').trim() : '');
   console.error('[message]', text.split('\n')[0]); if (!tok || !chat) { console.error('[telegram] pas de token ou de chat'); return false; }
@@ -146,17 +156,21 @@ function choch(B, from, k = 2) {
         let e = B[c1.i].c;
         let sl = c1.extreme - dir * Math.max(rng * 0.5, risk0 * 0.05); if (dir < 0 ? sl > S.stop : sl < S.stop) sl = S.stop;
         e = +e.toFixed(d); sl = +sl.toFixed(d);
-        const COMPTES = [{ nom: 'FTMO 10 000 $', cap: 10000 }, { nom: 'Upcomers 50 000 $', cap: 50000 }, { nom: 'PTB 100 000 $', cap: 100000, seul: 'XAUUSD' }];
+        const COMPTES = [{ nom: 'Upcomers 5 000 $', cap: 5000 }];
         let AUTO = false; try { const C = JSON.parse(fs.readFileSync('execution.json', 'utf8')); AUTO = !!C.actif && (C.actifs_autorises || []).includes(S.symbole); } catch (err) { }
         const risk = Math.abs(e - sl), rr = t => Math.abs(t - e) / risk, lots = S.lots ? S.lots * risk0 / risk : null;
         const tp1 = e + dir * risk, tp2 = rr(S.tp2) >= 2 && (dir > 0 ? S.tp2 > e : S.tp2 < e) ? S.tp2 : e + dir * 2 * risk, tp3 = (dir > 0 ? S.tp3 > tp2 : S.tp3 < tp2) ? S.tp3 : null;
         const pr = v => +v.toFixed(d);
+        /* limite de perte du jour (base Upcomers 5 000 $ : 3 %) : pertes clôturées du jour + risque des trades encore ouverts + ce trade */
+        const LJ = limiteJour();
+        if (LJ.bloque) { await tg(`⛔ ${nm} ${S.sens} confirmé en M1, mais PAS DE SIGNAL : limite de perte du jour.\nPertes du jour ${LJ.perte.toFixed(1).replace('.', ',')} %, risque encore ouvert ${LJ.ouvert} % : un trade de plus pourrait dépasser −3 %. On reprend demain.`); return; }
         await tg([`${dir > 0 ? '🟢🟢 BUY NOW 🟢🟢' : '🔴🔴 SELL NOW 🔴🔴'}`, `${nm} (${S.symbole}) : ${dir > 0 ? 'ACHÈTE' : 'VENDS'} MAINTENANT`, 'Confirmé en M1', '',
           `Entrée ≈ ${fmt(e)}`, `Stop ${fmt(sl)} (écart ${fmt(risk)})`,
           `TP1 ${fmt(tp1)} : 1R, 25 % puis break-even`, `TP2 ${fmt(tp2)} : ${rr(tp2).toFixed(1).replace('.', ',')}R, 50 à 60 %`, tp3 ? `TP3 ${fmt(tp3)} : ${rr(tp3).toFixed(1).replace('.', ',')}R${S.cible3 ? ' (' + S.cible3 + ')' : ''}, reliquat` : 'TP3 : laisse courir le reliquat sur la prochaine liquidité',
           ...(lots && S.usd ? ['Taille pour 1 % de risque :', ...COMPTES.filter(c => !c.seul || c.seul === S.symbole).map(c => { const l = lots * (c.cap / 100) / S.usd; return `• ${c.nom} : ${l.toFixed(l < 1 ? 3 : 2)} lot`; }),
             ...(AUTO ? [`• Démo Capital.com : taille calculée sur son solde réel et passée par le bot (voir message 🤖)`] : [])] : lots ? [`Taille ≈ ${lots.toFixed(lots < 1 ? 3 : 2)} lot pour 1 % de risque${S.compte ? ' (' + S.compte + ')' : ''}`] : ['Taille : 1 % de risque sur cet écart de stop']), '',
           `Confirmation : CHoCH M1 ${dir < 0 ? 'sous' : 'au-dessus de'} ${fmt(c1.lvl)} après ${dir < 0 ? 'le plus haut' : 'le plus bas'} ${fmt(c1.extreme)} · M3 ${c3 ? 'oui' : 'pas encore'} · M5 ${c5 ? 'oui' : 'pas encore'}.`,
+          ...(LJ.perte < 0 || LJ.ouvert ? [`Jour : ${LJ.perte.toFixed(1).replace('.', ',')} % clôturé, ${LJ.ouvert} % encore en risque (limite −3 %)`] : []),
           ...(S.confirmations || []).map(c => '• ' + c),
           SOURCE === 'OANDA' || SOURCE === 'Swissquote' || SOURCE === 'Capital.com' ? `Prix ${SOURCE} en temps réel : vérifie l\'écart avec ta plateforme avant d\'entrer.` : 'Prix Yahoo en différé : vérifie sur ta plateforme avant d\'entrer.'].join('\n'));
         /* enregistre le signal confirmé : le scanner le suit (TP, break-even, stop) et l'apprentissage l'utilise */
