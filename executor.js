@@ -71,7 +71,8 @@ async function executeCapital(sig, plan, now) {
   const rec = { cle: sig.cle, t: now, symbole: sig.symbole, sens: sig.sens, broker: 'capital', compte: acc.id, epic: sig.epic, entree_prevue: plan.e, prix: c.level || px, stop, tp, taille: T.taille,
     dealId: deal.dealId || c.dealId, dealReference: c.dealReference, garanti: !!c.garanti, risque: +(T.taille * R * fx).toFixed(2), devise: acc.devise, solde: acc.solde };
   const ex = readJ(LOG, []); ex.push(rec); fs.writeFileSync(LOG, JSON.stringify(ex.slice(-300), null, 1));
-  return { ok: true, rec, msg: `${sig.sens} ${T.taille} ${sig.epic} à ${rec.prix}, stop ${rec.stop}, TP ${tp} (${CONF.tp_r || 2}R), risque ≈ ${rec.risque} ${acc.devise} (${CONF.risque_pct} % de ${acc.solde.toFixed(0)} ${acc.devise})${c.garanti ? ', stop garanti (imposé par le compte)' : ''}` };
+  const lotTxt = sig.symbole === 'EURUSD' ? ` (${(T.taille / 100000).toFixed(2)} lot)` : sig.symbole === 'XAUUSD' ? ` (${(T.taille / 100).toFixed(3)} lot de 100 oz)` : '';
+  return { ok: true, rec, msg: `${sig.sens} ${T.taille}${lotTxt} ${sig.epic} à ${rec.prix}, stop ${rec.stop}, TP ${tp} (${CONF.tp_r || 2}R), risque ≈ ${rec.risque} ${acc.devise} (${CONF.risque_pct} % de ${acc.solde.toFixed(0)} ${acc.devise})${c.garanti ? ', stop garanti (imposé par le compte)' : ''}` };
 }
 
 /* après le TP1 : stop au point d'entrée sur les positions restantes */

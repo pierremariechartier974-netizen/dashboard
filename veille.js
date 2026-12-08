@@ -146,13 +146,16 @@ function choch(B, from, k = 2) {
         let e = B[c1.i].c;
         let sl = c1.extreme - dir * Math.max(rng * 0.5, risk0 * 0.05); if (dir < 0 ? sl > S.stop : sl < S.stop) sl = S.stop;
         e = +e.toFixed(d); sl = +sl.toFixed(d);
+        const COMPTES = [{ nom: 'FTMO 10 000 $', cap: 10000 }, { nom: 'Upcomers 50 000 $', cap: 50000 }, { nom: 'PTB 100 000 $', cap: 100000, seul: 'XAUUSD' }];
+        let AUTO = false; try { const C = JSON.parse(fs.readFileSync('execution.json', 'utf8')); AUTO = !!C.actif && (C.actifs_autorises || []).includes(S.symbole); } catch (err) { }
         const risk = Math.abs(e - sl), rr = t => Math.abs(t - e) / risk, lots = S.lots ? S.lots * risk0 / risk : null;
         const tp1 = e + dir * risk, tp2 = rr(S.tp2) >= 2 && (dir > 0 ? S.tp2 > e : S.tp2 < e) ? S.tp2 : e + dir * 2 * risk, tp3 = (dir > 0 ? S.tp3 > tp2 : S.tp3 < tp2) ? S.tp3 : null;
         const pr = v => +v.toFixed(d);
         await tg([`${dir > 0 ? '🟢🟢 BUY NOW 🟢🟢' : '🔴🔴 SELL NOW 🔴🔴'}`, `${nm} (${S.symbole}) : ${dir > 0 ? 'ACHÈTE' : 'VENDS'} MAINTENANT`, 'Confirmé en M1', '',
           `Entrée ≈ ${fmt(e)}`, `Stop ${fmt(sl)} (écart ${fmt(risk)})`,
           `TP1 ${fmt(tp1)} : 1R, 25 % puis break-even`, `TP2 ${fmt(tp2)} : ${rr(tp2).toFixed(1).replace('.', ',')}R, 50 à 60 %`, tp3 ? `TP3 ${fmt(tp3)} : ${rr(tp3).toFixed(1).replace('.', ',')}R${S.cible3 ? ' (' + S.cible3 + ')' : ''}, reliquat` : 'TP3 : laisse courir le reliquat sur la prochaine liquidité',
-          lots ? `Taille ≈ ${lots.toFixed(lots < 1 ? 3 : 2)} lot pour 1 % de risque${S.compte ? ' (' + S.compte + ')' : ''}` : 'Taille : 1 % de risque sur cet écart de stop', '',
+          ...(lots && S.usd ? ['Taille pour 1 % de risque :', ...COMPTES.filter(c => !c.seul || c.seul === S.symbole).map(c => { const l = lots * (c.cap / 100) / S.usd; return `• ${c.nom} : ${l.toFixed(l < 1 ? 3 : 2)} lot`; }),
+            ...(AUTO ? [`• Démo Capital.com : taille calculée sur son solde réel et passée par le bot (voir message 🤖)`] : [])] : lots ? [`Taille ≈ ${lots.toFixed(lots < 1 ? 3 : 2)} lot pour 1 % de risque${S.compte ? ' (' + S.compte + ')' : ''}`] : ['Taille : 1 % de risque sur cet écart de stop']), '',
           `Confirmation : CHoCH M1 ${dir < 0 ? 'sous' : 'au-dessus de'} ${fmt(c1.lvl)} après ${dir < 0 ? 'le plus haut' : 'le plus bas'} ${fmt(c1.extreme)} · M3 ${c3 ? 'oui' : 'pas encore'} · M5 ${c5 ? 'oui' : 'pas encore'}.`,
           ...(S.confirmations || []).map(c => '• ' + c),
           SOURCE === 'OANDA' || SOURCE === 'Swissquote' || SOURCE === 'Capital.com' ? `Prix ${SOURCE} en temps réel : vérifie l\'écart avec ta plateforme avant d\'entrer.` : 'Prix Yahoo en différé : vérifie sur ta plateforme avant d\'entrer.'].join('\n'));
