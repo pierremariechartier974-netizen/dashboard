@@ -60,5 +60,5 @@ jobs:
           git add signals
           if ! git diff --cached --quiet; then
             git commit -m "Scan : mise à jour des signaux"
-            git pull --rebase -q && git push -q
+            for i in 1 2 3; do git pull --rebase -X theirs -q && git push -q && break; git rebase --abort 2>/dev/null; sleep 5; done
           fi

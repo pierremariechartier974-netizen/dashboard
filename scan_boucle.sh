@@ -6,7 +6,7 @@ git config user.name "scanner-sdo"
 git config user.email "scanner-sdo@users.noreply.github.com"
 DEBUT=$(date +%s); DUREE=$((330 * 60)); DERNIER_DASH=0
 while [ $(( $(date +%s) - DEBUT )) -lt $DUREE ]; do
-  git pull -q --rebase || git reset -q --hard origin/main
+  git rebase --abort 2>/dev/null; git pull -q --rebase -X theirs || { git fetch -q origin main && git reset -q --hard origin/main; }
   if python scan_fetch.py /tmp/scan_in.json; then
     node scan.js /tmp/scan_in.json || echo "scan.js en erreur"
   else
@@ -15,7 +15,7 @@ while [ $(( $(date +%s) - DEBUT )) -lt $DUREE ]; do
   git add signals
   if ! git diff --cached --quiet; then
     git commit -q -m "Scan : mise à jour des signaux"
-    for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done
+    for i in 1 2 3; do git pull -q --rebase -X theirs && git push -q && break; git rebase --abort 2>/dev/null; sleep 5; done
   fi
   # redéploie le dashboard toutes les heures (les crons GitHub sont irréguliers)
   if [ $(( $(date +%s) - DERNIER_DASH )) -ge 3500 ]; then

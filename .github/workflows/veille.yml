@@ -40,5 +40,5 @@ jobs:
           git add signals/confirmes 2>/dev/null || true
           if ! git diff --cached --quiet; then
             git commit -m "Exécution : nouvel ordre"
-            for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
+            for i in 1 2 3; do git pull --rebase -X theirs -q && git push -q && break; git rebase --abort 2>/dev/null; sleep 5; done
           fi
