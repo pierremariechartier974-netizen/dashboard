@@ -22,25 +22,27 @@
   "notes": []
  },
  {
-  "cle": "EURUSD|1|1.08536",
-  "t": 1796746926080,
-  "symbole": "EURUSD",
-  "sens": "ACHAT",
+  "cle": "GER40|-1|25701.0",
+  "t": 1796754068092,
+  "symbole": "GER40",
+  "sens": "VENTE",
   "broker": "capital",
   "compte": "334380963688952094",
-  "epic": "EURUSD",
-  "entree_prevue": 1.08737,
-  "prix": 1.08734,
-  "stop": 1.08578,
-  "stop_signal": 1.08578,
-  "tp": 1.09046,
-  "taille": 6300,
-  "dealId": "00000000-798d-6078-04a3-f5b70055311e",
-  "dealReference": "o_5abbe631-d56f-49a2-b82d-872db0ca9321",
+  "epic": "DE40",
+  "entree_prevue": 25839.4,
+  "prix": 25834.9,
+  "stop": 25862.8,
+  "stop_signal": 25859.1,
+  "tp": 25779.1,
+  "taille": 0.324,
+  "dealId": "00000000-798e-c4fb-04a3-f5b70055311e",
+  "dealReference": "o_8874cccc-3af0-4e6a-90f2-57b46a1d267e",
   "garanti": true,
   "risque": 9.83,
   "devise": "USD",
-  "solde": 989.61,
-  "notes": []
+  "solde": 984.19,
+  "notes": [
+   "stop élargi de 25859.1 à 25862.8 (distance minimale imposée par Capital.com), taille réduite pour rester à 1 %"
+  ]
  }
 ]

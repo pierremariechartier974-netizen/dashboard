@@ -1,0 +1,101 @@
+{
+ "cle": "GER40|-1|25701.0",
+ "t": 1796754060000,
+ "symbole": "GER40",
+ "sens": "VENTE",
+ "entree": 25839.4,
+ "stop": 25859.1,
+ "tp1": 25819.7,
+ "tp2": 25347.7,
+ "tp3": 25140.9,
+ "cible3": "liquidité",
+ "lots": 2.33,
+ "zone": [
+  25701,
+  25888.3
+ ],
+ "fvg": null,
+ "decalage": 0,
+ "confirmations": [
+  "Zone flip H4 25 701,0 – 25 888,3 (4/5)",
+  "zone de qualité",
+  "Fibonacci",
+  "tendance alignée",
+  "intermarché",
+  "structure HTF contre (−1)"
+ ],
+ "indicateurs": [
+  "S&P 500 -0,22 % sur 1 h, corrélation 0,70 : favorable",
+  "Nasdaq 100 -0,19 % sur 1 h, corrélation 0,65 : favorable",
+  "DXY -0,20 % sur 1 h, corrélation 0,07 : lien faible en ce moment"
+ ],
+ "v": 6,
+ "variables": {
+  "zone_h4": 1,
+  "zone_h1_h4": 1,
+  "zone_fraiche": 1,
+  "zone_fvg": 0,
+  "zone_fib": 1,
+  "htf_aligne": 0,
+  "htf_contre": 1,
+  "ema50_h1_aligne": 1,
+  "inter_aligne": 1,
+  "inter_contre": 0,
+  "biais_macro_aligne": 0,
+  "gamma_confluence": 0,
+  "achat": 0,
+  "zone_flip": 1
+ },
+ "etoiles": 4,
+ "fenetre": "session de New York",
+ "compte": "Upcomers 5 000 $",
+ "usd": 50,
+ "fin_veille": 1796767200000,
+ "type": "ZONE",
+ "source": "Capital.com",
+ "epic": "DE40",
+ "liq": [
+  {
+   "name": "PDH",
+   "p": 25935.7
+  },
+  {
+   "name": "PDL",
+   "p": 25683
+  },
+  {
+   "name": "PWH",
+   "p": 25998.7
+  },
+  {
+   "name": "PWL",
+   "p": 25347.7
+  },
+  {
+   "name": "AH",
+   "p": 25979.4
+  },
+  {
+   "name": "AL",
+   "p": 25839.2
+  },
+  {
+   "name": "EQH",
+   "p": 25998.7
+  },
+  {
+   "name": "EQL",
+   "p": 25680.2
+  }
+ ],
+ "atr": 64.71684105396002,
+ "eurusd": 1.08696,
+ "t_potentiel": 1796746221494,
+ "confirme": {
+  "m1": true,
+  "m3": false,
+  "m5": false
+ },
+ "statut": "ouvert",
+ "etapes": 0
+}
