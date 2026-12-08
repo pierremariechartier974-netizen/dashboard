@@ -1,10 +1,18 @@
 {
- "le": 1796772020834,
+ "le": 1796772321476,
  "fenetre": null,
  "setups": false,
- "actifs": {},
+ "actifs": {
+  "XAUUSD": "zones seulement (pas de signaux automatiques à cette heure)",
+  "EURUSD": "zones seulement (pas de signaux automatiques à cette heure)",
+  "GER40": "dans la zone ACHAT 25 701,0 – 25 888,3 : veille M1 lancée",
+  "BTCUSD": "zones seulement (pas de signaux automatiques à cette heure)"
+ },
  "sources": {
-  "EURUSD": "Capital.com"
+  "BTCUSD": "Capital.com",
+  "EURUSD": "Capital.com",
+  "GER40": "Capital.com",
+  "XAUUSD": "Capital.com"
  },
  "stats": {
   "signaux": 10,
