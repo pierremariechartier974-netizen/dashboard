@@ -137,7 +137,7 @@ function choch(B, from, k = 2) {
   const r0 = Math.abs(S.entree - S.stop), ideal = S.zone && S.fvg ? [Math.min(S.zone[0], S.fvg[0]), Math.max(S.zone[1], S.fvg[1])] : S.zone || S.fvg || (dir < 0 ? [S.entree, S.entree + 0.35 * r0] : [S.entree - 0.35 * r0, S.entree]), src = S.zone ? 'zone complète' : S.fvg ? 'FVG M5' : S.type === 'OR' ? 'autour du 50 % de l\'OPR' : 'zone du signal', risk0 = Math.abs(S.entree - S.stop), nm = NAME[S.symbole] || S.symbole;
   console.error('[veille]', nm, S.sens, 'zone', ideal, src);
   let inZone = -1, said = false, last = 0, k = 0, parti = false, POOLWAIT = null;
-  let GESTION = 'stop_au_dela'; try { GESTION = JSON.parse(fs.readFileSync(path.join('signals', 'rules.json'), 'utf8')).gestion_liquidite || GESTION; } catch (e) { }
+  let GESTION = 'stop_au_dela', MARGE = 0.3; try { const RJ = JSON.parse(fs.readFileSync(path.join('signals', 'rules.json'), 'utf8')); GESTION = RJ.gestion_liquidite || GESTION; MARGE = RJ.marge_liquidite_atr || MARGE; } catch (e) { }
   const NOMLIQ = { AH: 'haut asiatique', AL: 'bas asiatique', PDH: 'plus haut d\'hier', PDL: 'plus bas d\'hier', PWH: 'plus haut de la semaine dernière', PWL: 'plus bas de la semaine dernière', EQH: 'equal highs', EQL: 'equal lows' };
   while (Date.now() - T0 < DUREE) {
     const all = await m1(); if (!all) { await sleep(60e3); continue; }
@@ -165,7 +165,7 @@ function choch(B, from, k = 2) {
           const recent = B.slice(-120), pool = S.liq.filter(q => { const dd = dir > 0 ? sl - q.p : q.p - sl; return dd >= -0.3 * S.atr && dd <= 0.5 * S.atr && !recent.some(b => dir > 0 ? b.l < q.p : b.h > q.p); })
             .sort((a, b) => Math.abs(a.p - sl) - Math.abs(b.p - sl))[0];
           if (pool && GESTION === 'attendre_sweep') { POOLWAIT = pool; console.error('[veille] liquidité collée au stop, attente du sweep', pool); continue; }
-          if (pool && GESTION === 'stop_au_dela') { sl = pool.p - dir * 0.15 * S.atr; noteLiq = `Stop placé au-delà de la liquidité ${NOMLIQ[pool.name] || pool.name} (${fmt(pool.p)}) pour éviter la mèche qui chasse les stops`; }
+          if (pool && GESTION === 'stop_au_dela') { sl = pool.p - dir * MARGE * S.atr; noteLiq = `Stop placé au-delà de la liquidité ${NOMLIQ[pool.name] || pool.name} (${fmt(pool.p)}) pour éviter la mèche qui chasse les stops`; }
         }
         if (POOLWAIT) noteLiq = `Entrée après le sweep de la liquidité ${NOMLIQ[POOLWAIT.name] || POOLWAIT.name} (${fmt(POOLWAIT.p)})`;
         e = +e.toFixed(d); sl = +sl.toFixed(d);

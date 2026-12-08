@@ -58,7 +58,7 @@ const S = all.filter(s => s.v === V && s.issue !== 'expiré'); /* même version 
 
 /* ---------- 3. statistiques ---------- */
 const stat = arr => { const n = arr.length, w = arr.filter(s => s.gagnant).length, R = arr.reduce((a, s) => a + s.r, 0); return { n, reussite: n ? +(w / n).toFixed(3) : null, r_moyen: n ? +(R / n).toFixed(3) : null, r_total: +R.toFixed(2), stops: arr.filter(s => s.issue === 'stop').length }; };
-let GESTION_LIQ = null;
+let GESTION_LIQ = null, MARGE_LIQ = 0.3;
 const ok = (s, rules) => s.base && !ENGINE.passes(s.f, rules);
 const LAB = { zone_h4: 'Zone H4', zone_fraiche: 'Zone fraîche', zone_fvg: 'FVG dans la zone', zone_h1_h4: 'Zone vue en H1 et H4', sweep: 'Sweep de liquidité', sweep_asie: 'Sweep du range asiatique', sweep_jour: 'Sweep PDH/PDL',
   sweep_semaine: 'Sweep PWH/PWL', sweep_eq: 'Sweep equal highs/lows', fvg_m5: 'FVG M5', htf_aligne: 'Structure H4/H1 alignée', htf_contre: 'Structure H4/H1 contraire', kz_londres: 'Kill zone de Londres', kz_us: 'Kill zone US (16h-19h)',
@@ -74,7 +74,9 @@ report.par_session = { session_asiatique: stat(S.filter(s => s.hr >= 4 && s.hr <
   const m = (arr, g) => arr.length ? +(arr.reduce((a, s) => a + g(s), 0) / arr.length).toFixed(3) : null;
   const L = { setups: sel.length, sans_liquidite_collee: stat(sans), avec_liquidite_collee: stat(avec), stops_chasses: avec.filter(s => s.meche).length,
     variantes: { rien: m(avec, s => s.r), stop_au_dela: m(avec.filter(s => s.vl.stop_au_dela), s => s.vl.stop_au_dela.r), attendre_sweep: m(avec.filter(s => s.vl.attendre_sweep), s => s.vl.attendre_sweep.r) },
-    sweep_manques: avec.filter(s => s.vl.attendre_sweep && s.vl.attendre_sweep.manque).length };
+    sweep_manques: avec.filter(s => s.vl.attendre_sweep && s.vl.attendre_sweep.manque).length,
+    marges: Object.fromEntries([0.15, 0.3, 0.5].map(mg => [mg, m(avec.filter(s => s.vl['stop_au_dela_' + mg]), s => s.vl['stop_au_dela_' + mg].r)])) };
+  { const mm = Object.entries(L.marges).filter(([, x]) => x != null).sort((a, b) => b[1] - a[1])[0]; MARGE_LIQ = mm && avec.length >= 15 ? +mm[0] : 0.3; L.marge_retenue = MARGE_LIQ; }
   const v = L.variantes, prev = (rd('rules.json', {}) || {}).gestion_liquidite || 'attendre_sweep';
   let choix = prev; if (avec.length >= 15) { const best = Object.entries(v).filter(([, x]) => x != null).sort((a, b) => b[1] - a[1])[0]; if (best && best[1] - (v[prev] ?? -9) >= 0.05) choix = best[0]; }
   L.choix = choix; L.precedent = prev; report.liquidite = L; GESTION_LIQ = choix; }
@@ -105,7 +107,7 @@ const adopt = !same && learned.length > 0 && evNew.test.n >= 8 && evNew.test.r_m
 const finalRules = (adopt ? learned : CUR).map(c => ({ v: c.v, val: c.val, libelle: c.libelle || label(c.v, c.val) }));
 const versions = (RULES && RULES.versions) || [{ date: '2026-12-06', conditions: ENGINE.DEFAULT_RULES.map(c => label(c.v, c.val)), motif: 'règles initiales choisies d\'après le premier backtest' }];
 versions.push({ date: new Date().toISOString().slice(0, 10), proposees: learned.map(c => c.libelle), adoptees: adopt, test_actuelles: evCur.test, test_proposees: evNew.test, motif: adopt ? 'adoptées : meilleur R moyen sur la période de test' : same ? 'identiques aux règles en place' : 'refusées : pas assez meilleures sur la période de test' });
-fs.writeFileSync(path.join(OUT, 'rules.json'), JSON.stringify({ conditions: finalRules, mis_a_jour_le: new Date().toISOString(), version_variables: V, gestion_liquidite: GESTION_LIQ || 'attendre_sweep', versions: versions.slice(-30) }, null, 1));
+fs.writeFileSync(path.join(OUT, 'rules.json'), JSON.stringify({ conditions: finalRules, mis_a_jour_le: new Date().toISOString(), version_variables: V, gestion_liquidite: GESTION_LIQ || 'stop_au_dela', marge_liquidite_atr: MARGE_LIQ, versions: versions.slice(-30) }, null, 1));
 report.regles = { en_place: finalRules.map(c => c.libelle), adoptees_cette_semaine: adopt, proposees: learned.map(c => c.libelle),
   comparaison_test: { sans_filtre: evBase.test, regles_precedentes: evCur.test, regles_proposees: evNew.test },
   scanner_en_direct: stat(S.filter(s => ok(s, finalRules) && inHours(s.hr))), toutes_heures: stat(S.filter(s => ok(s, finalRules))), tous_les_setups: stat(S),

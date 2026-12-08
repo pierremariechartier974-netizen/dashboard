@@ -226,7 +226,8 @@ var ENGINE = (function () {
     var dir = s.dir, a = s.aH1, lvl = s.pool.p, out = {};
     var mk = function (e, sl, tp3p) { var risk = Math.abs(e - sl), t3 = (dir > 0 ? tp3p > e + 2 * risk : tp3p < e - 2 * risk) ? tp3p : e + dir * 3 * risk;
       return { dir: dir, e: e, sl: sl, risk: risk, tp1: e + dir * risk, tp2: e + dir * 2 * risk, tp3: { p: t3 }, rr3: Math.abs(t3 - e) / risk }; };
-    var sA = mk(s.e, lvl - dir * 0.15 * a, s.tp3.p), oA = simulate(B, sA, maxBars); out.stop_au_dela = oA ? { r: oA.r, gagnant: oA.gagnant } : null;
+    [0.15, 0.3, 0.5].forEach(function (m) { var sA = mk(s.e, lvl - dir * m * a, s.tp3.p), oA = simulate(B, sA, maxBars); out['stop_au_dela_' + m] = oA ? { r: oA.r, gagnant: oA.gagnant } : null; });
+    out.stop_au_dela = out['stop_au_dela_0.15'];
     var i, sw = -1, n = Math.min(B.length, 48), ext;
     for (i = 0; i < n; i++) {
       var b = B[i];
