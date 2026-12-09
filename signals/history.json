@@ -995,7 +995,7 @@
    "Retour au 50 % (1,08818)"
   ],
   "fenetre": "ouverture de New York",
-  "statut": "ouvert",
+  "statut": "clos",
   "etapes": 1,
   "v": 9,
   "compte": "Upcomers 5 000 $",
@@ -1010,6 +1010,9 @@
    "m1": true,
    "m3": false,
    "m5": false
-  }
+  },
+  "issue": "break-even après TP1",
+  "r": 0.25,
+  "clos_le": 1796828721444
  }
 ]
