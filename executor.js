@@ -20,7 +20,8 @@ function guards(sig, now) {
   const rJour = done.filter(h => jour(h.t) === jour(now)).reduce((a, h) => a + h.r * (h.risque_facteur || 1), 0);
   if (rJour * CONF.risque_pct - CONF.risque_pct * (sig.risque_facteur || 1) < -CONF.perte_max_jour_pct - 1e-9) return `perte du jour (${(rJour * CONF.risque_pct).toFixed(1)} %) au niveau de la limite de ${CONF.perte_max_jour_pct} %`;
   const lock = (sig.annonces || []).find(a => now >= a - 60 * 6e4 && now <= a + 30 * 6e4); if (lock) return 'annonce économique forte proche';
-  if (ex.some(e => e.cle === sig.cle)) return 'signal déjà exécuté';
+  /* même zone : déjà exécuté seulement si c'est le même signal (même heure de confirmation) ou un ordre passé sur cette zone il y a moins de 2 h */
+  if (ex.some(e => e.cle === sig.cle && (e.t === sig.t || e.signal_t === sig.t || now - e.t < 2 * 36e5))) return 'signal déjà exécuté';
   return null;
 }
 
@@ -44,7 +45,7 @@ async function execute(sig, plan, now = Date.now()) {
       const r = await CT.marketOrder(c, CONF.compte_id, sym.symbolId, sig.sens, L.v, dist, Math.abs(L.tp - plan.e), label);
       const pos = r.position || {}; fills.push({ positionId: pos.positionId, volume: L.v, prix: pos.price, tp: L.tp });
     }
-    const rec = { cle: sig.cle, t: now, symbole: sig.symbole, sens: sig.sens, compte: CONF.compte_id, symbole_ct: sym.symbolName, entree_prevue: plan.e, stop: plan.sl, label, positions: fills, risque_usd: +riskUsd.toFixed(2), solde: tr.balance, be: false };
+    const rec = { cle: sig.cle, signal_t: sig.t, t: now, symbole: sig.symbole, sens: sig.sens, compte: CONF.compte_id, symbole_ct: sym.symbolName, entree_prevue: plan.e, stop: plan.sl, label, positions: fills, risque_usd: +riskUsd.toFixed(2), solde: tr.balance, be: false };
     const ex = readJ(LOG, []); ex.push(rec); fs.writeFileSync(LOG, JSON.stringify(ex.slice(-300), null, 1));
     return { ok: true, rec, msg: `${legs.length} position(s) ouverte(s) sur ${sym.symbolName}, volume total ${(legs.reduce((a, l) => a + l.v, 0) / 100).toLocaleString('fr-FR')} unités, risque ${riskUsd.toFixed(0)} $ (${CONF.risque_pct} % de ${tr.balance.toFixed(0)} $).` };
   } finally { c.close(); }
@@ -84,7 +85,7 @@ async function executeCapital(sig, plan, now) {
   if (!c) return { ok: false, msg: 'ordre non passé après 4 essais' };
   const deal = (c.affectedDeals || [])[0] || {};
   if (c.dealStatus !== 'ACCEPTED') return { ok: false, msg: `ordre refusé par Capital.com (${c.dealStatus || '?'} ${c.reason || ''})` };
-  const rec = { cle: sig.cle, t: now, symbole: sig.symbole, sens: sig.sens, broker: 'capital', compte: acc.id, epic: sig.epic, entree_prevue: plan.e, prix: c.level || px, stop: +stop.toFixed(d), stop_signal: plan.sl, tp, taille: T.taille,
+  const rec = { cle: sig.cle, signal_t: sig.t, t: now, symbole: sig.symbole, sens: sig.sens, broker: 'capital', compte: acc.id, epic: sig.epic, entree_prevue: plan.e, prix: c.level || px, stop: +stop.toFixed(d), stop_signal: plan.sl, tp, taille: T.taille,
     dealId: deal.dealId || c.dealId, dealReference: c.dealReference, garanti: !!c.garanti, dealIdTP1: c.tp1 && c.tp1.dealStatus === 'ACCEPTED' ? ((c.tp1.affectedDeals || [])[0] || {}).dealId || c.tp1.dealId : null, tailleTP1: c.tp1 ? c.tp1.taille : 0, risque: +(T.taille * R * fx).toFixed(2), devise: acc.devise, solde: acc.solde, notes };
   const ex = readJ(LOG, []); ex.push(rec); fs.writeFileSync(LOG, JSON.stringify(ex.slice(-300), null, 1));
   const lotTxt = sig.symbole === 'EURUSD' ? ` (${(T.taille / 100000).toFixed(2)} lot)` : sig.symbole === 'XAUUSD' ? ` (${(T.taille / 100).toFixed(3)} lot de 100 oz)` : '';
