@@ -16,8 +16,9 @@ function limiteJour() {
   const jour = t => new Date(t).toLocaleDateString('fr-FR', { timeZone: 'Indian/Reunion' }), auj = jour(Date.now());
   let H = []; try { H = JSON.parse(fs.readFileSync(path.join('signals', 'history.json'), 'utf8')); } catch (e) { }
   try { for (const f of fs.readdirSync(path.join('signals', 'confirmes'))) { const r = JSON.parse(fs.readFileSync(path.join('signals', 'confirmes', f), 'utf8')); if (!H.some(x => x.cle === r.cle && x.t === r.t)) H.push(r); } } catch (e) { }
-  const perte = H.filter(x => x.statut === 'clos' && x.clos_le && jour(x.clos_le) === auj).reduce((a, x) => a + (+x.r || 0) * (x.risque_facteur || 1), 0);
-  const ouvert = H.filter(x => x.statut === 'ouvert' && !x.etapes && Date.now() - x.t < 24 * 36e5).length;
+  /* compteur remis à zéro à minuit (heure de La Réunion) : un trade compte pour le jour où il a été ouvert */
+  const perte = H.filter(x => x.statut === 'clos' && jour(x.t) === auj).reduce((a, x) => a + (+x.r || 0) * (x.risque_facteur || 1), 0);
+  const ouvert = H.filter(x => x.statut === 'ouvert' && !x.etapes && jour(x.t) === auj).length;
   return { perte, ouvert, bloque: perte - ouvert - 1 <= -3 + 1e-9 };
 }
 
