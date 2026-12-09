@@ -1,0 +1,27 @@
+name: Contrôle de cohérence
+# Rejoue tout le circuit du bot (scan → veille → exécution démo → suivi) avec des données simulées
+# et vérifie que les règles sont identiques partout. Lancé à chaque modification et chaque jour.
+on:
+  push:
+    branches: [main]
+    paths: ["**.js", "**.json", "**.html", "**.py", ".github/workflows/**"]
+  schedule:
+    - cron: "23 1 * * *"
+  workflow_dispatch:
+jobs:
+  controle:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - name: Contrôle complet
+        run: node verif/verifier.js | tee /tmp/controle.txt
+      - name: Alerte Telegram en cas de problème
+        if: failure()
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+        run: |
+          CHAT=$(cat signals/telegram_chat.txt 2>/dev/null || true)
+          TXT=$(printf "⚠️ Contrôle du bot : problème détecté après une modification.\n\n%s" "$(tail -n 15 /tmp/controle.txt)")
+          [ -n "$TELEGRAM_TOKEN" ] && [ -n "$CHAT" ] && curl -s -X POST "https://api.telegram.org/bot${TELEGRAM_TOKEN}/sendMessage" --data-urlencode "chat_id=${CHAT}" --data-urlencode "text=${TXT}" > /dev/null || true

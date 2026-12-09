@@ -1,0 +1,134 @@
+/* Contrôle de cohérence complet du bot (lancé à chaque modification du dépôt et à la demande).
+   Il rejoue tout le circuit dans un dossier temporaire, sans réseau, avec des données et des API simulées :
+   configuration → scan (zone, OPR) → veille M1 (BUY/SELL NOW) → exécution démo (Capital.com) → suivi (break-even, cibles),
+   et vérifie que les règles sont les mêmes partout (annonces, perte du jour, gestion des trades).
+   Usage : node verif/verifier.js   (code de sortie 1 et liste des problèmes en cas d'échec) */
+const fs = require('fs'), path = require('path'), os = require('os'), { execFileSync } = require('child_process');
+const RACINE = path.resolve(__dirname, '..'), TMP = fs.mkdtempSync(path.join(os.tmpdir(), 'verif-'));
+const ok = [], ko = [];
+const check = (nom, cond, detail = '') => (cond ? ok : ko).push(cond ? nom : `${nom}${detail ? ' : ' + detail : ''}`);
+const lire = f => fs.readFileSync(path.join(RACINE, f), 'utf8');
+
+/* ---------- 1. syntaxe de tous les fichiers ---------- */
+for (const f of fs.readdirSync(RACINE).filter(f => f.endsWith('.js'))) {
+  try { execFileSync(process.execPath, ['--check', path.join(RACINE, f)], { stdio: 'pipe' }); check(`syntaxe ${f}`, true); }
+  catch (e) { check(`syntaxe ${f}`, false, String(e.stderr || e.message).split('\n').slice(0, 3).join(' ')); }
+}
+for (const f of ['scanner/index.html', 'btc/index.html', 'template.html']) {
+  if (!fs.existsSync(path.join(RACINE, f))) continue;
+  const scripts = (lire(f).match(/<script>([\s\S]*?)<\/script>/g) || []).map(s => s.replace(/<\/?script>/g, '').replace('/*__SDO__*/', '').replace('/*__DATA__*/', ''));
+  let bon = true, msg = ''; scripts.forEach(s => { try { new Function(s); } catch (e) { bon = false; msg = e.message; } });
+  check(`scripts de la page ${f}`, bon, msg);
+}
+
+/* ---------- 2. configuration ---------- */
+const RULES = JSON.parse(lire('signals/rules.json')), EXEC = JSON.parse(lire('execution.json'));
+for (const k of ['gestion_sortie', 'be_r', 'tp1_r', 'tp1_part', 'mode_qualite', 'gestion_liquidite', 'marge_liquidite_atr'])
+  check(`rules.json contient ${k}`, RULES[k] !== undefined);
+check('gestion de sortie = suivi', RULES.gestion_sortie === 'suivi', RULES.gestion_sortie);
+check('TP1 à 2R minimum', RULES.tp1_r >= 2, String(RULES.tp1_r));
+check('exécution : compte démo seulement', EXEC.demo_seulement !== false && !EXEC.compte_reel);
+check('exécution : risque 1 %', EXEC.risque_pct === 1, String(EXEC.risque_pct));
+check('règle des 2 stops retirée', EXEC.stop_apres_sl_consecutifs === undefined);
+const V = lire('veille.js'), SC = lire('scan.js'), EX = lire('executor.js'), CTX = lire('context.js'), PAGE = lire('scanner/index.html');
+const lim = (V.match(/LIMITE_JOUR = ([\d.]+)/) || [])[1];
+check('perte max du jour identique (veille / démo)', +lim === EXEC.perte_max_jour_pct, `veille ${lim} %, démo ${EXEC.perte_max_jour_pct} %`);
+
+/* ---------- 3. annonces : même fenêtre partout (1 h avant, 15 min après, 30 min après la Fed) ---------- */
+check('scan : 60 min avant une annonce', /NEWS_BEFORE = 60/.test(SC));
+check('scan : pas de journée Fed bloquée', !/nyDay\(e\.t\) === nyDay\(now\)/.test(SC));
+check('veille : 60 min avant / 30 min après', /a - 60 \* 6e4 && Date\.now\(\) <= a \+ 30 \* 6e4/.test(V));
+check('démo : 60 min avant / 30 min après', /a - 60 \* 6e4 && now <= a \+ 30 \* 6e4/.test(EX));
+check('page scanner : 60 min avant', /pas_de_trade_avant_min:60/.test(PAGE));
+check('page scanner : pas de journée Fed bloquée', /const fed=null/.test(PAGE));
+check('dashboard (context.js) : 60 min avant', /pas_de_trade_avant_min: 60/.test(CTX));
+
+/* ---------- 4. circuit complet simulé ---------- */
+fs.mkdirSync(path.join(TMP, 'signals'), { recursive: true });
+for (const f of fs.readdirSync(RACINE).filter(f => f.endsWith('.js') || f === 'execution.json')) fs.copyFileSync(path.join(RACINE, f), path.join(TMP, f));
+fs.writeFileSync(path.join(TMP, 'signals/rules.json'), JSON.stringify({ ...RULES, mode_qualite: false }));
+for (const f of ['history.json', 'executions.json']) fs.writeFileSync(path.join(TMP, 'signals', f), '[]');
+fs.writeFileSync(path.join(TMP, 'signals/etat.json'), '{}');
+
+/* données simulées : or, prix qui revient dans une demand puis repart (CHoCH) */
+const SDO = require(path.join(TMP, 'sdo.js'));
+let seed = 9; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647, g = () => Math.sqrt(-2 * Math.log(rnd() || 1e-9)) * Math.cos(6.2832 * rnd());
+const now = Date.now(), h1 = []; let p = 2650; const t0 = Math.floor(now / 36e5) * 36e5 - 1200 * 36e5;
+for (let i = 0; i < 1200; i++) { const o = p, c = o * Math.exp(g() * 0.0025 + Math.sin(i / 90) * 0.0006); h1.push([t0 + i * 36e5, o, Math.max(o, c) * 1.001, Math.min(o, c) * 0.999, c]); p = c; }
+const B = h1.map(a => ({ t: a[0], o: a[1], h: a[2], l: a[3], c: a[4] })), sd = SDO.analyze(B, B[B.length - 1].c), z = sd.zones.find(x => x.type === 'demand');
+check('moteur : zones détectées', !!z);
+if (z) {
+  const m5 = [], n = 120, t5 = Math.floor(now / 3e5) * 3e5 - (n - 1) * 3e5; let q = z.hi + sd.atr * 2.5;
+  for (let i = 0; i < n; i++) { const o = q, c = i < 100 ? o - sd.atr * 2.6 / 100 + Math.sin(i / 3) * sd.atr * 0.08 : i < 113 ? o - sd.atr * 0.06 : o + sd.atr * 0.14; m5.push([t5 + i * 3e5, o, Math.max(o, c) + sd.atr * 0.03, Math.min(o, c) - sd.atr * 0.03, c]); q = c; }
+  m5[m5.length - 1][4] = (z.lo + z.hi) / 2; m5[m5.length - 1][3] = Math.min(m5[m5.length - 1][3], z.lo + 0.1);
+  const IN = { maintenant: now, fenetre: 'kill zone de Londres', setups: true, actifs_scannes: ['XAUUSD'], sessions: [{ k: 'londres', nom: 'kill zone de Londres', debut: now - 6e5, fin: now + 3 * 36e5, setups: true }],
+    actifs: { XAUUSD: { m5, h1, decimales: 2, decalage: 0, source: 'Capital.com', epic: 'GOLD' } }, annonces: [], correlations: {},
+    contexte: { actifs: { XAUUSD: { biais: { score: 0.5 }, gamma: { murs: [] }, prix_reference: m5[m5.length - 1][4] }, EURUSD: { prix_reference: 1.08 } } } };
+  fs.writeFileSync(path.join(TMP, 'in.json'), JSON.stringify(IN));
+  /* scan : on intercepte l'envoi de la veille (dispatch GitHub) pour récupérer le signal transmis */
+  const hook = `const _f=global.fetch;global.fetch=async(u,o)=>{if(String(u).includes('veille.yml')){require('fs').appendFileSync('veille_sigs.txt',JSON.parse(o.body).inputs.signal+'\\n');return{ok:true,status:204,json:async()=>({})}}return{ok:false,status:404,json:async()=>({})}};`;
+  fs.writeFileSync(path.join(TMP, 'scan_hook.js'), hook + `process.argv[2]='in.json';require('./scan.js');`);
+  let sortie = '';
+  try { sortie = execFileSync(process.execPath, ['scan_hook.js'], { cwd: TMP, env: { ...process.env, TELEGRAM_TOKEN: '', GITHUB_TOKEN: 'x', GITHUB_REPOSITORY: 'verif/verif' }, stdio: 'pipe', timeout: 60000 }).toString(); }
+  catch (e) { check('scan sans erreur', false, String(e.stderr || e.message).slice(0, 200)); }
+  const sigsF = path.join(TMP, 'veille_sigs.txt'), SIGS = fs.existsSync(sigsF) ? fs.readFileSync(sigsF, 'utf8').trim().split('\n').map(l => JSON.parse(l)) : [];
+  for (const S0 of SIGS) for (const k of ['epic', 'source', 'obstacles', 'liq', 'atr', 'fin_veille', 'lots', 'usd', 'annonces', ...(S0.type === 'ZONE' ? ['variables'] : [])])
+    check(`signal ${S0.type || '?'} transmis à la veille : ${k}`, S0[k] != null, 'manquant');
+  const S = SIGS.find(x => x.type === 'ZONE');
+  check('scan : zone détectée et veille lancée', !!S, 'aucun signal de zone transmis à la veille');
+  if (S) {
+    fs.writeFileSync(path.join(TMP, 'veille_sig.json'), JSON.stringify(S));
+    /* veille simulée : prix M1 Capital.com qui confirment l'achat */
+    const lo = S.zone[0], hi = S.zone[1], mid = (lo + hi) / 2, a = S.atr || 5, dS = S.sens === 'ACHAT' ? 1 : -1;
+    const vhook = `let fake=Date.now();Date.now=()=>fake;global.setTimeout=(f,ms)=>{fake+=ms;setImmediate(f)};
+global.fetch=async(u,o)=>{const R=(s,j)=>({ok:s<300,status:s,headers:{get:()=>'t'},json:async()=>j});
+ if(u.includes('/session'))return R(200,{});
+ if(u.includes('/prices/')){const arr=[];for(let i=200;i>=0;i--){const t=Math.floor((fake-i*6e4)/6e4)*6e4;const p=${mid}+Math.sin(i/7)*${a * 0.1}+(i<15?(15-i)*${dS * a * 0.04}:0);arr.push({snapshotTimeUTC:new Date(t).toISOString().slice(0,19),openPrice:{bid:p-.05,ask:p+.05},highPrice:{bid:p+${a * 0.03},ask:p+${a * 0.03}},lowPrice:{bid:p-${a * 0.03},ask:p-${a * 0.03}},closePrice:{bid:p,ask:p+.05}})}return R(200,{prices:arr})}
+ if(u.endsWith('/accounts'))return R(200,{accounts:[{accountId:'X',preferred:true,currency:'USD',balance:{balance:5000,available:5000}}]});
+ if(u.includes('/markets/'))return R(200,{dealingRules:{minDealSize:{value:0.01},minSizeIncrement:{value:0.01}},instrument:{currency:'USD',marginFactor:5},snapshot:{bid:${mid},offer:${mid + 0.1}}});
+ if(u.endsWith('/positions')&&o&&o.method==='POST'){require('fs').appendFileSync('ordres.txt',o.body+'\\n');return R(200,{dealReference:'ref'})}
+ if(u.includes('/confirms/'))return R(200,{dealStatus:'ACCEPTED',level:${mid},affectedDeals:[{dealId:'D'+Math.random()}]});
+ return R(404,{})};
+const _l=console.error;console.error=(...x)=>{if(x[0]==='[message]')require('fs').appendFileSync('messages.txt',x.slice(1).join(' ')+'\\n---\\n');_l(...x)};
+process.argv[2]=require('fs').readFileSync('veille_sig.json','utf8');require('./veille.js');`;
+    fs.writeFileSync(path.join(TMP, 'veille_hook.js'), vhook);
+    /* la veille affiche seulement la 1re ligne d'un message : on remplace pour tout capter */
+    fs.writeFileSync(path.join(TMP, 'veille.js'), fs.readFileSync(path.join(TMP, 'veille.js'), 'utf8').replace("console.error('[message]', text.split('\\n')[0])", "console.error('[message]', text)"));
+    try { execFileSync(process.execPath, ['veille_hook.js'], { cwd: TMP, env: { ...process.env, TELEGRAM_TOKEN: '', CAPITAL_API_KEY: 'a', CAPITAL_IDENTIFIER: 'b', CAPITAL_API_PASSWORD: 'c' }, stdio: 'pipe', timeout: 60000 }); }
+    catch (e) { check('veille sans erreur', false, String(e.stderr || e.message).slice(0, 200)); }
+    const MSG = fs.existsSync(path.join(TMP, 'messages.txt')) ? fs.readFileSync(path.join(TMP, 'messages.txt'), 'utf8') : '';
+    const buy = MSG.split('---').find(m => /BUY NOW|SELL NOW/.test(m)) || '';
+    check('veille : signal BUY/SELL NOW envoyé', !!buy, MSG.split('\n')[0] || 'aucun message');
+    if (buy) {
+      check('message : actif et lot en 1re ligne', /NOW · XAUUSD · [\d.]+ lot/.test(buy.split('\n')[0]), buy.split('\n')[0]);
+      check('message : TP1 à 2R', /TP1 .*\(2R\)/.test(buy));
+      check('message : break-even à 1,5R', new RegExp(`à ${String(RULES.be_r).replace('.', ',')}R`).test(buy));
+      check('message : cibles listées', /Cibles :/.test(buy));
+      check('message : pas d\'ancien plan (TP1 à 1R)', !/: 1R, 25 %/.test(buy));
+      check('message : source Capital.com', /Prix Capital\.com/.test(buy));
+    }
+    const conf = fs.existsSync(path.join(TMP, 'signals/confirmes')) ? fs.readdirSync(path.join(TMP, 'signals/confirmes')) : [];
+    check('signal confirmé enregistré pour le suivi', conf.length > 0);
+    if (conf.length) {
+      const r = JSON.parse(fs.readFileSync(path.join(TMP, 'signals/confirmes', conf[0]), 'utf8'));
+      check('suivi : gestion « suivi »', r.gestion === 'suivi', r.gestion);
+      check('suivi : cibles ≥ 2R', (r.cibles || []).length > 0 && r.cibles.every(c => c.rr >= 2));
+      check('suivi : break-even et TP1 transmis', r.be_r === RULES.be_r && r.tp1_r === RULES.tp1_r && r.tp1_part === RULES.tp1_part);
+    }
+    const ORD = fs.existsSync(path.join(TMP, 'ordres.txt')) ? fs.readFileSync(path.join(TMP, 'ordres.txt'), 'utf8').trim().split('\n').map(l => JSON.parse(l)) : [];
+    const auto = MSG.split('---').map(m => m.trim()).find(m => m.startsWith('🤖')) || '';
+    check('démo : ordre automatique passé', /ordre passé/.test(auto), auto.split('\n')[0]);
+    check('démo : deux positions (TP1 + reste)', ORD.filter(o => o.guaranteedStop === false).length >= 2 || ORD.length >= 2, `${ORD.length} ordre(s)`);
+    check('démo : même stop sur les deux positions', new Set(ORD.map(o => o.stopLevel)).size === 1);
+  }
+}
+
+/* ---------- 5. OPR : mêmes informations que les signaux de zone ---------- */
+check('OPR : source, cibles et liquidité transmises à la veille', /Object\.assign\(rec, extrasVeille\(sym, P_\.dir\)\)/.test(SC));
+check('zone : obstacles transmis à la veille', /obstacles: \[\.\.\.sd\.zones/.test(SC));
+
+/* ---------- bilan ---------- */
+fs.rmSync(TMP, { recursive: true, force: true });
+console.log(`Contrôle complet : ${ok.length} points OK, ${ko.length} problème(s)`);
+if (ko.length) { console.log('PROBLÈMES :\n- ' + ko.join('\n- ')); process.exitCode = 1; }
+else console.log('Tout est cohérent.');
