@@ -213,7 +213,7 @@ function zoneAlerts(msgs, status) {
         ema50_h1_aligne: I ? (dirZ > 0 ? P > I.ema50 : P < I.ema50) ? 1 : 0 : 0, ema200_h1_aligne: I ? (dirZ > 0 ? P > I.ema200 : P < I.ema200) ? 1 : 0 : 0, inter_aligne: IMz.aligne, inter_contre: IMz.contre, biais_macro_aligne: bz * dirZ >= 0.35 ? 1 : 0, gamma_confluence: gz ? 1 : 0, achat: dirZ > 0 ? 1 : 0, zone_flip: z.flip ? 1 : 0 });
       const ETz = ENGINE.etoiles(FZ);
       if (ETz.n < MIN_ETOILES) continue;
-      if (FZ.htf_contre || FZ.ema200_h1_aligne === 0 || FZ.flux_contre) continue; /* mode qualité : pas de zone contre la tendance de fond ou le flux */
+      if (FZ.htf_contre) continue; /* mode qualité : pas de zone contre la structure H4 (contre l'EMA200 ou le flux : risque réduit à 0,5 % au signal) */
       ETAT[`ep|${sym}|${z.type}|${z.lo.toFixed(d)}|${z.hi.toFixed(d)}`] = { entree: now };
       /* plan de référence : stop au-delà de la zone, cibles sur la liquidité opposée (la veille resserre le stop sur la structure M1) */
       const stop = sup ? z.hi + 0.1 * a : z.lo - 0.1 * a, risk = Math.abs(P - stop);

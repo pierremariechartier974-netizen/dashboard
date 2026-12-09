@@ -82,7 +82,7 @@ report.par_session = { session_asiatique: stat(S.filter(s => s.hr >= 4 && s.hr <
   let choix = prev; if (avec.length >= 15) { const best = Object.entries(v).filter(([, x]) => x != null).sort((a, b) => b[1] - a[1])[0]; if (best && best[1] - (v[prev] ?? -9) >= 0.1) choix = best[0]; /* on ne change la méthode choisie que si l'écart est net */ }
   L.choix = choix; L.precedent = prev; report.liquidite = L; GESTION_LIQ = choix; }
 /* gestion de sortie : TP 2R fixe vs cibles (obstacles) vs suivi sans TP, sur les trades « qualité » et sur tous les 4-5 étoiles */
-{ const risky = f => f.htf_contre || f.ema200_h1_aligne === 0 || f.liq_proche || f.flux_contre || f.obst_majeur_2r;
+{ const risky = f => f.htf_contre || f.obst_majeur_2r;
   const groupes = { qualite: S.filter(s => s.sx && s.base && ENGINE.etoiles(s.f).n >= 4 && !risky(s.f) && s.f.fvg_m5), etoiles_4_5: S.filter(s => s.sx && s.base && ENGINE.etoiles(s.f).n >= 4) };
   report.sorties = {};
   for (const [g, arr] of Object.entries(groupes)) { const o = { n: arr.length };

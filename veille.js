@@ -194,7 +194,9 @@ function choch(B, from, k = 2) {
         /* mode qualité (backtest : 4-5 étoiles sans facteur de risque + FVG M5 = +0,43 R/trade contre +0,15 R pour tous les 4-5 étoiles) :
            pas de signal s'il reste un facteur de risque ; on attend une FVG M5 dans le sens du trade avant d'envoyer */
         if (QUALITE) {
-          if (RF.raisons.length) { await tg(`Pas de signal · ${nm} ${S.sens} : confirmé en M1 mais confluences incomplètes (${RF.raisons.join(', ')}). Trade écarté.` + planManuel(e, sl, dir)); return; }
+          /* avec la gestion « suivi », seuls les trades contre la structure H4 restent perdants (−0,67 R) : on les écarte ;
+             contre l'EMA200, liquidité collée ou flux contraire restent positifs (+0,2 à +0,4 R) : pris à 0,5 % de risque */
+          if (V0.htf_contre) { await tg(`Pas de signal · ${nm} ${S.sens} : confirmé en M1 mais contre la structure H4. Trade écarté.` + planManuel(e, sl, dir)); return; }
           const fvg5 = B5.some((b, i) => i >= 2 && (dir > 0 ? B5[i - 2].h < b.l : B5[i - 2].l > b.h));
           if (!fvg5) { if (!attFvg) { attFvg = true; console.error('[veille] CHoCH M1 sans FVG M5 : attente'); } continue; }
         }
