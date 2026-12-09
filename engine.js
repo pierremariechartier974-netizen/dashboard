@@ -146,6 +146,7 @@ var ENGINE = (function () {
     if (f.htf_contre) r.push('contre la structure H4');
     if (f.ema200_h1_aligne === 0) r.push('contre l\'EMA200 H1');
     if (liqCollee || f.liq_proche) r.push('liquidité non prise près du stop');
+    if (f.flux_contre) r.push('flux d\'ordres (VPIN) contre le trade');
     return { facteur: r.length ? 0.5 : 1, raisons: r };
   }
 

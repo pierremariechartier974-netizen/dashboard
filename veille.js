@@ -172,6 +172,7 @@ function choch(B, from, k = 2) {
         const V0 = S.variables || {}, RF = { facteur: 1, raisons: [] };
         if (V0.htf_contre) RF.raisons.push('contre la structure H4');
         if (V0.ema200_h1_aligne === 0) RF.raisons.push('contre l\'EMA200 H1');
+        if (V0.flux_contre) RF.raisons.push('flux d\'ordres (VPIN) contre le trade');
         if (noteLiq && !POOLWAIT) RF.raisons.push('liquidité non prise près du stop');
         if (RF.raisons.length) RF.facteur = 0.5;
         e = +e.toFixed(d); sl = +sl.toFixed(d);
