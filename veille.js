@@ -32,7 +32,7 @@ function planManuel(e, sl, dir) {
   const noms = { AH: 'haut asiatique', AL: 'bas asiatique', PDH: 'plus haut d\'hier', PDL: 'plus bas d\'hier', PWH: 'plus haut sem. dernière', PWL: 'plus bas sem. dernière', EQH: 'equal highs', EQL: 'equal lows' };
   const C = (S.obstacles || []).filter(o => dir > 0 ? o.p > e + 2 * R : o.p < e - 2 * R).sort((a, b) => dir * (a.p - b.p)).slice(0, 3);
   const lots = S.lots && S.usd ? S.lots * (Math.abs(S.entree - S.stop) / R) * (5000 / 100) / S.usd : null;
-  return ['', 'Plan si tu veux le tenter à la main :', `Entrée ≈ ${fmt(e)} · Stop ${fmt(sl)} (${fmt(R)})`, `TP1 ${fmt(e + dir * 2 * R)} (2R)`,
+  return '\n\n' + ['Plan si tu veux le tenter à la main :', `Entrée ≈ ${fmt(e)} · Stop ${fmt(sl)} (${fmt(R)})`, `TP1 ${fmt(e + dir * 2 * R)} (2R)`,
     ...C.map((c, i) => `TP${i + 2} ${fmt(c.p)} · ${noms[c.n] || c.n} · ${(Math.abs(c.p - e) / R).toFixed(1).replace('.', ',')}R`),
     lots ? `Taille Upcomers 5 000 $ (1 %) : ${lots.toFixed(lots < 1 ? 3 : 2)} lot` : ''].filter(Boolean).join('\n');
 }
