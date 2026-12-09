@@ -32,7 +32,7 @@ function planManuel(e, sl, dir) {
   const noms = { AH: 'haut asiatique', AL: 'bas asiatique', PDH: 'plus haut d\'hier', PDL: 'plus bas d\'hier', PWH: 'plus haut sem. dernière', PWL: 'plus bas sem. dernière', EQH: 'equal highs', EQL: 'equal lows' };
   const C = (S.obstacles || []).filter(o => dir > 0 ? o.p > e + 2 * R : o.p < e - 2 * R).sort((a, b) => dir * (a.p - b.p)).slice(0, 3);
   const lots = S.lots && S.usd ? S.lots * (Math.abs(S.entree - S.stop) / R) * (5000 / 100) / S.usd : null;
-  return '\n\n' + ['Plan si tu veux le tenter à la main :', `Entrée ≈ ${fmt(e)} · Stop ${fmt(sl)} (${fmt(R)})`, `TP1 ${fmt(e + dir * 2 * R)} (2R)`,
+  return '\n\n' + [`Plan manuel · ${S.symbole}${lots ? ' · ' + lots.toFixed(lots < 1 ? 3 : 2) + ' lot' : ''} :`, `Entrée ≈ ${fmt(e)} · Stop ${fmt(sl)} (${fmt(R)})`, `TP1 ${fmt(e + dir * 2 * R)} (2R)`,
     ...C.map((c, i) => `TP${i + 2} ${fmt(c.p)} · ${noms[c.n] || c.n} · ${(Math.abs(c.p - e) / R).toFixed(1).replace('.', ',')}R`),
     lots ? `Taille Upcomers 5 000 $ (1 %) : ${lots.toFixed(lots < 1 ? 3 : 2)} lot` : ''].filter(Boolean).join('\n');
 }
@@ -218,7 +218,9 @@ function choch(B, from, k = 2) {
         if (ann) { await tg(`Pas de signal · ${nm} ${S.sens} : confirmé en M1, mais annonce forte à ${new Date(ann).toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit', timeZone: 'Indian/Reunion' })} (moins d'1 h). Trade écarté.` + planManuel(e, sl, dir)); return; }
         const LJ = limiteJour(RF.facteur);
         if (LJ.bloque) { await tg(`⛔ ${nm} ${S.sens} confirmé en M1, mais PAS DE SIGNAL : limite de perte du jour.\nBilan du jour ${LJ.perte.toFixed(1).replace('.', ',')} %, risque encore ouvert ${String(LJ.ouvert).replace('.', ',')} % : ce trade pourrait faire dépasser −2,5 %. Plus de trade aujourd'hui, compteur remis à zéro à minuit.`); return; }
-        await tg([`${dir > 0 ? '🟢🟢 BUY NOW 🟢🟢' : '🔴🔴 SELL NOW 🔴🔴'}`, `${nm} (${S.symbole}) : ${dir > 0 ? 'ACHÈTE' : 'VENDS'} MAINTENANT`, 'Confirmé en M1', '',
+        const lotBase = lots && S.usd ? lots * (5000 / 100) / S.usd * RF.facteur : null;
+        await tg([`${dir > 0 ? '🟢🟢 BUY NOW' : '🔴🔴 SELL NOW'} · ${S.symbole} · ${lotBase ? lotBase.toFixed(lotBase < 1 ? 3 : 2) + ' lot' : ''}`,
+          `${nm} : ${dir > 0 ? 'ACHÈTE' : 'VENDS'} MAINTENANT à ≈ ${fmt(e)} · stop ${fmt(sl)}${lotBase ? ` (taille pour Upcomers 5 000 $, ${String(RF.facteur).replace('.', ',')} % de risque)` : ''}`, 'Confirmé en M1', '',
           `Entrée ≈ ${fmt(e)}`, `Stop ${fmt(sl)} (écart ${fmt(risk)})`,
 ...(SUIVI ? [`Gestion : TP1 puis on laisse courir le reste de cible en cible`, ...(TP1_PART ? [`• TP1 ${fmt(e + dir * TP1_R * risk)} (${String(TP1_R).replace('.', ',')}R) : fermer ${Math.round(TP1_PART * 100)} %`] : []), `• à ${String(BE_R).replace('.', ',')}R (${fmt(e + dir * BE_R * risk)}) : stop au break-even`, ...(mineur2R ? [`• obstacle mineur à ${fmt(mineur2R.p)} (${mineur2R.n}, ${rr(mineur2R.p).toFixed(1).replace('.', ',')}R) : zone déjà testée, devrait céder`] : []), `• reste : à la 1re cible, stop à +1R, puis sur chaque cible franchie`,
             'Cibles :', ...CIB.map((c, ix) => `  ${ix + 1}. ${fmt(c.p)} · ${c.n} · ${String(c.rr).replace('.', ',')}R`)] : [`TP1 ${fmt(tp1)} : 1R, 25 % puis break-even`, `TP2 ${fmt(tp2)} : ${rr(tp2).toFixed(1).replace('.', ',')}R, 50 à 60 %`, tp3 ? `TP3 ${fmt(tp3)} : ${rr(tp3).toFixed(1).replace('.', ',')}R${S.cible3 ? ' (' + S.cible3 + ')' : ''}, reliquat` : 'TP3 : laisse courir le reliquat sur la prochaine liquidité']),
@@ -235,7 +237,7 @@ function choch(B, from, k = 2) {
         try { fs.mkdirSync(path.join('signals', 'confirmes'), { recursive: true }); fs.writeFileSync(path.join('signals', 'confirmes', String(S.cle).replace(/[^A-Za-z0-9._-]+/g, '_') + '_' + rec.t + '.json'), JSON.stringify(rec, null, 1)); } catch (err) { console.error(err.message); }
         try {
           const EX = require('./executor.js');
-          if (EX.CONF.actif) { const r = await EX.execute(rec, { e, sl, tp1, tp2, tp3: tp3 || tp2 }); await tg(r.ok ? `🤖 Ordre passé automatiquement sur le compte démo ${EX.CONF.broker === 'capital' ? 'Capital.com' : 'cTrader ' + EX.CONF.compte_id} : ${r.msg}` : `🤖 Pas d'ordre automatique : ${r.msg}.`); }
+          if (EX.CONF.actif) { const r = await EX.execute(rec, { e, sl, tp1, tp2, tp3: tp3 || tp2 }); await tg(r.ok ? `🤖 ${S.symbole} · ${r.rec ? r.rec.taille : ''} · ordre passé automatiquement sur le compte démo ${EX.CONF.broker === 'capital' ? 'Capital.com' : 'cTrader ' + EX.CONF.compte_id} : ${r.msg}` : `🤖 Pas d'ordre automatique : ${r.msg}.`); }
         } catch (err) { await tg(`Exécution automatique impossible : ${err.message}${/TOKEN|token/.test(err.message) ? '. Le jeton cTrader a sans doute expiré : refais l\'étape « Playground » et mets à jour le secret CTRADER_ACCESS_TOKEN.' : ''}`); }
         return;
       }

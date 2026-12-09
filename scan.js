@@ -225,7 +225,7 @@ function zoneAlerts(msgs, status) {
       const plus = [z.fresh ? 'zone fraîche' : `retestée ${z.touches}×`, z.fvg ? 'FVG' : null, z.multi ? 'vue en H1 et H4' : null,
         FB.hit ? (FB.ote ? 'OTE Fibonacci 61,8–78,6 %' : 'retracement Fibonacci 50–88,6 %') : null,
         [asie.AH, asie.AL].some(p => p && p >= z.lo - 0.25 * a && p <= z.hi + 0.25 * a) ? 'alignée sur le haut/bas asiatique' : null, gz ? 'confluence gamma' : null].filter(Boolean);
-      msgs.push([`📍 DANS LA ZONE ${ETz.txt} · ${C.name} ${sens}`, `ATTENTE DE CONFIRMATION : ne rentre pas encore.`, '',
+      msgs.push([`📍 ${sym} · ${sens} · ${lots.toFixed(lots < 1 ? 3 : 2)} lot (si entrée à la zone) · DANS LA ZONE ${ETz.txt}`, `ATTENTE DE CONFIRMATION : ne rentre pas encore.`, '',
         `${z.flip ? 'Zone flip ' + z.tf + ' (' + (sup ? 'résistance' : 'support') + ')' : (sup ? 'Supply ' : 'Demand ') + z.tf} ${fmt(z.lo, d)} – ${fmt(z.hi, d)}, prix ${fmt(P, d)}`,
         `Note ${ETz.n}/5 : ${ETz.raisons.join(', ')}`, plus.length ? 'Atouts : ' + plus.join(', ') : '', ...IMz.lignes.map(l => '◦ ' + l), ...(VPz ? [`◦ VPIN ${fmt(VPz.vpin, 2)} (${Math.round(VPz.pct * 100)}e percentile sur 3 j${VPz.pct >= 0.8 ? ', flux informé élevé' : ''}) · flux sur 1 h : ${VPz.desequilibre > 0.08 ? 'acheteurs agressifs dominants' : VPz.desequilibre < -0.08 ? 'vendeurs agressifs dominants' : 'équilibré'}`] : []),
         bz * dirZ <= -0.35 ? 'Attention : contre le biais macro.' : '', '',
