@@ -33,7 +33,7 @@ function detect(sym, A, ctx, news) {
   const macro = ctx && ctx.actifs && ctx.actifs[sym] ? ctx.actifs[sym] : null;
   const hr = +new Date(now).toLocaleString('en-GB', { hour: '2-digit', hour12: false, timeZone: 'Indian/Reunion' });
   const h4 = SDO.resample(h1, 4);
-  const r = ENGINE.findSetups(m5, sd, { bias4: ENGINE.lastBOS(h4, 2), bias1: ENGINE.lastBOS(h1, 3), mb: macro && macro.biais ? macro.biais.score : 0, walls: macro && macro.gamma ? macro.gamma.murs : [], minRR: MIN_RR, hourReunion: hr, ind: ENGINE.htf(h1, h4), rules: RULES, sym, corr: CORR });
+  const r = ENGINE.findSetups(m5, sd, { bias4: ENGINE.lastBOS(h4, 2), bias1: ENGINE.lastBOS(h1, 3), mb: macro && macro.biais ? macro.biais.score : 0, walls: macro && macro.gamma ? macro.gamma.murs : [], minRR: MIN_RR, hourReunion: hr, ind: ENGINE.htf(h1, h4), rules: RULES, sym, corr: CORR, flux: A.flux || null });
   const why = r.why.slice();
   r.cands.forEach(c => { const sd_ = c.dir > 0 ? 'achat' : 'vente'; if (c.against) why.push('contre la structure HTF et le biais macro'); else if (!c.base) why.push(`setup ${sd_} avec seulement ${c.f.nb_confirmations} confirmation(s) en plus`); else if (c.echec) why.push(`setup ${sd_} écarté par les règles apprises : ${c.echec.libelle || c.echec.v}`); });
   let best = r.cands.filter(c => c.strict);
@@ -178,7 +178,8 @@ function zoneAlerts(msgs, status) {
       const h1b = toBars(A.h1 || []), b4 = h1b.length > 200 ? ENGINE.lastBOS(SDO.resample(h1b, 4), 2) : 0, I = h1b.length > 200 ? ENGINE.htf(h1b, SDO.resample(h1b, 4)) : null;
       const IMz = ENGINE.intermarket(sym, toBars(A.m5), dirZ, null, CORR), bz = ctx && ctx.biais ? ctx.biais.score : 0;
       const gz = ctx && ctx.gamma ? ctx.gamma.murs.find(w => (sup ? w.name[0] === 'R' : w.name[0] === 'S') && w.prix >= z.lo - 0.15 * sd.atrD && w.prix <= z.hi + 0.15 * sd.atrD) : null;
-      const FZ = ({ zone_h4: z.tf === 'H4' ? 1 : 0, zone_h1_h4: z.multi ? 1 : 0, zone_fraiche: z.fresh ? 1 : 0, zone_fvg: z.fvg ? 1 : 0, zone_fib: FB.hit ? 1 : 0, htf_aligne: b4 === dirZ ? 1 : 0, htf_contre: b4 === -dirZ ? 1 : 0,
+      const VPz = A.flux ? ENGINE.vpin(A.flux, now) : null;
+      const FZ = ({ vpin_eleve: VPz && VPz.pct >= 0.8 ? 1 : 0, flux_aligne: VPz && VPz.desequilibre * dirZ >= 0.08 ? 1 : 0, flux_contre: VPz && VPz.desequilibre * dirZ <= -0.08 ? 1 : 0, zone_h4: z.tf === 'H4' ? 1 : 0, zone_h1_h4: z.multi ? 1 : 0, zone_fraiche: z.fresh ? 1 : 0, zone_fvg: z.fvg ? 1 : 0, zone_fib: FB.hit ? 1 : 0, htf_aligne: b4 === dirZ ? 1 : 0, htf_contre: b4 === -dirZ ? 1 : 0,
         ema50_h1_aligne: I ? (dirZ > 0 ? P > I.ema50 : P < I.ema50) ? 1 : 0 : 0, ema200_h1_aligne: I ? (dirZ > 0 ? P > I.ema200 : P < I.ema200) ? 1 : 0 : 0, inter_aligne: IMz.aligne, inter_contre: IMz.contre, biais_macro_aligne: bz * dirZ >= 0.35 ? 1 : 0, gamma_confluence: gz ? 1 : 0, achat: dirZ > 0 ? 1 : 0, zone_flip: z.flip ? 1 : 0 });
       const ETz = ENGINE.etoiles(FZ);
       if (ETz.n < MIN_ETOILES) continue;
@@ -195,7 +196,7 @@ function zoneAlerts(msgs, status) {
         [asie.AH, asie.AL].some(p => p && p >= z.lo - 0.25 * a && p <= z.hi + 0.25 * a) ? 'alignée sur le haut/bas asiatique' : null, gz ? 'confluence gamma' : null].filter(Boolean);
       msgs.push([`📍 DANS LA ZONE ${ETz.txt} · ${C.name} ${sens}`, `ATTENTE DE CONFIRMATION : ne rentre pas encore.`, '',
         `${z.flip ? 'Zone flip ' + z.tf + ' (' + (sup ? 'résistance' : 'support') + ')' : (sup ? 'Supply ' : 'Demand ') + z.tf} ${fmt(z.lo, d)} – ${fmt(z.hi, d)}, prix ${fmt(P, d)}`,
-        `Note ${ETz.n}/5 : ${ETz.raisons.join(', ')}`, plus.length ? 'Atouts : ' + plus.join(', ') : '', ...IMz.lignes.map(l => '◦ ' + l),
+        `Note ${ETz.n}/5 : ${ETz.raisons.join(', ')}`, plus.length ? 'Atouts : ' + plus.join(', ') : '', ...IMz.lignes.map(l => '◦ ' + l), ...(VPz ? [`◦ VPIN ${fmt(VPz.vpin, 2)} (${Math.round(VPz.pct * 100)}e percentile sur 3 j${VPz.pct >= 0.8 ? ', flux informé élevé' : ''}) · flux sur 1 h : ${VPz.desequilibre > 0.08 ? 'acheteurs agressifs dominants' : VPz.desequilibre < -0.08 ? 'vendeurs agressifs dominants' : 'équilibré'}`] : []),
         bz * dirZ <= -0.35 ? 'Attention : contre le biais macro.' : '', '',
         `Je surveille la réaction en M5, M3 et M1 jusqu'à ${new Date(fin).toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit', timeZone: 'Indian/Reunion' }).replace(':', 'h')}.`,
         `Dès que c'est confirmé, tu reçois 🟢🟢 BUY NOW ou 🔴🔴 SELL NOW avec l'entrée, le stop, les TP et la taille.`,

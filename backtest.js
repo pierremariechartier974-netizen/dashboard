@@ -31,7 +31,7 @@ for (const sym of Object.keys(IN).filter(k => !k.startsWith('_'))) {
     }
     if (!sd) continue;
     evals++;
-    const r = ENGINE.findSetups(m5.slice(i - 59, i + 1), sd, { bias4: b4, bias1: b1, mb: 0, walls: [], minRR: 2, hourReunion: hourR(t), ind, rules: CUR, sym, corr: CORR, m5long: m5.slice(Math.max(0, i - 863), i + 1) });
+    const r = ENGINE.findSetups(m5.slice(i - 59, i + 1), sd, { bias4: b4, bias1: b1, mb: 0, walls: [], minRR: 2, hourReunion: hourR(t), ind, rules: CUR, sym, corr: CORR, flux: IN[sym].flux || null, m5long: m5.slice(Math.max(0, i - 863), i + 1) });
     for (const c of r.cands) {
       const key = c.dir + '|' + c.zone.lo.toFixed(5);
       if (lastKey[key] && t - lastKey[key] < 4 * 36e5) continue;
@@ -62,7 +62,7 @@ let GESTION_LIQ = null, MARGE_LIQ = 0.3;
 const ok = (s, rules) => s.base && !ENGINE.passes(s.f, rules);
 const LAB = { zone_h4: 'Zone H4', zone_fraiche: 'Zone fraîche', zone_fvg: 'FVG dans la zone', zone_h1_h4: 'Zone vue en H1 et H4', sweep: 'Sweep de liquidité', sweep_asie: 'Sweep du range asiatique', sweep_jour: 'Sweep PDH/PDL',
   sweep_semaine: 'Sweep PWH/PWL', sweep_eq: 'Sweep equal highs/lows', fvg_m5: 'FVG M5', htf_aligne: 'Structure H4/H1 alignée', htf_contre: 'Structure H4/H1 contraire', kz_londres: 'Kill zone de Londres', kz_us: 'Kill zone US (16h-19h)',
-  session_asie: 'Session asiatique', zone_asie: 'Réaction au haut/bas asiatique', confluence_asie: 'Zone alignée sur le haut/bas asiatique', zone_flip: 'Zone flip (ancienne zone cassée)', zone_fib: 'Zone dans le retracement Fibonacci 50–88,6 %', zone_ote: 'Zone dans l\'OTE Fibonacci 61,8–78,6 %', inter_aligne: 'Intermarché aligné (DXY, taux, indices)', inter_contre: 'Intermarché contre le trade', smt_dxy: 'Divergence SMT avec le DXY', liq_proche: 'Liquidité non prise collée au stop', fvg_m15: 'FVG M15 non comblée dans la zone', fvg_m30: 'FVG M30 non comblée dans la zone', fvg_htf_ote: 'FVG M15/M30 dans l\'OTE', rsi_m5_extreme: 'RSI M5 extrême au sweep', rsi_divergence: 'Divergence RSI M5', rsi_h1_pullback: 'RSI H1 en repli', ema50_h1_aligne: 'Prix du bon côté de l\'EMA50 H1',
+  session_asie: 'Session asiatique', zone_asie: 'Réaction au haut/bas asiatique', confluence_asie: 'Zone alignée sur le haut/bas asiatique', zone_flip: 'Zone flip (ancienne zone cassée)', zone_fib: 'Zone dans le retracement Fibonacci 50–88,6 %', zone_ote: 'Zone dans l\'OTE Fibonacci 61,8–78,6 %', inter_aligne: 'Intermarché aligné (DXY, taux, indices)', inter_contre: 'Intermarché contre le trade', smt_dxy: 'Divergence SMT avec le DXY', liq_proche: 'Liquidité non prise collée au stop', fvg_m15: 'FVG M15 non comblée dans la zone', fvg_m30: 'FVG M30 non comblée dans la zone', fvg_htf_ote: 'FVG M15/M30 dans l\'OTE', vpin_eleve: 'VPIN élevé (BTC)', flux_aligne: 'Flux acheteur/vendeur dans le sens du trade (BTC)', flux_contre: 'Flux contre le trade (BTC)', rsi_m5_extreme: 'RSI M5 extrême au sweep', rsi_divergence: 'Divergence RSI M5', rsi_h1_pullback: 'RSI H1 en repli', ema50_h1_aligne: 'Prix du bon côté de l\'EMA50 H1',
   ema200_h1_aligne: 'Prix du bon côté de l\'EMA200 H1', ema20_50_aligne: 'EMA20/EMA50 H1 alignées', ema50_h4_pente: 'Pente EMA50 H4 dans le sens', ema_dans_zone: 'EMA50 H1 dans la zone', achat: 'Achat (vs vente)' };
 const label = (v, val) => (val ? '' : 'pas de : ') + (LAB[v] || v) + (val ? ' requis' : '');
 const report = { genere_le: new Date().toISOString(), echantillons: { archive: all.length, utilisables: S.length, nouveaux_backtest: fresh.length, signaux_reels: S.filter(s => s.src === 'direct').length } };

@@ -14,6 +14,7 @@ from zoneinfo import ZoneInfo
 import macro_dashboard as M
 import oanda as OA
 import capital as CAP
+import flux as FX
 
 ASSETS = {  # symbole : (ticker Yahoo M5/H1, décimales)
     "XAUUSD": ("GC=F", 2), "EURUSD": ("EURUSD=X", 5), "GER40": ("^GDAXI", 1), "BTCUSD": ("BTC-USD", 0),
@@ -193,6 +194,10 @@ def main():
                                    "source": "Yahoo + Swissquote (prix en direct)" if live else "Yahoo", "prix_live": live}
         except Exception as e:  # noqa
             print(f"{sym} : bougies indisponibles ({type(e).__name__})", file=sys.stderr)
+    if active and "BTCUSD" in data["actifs"]:  # flux d'ordres BTC pour le VPIN
+        f, src = FX.flux_btc(4)
+        if f:
+            data["actifs"]["BTCUSD"]["flux"], data["actifs"]["BTCUSD"]["flux_source"] = f, src
     if active:
         data["annonces"] = M.calendar()
         data["correlations"] = correlations()

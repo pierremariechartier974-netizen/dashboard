@@ -58,6 +58,14 @@ def main():
             print(f"{sym} : {len(out[sym]['m5'])} bougies M5, {len(out[sym]['h1'])} bougies H1", file=sys.stderr)
         except Exception as e:  # noqa
             print(f"{sym} : ÉCHEC {type(e).__name__} {e}", file=sys.stderr)
+    try:
+        import flux as FX
+        f, src = FX.flux_btc(60)
+        if f and "BTCUSD" in out:
+            out["BTCUSD"]["flux"] = f
+            print(f"Flux BTC ({src}) : {len(f)} bougies M5", file=sys.stderr)
+    except Exception as e:  # noqa
+        print(f"Flux BTC indisponible ({type(e).__name__})", file=sys.stderr)
     out["_correlations"] = correlations()
     print("Intermarché :", {k: len(v) for k, v in out["_correlations"].items()}, file=sys.stderr)
     json.dump(out, open(sys.argv[1] if len(sys.argv) > 1 else "/tmp/bt.json", "w"))
