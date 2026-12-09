@@ -175,23 +175,23 @@ const price=()=>num($('myPrice')&&$('myPrice').value)||live[cur]||(A()&&A().prix
 /* ---------- news ---------- */
 const nyDay=t=>new Intl.DateTimeFormat('en-CA',{timeZone:'America/New_York'}).format(t);
 function curs(){const a=A();return a?a.devises_annonces:['USD']}
-function newsState(){const r=D?D.regles_news:{avertissement_avant_min:60,pas_de_trade_avant_min:15,pas_de_trade_apres_min:15},now=Date.now(),cs=curs();
+function newsState(){const r=Object.assign({avertissement_avant_min:90,pas_de_trade_avant_min:60,pas_de_trade_apres_min:15,pas_de_trade_apres_fed_min:30},D&&D.regles_news?D.regles_news:{},{avertissement_avant_min:90,pas_de_trade_avant_min:60,pas_de_trade_apres_min:15,pas_de_trade_apres_fed_min:30}),now=Date.now(),cs=curs();
   const ev=(D?D.annonces:[]).map(e=>({...e,t:Date.parse(e.heure_utc)})).filter(e=>cs.includes(e.devise));
-  const fed=ev.find(e=>/Federal Funds Rate|FOMC Statement/i.test(e.annonce)&&nyDay(e.t)===nyDay(now));
-  const hi=ev.filter(e=>e.impact==='fort'),lock=hi.find(e=>now>=e.t-r.pas_de_trade_avant_min*6e4&&now<=e.t+r.pas_de_trade_apres_min*6e4),nxt=hi.find(e=>e.t>now);
+  const fed=null,isFed=e=>/Federal Funds Rate|FOMC|Fed Chair|Powell/i.test(e.annonce),apres=e=>(isFed(e)?r.pas_de_trade_apres_fed_min:r.pas_de_trade_apres_min);
+  const hi=ev.filter(e=>e.impact==='fort'),lock=hi.find(e=>now>=e.t-r.pas_de_trade_avant_min*6e4&&now<=e.t+apres(e)*6e4),nxt=hi.find(e=>e.t>now);
   const warn=nxt&&nxt.t-now<=r.avertissement_avant_min*6e4;
-  return{ev,fed,lock,nxt,warn,r,state:fed||lock?'stop':warn?'warn':'go'}}
+  return{ev,fed,lock,nxt,warn,r,apres,state:fed||lock?'stop':warn?'warn':'go'}}
 const cd=ms=>{const s=Math.max(0,Math.round(ms/1000)),h=Math.floor(s/3600),m=Math.floor(s%3600/60),x=s%60;return(h?h+' h ':'')+String(m).padStart(h?2:1,'0')+' min '+String(x).padStart(2,'0')+' s'};
 function renderNews(){const N=newsState(),now=Date.now(),a=asset();
   $('lamp').className='lamp '+N.state;
   let t,l;if(N.fed){t=`${a[1]} : pas de trade aujourd'hui`;l=`Décision de la Fed aujourd'hui (${N.fed.heure_reunion}, heure de La Réunion). Ta règle : pas de trading les jours de Fed.`}
-  else if(N.lock){const after=now>N.lock.t;t=after?`${a[1]} : pas de trade, annonce en cours`:`${a[1]} : pas de trade, annonce dans ${cd(N.lock.t-now)}`;l=`${N.lock.devise} · ${N.lock.annonce} à ${N.lock.heure_reunion}. Reprise possible ${N.r.pas_de_trade_apres_min} min après, à ${new Date(N.lock.t+N.r.pas_de_trade_apres_min*6e4).toLocaleTimeString('fr-FR',{hour:'2-digit',minute:'2-digit',timeZone:'Indian/Reunion'})}.`}
+  else if(N.lock){const after=now>N.lock.t;t=after?`${a[1]} : pas de trade, annonce en cours`:`${a[1]} : pas de trade, annonce dans ${cd(N.lock.t-now)}`;l=`${N.lock.devise} · ${N.lock.annonce} à ${N.lock.heure_reunion}. Reprise possible ${N.apres(N.lock)} min après, à ${new Date(N.lock.t+N.apres(N.lock)*6e4).toLocaleTimeString('fr-FR',{hour:'2-digit',minute:'2-digit',timeZone:'Indian/Reunion'})}.`}
   else if(N.warn){t=`${a[1]} : attention, annonce dans ${cd(N.nxt.t-now)}`;l=`${N.nxt.devise} · ${N.nxt.annonce} à ${N.nxt.heure_reunion}. Pas de nouvelle entrée à partir de ${N.r.pas_de_trade_avant_min} min avant ; sécurise les positions ouvertes.`}
   else{t=`${a[1]} : feu vert côté annonces`;l=N.nxt?`Prochaine annonce à fort impact (${N.nxt.devise}) : ${N.nxt.annonce}, ${N.nxt.heure_reunion}, dans ${cd(N.nxt.t-now)}.`:'Aucune annonce à fort impact prévue sur les devises de cet actif dans les 7 jours.'}
   $('title').textContent=t;$('lead').textContent=l;
   const up=N.ev.filter(e=>e.t>now-36e5&&e.t<now+48*36e5).slice(0,14);
   $('newsNote').textContent=`Devises suivies pour ${a[1]} : ${curs().join(', ')}. Impact fort en rouge, moyen en jaune. Prochaines 48 h, heure de La Réunion.`;
-  $('ev').innerHTML=up.map(e=>{const lk=e.impact==='fort'&&now>=e.t-N.r.pas_de_trade_avant_min*6e4&&now<=e.t+N.r.pas_de_trade_apres_min*6e4;return`<li class="${lk?'now':''}"><span class="num">${esc(e.heure_reunion)}</span><span class="${e.impact==='fort'?'hi':'md'}">${esc(e.devise)}</span><span>${esc(e.annonce)}</span><span class="num" style="color:var(--mute);font-size:13px">${e.t>now?'dans '+esc(cd(e.t-now)):'passée'}${e.prevision?' · prév. '+esc(e.prevision):''}</span></li>`}).join('')||'<li><span></span><span></span><span>Aucune annonce dans les 48 h.</span></li>'}
+  $('ev').innerHTML=up.map(e=>{const lk=e.impact==='fort'&&now>=e.t-N.r.pas_de_trade_avant_min*6e4&&now<=e.t+N.apres(e)*6e4;return`<li class="${lk?'now':''}"><span class="num">${esc(e.heure_reunion)}</span><span class="${e.impact==='fort'?'hi':'md'}">${esc(e.devise)}</span><span>${esc(e.annonce)}</span><span class="num" style="color:var(--mute);font-size:13px">${e.t>now?'dans '+esc(cd(e.t-now)):'passée'}${e.prevision?' · prév. '+esc(e.prevision):''}</span></li>`}).join('')||'<li><span></span><span></span><span>Aucune annonce dans les 48 h.</span></li>'}
 
 /* ---------- prix live ---------- */
 async function pollLive(){for(const a of AS){if(!a[2])continue;try{const r=await fetch('https://api.binance.com/api/v3/ticker/price?symbol='+a[2]);if(r.ok){const j=await r.json();live[a[0]]=+j.price}}catch(e){}}renderPrice()}

@@ -212,7 +212,9 @@ function choch(B, from, k = 2) {
         if (QUALITE && bloque2R) { await tg(`Pas de signal · ${nm} ${S.sens} : confirmé en M1 mais ${bloque2R.n} à ${fmt(bloque2R.p)} bloque avant 2R (${rr(bloque2R.p).toFixed(1).replace('.', ',')}R). Trade écarté.` + planManuel(e, sl, dir)); return; }
         const CIB = OB.filter(o => rr(o.p) >= 2).filter((o, i, a) => i === 0 || Math.abs(o.p - a[i - 1].p) > 0.25 * risk).slice(0, 6).map(o => ({ p: +o.p.toFixed(d), n: NOMLIQ[o.n] || o.n, rr: +rr(o.p).toFixed(1) }));
         let SORTIE = 'suivi', BE_R = 1.5, TP1_R = 2, TP1_PART = 0.25; try { const RJ2 = JSON.parse(fs.readFileSync(path.join('signals', 'rules.json'), 'utf8')); SORTIE = RJ2.gestion_sortie || SORTIE; BE_R = RJ2.be_r || BE_R; TP1_R = RJ2.tp1_r || TP1_R; TP1_PART = RJ2.tp1_part ?? TP1_PART; } catch (err) { }
-        const SUIVI = SORTIE === 'suivi' && CIB.length > 0;
+        /* pas d'obstacle identifié au-delà de 2R : cibles d'extension à 3R et 5R pour garder la même gestion */
+        if (!CIB.length) [3, 5].forEach(k => CIB.push({ p: +(e + dir * k * risk).toFixed(d), n: `extension ${k}R`, rr: k }));
+        const SUIVI = SORTIE === 'suivi';
         const pr = v => +v.toFixed(d);
         /* limite de perte du jour (base Upcomers 5 000 $ : 3 %) : pertes clôturées du jour + risque des trades encore ouverts + ce trade */
         /* annonce forte dans l'heure qui vient (ou il y a moins de 30 min) : pas de signal */

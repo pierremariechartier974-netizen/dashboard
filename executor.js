@@ -67,6 +67,9 @@ async function executeCapital(sig, plan, now) {
     if (dir > 0 ? px <= stop : px >= stop) return { ok: false, msg: 'le prix a déjà dépassé le stop' };
     R = Math.abs(px - stop);
     T = await CAPX.taille(sig.epic, risque, R, fx);
+    /* marge : si la taille demande plus de 80 % de la marge disponible (levier limité, ex. crypto 2:1), on la réduit et on le signale */
+    if (T.marge_pct && acc.dispo > 0) { const marge = T.taille * px * T.marge_pct / 100 * fx, maxi = acc.dispo * 0.8;
+      if (marge > maxi) { const t2 = Math.floor(T.taille * maxi / marge / T.step + 1e-9) * T.step; notes.push(`taille réduite de ${T.taille} à ${+t2.toFixed(6)} : marge disponible insuffisante (levier limité sur ${sig.epic})`); T.taille = +t2.toFixed(6); } }
     if (T.taille < T.min) return { ok: false, msg: `taille trop faible : il faudrait ${T.brut.toFixed(3)} unités pour risquer ${risque.toFixed(0)} ${acc.devise}, minimum ${T.min} sur ${sig.epic}` };
     tp = +(sig.gestion === 'suivi' && sig.cibles && sig.cibles.length ? (dir > 0 ? Math.max(sig.cibles[sig.cibles.length - 1].p, px + 2 * R) : Math.min(sig.cibles[sig.cibles.length - 1].p, px - 2 * R)) : px + dir * (CONF.tp_r || 2) * R).toFixed(d);
     /* TP1 partiel (ex. 25 % à 2R) : position « TP1 » + position « reste » qui suit les cibles */
@@ -84,7 +87,7 @@ async function executeCapital(sig, plan, now) {
   }
   if (!c) return { ok: false, msg: 'ordre non passé après 4 essais' };
   const deal = (c.affectedDeals || [])[0] || {};
-  if (c.dealStatus !== 'ACCEPTED') return { ok: false, msg: `ordre refusé par Capital.com (${c.dealStatus || '?'} ${c.reason || ''})` };
+  if (c.dealStatus !== 'ACCEPTED') return { ok: false, msg: `ordre refusé par Capital.com (${c.dealStatus || '?'} ${c.reason || c.status || ''}) : souvent marge insuffisante ou marché fermé` };
   const rec = { cle: sig.cle, signal_t: sig.t, t: now, symbole: sig.symbole, sens: sig.sens, broker: 'capital', compte: acc.id, epic: sig.epic, entree_prevue: plan.e, prix: c.level || px, stop: +stop.toFixed(d), stop_signal: plan.sl, tp, taille: T.taille,
     dealId: deal.dealId || c.dealId, dealReference: c.dealReference, garanti: !!c.garanti, dealIdTP1: c.tp1 && c.tp1.dealStatus === 'ACCEPTED' ? ((c.tp1.affectedDeals || [])[0] || {}).dealId || c.tp1.dealId : null, tailleTP1: c.tp1 ? c.tp1.taille : 0, risque: +(T.taille * R * fx).toFixed(2), devise: acc.devise, solde: acc.solde, notes };
   const ex = readJ(LOG, []); ex.push(rec); fs.writeFileSync(LOG, JSON.stringify(ex.slice(-300), null, 1));

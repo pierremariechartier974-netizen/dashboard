@@ -81,7 +81,7 @@ const cal = (raw.calendar || []).filter(e => e.t > now - 6 * 36e5 && e.t < now +
 
 const data = {
   genere_le: raw.generated, fuseau_utilisateur: 'Indian/Reunion (UTC+4)',
-  regles_news: { avertissement_avant_min: 60, pas_de_trade_avant_min: 15, pas_de_trade_apres_min: 15, jour_de_decision_fed: 'pas de trade de la journée' },
+  regles_news: { avertissement_avant_min: 90, pas_de_trade_avant_min: 60, pas_de_trade_apres_min: 15, pas_de_trade_apres_fed_min: 30, regle: 'pas de trade d\'1 h avant à 15 min après une annonce forte (30 min après la Fed) ; le reste de la journée est ouvert, même un jour de Fed' },
   contexte_macro: raw.macro || [],
   annonces: cal, actifs: assets,
 };

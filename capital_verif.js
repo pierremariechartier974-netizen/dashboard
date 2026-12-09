@@ -2,11 +2,11 @@
 const X = require('./capital_exec.js');
 (async () => {
   console.log('serveur démo :', X.estDemo());
-  const a = await X.compte(); console.log(`compte ${a.id} · devise ${a.devise} · solde ${a.solde}`);
+  const a = await X.compte(); console.log(`compte ${a.id} · devise ${a.devise} · solde ${a.solde} · disponible ${a.dispo}`);
   const ex = { GOLD: 8, EURUSD: 0.0012, DE40: 30, BTCUSD: 600 };
   for (const [epic, dist] of Object.entries(ex)) {
     try { const fx = epic === 'DE40' && a.devise === 'USD' ? 1.08 : 1, t = await X.taille(epic, a.solde / 100, dist, fx);
-      console.log(`${epic.padEnd(7)} stop ${dist} → taille ${t.taille} (brut ${t.brut.toFixed(4)}, minimum ${t.min}, pas ${t.step}, devise ${t.devise}, prix ${t.bid}/${t.offer})`); }
+      console.log(`${epic.padEnd(7)} stop ${dist} → taille ${t.taille} (brut ${t.brut.toFixed(4)}, minimum ${t.min}, pas ${t.step}, devise ${t.devise}, prix ${t.bid}/${t.offer}, marge ${t.marge_pct} %)`); }
     catch (e) { console.log(epic, 'ERREUR', e.message); }
   }
 })().catch(e => { console.error('ERREUR', e.message); process.exit(1); });

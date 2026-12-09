@@ -26,7 +26,7 @@ const sleep = ms => new Promise(r => setTimeout(r, ms));
 async function compte() {
   const j = await api('GET', '/api/v1/accounts'), a = (j.accounts || []).find(x => x.preferred) || (j.accounts || [])[0];
   if (!a) throw new Error('aucun compte Capital.com');
-  return { id: a.accountId, devise: a.currency, solde: +(a.balance && (a.balance.balance ?? a.balance.available)) };
+  return { id: a.accountId, devise: a.currency, solde: +(a.balance && (a.balance.balance ?? a.balance.available)), dispo: +(a.balance && (a.balance.available ?? a.balance.balance)) };
 }
 
 /* ouvre une position au marché avec stop et TP ; renvoie la confirmation */
@@ -48,7 +48,8 @@ async function taille(epic, risque, dist, fx) {
   const m = await api('GET', `/api/v1/markets/${epic}`), dr = m.dealingRules || {};
   const min = +(dr.minDealSize && dr.minDealSize.value) || 0.01, step = +(dr.minSizeIncrement && dr.minSizeIncrement.value) || min;
   const brut = risque / fx / dist, t = Math.floor(brut / step + 1e-9) * step;
-  return { taille: +t.toFixed(6), min, step, brut, devise: m.instrument && m.instrument.currency, bid: m.snapshot && m.snapshot.bid, offer: m.snapshot && m.snapshot.offer };
+  return { taille: +t.toFixed(6), min, step, brut, devise: m.instrument && m.instrument.currency, bid: m.snapshot && m.snapshot.bid, offer: m.snapshot && m.snapshot.offer,
+    marge_pct: +(m.instrument && (m.instrument.marginFactor ?? (m.instrument.marginFactorUnit === 'PERCENTAGE' ? m.instrument.marginFactor : null))) || null };
 }
 
 async function positions() { const j = await api('GET', '/api/v1/positions'); return j.positions || []; }
