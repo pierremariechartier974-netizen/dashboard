@@ -13,13 +13,17 @@ const sleep = ms => new Promise(r => setTimeout(r, ms));
 
 /* bilan du jour (heure de La Réunion) à partir des signaux suivis par le scanner, en % du compte (1 R = 1 %) */
 function limiteJour() {
+  /* la veille peut tourner plusieurs heures : on récupère d'abord l'état à jour du dépôt (trades ouverts ou clôturés par les autres veilles) */
+  try { require('child_process').execSync('git pull -q --rebase -X theirs', { stdio: 'ignore', timeout: 30000 }); } catch (e) { console.error('[veille] état non rafraîchi'); }
   const jour = t => new Date(t).toLocaleDateString('fr-FR', { timeZone: 'Indian/Reunion' }), auj = jour(Date.now());
   let H = []; try { H = JSON.parse(fs.readFileSync(path.join('signals', 'history.json'), 'utf8')); } catch (e) { }
   try { for (const f of fs.readdirSync(path.join('signals', 'confirmes'))) { const r = JSON.parse(fs.readFileSync(path.join('signals', 'confirmes', f), 'utf8')); if (!H.some(x => x.cle === r.cle && x.t === r.t)) H.push(r); } } catch (e) { }
   /* compteur remis à zéro à minuit (heure de La Réunion) : un trade compte pour le jour où il a été ouvert */
   const perte = H.filter(x => x.statut === 'clos' && jour(x.t) === auj).reduce((a, x) => a + (+x.r || 0) * (x.risque_facteur || 1), 0);
   const ouvert = H.filter(x => x.statut === 'ouvert' && !x.etapes && jour(x.t) === auj).length;
-  return { perte, ouvert, bloque: perte - ouvert - 1 <= -3 + 1e-9 };
+  /* ta règle : arrêt après 2 stops consécutifs dans la journée */
+  const clos = H.filter(x => x.statut === 'clos' && jour(x.t) === auj).sort((a, b) => (a.clos_le || 0) - (b.clos_le || 0)), deux = clos.length >= 2 && clos.slice(-2).every(x => x.issue === 'stop');
+  return { perte, ouvert, deuxStops: deux, bloque: deux || perte - ouvert - 1 <= -3 + 1e-9 };
 }
 
 async function tg(text) {
@@ -184,7 +188,7 @@ function choch(B, from, k = 2) {
         const pr = v => +v.toFixed(d);
         /* limite de perte du jour (base Upcomers 5 000 $ : 3 %) : pertes clôturées du jour + risque des trades encore ouverts + ce trade */
         const LJ = limiteJour();
-        if (LJ.bloque) { await tg(`⛔ ${nm} ${S.sens} confirmé en M1, mais PAS DE SIGNAL : limite de perte du jour.\nPertes du jour ${LJ.perte.toFixed(1).replace('.', ',')} %, risque encore ouvert ${LJ.ouvert} % : un trade de plus pourrait dépasser −3 %. On reprend demain.`); return; }
+        if (LJ.bloque) { await tg(LJ.deuxStops ? `⛔ ${nm} ${S.sens} confirmé en M1, mais PAS DE SIGNAL : 2 stops consécutifs aujourd'hui (ta règle). On reprend demain, compteur remis à zéro à minuit.` : `⛔ ${nm} ${S.sens} confirmé en M1, mais PAS DE SIGNAL : limite de perte du jour.\nPertes du jour ${LJ.perte.toFixed(1).replace('.', ',')} %, risque encore ouvert ${LJ.ouvert} % : un trade de plus pourrait dépasser −3 %. On reprend demain, compteur remis à zéro à minuit.`); return; }
         await tg([`${dir > 0 ? '🟢🟢 BUY NOW 🟢🟢' : '🔴🔴 SELL NOW 🔴🔴'}`, `${nm} (${S.symbole}) : ${dir > 0 ? 'ACHÈTE' : 'VENDS'} MAINTENANT`, 'Confirmé en M1', '',
           `Entrée ≈ ${fmt(e)}`, `Stop ${fmt(sl)} (écart ${fmt(risk)})`,
           `TP1 ${fmt(tp1)} : 1R, 25 % puis break-even`, `TP2 ${fmt(tp2)} : ${rr(tp2).toFixed(1).replace('.', ',')}R, 50 à 60 %`, tp3 ? `TP3 ${fmt(tp3)} : ${rr(tp3).toFixed(1).replace('.', ',')}R${S.cible3 ? ' (' + S.cible3 + ')' : ''}, reliquat` : 'TP3 : laisse courir le reliquat sur la prochaine liquidité',
