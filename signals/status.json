@@ -1,11 +1,11 @@
 {
- "le": 1796812221013,
+ "le": 1796812520528,
  "fenetre": "kill zone de Londres",
  "setups": true,
  "actifs": {
   "XAUUSD": "CHoCH M5 trop ancien (plus de 30 min) ; setup vente écarté par les règles apprises : pas de : Zone dans l'OTE Fibonacci 61,8–78,6 %",
   "EURUSD": "CHoCH M5 trop ancien (plus de 30 min) ; supply H1 touchée, CHoCH M5 pas encore validé",
-  "GER40": "aucune demand touchée ; supply H1 touchée, CHoCH M5 pas encore validé",
+  "GER40": "aucune demand touchée ; stop trop large (entrée tardive)",
   "BTCUSD": "aucune demand touchée ; aucune supply touchée"
  },
  "sources": {
