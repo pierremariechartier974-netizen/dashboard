@@ -41,7 +41,7 @@ for (const sym of Object.keys(IN).filter(k => !k.startsWith('_'))) {
       const VL = ENGINE.variantesLiquidite(m5.slice(i + 1, i + 1 + 288), c, 288);
       /* mèche : stoppé puis TP2 atteint ensuite (le stop a été chassé) */
       let meche = 0; if (o.issue === 'stop') { const fut = m5.slice(i + 1, i + 1 + 288); meche = fut.some(b => c.dir > 0 ? b.h >= c.tp2 : b.l <= c.tp2) ? 1 : 0; }
-      fresh.push({ id: `${sym}|${t}|${c.dir}`, v: V, src: 'backtest', actif: sym, t, hr: hourR(t), dir: c.dir, base: c.base, contre: c.against, f: c.f, ...o, meche, vl: VL });
+      fresh.push({ id: `${sym}|${t}|${c.dir}`, v: V, src: 'backtest', actif: sym, t, hr: hourR(t), dir: c.dir, base: c.base, contre: c.against, f: c.f, ...o, meche, vl: VL, sx: ENGINE.sorties(m5.slice(i + 1, i + 1 + 864), c, 864), nc: (c.cibles || []).length, rrc: (c.cibles || []).map(x => x.rr) });
     }
   }
   console.error(`${sym} : ${evals} passages simulés, ${fresh.filter(s => s.actif === sym).length} setups`);
@@ -58,7 +58,7 @@ const S = all.filter(s => s.v === V && s.issue !== 'expiré'); /* même version 
 
 /* ---------- 3. statistiques ---------- */
 const stat = arr => { const n = arr.length, w = arr.filter(s => s.gagnant).length, R = arr.reduce((a, s) => a + s.r, 0); return { n, reussite: n ? +(w / n).toFixed(3) : null, r_moyen: n ? +(R / n).toFixed(3) : null, r_total: +R.toFixed(2), stops: arr.filter(s => s.issue === 'stop').length }; };
-let GESTION_LIQ = null, MARGE_LIQ = 0.3;
+let SORTIE = 'c1', GESTION_LIQ = null, MARGE_LIQ = 0.3;
 const ok = (s, rules) => s.base && !ENGINE.passes(s.f, rules);
 const LAB = { zone_h4: 'Zone H4', zone_fraiche: 'Zone fraîche', zone_fvg: 'FVG dans la zone', zone_h1_h4: 'Zone vue en H1 et H4', sweep: 'Sweep de liquidité', sweep_asie: 'Sweep du range asiatique', sweep_jour: 'Sweep PDH/PDL',
   sweep_semaine: 'Sweep PWH/PWL', sweep_eq: 'Sweep equal highs/lows', fvg_m5: 'FVG M5', htf_aligne: 'Structure H4/H1 alignée', htf_contre: 'Structure H4/H1 contraire', kz_londres: 'Kill zone de Londres', kz_us: 'Kill zone US (16h-19h)',
@@ -81,6 +81,17 @@ report.par_session = { session_asiatique: stat(S.filter(s => s.hr >= 4 && s.hr <
   const v = L.variantes, prev = (rd('rules.json', {}) || {}).gestion_liquidite || 'attendre_sweep';
   let choix = prev; if (avec.length >= 15) { const best = Object.entries(v).filter(([, x]) => x != null).sort((a, b) => b[1] - a[1])[0]; if (best && best[1] - (v[prev] ?? -9) >= 0.1) choix = best[0]; /* on ne change la méthode choisie que si l'écart est net */ }
   L.choix = choix; L.precedent = prev; report.liquidite = L; GESTION_LIQ = choix; }
+/* gestion de sortie : TP 2R fixe vs cibles (obstacles) vs suivi sans TP, sur les trades « qualité » et sur tous les 4-5 étoiles */
+{ const risky = f => f.htf_contre || f.ema200_h1_aligne === 0 || f.liq_proche || f.flux_contre;
+  const groupes = { qualite: S.filter(s => s.sx && s.base && ENGINE.etoiles(s.f).n >= 4 && !risky(s.f) && s.f.fvg_m5), etoiles_4_5: S.filter(s => s.sx && s.base && ENGINE.etoiles(s.f).n >= 4) };
+  report.sorties = {};
+  for (const [g, arr] of Object.entries(groupes)) { const o = { n: arr.length };
+    for (const k of ['fixe2', 'c1', 'c2', 'c3', 'mix', 'suivi']) { const v = arr.map(s => s.sx[k]); o[k] = v.length ? { r_moyen: +(v.reduce((a, b) => a + b, 0) / v.length).toFixed(3), total: +v.reduce((a, b) => a + b, 0).toFixed(1), max: Math.max(...v), plus_de_5R: v.filter(x => x >= 5).length } : null; }
+    o.excursion_mediane = arr.length ? arr.map(s => s.sx.excursion_max).sort((a, b) => a - b)[Math.floor(arr.length / 2)] : null;
+    report.sorties[g] = o; }
+  const q = report.sorties.qualite, cands = ['fixe2', 'c1', 'c2', 'c3', 'mix', 'suivi'].filter(k => q[k]);
+  const best = q.n >= 15 ? cands.sort((a, b) => q[b].r_moyen - q[a].r_moyen)[0] : 'c1';
+  report.sorties.choix = best; SORTIE = best; }
 report.par_actif = {}; for (const a of [...new Set(S.map(s => s.actif))]) report.par_actif[a] = { direct: stat(S.filter(s => s.actif === a && ok(s, CUR) && inHours(s.hr))), tous: stat(S.filter(s => s.actif === a)) };
 
 /* ---------- 4. apprentissage des règles (sélection pas à pas, validation walk-forward) ---------- */
@@ -108,7 +119,7 @@ const adopt = !same && learned.length > 0 && evNew.test.n >= 8 && evNew.test.r_m
 const finalRules = (adopt ? learned : CUR).map(c => ({ v: c.v, val: c.val, libelle: c.libelle || label(c.v, c.val) }));
 const versions = (RULES && RULES.versions) || [{ date: '2026-12-06', conditions: ENGINE.DEFAULT_RULES.map(c => label(c.v, c.val)), motif: 'règles initiales choisies d\'après le premier backtest' }];
 versions.push({ date: new Date().toISOString().slice(0, 10), proposees: learned.map(c => c.libelle), adoptees: adopt, test_actuelles: evCur.test, test_proposees: evNew.test, motif: adopt ? 'adoptées : meilleur R moyen sur la période de test' : same ? 'identiques aux règles en place' : 'refusées : pas assez meilleures sur la période de test' });
-fs.writeFileSync(path.join(OUT, 'rules.json'), JSON.stringify({ conditions: finalRules, mis_a_jour_le: new Date().toISOString(), version_variables: V, gestion_liquidite: GESTION_LIQ || 'stop_au_dela', marge_liquidite_atr: MARGE_LIQ, versions: versions.slice(-30) }, null, 1));
+fs.writeFileSync(path.join(OUT, 'rules.json'), JSON.stringify({ conditions: finalRules, mis_a_jour_le: new Date().toISOString(), version_variables: V, gestion_liquidite: GESTION_LIQ || 'stop_au_dela', gestion_sortie: SORTIE, mode_qualite: (rd('rules.json', {}) || {}).mode_qualite !== false, marge_liquidite_atr: MARGE_LIQ, versions: versions.slice(-30) }, null, 1));
 report.regles = { en_place: finalRules.map(c => c.libelle), adoptees_cette_semaine: adopt, proposees: learned.map(c => c.libelle),
   comparaison_test: { sans_filtre: evBase.test, regles_precedentes: evCur.test, regles_proposees: evNew.test },
   scanner_en_direct: stat(S.filter(s => ok(s, finalRules) && inHours(s.hr))), toutes_heures: stat(S.filter(s => ok(s, finalRules))), tous_les_setups: stat(S),

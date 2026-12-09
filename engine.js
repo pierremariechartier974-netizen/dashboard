@@ -239,6 +239,11 @@ var ENGINE = (function () {
         .concat(walls.filter(function (w) { return w.name[0] === (dir > 0 ? 'R' : 'S'); }).map(function (w) { return { p: w.prix, n: 'mur gamma ' + w.name }; }))
         .filter(function (o) { return dir > 0 ? o.p > e : o.p < e; }).sort(function (a, b) { return dir * (a.p - b.p); });
       var tp1 = e + dir * risk, tp2 = e + dir * minRR * risk;
+      /* cibles au-delà de 2R : zones opposées, murs gamma et liquidité opposée (PDH/PDL, PWH/PWL, haut/bas asiatique, equal highs/lows) */
+      var cibles = obst.concat(sd.liq.filter(function (q) { return q.side === (dir > 0 ? 'haut' : 'bas'); }).map(function (q) { return { p: q.p, n: q.name }; }))
+        .filter(function (o) { return dir > 0 ? o.p >= tp2 : o.p <= tp2; }).sort(function (a, b) { return dir * (a.p - b.p); })
+        .filter(function (o, i, arr) { return i === 0 || Math.abs(o.p - arr[i - 1].p) > 0.25 * risk; }).slice(0, 6)
+        .map(function (o) { return { p: o.p, n: o.n, rr: +(Math.abs(o.p - e) / risk).toFixed(1) }; });
       if (obst[0] && (dir > 0 ? obst[0].p < tp2 : obst[0].p > tp2)) { why.push('obstacle (' + obst[0].n + ') avant TP2'); continue; }
       var tg = sd.liq.filter(function (q) { return q.side === (dir > 0 ? 'haut' : 'bas') && (dir > 0 ? q.p > tp2 : q.p < tp2) && (!obst[0] || (dir > 0 ? q.p < obst[0].p : q.p > obst[0].p)); }).sort(function (a, b) { return dir * (a.p - b.p); });
       var tp3 = tg.length ? { p: tg[tg.length - 1].p, n: tg[tg.length - 1].name } : obst[0] ? { p: obst[0].p - dir * 0.05 * risk, n: 'avant ' + obst[0].n } : { p: e + dir * 3 * risk, n: '3R' };
@@ -258,7 +263,7 @@ var ENGINE = (function () {
       };
       if (f.confluence_asie) extra.push('Zone alignée sur le haut ou le bas asiatique'), f.nb_confirmations = extra.length;
       var bad = passes(f, ctx.rules);
-      cands.push({ pool: pool, aH1: aH1, dir: dir, zone: zone, fvgZone: fvgZ, e: e, sl: sl, tp1: tp1, tp2: tp2, tp3: tp3, risk: risk, conf: conf.concat(extra), ind: ind, score: 2 + extra.length, rr3: Math.abs(tp3.p - e) / risk,
+      cands.push({ cibles: cibles, pool: pool, aH1: aH1, dir: dir, zone: zone, fvgZone: fvgZ, e: e, sl: sl, tp1: tp1, tp2: tp2, tp3: tp3, risk: risk, conf: conf.concat(extra), ind: ind, score: 2 + extra.length, rr3: Math.abs(tp3.p - e) / risk,
         base: extra.length >= 2 && !against, strict: extra.length >= 2 && !against && !bad, echec: bad, against: against, f: f });
     }
     return { cands: cands, why: why, price: P };
@@ -301,9 +306,34 @@ var ENGINE = (function () {
     return out;
   }
 
+  /* sorties possibles (break-even à 1R dans tous les cas), sur 3 jours de M5 :
+     fixe2 = TP 2R ; c1/c2/c3 = TP sur la 1re/2e/3e cible au-delà de 2R ; mix = 50 % c1 + 50 % c2 ;
+     suivi = pas de TP : stop à +1R après la 1re cible, puis sur la cible précédente à chaque cible franchie */
+  function sorties(B, s, maxBars) {
+    var dir = s.dir, e = s.e, R = s.risk, C = (s.cibles || []).map(function (c) { return c.p; }), n = Math.min(B.length, maxBars || 864);
+    var un = function (tp) { var sl = s.sl, i; for (i = 0; i < n; i++) { var b = B[i];
+        if (dir > 0 ? b.l <= sl : b.h >= sl) return (sl - e) * dir / R;
+        if (dir > 0 ? b.h >= tp : b.l <= tp) return Math.abs(tp - e) / R;
+        if (dir > 0 ? b.h >= e + R : b.l <= e - R) sl = e; }
+      return n ? (B[n - 1].c - e) * dir / R : 0; };
+    var out = { fixe2: un(e + dir * 2 * R) };
+    out.c1 = C[0] != null ? un(C[0]) : out.fixe2; out.c2 = C[1] != null ? un(C[1]) : out.c1; out.c3 = C[2] != null ? un(C[2]) : out.c2;
+    out.mix = (out.c1 + out.c2) / 2;
+    var sl = s.sl, k = 0, i, fin = null, mx = 0;
+    for (i = 0; i < n && fin == null; i++) { var b = B[i];
+      if (dir > 0 ? b.l <= sl : b.h >= sl) { fin = (sl - e) * dir / R; break; }
+      if (dir > 0 ? b.h >= e + R : b.l <= e - R) { if ((sl - e) * dir < 0) sl = e; }
+      while (k < C.length && (dir > 0 ? b.h >= C[k] : b.l <= C[k])) { sl = k === 0 ? e + dir * R : C[k - 1]; k++; }
+      mx = Math.max(mx, (dir > 0 ? b.h - e : e - b.l) / R); }
+    out.suivi = fin != null ? fin : (n ? (B[n - 1].c - e) * dir / R : 0);
+    out.excursion_max = mx;
+    for (var key in out) out[key] = +out[key].toFixed(2);
+    return out;
+  }
+
   function featureVector(f) { return FEATS.map(function (k) { return +f[k] || 0; }); }
   function predict(model, f) { if (!model || !model.poids) return null; var vars = model.variables || FEATS, z = model.biais; for (var i = 0; i < vars.length; i++) z += model.poids[i] * (((+f[vars[i]] || 0) - model.moyenne[i]) / (model.ecart[i] || 1)); return isFinite(z) ? 1 / (1 + Math.exp(-z)) : null; }
 
-  return { htf: htf, passes: passes, DEFAULT_RULES: DEFAULT_RULES, FEATVER: FEATVER, rsiSeries: rsiSeries, lastBOS: lastBOS, findSetups: findSetups, simulate: simulate, FEATS: FEATS, featureVector: featureVector, predict: predict, intermarket: intermarket, etoiles: etoiles, facteurRisque: facteurRisque, fibCheck: fibCheck, fvgZoneHTF: fvgZoneHTF, vpin: vpin, liqProche: liqProche, variantesLiquidite: variantesLiquidite, DRIVERS: DRIVERS, NOMS: NOMS, idxAt: idxAt, zmove: zmove };
+  return { htf: htf, passes: passes, DEFAULT_RULES: DEFAULT_RULES, FEATVER: FEATVER, rsiSeries: rsiSeries, lastBOS: lastBOS, findSetups: findSetups, simulate: simulate, FEATS: FEATS, featureVector: featureVector, predict: predict, intermarket: intermarket, etoiles: etoiles, facteurRisque: facteurRisque, fibCheck: fibCheck, fvgZoneHTF: fvgZoneHTF, vpin: vpin, sorties: sorties, liqProche: liqProche, variantesLiquidite: variantesLiquidite, DRIVERS: DRIVERS, NOMS: NOMS, idxAt: idxAt, zmove: zmove };
 })();
 if (typeof module !== 'undefined') module.exports = ENGINE;
