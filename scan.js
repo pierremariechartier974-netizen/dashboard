@@ -133,6 +133,19 @@ const hhmm = t => { const p = new Intl.DateTimeFormat('en-GB', { timeZone: 'Indi
 const sdCache = {};
 function sdFor(sym) { if (sym in sdCache) return sdCache[sym]; const A = IN.actifs[sym]; if (!A || !A.h1 || !A.m5 || A.m5.length < 2) return sdCache[sym] = null; const h1 = toBars(A.h1), P = A.m5[A.m5.length - 1][4]; return sdCache[sym] = { sd: SDO.analyze(h1, P), P, d: A.decimales }; }
 
+/* informations communes transmises à la veille : source des prix (Capital.com…), liquidité, ATR et obstacles pour la gestion « suivi » */
+function extrasVeille(sym, dir) {
+  const A = IN.actifs[sym] || {}, X = sdFor(sym), ctx = IN.contexte && IN.contexte.actifs ? IN.contexte.actifs[sym] : null;
+  const o = { source: A.source || 'Yahoo', epic: A.epic || null };
+  if (!X || !X.sd) return o;
+  const { sd, P } = X, sup = dir < 0;
+  o.liq = sd.liq.map(q => ({ name: q.name, p: q.p })); o.atr = sd.atr;
+  o.obstacles = [...sd.zones.filter(z => z.type === (sup ? 'demand' : 'supply') && (sup ? z.hi < P : z.lo > P)).map(z => ({ p: sup ? z.hi : z.lo, n: `${z.type} ${z.tf}`, zone: 1, majeur: ENGINE.obstacleMajeur(z) })),
+    ...sd.liq.filter(q => sup ? q.p < P : q.p > P).map(q => ({ p: q.p, n: q.name })),
+    ...((ctx && ctx.gamma && ctx.gamma.murs) || []).filter(w => sup ? w.prix < P : w.prix > P).map(w => ({ p: w.prix, n: 'mur gamma ' + w.name }))];
+  return o;
+}
+
 /* mémoire des zones déjà signalées : une zone qui recoupe une zone déjà envoyée (même actif, même sens) n'est pas renvoyée.
    Clés : zv|actif|type|bas|haut (message envoyé, 5 jours) et vz|actif|type|bas|haut|fin (veille en cours jusqu'à fin) */
 function recoupe(prefix, sym, type, lo, hi, tol, maxAge) {
@@ -172,7 +185,7 @@ function openings(msgs) {
         const usd = C.cap * RISK_PCT / 100, eurusd = IN.contexte && IN.contexte.actifs && IN.contexte.actifs.EURUSD ? IN.contexte.actifs.EURUSD.prix_reference : 1.08, lots = usd / (C.eur ? eurusd : 1) / (P_.risk * C.cs);
         const rec = { cle: key, type: 'OR', t: B[st.idxEntree].t + 5 * 6e4, symbole: sym, sens: P_.dir > 0 ? 'ACHAT' : 'VENTE', entree: +P_.e.toFixed(d), stop: +P_.sl.toFixed(d), tp1: +P_.tp1.toFixed(d), tp2: +P_.tp2.toFixed(d), tp3: +P_.tp3.p.toFixed(d), cible3: P_.tp3.n,
           lots: +lots.toFixed(lots < 1 ? 3 : 2), zone: P_.dir > 0 ? [+(st.mid - 0.2 * st.range).toFixed(d), +(st.mid + 0.05 * st.range).toFixed(d)] : [+(st.mid - 0.05 * st.range).toFixed(d), +(st.mid + 0.2 * st.range).toFixed(d)], fvg: null, decalage: IN.actifs[sym].decalage || 0, confirmations: [`OPR (${o.nom}) : impulsion ${sens}`, `Retour au 50 % (${fmt(st.mid, d)})`], fenetre: o.nom, statut: 'ouvert', etapes: 0, v: ENGINE.FEATVER };
-        rec.t = now; rec.compte = C.acct; rec.usd = usd; rec.fin_veille = Math.min(FIN_VEILLE, now + 2 * 36e5); POTS.push(rec);
+        rec.t = now; rec.compte = C.acct; rec.usd = usd; rec.fin_veille = Math.min(FIN_VEILLE, now + 2 * 36e5); Object.assign(rec, extrasVeille(sym, P_.dir)); POTS.push(rec);
         msgs.push([`SETUP POTENTIEL · ${C.name} ${rec.sens} (OPR ${o.nom})`, '', `Retour au 50 % de l'OR touché (${fmt(st.mid, d)}), impulsion ${sens}.`,
           obst.length ? `Attention : zone opposée à ${fmt(obst[0], d)} avant le TP2` : 'Pas de zone opposée avant le TP2', '',
           `Je surveille en M5, M3 et M1 jusqu'à ${new Date(rec.fin_veille).toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit', timeZone: 'Indian/Reunion' }).replace(':', 'h')}. Signal ${rec.sens} complet seulement si un CHoCH M1 confirme la reprise ${sens} depuis ${fmt(rec.zone[0], d)} – ${fmt(rec.zone[1], d)}.`,
