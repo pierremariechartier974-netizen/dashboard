@@ -16,8 +16,9 @@ function guards(sig, now) {
   const ex = readJ(LOG, []), today = ex.filter(e => jour(e.t) === jour(now));
   if (today.length >= CONF.max_trades_jour) return `limite de ${CONF.max_trades_jour} trades par jour atteinte`;
   const hist = readJ(path.join('signals', 'history.json'), []), done = ex.map(e => hist.find(h => h.cle === e.cle && h.statut === 'clos')).filter(Boolean).sort((a, b) => a.clos_le - b.clos_le);
-  const last = done.slice(-CONF.stop_apres_sl_consecutifs);
-  if (last.length === CONF.stop_apres_sl_consecutifs && last.every(h => h.issue === 'stop') && jour(last[last.length - 1].clos_le) === jour(now)) return `${CONF.stop_apres_sl_consecutifs} stops consécutifs aujourd'hui : arrêt pour la journée (ta règle)`;
+  /* compteurs remis à zéro à minuit, heure de La Réunion : seuls les trades clôturés aujourd'hui comptent */
+  const last = done.filter(h => jour(h.clos_le) === jour(now)).slice(-CONF.stop_apres_sl_consecutifs);
+  if (last.length === CONF.stop_apres_sl_consecutifs && last.every(h => h.issue === 'stop')) return `${CONF.stop_apres_sl_consecutifs} stops consécutifs aujourd'hui : arrêt pour la journée (ta règle)`;
   const rJour = done.filter(h => jour(h.clos_le) === jour(now)).reduce((a, h) => a + h.r, 0);
   if (rJour * CONF.risque_pct <= -CONF.perte_max_jour_pct) return `perte du jour (${(rJour * CONF.risque_pct).toFixed(1)} %) au niveau de la limite de ${CONF.perte_max_jour_pct} %`;
   const lock = (sig.annonces || []).find(a => now >= a - 30 * 6e4 && now <= a + 15 * 6e4); if (lock) return 'annonce économique forte proche';
