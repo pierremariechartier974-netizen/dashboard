@@ -16,10 +16,11 @@
    "libelle": "pas de : Zone vue en H1 et H4"
   }
  ],
- "mis_a_jour_le": "2026-12-09T04:33:00.064Z",
- "version_variables": 8,
+ "mis_a_jour_le": "2026-12-09T04:45:41.438Z",
+ "version_variables": 9,
  "gestion_liquidite": "stop_au_dela",
- "gestion_sortie": "suivi",
+ "gestion_sortie": "c2",
+ "be_r": 1.5,
  "mode_qualite": true,
  "marge_liquidite_atr": 0.3,
  "versions": [
@@ -318,6 +319,29 @@
     "r_moyen": -0.627,
     "r_total": -8.15,
     "stops": 10
+   },
+   "motif": "refusées : pas assez meilleures sur la période de test"
+  },
+  {
+   "date": "2026-12-09",
+   "proposees": [
+    "Prix du bon côté de l'EMA200 H1 requis",
+    "pas de : FVG M30 non comblée dans la zone"
+   ],
+   "adoptees": false,
+   "test_actuelles": {
+    "n": 34,
+    "reussite": 0.353,
+    "r_moyen": 0.233,
+    "r_total": 7.91,
+    "stops": 15
+   },
+   "test_proposees": {
+    "n": 37,
+    "reussite": 0.216,
+    "r_moyen": -0.191,
+    "r_total": -7.05,
+    "stops": 22
    },
    "motif": "refusées : pas assez meilleures sur la période de test"
   }
