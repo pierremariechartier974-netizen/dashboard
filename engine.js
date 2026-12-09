@@ -332,6 +332,20 @@ var ENGINE = (function () {
         while (k < C.length && (dir > 0 ? b.h >= C[k] : b.l <= C[k])) { var nv = k === 0 ? e + dir * R : C[k - 1]; if ((nv - sl) * dir > 0) sl = nv; k++; } }
       return fin != null ? fin : (n ? (B[n - 1].c - e) * dir / R : 0); };
     out.suivi_be1 = suivi(1); out.suivi_be15 = suivi(1.5); out.suivi_be2 = suivi(2);
+    /* retournement brusque : CHoCH M5 contraire (clôture au-delà du dernier creux/sommet M5 formé après l'entrée) avant le break-even.
+       'sortie' = on clôture au marché ; 'secu' = stop au break-even si le trade est en gain, sinon clôture */
+    var retour = function (mode) { var sl = s.sl, k = 0, i, beFait = false, piv = null;
+      for (i = 0; i < n; i++) { var b = B[i];
+        if (dir > 0 ? b.l <= sl : b.h >= sl) return (sl - e) * dir / R;
+        if (!beFait && (dir > 0 ? b.h >= e + 1.5 * R : b.l <= e - 1.5 * R)) { beFait = true; if ((sl - e) * dir < 0) sl = e; }
+        while (k < C.length && (dir > 0 ? b.h >= C[k] : b.l <= C[k])) { var nv = k === 0 ? e + dir * R : C[k - 1]; if ((nv - sl) * dir > 0) sl = nv; k++; }
+        if (i >= 4) { var c2 = B[i - 2]; if (dir > 0 ? (c2.l < B[i - 4].l && c2.l < B[i - 3].l && c2.l < B[i - 1].l && c2.l < b.l) : (c2.h > B[i - 4].h && c2.h > B[i - 3].h && c2.h > B[i - 1].h && c2.h > b.h)) piv = dir > 0 ? c2.l : c2.h; }
+        if (!beFait && piv != null && (dir > 0 ? b.c < piv : b.c > piv)) {
+          var pnl = (b.c - e) * dir / R;
+          if (mode === 'sortie' || pnl <= 0) return pnl;
+          if ((sl - e) * dir < 0) sl = e; beFait = true; } }
+      return n ? (B[n - 1].c - e) * dir / R : 0; };
+    out.retour_sortie = retour('sortie'); out.retour_secu = retour('secu');
     var sl = s.sl, k = 0, i, fin = null, mx = 0;
     for (i = 0; i < n && fin == null; i++) { var b = B[i];
       if (dir > 0 ? b.l <= sl : b.h >= sl) { fin = (sl - e) * dir / R; break; }

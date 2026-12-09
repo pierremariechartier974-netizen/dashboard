@@ -86,7 +86,7 @@ report.par_session = { session_asiatique: stat(S.filter(s => s.hr >= 4 && s.hr <
   const groupes = { qualite: S.filter(s => s.sx && s.base && ENGINE.etoiles(s.f).n >= 4 && !risky(s.f) && s.f.fvg_m5), etoiles_4_5: S.filter(s => s.sx && s.base && ENGINE.etoiles(s.f).n >= 4) };
   report.sorties = {};
   for (const [g, arr] of Object.entries(groupes)) { const o = { n: arr.length };
-    for (const k of ['fixe2', 'c1', 'c2', 'c3', 'mix', 'suivi', 'suivi_be1', 'suivi_be15', 'suivi_be2']) { const v = arr.map(s => s.sx[k]); o[k] = v.length ? { r_moyen: +(v.reduce((a, b) => a + b, 0) / v.length).toFixed(3), total: +v.reduce((a, b) => a + b, 0).toFixed(1), max: Math.max(...v), plus_de_5R: v.filter(x => x >= 5).length } : null; }
+    for (const k of ['fixe2', 'c1', 'c2', 'c3', 'mix', 'suivi', 'suivi_be1', 'suivi_be15', 'suivi_be2', 'retour_sortie', 'retour_secu']) { const v = arr.map(s => s.sx[k]); o[k] = v.length ? { r_moyen: +(v.reduce((a, b) => a + b, 0) / v.length).toFixed(3), total: +v.reduce((a, b) => a + b, 0).toFixed(1), max: Math.max(...v), plus_de_5R: v.filter(x => x >= 5).length } : null; }
     o.excursion_mediane = arr.length ? arr.map(s => s.sx.excursion_max).sort((a, b) => a - b)[Math.floor(arr.length / 2)] : null;
     report.sorties[g] = o; }
   const q = report.sorties.qualite, cands = ['fixe2', 'c1', 'c2', 'c3', 'mix', 'suivi_be1', 'suivi_be15', 'suivi_be2'].filter(k => q[k]);
