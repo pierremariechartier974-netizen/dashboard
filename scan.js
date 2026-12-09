@@ -13,7 +13,7 @@ const now = IN.maintenant || Date.now();
 const BASE = { nom: 'Upcomers 5 000 $', cap: 5000, perte_max_jour_pct: 2.5 };
 const CFG = { XAUUSD: { name: 'Or', cap: BASE.cap, acct: BASE.nom, cs: 100, curs: ['USD'] }, EURUSD: { name: 'EUR/USD', cap: BASE.cap, acct: BASE.nom, cs: 100000, curs: ['EUR', 'USD'] },
   GER40: { name: 'DAX', cap: BASE.cap, acct: BASE.nom, cs: 1, curs: ['EUR', 'USD'], eur: true }, BTCUSD: { name: 'BTC', cap: BASE.cap, acct: BASE.nom, cs: 1, curs: ['USD'] } };
-const RISK_PCT = 1, MIN_RR = 2, MIN_ETOILES = 4, MEMOIRE_J = 5, NEWS_BEFORE = 30, NEWS_AFTER = 15, EXPIRE_H = 24;
+const RISK_PCT = 1, MIN_RR = 2, MIN_ETOILES = 4, MEMOIRE_J = 5, NEWS_BEFORE = 60, NEWS_AFTER = 15, NEWS_AFTER_FED = 30, EXPIRE_H = 24;
 const fmt = (v, d) => v == null ? '—' : (+v).toLocaleString('fr-FR', { minimumFractionDigits: d, maximumFractionDigits: d });
 const hm = t => new Date(t).toLocaleString('fr-FR', { weekday: 'short', hour: '2-digit', minute: '2-digit', timeZone: 'Indian/Reunion' });
 const toBars = a => (a || []).map(x => ({ t: x[0], o: x[1], h: x[2], l: x[3], c: x[4] }));
@@ -55,8 +55,9 @@ function detect(sym, A, ctx, news) {
 function newsFor(sym) {
   const cs = CFG[sym].curs, ev = (IN.annonces || []).filter(e => cs.includes(e.cur));
   const nyDay = t => new Intl.DateTimeFormat('en-CA', { timeZone: 'America/New_York' }).format(t);
-  const fed = ev.find(e => /Federal Funds Rate|FOMC Statement/i.test(e.title) && nyDay(e.t) === nyDay(now));
-  const lock = fed || ev.find(e => e.imp === 'High' && now >= e.t - NEWS_BEFORE * 6e4 && now <= e.t + NEWS_AFTER * 6e4);
+  /* pas de trade d'1 h avant à 15 min après une annonce forte (30 min après la Fed) ; le reste de la journée reste ouvert, même un jour de Fed */
+  const fedT = e => /Federal Funds Rate|FOMC|Fed Chair|Powell/i.test(e.title);
+  const lock = ev.find(e => e.imp === 'High' && now >= e.t - NEWS_BEFORE * 6e4 && now <= e.t + (fedT(e) ? NEWS_AFTER_FED : NEWS_AFTER) * 6e4);
   const next = ev.find(e => e.imp === 'High' && e.t > now);
   return { lock, next };
 }
@@ -302,7 +303,7 @@ function briefing(msgs) {
   /* lance la veille M5 / M3 / M1 pour chaque setup potentiel (workflow veille.yml) */
   for (const s of POTS) {
     if (!process.env.GITHUB_TOKEN || !process.env.GITHUB_REPOSITORY) { console.error('[veille] pas de jeton GitHub'); continue; }
-    const sig = { ...s, type: s.type || 'SDO', annonces: (IN.annonces || []).filter(e => e.imp === 'High' && CFG[s.symbole].curs.includes(e.cur) && e.t > now - 15 * 6e4 && e.t < now + 3 * 36e5).map(e => e.t), eurusd: IN.contexte && IN.contexte.actifs && IN.contexte.actifs.EURUSD ? IN.contexte.actifs.EURUSD.prix_reference : 1.08 };
+    const sig = { ...s, type: s.type || 'SDO', annonces: (IN.annonces || []).filter(e => e.imp === 'High' && CFG[s.symbole].curs.includes(e.cur) && e.t > now - 30 * 6e4 && e.t < Math.max(now + 3 * 36e5, s.fin_veille || 0) + 36e5).map(e => e.t), eurusd: IN.contexte && IN.contexte.actifs && IN.contexte.actifs.EURUSD ? IN.contexte.actifs.EURUSD.prix_reference : 1.08 };
     try { const r = await fetch(`https://api.github.com/repos/${process.env.GITHUB_REPOSITORY}/actions/workflows/veille.yml/dispatches`, { method: 'POST', headers: { authorization: 'Bearer ' + process.env.GITHUB_TOKEN, accept: 'application/vnd.github+json', 'content-type': 'application/json' }, body: JSON.stringify({ ref: 'main', inputs: { signal: JSON.stringify(sig) } }) }); console.error('[veille]', s.symbole, r.status); } catch (e) { console.error('[veille]', e.message); }
   }
   const closed = hist.filter(h => h.statut === 'clos' && h.issue !== 'expiré');

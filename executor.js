@@ -19,7 +19,7 @@ function guards(sig, now) {
   /* compteurs remis à zéro à minuit, heure de La Réunion (un trade compte pour le jour de son ouverture) */
   const rJour = done.filter(h => jour(h.t) === jour(now)).reduce((a, h) => a + h.r * (h.risque_facteur || 1), 0);
   if (rJour * CONF.risque_pct - CONF.risque_pct * (sig.risque_facteur || 1) < -CONF.perte_max_jour_pct - 1e-9) return `perte du jour (${(rJour * CONF.risque_pct).toFixed(1)} %) au niveau de la limite de ${CONF.perte_max_jour_pct} %`;
-  const lock = (sig.annonces || []).find(a => now >= a - 30 * 6e4 && now <= a + 15 * 6e4); if (lock) return 'annonce économique forte proche';
+  const lock = (sig.annonces || []).find(a => now >= a - 60 * 6e4 && now <= a + 30 * 6e4); if (lock) return 'annonce économique forte proche';
   if (ex.some(e => e.cle === sig.cle)) return 'signal déjà exécuté';
   return null;
 }
