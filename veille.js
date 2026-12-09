@@ -194,10 +194,11 @@ function choch(B, from, k = 2) {
         const tp1 = e + dir * risk, tp2 = rr(S.tp2) >= 2 && (dir > 0 ? S.tp2 > e : S.tp2 < e) ? S.tp2 : e + dir * 2 * risk, tp3 = (dir > 0 ? S.tp3 > tp2 : S.tp3 < tp2) ? S.tp3 : null;
         /* cibles au-delà de 2R (zones opposées, liquidité, murs gamma) ; en mode qualité, pas de trade si une zone opposée bloque avant 2R */
         const OB = (S.obstacles || []).filter(o => dir > 0 ? o.p > e : o.p < e).sort((a, b) => dir * (a.p - b.p));
-        const bloque2R = OB.find(o => o.zone && rr(o.p) < 2);
+        /* seuls les obstacles MAJEURS bloquent (zone H4, H1+H4, ou fraîche avec FVG) : en backtest −0,35 R ; les mineurs cèdent souvent (+0,42 R) */
+        const bloque2R = OB.find(o => o.zone && o.majeur !== false && rr(o.p) < 2), mineur2R = OB.find(o => o.zone && o.majeur === false && rr(o.p) < 2);
         if (QUALITE && bloque2R) { await tg(`Pas de signal · ${nm} ${S.sens} : confirmé en M1 mais ${bloque2R.n} à ${fmt(bloque2R.p)} bloque avant 2R (${rr(bloque2R.p).toFixed(1).replace('.', ',')}R). Trade écarté.`); return; }
         const CIB = OB.filter(o => rr(o.p) >= 2).filter((o, i, a) => i === 0 || Math.abs(o.p - a[i - 1].p) > 0.25 * risk).slice(0, 6).map(o => ({ p: +o.p.toFixed(d), n: NOMLIQ[o.n] || o.n, rr: +rr(o.p).toFixed(1) }));
-        let SORTIE = 'suivi'; try { SORTIE = JSON.parse(fs.readFileSync(path.join('signals', 'rules.json'), 'utf8')).gestion_sortie || SORTIE; } catch (err) { }
+        let SORTIE = 'suivi', BE_R = 1.5; try { const RJ2 = JSON.parse(fs.readFileSync(path.join('signals', 'rules.json'), 'utf8')); SORTIE = RJ2.gestion_sortie || SORTIE; BE_R = RJ2.be_r || BE_R; } catch (err) { }
         const SUIVI = SORTIE === 'suivi' && CIB.length > 0;
         const pr = v => +v.toFixed(d);
         /* limite de perte du jour (base Upcomers 5 000 $ : 3 %) : pertes clôturées du jour + risque des trades encore ouverts + ce trade */
@@ -205,7 +206,7 @@ function choch(B, from, k = 2) {
         if (LJ.bloque) { await tg(`⛔ ${nm} ${S.sens} confirmé en M1, mais PAS DE SIGNAL : limite de perte du jour.\nBilan du jour ${LJ.perte.toFixed(1).replace('.', ',')} %, risque encore ouvert ${String(LJ.ouvert).replace('.', ',')} % : ce trade pourrait faire dépasser −2,5 %. Plus de trade aujourd'hui, compteur remis à zéro à minuit.`); return; }
         await tg([`${dir > 0 ? '🟢🟢 BUY NOW 🟢🟢' : '🔴🔴 SELL NOW 🔴🔴'}`, `${nm} (${S.symbole}) : ${dir > 0 ? 'ACHÈTE' : 'VENDS'} MAINTENANT`, 'Confirmé en M1', '',
           `Entrée ≈ ${fmt(e)}`, `Stop ${fmt(sl)} (écart ${fmt(risk)})`,
-...(SUIVI ? [`Gestion : pas de TP fixe, on laisse courir (minimum 2R visé)`, `• à 1R (${fmt(tp1)}) : stop au break-even`, `• à la 1re cible : stop remonté à +1R, puis sur chaque cible franchie`,
+...(SUIVI ? [`Gestion : pas de TP fixe, on laisse courir (minimum 2R visé)`, `• à ${String(BE_R).replace('.', ',')}R (${fmt(e + dir * BE_R * risk)}) : stop au break-even`, ...(mineur2R ? [`• obstacle mineur à ${fmt(mineur2R.p)} (${mineur2R.n}, ${rr(mineur2R.p).toFixed(1).replace('.', ',')}R) : zone déjà testée, devrait céder`] : []), `• à la 1re cible : stop remonté à +1R, puis sur chaque cible franchie`,
             'Cibles :', ...CIB.map((c, ix) => `  ${ix + 1}. ${fmt(c.p)} · ${c.n} · ${String(c.rr).replace('.', ',')}R`)] : [`TP1 ${fmt(tp1)} : 1R, 25 % puis break-even`, `TP2 ${fmt(tp2)} : ${rr(tp2).toFixed(1).replace('.', ',')}R, 50 à 60 %`, tp3 ? `TP3 ${fmt(tp3)} : ${rr(tp3).toFixed(1).replace('.', ',')}R${S.cible3 ? ' (' + S.cible3 + ')' : ''}, reliquat` : 'TP3 : laisse courir le reliquat sur la prochaine liquidité']),
           ...(lots && S.usd ? [RF.facteur < 1 ? `Taille pour ${String(RF.facteur).replace(".", ",")} % de risque (réduite : ${RF.raisons.join(', ')}) :` : 'Taille pour 1 % de risque :', ...COMPTES.filter(c => !c.seul || c.seul === S.symbole).map(c => { const l = lots * (c.cap / 100) / S.usd * RF.facteur; return `• ${c.nom} : ${l.toFixed(l < 1 ? 3 : 2)} lot`; }),
             ...(AUTO ? [`• Démo Capital.com : taille calculée sur son solde réel et passée par le bot (voir message 🤖)`] : [])] : lots ? [`Taille ≈ ${lots.toFixed(lots < 1 ? 3 : 2)} lot pour 1 % de risque${S.compte ? ' (' + S.compte + ')' : ''}`] : ['Taille : 1 % de risque sur cet écart de stop']), '',
@@ -215,7 +216,7 @@ function choch(B, from, k = 2) {
           ...(S.confirmations || []).map(c => '• ' + c),
           SOURCE === 'OANDA' || SOURCE === 'Swissquote' || SOURCE === 'Capital.com' ? `Prix ${SOURCE} en temps réel : vérifie l\'écart avec ta plateforme avant d\'entrer.` : 'Prix Yahoo en différé : vérifie sur ta plateforme avant d\'entrer.'].join('\n'));
         /* enregistre le signal confirmé : le scanner le suit (TP, break-even, stop) et l'apprentissage l'utilise */
-        const rec = { ...S, gestion: SUIVI ? 'suivi' : 'partiels', cibles: SUIVI ? CIB : undefined, risque_facteur: RF.facteur, t: B[c1.i].t + 6e4, t_potentiel: S.t, entree: pr(e), stop: pr(sl), tp1: pr(tp1), tp2: SUIVI ? CIB[0].p : pr(tp2), tp3: SUIVI ? CIB[CIB.length - 1].p : pr(tp3 || tp2), lots: lots ? +lots.toFixed(lots < 1 ? 3 : 2) : S.lots, confirme: { m1: true, m3: !!c3, m5: !!c5 }, statut: 'ouvert', etapes: 0 };
+        const rec = { ...S, gestion: SUIVI ? 'suivi' : 'partiels', be_r: BE_R, cibles: SUIVI ? CIB : undefined, risque_facteur: RF.facteur, t: B[c1.i].t + 6e4, t_potentiel: S.t, entree: pr(e), stop: pr(sl), tp1: pr(tp1), tp2: SUIVI ? CIB[0].p : pr(tp2), tp3: SUIVI ? CIB[CIB.length - 1].p : pr(tp3 || tp2), lots: lots ? +lots.toFixed(lots < 1 ? 3 : 2) : S.lots, confirme: { m1: true, m3: !!c3, m5: !!c5 }, statut: 'ouvert', etapes: 0 };
         delete rec.annonces;
         try { fs.mkdirSync(path.join('signals', 'confirmes'), { recursive: true }); fs.writeFileSync(path.join('signals', 'confirmes', String(S.cle).replace(/[^A-Za-z0-9._-]+/g, '_') + '_' + rec.t + '.json'), JSON.stringify(rec, null, 1)); } catch (err) { console.error(err.message); }
         try {
