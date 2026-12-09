@@ -231,7 +231,10 @@ function zoneAlerts(msgs, status) {
         bz * dirZ <= -0.35 ? 'Attention : contre le biais macro.' : '', '',
         `Je surveille la réaction en M5, M3 et M1 jusqu'à ${new Date(fin).toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit', timeZone: 'Indian/Reunion' }).replace(':', 'h')}.`,
         `Dès que c'est confirmé, tu reçois 🟢🟢 BUY NOW ou 🔴🔴 SELL NOW avec l'entrée, le stop, les TP et la taille.`,
-        `Zone invalidée si clôture ${sup ? 'au-dessus de' : 'sous'} ${fmt(stop, d)}.`].filter((l, i, arr) => l !== '' || (arr[i - 1] !== '' && i > 0)).join('\n'));
+        `Zone invalidée si clôture ${sup ? 'au-dessus de' : 'sous'} ${fmt(stop, d)}.`, '',
+        `Plan indicatif si tu entres maintenant (stop derrière la zone) : entrée ≈ ${fmt(P, d)} · stop ${fmt(stop, d)} · TP1 ${fmt(P + dirZ * 2 * risk, d)} (2R)`,
+        ...cibles.filter(c => Math.abs(c - P) >= 2 * risk).slice(0, 2).map((c, i) => `TP${i + 2} ${fmt(c, d)} (${(Math.abs(c - P) / risk).toFixed(1).replace('.', ',')}R)`),
+        `Taille ${BASE.nom} (1 %) : ${(lots).toFixed(lots < 1 ? 3 : 2)} lot · le BUY/SELL NOW donnera un stop plus serré, donc une taille plus grosse.`].filter((l, i, arr) => l !== '' || (arr[i - 1] !== '' && i > 0)).join('\n'));
       const rec = { cle: `${sym}|${dirZ}|${z.lo.toFixed(d)}`, t: now, symbole: sym, sens, entree: +P.toFixed(d), stop: +stop.toFixed(d), tp1: +tp1.toFixed(d), tp2: +tp2.toFixed(d), tp3: +tp3.toFixed(d), cible3: 'liquidité',
         lots: +lots.toFixed(lots < 1 ? 3 : 2), zone: [+z.lo.toFixed(d), +z.hi.toFixed(d)], fvg: null, decalage: A.decalage || 0, confirmations: [`${z.flip ? 'Zone flip' : sup ? 'Supply' : 'Demand'} ${z.tf} ${fmt(z.lo, d)} – ${fmt(z.hi, d)} (${ETz.n}/5)`, ...ETz.raisons, ...(E ? E.conf : [])],
         indicateurs: IMz.lignes, v: ENGINE.FEATVER, variables: E ? E.f : FZ, etoiles: ETz.n, fenetre: IN.fenetre, compte: C.acct, usd, fin_veille: fin, type: 'ZONE', source: A.source || 'Yahoo', epic: A.epic || null, liq: sd.liq.map(q => ({ name: q.name, p: q.p })), atr: a,

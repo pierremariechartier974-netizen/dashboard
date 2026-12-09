@@ -26,6 +26,17 @@ function limiteJour(risqueNouveau = 1) {
   return { perte, ouvert, bloque: perte - ouvert - risqueNouveau < -LIMITE_JOUR - 1e-9 };
 }
 
+/* plan complet pour un trade écarté par le bot (pour le tester à la main) : entrée, stop, TP1 2R, cibles, taille Upcomers 5 000 $ à 1 % */
+function planManuel(e, sl, dir) {
+  const R = Math.abs(e - sl); if (!(R > 0)) return '';
+  const noms = { AH: 'haut asiatique', AL: 'bas asiatique', PDH: 'plus haut d\'hier', PDL: 'plus bas d\'hier', PWH: 'plus haut sem. dernière', PWL: 'plus bas sem. dernière', EQH: 'equal highs', EQL: 'equal lows' };
+  const C = (S.obstacles || []).filter(o => dir > 0 ? o.p > e + 2 * R : o.p < e - 2 * R).sort((a, b) => dir * (a.p - b.p)).slice(0, 3);
+  const lots = S.lots && S.usd ? S.lots * (Math.abs(S.entree - S.stop) / R) * (5000 / 100) / S.usd : null;
+  return ['', 'Plan si tu veux le tenter à la main :', `Entrée ≈ ${fmt(e)} · Stop ${fmt(sl)} (${fmt(R)})`, `TP1 ${fmt(e + dir * 2 * R)} (2R)`,
+    ...C.map((c, i) => `TP${i + 2} ${fmt(c.p)} · ${noms[c.n] || c.n} · ${(Math.abs(c.p - e) / R).toFixed(1).replace('.', ',')}R`),
+    lots ? `Taille Upcomers 5 000 $ (1 %) : ${lots.toFixed(lots < 1 ? 3 : 2)} lot` : ''].filter(Boolean).join('\n');
+}
+
 async function tg(text) {
   const tok = process.env.TELEGRAM_TOKEN, f = path.join('signals', 'telegram_chat.txt'), chat = process.env.TELEGRAM_CHAT_ID || (fs.existsSync(f) ? fs.readFileSync(f, 'utf8').trim() : '');
   console.error('[message]', text.split('\n')[0]); if (!tok || !chat) { console.error('[telegram] pas de token ou de chat'); return false; }
@@ -183,7 +194,7 @@ function choch(B, from, k = 2) {
         /* mode qualité (backtest : 4-5 étoiles sans facteur de risque + FVG M5 = +0,43 R/trade contre +0,15 R pour tous les 4-5 étoiles) :
            pas de signal s'il reste un facteur de risque ; on attend une FVG M5 dans le sens du trade avant d'envoyer */
         if (QUALITE) {
-          if (RF.raisons.length) { await tg(`Pas de signal · ${nm} ${S.sens} : confirmé en M1 mais confluences incomplètes (${RF.raisons.join(', ')}). Trade écarté.`); return; }
+          if (RF.raisons.length) { await tg(`Pas de signal · ${nm} ${S.sens} : confirmé en M1 mais confluences incomplètes (${RF.raisons.join(', ')}). Trade écarté.` + planManuel(e, sl, dir)); return; }
           const fvg5 = B5.some((b, i) => i >= 2 && (dir > 0 ? B5[i - 2].h < b.l : B5[i - 2].l > b.h));
           if (!fvg5) { if (!attFvg) { attFvg = true; console.error('[veille] CHoCH M1 sans FVG M5 : attente'); } continue; }
         }
@@ -196,7 +207,7 @@ function choch(B, from, k = 2) {
         const OB = (S.obstacles || []).filter(o => dir > 0 ? o.p > e : o.p < e).sort((a, b) => dir * (a.p - b.p));
         /* seuls les obstacles MAJEURS bloquent (zone H4, H1+H4, ou fraîche avec FVG) : en backtest −0,35 R ; les mineurs cèdent souvent (+0,42 R) */
         const bloque2R = OB.find(o => o.zone && o.majeur !== false && rr(o.p) < 2), mineur2R = OB.find(o => o.zone && o.majeur === false && rr(o.p) < 2);
-        if (QUALITE && bloque2R) { await tg(`Pas de signal · ${nm} ${S.sens} : confirmé en M1 mais ${bloque2R.n} à ${fmt(bloque2R.p)} bloque avant 2R (${rr(bloque2R.p).toFixed(1).replace('.', ',')}R). Trade écarté.`); return; }
+        if (QUALITE && bloque2R) { await tg(`Pas de signal · ${nm} ${S.sens} : confirmé en M1 mais ${bloque2R.n} à ${fmt(bloque2R.p)} bloque avant 2R (${rr(bloque2R.p).toFixed(1).replace('.', ',')}R). Trade écarté.` + planManuel(e, sl, dir)); return; }
         const CIB = OB.filter(o => rr(o.p) >= 2).filter((o, i, a) => i === 0 || Math.abs(o.p - a[i - 1].p) > 0.25 * risk).slice(0, 6).map(o => ({ p: +o.p.toFixed(d), n: NOMLIQ[o.n] || o.n, rr: +rr(o.p).toFixed(1) }));
         let SORTIE = 'suivi', BE_R = 1.5, TP1_R = 2, TP1_PART = 0.25; try { const RJ2 = JSON.parse(fs.readFileSync(path.join('signals', 'rules.json'), 'utf8')); SORTIE = RJ2.gestion_sortie || SORTIE; BE_R = RJ2.be_r || BE_R; TP1_R = RJ2.tp1_r || TP1_R; TP1_PART = RJ2.tp1_part ?? TP1_PART; } catch (err) { }
         const SUIVI = SORTIE === 'suivi' && CIB.length > 0;
@@ -204,7 +215,7 @@ function choch(B, from, k = 2) {
         /* limite de perte du jour (base Upcomers 5 000 $ : 3 %) : pertes clôturées du jour + risque des trades encore ouverts + ce trade */
         /* annonce forte dans l'heure qui vient (ou il y a moins de 30 min) : pas de signal */
         const ann = (S.annonces || []).find(a => Date.now() >= a - 60 * 6e4 && Date.now() <= a + 30 * 6e4);
-        if (ann) { await tg(`Pas de signal · ${nm} ${S.sens} : confirmé en M1, mais annonce forte à ${new Date(ann).toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit', timeZone: 'Indian/Reunion' })} (moins d'1 h). Trade écarté.`); return; }
+        if (ann) { await tg(`Pas de signal · ${nm} ${S.sens} : confirmé en M1, mais annonce forte à ${new Date(ann).toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit', timeZone: 'Indian/Reunion' })} (moins d'1 h). Trade écarté.` + planManuel(e, sl, dir)); return; }
         const LJ = limiteJour(RF.facteur);
         if (LJ.bloque) { await tg(`⛔ ${nm} ${S.sens} confirmé en M1, mais PAS DE SIGNAL : limite de perte du jour.\nBilan du jour ${LJ.perte.toFixed(1).replace('.', ',')} %, risque encore ouvert ${String(LJ.ouvert).replace('.', ',')} % : ce trade pourrait faire dépasser −2,5 %. Plus de trade aujourd'hui, compteur remis à zéro à minuit.`); return; }
         await tg([`${dir > 0 ? '🟢🟢 BUY NOW 🟢🟢' : '🔴🔴 SELL NOW 🔴🔴'}`, `${nm} (${S.symbole}) : ${dir > 0 ? 'ACHÈTE' : 'VENDS'} MAINTENANT`, 'Confirmé en M1', '',
