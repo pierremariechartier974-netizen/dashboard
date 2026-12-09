@@ -12,7 +12,8 @@ const fmt = v => v == null ? '—' : (+v).toLocaleString('fr-FR', { minimumFract
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 
 /* bilan du jour (heure de La Réunion) à partir des signaux suivis par le scanner, en % du compte (1 R = 1 %) */
-function limiteJour() {
+const LIMITE_JOUR = 2.5;
+function limiteJour(risqueNouveau = 1) {
   /* la veille peut tourner plusieurs heures : on récupère d'abord l'état à jour du dépôt (trades ouverts ou clôturés par les autres veilles) */
   try { require('child_process').execSync('git pull -q --rebase -X theirs', { stdio: 'ignore', timeout: 30000 }); } catch (e) { console.error('[veille] état non rafraîchi'); }
   const jour = t => new Date(t).toLocaleDateString('fr-FR', { timeZone: 'Indian/Reunion' }), auj = jour(Date.now());
@@ -20,10 +21,9 @@ function limiteJour() {
   try { for (const f of fs.readdirSync(path.join('signals', 'confirmes'))) { const r = JSON.parse(fs.readFileSync(path.join('signals', 'confirmes', f), 'utf8')); if (!H.some(x => x.cle === r.cle && x.t === r.t)) H.push(r); } } catch (e) { }
   /* compteur remis à zéro à minuit (heure de La Réunion) : un trade compte pour le jour où il a été ouvert */
   const perte = H.filter(x => x.statut === 'clos' && jour(x.t) === auj).reduce((a, x) => a + (+x.r || 0) * (x.risque_facteur || 1), 0);
-  const ouvert = H.filter(x => x.statut === 'ouvert' && !x.etapes && jour(x.t) === auj).length;
-  /* ta règle : arrêt après 2 stops consécutifs dans la journée */
-  const clos = H.filter(x => x.statut === 'clos' && jour(x.t) === auj).sort((a, b) => (a.clos_le || 0) - (b.clos_le || 0)), deux = clos.length >= 2 && clos.slice(-2).every(x => x.issue === 'stop');
-  return { perte, ouvert, deuxStops: deux, bloque: deux || perte - ouvert - 1 <= -3 + 1e-9 };
+  const ouvert = H.filter(x => x.statut === 'ouvert' && !x.etapes && jour(x.t) === auj).reduce((a, x) => a + (x.risque_facteur || 1), 0);
+  /* limite de perte nette du jour (les gains compensent les pertes) : 2,5 % ; plus de nouveau trade si le pire cas la dépasserait */
+  return { perte, ouvert, bloque: perte - ouvert - risqueNouveau < -LIMITE_JOUR - 1e-9 };
 }
 
 async function tg(text) {
@@ -141,8 +141,8 @@ function choch(B, from, k = 2) {
   if (!ticker) return console.error('Signal invalide');
   const r0 = Math.abs(S.entree - S.stop), ideal = S.zone && S.fvg ? [Math.min(S.zone[0], S.fvg[0]), Math.max(S.zone[1], S.fvg[1])] : S.zone || S.fvg || (dir < 0 ? [S.entree, S.entree + 0.35 * r0] : [S.entree - 0.35 * r0, S.entree]), src = S.zone ? 'zone complète' : S.fvg ? 'FVG M5' : S.type === 'OR' ? 'autour du 50 % de l\'OPR' : 'zone du signal', risk0 = Math.abs(S.entree - S.stop), nm = NAME[S.symbole] || S.symbole;
   console.error('[veille]', nm, S.sens, 'zone', ideal, src);
-  let inZone = -1, said = false, last = 0, k = 0, parti = false, POOLWAIT = null;
-  let GESTION = 'stop_au_dela', MARGE = 0.3; try { const RJ = JSON.parse(fs.readFileSync(path.join('signals', 'rules.json'), 'utf8')); GESTION = RJ.gestion_liquidite || GESTION; MARGE = RJ.marge_liquidite_atr || MARGE; } catch (e) { }
+  let inZone = -1, said = false, last = 0, k = 0, parti = false, POOLWAIT = null, attFvg = false;
+  let GESTION = 'stop_au_dela', MARGE = 0.3, QUALITE = true; try { const RJ = JSON.parse(fs.readFileSync(path.join('signals', 'rules.json'), 'utf8')); GESTION = RJ.gestion_liquidite || GESTION; MARGE = RJ.marge_liquidite_atr || MARGE; QUALITE = RJ.mode_qualite !== false; } catch (e) { }
   const NOMLIQ = { AH: 'haut asiatique', AL: 'bas asiatique', PDH: 'plus haut d\'hier', PDL: 'plus bas d\'hier', PWH: 'plus haut de la semaine dernière', PWL: 'plus bas de la semaine dernière', EQH: 'equal highs', EQL: 'equal lows' };
   while (Date.now() - T0 < DUREE) {
     const all = await m1(); if (!all) { await sleep(60e3); continue; }
@@ -180,6 +180,13 @@ function choch(B, from, k = 2) {
         if (V0.flux_contre) RF.raisons.push('flux d\'ordres (VPIN) contre le trade');
         if (noteLiq && !POOLWAIT) RF.raisons.push('liquidité non prise près du stop');
         if (RF.raisons.length) RF.facteur = 0.5;
+        /* mode qualité (backtest : 4-5 étoiles sans facteur de risque + FVG M5 = +0,43 R/trade contre +0,15 R pour tous les 4-5 étoiles) :
+           pas de signal s'il reste un facteur de risque ; on attend une FVG M5 dans le sens du trade avant d'envoyer */
+        if (QUALITE) {
+          if (RF.raisons.length) { await tg(`Pas de signal · ${nm} ${S.sens} : confirmé en M1 mais confluences incomplètes (${RF.raisons.join(', ')}). Trade écarté.`); return; }
+          const fvg5 = B5.some((b, i) => i >= 2 && (dir > 0 ? B5[i - 2].h < b.l : B5[i - 2].l > b.h));
+          if (!fvg5) { if (!attFvg) { attFvg = true; console.error('[veille] CHoCH M1 sans FVG M5 : attente'); } continue; }
+        }
         e = +e.toFixed(d); sl = +sl.toFixed(d);
         const COMPTES = [{ nom: 'Upcomers 5 000 $', cap: 5000 }];
         let AUTO = false; try { const C = JSON.parse(fs.readFileSync('execution.json', 'utf8')); AUTO = !!C.actif && (C.actifs_autorises || []).includes(S.symbole); } catch (err) { }
@@ -187,8 +194,8 @@ function choch(B, from, k = 2) {
         const tp1 = e + dir * risk, tp2 = rr(S.tp2) >= 2 && (dir > 0 ? S.tp2 > e : S.tp2 < e) ? S.tp2 : e + dir * 2 * risk, tp3 = (dir > 0 ? S.tp3 > tp2 : S.tp3 < tp2) ? S.tp3 : null;
         const pr = v => +v.toFixed(d);
         /* limite de perte du jour (base Upcomers 5 000 $ : 3 %) : pertes clôturées du jour + risque des trades encore ouverts + ce trade */
-        const LJ = limiteJour();
-        if (LJ.bloque) { await tg(LJ.deuxStops ? `⛔ ${nm} ${S.sens} confirmé en M1, mais PAS DE SIGNAL : 2 stops consécutifs aujourd'hui (ta règle). On reprend demain, compteur remis à zéro à minuit.` : `⛔ ${nm} ${S.sens} confirmé en M1, mais PAS DE SIGNAL : limite de perte du jour.\nPertes du jour ${LJ.perte.toFixed(1).replace('.', ',')} %, risque encore ouvert ${LJ.ouvert} % : un trade de plus pourrait dépasser −3 %. On reprend demain, compteur remis à zéro à minuit.`); return; }
+        const LJ = limiteJour(RF.facteur);
+        if (LJ.bloque) { await tg(`⛔ ${nm} ${S.sens} confirmé en M1, mais PAS DE SIGNAL : limite de perte du jour.\nBilan du jour ${LJ.perte.toFixed(1).replace('.', ',')} %, risque encore ouvert ${String(LJ.ouvert).replace('.', ',')} % : ce trade pourrait faire dépasser −2,5 %. Plus de trade aujourd'hui, compteur remis à zéro à minuit.`); return; }
         await tg([`${dir > 0 ? '🟢🟢 BUY NOW 🟢🟢' : '🔴🔴 SELL NOW 🔴🔴'}`, `${nm} (${S.symbole}) : ${dir > 0 ? 'ACHÈTE' : 'VENDS'} MAINTENANT`, 'Confirmé en M1', '',
           `Entrée ≈ ${fmt(e)}`, `Stop ${fmt(sl)} (écart ${fmt(risk)})`,
           `TP1 ${fmt(tp1)} : 1R, 25 % puis break-even`, `TP2 ${fmt(tp2)} : ${rr(tp2).toFixed(1).replace('.', ',')}R, 50 à 60 %`, tp3 ? `TP3 ${fmt(tp3)} : ${rr(tp3).toFixed(1).replace('.', ',')}R${S.cible3 ? ' (' + S.cible3 + ')' : ''}, reliquat` : 'TP3 : laisse courir le reliquat sur la prochaine liquidité',
@@ -196,7 +203,7 @@ function choch(B, from, k = 2) {
             ...(AUTO ? [`• Démo Capital.com : taille calculée sur son solde réel et passée par le bot (voir message 🤖)`] : [])] : lots ? [`Taille ≈ ${lots.toFixed(lots < 1 ? 3 : 2)} lot pour 1 % de risque${S.compte ? ' (' + S.compte + ')' : ''}`] : ['Taille : 1 % de risque sur cet écart de stop']), '',
           `Confirmation : CHoCH M1 ${dir < 0 ? 'sous' : 'au-dessus de'} ${fmt(c1.lvl)} après ${dir < 0 ? 'le plus haut' : 'le plus bas'} ${fmt(c1.extreme)} · M3 ${c3 ? 'oui' : 'pas encore'} · M5 ${c5 ? 'oui' : 'pas encore'}.`,
           ...(noteLiq ? ['⚠️ ' + noteLiq] : []),
-          ...(LJ.perte < 0 || LJ.ouvert ? [`Jour : ${LJ.perte.toFixed(1).replace('.', ',')} % clôturé, ${LJ.ouvert} % encore en risque (limite −3 %)`] : []),
+          ...(LJ.perte < 0 || LJ.ouvert ? [`Jour : ${LJ.perte.toFixed(1).replace('.', ',')} % clôturé, ${LJ.ouvert} % encore en risque (limite −2,5 %)`] : []),
           ...(S.confirmations || []).map(c => '• ' + c),
           SOURCE === 'OANDA' || SOURCE === 'Swissquote' || SOURCE === 'Capital.com' ? `Prix ${SOURCE} en temps réel : vérifie l\'écart avec ta plateforme avant d\'entrer.` : 'Prix Yahoo en différé : vérifie sur ta plateforme avant d\'entrer.'].join('\n'));
         /* enregistre le signal confirmé : le scanner le suit (TP, break-even, stop) et l'apprentissage l'utilise */

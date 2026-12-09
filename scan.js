@@ -9,8 +9,8 @@ const DIR = 'signals', HIST = path.join(DIR, 'history.json'), STAT = path.join(D
 fs.mkdirSync(DIR, { recursive: true });
 const hist = fs.existsSync(HIST) ? JSON.parse(fs.readFileSync(HIST, 'utf8')) : [];
 const now = IN.maintenant || Date.now();
-/* base des signaux : compte Upcomers 5 000 $ (1 % de risque par trade, perte maximale 3 % par jour) */
-const BASE = { nom: 'Upcomers 5 000 $', cap: 5000, perte_max_jour_pct: 3 };
+/* base des signaux : compte Upcomers 5 000 $ (1 % de risque par trade, perte nette maximale 2,5 % par jour) */
+const BASE = { nom: 'Upcomers 5 000 $', cap: 5000, perte_max_jour_pct: 2.5 };
 const CFG = { XAUUSD: { name: 'Or', cap: BASE.cap, acct: BASE.nom, cs: 100, curs: ['USD'] }, EURUSD: { name: 'EUR/USD', cap: BASE.cap, acct: BASE.nom, cs: 100000, curs: ['EUR', 'USD'] },
   GER40: { name: 'DAX', cap: BASE.cap, acct: BASE.nom, cs: 1, curs: ['EUR', 'USD'], eur: true }, BTCUSD: { name: 'BTC', cap: BASE.cap, acct: BASE.nom, cs: 1, curs: ['USD'] } };
 const RISK_PCT = 1, MIN_RR = 2, MIN_ETOILES = 4, MEMOIRE_J = 5, NEWS_BEFORE = 30, NEWS_AFTER = 15, EXPIRE_H = 24;
@@ -183,6 +183,7 @@ function zoneAlerts(msgs, status) {
         ema50_h1_aligne: I ? (dirZ > 0 ? P > I.ema50 : P < I.ema50) ? 1 : 0 : 0, ema200_h1_aligne: I ? (dirZ > 0 ? P > I.ema200 : P < I.ema200) ? 1 : 0 : 0, inter_aligne: IMz.aligne, inter_contre: IMz.contre, biais_macro_aligne: bz * dirZ >= 0.35 ? 1 : 0, gamma_confluence: gz ? 1 : 0, achat: dirZ > 0 ? 1 : 0, zone_flip: z.flip ? 1 : 0 });
       const ETz = ENGINE.etoiles(FZ);
       if (ETz.n < MIN_ETOILES) continue;
+      if (FZ.htf_contre || FZ.ema200_h1_aligne === 0 || FZ.flux_contre) continue; /* mode qualité : pas de zone contre la tendance de fond ou le flux */
       ETAT[`ep|${sym}|${z.type}|${z.lo.toFixed(d)}|${z.hi.toFixed(d)}`] = { entree: now };
       /* plan de référence : stop au-delà de la zone, cibles sur la liquidité opposée (la veille resserre le stop sur la structure M1) */
       const stop = sup ? z.hi + 0.1 * a : z.lo - 0.1 * a, risk = Math.abs(P - stop);

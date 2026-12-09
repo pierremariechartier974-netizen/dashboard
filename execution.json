@@ -4,9 +4,8 @@
   "compte_reel": false,
   "demo_seulement": true,
   "risque_pct": 1,
-  "max_trades_jour": 3,
-  "stop_apres_sl_consecutifs": 2,
-  "perte_max_jour_pct": 3,
+  "max_trades_jour": 10,
+  "perte_max_jour_pct": 2.5,
   "repartition": [
     1
   ],
