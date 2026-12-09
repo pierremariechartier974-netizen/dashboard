@@ -475,8 +475,11 @@
    "m3": true,
    "m5": true
   },
-  "statut": "ouvert",
-  "etapes": 0
+  "statut": "clos",
+  "etapes": 0,
+  "issue": "stop",
+  "r": -1,
+  "clos_le": 1796777120885
  },
  {
   "cle": "BTCUSD|-1|47531",
