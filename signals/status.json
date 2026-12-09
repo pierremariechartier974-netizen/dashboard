@@ -1,12 +1,12 @@
 {
- "le": 1796775020643,
+ "le": 1796775321488,
  "fenetre": "session asiatique",
  "setups": true,
  "actifs": {
   "XAUUSD": "demand H4 touchée, CHoCH M5 pas encore validé ; aucune supply touchée",
-  "EURUSD": "obstacle (supply H1) avant TP2 ; supply H1 touchée, CHoCH M5 pas encore validé",
+  "EURUSD": "CHoCH M5 trop ancien (plus de 30 min) ; supply H1 touchée, CHoCH M5 pas encore validé",
   "GER40": "demand H4 touchée, CHoCH M5 pas encore validé ; aucune supply touchée",
-  "BTCUSD": "aucune demand touchée ; setup vente écarté par les règles apprises : pas de : Zone vue en H1 et H4"
+  "BTCUSD": "aucune demand touchée ; CHoCH M5 trop ancien (plus de 30 min)"
  },
  "sources": {
   "BTCUSD": "Capital.com",
