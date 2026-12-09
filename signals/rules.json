@@ -16,10 +16,10 @@
    "libelle": "pas de : Zone vue en H1 et H4"
   }
  ],
- "mis_a_jour_le": "2026-12-08T16:14:43.425Z",
- "version_variables": 6,
+ "mis_a_jour_le": "2026-12-09T03:25:55.150Z",
+ "version_variables": 7,
  "gestion_liquidite": "stop_au_dela",
- "marge_liquidite_atr": 0.3,
+ "marge_liquidite_atr": 0.15,
  "versions": [
   {
    "date": "2026-12-06",
@@ -245,6 +245,31 @@
     "r_moyen": -0.554,
     "r_total": -7.75,
     "stops": 9
+   },
+   "motif": "refusées : pas assez meilleures sur la période de test"
+  },
+  {
+   "date": "2026-12-09",
+   "proposees": [
+    "pas de : Zone dans l'OTE Fibonacci 61,8–78,6 %",
+    "pas de : Divergence SMT avec le DXY",
+    "pas de : FVG M15/M30 dans l'OTE",
+    "pas de : Intermarché contre le trade"
+   ],
+   "adoptees": false,
+   "test_actuelles": {
+    "n": 18,
+    "reussite": 0.278,
+    "r_moyen": 0.133,
+    "r_total": 2.39,
+    "stops": 8
+   },
+   "test_proposees": {
+    "n": 22,
+    "reussite": 0.227,
+    "r_moyen": -0.073,
+    "r_total": -1.61,
+    "stops": 12
    },
    "motif": "refusées : pas assez meilleures sur la période de test"
   }
