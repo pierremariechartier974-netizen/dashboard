@@ -16,10 +16,10 @@
    "libelle": "pas de : Zone vue en H1 et H4"
   }
  ],
- "mis_a_jour_le": "2026-12-09T03:25:55.150Z",
- "version_variables": 7,
+ "mis_a_jour_le": "2026-12-09T03:53:09.678Z",
+ "version_variables": 8,
  "gestion_liquidite": "stop_au_dela",
- "marge_liquidite_atr": 0.15,
+ "marge_liquidite_atr": 0.3,
  "versions": [
   {
    "date": "2026-12-06",
@@ -270,6 +270,29 @@
     "r_moyen": -0.073,
     "r_total": -1.61,
     "stops": 12
+   },
+   "motif": "refusées : pas assez meilleures sur la période de test"
+  },
+  {
+   "date": "2026-12-09",
+   "proposees": [
+    "Zone H4 requis",
+    "Structure H4/H1 alignée requis"
+   ],
+   "adoptees": false,
+   "test_actuelles": {
+    "n": 17,
+    "reussite": 0.353,
+    "r_moyen": 0.457,
+    "r_total": 7.76,
+    "stops": 5
+   },
+   "test_proposees": {
+    "n": 13,
+    "reussite": 0.077,
+    "r_moyen": -0.627,
+    "r_total": -8.15,
+    "stops": 10
    },
    "motif": "refusées : pas assez meilleures sur la période de test"
   }
