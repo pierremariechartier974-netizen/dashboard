@@ -31,7 +31,7 @@ for (const sym of Object.keys(IN).filter(k => !k.startsWith('_'))) {
     }
     if (!sd) continue;
     evals++;
-    const r = ENGINE.findSetups(m5.slice(i - 59, i + 1), sd, { bias4: b4, bias1: b1, mb: 0, walls: [], minRR: 2, hourReunion: hourR(t), ind, rules: CUR, sym, corr: CORR, flux: IN[sym].flux || null, m5long: m5.slice(Math.max(0, i - 863), i + 1) });
+    const r = ENGINE.findSetups(m5.slice(i - 59, i + 1), sd, { bias4: b4, bias1: b1, mb: 0, walls: [], minRR: 2, hourReunion: hourR(t), ind, rules: CUR, garderObstacles: true, sym, corr: CORR, flux: IN[sym].flux || null, m5long: m5.slice(Math.max(0, i - 863), i + 1) });
     for (const c of r.cands) {
       const key = c.dir + '|' + c.zone.lo.toFixed(5);
       if (lastKey[key] && t - lastKey[key] < 4 * 36e5) continue;
@@ -58,11 +58,11 @@ const S = all.filter(s => s.v === V && s.issue !== 'expiré'); /* même version 
 
 /* ---------- 3. statistiques ---------- */
 const stat = arr => { const n = arr.length, w = arr.filter(s => s.gagnant).length, R = arr.reduce((a, s) => a + s.r, 0); return { n, reussite: n ? +(w / n).toFixed(3) : null, r_moyen: n ? +(R / n).toFixed(3) : null, r_total: +R.toFixed(2), stops: arr.filter(s => s.issue === 'stop').length }; };
-let SORTIE = 'c1', GESTION_LIQ = null, MARGE_LIQ = 0.3;
+let BE_R = 1.5, SORTIE = 'c1', GESTION_LIQ = null, MARGE_LIQ = 0.3;
 const ok = (s, rules) => s.base && !ENGINE.passes(s.f, rules);
 const LAB = { zone_h4: 'Zone H4', zone_fraiche: 'Zone fraîche', zone_fvg: 'FVG dans la zone', zone_h1_h4: 'Zone vue en H1 et H4', sweep: 'Sweep de liquidité', sweep_asie: 'Sweep du range asiatique', sweep_jour: 'Sweep PDH/PDL',
   sweep_semaine: 'Sweep PWH/PWL', sweep_eq: 'Sweep equal highs/lows', fvg_m5: 'FVG M5', htf_aligne: 'Structure H4/H1 alignée', htf_contre: 'Structure H4/H1 contraire', kz_londres: 'Kill zone de Londres', kz_us: 'Kill zone US (16h-19h)',
-  session_asie: 'Session asiatique', zone_asie: 'Réaction au haut/bas asiatique', confluence_asie: 'Zone alignée sur le haut/bas asiatique', zone_flip: 'Zone flip (ancienne zone cassée)', zone_fib: 'Zone dans le retracement Fibonacci 50–88,6 %', zone_ote: 'Zone dans l\'OTE Fibonacci 61,8–78,6 %', inter_aligne: 'Intermarché aligné (DXY, taux, indices)', inter_contre: 'Intermarché contre le trade', smt_dxy: 'Divergence SMT avec le DXY', liq_proche: 'Liquidité non prise collée au stop', fvg_m15: 'FVG M15 non comblée dans la zone', fvg_m30: 'FVG M30 non comblée dans la zone', fvg_htf_ote: 'FVG M15/M30 dans l\'OTE', vpin_eleve: 'VPIN élevé (BTC)', flux_aligne: 'Flux acheteur/vendeur dans le sens du trade (BTC)', flux_contre: 'Flux contre le trade (BTC)', rsi_m5_extreme: 'RSI M5 extrême au sweep', rsi_divergence: 'Divergence RSI M5', rsi_h1_pullback: 'RSI H1 en repli', ema50_h1_aligne: 'Prix du bon côté de l\'EMA50 H1',
+  session_asie: 'Session asiatique', zone_asie: 'Réaction au haut/bas asiatique', confluence_asie: 'Zone alignée sur le haut/bas asiatique', zone_flip: 'Zone flip (ancienne zone cassée)', zone_fib: 'Zone dans le retracement Fibonacci 50–88,6 %', zone_ote: 'Zone dans l\'OTE Fibonacci 61,8–78,6 %', inter_aligne: 'Intermarché aligné (DXY, taux, indices)', inter_contre: 'Intermarché contre le trade', smt_dxy: 'Divergence SMT avec le DXY', obst_majeur_2r: 'Obstacle majeur avant 2R', obst_mineur_2r: 'Obstacle mineur avant 2R', liq_proche: 'Liquidité non prise collée au stop', fvg_m15: 'FVG M15 non comblée dans la zone', fvg_m30: 'FVG M30 non comblée dans la zone', fvg_htf_ote: 'FVG M15/M30 dans l\'OTE', vpin_eleve: 'VPIN élevé (BTC)', flux_aligne: 'Flux acheteur/vendeur dans le sens du trade (BTC)', flux_contre: 'Flux contre le trade (BTC)', rsi_m5_extreme: 'RSI M5 extrême au sweep', rsi_divergence: 'Divergence RSI M5', rsi_h1_pullback: 'RSI H1 en repli', ema50_h1_aligne: 'Prix du bon côté de l\'EMA50 H1',
   ema200_h1_aligne: 'Prix du bon côté de l\'EMA200 H1', ema20_50_aligne: 'EMA20/EMA50 H1 alignées', ema50_h4_pente: 'Pente EMA50 H4 dans le sens', ema_dans_zone: 'EMA50 H1 dans la zone', achat: 'Achat (vs vente)' };
 const label = (v, val) => (val ? '' : 'pas de : ') + (LAB[v] || v) + (val ? ' requis' : '');
 const report = { genere_le: new Date().toISOString(), echantillons: { archive: all.length, utilisables: S.length, nouveaux_backtest: fresh.length, signaux_reels: S.filter(s => s.src === 'direct').length } };
@@ -82,16 +82,22 @@ report.par_session = { session_asiatique: stat(S.filter(s => s.hr >= 4 && s.hr <
   let choix = prev; if (avec.length >= 15) { const best = Object.entries(v).filter(([, x]) => x != null).sort((a, b) => b[1] - a[1])[0]; if (best && best[1] - (v[prev] ?? -9) >= 0.1) choix = best[0]; /* on ne change la méthode choisie que si l'écart est net */ }
   L.choix = choix; L.precedent = prev; report.liquidite = L; GESTION_LIQ = choix; }
 /* gestion de sortie : TP 2R fixe vs cibles (obstacles) vs suivi sans TP, sur les trades « qualité » et sur tous les 4-5 étoiles */
-{ const risky = f => f.htf_contre || f.ema200_h1_aligne === 0 || f.liq_proche || f.flux_contre;
+{ const risky = f => f.htf_contre || f.ema200_h1_aligne === 0 || f.liq_proche || f.flux_contre || f.obst_majeur_2r;
   const groupes = { qualite: S.filter(s => s.sx && s.base && ENGINE.etoiles(s.f).n >= 4 && !risky(s.f) && s.f.fvg_m5), etoiles_4_5: S.filter(s => s.sx && s.base && ENGINE.etoiles(s.f).n >= 4) };
   report.sorties = {};
   for (const [g, arr] of Object.entries(groupes)) { const o = { n: arr.length };
-    for (const k of ['fixe2', 'c1', 'c2', 'c3', 'mix', 'suivi']) { const v = arr.map(s => s.sx[k]); o[k] = v.length ? { r_moyen: +(v.reduce((a, b) => a + b, 0) / v.length).toFixed(3), total: +v.reduce((a, b) => a + b, 0).toFixed(1), max: Math.max(...v), plus_de_5R: v.filter(x => x >= 5).length } : null; }
+    for (const k of ['fixe2', 'c1', 'c2', 'c3', 'mix', 'suivi', 'suivi_be1', 'suivi_be15', 'suivi_be2']) { const v = arr.map(s => s.sx[k]); o[k] = v.length ? { r_moyen: +(v.reduce((a, b) => a + b, 0) / v.length).toFixed(3), total: +v.reduce((a, b) => a + b, 0).toFixed(1), max: Math.max(...v), plus_de_5R: v.filter(x => x >= 5).length } : null; }
     o.excursion_mediane = arr.length ? arr.map(s => s.sx.excursion_max).sort((a, b) => a - b)[Math.floor(arr.length / 2)] : null;
     report.sorties[g] = o; }
   const q = report.sorties.qualite, cands = ['fixe2', 'c1', 'c2', 'c3', 'mix', 'suivi'].filter(k => q[k]);
   const best = q.n >= 15 ? cands.sort((a, b) => q[b].r_moyen - q[a].r_moyen)[0] : 'c1';
-  report.sorties.choix = best; SORTIE = best; }
+  report.sorties.choix = best; SORTIE = best;
+  const bes = [['suivi_be1', 1], ['suivi_be15', 1.5], ['suivi_be2', 2]].filter(([k]) => q[k]).sort((a, b) => q[b[0]].r_moyen - q[a[0]].r_moyen);
+  BE_R = q.n >= 15 && bes.length ? bes[0][1] : 1.5; report.sorties.be_retenu = BE_R;
+  /* obstacles avant 2R : tous les setups 4-5 étoiles (sortie « suivi ») */
+  const g45 = S.filter(s => s.sx && s.base && ENGINE.etoiles(s.f).n >= 4), mo = a => a.length ? +(a.reduce((x, s) => x + s.sx.suivi, 0) / a.length).toFixed(3) : null;
+  report.sorties.obstacles = { aucun: { n: g45.filter(s => !s.f.obst_majeur_2r && !s.f.obst_mineur_2r).length, r: mo(g45.filter(s => !s.f.obst_majeur_2r && !s.f.obst_mineur_2r)) },
+    mineur: { n: g45.filter(s => s.f.obst_mineur_2r).length, r: mo(g45.filter(s => s.f.obst_mineur_2r)) }, majeur: { n: g45.filter(s => s.f.obst_majeur_2r).length, r: mo(g45.filter(s => s.f.obst_majeur_2r)) } }; }
 report.par_actif = {}; for (const a of [...new Set(S.map(s => s.actif))]) report.par_actif[a] = { direct: stat(S.filter(s => s.actif === a && ok(s, CUR) && inHours(s.hr))), tous: stat(S.filter(s => s.actif === a)) };
 
 /* ---------- 4. apprentissage des règles (sélection pas à pas, validation walk-forward) ---------- */
@@ -119,7 +125,7 @@ const adopt = !same && learned.length > 0 && evNew.test.n >= 8 && evNew.test.r_m
 const finalRules = (adopt ? learned : CUR).map(c => ({ v: c.v, val: c.val, libelle: c.libelle || label(c.v, c.val) }));
 const versions = (RULES && RULES.versions) || [{ date: '2026-12-06', conditions: ENGINE.DEFAULT_RULES.map(c => label(c.v, c.val)), motif: 'règles initiales choisies d\'après le premier backtest' }];
 versions.push({ date: new Date().toISOString().slice(0, 10), proposees: learned.map(c => c.libelle), adoptees: adopt, test_actuelles: evCur.test, test_proposees: evNew.test, motif: adopt ? 'adoptées : meilleur R moyen sur la période de test' : same ? 'identiques aux règles en place' : 'refusées : pas assez meilleures sur la période de test' });
-fs.writeFileSync(path.join(OUT, 'rules.json'), JSON.stringify({ conditions: finalRules, mis_a_jour_le: new Date().toISOString(), version_variables: V, gestion_liquidite: GESTION_LIQ || 'stop_au_dela', gestion_sortie: SORTIE, mode_qualite: (rd('rules.json', {}) || {}).mode_qualite !== false, marge_liquidite_atr: MARGE_LIQ, versions: versions.slice(-30) }, null, 1));
+fs.writeFileSync(path.join(OUT, 'rules.json'), JSON.stringify({ conditions: finalRules, mis_a_jour_le: new Date().toISOString(), version_variables: V, gestion_liquidite: GESTION_LIQ || 'stop_au_dela', gestion_sortie: SORTIE, be_r: BE_R, mode_qualite: (rd('rules.json', {}) || {}).mode_qualite !== false, marge_liquidite_atr: MARGE_LIQ, versions: versions.slice(-30) }, null, 1));
 report.regles = { en_place: finalRules.map(c => c.libelle), adoptees_cette_semaine: adopt, proposees: learned.map(c => c.libelle),
   comparaison_test: { sans_filtre: evBase.test, regles_precedentes: evCur.test, regles_proposees: evNew.test },
   scanner_en_direct: stat(S.filter(s => ok(s, finalRules) && inHours(s.hr))), toutes_heures: stat(S.filter(s => ok(s, finalRules))), tous_les_setups: stat(S),

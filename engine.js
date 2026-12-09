@@ -27,10 +27,10 @@ var ENGINE = (function () {
     return { rsi: r[r.length - 1], ema20: emaLast(c1, 20), ema50: emaLast(c1, 50), ema200: emaLast(c1, 200), pente_h4: e4now - e4prev }; }
   var DEFAULT_RULES = [{ v: 'fvg_m5', val: 1 }, { v: 'sweep_jour', val: 0 }];
   function passes(f, rules) { for (var i = 0; i < (rules || DEFAULT_RULES).length; i++) { var r = (rules || DEFAULT_RULES)[i]; if ((+f[r.v] || 0) !== r.val) return r; } return null; }
-  var FEATVER = 8;
+  var FEATVER = 9;
   var FEATS = ['achat', 'zone_h4', 'zone_fraiche', 'zone_fvg', 'zone_h1_h4', 'zone_qualite', 'sweep', 'sweep_asie', 'sweep_jour', 'sweep_semaine', 'sweep_eq',
     'fvg_m5', 'htf_aligne', 'htf_contre', 'biais_macro_aligne', 'gamma_confluence', 'kz_londres', 'kz_us', 'session_asie', 'stop_atr', 'vol_jour_pct', 'penetration', 'nb_confirmations',
-    'rsi_m5_extreme', 'rsi_divergence', 'rsi_h1_pullback', 'ema50_h1_aligne', 'ema200_h1_aligne', 'ema20_50_aligne', 'ema50_h4_pente', 'ema_dans_zone', 'zone_asie', 'confluence_asie', 'zone_flip', 'zone_fib', 'zone_ote', 'inter_aligne', 'inter_contre', 'smt_dxy', 'liq_proche', 'fvg_m15', 'fvg_m30', 'fvg_htf_ote', 'vpin_eleve', 'flux_aligne', 'flux_contre'];
+    'rsi_m5_extreme', 'rsi_divergence', 'rsi_h1_pullback', 'ema50_h1_aligne', 'ema200_h1_aligne', 'ema20_50_aligne', 'ema50_h4_pente', 'ema_dans_zone', 'zone_asie', 'confluence_asie', 'zone_flip', 'zone_fib', 'zone_ote', 'inter_aligne', 'inter_contre', 'smt_dxy', 'liq_proche', 'fvg_m15', 'fvg_m30', 'fvg_htf_ote', 'vpin_eleve', 'flux_aligne', 'flux_contre', 'obst_majeur_2r', 'obst_mineur_2r'];
 
 
   /* ---------- intermarché : DXY, taux 10 ans US, S&P 500, Nasdaq ----------
@@ -171,6 +171,9 @@ var ENGINE = (function () {
     return { vpin: cur, pct: rang, desequilibre: nv ? (2 * nb - nv) / nv : 0 }; /* > 0 : acheteurs agressifs dominants */
   }
 
+  /* obstacle majeur : zone H4, zone vue en H1 et H4, ou zone fraîche avec FVG ; sinon obstacle mineur (souvent traversé) */
+  function obstacleMajeur(z) { return !!(z.tf === 'H4' || z.multi || (z.fresh && z.fvg)); }
+
   function findSetups(m5, sd, ctx) {
     var why = [], cands = [], n = m5.length, W = 24, aH1 = sd.atr, aD = sd.atrD, P = m5[n - 1].c, minRR = ctx.minRR || 2;
     var walls = ctx.walls || [], mb = ctx.mb || 0, hbias = ctx.bias4 || ctx.bias1 || 0;
@@ -235,7 +238,7 @@ var ENGINE = (function () {
       /* liquidité non prise juste au-delà du stop (bas/haut asiatique, PDH/PDL, PWH/PWL, equal lows/highs) : risque de mèche qui sort le stop */
       var pool = liqProche(sd, m5, dir, sl, aH1);
       if (risk > 1.5 * aH1) { why.push('stop trop large (entrée tardive)'); continue; }
-      var obst = sd.zones.filter(function (z) { return z.type === (dir > 0 ? 'supply' : 'demand'); }).map(function (z) { return { p: dir > 0 ? z.lo : z.hi, n: (dir > 0 ? 'supply ' : 'demand ') + z.tf }; })
+      var obst = sd.zones.filter(function (z) { return z.type === (dir > 0 ? 'supply' : 'demand'); }).map(function (z) { return { p: dir > 0 ? z.lo : z.hi, n: (dir > 0 ? 'supply ' : 'demand ') + z.tf, majeur: obstacleMajeur(z) }; })
         .concat(walls.filter(function (w) { return w.name[0] === (dir > 0 ? 'R' : 'S'); }).map(function (w) { return { p: w.prix, n: 'mur gamma ' + w.name }; }))
         .filter(function (o) { return dir > 0 ? o.p > e : o.p < e; }).sort(function (a, b) { return dir * (a.p - b.p); });
       var tp1 = e + dir * risk, tp2 = e + dir * minRR * risk;
@@ -244,7 +247,10 @@ var ENGINE = (function () {
         .filter(function (o) { return dir > 0 ? o.p >= tp2 : o.p <= tp2; }).sort(function (a, b) { return dir * (a.p - b.p); })
         .filter(function (o, i, arr) { return i === 0 || Math.abs(o.p - arr[i - 1].p) > 0.25 * risk; }).slice(0, 6)
         .map(function (o) { return { p: o.p, n: o.n, rr: +(Math.abs(o.p - e) / risk).toFixed(1) }; });
-      if (obst[0] && (dir > 0 ? obst[0].p < tp2 : obst[0].p > tp2)) { why.push('obstacle (' + obst[0].n + ') avant TP2'); continue; }
+      /* obstacle avant 2R : un obstacle MAJEUR (zone H4, vue en H1 et H4, ou fraîche avec FVG) bloque ; un obstacle mineur (zone H1 déjà retestée, sans FVG) est noté mais n'empêche pas le trade */
+      var avant = obst.filter(function (o) { return o.p != null && o.majeur != null && (dir > 0 ? o.p < tp2 : o.p > tp2); });
+      var obstMaj = avant.some(function (o) { return o.majeur; }), obstMin = !obstMaj && avant.length > 0;
+      if (obstMaj && !ctx.garderObstacles) { why.push('obstacle majeur avant 2R'); continue; }
       var tg = sd.liq.filter(function (q) { return q.side === (dir > 0 ? 'haut' : 'bas') && (dir > 0 ? q.p > tp2 : q.p < tp2) && (!obst[0] || (dir > 0 ? q.p < obst[0].p : q.p > obst[0].p)); }).sort(function (a, b) { return dir * (a.p - b.p); });
       var tp3 = tg.length ? { p: tg[tg.length - 1].p, n: tg[tg.length - 1].name } : obst[0] ? { p: obst[0].p - dir * 0.05 * risk, n: 'avant ' + obst[0].n } : { p: e + dir * 3 * risk, n: '3R' };
       if (Math.abs(tp3.p - e) < minRR * risk * 1.2) tp3 = { p: e + dir * 3 * risk, n: '3R' };
@@ -259,7 +265,7 @@ var ENGINE = (function () {
         ema200_h1_aligne: iH.e200 ? 1 : 0, ema20_50_aligne: iH.x ? 1 : 0, ema50_h4_pente: iH.slope ? 1 : 0, ema_dans_zone: iH.inz ? 1 : 0,
         zone_asie: zone.asie ? 1 : 0, confluence_asie: !zone.asie && [asie.AH, asie.AL].some(function (p) { return p && p >= zone.lo - 0.25 * aH1 && p <= zone.hi + 0.25 * aH1; }) ? 1 : 0,
         zone_flip: zone.flip ? 1 : 0, zone_fib: fibHit ? 1 : 0, zone_ote: oteHit ? 1 : 0, fvg_m15: FH.m15, fvg_m30: FH.m30, fvg_htf_ote: FH.ote, vpin_eleve: VP && VP.pct >= 0.8 ? 1 : 0, flux_aligne: VP && VP.desequilibre * dir >= 0.08 ? 1 : 0, flux_contre: VP && VP.desequilibre * dir <= -0.08 ? 1 : 0,
-        inter_aligne: IM.aligne, inter_contre: IM.contre, smt_dxy: IM.smt, liq_proche: pool ? 1 : 0
+        inter_aligne: IM.aligne, inter_contre: IM.contre, smt_dxy: IM.smt, liq_proche: pool ? 1 : 0, obst_majeur_2r: obstMaj ? 1 : 0, obst_mineur_2r: obstMin ? 1 : 0
       };
       if (f.confluence_asie) extra.push('Zone alignée sur le haut ou le bas asiatique'), f.nb_confirmations = extra.length;
       var bad = passes(f, ctx.rules);
@@ -319,6 +325,13 @@ var ENGINE = (function () {
     var out = { fixe2: un(e + dir * 2 * R) };
     out.c1 = C[0] != null ? un(C[0]) : out.fixe2; out.c2 = C[1] != null ? un(C[1]) : out.c1; out.c3 = C[2] != null ? un(C[2]) : out.c2;
     out.mix = (out.c1 + out.c2) / 2;
+    var suivi = function (be) { var sl = s.sl, k = 0, i, fin = null;
+      for (i = 0; i < n && fin == null; i++) { var b = B[i];
+        if (dir > 0 ? b.l <= sl : b.h >= sl) { fin = (sl - e) * dir / R; break; }
+        if (dir > 0 ? b.h >= e + be * R : b.l <= e - be * R) { if ((sl - e) * dir < 0) sl = e; }
+        while (k < C.length && (dir > 0 ? b.h >= C[k] : b.l <= C[k])) { var nv = k === 0 ? e + dir * R : C[k - 1]; if ((nv - sl) * dir > 0) sl = nv; k++; } }
+      return fin != null ? fin : (n ? (B[n - 1].c - e) * dir / R : 0); };
+    out.suivi_be1 = suivi(1); out.suivi_be15 = suivi(1.5); out.suivi_be2 = suivi(2);
     var sl = s.sl, k = 0, i, fin = null, mx = 0;
     for (i = 0; i < n && fin == null; i++) { var b = B[i];
       if (dir > 0 ? b.l <= sl : b.h >= sl) { fin = (sl - e) * dir / R; break; }
@@ -334,6 +347,6 @@ var ENGINE = (function () {
   function featureVector(f) { return FEATS.map(function (k) { return +f[k] || 0; }); }
   function predict(model, f) { if (!model || !model.poids) return null; var vars = model.variables || FEATS, z = model.biais; for (var i = 0; i < vars.length; i++) z += model.poids[i] * (((+f[vars[i]] || 0) - model.moyenne[i]) / (model.ecart[i] || 1)); return isFinite(z) ? 1 / (1 + Math.exp(-z)) : null; }
 
-  return { htf: htf, passes: passes, DEFAULT_RULES: DEFAULT_RULES, FEATVER: FEATVER, rsiSeries: rsiSeries, lastBOS: lastBOS, findSetups: findSetups, simulate: simulate, FEATS: FEATS, featureVector: featureVector, predict: predict, intermarket: intermarket, etoiles: etoiles, facteurRisque: facteurRisque, fibCheck: fibCheck, fvgZoneHTF: fvgZoneHTF, vpin: vpin, sorties: sorties, liqProche: liqProche, variantesLiquidite: variantesLiquidite, DRIVERS: DRIVERS, NOMS: NOMS, idxAt: idxAt, zmove: zmove };
+  return { htf: htf, passes: passes, DEFAULT_RULES: DEFAULT_RULES, FEATVER: FEATVER, rsiSeries: rsiSeries, lastBOS: lastBOS, findSetups: findSetups, simulate: simulate, FEATS: FEATS, featureVector: featureVector, predict: predict, intermarket: intermarket, etoiles: etoiles, facteurRisque: facteurRisque, fibCheck: fibCheck, fvgZoneHTF: fvgZoneHTF, vpin: vpin, sorties: sorties, liqProche: liqProche, obstacleMajeur: obstacleMajeur, variantesLiquidite: variantesLiquidite, DRIVERS: DRIVERS, NOMS: NOMS, idxAt: idxAt, zmove: zmove };
 })();
 if (typeof module !== 'undefined') module.exports = ENGINE;
