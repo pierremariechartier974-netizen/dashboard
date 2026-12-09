@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-09T13:41:47.369Z",
+ "genere_le": "2026-12-09T13:47:31.740Z",
  "echantillons": {
   "archive": 664,
   "utilisables": 470,
@@ -839,7 +839,7 @@
   },
   "marge_retenue": 0.3,
   "choix": "attendre_sweep",
-  "precedent": "stop_au_dela"
+  "precedent": "attendre_sweep"
  },
  "sorties": {
   "qualite": {
@@ -899,15 +899,15 @@
     "plus_de_5R": 4
    },
    "retour_sortie": {
-    "r_moyen": null,
-    "total": null,
-    "max": null,
+    "r_moyen": 0.836,
+    "total": 30.9,
+    "max": 18.64,
     "plus_de_5R": 3
    },
    "retour_secu": {
-    "r_moyen": null,
-    "total": null,
-    "max": null,
+    "r_moyen": 0.825,
+    "total": 30.5,
+    "max": 18.64,
     "plus_de_5R": 3
    },
    "excursion_mediane": 1.06
@@ -927,37 +927,37 @@
     "plus_de_5R": 1
    },
    "c2": {
-    "r_moyen": 0.187,
-    "total": 27.1,
+    "r_moyen": 0.186,
+    "total": 27,
     "max": 21.27,
     "plus_de_5R": 4
    },
    "c3": {
-    "r_moyen": 0.173,
-    "total": 25.1,
+    "r_moyen": 0.172,
+    "total": 24.9,
     "max": 21.27,
     "plus_de_5R": 4
    },
    "mix": {
     "r_moyen": 0.14,
-    "total": 20.4,
+    "total": 20.3,
     "max": 19.96,
     "plus_de_5R": 3
    },
    "suivi": {
-    "r_moyen": 0.178,
-    "total": 25.8,
+    "r_moyen": 0.177,
+    "total": 25.7,
     "max": 18.64,
     "plus_de_5R": 5
    },
    "suivi_be1": {
-    "r_moyen": 0.178,
-    "total": 25.8,
+    "r_moyen": 0.177,
+    "total": 25.7,
     "max": 18.64,
     "plus_de_5R": 5
    },
    "suivi_be15": {
-    "r_moyen": 0.338,
+    "r_moyen": 0.337,
     "total": 48.9,
     "max": 18.64,
     "plus_de_5R": 8
@@ -969,15 +969,15 @@
     "plus_de_5R": 8
    },
    "retour_sortie": {
-    "r_moyen": null,
-    "total": null,
-    "max": null,
+    "r_moyen": 0.106,
+    "total": 15.2,
+    "max": 18.64,
     "plus_de_5R": 3
    },
    "retour_secu": {
-    "r_moyen": null,
-    "total": null,
-    "max": null,
+    "r_moyen": 0.121,
+    "total": 17.4,
+    "max": 18.64,
     "plus_de_5R": 3
    },
    "excursion_mediane": 0.89
@@ -991,7 +991,7 @@
    },
    "mineur": {
     "n": 42,
-    "r": 0.451
+    "r": 0.45
    },
    "majeur": {
     "n": 31,
@@ -1316,5 +1316,5 @@
   "Annonces économiques non filtrées dans le passé.",
   "Exécution simulée au cours de clôture, sans spread ni glissement ; une bougie qui touche le stop et un TP compte comme un stop."
  ],
- "duree_s": 7.8
+ "duree_s": 10.9
 }
