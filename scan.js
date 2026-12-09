@@ -95,15 +95,17 @@ function trackSuivi(s) {
   for (const b of B) {
     if (touche(b, sl)) { r = (sl - s.entree) * dir / R; ev = st === 0 ? 'stop' : st === 1 ? 'break-even' : `stop suiveur après la cible ${st - 1}`; break; }
     if (st < 1 && hit(b, s.entree + dir * BE * R)) { st = 1; sl = niveau(1); msg = `${String(BE).replace('.', ',')}R atteint : stop au break-even`; }
+    if (s.tp1_part && !s.tp1_pris && hit(b, s.entree + dir * s.tp1_r * R)) { s.tp1_pris = true; msg = `TP1 ${String(s.tp1_r).replace('.', ',')}R atteint : ${Math.round(s.tp1_part * 100)} % encaissés, le reste suit les cibles`; }
     while (st >= 1 && st - 1 < C.length && hit(b, C[st - 1].p)) {
       st++; if (st - 1 === C.length) { r = C[C.length - 1].rr; ev = `dernière cible atteinte (${C[C.length - 1].n})`; break; }
       sl = niveau(st); msg = `cible ${st - 1} (${C[st - 2].n}, ${String(C[st - 2].rr).replace('.', ',')}R) franchie : stop remonté à ${fmt(sl, IN.actifs[s.symbole].decimales || 2)}`;
     }
     if (ev) break;
   }
-  const changed = st !== (s.etapes || 0); s.etapes = st; s.stop_courant = sl;
-  if (ev) { s.statut = 'clos'; s.issue = ev; s.r = +r.toFixed(2); s.clos_le = now; return { msg: ev === 'stop' ? 'Stop touché' : ev, s }; }
-  if (now - s.t > 72 * 36e5) { const last = B[B.length - 1]; s.statut = 'clos'; s.issue = 'clôturé après 72 h'; s.r = +(last ? (last.c - s.entree) * dir / R : 0).toFixed(2); s.clos_le = now; return { msg: 'clôturé après 72 h', s }; }
+  const changed = st !== (s.etapes || 0) || (s.tp1_pris && !s.tp1_annonce); if (s.tp1_pris) s.tp1_annonce = true; s.etapes = st; s.stop_courant = sl;
+  const mix = x => s.tp1_pris ? s.tp1_part * s.tp1_r + (1 - s.tp1_part) * x : x;
+  if (ev) { s.statut = 'clos'; s.issue = ev; s.r = +mix(r).toFixed(2); s.clos_le = now; return { msg: ev === 'stop' ? 'Stop touché' : ev, s }; }
+  if (now - s.t > 72 * 36e5) { const last = B[B.length - 1]; s.statut = 'clos'; s.issue = 'clôturé après 72 h'; s.r = +mix(last ? (last.c - s.entree) * dir / R : 0).toFixed(2); s.clos_le = now; return { msg: 'clôturé après 72 h', s }; }
   if (changed) { s.nouveau_stop = sl; return { msg, s }; }
   return null;
 }
