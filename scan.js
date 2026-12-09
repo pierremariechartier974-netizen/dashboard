@@ -63,6 +63,7 @@ function newsFor(sym) {
 
 /* ---------- suivi des signaux ouverts ---------- */
 function track(s) {
+  if (s.gestion === 'suivi' && s.cibles) return trackSuivi(s);
   const A = IN.actifs[s.symbole]; if (!A) return null;
   const B = toBars(A.m5).filter(b => b.t > s.t), dir = s.sens === 'ACHAT' ? 1 : -1, hit = (b, p) => dir > 0 ? b.h >= p : b.l <= p, stop = (b, p) => dir > 0 ? b.l <= p : b.h >= p;
   let st = s.etapes || 0, sl = st >= 1 ? s.entree : s.stop, ev = null;
@@ -78,6 +79,31 @@ function track(s) {
   if (ev) { s.statut = 'clos'; s.issue = ev; s.r = +(ev === 'stop' ? -1 : R[st]).toFixed(2); s.clos_le = now; return { msg: `${ev === 'stop' ? 'Stop touché' : ev}`, s }; }
   if (now - s.t > EXPIRE_H * 36e5) { s.statut = 'clos'; s.issue = 'expiré'; s.r = +(st ? R[st] : 0).toFixed(2); s.clos_le = now; return { msg: 'signal expiré après 24 h', s }; }
   if (changed) return { msg: st === 1 ? 'TP1 atteint : stop au break-even' : 'TP2 atteint', s };
+  return null;
+}
+
+/* gestion « suivi » (choisie par le backtest) : break-even à 1R, puis stop remonté à +1R à la 1re cible, puis sur chaque cible précédente ;
+   clôture au stop, à la dernière cible, ou après 72 h */
+function trackSuivi(s) {
+  const A = IN.actifs[s.symbole]; if (!A) return null;
+  if (s.stop_initial == null) s.stop_initial = s.stop;
+  const B = toBars(A.m5).filter(b => b.t > s.t), dir = s.sens === 'ACHAT' ? 1 : -1, R = Math.abs(s.entree - s.stop_initial);
+  const C = s.cibles, hit = (b, p) => dir > 0 ? b.h >= p : b.l <= p, touche = (b, p) => dir > 0 ? b.l <= p : b.h >= p;
+  let st = s.etapes || 0, sl = s.stop_courant != null ? s.stop_courant : s.stop, ev = null, r = null, msg = null;
+  const niveau = k => k === 0 ? s.stop_initial : k === 1 ? s.entree : k === 2 ? s.entree + dir * R : C[k - 3].p;
+  for (const b of B) {
+    if (touche(b, sl)) { r = (sl - s.entree) * dir / R; ev = st === 0 ? 'stop' : st === 1 ? 'break-even' : `stop suiveur après la cible ${st - 1}`; break; }
+    if (st < 1 && hit(b, s.entree + dir * R)) { st = 1; sl = niveau(1); msg = '1R atteint : stop au break-even'; }
+    while (st >= 1 && st - 1 < C.length && hit(b, C[st - 1].p)) {
+      st++; if (st - 1 === C.length) { r = C[C.length - 1].rr; ev = `dernière cible atteinte (${C[C.length - 1].n})`; break; }
+      sl = niveau(st); msg = `cible ${st - 1} (${C[st - 2].n}, ${String(C[st - 2].rr).replace('.', ',')}R) franchie : stop remonté à ${fmt(sl, IN.actifs[s.symbole].decimales || 2)}`;
+    }
+    if (ev) break;
+  }
+  const changed = st !== (s.etapes || 0); s.etapes = st; s.stop_courant = sl;
+  if (ev) { s.statut = 'clos'; s.issue = ev; s.r = +r.toFixed(2); s.clos_le = now; return { msg: ev === 'stop' ? 'Stop touché' : ev, s }; }
+  if (now - s.t > 72 * 36e5) { const last = B[B.length - 1]; s.statut = 'clos'; s.issue = 'clôturé après 72 h'; s.r = +(last ? (last.c - s.entree) * dir / R : 0).toFixed(2); s.clos_le = now; return { msg: 'clôturé après 72 h', s }; }
+  if (changed) { s.nouveau_stop = sl; return { msg, s }; }
   return null;
 }
 
@@ -204,7 +230,10 @@ function zoneAlerts(msgs, status) {
         `Zone invalidée si clôture ${sup ? 'au-dessus de' : 'sous'} ${fmt(stop, d)}.`].filter((l, i, arr) => l !== '' || (arr[i - 1] !== '' && i > 0)).join('\n'));
       const rec = { cle: `${sym}|${dirZ}|${z.lo.toFixed(d)}`, t: now, symbole: sym, sens, entree: +P.toFixed(d), stop: +stop.toFixed(d), tp1: +tp1.toFixed(d), tp2: +tp2.toFixed(d), tp3: +tp3.toFixed(d), cible3: 'liquidité',
         lots: +lots.toFixed(lots < 1 ? 3 : 2), zone: [+z.lo.toFixed(d), +z.hi.toFixed(d)], fvg: null, decalage: A.decalage || 0, confirmations: [`${z.flip ? 'Zone flip' : sup ? 'Supply' : 'Demand'} ${z.tf} ${fmt(z.lo, d)} – ${fmt(z.hi, d)} (${ETz.n}/5)`, ...ETz.raisons, ...(E ? E.conf : [])],
-        indicateurs: IMz.lignes, v: ENGINE.FEATVER, variables: E ? E.f : FZ, etoiles: ETz.n, fenetre: IN.fenetre, compte: C.acct, usd, fin_veille: fin, type: 'ZONE', source: A.source || 'Yahoo', epic: A.epic || null, liq: sd.liq.map(q => ({ name: q.name, p: q.p })), atr: a };
+        indicateurs: IMz.lignes, v: ENGINE.FEATVER, variables: E ? E.f : FZ, etoiles: ETz.n, fenetre: IN.fenetre, compte: C.acct, usd, fin_veille: fin, type: 'ZONE', source: A.source || 'Yahoo', epic: A.epic || null, liq: sd.liq.map(q => ({ name: q.name, p: q.p })), atr: a,
+        obstacles: [...sd.zones.filter(o => o.type === (sup ? 'demand' : 'supply') && (sup ? o.hi < P : o.lo > P)).map(o => ({ p: sup ? o.hi : o.lo, n: `${o.type} ${o.tf}`, zone: 1 })),
+          ...sd.liq.filter(q => sup ? q.p < P : q.p > P).map(q => ({ p: q.p, n: q.name })),
+          ...((ctx && ctx.gamma && ctx.gamma.murs) || []).filter(w => sup ? w.prix < P : w.prix > P).map(w => ({ p: w.prix, n: 'mur gamma ' + w.name }))] };
       POTS.push(rec);
       status.actifs[sym] = `dans la zone ${sens} ${fmt(z.lo, d)} – ${fmt(z.hi, d)} : veille M1 lancée`;
       break; /* une zone à la fois par actif */
@@ -244,7 +273,8 @@ function briefing(msgs) {
   const CF = path.join(DIR, 'confirmes');
   if (fs.existsSync(CF)) for (const f of fs.readdirSync(CF)) { try { const r = JSON.parse(fs.readFileSync(path.join(CF, f), 'utf8')); if (!hist.some(h => h.cle === r.cle && h.t === r.t)) hist.push(r); } catch (e) { } }
   const toBE = [];
-  for (const s of hist.filter(x => x.statut === 'ouvert')) { const before = s.etapes || 0; const r = track(s); if (before < 1 && (s.etapes || 0) >= 1 && s.statut === 'ouvert') toBE.push(s); if (r) msgs.push(`${CFG[s.symbole].name} ${s.sens} du ${hm(s.t)} : ${r.msg}${s.statut === 'clos' ? ` (${s.r > 0 ? '+' : ''}${fmt(s.r, 2)} R)` : ''}`); }
+  const moves = [];
+  for (const s of hist.filter(x => x.statut === 'ouvert')) { const before = s.etapes || 0; const r = track(s); if (s.gestion === 'suivi') { if ((s.etapes || 0) > before && s.statut === 'ouvert') moves.push(s); } else if (before < 1 && (s.etapes || 0) >= 1 && s.statut === 'ouvert') toBE.push(s); if (r) msgs.push(`${CFG[s.symbole].name} ${s.sens} du ${hm(s.t)} : ${r.msg}${s.statut === 'clos' ? ` (${s.r > 0 ? '+' : ''}${fmt(s.r, 2)} R)` : ''}`); }
   for (const sym of IN.setups === false ? [] : IN.actifs_scannes || []) {
     const A = IN.actifs[sym]; if (!A) { status.actifs[sym] = 'bougies indisponibles'; continue; }
     const N = newsFor(sym), r = detect(sym, A, IN.contexte, N);
@@ -263,6 +293,7 @@ function briefing(msgs) {
   fs.writeFileSync(ETAT_F, JSON.stringify(ETAT));
   if (process.env.TELEGRAM_TOKEN && !process.env.TELEGRAM_CHAT_ID && !fs.existsSync(CHAT)) await tg(null);
   if (process.env.TELEGRAM_TEST === 'true') msgs.push('Test du scanner SDO : la liaison GitHub → Telegram fonctionne.');
+  try { const EX = require('./executor.js'); if (EX.ready()) for (const s of moves) { const ok = await EX.deplacerStop(s.cle, s.stop_courant); if (ok) msgs.push(`${CFG[s.symbole].name} ${s.sens} : stop déplacé à ${fmt(s.stop_courant, IN.actifs[s.symbole] ? IN.actifs[s.symbole].decimales : 2)} sur le compte démo.`); } } catch (e) { msgs.push('Déplacement du stop impossible : ' + e.message); }
   try { const EX = require('./executor.js'); if (EX.ready()) for (const s of toBE) { const n = await EX.breakEven(s.cle); if (n) msgs.push(`${CFG[s.symbole].name} ${s.sens} : TP1 atteint, stop déplacé au point d'entrée sur ${n} position(s) du compte ${EX.CONF.compte_reel ? 'réel' : 'démo'}.`); } } catch (e) { msgs.push('Break-even automatique impossible : ' + e.message); }
   for (const m of msgs) await tg(m);
   /* lance la veille M5 / M3 / M1 pour chaque setup potentiel (workflow veille.yml) */
