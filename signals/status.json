@@ -1,12 +1,12 @@
 {
- "le": 1796820920624,
- "fenetre": "session de Londres (après-midi)",
- "setups": false,
+ "le": 1796821220676,
+ "fenetre": "session de New York",
+ "setups": true,
  "actifs": {
-  "XAUUSD": "zones seulement (pas de signaux automatiques à cette heure)",
-  "EURUSD": "zones seulement (pas de signaux automatiques à cette heure)",
-  "GER40": "zones seulement (pas de signaux automatiques à cette heure)",
-  "BTCUSD": "zones seulement (pas de signaux automatiques à cette heure)"
+  "XAUUSD": "demand H4 touchée, CHoCH M5 pas encore validé ; CHoCH M5 trop ancien (plus de 30 min)",
+  "EURUSD": "CHoCH M5 trop ancien (plus de 30 min) ; aucune supply touchée",
+  "GER40": "demand H4 touchée, CHoCH M5 pas encore validé ; CHoCH M5 trop ancien (plus de 30 min)",
+  "BTCUSD": "CHoCH M5 trop ancien (plus de 30 min) ; aucune supply touchée"
  },
  "sources": {
   "BTCUSD": "Capital.com",
