@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-09T03:53:09.663Z",
+ "genere_le": "2026-12-09T04:33:00.048Z",
  "echantillons": {
   "archive": 447,
   "utilisables": 247,
@@ -392,6 +392,25 @@
    "ecart_r": 0.018
   },
   {
+   "variable": "flux_aligne",
+   "libelle": "Flux acheteur/vendeur dans le sens du trade (BTC)",
+   "avec": {
+    "n": 28,
+    "reussite": 0.286,
+    "r_moyen": 0.039,
+    "r_total": 1.08,
+    "stops": 15
+   },
+   "sans": {
+    "n": 219,
+    "reussite": 0.251,
+    "r_moyen": 0.027,
+    "r_total": 5.84,
+    "stops": 109
+   },
+   "ecart_r": 0.012
+  },
+  {
    "variable": "kz_londres",
    "libelle": "Kill zone de Londres",
    "avec": {
@@ -428,25 +447,6 @@
     "stops": 112
    },
    "ecart_r": -0.002
-  },
-  {
-   "variable": "flux_aligne",
-   "libelle": "Flux acheteur/vendeur dans le sens du trade (BTC)",
-   "avec": {
-    "n": 29,
-    "reussite": 0.276,
-    "r_moyen": 0.003,
-    "r_total": 0.08,
-    "stops": 16
-   },
-   "sans": {
-    "n": 218,
-    "reussite": 0.252,
-    "r_moyen": 0.031,
-    "r_total": 6.84,
-    "stops": 108
-   },
-   "ecart_r": -0.028
   },
   {
    "variable": "zone_fraiche",
@@ -790,18 +790,101 @@
   "stops_chasses": 6,
   "variantes": {
    "rien": 0.044,
-   "stop_au_dela": 0.073,
+   "stop_au_dela": 0.071,
    "attendre_sweep": 0.038
   },
   "sweep_manques": 25,
   "marges": {
    "0.15": -0.045,
-   "0.3": 0.073,
-   "0.5": -0.02
+   "0.3": 0.071,
+   "0.5": -0.025
   },
   "marge_retenue": 0.3,
   "choix": "stop_au_dela",
   "precedent": "stop_au_dela"
+ },
+ "sorties": {
+  "qualite": {
+   "n": 22,
+   "fixe2": {
+    "r_moyen": 0.273,
+    "total": 6,
+    "max": 2,
+    "plus_de_5R": 0
+   },
+   "c1": {
+    "r_moyen": 1.043,
+    "total": 22.9,
+    "max": 18.64,
+    "plus_de_5R": 1
+   },
+   "c2": {
+    "r_moyen": 1.214,
+    "total": 26.7,
+    "max": 21.27,
+    "plus_de_5R": 2
+   },
+   "c3": {
+    "r_moyen": 1.252,
+    "total": 27.5,
+    "max": 21.27,
+    "plus_de_5R": 2
+   },
+   "mix": {
+    "r_moyen": 1.129,
+    "total": 24.8,
+    "max": 19.96,
+    "plus_de_5R": 1
+   },
+   "suivi": {
+    "r_moyen": 1.28,
+    "total": 28.2,
+    "max": 18.64,
+    "plus_de_5R": 3
+   },
+   "excursion_mediane": 1.31
+  },
+  "etoiles_4_5": {
+   "n": 78,
+   "fixe2": {
+    "r_moyen": 0.128,
+    "total": 10,
+    "max": 2,
+    "plus_de_5R": 0
+   },
+   "c1": {
+    "r_moyen": 0.284,
+    "total": 22.2,
+    "max": 18.64,
+    "plus_de_5R": 1
+   },
+   "c2": {
+    "r_moyen": 0.25,
+    "total": 19.5,
+    "max": 21.27,
+    "plus_de_5R": 3
+   },
+   "c3": {
+    "r_moyen": 0.265,
+    "total": 20.7,
+    "max": 21.27,
+    "plus_de_5R": 3
+   },
+   "mix": {
+    "r_moyen": 0.267,
+    "total": 20.9,
+    "max": 19.96,
+    "plus_de_5R": 2
+   },
+   "suivi": {
+    "r_moyen": 0.277,
+    "total": 21.6,
+    "max": 18.64,
+    "plus_de_5R": 4
+   },
+   "excursion_mediane": 1.12
+  },
+  "choix": "suivi"
  },
  "par_actif": {
   "GER40": {
@@ -958,22 +1041,22 @@
    {
     "variable": "fvg_htf_ote",
     "libelle": "FVG M15/M30 dans l'OTE",
-    "poids": -0.274
+    "poids": -0.273
    },
    {
     "variable": "ema_dans_zone",
     "libelle": "EMA50 H1 dans la zone",
-    "poids": 0.258
+    "poids": 0.257
    },
    {
     "variable": "fvg_m15",
     "libelle": "FVG M15 non comblée dans la zone",
-    "poids": 0.247
+    "poids": 0.245
    },
    {
     "variable": "sweep_jour",
     "libelle": "Sweep PDH/PDL",
-    "poids": -0.244
+    "poids": -0.242
    },
    {
     "variable": "smt_dxy",
@@ -983,17 +1066,17 @@
    {
     "variable": "ema50_h4_pente",
     "libelle": "Pente EMA50 H4 dans le sens",
-    "poids": -0.171
+    "poids": -0.17
    },
    {
     "variable": "rsi_divergence",
     "libelle": "Divergence RSI M5",
-    "poids": 0.159
+    "poids": 0.16
    },
    {
     "variable": "zone_ote",
     "libelle": "Zone dans l'OTE Fibonacci 61,8–78,6 %",
-    "poids": -0.158
+    "poids": -0.157
    },
    {
     "variable": "sweep_semaine",
@@ -1003,7 +1086,7 @@
    {
     "variable": "inter_aligne",
     "libelle": "Intermarché aligné (DXY, taux, indices)",
-    "poids": 0.147
+    "poids": 0.148
    }
   ]
  },
@@ -1120,5 +1203,5 @@
   "Annonces économiques non filtrées dans le passé.",
   "Exécution simulée au cours de clôture, sans spread ni glissement ; une bougie qui touche le stop et un TP compte comme un stop."
  ],
- "duree_s": 10.8
+ "duree_s": 8.3
 }
