@@ -88,13 +88,13 @@ var ENGINE = (function () {
     return { hit: fibHit, ote: oteHit };
   }
   /* note en étoiles (1 à 5), calibrée sur le backtest : 4-5 étoiles = +0,33 R et +0,72 R en moyenne, 1-3 étoiles ≈ 0 R
-     1 de base (zone + réaction), +1 qualité de zone (H4, H1+H4, ou fraîche avec FVG), +1 Fibonacci, +1 structure/EMA50 H1 alignées,
+     1 de base (zone + réaction), +1 qualité de zone (H4, H1+H4, ou fraîche avec FVG), +1 Fibonacci, +1 structure H4 ou EMA200 H1 alignées,
      +1 moteur externe (intermarché, biais macro, sweep de liquidité hors PDH/PDL, mur gamma) ; -1 si la structure HTF ou l'intermarché est contre */
   function etoiles(f) {
     var n = 1, r = [];
     if (f.zone_h4 || f.zone_h1_h4 || (f.zone_fraiche && f.zone_fvg)) { n++; r.push('zone de qualité'); }
     if (f.zone_fib) { n++; r.push('Fibonacci'); }
-    if (f.htf_aligne || f.ema50_h1_aligne) { n++; r.push('tendance alignée'); }
+    if (f.htf_aligne || f.ema200_h1_aligne) { n++; r.push('tendance alignée'); } /* EMA200 H1 : meilleure que l'EMA50 en backtest (déc. 2026) */
     if (f.inter_aligne || f.biais_macro_aligne || (f.sweep && !f.sweep_jour) || f.gamma_confluence) { n++; r.push(f.inter_aligne ? 'intermarché' : f.biais_macro_aligne ? 'biais macro' : f.sweep ? 'sweep de liquidité' : 'gamma'); }
     if (f.inter_contre || f.htf_contre) { n--; r.push(f.inter_contre ? 'intermarché contre (−1)' : 'structure HTF contre (−1)'); }
     n = Math.max(1, Math.min(5, n));
@@ -137,6 +137,16 @@ var ENGINE = (function () {
       });
     });
     return r;
+  }
+
+  /* risque réduit de moitié (0,5 %) sur les trades plus fragiles en backtest : contre la structure H4, contre l'EMA200 H1,
+     ou avec une liquidité non prise collée au stop (4-5 étoiles : −0,53 R contre-tendance, −0,05 R liquidité collée, contre +0,15 à +0,21 R sinon) */
+  function facteurRisque(f, liqCollee) {
+    var r = [];
+    if (f.htf_contre) r.push('contre la structure H4');
+    if (f.ema200_h1_aligne === 0) r.push('contre l\'EMA200 H1');
+    if (liqCollee || f.liq_proche) r.push('liquidité non prise près du stop');
+    return { facteur: r.length ? 0.5 : 1, raisons: r };
   }
 
   function findSetups(m5, sd, ctx) {
@@ -272,6 +282,6 @@ var ENGINE = (function () {
   function featureVector(f) { return FEATS.map(function (k) { return +f[k] || 0; }); }
   function predict(model, f) { if (!model || !model.poids) return null; var vars = model.variables || FEATS, z = model.biais; for (var i = 0; i < vars.length; i++) z += model.poids[i] * (((+f[vars[i]] || 0) - model.moyenne[i]) / (model.ecart[i] || 1)); return isFinite(z) ? 1 / (1 + Math.exp(-z)) : null; }
 
-  return { htf: htf, passes: passes, DEFAULT_RULES: DEFAULT_RULES, FEATVER: FEATVER, rsiSeries: rsiSeries, lastBOS: lastBOS, findSetups: findSetups, simulate: simulate, FEATS: FEATS, featureVector: featureVector, predict: predict, intermarket: intermarket, etoiles: etoiles, fibCheck: fibCheck, fvgZoneHTF: fvgZoneHTF, liqProche: liqProche, variantesLiquidite: variantesLiquidite, DRIVERS: DRIVERS, NOMS: NOMS, idxAt: idxAt, zmove: zmove };
+  return { htf: htf, passes: passes, DEFAULT_RULES: DEFAULT_RULES, FEATVER: FEATVER, rsiSeries: rsiSeries, lastBOS: lastBOS, findSetups: findSetups, simulate: simulate, FEATS: FEATS, featureVector: featureVector, predict: predict, intermarket: intermarket, etoiles: etoiles, facteurRisque: facteurRisque, fibCheck: fibCheck, fvgZoneHTF: fvgZoneHTF, liqProche: liqProche, variantesLiquidite: variantesLiquidite, DRIVERS: DRIVERS, NOMS: NOMS, idxAt: idxAt, zmove: zmove };
 })();
 if (typeof module !== 'undefined') module.exports = ENGINE;

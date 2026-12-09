@@ -179,7 +179,7 @@ function zoneAlerts(msgs, status) {
       const IMz = ENGINE.intermarket(sym, toBars(A.m5), dirZ, null, CORR), bz = ctx && ctx.biais ? ctx.biais.score : 0;
       const gz = ctx && ctx.gamma ? ctx.gamma.murs.find(w => (sup ? w.name[0] === 'R' : w.name[0] === 'S') && w.prix >= z.lo - 0.15 * sd.atrD && w.prix <= z.hi + 0.15 * sd.atrD) : null;
       const FZ = ({ zone_h4: z.tf === 'H4' ? 1 : 0, zone_h1_h4: z.multi ? 1 : 0, zone_fraiche: z.fresh ? 1 : 0, zone_fvg: z.fvg ? 1 : 0, zone_fib: FB.hit ? 1 : 0, htf_aligne: b4 === dirZ ? 1 : 0, htf_contre: b4 === -dirZ ? 1 : 0,
-        ema50_h1_aligne: I ? (dirZ > 0 ? P > I.ema50 : P < I.ema50) ? 1 : 0 : 0, inter_aligne: IMz.aligne, inter_contre: IMz.contre, biais_macro_aligne: bz * dirZ >= 0.35 ? 1 : 0, gamma_confluence: gz ? 1 : 0, achat: dirZ > 0 ? 1 : 0, zone_flip: z.flip ? 1 : 0 });
+        ema50_h1_aligne: I ? (dirZ > 0 ? P > I.ema50 : P < I.ema50) ? 1 : 0 : 0, ema200_h1_aligne: I ? (dirZ > 0 ? P > I.ema200 : P < I.ema200) ? 1 : 0 : 0, inter_aligne: IMz.aligne, inter_contre: IMz.contre, biais_macro_aligne: bz * dirZ >= 0.35 ? 1 : 0, gamma_confluence: gz ? 1 : 0, achat: dirZ > 0 ? 1 : 0, zone_flip: z.flip ? 1 : 0 });
       const ETz = ENGINE.etoiles(FZ);
       if (ETz.n < MIN_ETOILES) continue;
       ETAT[`ep|${sym}|${z.type}|${z.lo.toFixed(d)}|${z.hi.toFixed(d)}`] = { entree: now };

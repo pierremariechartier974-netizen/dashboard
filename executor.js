@@ -19,7 +19,7 @@ function guards(sig, now) {
   /* compteurs remis à zéro à minuit, heure de La Réunion : seuls les trades clôturés aujourd'hui comptent */
   const last = done.filter(h => jour(h.clos_le) === jour(now)).slice(-CONF.stop_apres_sl_consecutifs);
   if (last.length === CONF.stop_apres_sl_consecutifs && last.every(h => h.issue === 'stop')) return `${CONF.stop_apres_sl_consecutifs} stops consécutifs aujourd'hui : arrêt pour la journée (ta règle)`;
-  const rJour = done.filter(h => jour(h.clos_le) === jour(now)).reduce((a, h) => a + h.r, 0);
+  const rJour = done.filter(h => jour(h.clos_le) === jour(now)).reduce((a, h) => a + h.r * (h.risque_facteur || 1), 0);
   if (rJour * CONF.risque_pct <= -CONF.perte_max_jour_pct) return `perte du jour (${(rJour * CONF.risque_pct).toFixed(1)} %) au niveau de la limite de ${CONF.perte_max_jour_pct} %`;
   const lock = (sig.annonces || []).find(a => now >= a - 30 * 6e4 && now <= a + 15 * 6e4); if (lock) return 'annonce économique forte proche';
   if (ex.some(e => e.cle === sig.cle)) return 'signal déjà exécuté';
@@ -56,7 +56,7 @@ async function execute(sig, plan, now = Date.now()) {
 async function executeCapital(sig, plan, now) {
   if (!CAPX.estDemo() || CONF.compte_reel) return { ok: false, msg: 'Capital.com : exécution limitée au compte démo' };
   if (!sig.epic) return { ok: false, msg: 'marché Capital.com inconnu pour ce signal (scan sur une autre source)' };
-  const acc = await CAPX.compte(), dir = sig.sens === 'ACHAT' ? 1 : -1, risque = acc.solde * CONF.risque_pct / 100, eurusd = sig.eurusd || 1.08;
+  const acc = await CAPX.compte(), dir = sig.sens === 'ACHAT' ? 1 : -1, risque = acc.solde * CONF.risque_pct / 100 * (sig.risque_facteur || 1), eurusd = sig.eurusd || 1.08;
   const d = sig.symbole === 'EURUSD' ? 5 : sig.symbole === 'BTCUSD' ? 0 : sig.symbole === 'GER40' ? 1 : 2, tick = Math.pow(10, -d);
   let stop = plan.sl, notes = [], c = null, T = null, px = null, R = null, tp = null, fx = 1;
   /* jusqu'à 4 essais : si Capital.com impose une distance minimale de stop ou de TP (stop garanti notamment), on élargit le stop
@@ -86,7 +86,7 @@ async function executeCapital(sig, plan, now) {
     dealId: deal.dealId || c.dealId, dealReference: c.dealReference, garanti: !!c.garanti, risque: +(T.taille * R * fx).toFixed(2), devise: acc.devise, solde: acc.solde, notes };
   const ex = readJ(LOG, []); ex.push(rec); fs.writeFileSync(LOG, JSON.stringify(ex.slice(-300), null, 1));
   const lotTxt = sig.symbole === 'EURUSD' ? ` (${(T.taille / 100000).toFixed(2)} lot)` : sig.symbole === 'XAUUSD' ? ` (${(T.taille / 100).toFixed(3)} lot de 100 oz)` : '';
-  return { ok: true, rec, msg: `${sig.sens} ${T.taille}${lotTxt} ${sig.epic} à ${rec.prix}, stop ${rec.stop}, TP ${tp} (${CONF.tp_r || 2}R), risque ≈ ${rec.risque} ${acc.devise} (${CONF.risque_pct} % de ${acc.solde.toFixed(0)} ${acc.devise})${c.garanti ? ', stop garanti (imposé par le compte)' : ''}${notes.length ? '. ' + notes.join(' ; ') : ''}` };
+  return { ok: true, rec, msg: `${sig.sens} ${T.taille}${lotTxt} ${sig.epic} à ${rec.prix}, stop ${rec.stop}, TP ${tp} (${CONF.tp_r || 2}R), risque ≈ ${rec.risque} ${acc.devise} (${CONF.risque_pct * (sig.risque_facteur || 1)} % de ${acc.solde.toFixed(0)} ${acc.devise})${c.garanti ? ', stop garanti (imposé par le compte)' : ''}${notes.length ? '. ' + notes.join(' ; ') : ''}` };
 }
 
 /* après le TP1 : stop au point d'entrée sur les positions restantes */

@@ -16,7 +16,7 @@ function limiteJour() {
   const jour = t => new Date(t).toLocaleDateString('fr-FR', { timeZone: 'Indian/Reunion' }), auj = jour(Date.now());
   let H = []; try { H = JSON.parse(fs.readFileSync(path.join('signals', 'history.json'), 'utf8')); } catch (e) { }
   try { for (const f of fs.readdirSync(path.join('signals', 'confirmes'))) { const r = JSON.parse(fs.readFileSync(path.join('signals', 'confirmes', f), 'utf8')); if (!H.some(x => x.cle === r.cle && x.t === r.t)) H.push(r); } } catch (e) { }
-  const perte = H.filter(x => x.statut === 'clos' && x.clos_le && jour(x.clos_le) === auj).reduce((a, x) => a + (+x.r || 0), 0);
+  const perte = H.filter(x => x.statut === 'clos' && x.clos_le && jour(x.clos_le) === auj).reduce((a, x) => a + (+x.r || 0) * (x.risque_facteur || 1), 0);
   const ouvert = H.filter(x => x.statut === 'ouvert' && !x.etapes && Date.now() - x.t < 24 * 36e5).length;
   return { perte, ouvert, bloque: perte - ouvert - 1 <= -3 + 1e-9 };
 }
@@ -168,6 +168,12 @@ function choch(B, from, k = 2) {
           if (pool && GESTION === 'stop_au_dela') { sl = pool.p - dir * MARGE * S.atr; noteLiq = `Stop placé au-delà de la liquidité ${NOMLIQ[pool.name] || pool.name} (${fmt(pool.p)}) pour éviter la mèche qui chasse les stops`; }
         }
         if (POOLWAIT) noteLiq = `Entrée après le sweep de la liquidité ${NOMLIQ[POOLWAIT.name] || POOLWAIT.name} (${fmt(POOLWAIT.p)})`;
+        /* risque réduit (0,5 %) si contre-tendance ou liquidité collée au stop */
+        const V0 = S.variables || {}, RF = { facteur: 1, raisons: [] };
+        if (V0.htf_contre) RF.raisons.push('contre la structure H4');
+        if (V0.ema200_h1_aligne === 0) RF.raisons.push('contre l\'EMA200 H1');
+        if (noteLiq && !POOLWAIT) RF.raisons.push('liquidité non prise près du stop');
+        if (RF.raisons.length) RF.facteur = 0.5;
         e = +e.toFixed(d); sl = +sl.toFixed(d);
         const COMPTES = [{ nom: 'Upcomers 5 000 $', cap: 5000 }];
         let AUTO = false; try { const C = JSON.parse(fs.readFileSync('execution.json', 'utf8')); AUTO = !!C.actif && (C.actifs_autorises || []).includes(S.symbole); } catch (err) { }
@@ -180,7 +186,7 @@ function choch(B, from, k = 2) {
         await tg([`${dir > 0 ? '🟢🟢 BUY NOW 🟢🟢' : '🔴🔴 SELL NOW 🔴🔴'}`, `${nm} (${S.symbole}) : ${dir > 0 ? 'ACHÈTE' : 'VENDS'} MAINTENANT`, 'Confirmé en M1', '',
           `Entrée ≈ ${fmt(e)}`, `Stop ${fmt(sl)} (écart ${fmt(risk)})`,
           `TP1 ${fmt(tp1)} : 1R, 25 % puis break-even`, `TP2 ${fmt(tp2)} : ${rr(tp2).toFixed(1).replace('.', ',')}R, 50 à 60 %`, tp3 ? `TP3 ${fmt(tp3)} : ${rr(tp3).toFixed(1).replace('.', ',')}R${S.cible3 ? ' (' + S.cible3 + ')' : ''}, reliquat` : 'TP3 : laisse courir le reliquat sur la prochaine liquidité',
-          ...(lots && S.usd ? ['Taille pour 1 % de risque :', ...COMPTES.filter(c => !c.seul || c.seul === S.symbole).map(c => { const l = lots * (c.cap / 100) / S.usd; return `• ${c.nom} : ${l.toFixed(l < 1 ? 3 : 2)} lot`; }),
+          ...(lots && S.usd ? [RF.facteur < 1 ? `Taille pour ${String(RF.facteur).replace(".", ",")} % de risque (réduite : ${RF.raisons.join(', ')}) :` : 'Taille pour 1 % de risque :', ...COMPTES.filter(c => !c.seul || c.seul === S.symbole).map(c => { const l = lots * (c.cap / 100) / S.usd * RF.facteur; return `• ${c.nom} : ${l.toFixed(l < 1 ? 3 : 2)} lot`; }),
             ...(AUTO ? [`• Démo Capital.com : taille calculée sur son solde réel et passée par le bot (voir message 🤖)`] : [])] : lots ? [`Taille ≈ ${lots.toFixed(lots < 1 ? 3 : 2)} lot pour 1 % de risque${S.compte ? ' (' + S.compte + ')' : ''}`] : ['Taille : 1 % de risque sur cet écart de stop']), '',
           `Confirmation : CHoCH M1 ${dir < 0 ? 'sous' : 'au-dessus de'} ${fmt(c1.lvl)} après ${dir < 0 ? 'le plus haut' : 'le plus bas'} ${fmt(c1.extreme)} · M3 ${c3 ? 'oui' : 'pas encore'} · M5 ${c5 ? 'oui' : 'pas encore'}.`,
           ...(noteLiq ? ['⚠️ ' + noteLiq] : []),
@@ -188,7 +194,7 @@ function choch(B, from, k = 2) {
           ...(S.confirmations || []).map(c => '• ' + c),
           SOURCE === 'OANDA' || SOURCE === 'Swissquote' || SOURCE === 'Capital.com' ? `Prix ${SOURCE} en temps réel : vérifie l\'écart avec ta plateforme avant d\'entrer.` : 'Prix Yahoo en différé : vérifie sur ta plateforme avant d\'entrer.'].join('\n'));
         /* enregistre le signal confirmé : le scanner le suit (TP, break-even, stop) et l'apprentissage l'utilise */
-        const rec = { ...S, t: B[c1.i].t + 6e4, t_potentiel: S.t, entree: pr(e), stop: pr(sl), tp1: pr(tp1), tp2: pr(tp2), tp3: pr(tp3 || tp2), lots: lots ? +lots.toFixed(lots < 1 ? 3 : 2) : S.lots, confirme: { m1: true, m3: !!c3, m5: !!c5 }, statut: 'ouvert', etapes: 0 };
+        const rec = { ...S, risque_facteur: RF.facteur, t: B[c1.i].t + 6e4, t_potentiel: S.t, entree: pr(e), stop: pr(sl), tp1: pr(tp1), tp2: pr(tp2), tp3: pr(tp3 || tp2), lots: lots ? +lots.toFixed(lots < 1 ? 3 : 2) : S.lots, confirme: { m1: true, m3: !!c3, m5: !!c5 }, statut: 'ouvert', etapes: 0 };
         delete rec.annonces;
         try { fs.mkdirSync(path.join('signals', 'confirmes'), { recursive: true }); fs.writeFileSync(path.join('signals', 'confirmes', String(S.cle).replace(/[^A-Za-z0-9._-]+/g, '_') + '_' + rec.t + '.json'), JSON.stringify(rec, null, 1)); } catch (err) { console.error(err.message); }
         try {
