@@ -27,10 +27,10 @@ var ENGINE = (function () {
     return { rsi: r[r.length - 1], ema20: emaLast(c1, 20), ema50: emaLast(c1, 50), ema200: emaLast(c1, 200), pente_h4: e4now - e4prev }; }
   var DEFAULT_RULES = [{ v: 'fvg_m5', val: 1 }, { v: 'sweep_jour', val: 0 }];
   function passes(f, rules) { for (var i = 0; i < (rules || DEFAULT_RULES).length; i++) { var r = (rules || DEFAULT_RULES)[i]; if ((+f[r.v] || 0) !== r.val) return r; } return null; }
-  var FEATVER = 6;
+  var FEATVER = 7;
   var FEATS = ['achat', 'zone_h4', 'zone_fraiche', 'zone_fvg', 'zone_h1_h4', 'zone_qualite', 'sweep', 'sweep_asie', 'sweep_jour', 'sweep_semaine', 'sweep_eq',
     'fvg_m5', 'htf_aligne', 'htf_contre', 'biais_macro_aligne', 'gamma_confluence', 'kz_londres', 'kz_us', 'session_asie', 'stop_atr', 'vol_jour_pct', 'penetration', 'nb_confirmations',
-    'rsi_m5_extreme', 'rsi_divergence', 'rsi_h1_pullback', 'ema50_h1_aligne', 'ema200_h1_aligne', 'ema20_50_aligne', 'ema50_h4_pente', 'ema_dans_zone', 'zone_asie', 'confluence_asie', 'zone_flip', 'zone_fib', 'zone_ote', 'inter_aligne', 'inter_contre', 'smt_dxy', 'liq_proche'];
+    'rsi_m5_extreme', 'rsi_divergence', 'rsi_h1_pullback', 'ema50_h1_aligne', 'ema200_h1_aligne', 'ema20_50_aligne', 'ema50_h4_pente', 'ema_dans_zone', 'zone_asie', 'confluence_asie', 'zone_flip', 'zone_fib', 'zone_ote', 'inter_aligne', 'inter_contre', 'smt_dxy', 'liq_proche', 'fvg_m15', 'fvg_m30', 'fvg_htf_ote'];
 
 
   /* ---------- intermarché : DXY, taux 10 ans US, S&P 500, Nasdaq ----------
@@ -111,6 +111,34 @@ var ENGINE = (function () {
     return best;
   }
 
+  /* FVG M15 / M30 non comblées (à partir des bougies M5), et leur position dans l'OTE d'une jambe dans le sens du trade */
+  function bucket(B, mins) {
+    var out = [], ms = mins * 6e4, cur = null;
+    B.forEach(function (b) { var k = Math.floor(b.t / ms) * ms; if (!cur || cur.t !== k) { cur = { t: k, o: b.o, h: b.h, l: b.l, c: b.c }; out.push(cur); } else { cur.h = Math.max(cur.h, b.h); cur.l = Math.min(cur.l, b.l); cur.c = b.c; } });
+    return out;
+  }
+  function fvgsHTF(B, mins, dir) {
+    var X = bucket(B, mins), out = [], i, j;
+    for (i = Math.max(2, X.length - 80); i < X.length - 1; i++) {
+      var lo = dir > 0 ? X[i - 2].h : X[i].h, hi = dir > 0 ? X[i].l : X[i - 2].l;
+      if (hi <= lo) continue;
+      var plein = false; for (j = i + 1; j < X.length; j++) if (dir > 0 ? X[j].l <= lo : X[j].h >= hi) { plein = true; break; }
+      if (!plein) out.push({ lo: lo, hi: hi, tf: 'M' + mins });
+    }
+    return out;
+  }
+  function fvgZoneHTF(B, zone, dir, sd, a) {
+    var r = { m15: 0, m30: 0, ote: 0 };
+    [15, 30].forEach(function (mn) {
+      fvgsHTF(B, mn, dir).forEach(function (g) {
+        if (g.lo > zone.hi + 0.1 * a || g.hi < zone.lo - 0.1 * a) return;
+        r['m' + mn] = 1;
+        if (fibCheck(g, dir, sd).ote) r.ote = 1;
+      });
+    });
+    return r;
+  }
+
   function findSetups(m5, sd, ctx) {
     var why = [], cands = [], n = m5.length, W = 24, aH1 = sd.atr, aD = sd.atrD, P = m5[n - 1].c, minRR = ctx.minRR || 2;
     var walls = ctx.walls || [], mb = ctx.mb || 0, hbias = ctx.bias4 || ctx.bias1 || 0;
@@ -138,7 +166,7 @@ var ENGINE = (function () {
       if (ch < n - 6) { why.push('CHoCH M5 trop ancien (plus de 30 min)'); continue; }
       if (dir > 0 ? P < lvl - 0.2 * aH1 : P > lvl + 0.2 * aH1) { why.push('CHoCH effacé'); continue; }
       /* Fibonacci : la zone doit se trouver dans le retracement 50–88,6 % (OTE 61,8–78,6 %) d'une jambe H1 ou H4 dans le sens du trade */
-      var FB = fibCheck(zone, dir, sd), fibHit = FB.hit, oteHit = FB.ote;
+      var FB = fibCheck(zone, dir, sd), fibHit = FB.hit, oteHit = FB.ote, FH = fvgZoneHTF(ctx.m5long || m5, zone, dir, sd, aH1);
       if (zone.flip && !fibHit) { why.push('zone flip ' + zone.tf + ' touchée mais hors retracement Fibonacci'); continue; }
       var conf = [zone.asie ? 'Réaction au ' + zone.nom + ' (' + (dir > 0 ? asie.AL : asie.AH) + ')' : (zone.flip ? 'Prix dans zone flip ' + zone.tf + ' (ancienne ' + zone.origine + ' cassée, devenue ' + (dir > 0 ? 'support' : 'résistance') + ')' : 'Prix dans ' + (dir > 0 ? 'demand ' : 'supply ') + zone.tf + (zone.fresh ? ' fraîche' : '')) + ' (' + zone.lo + ' – ' + zone.hi + ')', 'CHoCH M5 ' + (dir > 0 ? 'au-dessus de ' : 'sous ') + lvl], extra = [];
       var liq = null;
@@ -193,7 +221,7 @@ var ENGINE = (function () {
         session_asie: hr >= 4 && hr < 11 ? 1 : 0, rsi_m5_extreme: rExt ? 1 : 0, rsi_divergence: rDiv ? 1 : 0, rsi_h1_pullback: iH.pull ? 1 : 0, ema50_h1_aligne: iH.e50 ? 1 : 0,
         ema200_h1_aligne: iH.e200 ? 1 : 0, ema20_50_aligne: iH.x ? 1 : 0, ema50_h4_pente: iH.slope ? 1 : 0, ema_dans_zone: iH.inz ? 1 : 0,
         zone_asie: zone.asie ? 1 : 0, confluence_asie: !zone.asie && [asie.AH, asie.AL].some(function (p) { return p && p >= zone.lo - 0.25 * aH1 && p <= zone.hi + 0.25 * aH1; }) ? 1 : 0,
-        zone_flip: zone.flip ? 1 : 0, zone_fib: fibHit ? 1 : 0, zone_ote: oteHit ? 1 : 0,
+        zone_flip: zone.flip ? 1 : 0, zone_fib: fibHit ? 1 : 0, zone_ote: oteHit ? 1 : 0, fvg_m15: FH.m15, fvg_m30: FH.m30, fvg_htf_ote: FH.ote,
         inter_aligne: IM.aligne, inter_contre: IM.contre, smt_dxy: IM.smt, liq_proche: pool ? 1 : 0
       };
       if (f.confluence_asie) extra.push('Zone alignée sur le haut ou le bas asiatique'), f.nb_confirmations = extra.length;
@@ -244,6 +272,6 @@ var ENGINE = (function () {
   function featureVector(f) { return FEATS.map(function (k) { return +f[k] || 0; }); }
   function predict(model, f) { if (!model || !model.poids) return null; var vars = model.variables || FEATS, z = model.biais; for (var i = 0; i < vars.length; i++) z += model.poids[i] * (((+f[vars[i]] || 0) - model.moyenne[i]) / (model.ecart[i] || 1)); return isFinite(z) ? 1 / (1 + Math.exp(-z)) : null; }
 
-  return { htf: htf, passes: passes, DEFAULT_RULES: DEFAULT_RULES, FEATVER: FEATVER, rsiSeries: rsiSeries, lastBOS: lastBOS, findSetups: findSetups, simulate: simulate, FEATS: FEATS, featureVector: featureVector, predict: predict, intermarket: intermarket, etoiles: etoiles, fibCheck: fibCheck, liqProche: liqProche, variantesLiquidite: variantesLiquidite, DRIVERS: DRIVERS, NOMS: NOMS, idxAt: idxAt, zmove: zmove };
+  return { htf: htf, passes: passes, DEFAULT_RULES: DEFAULT_RULES, FEATVER: FEATVER, rsiSeries: rsiSeries, lastBOS: lastBOS, findSetups: findSetups, simulate: simulate, FEATS: FEATS, featureVector: featureVector, predict: predict, intermarket: intermarket, etoiles: etoiles, fibCheck: fibCheck, fvgZoneHTF: fvgZoneHTF, liqProche: liqProche, variantesLiquidite: variantesLiquidite, DRIVERS: DRIVERS, NOMS: NOMS, idxAt: idxAt, zmove: zmove };
 })();
 if (typeof module !== 'undefined') module.exports = ENGINE;
