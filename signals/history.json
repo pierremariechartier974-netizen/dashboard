@@ -970,5 +970,46 @@
   "issue": "break-even",
   "r": 0,
   "clos_le": 1796827221538
+ },
+ {
+  "cle": "2026-12-09|newyork|EURUSD",
+  "type": "OR",
+  "t": 1796827860000,
+  "symbole": "EURUSD",
+  "sens": "VENTE",
+  "entree": 1.08795,
+  "stop": 1.08852,
+  "tp1": 1.08738,
+  "tp2": 1.08681,
+  "tp3": 1.08681,
+  "cible3": "extension de l'OR",
+  "lots": 0.875,
+  "zone": [
+   1.08814,
+   1.08831
+  ],
+  "fvg": null,
+  "decalage": 0,
+  "confirmations": [
+   "OPR (ouverture de New York) : impulsion baissière",
+   "Retour au 50 % (1,08818)"
+  ],
+  "fenetre": "ouverture de New York",
+  "statut": "ouvert",
+  "etapes": 1,
+  "v": 9,
+  "compte": "Upcomers 5 000 $",
+  "usd": 50,
+  "fin_veille": 1796835021280,
+  "eurusd": 1.08861,
+  "gestion": "partiels",
+  "be_r": 1.5,
+  "risque_facteur": 1,
+  "t_potentiel": 1796827821280,
+  "confirme": {
+   "m1": true,
+   "m3": false,
+   "m5": false
+  }
  }
 ]
