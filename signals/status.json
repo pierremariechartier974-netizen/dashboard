@@ -1,19 +1,19 @@
 {
- "le": 1796892620600,
+ "le": 1796892920864,
  "fenetre": "kill zone de Londres",
  "setups": true,
  "actifs": {
   "XAUUSD": "demand H4 touchée, CHoCH M5 pas encore validé ; aucune supply touchée",
-  "EURUSD": "aucune demand touchée ; CHoCH M5 trop ancien (plus de 30 min)",
+  "EURUSD": "demand H4 touchée, CHoCH M5 pas encore validé ; CHoCH M5 trop ancien (plus de 30 min)",
   "GER40": "demand H4 touchée, CHoCH M5 pas encore validé ; aucune supply touchée",
   "BTCUSD": "demand H4 touchée, CHoCH M5 pas encore validé ; aucune supply touchée",
   "USOIL": "demand H4 touchée, CHoCH M5 pas encore validé ; CHoCH M5 trop ancien (plus de 30 min)",
-  "AUDUSD": "aucune demand touchée ; CHoCH M5 trop ancien (plus de 30 min)"
+  "AUDUSD": "aucune demand touchée ; aucune supply touchée"
  },
  "sources": {
-  "AUDUSD": "Capital.com",
-  "BTCUSD": "Capital.com",
-  "EURUSD": "Capital.com",
+  "AUDUSD": "Yahoo",
+  "BTCUSD": "Yahoo",
+  "EURUSD": "Yahoo + Swissquote (prix en direct)",
   "GER40": "Capital.com",
   "USOIL": "Capital.com",
   "XAUUSD": "Capital.com"
