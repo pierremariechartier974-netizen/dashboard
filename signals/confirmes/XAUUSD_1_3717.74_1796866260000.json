@@ -1,0 +1,186 @@
+{
+ "cle": "XAUUSD|1|3717.74",
+ "t": 1796866260000,
+ "symbole": "XAUUSD",
+ "sens": "ACHAT",
+ "entree": 3792.16,
+ "stop": 3774.29,
+ "tp1": 3810.03,
+ "tp2": 3830.68,
+ "tp3": 3941.96,
+ "cible3": "liquidité",
+ "lots": 0.028,
+ "zone": [
+  3717.74,
+  3799.02
+ ],
+ "fvg": null,
+ "decalage": 0,
+ "confirmations": [
+  "Demand H4 3 717,74 – 3 799,02 (4/5)",
+  "zone de qualité",
+  "Fibonacci",
+  "tendance alignée",
+  "gamma",
+  "intermarché contre (−1)"
+ ],
+ "indicateurs": [
+  "DXY +0,07 % sur 1 h, corrélation -0,46 : défavorable",
+  "Taux 10 ans US en baisse sur 1 h, corrélation -0,11 : lien faible en ce moment",
+  "S&P 500 -0,76 % sur 1 h, corrélation 0,40 : défavorable"
+ ],
+ "v": 9,
+ "variables": {
+  "vpin_eleve": 0,
+  "flux_aligne": 0,
+  "flux_contre": 0,
+  "zone_h4": 1,
+  "zone_h1_h4": 1,
+  "zone_fraiche": 1,
+  "zone_fvg": 0,
+  "zone_fib": 1,
+  "htf_aligne": 1,
+  "htf_contre": 0,
+  "ema50_h1_aligne": 1,
+  "ema200_h1_aligne": 1,
+  "inter_aligne": 0,
+  "inter_contre": 1,
+  "biais_macro_aligne": 0,
+  "gamma_confluence": 1,
+  "achat": 1,
+  "zone_flip": 0
+ },
+ "etoiles": 4,
+ "fenetre": "session asiatique",
+ "compte": "Upcomers 5 000 $",
+ "usd": 50,
+ "fin_veille": 1796889600000,
+ "type": "ZONE",
+ "source": "Capital.com",
+ "epic": "GOLD",
+ "liq": [
+  {
+   "name": "PDH",
+   "p": 3854.39
+  },
+  {
+   "name": "PDL",
+   "p": 3717.74
+  },
+  {
+   "name": "PWH",
+   "p": 3818.43
+  },
+  {
+   "name": "PWL",
+   "p": 3570.83
+  },
+  {
+   "name": "AH",
+   "p": 3830.68
+  },
+  {
+   "name": "AL",
+   "p": 3801.59
+  },
+  {
+   "name": "EQL",
+   "p": 3630.71
+  }
+ ],
+ "atr": 26.50780930673974,
+ "obstacles": [
+  {
+   "p": 3859.56,
+   "n": "supply H1",
+   "zone": 1,
+   "majeur": true
+  },
+  {
+   "p": 3913.78,
+   "n": "supply H1",
+   "zone": 1,
+   "majeur": true
+  },
+  {
+   "p": 3941.96,
+   "n": "supply H1",
+   "zone": 1,
+   "majeur": false
+  },
+  {
+   "p": 3854.39,
+   "n": "PDH"
+  },
+  {
+   "p": 3818.43,
+   "n": "PWH"
+  },
+  {
+   "p": 3830.68,
+   "n": "AH"
+  },
+  {
+   "p": 3801.59,
+   "n": "AL"
+  },
+  {
+   "p": 3893.27,
+   "n": "mur gamma R1"
+  },
+  {
+   "p": 4001.42,
+   "n": "mur gamma R2"
+  },
+  {
+   "p": 4325.86,
+   "n": "mur gamma R3"
+  }
+ ],
+ "eurusd": 1.08873,
+ "gestion": "suivi",
+ "be_r": 1.5,
+ "tp1_r": 2,
+ "tp1_part": 0.25,
+ "cibles": [
+  {
+   "p": 3830.68,
+   "n": "haut asiatique",
+   "rr": 2.2
+  },
+  {
+   "p": 3854.39,
+   "n": "plus haut d'hier",
+   "rr": 3.5
+  },
+  {
+   "p": 3859.56,
+   "n": "supply H1",
+   "rr": 3.8
+  },
+  {
+   "p": 3893.27,
+   "n": "mur gamma R1",
+   "rr": 5.7
+  },
+  {
+   "p": 3913.78,
+   "n": "supply H1",
+   "rr": 6.8
+  },
+  {
+   "p": 3941.96,
+   "n": "supply H1",
+   "rr": 8.4
+  }
+ ],
+ "risque_facteur": 1,
+ "t_potentiel": 1796865321001,
+ "confirme": {
+  "m1": true,
+  "m3": false,
+  "m5": false
+ },
+ "statut": "ouvert",
+ "etapes": 0
+}

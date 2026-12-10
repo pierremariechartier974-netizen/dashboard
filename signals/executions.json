@@ -45,5 +45,30 @@
   "notes": [
    "stop élargi de 25859.1 à 25862.8 (distance minimale imposée par Capital.com), taille réduite pour rester à 1 %"
   ]
+ },
+ {
+  "cle": "XAUUSD|1|3717.74",
+  "signal_t": 1796866260000,
+  "t": 1796866315712,
+  "symbole": "XAUUSD",
+  "sens": "ACHAT",
+  "broker": "capital",
+  "compte": "334380963688952094",
+  "epic": "GOLD",
+  "entree_prevue": 3792.16,
+  "prix": 3794.16,
+  "stop": 3774.29,
+  "stop_signal": 3774.29,
+  "tp": 3941.96,
+  "taille": 2.45,
+  "dealId": "00000000-7a2b-f9b3-04a3-f5b70055311e",
+  "dealReference": "o_250f08ff-6ff0-45d8-bf06-65a92ee53452",
+  "garanti": true,
+  "dealIdTP1": "00000000-7a2b-f9c3-04a3-f5b70055311e",
+  "tailleTP1": 0.61,
+  "risque": 49.96,
+  "devise": "USD",
+  "solde": 5000,
+  "notes": []
  }
 ]
