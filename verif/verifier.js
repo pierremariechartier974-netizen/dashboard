@@ -41,6 +41,7 @@ check('scan : 60 min avant une annonce', /NEWS_BEFORE = 60/.test(SC));
   for (const s of syms) for (const [nom, ok] of [['scan_fetch', SF.includes(`"${s}": (`)], ['backtest_fetch', BF.includes(`"${s}": (`)], ['capital.py', CP.includes(`"${s}": ([`)], ['veille', new RegExp(`${s}: \\['`).test(V)], ['corrélations', new RegExp(`${s}: \\[\\['`).test(EN)], ['démo', (EXEC.actifs_autorises || []).includes(s)], ['page scanner', PAGE.includes(`['${s}',`)]])
     check(`${s} déclaré dans ${nom}`, ok, 'absent'); }
 check('apprentissage : alerte Telegram si une règle change', /regles_notif\.js \/tmp\/rules_avant\.json/.test(lire('.github/workflows/backtest.yml')) && /cp signals\/rules\.json \/tmp\/rules_avant\.json/.test(lire('.github/workflows/backtest.yml')));
+check('suivi : rejoué depuis le stop initial (pas de faux break-even sur une mèche antérieure)', /let st = 0, sl = s\.stop_initial/.test(SC));
 check('scan : pas de journée Fed bloquée', !/nyDay\(e\.t\) === nyDay\(now\)/.test(SC));
 check('veille : 60 min avant / 30 min après', /a - 60 \* 6e4 && Date\.now\(\) <= a \+ 30 \* 6e4/.test(V));
 check('démo : 60 min avant / 30 min après', /a - 60 \* 6e4 && now <= a \+ 30 \* 6e4/.test(EX));

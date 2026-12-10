@@ -92,7 +92,10 @@ function trackSuivi(s) {
   if (s.stop_initial == null) s.stop_initial = s.stop;
   const B = toBars(A.m5).filter(b => b.t > s.t), dir = s.sens === 'ACHAT' ? 1 : -1, R = Math.abs(s.entree - s.stop_initial);
   const C = s.cibles, hit = (b, p) => dir > 0 ? b.h >= p : b.l <= p, touche = (b, p) => dir > 0 ? b.l <= p : b.h >= p;
-  let st = s.etapes || 0, sl = s.stop_courant != null ? s.stop_courant : s.stop, ev = null, r = null, msg = null;
+  /* on rejoue TOUJOURS depuis l'entrée avec le stop initial : sinon une mèche antérieure au déplacement du stop
+     (prix passé sous l'entrée avant d'atteindre 1,5R) serait comparée au nouveau stop et fermerait le trade à tort */
+  const avant = s.etapes || 0, tp1Avant = !!s.tp1_pris; s.tp1_pris = false;
+  let st = 0, sl = s.stop_initial, ev = null, r = null, msg = null;
   const BE = s.be_r || 1;
   const niveau = k => k === 0 ? s.stop_initial : k === 1 ? s.entree : k === 2 ? s.entree + dir * R : C[k - 3].p;
   for (const b of B) {
@@ -105,7 +108,8 @@ function trackSuivi(s) {
     }
     if (ev) break;
   }
-  const changed = st !== (s.etapes || 0) || (s.tp1_pris && !s.tp1_annonce); if (s.tp1_pris) s.tp1_annonce = true; s.etapes = st; s.stop_courant = sl;
+  if (tp1Avant && !s.tp1_pris) s.tp1_pris = true; /* un TP1 déjà encaissé reste encaissé */
+  const changed = st > avant || (s.tp1_pris && !s.tp1_annonce); if (s.tp1_pris) s.tp1_annonce = true; s.etapes = st; s.stop_courant = sl;
   const mix = x => s.tp1_pris ? s.tp1_part * s.tp1_r + (1 - s.tp1_part) * x : x;
   if (ev) { s.statut = 'clos'; s.issue = ev; s.r = +mix(r).toFixed(2); s.clos_le = now; return { msg: ev === 'stop' ? 'Stop touché' : ev, s }; }
   if (now - s.t > 72 * 36e5) { const last = B[B.length - 1]; s.statut = 'clos'; s.issue = 'clôturé après 72 h'; s.r = +mix(last ? (last.c - s.entree) * dir / R : 0).toFixed(2); s.clos_le = now; return { msg: 'clôturé après 72 h', s }; }
