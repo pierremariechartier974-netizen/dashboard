@@ -1,0 +1,188 @@
+{
+ "cle": "USOIL|1|80.75",
+ "t": 1796933820000,
+ "symbole": "USOIL",
+ "sens": "ACHAT",
+ "entree": 81.09,
+ "stop": 80.89,
+ "tp1": 81.29,
+ "tp2": 81.69,
+ "tp3": 83.41,
+ "cible3": "liquidité",
+ "lots": 2.52,
+ "zone": [
+  80.75,
+  81.99
+ ],
+ "fvg": null,
+ "decalage": 0,
+ "confirmations": [
+  "Demand H4 80,75 – 81,99 (4/5)",
+  "zone de qualité",
+  "Fibonacci",
+  "tendance alignée"
+ ],
+ "indicateurs": [
+  "DXY +0,08 % sur 1 h, corrélation 0,03 : lien faible en ce moment",
+  "S&P 500 -0,06 % sur 1 h, corrélation 0,28 : neutre",
+  "Taux 10 ans US stable sur 1 h, corrélation 0,38 : neutre"
+ ],
+ "v": 10,
+ "variables": {
+  "vpin_eleve": 0,
+  "flux_aligne": 0,
+  "flux_contre": 0,
+  "zone_h4": 1,
+  "zone_h1_h4": 0,
+  "zone_fraiche": 0,
+  "zone_fvg": 0,
+  "zone_fib": 1,
+  "htf_aligne": 1,
+  "htf_contre": 0,
+  "ema50_h1_aligne": 0,
+  "ema200_h1_aligne": 0,
+  "inter_aligne": 0,
+  "inter_contre": 0,
+  "biais_macro_aligne": 0,
+  "gamma_confluence": 0,
+  "achat": 1,
+  "zone_flip": 0
+ },
+ "etoiles": 4,
+ "fenetre": "session de New York",
+ "compte": "Upcomers 5 000 $",
+ "usd": 50,
+ "fin_veille": 1796940000000,
+ "type": "ZONE",
+ "source": "Capital.com",
+ "epic": "OIL_CRUDE",
+ "liq": [
+  {
+   "name": "PDH",
+   "p": 82.73
+  },
+  {
+   "name": "PDL",
+   "p": 80.94
+  },
+  {
+   "name": "PWH",
+   "p": 87.51
+  },
+  {
+   "name": "PWL",
+   "p": 81.09
+  },
+  {
+   "name": "AH",
+   "p": 81.69
+  },
+  {
+   "name": "AL",
+   "p": 80.59
+  },
+  {
+   "name": "EQH",
+   "p": 82.79
+  },
+  {
+   "name": "EQL",
+   "p": 80.59
+  }
+ ],
+ "atr": 0.5566165878314374,
+ "obstacles": [
+  {
+   "p": 81.8,
+   "n": "supply H1",
+   "zone": 1,
+   "majeur": false
+  },
+  {
+   "p": 83.41,
+   "n": "supply H4",
+   "zone": 1,
+   "majeur": true
+  },
+  {
+   "p": 82.73,
+   "n": "PDH"
+  },
+  {
+   "p": 87.51,
+   "n": "PWH"
+  },
+  {
+   "p": 81.69,
+   "n": "AH"
+  },
+  {
+   "p": 82.79,
+   "n": "EQH"
+  },
+  {
+   "p": 82.17,
+   "n": "supply M15",
+   "zone": 1,
+   "majeur": false
+  },
+  {
+   "p": 82.75,
+   "n": "supply M15",
+   "zone": 1,
+   "majeur": false
+  },
+  {
+   "p": 82.96,
+   "n": "supply M15",
+   "zone": 1,
+   "majeur": false
+  }
+ ],
+ "eurusd": 1.08073,
+ "gestion": "suivi",
+ "be_r": 1.5,
+ "tp1_r": 2,
+ "tp1_part": 0.25,
+ "cibles": [
+  {
+   "p": 81.69,
+   "n": "haut asiatique",
+   "rr": 3
+  },
+  {
+   "p": 81.8,
+   "n": "supply H1",
+   "rr": 3.5
+  },
+  {
+   "p": 82.17,
+   "n": "supply M15",
+   "rr": 5.4
+  },
+  {
+   "p": 82.73,
+   "n": "plus haut d'hier",
+   "rr": 8.2
+  },
+  {
+   "p": 82.96,
+   "n": "supply M15",
+   "rr": 9.3
+  },
+  {
+   "p": 83.41,
+   "n": "supply H4",
+   "rr": 11.6
+  }
+ ],
+ "risque_facteur": 0.5,
+ "t_potentiel": 1796924720876,
+ "confirme": {
+  "m1": true,
+  "m3": true,
+  "m5": true
+ },
+ "statut": "ouvert",
+ "etapes": 0
+}
