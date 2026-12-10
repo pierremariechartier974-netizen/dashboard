@@ -1,14 +1,14 @@
 {
- "le": 1796898921134,
+ "le": 1796899220726,
  "fenetre": "kill zone de Londres",
  "setups": true,
  "actifs": {
   "XAUUSD": "CHoCH M5 trop ancien (plus de 30 min) ; aucune supply touchée",
   "EURUSD": "aucune demand touchée ; supply H1 touchée, CHoCH M5 pas encore validé",
-  "GER40": "demand H4 touchée, CHoCH M5 pas encore validé ; setup vente écarté par les règles apprises : pas de : Zone dans l'OTE Fibonacci 61,8–78,6 %",
+  "GER40": "demand H4 touchée, CHoCH M5 pas encore validé ; CHoCH M5 trop ancien (plus de 30 min)",
   "BTCUSD": "demand H4 touchée, CHoCH M5 pas encore validé ; aucune supply touchée",
   "USOIL": "CHoCH M5 trop ancien (plus de 30 min) ; aucune supply touchée",
-  "AUDUSD": "aucune demand touchée ; supply H1 touchée, CHoCH M5 pas encore validé"
+  "AUDUSD": "CHoCH M5 trop ancien (plus de 30 min) ; supply H1 touchée, CHoCH M5 pas encore validé"
  },
  "sources": {
   "AUDUSD": "Capital.com",
