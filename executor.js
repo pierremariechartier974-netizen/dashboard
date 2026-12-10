@@ -102,7 +102,7 @@ async function breakEven(cle) {
   if (rec.broker === 'capital') {
     if (CONF.break_even_a_1r === false) return null;
     const p = (await CAPX.positions()).find(x => x.position && x.position.dealId === rec.dealId); if (!p) { rec.be = Date.now(); rec.ferme = true; fs.writeFileSync(LOG, JSON.stringify(ex, null, 1)); return null; }
-    const lvl = p.position.level, dirB = rec.sens === 'ACHAT' ? 1 : -1;
+    const dirB = rec.sens === 'ACHAT' ? 1 : -1, lvl = rec.prix ? (await niveauBE({ ...rec, prix: p.position.level })).lvl : p.position.level;
     try { await CAPX.stopAuPrix(rec.dealId, lvl, p.position.profitLevel || rec.tp, rec.garanti); }
     catch (e) { /* distance minimale : stop placé au plus près du prix d'entrée autorisé */
       const m = /stoploss\.(max|min)value:\s*([\d.]+)/.exec(e.message); if (!m) throw e;
@@ -120,10 +120,23 @@ async function breakEven(cle) {
 }
 
 /* gestion « suivi » : déplace le stop de la position (break-even, +1R, cibles) ; au plus près si Capital.com impose une distance minimale */
-async function deplacerStop(cle, niveau) {
+/* break-even « réel » : prix d'exécution + spread du moment (+ prime du stop garanti) + 10 % du spread,
+   pour qu'un retour au break-even ne se termine pas en perte une fois les frais payés */
+async function niveauBE(rec) {
+  const dir = rec.sens === 'ACHAT' ? 1 : -1, d = ({ EURUSD: 5, AUDUSD: 5, BTCUSD: 0, GER40: 1 })[rec.symbole] ?? 2;
+  try {
+    const M = await CAPX.marche(rec.epic), cout = M.spread * 1.1 + (rec.garanti ? M.prime : 0);
+    let lvl = rec.prix + dir * cout;
+    if (dir > 0 ? lvl >= M.bid : lvl <= M.offer) lvl = rec.prix; /* le prix est trop près : break-even simple, on réessaiera au prochain déplacement */
+    return { lvl: +lvl.toFixed(d), spread: M.spread, prime: rec.garanti ? M.prime : 0 };
+  } catch (e) { return { lvl: rec.prix, spread: null, prime: 0 }; }
+}
+
+async function deplacerStop(cle, niveau, be) {
   if (!ready() || !CAPITAL) return null;
   const ex = readJ(LOG, []), rec = ex.find(e => e.cle === cle && !e.ferme); if (!rec) return null;
   const toutes = await CAPX.positions(), pTP1 = rec.dealIdTP1 ? toutes.find(x => x.position && x.position.dealId === rec.dealIdTP1) : null;
+  let infoBE = null; if (be && rec.prix) { infoBE = await niveauBE(rec); niveau = infoBE.lvl; }
   if (pTP1) { try { await CAPX.stopAuPrix(rec.dealIdTP1, niveau, pTP1.position.profitLevel, rec.garanti); } catch (e) { } }
   const p = toutes.find(x => x.position && x.position.dealId === rec.dealId);
   if (!p) { rec.ferme = true; fs.writeFileSync(LOG, JSON.stringify(ex, null, 1)); return null; }
@@ -131,7 +144,7 @@ async function deplacerStop(cle, niveau) {
   if (dir > 0 ? lvl <= (rec.stop_actuel ?? rec.stop) : lvl >= (rec.stop_actuel ?? rec.stop)) return null; /* ne recule jamais */
   try { await CAPX.stopAuPrix(rec.dealId, lvl, p.position.profitLevel || rec.tp, rec.garanti); }
   catch (e) { const m = /stoploss\.(max|min)value:\s*([\d.]+)/.exec(e.message); if (!m) throw e; lvl = +m[2]; if (dir > 0 ? lvl <= (rec.stop_actuel ?? rec.stop) : lvl >= (rec.stop_actuel ?? rec.stop)) return null; await CAPX.stopAuPrix(rec.dealId, lvl, p.position.profitLevel || rec.tp, rec.garanti); }
-  rec.stop_actuel = lvl; rec.be = rec.be || Date.now(); fs.writeFileSync(LOG, JSON.stringify(ex, null, 1)); return 1;
+  rec.stop_actuel = lvl; rec.be = rec.be || Date.now(); if (infoBE) rec.be_couts = infoBE; fs.writeFileSync(LOG, JSON.stringify(ex, null, 1)); return { niveau: lvl, be: infoBE };
 }
 
 /* le suivi a clôturé le trade (stop suiveur, break-even, dernière cible, 72 h) : on aligne le compte démo en fermant ce qui reste ouvert.

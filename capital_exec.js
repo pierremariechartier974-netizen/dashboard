@@ -55,5 +55,11 @@ async function taille(epic, risque, dist, fx) {
 async function positions() { const j = await api('GET', '/api/v1/positions'); return j.positions || []; }
 async function stopAuPrix(dealId, stop, tp, g) { return api('PUT', `/api/v1/positions/${dealId}`, g ? { stopLevel: stop, profitLevel: tp, guaranteedStop: true } : { stopLevel: stop, profitLevel: tp }); }
 
+/* prix et coûts du moment : spread et prime du stop garanti (facturée par Capital.com quand le stop garanti est déclenché) */
+async function marche(epic) {
+  const m = await api('GET', `/api/v1/markets/${epic}`), s = m.snapshot || {}, I = m.instrument || {}, bid = +s.bid, offer = +s.offer;
+  const P = I.limitedRiskPremium || I.guaranteedStopPremium || null, prime = P && (P.unit === 'POINTS' || !P.unit) ? +P.value || 0 : 0;
+  return { bid, offer, spread: offer - bid, prime, prime_brute: P };
+}
 async function fermer(dealId) { return api('DELETE', `/api/v1/positions/${dealId}`); }
-module.exports = { ready, estDemo, login, compte, ouvrir, taille, positions, stopAuPrix, fermer };
+module.exports = { ready, estDemo, login, compte, ouvrir, taille, positions, stopAuPrix, fermer, marche };
