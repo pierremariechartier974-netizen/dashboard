@@ -2173,10 +2173,13 @@
    "m3": true,
    "m5": true
   },
-  "statut": "ouvert",
+  "statut": "clos",
   "etapes": 0,
   "stop_initial": 80.89,
   "tp1_pris": false,
-  "stop_courant": 80.89
+  "stop_courant": 80.89,
+  "issue": "stop",
+  "r": -1,
+  "clos_le": 1796935821556
  }
 ]
