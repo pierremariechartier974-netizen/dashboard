@@ -133,6 +133,12 @@ const hhmm = t => { const p = new Intl.DateTimeFormat('en-GB', { timeZone: 'Indi
 const sdCache = {};
 function sdFor(sym) { if (sym in sdCache) return sdCache[sym]; const A = IN.actifs[sym]; if (!A || !A.h1 || !A.m5 || A.m5.length < 2) return sdCache[sym] = null; const h1 = toBars(A.h1), P = A.m5[A.m5.length - 1][4]; return sdCache[sym] = { sd: SDO.analyze(h1, P), P, d: A.decimales }; }
 
+/* zones M15 opposées : obstacles MINEURS (backtest : +0,38 R avec une zone M15 avant 2R, contre +0,91 R sans ; −0,31 R pour un obstacle majeur H1/H4) */
+function zonesM15(sym, P, sup) {
+  try { const A = IN.actifs[sym]; const b15 = ENGINE.bucket(toBars(A.m5), 15); if (b15.length < 80) return [];
+    return ENGINE.analyze15(b15, P).filter(z => z.type === (sup ? 'demand' : 'supply') && (sup ? z.hi < P : z.lo > P)).map(z => ({ p: sup ? z.hi : z.lo, n: `${z.type} M15`, zone: 1, majeur: false })); }
+  catch (e) { return []; }
+}
 /* informations communes transmises à la veille : source des prix (Capital.com…), liquidité, ATR et obstacles pour la gestion « suivi » */
 function extrasVeille(sym, dir) {
   const A = IN.actifs[sym] || {}, X = sdFor(sym), ctx = IN.contexte && IN.contexte.actifs ? IN.contexte.actifs[sym] : null;
@@ -142,7 +148,7 @@ function extrasVeille(sym, dir) {
   o.liq = sd.liq.map(q => ({ name: q.name, p: q.p })); o.atr = sd.atr;
   o.obstacles = [...sd.zones.filter(z => z.type === (sup ? 'demand' : 'supply') && (sup ? z.hi < P : z.lo > P)).map(z => ({ p: sup ? z.hi : z.lo, n: `${z.type} ${z.tf}`, zone: 1, majeur: ENGINE.obstacleMajeur(z) })),
     ...sd.liq.filter(q => sup ? q.p < P : q.p > P).map(q => ({ p: q.p, n: q.name })),
-    ...((ctx && ctx.gamma && ctx.gamma.murs) || []).filter(w => sup ? w.prix < P : w.prix > P).map(w => ({ p: w.prix, n: 'mur gamma ' + w.name }))];
+    ...((ctx && ctx.gamma && ctx.gamma.murs) || []).filter(w => sup ? w.prix < P : w.prix > P).map(w => ({ p: w.prix, n: 'mur gamma ' + w.name })), ...zonesM15(sym, P, sup)];
   return o;
 }
 
@@ -253,7 +259,7 @@ function zoneAlerts(msgs, status) {
         indicateurs: IMz.lignes, v: ENGINE.FEATVER, variables: E ? E.f : FZ, etoiles: ETz.n, fenetre: IN.fenetre, compte: C.acct, usd, fin_veille: fin, type: 'ZONE', source: A.source || 'Yahoo', epic: A.epic || null, liq: sd.liq.map(q => ({ name: q.name, p: q.p })), atr: a,
         obstacles: [...sd.zones.filter(o => o.type === (sup ? 'demand' : 'supply') && (sup ? o.hi < P : o.lo > P)).map(o => ({ p: sup ? o.hi : o.lo, n: `${o.type} ${o.tf}`, zone: 1, majeur: ENGINE.obstacleMajeur(o) })),
           ...sd.liq.filter(q => sup ? q.p < P : q.p > P).map(q => ({ p: q.p, n: q.name })),
-          ...((ctx && ctx.gamma && ctx.gamma.murs) || []).filter(w => sup ? w.prix < P : w.prix > P).map(w => ({ p: w.prix, n: 'mur gamma ' + w.name }))] };
+          ...((ctx && ctx.gamma && ctx.gamma.murs) || []).filter(w => sup ? w.prix < P : w.prix > P).map(w => ({ p: w.prix, n: 'mur gamma ' + w.name })), ...zonesM15(sym, P, sup)] };
       POTS.push(rec);
       status.actifs[sym] = `dans la zone ${sens} ${fmt(z.lo, d)} – ${fmt(z.hi, d)} : veille M1 lancée`;
       break; /* une zone à la fois par actif */
