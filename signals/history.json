@@ -1578,5 +1578,205 @@
   "tp1_annonce": true,
   "stop_courant": 3762.5200000000004,
   "nouveau_stop": 3762.5200000000004
+ },
+ {
+  "cle": "XAUUSD|1|3717.74",
+  "t": 1796924280000,
+  "symbole": "XAUUSD",
+  "sens": "ACHAT",
+  "entree": 3729.96,
+  "stop": 3714.97,
+  "tp1": 3744.95,
+  "tp2": 3776.64,
+  "tp3": 3859.56,
+  "cible3": "liquidité",
+  "lots": 0.034,
+  "zone": [
+   3717.74,
+   3799.02
+  ],
+  "fvg": null,
+  "decalage": 0,
+  "confirmations": [
+   "Demand H4 3 717,74 – 3 799,02 (5/5)",
+   "zone de qualité",
+   "Fibonacci",
+   "tendance alignée",
+   "gamma"
+  ],
+  "indicateurs": [
+   "DXY +0,03 % sur 1 h, corrélation -0,42 : neutre",
+   "Taux 10 ans US en baisse sur 1 h, corrélation -0,05 : lien faible en ce moment",
+   "S&P 500 -0,16 % sur 1 h, corrélation 0,42 : défavorable"
+  ],
+  "v": 10,
+  "variables": {
+   "vpin_eleve": 0,
+   "flux_aligne": 0,
+   "flux_contre": 0,
+   "zone_h4": 1,
+   "zone_h1_h4": 0,
+   "zone_fraiche": 0,
+   "zone_fvg": 0,
+   "zone_fib": 1,
+   "htf_aligne": 1,
+   "htf_contre": 0,
+   "ema50_h1_aligne": 0,
+   "ema200_h1_aligne": 1,
+   "inter_aligne": 0,
+   "inter_contre": 0,
+   "biais_macro_aligne": 0,
+   "gamma_confluence": 1,
+   "achat": 1,
+   "zone_flip": 0
+  },
+  "etoiles": 5,
+  "fenetre": "session de New York",
+  "compte": "Upcomers 5 000 $",
+  "usd": 50,
+  "fin_veille": 1796940000000,
+  "type": "ZONE",
+  "source": "Capital.com",
+  "epic": "GOLD",
+  "liq": [
+   {
+    "name": "PDH",
+    "p": 3854.39
+   },
+   {
+    "name": "PDL",
+    "p": 3717.74
+   },
+   {
+    "name": "PWH",
+    "p": 3818.43
+   },
+   {
+    "name": "PWL",
+    "p": 3570.83
+   },
+   {
+    "name": "AH",
+    "p": 3830.68
+   },
+   {
+    "name": "AL",
+    "p": 3754.34
+   },
+   {
+    "name": "EQL",
+    "p": 3630.71
+   }
+  ],
+  "atr": 27.71382491421292,
+  "obstacles": [
+   {
+    "p": 3776.64,
+    "n": "supply H1",
+    "zone": 1,
+    "majeur": true
+   },
+   {
+    "p": 3859.56,
+    "n": "supply H1",
+    "zone": 1,
+    "majeur": true
+   },
+   {
+    "p": 3913.78,
+    "n": "supply H1",
+    "zone": 1,
+    "majeur": true
+   },
+   {
+    "p": 3854.39,
+    "n": "PDH"
+   },
+   {
+    "p": 3818.43,
+    "n": "PWH"
+   },
+   {
+    "p": 3830.68,
+    "n": "AH"
+   },
+   {
+    "p": 3754.34,
+    "n": "AL"
+   },
+   {
+    "p": 3829.57,
+    "n": "mur gamma R1"
+   },
+   {
+    "p": 3931.61,
+    "n": "mur gamma R2"
+   },
+   {
+    "p": 4040.82,
+    "n": "mur gamma R3"
+   },
+   {
+    "p": 3759.59,
+    "n": "supply M15",
+    "zone": 1,
+    "majeur": false
+   },
+   {
+    "p": 3786.83,
+    "n": "supply M15",
+    "zone": 1,
+    "majeur": false
+   }
+  ],
+  "eurusd": 1.07945,
+  "gestion": "suivi",
+  "be_r": 1.5,
+  "tp1_r": 2,
+  "tp1_part": 0.25,
+  "cibles": [
+   {
+    "p": 3776.64,
+    "n": "supply H1",
+    "rr": 3.1
+   },
+   {
+    "p": 3786.83,
+    "n": "supply M15",
+    "rr": 3.8
+   },
+   {
+    "p": 3818.43,
+    "n": "plus haut de la semaine dernière",
+    "rr": 5.9
+   },
+   {
+    "p": 3829.57,
+    "n": "mur gamma R1",
+    "rr": 6.6
+   },
+   {
+    "p": 3854.39,
+    "n": "plus haut d'hier",
+    "rr": 8.3
+   },
+   {
+    "p": 3859.56,
+    "n": "supply H1",
+    "rr": 8.6
+   }
+  ],
+  "risque_facteur": 1,
+  "t_potentiel": 1796920221065,
+  "confirme": {
+   "m1": true,
+   "m3": false,
+   "m5": false
+  },
+  "statut": "ouvert",
+  "etapes": 0,
+  "stop_initial": 3714.97,
+  "tp1_pris": false,
+  "stop_courant": 3714.97
  }
 ]
