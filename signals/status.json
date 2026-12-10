@@ -1,9 +1,21 @@
 {
- "le": 1796944821274,
+ "le": 1796945121019,
  "fenetre": null,
  "setups": false,
- "actifs": {},
+ "actifs": {
+  "XAUUSD": "zones seulement (pas de signaux automatiques à cette heure)",
+  "EURUSD": "zones seulement (pas de signaux automatiques à cette heure)",
+  "GER40": "zones seulement (pas de signaux automatiques à cette heure)",
+  "BTCUSD": "zones seulement (pas de signaux automatiques à cette heure)",
+  "USOIL": "zones seulement (pas de signaux automatiques à cette heure)",
+  "AUDUSD": "zones seulement (pas de signaux automatiques à cette heure)"
+ },
  "sources": {
+  "AUDUSD": "Capital.com",
+  "BTCUSD": "Capital.com",
+  "EURUSD": "Capital.com",
+  "GER40": "Capital.com",
+  "USOIL": "Capital.com",
   "XAUUSD": "Capital.com"
  },
  "stats": {
