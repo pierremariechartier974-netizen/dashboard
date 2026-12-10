@@ -23,6 +23,7 @@ jobs:
           cache: pip
       - run: pip install -r requirements.txt
       - run: python backtest_fetch.py /tmp/bt.json
+      - run: cp signals/rules.json /tmp/rules_avant.json || echo '{}' > /tmp/rules_avant.json
       - run: node backtest.js /tmp/bt.json
       - name: Enregistrer le rapport et le modèle
         run: |
@@ -33,3 +34,8 @@ jobs:
             git commit -m "Backtest : nouveau rapport et modèle"
             git pull --rebase -q && git push -q
           fi
+      - name: Prévenir sur Telegram si une règle a changé
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: node regles_notif.js /tmp/rules_avant.json
