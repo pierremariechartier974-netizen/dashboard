@@ -69,7 +69,8 @@
   "risque": 49.96,
   "devise": "USD",
   "solde": 5000,
-  "notes": []
+  "notes": [],
+  "ferme": true
  },
  {
   "cle": "BTCUSD|1|47242",
@@ -96,7 +97,8 @@
   "solde": 4948.23,
   "notes": [],
   "stop_actuel": 47696,
-  "be": 1796901047931
+  "be": 1796901047931,
+  "ferme": true
  },
  {
   "cle": "2026-12-10|newyork|XAUUSD",
