@@ -1,12 +1,15 @@
 #!/usr/bin/env python3
 """Historique pour le backtest : 60 jours de M5 et 2 ans de H1 (Yahoo), pour l'or, l'EURUSD, le DAX et le BTC.
 Usage : python backtest_fetch.py <sortie.json>"""
-import json, sys
+import json
+import os, sys
 
 import pandas as pd
 import yfinance as yf
 
 ASSETS = {"XAUUSD": ("GC=F", 2), "EURUSD": ("EURUSD=X", 5), "GER40": ("^GDAXI", 1), "BTCUSD": ("BTC-USD", 0)}
+if os.environ.get("BT_ASSETS"):  # exploration : autres actifs, ex. {"XAGUSD": ["SI=F", 3]}
+    ASSETS = {k: tuple(v) for k, v in json.loads(os.environ["BT_ASSETS"]).items()}
 
 
 def bars(ticker, interval, period, dec):

@@ -1,0 +1,23 @@
+name: Exploration d'actifs
+on:
+  workflow_dispatch:
+    inputs:
+      actifs: { description: 'JSON {"SYMBOLE": ["ticker Yahoo", décimales]}', required: true }
+jobs:
+  e:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -r requirements.txt
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - name: Backtest sur les actifs candidats (rien n'est enregistré dans le dépôt)
+        env: { BT_ASSETS: "${{ inputs.actifs }}" }
+        run: |
+          rm -f signals/samples.json
+          python backtest_fetch.py /tmp/bt.json
+          node backtest.js /tmp/bt.json > /dev/null
+          node verif/explore.js
