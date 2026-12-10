@@ -1976,10 +1976,13 @@
    "m3": false,
    "m5": false
   },
-  "statut": "ouvert",
+  "statut": "clos",
   "etapes": 0,
   "stop_initial": 47344,
   "tp1_pris": false,
-  "stop_courant": 47344
+  "stop_courant": 47344,
+  "issue": "stop",
+  "r": -1,
+  "clos_le": 1796928020699
  }
 ]
