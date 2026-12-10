@@ -1,0 +1,200 @@
+{
+ "cle": "BTCUSD|1|46337",
+ "t": 1796921640000,
+ "symbole": "BTCUSD",
+ "sens": "ACHAT",
+ "entree": 47650,
+ "stop": 47344,
+ "tp1": 47956,
+ "tp2": 48344,
+ "tp3": 51031,
+ "cible3": "liquidité",
+ "lots": 0.163,
+ "zone": [
+  46337,
+  48138
+ ],
+ "fvg": null,
+ "decalage": 0,
+ "confirmations": [
+  "Demand H4 46 337 – 48 138 (4/5)",
+  "zone de qualité",
+  "Fibonacci",
+  "tendance alignée"
+ ],
+ "indicateurs": [
+  "Nasdaq 100 -0,06 % sur 1 h, corrélation 0,45 : neutre",
+  "S&P 500 -0,16 % sur 1 h, corrélation 0,46 : défavorable",
+  "DXY +0,03 % sur 1 h, corrélation -0,21 : neutre"
+ ],
+ "v": 10,
+ "variables": {
+  "vpin_eleve": 1,
+  "flux_aligne": 0,
+  "flux_contre": 0,
+  "zone_h4": 1,
+  "zone_h1_h4": 1,
+  "zone_fraiche": 0,
+  "zone_fvg": 0,
+  "zone_fib": 1,
+  "htf_aligne": 1,
+  "htf_contre": 0,
+  "ema50_h1_aligne": 0,
+  "ema200_h1_aligne": 0,
+  "inter_aligne": 0,
+  "inter_contre": 0,
+  "biais_macro_aligne": 0,
+  "gamma_confluence": 0,
+  "achat": 1,
+  "zone_flip": 0
+ },
+ "etoiles": 4,
+ "fenetre": "session de New York",
+ "compte": "Upcomers 5 000 $",
+ "usd": 50,
+ "fin_veille": 1796940000000,
+ "type": "ZONE",
+ "source": "Capital.com",
+ "epic": "BTCUSD",
+ "liq": [
+  {
+   "name": "PDH",
+   "p": 51063
+  },
+  {
+   "name": "PDL",
+   "p": 46801
+  },
+  {
+   "name": "PWH",
+   "p": 61430
+  },
+  {
+   "name": "PWL",
+   "p": 40805
+  },
+  {
+   "name": "AH",
+   "p": 50431
+  },
+  {
+   "name": "AL",
+   "p": 48367
+  },
+  {
+   "name": "EQH",
+   "p": 48780
+  }
+ ],
+ "atr": 614.2730277549997,
+ "obstacles": [
+  {
+   "p": 48125,
+   "n": "supply H1",
+   "zone": 1,
+   "majeur": false
+  },
+  {
+   "p": 50687,
+   "n": "supply H1",
+   "zone": 1,
+   "majeur": true
+  },
+  {
+   "p": 51031,
+   "n": "supply H1",
+   "zone": 1,
+   "majeur": true
+  },
+  {
+   "p": 51063,
+   "n": "PDH"
+  },
+  {
+   "p": 61430,
+   "n": "PWH"
+  },
+  {
+   "p": 50431,
+   "n": "AH"
+  },
+  {
+   "p": 48367,
+   "n": "AL"
+  },
+  {
+   "p": 48780,
+   "n": "EQH"
+  },
+  {
+   "p": 50000,
+   "n": "mur gamma R1"
+  },
+  {
+   "p": 55000,
+   "n": "mur gamma R2"
+  },
+  {
+   "p": 60000,
+   "n": "mur gamma R3"
+  },
+  {
+   "p": 47796,
+   "n": "supply M15",
+   "zone": 1,
+   "majeur": false
+  },
+  {
+   "p": 48344,
+   "n": "supply M15",
+   "zone": 1,
+   "majeur": false
+  }
+ ],
+ "eurusd": 1.07945,
+ "gestion": "suivi",
+ "be_r": 1.5,
+ "tp1_r": 2,
+ "tp1_part": 0.25,
+ "cibles": [
+  {
+   "p": 48344,
+   "n": "supply M15",
+   "rr": 2.3
+  },
+  {
+   "p": 48780,
+   "n": "equal highs",
+   "rr": 3.7
+  },
+  {
+   "p": 50000,
+   "n": "mur gamma R1",
+   "rr": 7.7
+  },
+  {
+   "p": 50431,
+   "n": "haut asiatique",
+   "rr": 9.1
+  },
+  {
+   "p": 50687,
+   "n": "supply H1",
+   "rr": 9.9
+  },
+  {
+   "p": 51031,
+   "n": "supply H1",
+   "rr": 11
+  }
+ ],
+ "risque_facteur": 0.5,
+ "t_potentiel": 1796920221065,
+ "confirme": {
+  "m1": true,
+  "m3": false,
+  "m5": false
+ },
+ "statut": "ouvert",
+ "etapes": 0
+}
