@@ -12,7 +12,9 @@ const now = IN.maintenant || Date.now();
 /* base des signaux : compte Upcomers 5 000 $ (1 % de risque par trade, perte nette maximale 2,5 % par jour) */
 const BASE = { nom: 'Upcomers 5 000 $', cap: 5000, perte_max_jour_pct: 2.5 };
 const CFG = { XAUUSD: { name: 'Or', cap: BASE.cap, acct: BASE.nom, cs: 100, curs: ['USD'] }, EURUSD: { name: 'EUR/USD', cap: BASE.cap, acct: BASE.nom, cs: 100000, curs: ['EUR', 'USD'] },
-  GER40: { name: 'DAX', cap: BASE.cap, acct: BASE.nom, cs: 1, curs: ['EUR', 'USD'], eur: true }, BTCUSD: { name: 'BTC', cap: BASE.cap, acct: BASE.nom, cs: 1, curs: ['USD'] } };
+  GER40: { name: 'DAX', cap: BASE.cap, acct: BASE.nom, cs: 1, curs: ['EUR', 'USD'], eur: true }, BTCUSD: { name: 'BTC', cap: BASE.cap, acct: BASE.nom, cs: 1, curs: ['USD'] },
+  /* ajoutés le 10/12/2026 après exploration (backtest 60 j, filtre qualité) : pétrole WTI +2,1R/trade, AUD/USD +1,0R/trade */
+  USOIL: { name: 'Pétrole WTI', cap: BASE.cap, acct: BASE.nom, cs: 100, curs: ['USD'] }, AUDUSD: { name: 'AUD/USD', cap: BASE.cap, acct: BASE.nom, cs: 100000, curs: ['AUD', 'USD'] } };
 const RISK_PCT = 1, MIN_RR = 2, MIN_ETOILES = 4, MEMOIRE_J = 5, NEWS_BEFORE = 60, NEWS_AFTER = 15, NEWS_AFTER_FED = 30, EXPIRE_H = 24;
 const fmt = (v, d) => v == null ? '—' : (+v).toLocaleString('fr-FR', { minimumFractionDigits: d, maximumFractionDigits: d });
 const hm = t => new Date(t).toLocaleString('fr-FR', { weekday: 'short', hour: '2-digit', minute: '2-digit', timeZone: 'Indian/Reunion' });

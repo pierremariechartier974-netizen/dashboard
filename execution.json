@@ -13,7 +13,9 @@
     "XAUUSD",
     "EURUSD",
     "GER40",
-    "BTCUSD"
+    "BTCUSD",
+    "USOIL",
+    "AUDUSD"
   ],
   "symboles": {
     "XAUUSD": [
@@ -36,6 +38,15 @@
       "BTCUSD",
       "BTCUSDT",
       "BITCOIN"
+    ],
+    "USOIL": [
+      "USOIL",
+      "XTIUSD",
+      "WTI",
+      "OIL_CRUDE"
+    ],
+    "AUDUSD": [
+      "AUDUSD"
     ]
   },
   "broker": "capital",

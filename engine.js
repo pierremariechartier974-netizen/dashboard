@@ -39,7 +39,9 @@ var ENGINE = (function () {
     XAUUSD: [['DXY', -1], ['US10Y', -1], ['SPX', 0]],
     EURUSD: [['DXY', -1], ['US10Y', -1], ['SPX', 0]],
     GER40: [['SPX', 1], ['NDX', 1], ['DXY', 0]],
-    BTCUSD: [['NDX', 1], ['SPX', 1], ['DXY', -1]]
+    BTCUSD: [['NDX', 1], ['SPX', 1], ['DXY', -1]],
+    USOIL: [['DXY', -1], ['SPX', 1], ['US10Y', 0]],
+    AUDUSD: [['DXY', -1], ['SPX', 1], ['US10Y', 0]]
   };
   var NOMS = { DXY: 'DXY', US10Y: 'Taux 10 ans US', SPX: 'S&P 500', NDX: 'Nasdaq 100', VIX: 'VIX' };
   function idxAt(B, t) { var lo = 0, hi = B.length - 1, r = -1; while (lo <= hi) { var m = (lo + hi) >> 1; if (B[m].t <= t) { r = m; lo = m + 1; } else hi = m - 1; } return r; }

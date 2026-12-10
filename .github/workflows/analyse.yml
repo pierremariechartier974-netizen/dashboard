@@ -2,7 +2,7 @@ name: Analyse à la demande
 on:
   workflow_dispatch:
     inputs:
-      actif: { description: "XAUUSD, EURUSD, GER40 ou BTCUSD", default: "GER40" }
+      actif: { description: "XAUUSD, EURUSD, GER40, BTCUSD, USOIL ou AUDUSD", default: "GER40" }
 jobs:
   a:
     runs-on: ubuntu-latest

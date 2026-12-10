@@ -56,7 +56,7 @@ async function executeCapital(sig, plan, now) {
   if (!CAPX.estDemo() || CONF.compte_reel) return { ok: false, msg: 'Capital.com : exécution limitée au compte démo' };
   if (!sig.epic) return { ok: false, msg: 'marché Capital.com inconnu pour ce signal (scan sur une autre source)' };
   const acc = await CAPX.compte(), dir = sig.sens === 'ACHAT' ? 1 : -1, risque = acc.solde * CONF.risque_pct / 100 * (sig.risque_facteur || 1), eurusd = sig.eurusd || 1.08;
-  const d = sig.symbole === 'EURUSD' ? 5 : sig.symbole === 'BTCUSD' ? 0 : sig.symbole === 'GER40' ? 1 : 2, tick = Math.pow(10, -d);
+  const d = ({ EURUSD: 5, AUDUSD: 5, BTCUSD: 0, GER40: 1 })[sig.symbole] ?? 2, tick = Math.pow(10, -d);
   let stop = plan.sl, notes = [], c = null, T = null, px = null, R = null, tp = null, fx = 1;
   /* jusqu'à 4 essais : si Capital.com impose une distance minimale de stop ou de TP (stop garanti notamment), on élargit le stop
      jusqu'à la limite indiquée et on RÉDUIT la taille pour garder exactement 1 % de risque ; le TP reste à 2R du stop réel */
@@ -91,7 +91,7 @@ async function executeCapital(sig, plan, now) {
   const rec = { cle: sig.cle, signal_t: sig.t, t: now, symbole: sig.symbole, sens: sig.sens, broker: 'capital', compte: acc.id, epic: sig.epic, entree_prevue: plan.e, prix: c.level || px, stop: +stop.toFixed(d), stop_signal: plan.sl, tp, taille: T.taille,
     dealId: deal.dealId || c.dealId, dealReference: c.dealReference, garanti: !!c.garanti, dealIdTP1: c.tp1 && c.tp1.dealStatus === 'ACCEPTED' ? ((c.tp1.affectedDeals || [])[0] || {}).dealId || c.tp1.dealId : null, tailleTP1: c.tp1 ? c.tp1.taille : 0, risque: +(T.taille * R * fx).toFixed(2), devise: acc.devise, solde: acc.solde, notes };
   const ex = readJ(LOG, []); ex.push(rec); fs.writeFileSync(LOG, JSON.stringify(ex.slice(-300), null, 1));
-  const lotTxt = sig.symbole === 'EURUSD' ? ` (${(T.taille / 100000).toFixed(2)} lot)` : sig.symbole === 'XAUUSD' ? ` (${(T.taille / 100).toFixed(3)} lot de 100 oz)` : '';
+  const lotTxt = sig.symbole === 'EURUSD' || sig.symbole === 'AUDUSD' ? ` (${(T.taille / 100000).toFixed(2)} lot)` : sig.symbole === 'XAUUSD' ? ` (${(T.taille / 100).toFixed(3)} lot de 100 oz)` : sig.symbole === 'USOIL' ? ` (${(T.taille / 100).toFixed(2)} lot de 100 barils)` : '';
   return { ok: true, rec, msg: `${sig.sens} ${T.taille}${lotTxt}${rec.dealIdTP1 ? ` (dont ${rec.tailleTP1} avec TP1 à ${String(sig.tp1_r).replace('.', ',')}R)` : ''} ${sig.epic} à ${rec.prix}, stop ${rec.stop}, TP ${tp} (${sig.gestion === 'suivi' ? 'dernière cible, stop suiveur sur les cibles' : (CONF.tp_r || 2) + 'R'}), risque ≈ ${rec.risque} ${acc.devise} (${CONF.risque_pct * (sig.risque_facteur || 1)} % de ${acc.solde.toFixed(0)} ${acc.devise})${c.garanti ? ', stop garanti (imposé par le compte)' : ''}${notes.length ? '. ' + notes.join(' ; ') : ''}` };
 }
 

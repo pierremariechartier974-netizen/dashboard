@@ -4,7 +4,7 @@
    Usage : node veille.js '<signal JSON>'   (lancé par le workflow veille.yml) */
 const fs = require('fs'), path = require('path');
 const S = JSON.parse(process.argv[2] || process.env.SIGNAL || '{}');
-const TK = { XAUUSD: ['GC=F', 2], EURUSD: ['EURUSD=X', 5], GER40: ['^GDAXI', 1], BTCUSD: ['BTC-USD', 0] }, NAME = { XAUUSD: 'Or', EURUSD: 'EUR/USD', GER40: 'DAX', BTCUSD: 'BTC' };
+const TK = { XAUUSD: ['GC=F', 2], EURUSD: ['EURUSD=X', 5], GER40: ['^GDAXI', 1], BTCUSD: ['BTC-USD', 0], USOIL: ['CL=F', 2], AUDUSD: ['AUDUSD=X', 5] }, NAME = { XAUUSD: 'Or', EURUSD: 'EUR/USD', GER40: 'DAX', BTCUSD: 'BTC', USOIL: 'Pétrole WTI', AUDUSD: 'AUD/USD' };
 const [ticker, d] = TK[S.symbole] || [null, 2], dir = S.sens === 'ACHAT' ? 1 : -1, T0 = Date.now();
 /* la veille dure jusqu'à la fin de la session en cours (au moins 60 min, au plus 5 h 15) */
 const DUREE = Math.min(315 * 6e4, Math.max(60 * 6e4, (S.fin_veille || 0) - T0));
@@ -102,7 +102,7 @@ async function m1capital() {
 async function m1() {
   const cp = await m1capital();
   if (cp && cp.length) { if (SOURCE !== 'Capital.com') { SOURCE = 'Capital.com'; console.error('[veille] source Capital.com', S.epic); } return cp; }
-  if (S.source === 'Capital.com' && (S.symbole === 'XAUUSD' || S.symbole === 'GER40')) { await sleep(5e3); return null; } /* pas de mélange avec des prix d'une autre source */
+  if (S.source === 'Capital.com' && ['XAUUSD', 'GER40', 'USOIL'].includes(S.symbole)) { await sleep(5e3); return null; } /* pas de mélange avec des prix d'une autre source */
   if (SQ_INST && !(OA_TOK && OA_INST)) {
     const ok = await sqPoll();
     if (ok || LIVE.length) {

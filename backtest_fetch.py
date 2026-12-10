@@ -7,7 +7,7 @@ import os, sys
 import pandas as pd
 import yfinance as yf
 
-ASSETS = {"XAUUSD": ("GC=F", 2), "EURUSD": ("EURUSD=X", 5), "GER40": ("^GDAXI", 1), "BTCUSD": ("BTC-USD", 0)}
+ASSETS = {"XAUUSD": ("GC=F", 2), "EURUSD": ("EURUSD=X", 5), "GER40": ("^GDAXI", 1), "BTCUSD": ("BTC-USD", 0), "USOIL": ("CL=F", 2), "AUDUSD": ("AUDUSD=X", 5)}
 if os.environ.get("BT_ASSETS"):  # exploration : autres actifs, ex. {"XAGUSD": ["SI=F", 3]}
     ASSETS = {k: tuple(v) for k, v in json.loads(os.environ["BT_ASSETS"]).items()}
 

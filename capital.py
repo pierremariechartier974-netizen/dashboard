@@ -16,6 +16,8 @@ CANDIDATS = {
     "EURUSD": (["EURUSD"], "EUR/USD"),
     "GER40": (["DE40", "GERMANY40", "DE30"], "Germany 40"),
     "BTCUSD": (["BTCUSD"], "Bitcoin"),
+    "USOIL": (["OIL_CRUDE", "USOIL", "WTI"], "Crude"),
+    "AUDUSD": (["AUDUSD"], "AUD/USD"),
     "SPX": (["US500"], "US 500"),
     "NDX": (["US100", "US Tech 100"], "US Tech 100"),
 }

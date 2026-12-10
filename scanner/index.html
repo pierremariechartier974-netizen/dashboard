@@ -164,7 +164,7 @@ const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
 const fx=(v,d)=>v==null||!isFinite(v)?'—':(+v).toLocaleString('fr-FR',{minimumFractionDigits:d,maximumFractionDigits:d});
 const num=s=>{const v=parseFloat(String(s||'').replace(/\s| /g,'').replace(',','.'));return isFinite(v)?v:null};
-const AS=[['XAUUSD','Or','PAXGUSDT',100,'Onces par lot',2],['EURUSD','EUR/USD','EURUSDT',100000,'Unités par lot (EUR)',5],['GER40','DAX',null,1,'€ par point et par lot',1],['BTCUSD','BTC','BTCUSDT',1,'BTC par lot',0],['AUTRE','Autre',null,1,'Valeur d\'un point par lot ($)',2]];
+const AS=[['XAUUSD','Or','PAXGUSDT',100,'Onces par lot',2],['EURUSD','EUR/USD','EURUSDT',100000,'Unités par lot (EUR)',5],['GER40','DAX',null,1,'€ par point et par lot',1],['BTCUSD','BTC','BTCUSDT',1,'BTC par lot',0],['USOIL','Pétrole WTI',null,100,'Barils par lot',2],['AUDUSD','AUD/USD',null,100000,'Unités par lot (AUD)',5],['AUTRE','Autre',null,1,'Valeur d\'un point par lot ($)',2]];
 let D=null,cur='XAUUSD',live={},S={};
 try{S=JSON.parse(localStorage.getItem('scanner')||'{}')}catch(e){}S.risk=S.risk||{};const save=()=>{try{localStorage.setItem('scanner',JSON.stringify(S))}catch(e){}};
 if(S.cur)cur=S.cur;

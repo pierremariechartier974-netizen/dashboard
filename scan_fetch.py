@@ -18,6 +18,7 @@ import flux as FX
 
 ASSETS = {  # symbole : (ticker Yahoo M5/H1, décimales)
     "XAUUSD": ("GC=F", 2), "EURUSD": ("EURUSD=X", 5), "GER40": ("^GDAXI", 1), "BTCUSD": ("BTC-USD", 0),
+    "USOIL": ("CL=F", 2), "AUDUSD": ("AUDUSD=X", 5),
 }
 # Sessions calées sur l'heure locale des places (changements d'heure de Londres et New York pris en compte).
 # (clé, nom, setups) ; hors kill zone de Londres l'après-midi, seules les zones sont envoyées (setups perdants en backtest)
