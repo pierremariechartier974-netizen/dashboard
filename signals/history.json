@@ -1773,11 +1773,14 @@
    "m3": false,
    "m5": false
   },
-  "statut": "ouvert",
+  "statut": "clos",
   "etapes": 0,
   "stop_initial": 3714.97,
   "tp1_pris": false,
-  "stop_courant": 3714.97
+  "stop_courant": 3714.97,
+  "issue": "stop",
+  "r": -1,
+  "clos_le": 1796929220795
  },
  {
   "cle": "BTCUSD|1|46337",
