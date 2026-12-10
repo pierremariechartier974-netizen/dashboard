@@ -1409,12 +1409,15 @@
    "m3": true,
    "m5": true
   },
-  "statut": "ouvert",
+  "statut": "clos",
   "etapes": 1,
   "stop_initial": 47453,
   "stop_courant": 47696,
   "tp1_pris": true,
   "tp1_annonce": true,
-  "nouveau_stop": 47696
+  "nouveau_stop": 47696,
+  "issue": "break-even",
+  "r": 0.5,
+  "clos_le": 1796901320826
  }
 ]
