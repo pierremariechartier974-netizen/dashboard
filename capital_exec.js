@@ -59,7 +59,8 @@ async function stopAuPrix(dealId, stop, tp, g) { return api('PUT', `/api/v1/posi
 async function marche(epic) {
   const m = await api('GET', `/api/v1/markets/${epic}`), s = m.snapshot || {}, I = m.instrument || {}, bid = +s.bid, offer = +s.offer;
   const P = I.limitedRiskPremium || I.guaranteedStopPremium || null, prime = P && (P.unit === 'POINTS' || !P.unit) ? +P.value || 0 : 0;
-  return { bid, offer, spread: offer - bid, prime, prime_brute: P, champs: { instrument: Object.keys(I), regles: Object.keys(m.dealingRules || {}), extrait: JSON.stringify(m.instrument).slice(0, 900) } };
+  const O = I.overnightFee || {}; /* frais de financement : % de la valeur de la position par nuit (négatif = coût) */
+  return { bid, offer, spread: offer - bid, prime, prime_brute: P, nuit: { achat: +O.longRate || 0, vente: +O.shortRate || 0, t0: +O.swapChargeTimestamp || null, pas: (+O.swapChargeInterval || 1440) * 6e4 } };
 }
 async function fermer(dealId) { return api('DELETE', `/api/v1/positions/${dealId}`); }
 module.exports = { ready, estDemo, login, compte, ouvrir, taille, positions, stopAuPrix, fermer, marche };

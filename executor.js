@@ -125,10 +125,15 @@ async function breakEven(cle) {
 async function niveauBE(rec) {
   const dir = rec.sens === 'ACHAT' ? 1 : -1, d = ({ EURUSD: 5, AUDUSD: 5, BTCUSD: 0, GER40: 1 })[rec.symbole] ?? 2;
   try {
-    const M = await CAPX.marche(rec.epic), cout = M.spread * 1.1 + (rec.garanti ? M.prime : 0);
+    const M = await CAPX.marche(rec.epic), now = Date.now();
+    /* frais de nuit déjà payés depuis l'ouverture (taux négatif = coût), convertis en points de prix */
+    const taux = dir > 0 ? M.nuit.achat : M.nuit.vente; let nuits = 0;
+    if (taux < 0 && M.nuit.t0 && rec.t) { const pas = M.nuit.pas, k = t => Math.floor((t - M.nuit.t0) / pas); nuits = Math.max(0, k(now) - k(rec.t)); }
+    const nuit = nuits * Math.abs(taux) / 100 * rec.prix;
+    const cout = M.spread * 1.1 + (rec.garanti ? M.prime : 0) + nuit;
     let lvl = rec.prix + dir * cout;
     if (dir > 0 ? lvl >= M.bid : lvl <= M.offer) lvl = rec.prix; /* le prix est trop près : break-even simple, on réessaiera au prochain déplacement */
-    return { lvl: +lvl.toFixed(d), spread: M.spread, prime: rec.garanti ? M.prime : 0 };
+    return { lvl: +lvl.toFixed(d), spread: M.spread, prime: rec.garanti ? M.prime : 0, nuits, frais_nuit: nuit };
   } catch (e) { return { lvl: rec.prix, spread: null, prime: 0 }; }
 }
 
