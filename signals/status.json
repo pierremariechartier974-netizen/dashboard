@@ -1,17 +1,17 @@
 {
- "le": 1796908520841,
+ "le": 1796908821212,
  "fenetre": "session de New York",
  "setups": true,
  "actifs": {
   "XAUUSD": "aucune supply touchée ; setup achat écarté par les règles apprises : pas de : Zone dans l'OTE Fibonacci 61,8–78,6 %",
-  "EURUSD": "aucune demand touchée ; stop trop large (entrée tardive)",
+  "EURUSD": "demand H4 touchée, CHoCH M5 pas encore validé ; CHoCH M5 trop ancien (plus de 30 min)",
   "GER40": "demand H4 touchée, CHoCH M5 pas encore validé ; CHoCH M5 trop ancien (plus de 30 min)",
   "BTCUSD": "CHoCH M5 trop ancien (plus de 30 min) ; aucune supply touchée",
   "USOIL": "CHoCH M5 trop ancien (plus de 30 min) ; supply H1 touchée, CHoCH M5 pas encore validé",
   "AUDUSD": "demand H4 touchée, CHoCH M5 pas encore validé ; CHoCH M5 trop ancien (plus de 30 min)"
  },
  "sources": {
-  "AUDUSD": "Capital.com",
+  "AUDUSD": "Yahoo",
   "BTCUSD": "Capital.com",
   "EURUSD": "Capital.com",
   "GER40": "Capital.com",
