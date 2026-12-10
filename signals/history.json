@@ -1409,12 +1409,174 @@
    "m3": true,
    "m5": true
   },
-  "statut": "ouvert",
-  "etapes": 1,
+  "statut": "clos",
+  "etapes": 3,
   "stop_initial": 47453,
-  "stop_courant": 47696,
+  "stop_courant": 48367,
   "tp1_pris": true,
   "tp1_annonce": true,
-  "nouveau_stop": 47696
+  "nouveau_stop": 47696,
+  "issue": "stop suiveur après la cible 2",
+  "r": 2.57,
+  "clos_le": 1796915121208
+ },
+ {
+  "cle": "2026-12-10|newyork|XAUUSD",
+  "type": "OR",
+  "t": 1796914500000,
+  "symbole": "XAUUSD",
+  "sens": "VENTE",
+  "entree": 3773.11,
+  "stop": 3783.7,
+  "tp1": 3762.52,
+  "tp2": 3717.74,
+  "tp3": 3570.83,
+  "cible3": "extension de l'OR",
+  "lots": 0.048,
+  "zone": [
+   3776.56,
+   3785.27
+  ],
+  "fvg": null,
+  "decalage": 0,
+  "confirmations": [
+   "OPR (ouverture de New York) : impulsion baissière",
+   "Retour au 50 % (3 778,31)"
+  ],
+  "fenetre": "ouverture de New York",
+  "statut": "ouvert",
+  "etapes": 1,
+  "v": 10,
+  "compte": "Upcomers 5 000 $",
+  "usd": 50,
+  "fin_veille": 1796921720946,
+  "source": "Capital.com",
+  "epic": "GOLD",
+  "liq": [
+   {
+    "name": "PDH",
+    "p": 3854.39
+   },
+   {
+    "name": "PDL",
+    "p": 3717.74
+   },
+   {
+    "name": "PWH",
+    "p": 3818.43
+   },
+   {
+    "name": "PWL",
+    "p": 3570.83
+   },
+   {
+    "name": "AH",
+    "p": 3830.68
+   },
+   {
+    "name": "AL",
+    "p": 3754.34
+   },
+   {
+    "name": "EQL",
+    "p": 3754.34
+   }
+  ],
+  "atr": 27.595146054353442,
+  "obstacles": [
+   {
+    "p": 3690.5,
+    "n": "demand H4",
+    "zone": 1,
+    "majeur": true
+   },
+   {
+    "p": 3617.89,
+    "n": "demand H1",
+    "zone": 1,
+    "majeur": false
+   },
+   {
+    "p": 3717.74,
+    "n": "PDL"
+   },
+   {
+    "p": 3570.83,
+    "n": "PWL"
+   },
+   {
+    "p": 3754.34,
+    "n": "AL"
+   },
+   {
+    "p": 3754.34,
+    "n": "EQL"
+   },
+   {
+    "p": 3763.21,
+    "n": "mur gamma R1"
+   },
+   {
+    "p": 3653.46,
+    "n": "mur gamma S1"
+   },
+   {
+    "p": 3594.37,
+    "n": "mur gamma S2"
+   },
+   {
+    "p": 3540.73,
+    "n": "mur gamma S3"
+   }
+  ],
+  "eurusd": 1.08413,
+  "gestion": "suivi",
+  "be_r": 1.5,
+  "tp1_r": 2,
+  "tp1_part": 0.25,
+  "cibles": [
+   {
+    "p": 3717.74,
+    "n": "plus bas d'hier",
+    "rr": 5.2
+   },
+   {
+    "p": 3690.5,
+    "n": "demand H4",
+    "rr": 7.8
+   },
+   {
+    "p": 3653.46,
+    "n": "mur gamma S1",
+    "rr": 11.3
+   },
+   {
+    "p": 3617.89,
+    "n": "demand H1",
+    "rr": 14.7
+   },
+   {
+    "p": 3594.37,
+    "n": "mur gamma S2",
+    "rr": 16.9
+   },
+   {
+    "p": 3570.83,
+    "n": "plus bas de la semaine dernière",
+    "rr": 19.1
+   }
+  ],
+  "risque_facteur": 1,
+  "t_potentiel": 1796914520946,
+  "confirme": {
+   "m1": true,
+   "m3": false,
+   "m5": false
+  },
+  "stop_initial": 3783.7,
+  "tp1_pris": true,
+  "tp1_annonce": true,
+  "stop_courant": 3773.11,
+  "nouveau_stop": 3773.11
  }
 ]
