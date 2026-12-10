@@ -55,4 +55,5 @@ async function taille(epic, risque, dist, fx) {
 async function positions() { const j = await api('GET', '/api/v1/positions'); return j.positions || []; }
 async function stopAuPrix(dealId, stop, tp, g) { return api('PUT', `/api/v1/positions/${dealId}`, g ? { stopLevel: stop, profitLevel: tp, guaranteedStop: true } : { stopLevel: stop, profitLevel: tp }); }
 
-module.exports = { ready, estDemo, login, compte, ouvrir, taille, positions, stopAuPrix };
+async function fermer(dealId) { return api('DELETE', `/api/v1/positions/${dealId}`); }
+module.exports = { ready, estDemo, login, compte, ouvrir, taille, positions, stopAuPrix, fermer };

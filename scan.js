@@ -326,6 +326,8 @@ function briefing(msgs) {
   if (process.env.TELEGRAM_TOKEN && !process.env.TELEGRAM_CHAT_ID && !fs.existsSync(CHAT)) await tg(null);
   if (process.env.TELEGRAM_TEST === 'true') msgs.push('Test du scanner SDO : la liaison GitHub → Telegram fonctionne.');
   try { const EX = require('./executor.js'); if (EX.ready()) for (const s of moves) { const ok = await EX.deplacerStop(s.cle, s.stop_courant); if (ok) msgs.push(`${CFG[s.symbole].name} ${s.sens} : stop déplacé à ${fmt(s.stop_courant, IN.actifs[s.symbole] ? IN.actifs[s.symbole].decimales : 2)} sur le compte démo.`); } } catch (e) { msgs.push('Déplacement du stop impossible : ' + e.message); }
+  /* trades « suivi » clôturés par le suivi : fermeture de ce qui resterait ouvert sur le compte démo */
+  try { const EX = require('./executor.js'); if (EX.ready()) for (const s of hist.filter(x => x.gestion === 'suivi' && x.statut === 'clos' && x.clos_le > now - 864e5)) { const n = await EX.fermerPosition(s.cle, s.t); if (n) msgs.push(`${CFG[s.symbole] ? CFG[s.symbole].name : s.symbole} ${s.sens} : ${n} position(s) fermée(s) sur le compte démo (${s.issue}, ${s.r > 0 ? '+' : ''}${String(s.r).replace('.', ',')}R au suivi).`); } } catch (e) { console.error('[démo] fermeture', e.message); }
   try { const EX = require('./executor.js'); if (EX.ready()) for (const s of toBE) { const n = await EX.breakEven(s.cle); if (n) msgs.push(`${CFG[s.symbole].name} ${s.sens} : TP1 atteint, stop déplacé au point d'entrée sur ${n} position(s) du compte ${EX.CONF.compte_reel ? 'réel' : 'démo'}.`); } } catch (e) { msgs.push('Break-even automatique impossible : ' + e.message); }
   for (const m of msgs) await tg(m);
   /* lance la veille M5 / M3 / M1 pour chaque setup potentiel (workflow veille.yml) */

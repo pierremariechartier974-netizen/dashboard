@@ -42,6 +42,7 @@ check('scan : 60 min avant une annonce', /NEWS_BEFORE = 60/.test(SC));
     check(`${s} déclaré dans ${nom}`, ok, 'absent'); }
 check('apprentissage : alerte Telegram si une règle change', /regles_notif\.js \/tmp\/rules_avant\.json/.test(lire('.github/workflows/backtest.yml')) && /cp signals\/rules\.json \/tmp\/rules_avant\.json/.test(lire('.github/workflows/backtest.yml')));
 check('suivi : rejoué depuis le stop initial (pas de faux break-even sur une mèche antérieure)', /let st = 0, sl = s\.stop_initial/.test(SC));
+check('suivi clôturé → position démo fermée', /EX\.fermerPosition\(s\.cle, s\.t\)/.test(SC) && /CAPX\.fermer\(id\)/.test(EX) && /async function fermer\(dealId\)/.test(lire('capital_exec.js')));
 check('scan : pas de journée Fed bloquée', !/nyDay\(e\.t\) === nyDay\(now\)/.test(SC));
 check('veille : 60 min avant / 30 min après', /a - 60 \* 6e4 && Date\.now\(\) <= a \+ 30 \* 6e4/.test(V));
 check('démo : 60 min avant / 30 min après', /a - 60 \* 6e4 && now <= a \+ 30 \* 6e4/.test(EX));

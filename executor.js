@@ -134,4 +134,14 @@ async function deplacerStop(cle, niveau) {
   rec.stop_actuel = lvl; rec.be = rec.be || Date.now(); fs.writeFileSync(LOG, JSON.stringify(ex, null, 1)); return 1;
 }
 
-module.exports = { deplacerStop, CONF, ready, guards, execute, breakEven };
+/* le suivi a clôturé le trade (stop suiveur, break-even, dernière cible, 72 h) : on aligne le compte démo en fermant ce qui reste ouvert.
+   Indispensable quand le prix franchit une cible puis revient entre deux scans : le stop du broker n'a pas eu le temps d'être remonté. */
+async function fermerPosition(cle, depuis) {
+  if (!ready() || !CAPITAL) return null;
+  const ex = readJ(LOG, []), rec = ex.find(e => e.cle === cle && !e.ferme && (!depuis || !e.signal_t || e.signal_t === depuis)); if (!rec) return null;
+  const toutes = await CAPX.positions(); let n = 0;
+  for (const id of [rec.dealIdTP1, rec.dealId].filter(Boolean)) if (toutes.some(x => x.position && x.position.dealId === id)) { try { await CAPX.fermer(id); n++; } catch (e) { console.error('[démo] fermeture', id, e.message); } }
+  rec.ferme = true; fs.writeFileSync(LOG, JSON.stringify(ex, null, 1)); return n;
+}
+
+module.exports = { deplacerStop, fermerPosition, CONF, ready, guards, execute, breakEven };
