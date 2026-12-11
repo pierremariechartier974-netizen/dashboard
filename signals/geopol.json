@@ -1,214 +1,88 @@
 {
- "le": 1796970668340,
+ "le": 1796973366871,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.29,
+   "pic_couverture": 0.0,
    "reference": "24 h",
-   "titres_6h": 8,
-   "titres_24h": 90,
-   "escalade": 16,
-   "apaisement": 2,
-   "ton": 0.48,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Iran says oil tanker hit sea mine near Strait of Hormuz - AzerNews",
-     "source": "AzerNews",
-     "date": "Fri, 11 Dec 2026 06:00:00 GMT"
-    },
-    {
-     "titre": "U.S. Says Naval Blockade Has Cut Iran’s Oil Revenue by More Than $35 Billion - The SOFX Report",
-     "source": "The SOFX Report",
-     "date": "Fri, 11 Dec 2026 04:11:55 GMT"
-    },
-    {
-     "titre": "Crude Oil Falls As Strong Supply Outlook Eases Middle East Tanker Attack Concerns By Kedia Advisory - Investing.com India",
-     "source": "Investing.com India",
-     "date": "Fri, 11 Dec 2026 03:58:04 GMT"
-    },
-    {
-     "titre": "Oil falls after U.S. House vote to curb Iran war, Netanyahu ouster - CNBC",
-     "source": "CNBC",
-     "date": "Fri, 11 Dec 2026 03:40:00 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.83,
+   "pic_couverture": 0.0,
    "reference": "24 h",
-   "titres_6h": 10,
-   "titres_24h": 46,
-   "escalade": 11,
-   "apaisement": 2,
-   "ton": 0.47,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Reliance Industries, ONGC, and Oil India Near Joint Venezuela Oil Agreement With PDVSA - Sahi",
-     "source": "Sahi",
-     "date": "Fri, 11 Dec 2026 04:11:10 GMT"
-    },
-    {
-     "titre": "Oil falls after U.S. House vote to curb Iran war, Netanyahu ouster - CNBC",
-     "source": "CNBC",
-     "date": "Fri, 11 Dec 2026 03:40:00 GMT"
-    },
-    {
-     "titre": "Ports, gold and power: Inside the UAE’s expanding role in Africa - Hiiraan Online",
-     "source": "Hiiraan Online",
-     "date": "Fri, 11 Dec 2026 03:31:37 GMT"
-    },
-    {
-     "titre": "Deutsche Bank's 2027 Geopolitical Outlook: A Lame-Duck Trump, Europe's Political Reckoning and a Fragile China Truce - The Dark Side Of The Boom",
-     "source": "The Dark Side Of The Boom",
-     "date": "Fri, 11 Dec 2026 03:30:32 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.39,
+   "pic_couverture": 0.0,
    "reference": "24 h",
-   "titres_6h": 11,
-   "titres_24h": 95,
-   "escalade": 23,
-   "apaisement": 3,
-   "ton": 0.62,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Russia’s Karaganov Doctrine: Sleepwalking into Nuclear Escalation with NATO? - Small Wars Journal",
-     "source": "Small Wars Journal",
-     "date": "Fri, 11 Dec 2026 06:08:12 GMT"
-    },
-    {
-     "titre": "Russians Are Testing the Limits of Georgian Hospitality - Bloomberg.com",
-     "source": "Bloomberg.com",
-     "date": "Fri, 11 Dec 2026 05:30:00 GMT"
-    },
-    {
-     "titre": "Russia Fires 16 Ballistic Missiles at Kyiv and Dnipro, Zelenskyy Says: who 8 outlets blamed - NewsCord",
-     "source": "NewsCord",
-     "date": "Fri, 11 Dec 2026 05:19:30 GMT"
-    },
-    {
-     "titre": "KuCoin calls EU sanctions plan as confusing, says it was never heard - CoinDesk",
-     "source": "CoinDesk",
-     "date": "Fri, 11 Dec 2026 05:10:48 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.26,
+   "pic_couverture": 0.0,
    "reference": "24 h",
-   "titres_6h": 4,
-   "titres_24h": 50,
-   "escalade": 4,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
    "apaisement": 0,
-   "ton": 0.31,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Europe is ruthlessly 'divorcing' itself from Russian energy, while an Asian country quietly benefits. - Vietnam.vn",
-     "source": "Vietnam.vn",
-     "date": "Fri, 11 Dec 2026 05:35:55 GMT"
-    },
-    {
-     "titre": "Von der Leyen will not run for a third term as President of the European Commission - Українські Національні Новини (УНН)",
-     "source": "Українські Національні Новини (УНН)",
-     "date": "Fri, 11 Dec 2026 04:30:37 GMT"
-    },
-    {
-     "titre": "Von der Leyen rules out seeking 3rd term as European Commission president - A News",
-     "source": "A News",
-     "date": "Fri, 11 Dec 2026 04:02:10 GMT"
-    },
-    {
-     "titre": "German far-right party AfD declares every minute there is a business going bankrupt - Laodong.vn",
-     "source": "Laodong.vn",
-     "date": "Fri, 11 Dec 2026 03:08:09 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.68,
+   "pic_couverture": 0.0,
    "reference": "24 h",
-   "titres_6h": 18,
-   "titres_24h": 97,
-   "escalade": 7,
-   "apaisement": 1,
-   "ton": 0.12,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Goldman Sachs Withdraws Plan for Bitcoin Premium Income ETF - bloomingbit",
-     "source": "bloomingbit",
-     "date": "Fri, 11 Dec 2026 06:23:39 GMT"
-    },
-    {
-     "titre": "Goldman pulls the plug on its Bitcoin income ETF before it ever launches - CoinDesk",
-     "source": "CoinDesk",
-     "date": "Fri, 11 Dec 2026 06:06:46 GMT"
-    },
-    {
-     "titre": "Bitcoin price falls below $47K after US CPI as ETF outflows return - Crypto News",
-     "source": "Crypto News",
-     "date": "Fri, 11 Dec 2026 06:02:00 GMT"
-    },
-    {
-     "titre": "Eisenkot takes power in Israel with crypto reforms and tokenization unfinished - Cryptopolitan",
-     "source": "Cryptopolitan",
-     "date": "Fri, 11 Dec 2026 05:29:27 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.88,
+   "pic_couverture": 0.0,
    "reference": "24 h",
-   "titres_6h": 12,
-   "titres_24h": 53,
-   "escalade": 12,
-   "apaisement": 8,
-   "ton": 0.16,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "FedEx Executive Says Tariffs Rerouted China-Related Trade Without Reducing Overall Flows - www.tokenpost.com",
-     "source": "www.tokenpost.com",
-     "date": "Fri, 11 Dec 2026 05:59:38 GMT"
-    },
-    {
-     "titre": "Deep dive: China and US battle for control of biotech - BioSpace",
-     "source": "BioSpace",
-     "date": "Fri, 11 Dec 2026 05:50:21 GMT"
-    },
-    {
-     "titre": "‘Trade is like water’: Why U.S. tariffs haven’t stopped China’s $1.16 trillion export machine, per FedEx’s Asia chief - Fortune",
-     "source": "Fortune",
-     "date": "Fri, 11 Dec 2026 05:15:00 GMT"
-    },
-    {
-     "titre": "News & Analysis - HF Markets",
-     "source": "HF Markets",
-     "date": "Fri, 11 Dec 2026 04:11:05 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   }
  },
@@ -237,6 +111,10 @@
    {
     "t": 1796970668340,
     "c6": 8
+   },
+   {
+    "t": 1796973366871,
+    "c6": 0
    }
   ],
   "XAUUSD": [
@@ -263,6 +141,10 @@
    {
     "t": 1796970668340,
     "c6": 10
+   },
+   {
+    "t": 1796973366871,
+    "c6": 0
    }
   ],
   "EURUSD": [
@@ -289,6 +171,10 @@
    {
     "t": 1796970668340,
     "c6": 11
+   },
+   {
+    "t": 1796973366871,
+    "c6": 0
    }
   ],
   "GER40": [
@@ -315,6 +201,10 @@
    {
     "t": 1796970668340,
     "c6": 4
+   },
+   {
+    "t": 1796973366871,
+    "c6": 0
    }
   ],
   "BTCUSD": [
@@ -341,6 +231,10 @@
    {
     "t": 1796970668340,
     "c6": 18
+   },
+   {
+    "t": 1796973366871,
+    "c6": 0
    }
   ],
   "AUDUSD": [
@@ -367,6 +261,10 @@
    {
     "t": 1796970668340,
     "c6": 12
+   },
+   {
+    "t": 1796973366871,
+    "c6": 0
    }
   ]
  }
