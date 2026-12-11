@@ -1,37 +1,37 @@
 {
- "le": 1796981471577,
+ "le": 1796984166921,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.32,
+   "pic_couverture": 0.36,
    "reference": "24 h",
-   "titres_6h": 9,
-   "titres_24h": 94,
-   "escalade": 14,
-   "apaisement": 3,
-   "ton": 0.37,
+   "titres_6h": 10,
+   "titres_24h": 93,
+   "escalade": 11,
+   "apaisement": 2,
+   "ton": 0.36,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Iran says oil tanker caught fire after hitting mine east of Strait of Hormuz - Muslim Network TV",
-     "source": "Muslim Network TV",
-     "date": "Fri, 11 Dec 2026 07:18:45 GMT"
+     "titre": "Iran says two oil tankers hit naval mines in Strait of Hormuz - Al Arabiya English",
+     "source": "Al Arabiya English",
+     "date": "Fri, 11 Dec 2026 10:06:00 GMT"
     },
     {
-     "titre": "A Violating Oil Tanker Caught Fire in the Eastern Strait of Hormuz - گروه رسانه ای صبح ساحل",
-     "source": "گروه رسانه ای صبح ساحل",
-     "date": "Fri, 11 Dec 2026 07:07:00 GMT"
+     "titre": "Global oil surplus to hit 2.6 million bpd in 2027 amid Hormuz risks, says Kpler's Amena Bakr - CNBC TV18",
+     "source": "CNBC TV18",
+     "date": "Fri, 11 Dec 2026 10:01:37 GMT"
     },
     {
-     "titre": "Oil Tanker Catches Fire in Eastern Strait of Hormuz - WANA News Agency",
-     "source": "WANA News Agency",
-     "date": "Fri, 11 Dec 2026 06:54:55 GMT"
+     "titre": "Cardinal Energy sanctions crude oil pipeline - World Pipelines",
+     "source": "World Pipelines",
+     "date": "Fri, 11 Dec 2026 09:45:00 GMT"
     },
     {
-     "titre": "India To Diversify Crude Oil Sources In 2027 As Hormuz Risks Persist: S&P Global - BW Businessworld",
-     "source": "BW Businessworld",
-     "date": "Fri, 11 Dec 2026 06:30:05 GMT"
+     "titre": "Yet another tanker hits naval mine, catches fire in Hormuz - Mehr News Agency",
+     "source": "Mehr News Agency",
+     "date": "Fri, 11 Dec 2026 08:30:00 GMT"
     }
    ],
    "source": "Google News"
@@ -52,35 +52,35 @@
   },
   "EURUSD": {
    "nom": "EUR/USD",
-   "niveau": "normal",
-   "pic_couverture": 1.65,
+   "niveau": "élevé",
+   "pic_couverture": 2.09,
    "reference": "24 h",
-   "titres_6h": 34,
-   "titres_24h": 96,
-   "escalade": 31,
+   "titres_6h": 39,
+   "titres_24h": 95,
+   "escalade": 35,
    "apaisement": 3,
-   "ton": 0.67,
-   "sens_probable": 0,
+   "ton": 0.7,
+   "sens_probable": -1,
    "titres": [
+    {
+     "titre": "US Government Commission Examines How to Help Ukraine Survive Another Winter of Russian Attacks - Kyiv Post",
+     "source": "Kyiv Post",
+     "date": "Fri, 11 Dec 2026 10:07:30 GMT"
+    },
+    {
+     "titre": "At least 7 killed as Russia, Ukraine trade blame over overnight strikes - Anadolu Ajansı",
+     "source": "Anadolu Ajansı",
+     "date": "Fri, 11 Dec 2026 09:46:52 GMT"
+    },
+    {
+     "titre": "Dutch gov't files lawsuit to block article on intelligence services' role in Ukraine war - NL Times",
+     "source": "NL Times",
+     "date": "Fri, 11 Dec 2026 09:35:50 GMT"
+    },
     {
      "titre": "Switzerland Joins Growing List of European Nations Refusing to Play Ice Hockey Against Russia - UNITED24 Media",
      "source": "UNITED24 Media",
      "date": "Fri, 11 Dec 2026 09:23:56 GMT"
-    },
-    {
-     "titre": "Russian general's Ukraine war claims raise eyebrows at home and abroad - Reuters",
-     "source": "Reuters",
-     "date": "Fri, 11 Dec 2026 09:20:33 GMT"
-    },
-    {
-     "titre": "Transnistria Votes as Russia’s Grip Weakens and Moldova’s Influence Grows - globalpost.com",
-     "source": "globalpost.com",
-     "date": "Fri, 11 Dec 2026 09:16:27 GMT"
-    },
-    {
-     "titre": "How Ukraine Gained the Advantage - Foreign Affairs",
-     "source": "Foreign Affairs",
-     "date": "Fri, 11 Dec 2026 09:00:00 GMT"
     }
    ],
    "source": "Google News"
@@ -88,15 +88,25 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.43,
+   "pic_couverture": 0.69,
    "reference": "24 h",
-   "titres_6h": 6,
+   "titres_6h": 9,
    "titres_24h": 48,
    "escalade": 5,
    "apaisement": 0,
-   "ton": 0.5,
+   "ton": 0.38,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Kremlin Conceals Russia’s Deepening Demographic Crisis - Oj - Odessa Journal",
+     "source": "Odessa Journal",
+     "date": "Fri, 11 Dec 2026 10:07:13 GMT"
+    },
+    {
+     "titre": "Zelensky Claims Trump Administration Lacked Desire for Ukraine's Victory - Ratopati",
+     "source": "Ratopati",
+     "date": "Fri, 11 Dec 2026 09:46:06 GMT"
+    },
     {
      "titre": "HUR: Russia classified data on its \"demographic pit\" amid the war against Ukraine - Українські Національні Новини (УНН)",
      "source": "Українські Національні Новини (УНН)",
@@ -106,16 +116,6 @@
      "titre": "Ministers consider stockpiling cables to keep lights on during war - The Telegraph",
      "source": "The Telegraph",
      "date": "Fri, 11 Dec 2026 08:31:00 GMT"
-    },
-    {
-     "titre": "Shafaq News..Ukrainian drones hit Russian Baltic port as Russia strikes Kyiv - شفق نيوز",
-     "source": "شفق نيوز",
-     "date": "Fri, 11 Dec 2026 06:57:38 GMT"
-    },
-    {
-     "titre": "Europe is ruthlessly 'divorcing' itself from Russian energy, while an Asian country quietly benefits. - Vietnam.vn",
-     "source": "Vietnam.vn",
-     "date": "Fri, 11 Dec 2026 05:35:55 GMT"
     }
    ],
    "source": "Google News"
@@ -123,34 +123,34 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.93,
+   "pic_couverture": 0.97,
    "reference": "24 h",
-   "titres_6h": 23,
-   "titres_24h": 97,
-   "escalade": 5,
-   "apaisement": 3,
+   "titres_6h": 24,
+   "titres_24h": 98,
+   "escalade": 4,
+   "apaisement": 2,
    "ton": 0.05,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Why XRP price could face another 17% crash as ETF investors pull out - Invezz",
-     "source": "Invezz",
-     "date": "Fri, 11 Dec 2026 09:14:39 GMT"
+     "titre": "Bitcoin Fell Below $50,000 for the First Time Since 2024. Here's What History Says Happens Next. - AOL.com",
+     "source": "AOL.com",
+     "date": "Fri, 11 Dec 2026 10:06:01 GMT"
     },
     {
-     "titre": "21Shares Expands Custody Network with Societe Generale-FORGE for MiCA-Compliant Crypto ETPs - FF News",
-     "source": "FF News",
-     "date": "Fri, 11 Dec 2026 09:10:24 GMT"
+     "titre": "Bitcoin Weekly Forecast: Renewed ETF inflows offer little sign of an end to the BTC sell-off - www.tmgm.com",
+     "source": "www.tmgm.com",
+     "date": "Fri, 11 Dec 2026 09:39:51 GMT"
     },
     {
-     "titre": "FDIC board approves final rule implementing GENIUS Act for payment stablecoins - The Block",
-     "source": "The Block",
-     "date": "Fri, 11 Dec 2026 09:10:00 GMT"
+     "titre": "Bitcoin ETFs Snap Inflow Streak as BTC Price Crashes Below $47,000 - Coinpaper",
+     "source": "Coinpaper",
+     "date": "Fri, 11 Dec 2026 09:37:35 GMT"
     },
     {
-     "titre": "BlackRock Blames Hedge Fund Unwinds for Bitcoin ETF Outflows - PrimeXBT",
-     "source": "PrimeXBT",
-     "date": "Fri, 11 Dec 2026 09:01:57 GMT"
+     "titre": "Bitcoin Weekly Forecast: BTC sell-off looks far from over despite renewed ETF inflows - FXStreet",
+     "source": "FXStreet",
+     "date": "Fri, 11 Dec 2026 09:32:32 GMT"
     }
    ],
    "source": "Google News"
@@ -158,13 +158,13 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 1.02,
+   "pic_couverture": 0.68,
    "reference": "24 h",
-   "titres_6h": 14,
-   "titres_24h": 55,
-   "escalade": 12,
+   "titres_6h": 10,
+   "titres_24h": 54,
+   "escalade": 11,
    "apaisement": 7,
-   "ton": 0.2,
+   "ton": 0.17,
    "sens_probable": 0,
    "titres": [
     {
@@ -232,6 +232,10 @@
    {
     "t": 1796981471577,
     "c6": 9
+   },
+   {
+    "t": 1796984166921,
+    "c6": 10
    }
   ],
   "XAUUSD": [
@@ -273,6 +277,10 @@
    },
    {
     "t": 1796981471577,
+    "c6": 0
+   },
+   {
+    "t": 1796984166921,
     "c6": 0
    }
   ],
@@ -316,6 +324,10 @@
    {
     "t": 1796981471577,
     "c6": 34
+   },
+   {
+    "t": 1796984166921,
+    "c6": 39
    }
   ],
   "GER40": [
@@ -358,6 +370,10 @@
    {
     "t": 1796981471577,
     "c6": 6
+   },
+   {
+    "t": 1796984166921,
+    "c6": 9
    }
   ],
   "BTCUSD": [
@@ -400,6 +416,10 @@
    {
     "t": 1796981471577,
     "c6": 23
+   },
+   {
+    "t": 1796984166921,
+    "c6": 24
    }
   ],
   "AUDUSD": [
@@ -442,6 +462,10 @@
    {
     "t": 1796981471577,
     "c6": 14
+   },
+   {
+    "t": 1796984166921,
+    "c6": 10
    }
   ]
  }
