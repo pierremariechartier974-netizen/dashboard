@@ -1,18 +1,28 @@
 {
- "le": 1796960131163,
+ "le": 1796962569815,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.53,
+   "pic_couverture": 0.43,
    "reference": "24 h",
-   "titres_6h": 14,
-   "titres_24h": 94,
-   "escalade": 22,
-   "apaisement": 2,
-   "ton": 0.49,
+   "titres_6h": 12,
+   "titres_24h": 95,
+   "escalade": 24,
+   "apaisement": 3,
+   "ton": 0.51,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "U.S. Says Naval Blockade Has Cut Iran’s Oil Revenue by More Than $35 Billion - The SOFX Report",
+     "source": "The SOFX Report",
+     "date": "Fri, 11 Dec 2026 04:11:55 GMT"
+    },
+    {
+     "titre": "Crude Oil Falls As Strong Supply Outlook Eases Middle East Tanker Attack Concerns By Kedia Advisory - Investing.com India",
+     "source": "Investing.com India",
+     "date": "Fri, 11 Dec 2026 03:58:04 GMT"
+    },
     {
      "titre": "US claims Iran left with no oil at sea as Hormuz proposal still on table - Shipping Telegraph",
      "source": "Shipping Telegraph",
@@ -22,16 +32,6 @@
      "titre": "Six Tankers Idle Near Hormuz as Attacks Raise Gulf Oil Risks - www.tokenpost.com",
      "source": "www.tokenpost.com",
      "date": "Fri, 11 Dec 2026 00:39:00 GMT"
-    },
-    {
-     "titre": "Japan Stays Tied to Middle East Crude Despite the Hormuz Crisis - energynews.pro",
-     "source": "energynews.pro",
-     "date": "Fri, 11 Dec 2026 00:32:04 GMT"
-    },
-    {
-     "titre": "Iran says oil tanker caught fire after hitting mine east of Strait of Hormuz - Anadolu Ajansı",
-     "source": "Anadolu Ajansı",
-     "date": "Fri, 11 Dec 2026 00:08:03 GMT"
     }
    ],
    "source": "Google News"
@@ -39,15 +39,25 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.64,
+   "pic_couverture": 0.73,
    "reference": "24 h",
-   "titres_6h": 9,
+   "titres_6h": 10,
    "titres_24h": 51,
-   "escalade": 12,
-   "apaisement": 1,
-   "ton": 0.55,
+   "escalade": 11,
+   "apaisement": 2,
+   "ton": 0.45,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Reliance Industries, ONGC, and Oil India Near Joint Venezuela Oil Agreement With PDVSA - Sahi",
+     "source": "Sahi",
+     "date": "Fri, 11 Dec 2026 04:11:10 GMT"
+    },
+    {
+     "titre": "Deutsche Bank's 2027 Geopolitical Outlook: A Lame-Duck Trump, Europe's Political Reckoning and a Fragile China Truce - The Dark Side Of The Boom",
+     "source": "The Dark Side Of The Boom",
+     "date": "Fri, 11 Dec 2026 03:30:32 GMT"
+    },
     {
      "titre": "Crude Oil Futures Plunge as U.S. House Resolution Restricting Iran War and Netanyahu's Departure Strip Away Geopolitical Premium - BigGo Finance",
      "source": "BigGo Finance",
@@ -57,16 +67,6 @@
      "titre": "Oil falls after US House vote to curb Iran war, Netanyahu ouster - Tacoma News Tribune",
      "source": "Tacoma News Tribune",
      "date": "Fri, 11 Dec 2026 02:22:06 GMT"
-    },
-    {
-     "titre": "The East African: Trump ready to delist Sudan as state sponsor of terror - https://thesentry.org/",
-     "source": "https://thesentry.org/",
-     "date": "Fri, 11 Dec 2026 02:15:53 GMT"
-    },
-    {
-     "titre": "Op-Ed: It’s never mattered more that gold can’t be hacked - Mining.com",
-     "source": "Mining.com",
-     "date": "Thu, 10 Dec 2026 23:49:27 GMT"
     }
    ],
    "source": "Google News"
@@ -74,19 +74,19 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.46,
+   "pic_couverture": 0.42,
    "reference": "24 h",
-   "titres_6h": 13,
+   "titres_6h": 12,
    "titres_24h": 97,
-   "escalade": 34,
+   "escalade": 29,
    "apaisement": 6,
    "ton": 0.55,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "A monster FPV: Ukraine puts TV guidance in the mighty Flamingo cruise missile - The Strategist | ASPI's analysis and commentary site",
-     "source": "The Strategist | ASPI's analysis and commentary site",
-     "date": "Fri, 11 Dec 2026 02:33:42 GMT"
+     "titre": "French FM calls on China to help avoid Ukraine war escalation - Arab News",
+     "source": "Arab News",
+     "date": "Fri, 11 Dec 2026 03:55:26 GMT"
     },
     {
      "titre": "Ukraine war briefing: Russian missiles hammer Kyiv and Dnipro as Putin vows to fight on - The Guardian",
@@ -109,15 +109,20 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.11,
+   "pic_couverture": 0.18,
    "reference": "24 h",
-   "titres_6h": 2,
-   "titres_24h": 55,
-   "escalade": 10,
+   "titres_6h": 3,
+   "titres_24h": 52,
+   "escalade": 9,
    "apaisement": 0,
-   "ton": 0.43,
+   "ton": 0.41,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Von der Leyen rules out seeking 3rd term as European Commission president - Anadolu Ajansı",
+     "source": "Anadolu Ajansı",
+     "date": "Fri, 11 Dec 2026 03:23:56 GMT"
+    },
     {
      "titre": "German far-right party AfD declares every minute there is a business going bankrupt - Laodong.vn",
      "source": "Laodong.vn",
@@ -132,11 +137,6 @@
      "titre": "\"Fredo of the Free World\": How is Europe Doing After Four Years of Tightening Sanctions on Russia? - Howl.Link",
      "source": "Howl.Link",
      "date": "Thu, 10 Dec 2026 20:54:22 GMT"
-    },
-    {
-     "titre": "5 takeaways from von der Leyen’s POLITICO 28 interview - POLITICO.eu",
-     "source": "POLITICO.eu",
-     "date": "Thu, 10 Dec 2026 20:26:00 GMT"
     }
    ],
    "source": "Google News"
@@ -144,19 +144,24 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.63,
+   "pic_couverture": 0.5,
    "reference": "24 h",
-   "titres_6h": 17,
+   "titres_6h": 14,
    "titres_24h": 98,
-   "escalade": 8,
+   "escalade": 7,
    "apaisement": 0,
-   "ton": 0.16,
+   "ton": 0.15,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Crypto's Clarity Act stalls as bitcoin crashes and regulators write the rules instead - Startup Fortune",
-     "source": "Startup Fortune",
-     "date": "Fri, 11 Dec 2026 02:56:45 GMT"
+     "titre": "Volatility Shares launches first US 3x crypto ETFs - grafa.com",
+     "source": "grafa.com",
+     "date": "Fri, 11 Dec 2026 03:37:18 GMT"
+    },
+    {
+     "titre": "Coinbase Claims Major Legal Victory in 3-Year Crypto Staking Fight - TradingView",
+     "source": "TradingView",
+     "date": "Fri, 11 Dec 2026 03:06:00 GMT"
     },
     {
      "titre": "BITH - 3x Bitcoin ETF Options - Finviz",
@@ -167,11 +172,6 @@
      "titre": "Volatility Shares’ 3x Bitcoin Fund Closes Debut at $41.55 - The Defiant",
      "source": "The Defiant",
      "date": "Fri, 11 Dec 2026 02:05:11 GMT"
-    },
-    {
-     "titre": "BITH - 3x Bitcoin ETF Stock Price and Quote - Finviz",
-     "source": "Finviz",
-     "date": "Fri, 11 Dec 2026 01:37:46 GMT"
     }
    ],
    "source": "Google News"
@@ -179,15 +179,20 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.97,
+   "pic_couverture": 0.82,
    "reference": "24 h",
-   "titres_6h": 13,
-   "titres_24h": 53,
-   "escalade": 11,
-   "apaisement": 16,
-   "ton": -0.15,
+   "titres_6h": 12,
+   "titres_24h": 56,
+   "escalade": 14,
+   "apaisement": 13,
+   "ton": 0.03,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "French FM calls on China to help avoid Ukraine war escalation - www.daily-sun.com",
+     "source": "www.daily-sun.com",
+     "date": "Fri, 11 Dec 2026 04:11:13 GMT"
+    },
     {
      "titre": "Iron ore heads for weekly loss as China stimulus hopes fade - TradingView",
      "source": "TradingView",
@@ -202,11 +207,6 @@
      "titre": "Balancing interests: Nvidia saga reshapes Europe’s US-China ties - DT Next",
      "source": "DT Next",
      "date": "Fri, 11 Dec 2026 01:53:57 GMT"
-    },
-    {
-     "titre": "The US has just proposed tariffs on 14 economies. Is the tariff shock back? - The Malaysian Reserve",
-     "source": "The Malaysian Reserve",
-     "date": "Fri, 11 Dec 2026 00:20:06 GMT"
     }
    ],
    "source": "Google News"
@@ -221,6 +221,10 @@
    {
     "t": 1796960131163,
     "c6": 14
+   },
+   {
+    "t": 1796962569815,
+    "c6": 12
    }
   ],
   "XAUUSD": [
@@ -231,6 +235,10 @@
    {
     "t": 1796960131163,
     "c6": 9
+   },
+   {
+    "t": 1796962569815,
+    "c6": 10
    }
   ],
   "EURUSD": [
@@ -241,6 +249,10 @@
    {
     "t": 1796960131163,
     "c6": 13
+   },
+   {
+    "t": 1796962569815,
+    "c6": 12
    }
   ],
   "GER40": [
@@ -251,6 +263,10 @@
    {
     "t": 1796960131163,
     "c6": 2
+   },
+   {
+    "t": 1796962569815,
+    "c6": 3
    }
   ],
   "BTCUSD": [
@@ -261,6 +277,10 @@
    {
     "t": 1796960131163,
     "c6": 17
+   },
+   {
+    "t": 1796962569815,
+    "c6": 14
    }
   ],
   "AUDUSD": [
@@ -271,6 +291,10 @@
    {
     "t": 1796960131163,
     "c6": 13
+   },
+   {
+    "t": 1796962569815,
+    "c6": 12
    }
   ]
  }
