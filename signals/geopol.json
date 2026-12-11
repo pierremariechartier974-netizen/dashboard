@@ -1,43 +1,8 @@
 {
- "le": 1797011175985,
+ "le": 1797013872278,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
-   "niveau": "normal",
-   "pic_couverture": 0.96,
-   "reference": "24 h",
-   "titres_6h": 22,
-   "titres_24h": 91,
-   "escalade": 28,
-   "apaisement": 4,
-   "ton": 0.45,
-   "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "WTI Crude Oil Falls More Than 6% as Record Hormuz Oil Volumes Weigh on Prices - Wisevoter",
-     "source": "Wisevoter",
-     "date": "Fri, 11 Dec 2026 16:54:00 GMT"
-    },
-    {
-     "titre": "Why Iranian, Houthi Threats to Red Sea Shipping Matter More For Oil Now - EnergyNow",
-     "source": "EnergyNow",
-     "date": "Fri, 11 Dec 2026 16:28:19 GMT"
-    },
-    {
-     "titre": "The United States extended the sanctions waiver for the Serbian oil company controlled by Russians - Українські Національні Новини (УНН)",
-     "source": "Українські Національні Новини (УНН)",
-     "date": "Fri, 11 Dec 2026 16:19:53 GMT"
-    },
-    {
-     "titre": "What to Know About the U.S. Blockade of Cuba - The New York Times",
-     "source": "The New York Times",
-     "date": "Fri, 11 Dec 2026 15:39:35 GMT"
-    }
-   ],
-   "source": "Google News"
-  },
-  "XAUUSD": {
-   "nom": "Or",
    "niveau": "normal",
    "pic_couverture": 0.0,
    "reference": "24 h",
@@ -50,37 +15,72 @@
    "titres": [],
    "source": "Google News"
   },
+  "XAUUSD": {
+   "nom": "Or",
+   "niveau": "normal",
+   "pic_couverture": 1.03,
+   "reference": "24 h",
+   "titres_6h": 12,
+   "titres_24h": 47,
+   "escalade": 17,
+   "apaisement": 7,
+   "ton": 0.33,
+   "sens_probable": 0,
+   "titres": [
+    {
+     "titre": "What Moves Gold When the Headlines Point the Other Way? - GoldSilver",
+     "source": "GoldSilver",
+     "date": "Fri, 11 Dec 2026 17:33:40 GMT"
+    },
+    {
+     "titre": "Double Amputee Veteran Senator Climbs Steps To Protest Iran War - HuffPost",
+     "source": "HuffPost",
+     "date": "Fri, 11 Dec 2026 16:58:45 GMT"
+    },
+    {
+     "titre": "Q&A: Watches of Switzerland boss on gold prices, tariffs and a resilient luxury customer - Retail Week",
+     "source": "Retail Week",
+     "date": "Fri, 11 Dec 2026 15:41:15 GMT"
+    },
+    {
+     "titre": "Bets on Trump tariff U-turn slash cost of aluminum for US buyers - Mining.com",
+     "source": "Mining.com",
+     "date": "Fri, 11 Dec 2026 15:08:00 GMT"
+    }
+   ],
+   "source": "Google News"
+  },
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "extrême",
-   "pic_couverture": 9.3,
+   "pic_couverture": 16.15,
    "reference": "24 h",
-   "titres_6h": 62,
-   "titres_24h": 82,
-   "escalade": 45,
-   "apaisement": 13,
-   "ton": 0.44,
+   "titres_6h": 70,
+   "titres_24h": 83,
+   "escalade": 46,
+   "apaisement": 18,
+   "ton": 0.35,
    "sens_probable": -1,
    "titres": [
     {
-     "titre": "Thai Foreign Minister Says a Thai Recruited for Russia's War Has Died - Stop Russian Recruiters",
-     "source": "Stop Russian Recruiters",
-     "date": "Fri, 11 Dec 2026 17:43:58 GMT"
+     "titre": "Trump Announces Ukraine Ceasefire Over Russia’s Christmas After Putin Call - WSJ",
+     "source": "WSJ",
+     "date": "Fri, 11 Dec 2026 18:26:00 GMT"
     },
     {
-     "titre": "Zelensky thanks EU for new Russia sanctions - Breakingthenews.net",
-     "source": "Breakingthenews.net",
-     "date": "Fri, 11 Dec 2026 17:40:00 GMT"
+     "titre": "Trump and Putin agree to Ukraine war holiday ceasefires and major prisoner swap - The Independent",
+     "source": "The Independent",
+     "date": "Fri, 11 Dec 2026 18:18:00 GMT"
     },
     {
-     "titre": "Trump Says Putin Agrees to ‘Holiday Ceasefire’ in Phone Call - Bloomberg.com",
-     "source": "Bloomberg.com",
-     "date": "Fri, 11 Dec 2026 17:38:00 GMT"
+     "titre": "Trump says Putin agreed to two short ceasefires with Ukraine - DW.com",
+     "source": "DW.com",
+     "date": "Fri, 11 Dec 2026 18:16:40 GMT"
     },
     {
-     "titre": "Ukraine expects the EU to officially approve the 22nd package of sanctions against the Russian Federation on December 14 — Zelenskyy - Українські Національні Новини (УНН)",
-     "source": "Українські Національні Новини (УНН)",
-     "date": "Fri, 11 Dec 2026 17:36:58 GMT"
+     "titre": "Trump says Putin agreed to holiday ceasefire and prisoner swap with Ukraine - CBS News",
+     "source": "CBS News",
+     "date": "Fri, 11 Dec 2026 18:15:00 GMT"
     }
    ],
    "source": "Google News"
@@ -90,13 +90,23 @@
    "niveau": "normal",
    "pic_couverture": 0.95,
    "reference": "24 h",
-   "titres_6h": 12,
-   "titres_24h": 50,
-   "escalade": 15,
-   "apaisement": 2,
-   "ton": 0.42,
+   "titres_6h": 13,
+   "titres_24h": 54,
+   "escalade": 17,
+   "apaisement": 3,
+   "ton": 0.4,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Tragedy in Italy: Three Albanians lose their lives to carbon monoxide - www.dukagjini.com",
+     "source": "www.dukagjini.com",
+     "date": "Fri, 11 Dec 2026 18:16:36 GMT"
+    },
+    {
+     "titre": "Trump says Putin agrees to ceasefire in Ukraine during the holidays - www.dukagjini.com",
+     "source": "www.dukagjini.com",
+     "date": "Fri, 11 Dec 2026 18:08:52 GMT"
+    },
     {
      "titre": "Russia's Galuzin Meets Indian Ambassador Kumar to Discuss Ukraine Crisis - Wisevoter",
      "source": "Wisevoter",
@@ -106,46 +116,78 @@
      "titre": "What Russia’s War Is Doing to Nature, Through a Dolphin’s Eyes - UNITED24 Media",
      "source": "UNITED24 Media",
      "date": "Fri, 11 Dec 2026 15:58:08 GMT"
-    },
-    {
-     "titre": "Neutral Nations Extend Conscription and Ease Deployment Rules - 조선일보",
-     "source": "조선일보",
-     "date": "Fri, 11 Dec 2026 15:51:24 GMT"
-    },
-    {
-     "titre": "Russia's population is shrinking at record rates - Прямий",
-     "source": "Прямий",
-     "date": "Fri, 11 Dec 2026 15:47:59 GMT"
     }
    ],
    "source": "Google News"
   },
   "BTCUSD": {
    "nom": "BTC",
-   "niveau": "normal",
-   "pic_couverture": 0.0,
+   "niveau": "élevé",
+   "pic_couverture": 2.07,
    "reference": "24 h",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 38,
+   "titres_24h": 93,
+   "escalade": 5,
+   "apaisement": 3,
+   "ton": 0.03,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Blockchain.com wins full Nigerian SEC registration - Crypto News",
+     "source": "Crypto News",
+     "date": "Fri, 11 Dec 2026 18:16:43 GMT"
+    },
+    {
+     "titre": "Goldman Sachs scraps its Bitcoin ETF before launch - Yahoo Finance",
+     "source": "Yahoo Finance",
+     "date": "Fri, 11 Dec 2026 17:52:22 GMT"
+    },
+    {
+     "titre": "Goldman Sachs drops plans for Bitcoin Premium Income ETF after NEOS acquisition - The Block",
+     "source": "The Block",
+     "date": "Fri, 11 Dec 2026 17:51:00 GMT"
+    },
+    {
+     "titre": "Are Investors Starting to Pull Their Money Out of Bitcoin and XRP ETFs? - 24/7 Wall St.",
+     "source": "24/7 Wall St.",
+     "date": "Fri, 11 Dec 2026 17:43:00 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 0.59,
    "reference": "24 h",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 9,
+   "titres_24h": 55,
+   "escalade": 19,
+   "apaisement": 5,
+   "ton": 0.61,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Trump Hosts G20 in Miami: Brazil Seeks to Break Consensus with China, Canada on US tariffs | Vantage - Firstpost",
+     "source": "Firstpost",
+     "date": "Fri, 11 Dec 2026 18:11:43 GMT"
+    },
+    {
+     "titre": "Trump’s Tariffs Undermine US Standing in the Global South - Bloomberg.com",
+     "source": "Bloomberg.com",
+     "date": "Fri, 11 Dec 2026 18:01:49 GMT"
+    },
+    {
+     "titre": "USTR accuses S. Korean auto firms of 'laundering' Chinese inputs in defense of targeted tariffs - Yonhap News Agency",
+     "source": "Yonhap News Agency",
+     "date": "Fri, 11 Dec 2026 17:16:45 GMT"
+    },
+    {
+     "titre": "US China Trade War Truce Set to Be Extended, Trump Says - Gotrade",
+     "source": "Gotrade",
+     "date": "Fri, 11 Dec 2026 16:42:00 GMT"
+    }
+   ],
    "source": "Google News"
   }
  },
@@ -234,6 +276,10 @@
    {
     "t": 1797011175985,
     "c6": 22
+   },
+   {
+    "t": 1797013872278,
+    "c6": 0
    }
   ],
   "XAUUSD": [
@@ -320,6 +366,10 @@
    {
     "t": 1797011175985,
     "c6": 0
+   },
+   {
+    "t": 1797013872278,
+    "c6": 12
    }
   ],
   "EURUSD": [
@@ -406,6 +456,10 @@
    {
     "t": 1797011175985,
     "c6": 62
+   },
+   {
+    "t": 1797013872278,
+    "c6": 70
    }
   ],
   "GER40": [
@@ -492,6 +546,10 @@
    {
     "t": 1797011175985,
     "c6": 12
+   },
+   {
+    "t": 1797013872278,
+    "c6": 13
    }
   ],
   "BTCUSD": [
@@ -578,6 +636,10 @@
    {
     "t": 1797011175985,
     "c6": 0
+   },
+   {
+    "t": 1797013872278,
+    "c6": 38
    }
   ],
   "AUDUSD": [
@@ -664,6 +726,10 @@
    {
     "t": 1797011175985,
     "c6": 0
+   },
+   {
+    "t": 1797013872278,
+    "c6": 9
    }
   ]
  }
