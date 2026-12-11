@@ -65,13 +65,13 @@ async function executeCapital(sig, plan, now) {
   }
   const acc = await CAPX.compte(), dir = sig.sens === 'ACHAT' ? 1 : -1, risque = acc.solde * CONF.risque_pct / 100 * (sig.risque_facteur || 1), eurusd = sig.eurusd || 1.08;
   const d = ({ EURUSD: 5, AUDUSD: 5, BTCUSD: 0, GER40: 1 })[sig.symbole] ?? 2, tick = Math.pow(10, -d);
-  let stop = plan.sl, notes = [], c = null, T = null, px = null, R = null, tp = null, fx = 1;
+  let stop = plan.sl, notes = [], c = null, T = null, px = null, R = null, tp = null, fx = 1, spr = 0;
   /* jusqu'à 4 essais : si Capital.com impose une distance minimale de stop ou de TP (stop garanti notamment), on élargit le stop
      jusqu'à la limite indiquée et on RÉDUIT la taille pour garder exactement 1 % de risque ; le TP reste à 2R du stop réel */
   for (let essai = 1; essai <= 4; essai++) {
     const T0 = await CAPX.taille(sig.epic, risque, 1, 1);
     fx = T0.devise === acc.devise ? 1 : T0.devise === 'EUR' && acc.devise === 'USD' ? eurusd : T0.devise === 'USD' && acc.devise === 'EUR' ? 1 / eurusd : 1;
-    px = dir > 0 ? +T0.offer || plan.e : +T0.bid || plan.e;
+    px = dir > 0 ? +T0.offer || plan.e : +T0.bid || plan.e; spr = T0.offer && T0.bid ? Math.abs(T0.offer - T0.bid) : 0;
     if (dir > 0 ? px <= stop : px >= stop) return { ok: false, msg: 'le prix a déjà dépassé le stop' };
     R = Math.abs(px - stop);
     T = await CAPX.taille(sig.epic, risque, R, fx);
@@ -83,7 +83,7 @@ async function executeCapital(sig, plan, now) {
     /* TP1 partiel (ex. 25 % à 2R) : position « TP1 » + position « reste » qui suit les cibles */
     const part = sig.tp1_part && sig.tp1_r ? sig.tp1_part : 0, t1 = part ? Math.floor(T.taille * part / T.step + 1e-9) * T.step : 0, avecTP1 = t1 >= T.min && T.taille - t1 >= T.min;
     try { c = await CAPX.ouvrir(sig.epic, sig.sens, +(avecTP1 ? T.taille - t1 : T.taille).toFixed(6), +stop.toFixed(d), tp);
-      if (avecTP1) { try { c.tp1 = await CAPX.ouvrir(sig.epic, sig.sens, +t1.toFixed(6), +stop.toFixed(d), +(px + dir * sig.tp1_r * R).toFixed(d)); c.tp1.taille = +t1.toFixed(6); } catch (e2) { notes.push('position TP1 non ouverte (' + e2.message + '), tout suit les cibles'); } }
+      if (avecTP1) { try { c.tp1 = await CAPX.ouvrir(sig.epic, sig.sens, +t1.toFixed(6), +stop.toFixed(d), +(plan.e + dir * sig.tp1_r * Math.abs(plan.e - plan.sl) - dir * spr).toFixed(d)); /* même niveau que le suivi (prix du signal), moins un spread pour être sûr d'être servi */ c.tp1.taille = +t1.toFixed(6); } catch (e2) { notes.push('position TP1 non ouverte (' + e2.message + '), tout suit les cibles'); } }
       break; }
     catch (e) {
       const m = /stoploss\.(max|min)value:\s*([\d.]+)/.exec(e.message), mt = /(takeprofit|profit)\.(max|min)value:\s*([\d.]+)/.exec(e.message);
@@ -130,7 +130,7 @@ async function breakEven(cle) {
 /* gestion « suivi » : déplace le stop de la position (break-even, +1R, cibles) ; au plus près si Capital.com impose une distance minimale */
 /* break-even « réel » : prix d'exécution + spread du moment (+ prime du stop garanti) + 10 % du spread,
    pour qu'un retour au break-even ne se termine pas en perte une fois les frais payés */
-async function niveauBE(rec) {
+async function niveauBE(rec, niveauSuivi) {
   const dir = rec.sens === 'ACHAT' ? 1 : -1, d = ({ EURUSD: 5, AUDUSD: 5, BTCUSD: 0, GER40: 1 })[rec.symbole] ?? 2;
   try {
     const M = await CAPX.marche(rec.epic), now = Date.now();
@@ -140,17 +140,22 @@ async function niveauBE(rec) {
     const nuit = nuits * Math.abs(taux) / 100 * rec.prix;
     const cout = M.spread * 1.1 + (rec.garanti ? M.prime : 0) + nuit;
     let lvl = rec.prix + dir * cout;
+    /* jamais plus serré que le break-even du suivi (prix d'entrée du signal, côté exécution) : sinon la démo sort alors que le trade court encore */
+    if (niveauSuivi != null) { const lvlSuivi = niveauSuivi - dir * M.spread / 2; lvl = dir > 0 ? Math.min(lvl, lvlSuivi) : Math.max(lvl, lvlSuivi); }
     if (dir > 0 ? lvl >= M.bid : lvl <= M.offer) lvl = rec.prix; /* le prix est trop près : break-even simple, on réessaiera au prochain déplacement */
     return { lvl: +lvl.toFixed(d), spread: M.spread, prime: rec.garanti ? M.prime : 0, nuits, frais_nuit: nuit };
   } catch (e) { return { lvl: rec.prix, spread: null, prime: 0 }; }
 }
 
-async function deplacerStop(cle, niveau, be) {
+async function deplacerStop(cle, niveau, be, tp1Pris) {
   if (!ready() || !CAPITAL) return null;
   const ex = readJ(LOG, []), rec = ex.find(e => e.cle === cle && !e.ferme); if (!rec) return null;
   const toutes = await CAPX.positions(), pTP1 = rec.dealIdTP1 ? toutes.find(x => x.position && x.position.dealId === rec.dealIdTP1) : null;
-  let infoBE = null; if (be && rec.prix) { infoBE = await niveauBE(rec); niveau = infoBE.lvl; }
-  if (pTP1) { try { await CAPX.stopAuPrix(rec.dealIdTP1, niveau, pTP1.position.profitLevel, rec.garanti); } catch (e) { } }
+  let infoBE = null; if (be && rec.prix) { infoBE = await niveauBE(rec, niveau); niveau = infoBE.lvl; }
+  /* TP1 atteint selon le suivi mais la position TP1 encore ouverte (son TP n'a pas été servi) : on l'encaisse au marché
+     plutôt que de lui mettre un stop serré (qui coûterait la prime du stop garanti pour un gain minime) */
+  if (pTP1 && tp1Pris) { try { await CAPX.fermer(rec.dealIdTP1); rec.tp1_marche = Date.now(); } catch (e) { console.error('[démo] TP1 au marché', e.message); } }
+  else if (pTP1) { try { await CAPX.stopAuPrix(rec.dealIdTP1, niveau, pTP1.position.profitLevel, rec.garanti); } catch (e) { } }
   const p = toutes.find(x => x.position && x.position.dealId === rec.dealId);
   if (!p) { rec.ferme = true; fs.writeFileSync(LOG, JSON.stringify(ex, null, 1)); return null; }
   const dir = rec.sens === 'ACHAT' ? 1 : -1; let lvl = niveau;
