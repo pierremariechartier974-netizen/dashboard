@@ -49,6 +49,10 @@ async function executerCompte(A, sig, plan, now) {
     const tr = await CT.trader(c, A.compte), solde = tr.balance, e = suivreSolde(A, solde, now);
     const pos = await CT.positions(c, A.compte); for (const p of pos) if (+p.tradeData.symbolId === +sym.symbolId) p._sym = sig.symbole;
     const why = garde(A, sig, plan, now, solde, e, pos); if (why) return { ok: false, msg: why };
+    /* position du bot en sens inverse déjà ouverte sur ce compte : gestion contre-tendance obligatoire, même si le signal ne l'a pas prévue
+       (risque 0,5 % au plus, 50 % fermés à 1R + break-even, reste à la 1re cible) */
+    const inverse = pos.some(p => p.tradeData.label && p.tradeData.label.startsWith('SDO') && p._sym === sig.symbole && SIDE[p.tradeData.tradeSide] !== sig.sens);
+    if (inverse && !sig.contre_trade) sig = { ...sig, contre_trade: 'position inverse sur ' + A.nom, risque_facteur: Math.min(sig.risque_facteur || 1, 0.5), tp1_r: 1, tp1_part: 0.5, cibles: (sig.cibles || []).slice(0, 1) };
     const conv = /EUR$/.test(sym.symbolName) || sig.symbole === 'GER40' ? (sig.eurusd || 1.08) : 1;
     const dist = Math.abs(plan.e - plan.sl), risquePct = Math.min(A.risque_pct * (sig.risque_facteur || 1), A.max_risque_trade_pct || 99), risque = solde * risquePct / 100;
     /* limites de perte : perte du jour + risque déjà ouvert + ce trade ; perte maximale (fixe ou suiveuse) */
@@ -68,9 +72,9 @@ async function executerCompte(A, sig, plan, now) {
     legs.push({ positionId: (r.position || {}).positionId, volume: avec1 ? V - v1 : V, role: 'reste', prix: (r.position || {}).price });
     if (avec1) { try { const r1 = await CT.marketOrder(c, A.compte, sym.symbolId, sig.sens, v1, sl, rel(sym, sig.tp1_r * dist), label);
       legs.push({ positionId: (r1.position || {}).positionId, volume: v1, role: 'tp1', prix: (r1.position || {}).price }); } catch (err) { } }
-    const rec = { compte: A.compte, nom: A.nom, cle: sig.cle, signal_t: sig.t, t: now, symbole: sig.symbole, sens: sig.sens, symbole_ct: sym.symbolName, symbolId: sym.symbolId, entree: plan.e, stop: plan.sl, label, legs, risque_usd: +risque.toFixed(2), risque_pct: +risquePct.toFixed(2), solde };
+    const rec = { compte: A.compte, nom: A.nom, contre: sig.contre_trade || undefined, cle: sig.cle, signal_t: sig.t, t: now, symbole: sig.symbole, sens: sig.sens, symbole_ct: sym.symbolName, symbolId: sym.symbolId, entree: plan.e, stop: plan.sl, label, legs, risque_usd: +risque.toFixed(2), risque_pct: +risquePct.toFixed(2), solde };
     const L = rd(LOG, []); L.push(rec); wr(LOG, L.slice(-400));
-    return { ok: true, rec, msg: `${sym.symbolName} ${sig.sens} ${(V / 100).toLocaleString('fr-FR')} unités${avec1 ? ` (dont ${(v1 / 100).toLocaleString('fr-FR')} avec TP1)` : ''}, risque ${risque.toFixed(0)} $ (${String(+risquePct.toFixed(2)).replace('.', ',')} %)` };
+    return { ok: true, rec, msg: `${sig.contre_trade ? '⚠️ contre-tendance · ' : ''}${sym.symbolName} ${sig.sens} ${(V / 100).toLocaleString('fr-FR')} unités${avec1 ? ` (dont ${(v1 / 100).toLocaleString('fr-FR')} avec TP1)` : ''}, risque ${risque.toFixed(0)} $ (${String(+risquePct.toFixed(2)).replace('.', ',')} %)` };
   } finally { c.close(); }
 }
 

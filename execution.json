@@ -56,28 +56,6 @@
   "break_even_a_1r": true,
   "comptes_ctrader": [
     {
-      "nom": "PTB Lightning 100k",
-      "compte": 49663471,
-      "actif": true,
-      "depart": 100000,
-      "risque_pct": 1,
-      "max_risque_trade_pct": 1,
-      "perte_max_jour_pct": 1.5,
-      "perte_max_pct": 3.5,
-      "perte_max_type": "fixe",
-      "cloture_soir": true,
-      "inverse_autorise": true,
-      "actifs": [
-        "XAUUSD",
-        "EURUSD",
-        "GER40",
-        "BTCUSD",
-        "USOIL",
-        "AUDUSD"
-      ],
-      "_regles": "limites du compte funded PTB (2 %/jour, 4 % fixe, 2 % max par trade) avec marge ; positions fermées le soir (16 h 45 New York)"
-    },
-    {
       "nom": "Alpine Standard 5k",
       "compte": 49822512,
       "actif": true,
@@ -88,7 +66,7 @@
       "perte_max_pct": 4.5,
       "perte_max_type": "suiveuse",
       "fermer_avant_annonce_min": 10,
-      "inverse_autorise": false,
+      "inverse_autorise": true,
       "actifs": [
         "XAUUSD",
         "EURUSD",
@@ -106,7 +84,7 @@
           "WTI"
         ]
       },
-      "_regles": "compte Standard : rien d'ouvert ni de fermé à ±5 min d'une annonce forte (positions fermées 10 min avant) ; plafond suiveur 5 %, 3 %/jour (Base Camp) avec marge"
+      "_regles": "compte Standard : rien d'ouvert ni de fermé à ±5 min d'une annonce forte (positions fermées 10 min avant) ; plafond suiveur 5 %, 3 %/jour (Base Camp) avec marge ; sens inverse autorisé avec la gestion contre-tendance (0,5 %, 50 % à 1R + BE, reste 1re cible)"
     }
   ]
 }
