@@ -38,16 +38,21 @@ ESCALADE = r"\b(attack|attacks|strike|strikes|missile|missiles|drone|war|invasio
 APAISEMENT = r"\b(ceasefire|truce|peace|talks|deal|agreement|de-?escalat\w*|eases?|easing|lift\w* sanctions|resum\w*|reopen\w*|output hike|raises? output|approv\w*)\b"
 
 
+T0 = time.time()
+BUDGET = 100  # secondes max pour toute la veille (le scan tourne toutes les 5 min)
+
+
 def gdelt(q, mode, timespan, n=10):
+    """GDELT : un seul essai court (l'API limite à une requête toutes les 5 s et sature souvent)."""
+    if time.time() - T0 > BUDGET * 0.6:
+        return None
     url = f"https://api.gdeltproject.org/api/v2/doc/doc?query={quote(q)}&mode={mode}&timespan={timespan}&format=json&maxrecords={n}&sort=datedesc"
-    for i in range(3):
-        try:
-            r = requests.get(url, timeout=25, headers=UA)
-            if r.status_code == 200 and r.text.strip().startswith("{"):
-                return r.json()
-            time.sleep(6)
-        except Exception:  # noqa
-            time.sleep(6)
+    try:
+        r = requests.get(url, timeout=10, headers=UA)
+        if r.status_code == 200 and r.text.strip().startswith("{"):
+            return r.json()
+    except Exception:  # noqa
+        pass
     return None
 
 
@@ -63,10 +68,9 @@ def google_news(q):
 
 def analyse(sym, th):
     vol = gdelt(th["q"], "timelinevolraw", "7d")
-    time.sleep(5.5)  # GDELT : une requête toutes les 5 s
-    arts = gdelt(th["q"], "artlist", "12h", 15)
-    time.sleep(5.5)
-    ratio, source = None, "GDELT"
+    if vol is not None:
+        time.sleep(5.2)  # GDELT : une requête toutes les 5 s
+    ratio, source = None, "Google News"
     try:
         pts = [(datetime.strptime(p["date"], "%Y%m%dT%H%M%SZ").replace(tzinfo=timezone.utc), float(p["value"])) for p in vol["timeline"][0]["data"]]
         if pts:
@@ -77,9 +81,9 @@ def analyse(sym, th):
                 ratio = (sum(rec) / len(rec)) / (sum(base) / len(base))
     except Exception:  # noqa
         pass
-    titres = [{"titre": a.get("title", "").strip(), "source": a.get("domain", ""), "date": a.get("seendate", "")} for a in (arts or {}).get("articles", [])]
-    if not titres:
-        titres, source = google_news(th["q"]), "Google News"
+    titres = google_news(th["q"])  # titres des dernières 24 h (rapide et fiable)
+    if ratio:
+        source += " + GDELT (volume)"
     vus, uniq = set(), []
     for t in titres:  # titres en double (même dépêche reprise)
         k = re.sub(r"\W+", "", t["titre"].lower())[:60]
@@ -92,7 +96,7 @@ def analyse(sym, th):
     ton = (esc - apa) / n  # > 0 : escalade dominante
     pic = ratio or 1.0
     score = (pic - 1) * 1.5 + max(ton, 0) * 2 if ton >= 0 else (pic - 1) * 1.5
-    niveau = "extrême" if pic >= 2.5 and ton >= 0.4 else "élevé" if (pic >= 1.6 and abs(ton) >= 0.25) or (ton >= 0.6 and n >= 5) else "normal"
+    niveau = "extrême" if pic >= 2.5 and ton >= 0.4 and esc >= 4 else "élevé" if (pic >= 1.6 and abs(ton) >= 0.25) or (ton >= 0.3 and esc >= 3) else "normal"
     sens = 0
     if niveau != "normal" and abs(ton) >= 0.25:
         sens = th["escalade"] * (1 if ton > 0 else -1)  # +1 : pression haussière sur l'actif
