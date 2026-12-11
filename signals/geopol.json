@@ -1,16 +1,16 @@
 {
- "le": 1797018976654,
+ "le": 1797019261236,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.83,
+   "pic_couverture": 0.8,
    "reference": "24 h",
-   "titres_6h": 21,
-   "titres_24h": 97,
-   "escalade": 37,
-   "apaisement": 6,
-   "ton": 0.5,
+   "titres_6h": 20,
+   "titres_24h": 95,
+   "escalade": 35,
+   "apaisement": 5,
+   "ton": 0.51,
    "sens_probable": 0,
    "titres": [
     {
@@ -24,14 +24,14 @@
      "date": "Fri, 11 Dec 2026 19:11:41 GMT"
     },
     {
-     "titre": "US Wants More Oil Tankers Going Through Hormuz, Energy Boss Says - Bloomberg.com",
-     "source": "Bloomberg.com",
-     "date": "Fri, 11 Dec 2026 19:06:58 GMT"
-    },
-    {
      "titre": "U.S. Blockade Pushes Iran Toward Oil Revenue Loss and Escalation - www.tokenpost.com",
      "source": "www.tokenpost.com",
      "date": "Fri, 11 Dec 2026 18:58:58 GMT"
+    },
+    {
+     "titre": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue - CNBC",
+     "source": "CNBC",
+     "date": "Fri, 11 Dec 2026 18:52:51 GMT"
     }
    ],
    "source": "Google News"
@@ -39,13 +39,13 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.77,
+   "pic_couverture": 0.63,
    "reference": "24 h",
-   "titres_6h": 10,
-   "titres_24h": 49,
-   "escalade": 18,
+   "titres_6h": 8,
+   "titres_24h": 46,
+   "escalade": 15,
    "apaisement": 7,
-   "ton": 0.37,
+   "ton": 0.3,
    "sens_probable": 0,
    "titres": [
     {
@@ -74,13 +74,13 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "extrême",
-   "pic_couverture": 18.25,
+   "pic_couverture": 18.75,
    "reference": "24 h",
-   "titres_6h": 73,
-   "titres_24h": 85,
-   "escalade": 49,
+   "titres_6h": 75,
+   "titres_24h": 87,
+   "escalade": 51,
    "apaisement": 20,
-   "ton": 0.36,
+   "ton": 0.37,
    "sens_probable": -1,
    "titres": [
     {
@@ -109,13 +109,13 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.82,
+   "pic_couverture": 0.97,
    "reference": "24 h",
-   "titres_6h": 11,
-   "titres_24h": 51,
+   "titres_6h": 13,
+   "titres_24h": 53,
    "escalade": 16,
    "apaisement": 4,
-   "ton": 0.38,
+   "ton": 0.34,
    "sens_probable": 0,
    "titres": [
     {
@@ -129,14 +129,14 @@
      "date": "Fri, 11 Dec 2026 19:08:13 GMT"
     },
     {
+     "titre": "Tragedy in Italy: Three Albanians lose their lives to carbon monoxide - dukagjini.com",
+     "source": "dukagjini.com",
+     "date": "Fri, 11 Dec 2026 18:16:36 GMT"
+    },
+    {
      "titre": "Trump says Putin agrees to ceasefire in Ukraine during the holidays - www.dukagjini.com",
      "source": "www.dukagjini.com",
      "date": "Fri, 11 Dec 2026 18:08:52 GMT"
-    },
-    {
-     "titre": "Ukraine General Killed In Car Bomb Blast As Russian Strikes On Buses Leave Dozens Dead - Outlook India",
-     "source": "Outlook India",
-     "date": "Fri, 11 Dec 2026 16:13:14 GMT"
     }
    ],
    "source": "Google News"
@@ -144,10 +144,10 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.73,
+   "pic_couverture": 1.68,
    "reference": "24 h",
-   "titres_6h": 34,
-   "titres_24h": 93,
+   "titres_6h": 33,
+   "titres_24h": 92,
    "escalade": 5,
    "apaisement": 3,
    "ton": 0.03,
@@ -169,9 +169,9 @@
      "date": "Fri, 11 Dec 2026 18:16:43 GMT"
     },
     {
-     "titre": "Goldman Sachs scraps its Bitcoin ETF before launch - Yahoo Finance",
-     "source": "Yahoo Finance",
-     "date": "Fri, 11 Dec 2026 17:52:22 GMT"
+     "titre": "Goldman Sachs scraps its Bitcoin ETF before launch | CoinDesk Videos - CoinDesk",
+     "source": "CoinDesk",
+     "date": "Fri, 11 Dec 2026 18:05:55 GMT"
     }
    ],
    "source": "Google News"
@@ -309,6 +309,10 @@
    {
     "t": 1797018976654,
     "c6": 21
+   },
+   {
+    "t": 1797019261236,
+    "c6": 20
    }
   ],
   "XAUUSD": [
@@ -407,6 +411,10 @@
    {
     "t": 1797018976654,
     "c6": 10
+   },
+   {
+    "t": 1797019261236,
+    "c6": 8
    }
   ],
   "EURUSD": [
@@ -505,6 +513,10 @@
    {
     "t": 1797018976654,
     "c6": 73
+   },
+   {
+    "t": 1797019261236,
+    "c6": 75
    }
   ],
   "GER40": [
@@ -603,6 +615,10 @@
    {
     "t": 1797018976654,
     "c6": 11
+   },
+   {
+    "t": 1797019261236,
+    "c6": 13
    }
   ],
   "BTCUSD": [
@@ -701,6 +717,10 @@
    {
     "t": 1797018976654,
     "c6": 34
+   },
+   {
+    "t": 1797019261236,
+    "c6": 33
    }
   ],
   "AUDUSD": [
@@ -798,6 +818,10 @@
    },
    {
     "t": 1797018976654,
+    "c6": 13
+   },
+   {
+    "t": 1797019261236,
     "c6": 13
    }
   ]
