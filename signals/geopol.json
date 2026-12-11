@@ -1,16 +1,16 @@
 {
- "le": 1797019261236,
+ "le": 1797021981145,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.8,
+   "pic_couverture": 0.71,
    "reference": "24 h",
-   "titres_6h": 20,
-   "titres_24h": 95,
-   "escalade": 35,
-   "apaisement": 5,
-   "ton": 0.51,
+   "titres_6h": 18,
+   "titres_24h": 94,
+   "escalade": 31,
+   "apaisement": 3,
+   "ton": 0.57,
    "sens_probable": 0,
    "titres": [
     {
@@ -24,14 +24,14 @@
      "date": "Fri, 11 Dec 2026 19:11:41 GMT"
     },
     {
+     "titre": "US Wants More Oil Tankers Going Through Hormuz, Energy Boss Says - Bloomberg.com",
+     "source": "Bloomberg.com",
+     "date": "Fri, 11 Dec 2026 19:06:58 GMT"
+    },
+    {
      "titre": "U.S. Blockade Pushes Iran Toward Oil Revenue Loss and Escalation - www.tokenpost.com",
      "source": "www.tokenpost.com",
      "date": "Fri, 11 Dec 2026 18:58:58 GMT"
-    },
-    {
-     "titre": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue - CNBC",
-     "source": "CNBC",
-     "date": "Fri, 11 Dec 2026 18:52:51 GMT"
     }
    ],
    "source": "Google News"
@@ -39,13 +39,13 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.63,
+   "pic_couverture": 0.37,
    "reference": "24 h",
-   "titres_6h": 8,
+   "titres_6h": 5,
    "titres_24h": 46,
-   "escalade": 15,
+   "escalade": 17,
    "apaisement": 7,
-   "ton": 0.3,
+   "ton": 0.36,
    "sens_probable": 0,
    "titres": [
     {
@@ -73,35 +73,35 @@
   },
   "EURUSD": {
    "nom": "EUR/USD",
-   "niveau": "extrême",
-   "pic_couverture": 18.75,
+   "niveau": "élevé",
+   "pic_couverture": 14.2,
    "reference": "24 h",
-   "titres_6h": 75,
-   "titres_24h": 87,
-   "escalade": 51,
-   "apaisement": 20,
-   "ton": 0.37,
+   "titres_6h": 71,
+   "titres_24h": 86,
+   "escalade": 46,
+   "apaisement": 23,
+   "ton": 0.28,
    "sens_probable": -1,
    "titres": [
     {
-     "titre": "Zelensky, Trump hold phone call following holiday ceasefire announcement - The Kyiv Independent",
-     "source": "The Kyiv Independent",
-     "date": "Fri, 11 Dec 2026 19:51:53 GMT"
+     "titre": "Russia agrees to holiday ceasefire in Ukraine after Trump-Putin call - The Washington Post",
+     "source": "The Washington Post",
+     "date": "Fri, 11 Dec 2026 20:44:56 GMT"
     },
     {
-     "titre": "EU member states agree on new sanctions against Russia - Belga English",
-     "source": "Belga English",
-     "date": "Fri, 11 Dec 2026 19:46:52 GMT"
+     "titre": "Dutch Defense Ministry takes legal action to block article on intelligence agencies’ role in Ukraine war - Anadolu Ajansı",
+     "source": "Anadolu Ajansı",
+     "date": "Fri, 11 Dec 2026 20:43:48 GMT"
     },
     {
-     "titre": "EU states back 22nd Russia sanctions package, including visa ban for combatants - Marine News Magazine",
-     "source": "Marine News Magazine",
-     "date": "Fri, 11 Dec 2026 19:38:52 GMT"
+     "titre": "Putin proposed New Year, Orthodox Christmas ceasefires in Ukraine during call with Trump - Anadolu Ajansı",
+     "source": "Anadolu Ajansı",
+     "date": "Fri, 11 Dec 2026 20:28:52 GMT"
     },
     {
-     "titre": "Kushner says ‘considerable’ work left to end Ukraine war - Al Jazeera",
-     "source": "Al Jazeera",
-     "date": "Fri, 11 Dec 2026 19:30:00 GMT"
+     "titre": "Trump says Putin has agreed to holiday ceasefire in Ukraine - NBC News",
+     "source": "NBC News",
+     "date": "Fri, 11 Dec 2026 20:05:07 GMT"
     }
    ],
    "source": "Google News"
@@ -109,15 +109,20 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.97,
+   "pic_couverture": 0.8,
    "reference": "24 h",
-   "titres_6h": 13,
-   "titres_24h": 53,
-   "escalade": 16,
+   "titres_6h": 11,
+   "titres_24h": 52,
+   "escalade": 14,
    "apaisement": 4,
-   "ton": 0.34,
+   "ton": 0.3,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Russia's population crisis: Kremlin hides true scale of decline - RBC-Ukraine",
+     "source": "RBC-Ukraine",
+     "date": "Fri, 11 Dec 2026 20:05:00 GMT"
+    },
     {
      "titre": "Putin, Trump hold phone talks on Ukraine crisis, holiday ceasefires - Xinhua",
      "source": "Xinhua",
@@ -129,14 +134,9 @@
      "date": "Fri, 11 Dec 2026 19:08:13 GMT"
     },
     {
-     "titre": "Tragedy in Italy: Three Albanians lose their lives to carbon monoxide - dukagjini.com",
-     "source": "dukagjini.com",
-     "date": "Fri, 11 Dec 2026 18:16:36 GMT"
-    },
-    {
-     "titre": "Trump says Putin agrees to ceasefire in Ukraine during the holidays - www.dukagjini.com",
+     "titre": "Tragedy in Italy: Three Albanians lose their lives to carbon monoxide - www.dukagjini.com",
      "source": "www.dukagjini.com",
-     "date": "Fri, 11 Dec 2026 18:08:52 GMT"
+     "date": "Fri, 11 Dec 2026 18:16:36 GMT"
     }
    ],
    "source": "Google News"
@@ -144,15 +144,20 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.68,
+   "pic_couverture": 1.65,
    "reference": "24 h",
    "titres_6h": 33,
-   "titres_24h": 92,
-   "escalade": 5,
+   "titres_24h": 93,
+   "escalade": 6,
    "apaisement": 3,
-   "ton": 0.03,
+   "ton": 0.04,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Fed’s Waller says 'DeFi crypto bros' can’t escape the need for trust - The Block",
+     "source": "The Block",
+     "date": "Fri, 11 Dec 2026 20:16:00 GMT"
+    },
     {
      "titre": "Bitcoin would recover 'pretty fast' if hackers stole and dumped Satoshi's coins, BitGo CEO says - The Block",
      "source": "The Block",
@@ -164,14 +169,9 @@
      "date": "Fri, 11 Dec 2026 18:34:33 GMT"
     },
     {
-     "titre": "Blockchain.com wins full Nigerian SEC registration - Crypto News",
-     "source": "Crypto News",
-     "date": "Fri, 11 Dec 2026 18:16:43 GMT"
-    },
-    {
-     "titre": "Goldman Sachs scraps its Bitcoin ETF before launch | CoinDesk Videos - CoinDesk",
-     "source": "CoinDesk",
-     "date": "Fri, 11 Dec 2026 18:05:55 GMT"
+     "titre": "Blockchain.com secures full crypto exchange licence in Nigeria - Africa Business Communities",
+     "source": "Africa Business Communities",
+     "date": "Fri, 11 Dec 2026 18:30:04 GMT"
     }
    ],
    "source": "Google News"
@@ -183,9 +183,9 @@
    "reference": "24 h",
    "titres_6h": 13,
    "titres_24h": 57,
-   "escalade": 20,
-   "apaisement": 5,
-   "ton": 0.6,
+   "escalade": 19,
+   "apaisement": 4,
+   "ton": 0.65,
    "sens_probable": 0,
    "titres": [
     {
@@ -199,14 +199,14 @@
      "date": "Fri, 11 Dec 2026 19:18:45 GMT"
     },
     {
-     "titre": "Trump-Xi Miami G20 meet aimed at avoiding all-out trade war: Ex USTR official Cutler - Dailyhunt",
-     "source": "Dailyhunt",
-     "date": "Fri, 11 Dec 2026 19:09:28 GMT"
-    },
-    {
      "titre": "Ahead of Trump-Xi meeting, US trade chief slams China over excess capacity - South China Morning Post",
      "source": "South China Morning Post",
      "date": "Fri, 11 Dec 2026 18:59:20 GMT"
+    },
+    {
+     "titre": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue - CNBC",
+     "source": "CNBC",
+     "date": "Fri, 11 Dec 2026 18:52:51 GMT"
     }
    ],
    "source": "Google News"
@@ -313,6 +313,10 @@
    {
     "t": 1797019261236,
     "c6": 20
+   },
+   {
+    "t": 1797021981145,
+    "c6": 18
    }
   ],
   "XAUUSD": [
@@ -415,6 +419,10 @@
    {
     "t": 1797019261236,
     "c6": 8
+   },
+   {
+    "t": 1797021981145,
+    "c6": 5
    }
   ],
   "EURUSD": [
@@ -517,6 +525,10 @@
    {
     "t": 1797019261236,
     "c6": 75
+   },
+   {
+    "t": 1797021981145,
+    "c6": 71
    }
   ],
   "GER40": [
@@ -619,6 +631,10 @@
    {
     "t": 1797019261236,
     "c6": 13
+   },
+   {
+    "t": 1797021981145,
+    "c6": 11
    }
   ],
   "BTCUSD": [
@@ -721,6 +737,10 @@
    {
     "t": 1797019261236,
     "c6": 33
+   },
+   {
+    "t": 1797021981145,
+    "c6": 33
    }
   ],
   "AUDUSD": [
@@ -822,6 +842,10 @@
    },
    {
     "t": 1797019261236,
+    "c6": 13
+   },
+   {
+    "t": 1797021981145,
     "c6": 13
    }
   ]
