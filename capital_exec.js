@@ -63,4 +63,4 @@ async function marche(epic) {
   return { bid, offer, spread: offer - bid, prime, prime_brute: P, nuit: { achat: +O.longRate || 0, vente: +O.shortRate || 0, t0: +O.swapChargeTimestamp || null, pas: (+O.swapChargeInterval || 1440) * 6e4 } };
 }
 async function fermer(dealId) { return api('DELETE', `/api/v1/positions/${dealId}`); }
-module.exports = { ready, estDemo, login, compte, ouvrir, taille, positions, stopAuPrix, fermer, marche };
+module.exports = { ready, estDemo, login, compte, ouvrir, taille, positions, stopAuPrix, fermer, marche, api };
