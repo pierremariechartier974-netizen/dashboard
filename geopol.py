@@ -43,7 +43,7 @@ def google_news(q):
     try:
         r = requests.get(f"https://news.google.com/rss/search?q={quote(q2 + ' when:1d')}&hl=en-US&gl=US&ceid=US:en", timeout=20, headers=UA)
         root = ET.fromstring(r.content)
-        return [{"titre": (it.findtext("title") or "").strip(), "source": (it.findtext("source") or "").strip(), "date": it.findtext("pubDate") or ""} for it in root.iter("item")][:10]
+        return [{"titre": (it.findtext("title") or "").strip(), "source": (it.findtext("source") or "").strip(), "date": it.findtext("pubDate") or ""} for it in root.iter("item")][:100]
     except Exception:  # noqa
         return []
 
