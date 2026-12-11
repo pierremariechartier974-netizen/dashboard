@@ -1,18 +1,28 @@
 {
- "le": 1796994961812,
+ "le": 1796997660009,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.9,
+   "pic_couverture": 1.01,
    "reference": "24 h",
-   "titres_6h": 22,
+   "titres_6h": 24,
    "titres_24h": 95,
-   "escalade": 12,
+   "escalade": 15,
    "apaisement": 1,
-   "ton": 0.34,
+   "ton": 0.42,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "The General Staff confirmed the strike on the \"Novatek-Ust-Luga\" oil refinery in Russia - Українські Національні Новини (УНН)",
+     "source": "Українські Національні Новини (УНН)",
+     "date": "Fri, 11 Dec 2026 13:50:40 GMT"
+    },
+    {
+     "titre": "Fires break out aboard two oil tankers after they strike naval mines in the Strait of Hormuz - شبكة يافا الإخبارية",
+     "source": "شبكة يافا الإخبارية",
+     "date": "Fri, 11 Dec 2026 12:17:11 GMT"
+    },
     {
      "titre": "COMMENTARY: Weekend Reads: Iran oil sanctions buster, critical minerals gap, AI threat to GDP - Reuters",
      "source": "Reuters",
@@ -22,81 +32,97 @@
      "titre": "ROI-Weekend Reads: Iran oil sanctions buster, critical minerals gap, AI threat to GDP - marketscreener.com",
      "source": "marketscreener.com",
      "date": "Fri, 11 Dec 2026 12:09:44 GMT"
-    },
-    {
-     "titre": "Shafaq News..IRGC Navy: Two oil tankers struck Hormuz mines - شفق نيوز",
-     "source": "شفق نيوز",
-     "date": "Fri, 11 Dec 2026 11:11:27 GMT"
-    },
-    {
-     "titre": "Ukrainian forces strike five of Russia's largest oil refineries since Oct 30 - Ukrinform",
-     "source": "Ukrinform",
-     "date": "Fri, 11 Dec 2026 11:03:06 GMT"
     }
    ],
    "source": "Google News"
   },
   "XAUUSD": {
    "nom": "Or",
-   "niveau": "normal",
-   "pic_couverture": 0.0,
+   "niveau": "élevé",
+   "pic_couverture": 2.04,
    "reference": "24 h",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
-   "sens_probable": 0,
-   "titres": [],
+   "titres_6h": 17,
+   "titres_24h": 42,
+   "escalade": 17,
+   "apaisement": 7,
+   "ton": 0.34,
+   "sens_probable": 1,
+   "titres": [
+    {
+     "titre": "WTI Oil hits lows near $76.00 on Iran de-escalation hopes and Fed tightening expectations - www.tmgm.com",
+     "source": "www.tmgm.com",
+     "date": "Fri, 11 Dec 2026 13:16:06 GMT"
+    },
+    {
+     "titre": "Oil Becomes The New Gold In 2026: How Iran War Shook Global Markets & Hit Indian Consumers - Oneindia",
+     "source": "Oneindia",
+     "date": "Fri, 11 Dec 2026 12:51:03 GMT"
+    },
+    {
+     "titre": "Oil falls over 5% after US House vote to curb Iran war, Netanyahu ouster - Reuters",
+     "source": "Reuters",
+     "date": "Fri, 11 Dec 2026 12:39:56 GMT"
+    },
+    {
+     "titre": "Oil: Brent plunges more than 5% to $85 a barrel amid hopes of de-escalation in conflict with Iran - ProtoThema English",
+     "source": "ProtoThema English",
+     "date": "Fri, 11 Dec 2026 12:10:00 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "élevé",
-   "pic_couverture": 2.35,
+   "pic_couverture": 2.64,
    "reference": "24 h",
-   "titres_6h": 36,
-   "titres_24h": 82,
+   "titres_6h": 37,
+   "titres_24h": 79,
    "escalade": 37,
-   "apaisement": 2,
-   "ton": 0.69,
+   "apaisement": 3,
+   "ton": 0.63,
    "sens_probable": -1,
    "titres": [
     {
-     "titre": "EU Council approves nearly $3.2B in fresh aid for Ukraine - Anadolu Ajansı",
+     "titre": "France urges China to narrow EU trade deficit, help end Ukraine war - Anadolu Ajansı",
      "source": "Anadolu Ajansı",
-     "date": "Fri, 11 Dec 2026 13:07:29 GMT"
+     "date": "Fri, 11 Dec 2026 13:57:09 GMT"
     },
     {
-     "titre": "No, Jared Kushner, Diplomacy Isn’t Golf - The Atlantic",
-     "source": "The Atlantic",
-     "date": "Fri, 11 Dec 2026 13:00:00 GMT"
+     "titre": "Austrian tennis to impose national team restrictions after Anastasia Potapova Russia controversy - The New York Times",
+     "source": "The New York Times",
+     "date": "Fri, 11 Dec 2026 13:40:30 GMT"
     },
     {
-     "titre": "Putin vows to continue Ukraine war - Yahoo",
-     "source": "Yahoo",
-     "date": "Fri, 11 Dec 2026 12:51:24 GMT"
+     "titre": "Russian strikes kill at least seven in Ukraine: officials - TRT World",
+     "source": "TRT World",
+     "date": "Fri, 11 Dec 2026 13:40:18 GMT"
     },
     {
-     "titre": "How Ukraine Gained the Advantage - Foreign Affairs",
-     "source": "Foreign Affairs",
-     "date": "Fri, 11 Dec 2026 12:35:30 GMT"
+     "titre": "VDL hails new Russia sanctions agreement - Breakingthenews.net",
+     "source": "Breakingthenews.net",
+     "date": "Fri, 11 Dec 2026 13:37:00 GMT"
     }
    ],
    "source": "Google News"
   },
   "GER40": {
    "nom": "DAX",
-   "niveau": "élevé",
-   "pic_couverture": 1.94,
+   "niveau": "normal",
+   "pic_couverture": 1.68,
    "reference": "24 h",
-   "titres_6h": 20,
-   "titres_24h": 51,
-   "escalade": 11,
+   "titres_6h": 19,
+   "titres_24h": 53,
+   "escalade": 12,
    "apaisement": 1,
-   "ton": 0.4,
-   "sens_probable": -1,
+   "ton": 0.42,
+   "sens_probable": 0,
    "titres": [
+    {
+     "titre": "German public cools on Merz foreign policy, calls for changes on Ukraine, Middle East - Anadolu Ajansı",
+     "source": "Anadolu Ajansı",
+     "date": "Fri, 11 Dec 2026 13:17:31 GMT"
+    },
     {
      "titre": "Escalating war, harsh winter and constant fear – we need peace now - United Nations in Ukraine",
      "source": "United Nations in Ukraine",
@@ -111,11 +137,6 @@
      "titre": "Ukraine Faces Controversy Over Detention and Abuse Amid Conscription Crisis - news.sbs.co.kr",
      "source": "news.sbs.co.kr",
      "date": "Fri, 11 Dec 2026 11:50:21 GMT"
-    },
-    {
-     "titre": "Iran declares nationwide Saturday shutdown as energy crisis deepens - Türkiye Today",
-     "source": "Türkiye Today",
-     "date": "Fri, 11 Dec 2026 11:45:11 GMT"
     }
    ],
    "source": "Google News"
@@ -123,34 +144,34 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.2,
+   "pic_couverture": 1.77,
    "reference": "24 h",
-   "titres_6h": 28,
-   "titres_24h": 98,
-   "escalade": 4,
+   "titres_6h": 36,
+   "titres_24h": 97,
+   "escalade": 5,
    "apaisement": 2,
-   "ton": 0.04,
+   "ton": 0.06,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Crypto ETF Outflows Wipe Out Post-Peak Gains - Briefs Finance",
-     "source": "Briefs Finance",
-     "date": "Fri, 11 Dec 2026 12:50:00 GMT"
+     "titre": "Sanctioned crypto exchange Cryptomus rebrands as Enigmoss with botnet-style failover, Krebs finds - MLQ.ai",
+     "source": "MLQ.ai",
+     "date": "Fri, 11 Dec 2026 13:22:30 GMT"
     },
     {
-     "titre": "Bitcoin Price Prediction: BTC Nears $46,000 as Bears Target New Lows - Coinpaper",
-     "source": "Coinpaper",
-     "date": "Fri, 11 Dec 2026 12:47:46 GMT"
+     "titre": "Bitcoin ‘Buy-the-Dip’ Buyers Are Disappearing: Is Retail Losing Confidence or Preparing to Sell? - Coinpedia",
+     "source": "Coinpedia",
+     "date": "Fri, 11 Dec 2026 13:20:11 GMT"
     },
     {
-     "titre": "Bitcoin ETFs Reveal Investor Pain After 50% Drop - Briefs Finance",
-     "source": "Briefs Finance",
-     "date": "Fri, 11 Dec 2026 12:10:00 GMT"
+     "titre": "Ledger confirms flaw in older Bitcoin app versions, urges affected Taproot users to move funds today - The Block",
+     "source": "The Block",
+     "date": "Fri, 11 Dec 2026 13:14:00 GMT"
     },
     {
-     "titre": "Key facts: Bitcoin's 21% November drop; $41,000 low; ETF inflows end - TradingView",
-     "source": "TradingView",
-     "date": "Fri, 11 Dec 2026 12:00:00 GMT"
+     "titre": "Before the bell: Goldman Sachs hits pause on new Bitcoin ETF - TheStreet",
+     "source": "TheStreet",
+     "date": "Fri, 11 Dec 2026 12:58:23 GMT"
     }
    ],
    "source": "Google News"
@@ -158,19 +179,24 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.61,
+   "pic_couverture": 0.4,
    "reference": "24 h",
-   "titres_6h": 9,
-   "titres_24h": 53,
-   "escalade": 12,
+   "titres_6h": 6,
+   "titres_24h": 51,
+   "escalade": 13,
    "apaisement": 5,
-   "ton": 0.32,
+   "ton": 0.36,
    "sens_probable": 0,
    "titres": [
     {
      "titre": "Trump’s Tariffs Undermine US Standing in the Global South - Bloomberg",
      "source": "Bloomberg",
-     "date": "Fri, 11 Dec 2026 12:15:39 GMT"
+     "date": "Fri, 11 Dec 2026 13:31:48 GMT"
+    },
+    {
+     "titre": "EU sees India as strategic partner amid US tariffs, China's supply chain pressure - Dailyhunt",
+     "source": "Dailyhunt",
+     "date": "Fri, 11 Dec 2026 12:28:34 GMT"
     },
     {
      "titre": "How Trump and Xi went from tariff war to trade truce - The Standard (HK)",
@@ -181,11 +207,6 @@
      "titre": "China urges end to sanctions and release of Afghanistan’s frozen assets - Ariana News",
      "source": "Ariana News",
      "date": "Fri, 11 Dec 2026 10:17:54 GMT"
-    },
-    {
-     "titre": "China Signals Stimulus Status Quo Heading Into 2027 - marketscreener.com",
-     "source": "marketscreener.com",
-     "date": "Fri, 11 Dec 2026 10:15:22 GMT"
     }
    ],
    "source": "Google News"
@@ -252,6 +273,10 @@
    {
     "t": 1796994961812,
     "c6": 22
+   },
+   {
+    "t": 1796997660009,
+    "c6": 24
    }
   ],
   "XAUUSD": [
@@ -314,6 +339,10 @@
    {
     "t": 1796994961812,
     "c6": 0
+   },
+   {
+    "t": 1796997660009,
+    "c6": 17
    }
   ],
   "EURUSD": [
@@ -376,6 +405,10 @@
    {
     "t": 1796994961812,
     "c6": 36
+   },
+   {
+    "t": 1796997660009,
+    "c6": 37
    }
   ],
   "GER40": [
@@ -438,6 +471,10 @@
    {
     "t": 1796994961812,
     "c6": 20
+   },
+   {
+    "t": 1796997660009,
+    "c6": 19
    }
   ],
   "BTCUSD": [
@@ -500,6 +537,10 @@
    {
     "t": 1796994961812,
     "c6": 28
+   },
+   {
+    "t": 1796997660009,
+    "c6": 36
    }
   ],
   "AUDUSD": [
@@ -562,6 +603,10 @@
    {
     "t": 1796994961812,
     "c6": 9
+   },
+   {
+    "t": 1796997660009,
+    "c6": 6
    }
   ]
  }
