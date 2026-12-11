@@ -1,8 +1,78 @@
 {
- "le": 1796976067575,
+ "le": 1796978772352,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
+   "niveau": "normal",
+   "pic_couverture": 0.32,
+   "reference": "24 h",
+   "titres_6h": 9,
+   "titres_24h": 94,
+   "escalade": 16,
+   "apaisement": 2,
+   "ton": 0.47,
+   "sens_probable": 0,
+   "titres": [
+    {
+     "titre": "Oil Tanker Catches Fire in Eastern Strait of Hormuz - WANA News Agency",
+     "source": "WANA News Agency",
+     "date": "Fri, 11 Dec 2026 06:54:55 GMT"
+    },
+    {
+     "titre": "India To Diversify Crude Oil Sources In 2027 As Hormuz Risks Persist: S&P Global - BW Businessworld",
+     "source": "BW Businessworld",
+     "date": "Fri, 11 Dec 2026 06:30:05 GMT"
+    },
+    {
+     "titre": "Iran says oil tanker hit sea mine near Strait of Hormuz - AzerNews",
+     "source": "AzerNews",
+     "date": "Fri, 11 Dec 2026 06:00:00 GMT"
+    },
+    {
+     "titre": "Why Oil Tankers Hesitate Near Hormuz And What It Means For Y - ИФЗ РАН",
+     "source": "ИФЗ РАН",
+     "date": "Fri, 11 Dec 2026 05:51:19 GMT"
+    }
+   ],
+   "source": "Google News"
+  },
+  "XAUUSD": {
+   "nom": "Or",
+   "niveau": "normal",
+   "pic_couverture": 1.1,
+   "reference": "24 h",
+   "titres_6h": 11,
+   "titres_24h": 41,
+   "escalade": 8,
+   "apaisement": 2,
+   "ton": 0.32,
+   "sens_probable": 0,
+   "titres": [
+    {
+     "titre": "Shafaq News..Gold prices slide as US rate hike fears mount - شفق نيوز",
+     "source": "شفق نيوز",
+     "date": "Fri, 11 Dec 2026 07:46:42 GMT"
+    },
+    {
+     "titre": "VanEck Uranium and Nuclear ETF (NLR) ETF Price and Holdings - Business Insider",
+     "source": "Business Insider",
+     "date": "Fri, 11 Dec 2026 06:52:29 GMT"
+    },
+    {
+     "titre": "Demand Solution to a Supply Problem: Why the Fed’s Rate Hike Won’t Lower Prices - Emerald Book",
+     "source": "Emerald Book",
+     "date": "Fri, 11 Dec 2026 06:33:45 GMT"
+    },
+    {
+     "titre": "Love & War is bringing back retro Bollywood glamour. 6 trends to shop now | Fashion Trends - Hindustan Times",
+     "source": "Hindustan Times",
+     "date": "Fri, 11 Dec 2026 06:06:59 GMT"
+    }
+   ],
+   "source": "Google News"
+  },
+  "EURUSD": {
+   "nom": "EUR/USD",
    "niveau": "normal",
    "pic_couverture": 0.0,
    "reference": "24 h",
@@ -15,88 +85,23 @@
    "titres": [],
    "source": "Google News"
   },
-  "XAUUSD": {
-   "nom": "Or",
-   "niveau": "normal",
-   "pic_couverture": 0.91,
-   "reference": "24 h",
-   "titres_6h": 10,
-   "titres_24h": 43,
-   "escalade": 8,
-   "apaisement": 2,
-   "ton": 0.33,
-   "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Shafaq News..Gold prices slide as US rate hike fears mount - شفق نيوز",
-     "source": "شفق نيوز",
-     "date": "Fri, 11 Dec 2026 07:46:42 GMT"
-    },
-    {
-     "titre": "Love & War is bringing back retro Bollywood glamour. 6 trends to shop now | Fashion Trends - Hindustan Times",
-     "source": "Hindustan Times",
-     "date": "Fri, 11 Dec 2026 06:06:59 GMT"
-    },
-    {
-     "titre": "Diesel, HVO and oil prices go right way in November, Portland finds - Route One",
-     "source": "Route One",
-     "date": "Fri, 11 Dec 2026 06:00:26 GMT"
-    },
-    {
-     "titre": "Reliance Industries, ONGC, and Oil India Near Joint Venezuela Oil Agreement With PDVSA - Sahi",
-     "source": "Sahi",
-     "date": "Fri, 11 Dec 2026 04:11:10 GMT"
-    }
-   ],
-   "source": "Google News"
-  },
-  "EURUSD": {
-   "nom": "EUR/USD",
-   "niveau": "normal",
-   "pic_couverture": 0.73,
-   "reference": "24 h",
-   "titres_6h": 19,
-   "titres_24h": 97,
-   "escalade": 28,
-   "apaisement": 2,
-   "ton": 0.76,
-   "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Ukraine War, Day 1,751: Russia’s Missiles on Kyiv and Dnipro Overnight - EA WorldView",
-     "source": "EA WorldView",
-     "date": "Fri, 11 Dec 2026 07:55:51 GMT"
-    },
-    {
-     "titre": "At least 5 killed as Russia, Ukraine trade blame over overnight strikes - Anadolu Ajansı",
-     "source": "Anadolu Ajansı",
-     "date": "Fri, 11 Dec 2026 07:41:30 GMT"
-    },
-    {
-     "titre": "Russia Ukraine War - WV News",
-     "source": "WV News",
-     "date": "Fri, 11 Dec 2026 07:31:43 GMT"
-    },
-    {
-     "titre": "France called on China to help avoid Ukraine war escalation - Українські Національні Новини (УНН)",
-     "source": "Українські Національні Новини (УНН)",
-     "date": "Fri, 11 Dec 2026 07:19:51 GMT"
-    }
-   ],
-   "source": "Google News"
-  },
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.33,
+   "pic_couverture": 0.43,
    "reference": "24 h",
-   "titres_6h": 5,
-   "titres_24h": 50,
-   "escalade": 3,
+   "titres_6h": 6,
+   "titres_24h": 48,
+   "escalade": 4,
    "apaisement": 0,
-   "ton": 0.3,
+   "ton": 0.4,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Ministers consider stockpiling cables to keep lights on during war - The Telegraph",
+     "source": "The Telegraph",
+     "date": "Fri, 11 Dec 2026 08:31:00 GMT"
+    },
     {
      "titre": "Europe is ruthlessly 'divorcing' itself from Russian energy, while an Asian country quietly benefits. - Vietnam.vn",
      "source": "Vietnam.vn",
@@ -111,11 +116,6 @@
      "titre": "Von der Leyen will not run for a third term as President of the European Commission - Українські Національні Новини (УНН)",
      "source": "Українські Національні Новини (УНН)",
      "date": "Fri, 11 Dec 2026 04:30:37 GMT"
-    },
-    {
-     "titre": "Von der Leyen rules out seeking 3rd term as European Commission president - Anadolu Ajansı",
-     "source": "Anadolu Ajansı",
-     "date": "Fri, 11 Dec 2026 03:24:02 GMT"
     }
    ],
    "source": "Google News"
@@ -123,34 +123,34 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.64,
+   "pic_couverture": 0.68,
    "reference": "24 h",
-   "titres_6h": 17,
+   "titres_6h": 18,
    "titres_24h": 97,
-   "escalade": 6,
+   "escalade": 5,
    "apaisement": 1,
-   "ton": 0.11,
+   "ton": 0.09,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "KuCoin challenges proposed EU Russia sanctions - grafa.com",
-     "source": "grafa.com",
-     "date": "Fri, 11 Dec 2026 07:02:11 GMT"
+     "titre": "Bitcoin and Ethereum ETFs Record $154 Million in Preliminary Outflows Following Fed Rate Hike - FinanceFeeds",
+     "source": "FinanceFeeds",
+     "date": "Fri, 11 Dec 2026 08:40:28 GMT"
+    },
+    {
+     "titre": "Goldman Sachs drops Bitcoin Premium Income ETF before launch | The Moon Show - Howl.Link",
+     "source": "Howl.Link",
+     "date": "Fri, 11 Dec 2026 08:40:19 GMT"
+    },
+    {
+     "titre": "5 reasons the crypto market could recover soon - Crypto News",
+     "source": "Crypto News",
+     "date": "Fri, 11 Dec 2026 07:27:00 GMT"
     },
     {
      "titre": "Goldman withdraws its Bitcoin Premium Income ETF before launch - PrimeXBT",
      "source": "PrimeXBT",
      "date": "Fri, 11 Dec 2026 07:02:06 GMT"
-    },
-    {
-     "titre": "Goldman Sachs withdraws planned bitcoin income ETF after NEOS deal - Traders Union",
-     "source": "Traders Union",
-     "date": "Fri, 11 Dec 2026 06:39:28 GMT"
-    },
-    {
-     "titre": "Goldman Sachs Withdraws Plan for Bitcoin Premium Income ETF - bloomingbit",
-     "source": "bloomingbit",
-     "date": "Fri, 11 Dec 2026 06:23:39 GMT"
     }
    ],
    "source": "Google News"
@@ -158,15 +158,20 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 1.05,
+   "pic_couverture": 1.08,
    "reference": "24 h",
    "titres_6h": 14,
-   "titres_24h": 54,
-   "escalade": 13,
-   "apaisement": 6,
-   "ton": 0.28,
+   "titres_24h": 53,
+   "escalade": 14,
+   "apaisement": 5,
+   "ton": 0.38,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "China Calls for Practical Dialogue with Taliban, Lifting of Sanctions - thekabultribune.com",
+     "source": "thekabultribune.com",
+     "date": "Fri, 11 Dec 2026 08:32:03 GMT"
+    },
     {
      "titre": "LIVE: Trump and Xi Jinping to meet on December 14–15: Can the US and China avoid a new trade war? - Latest news from Azerbaijan",
      "source": "Latest news from Azerbaijan",
@@ -181,11 +186,6 @@
      "titre": "France called on China to help avoid Ukraine war escalation - Українські Національні Новини (УНН)",
      "source": "Українські Національні Новини (УНН)",
      "date": "Fri, 11 Dec 2026 07:19:51 GMT"
-    },
-    {
-     "titre": "FedEx Executive Says U.S. Tariffs Rerouted Asian Trade Rather Than Reducing It - Wisevoter",
-     "source": "Wisevoter",
-     "date": "Fri, 11 Dec 2026 06:25:00 GMT"
     }
    ],
    "source": "Google News"
@@ -224,6 +224,10 @@
    {
     "t": 1796976067575,
     "c6": 0
+   },
+   {
+    "t": 1796978772352,
+    "c6": 9
    }
   ],
   "XAUUSD": [
@@ -258,6 +262,10 @@
    {
     "t": 1796976067575,
     "c6": 10
+   },
+   {
+    "t": 1796978772352,
+    "c6": 11
    }
   ],
   "EURUSD": [
@@ -292,6 +300,10 @@
    {
     "t": 1796976067575,
     "c6": 19
+   },
+   {
+    "t": 1796978772352,
+    "c6": 0
    }
   ],
   "GER40": [
@@ -326,6 +338,10 @@
    {
     "t": 1796976067575,
     "c6": 5
+   },
+   {
+    "t": 1796978772352,
+    "c6": 6
    }
   ],
   "BTCUSD": [
@@ -360,6 +376,10 @@
    {
     "t": 1796976067575,
     "c6": 17
+   },
+   {
+    "t": 1796978772352,
+    "c6": 18
    }
   ],
   "AUDUSD": [
@@ -393,6 +413,10 @@
    },
    {
     "t": 1796976067575,
+    "c6": 14
+   },
+   {
+    "t": 1796978772352,
     "c6": 14
    }
   ]
