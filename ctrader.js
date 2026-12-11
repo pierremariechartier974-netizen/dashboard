@@ -1,5 +1,5 @@
 /* Client minimal de la cTrader Open API (JSON sur WebSocket, port 5036).
-   Secrets : CTRADER_CLIENT_ID, CTRADER_CLIENT_SECRET, CTRADER_ACCESS_TOKEN. Node 22 (WebSocket natif). */
+   Secrets : CTRADER_CLIENT_ID, CTRADER_CLIENT_SECRET, CTRADER_ACCESS_TOKEN (+ CTRADER_REFRESH_TOKEN pour le renouveler). Node 22 (WebSocket natif). */
 const PT = { APP_AUTH: 2100, ACC_AUTH: 2102, NEW_ORDER: 2106, AMEND_SLTP: 2110, CLOSE_POS: 2111, SYMBOLS: 2114, SYMBOL_BY_ID: 2116, TRADER: 2121, RECONCILE: 2124, EXEC: 2126, ORDER_ERR: 2132, OA_ERR: 2142, ACCOUNTS: 2149, ERR: 50, HEARTBEAT: 51 };
 const SIDE = { ACHAT: 1, VENTE: 2 }, MARKET = 1;
 
@@ -33,15 +33,30 @@ function connect(live) {
   });
 }
 
-async function session(accountId, live) {
+/* jeton expiré (≈ 30 jours) : renouvelé avec CTRADER_REFRESH_TOKEN pour la durée du passage, puis on réessaie une fois */
+const expire = e => /token|TOKEN|expired|EXPIRED|INVALID|unauthori/i.test(e && e.message || '');
+async function rafraichir() {
+  const env = process.env; if (!env.CTRADER_REFRESH_TOKEN) return false;
+  const u = `https://openapi.ctrader.com/apps/token?grant_type=refresh_token&refresh_token=${encodeURIComponent(env.CTRADER_REFRESH_TOKEN)}&client_id=${encodeURIComponent(env.CTRADER_CLIENT_ID)}&client_secret=${encodeURIComponent(env.CTRADER_CLIENT_SECRET)}`;
+  try { const j = await (await fetch(u)).json(), tok = j.accessToken || j.access_token, ref = j.refreshToken || j.refresh_token;
+    if (!tok) { console.error('[cTrader] renouvellement du jeton refusé', JSON.stringify(j).slice(0, 200)); return false; }
+    env.CTRADER_ACCESS_TOKEN = tok; if (ref) env.CTRADER_REFRESH_TOKEN = ref; console.error('[cTrader] jeton renouvelé pour ce passage'); return true;
+  } catch (e) { console.error('[cTrader] renouvellement', e.message); return false; }
+}
+async function session(accountId, live, deja) {
   const env = process.env, c = await connect(live);
   await c.send(PT.APP_AUTH, { clientId: env.CTRADER_CLIENT_ID, clientSecret: env.CTRADER_CLIENT_SECRET });
-  if (accountId) await c.send(PT.ACC_AUTH, { ctidTraderAccountId: +accountId, accessToken: env.CTRADER_ACCESS_TOKEN });
+  if (accountId) {
+    try { await c.send(PT.ACC_AUTH, { ctidTraderAccountId: +accountId, accessToken: env.CTRADER_ACCESS_TOKEN }); }
+    catch (e) { c.close(); if (!deja && expire(e) && await rafraichir()) return session(accountId, live, true); throw e; }
+  }
   return c;
 }
-async function accounts() {
+async function accounts(deja) {
   const c = await session(null, false);
-  try { const r = await c.send(PT.ACCOUNTS, { accessToken: process.env.CTRADER_ACCESS_TOKEN }); return r.ctidTraderAccount || []; } finally { c.close(); }
+  try { const r = await c.send(PT.ACCOUNTS, { accessToken: process.env.CTRADER_ACCESS_TOKEN }); return r.ctidTraderAccount || []; }
+  catch (e) { if (!deja && expire(e) && await rafraichir()) { c.close(); return accounts(true); } throw e; }
+  finally { c.close(); }
 }
 /* recherche d'un symbole par une liste de noms possibles (XAUUSD, GOLD, GER40, DE40…) */
 async function findSymbol(c, acc, names) {
