@@ -1,32 +1,63 @@
 {
- "le": 1797013872278,
+ "le": 1797016456781,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 0.72,
    "reference": "24 h",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 17,
+   "titres_24h": 88,
+   "escalade": 29,
+   "apaisement": 4,
+   "ton": 0.47,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue - CNBC",
+     "source": "CNBC",
+     "date": "Fri, 11 Dec 2026 18:52:51 GMT"
+    },
+    {
+     "titre": "WTI Crude Oil Falls More Than 6% as Record Hormuz Oil Volumes Weigh on Prices - Wisevoter",
+     "source": "Wisevoter",
+     "date": "Fri, 11 Dec 2026 16:54:00 GMT"
+    },
+    {
+     "titre": "The United States extended the sanctions waiver for the Serbian oil company controlled by Russians - Українські Національні Новини (УНН)",
+     "source": "Українські Національні Новини (УНН)",
+     "date": "Fri, 11 Dec 2026 16:19:53 GMT"
+    },
+    {
+     "titre": "What to Know About the U.S. Blockade of Cuba - The New York Times",
+     "source": "The New York Times",
+     "date": "Fri, 11 Dec 2026 15:39:36 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.03,
+   "pic_couverture": 1.11,
    "reference": "24 h",
-   "titres_6h": 12,
-   "titres_24h": 47,
-   "escalade": 17,
+   "titres_6h": 13,
+   "titres_24h": 48,
+   "escalade": 15,
    "apaisement": 7,
-   "ton": 0.33,
+   "ton": 0.28,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Ali twins strike double gold as Pakistan finish runners-up at Asian MMA Championships - Dawn",
+     "source": "Dawn",
+     "date": "Fri, 11 Dec 2026 18:52:10 GMT"
+    },
+    {
+     "titre": "Weekly Graphic: Extreme Discontent in Iran - Geopolitical Futures",
+     "source": "Geopolitical Futures",
+     "date": "Fri, 11 Dec 2026 18:31:31 GMT"
+    },
     {
      "titre": "What Moves Gold When the Headlines Point the Other Way? - GoldSilver",
      "source": "GoldSilver",
@@ -36,16 +67,6 @@
      "titre": "Double Amputee Veteran Senator Climbs Steps To Protest Iran War - HuffPost",
      "source": "HuffPost",
      "date": "Fri, 11 Dec 2026 16:58:45 GMT"
-    },
-    {
-     "titre": "Q&A: Watches of Switzerland boss on gold prices, tariffs and a resilient luxury customer - Retail Week",
-     "source": "Retail Week",
-     "date": "Fri, 11 Dec 2026 15:41:15 GMT"
-    },
-    {
-     "titre": "Bets on Trump tariff U-turn slash cost of aluminum for US buyers - Mining.com",
-     "source": "Mining.com",
-     "date": "Fri, 11 Dec 2026 15:08:00 GMT"
     }
    ],
    "source": "Google News"
@@ -53,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "extrême",
-   "pic_couverture": 16.15,
+   "pic_couverture": 13.12,
    "reference": "24 h",
    "titres_6h": 70,
-   "titres_24h": 83,
-   "escalade": 46,
+   "titres_24h": 86,
+   "escalade": 49,
    "apaisement": 18,
-   "ton": 0.35,
+   "ton": 0.38,
    "sens_probable": -1,
    "titres": [
     {
-     "titre": "Trump Announces Ukraine Ceasefire Over Russia’s Christmas After Putin Call - WSJ",
-     "source": "WSJ",
-     "date": "Fri, 11 Dec 2026 18:26:00 GMT"
+     "titre": "Trump says Putin agreed to holiday ceasefire in Ukraine - KVNU News Talk",
+     "source": "KVNU News Talk",
+     "date": "Fri, 11 Dec 2026 19:02:44 GMT"
     },
     {
-     "titre": "Trump and Putin agree to Ukraine war holiday ceasefires and major prisoner swap - The Independent",
-     "source": "The Independent",
-     "date": "Fri, 11 Dec 2026 18:18:00 GMT"
+     "titre": "Ukraine war latest: General, officers killed in Kyiv car bombing attack, source says (Graphic Content) - The Kyiv Independent",
+     "source": "The Kyiv Independent",
+     "date": "Fri, 11 Dec 2026 18:55:38 GMT"
     },
     {
-     "titre": "Trump says Putin agreed to two short ceasefires with Ukraine - DW.com",
-     "source": "DW.com",
-     "date": "Fri, 11 Dec 2026 18:16:40 GMT"
+     "titre": "Cover Story newsletter: How Putin’s war is wrecking Russia - The Economist",
+     "source": "The Economist",
+     "date": "Fri, 11 Dec 2026 18:55:36 GMT"
     },
     {
-     "titre": "Trump says Putin agreed to holiday ceasefire and prisoner swap with Ukraine - CBS News",
-     "source": "CBS News",
-     "date": "Fri, 11 Dec 2026 18:15:00 GMT"
+     "titre": "Europe’s 22nd Russia Sanctions Package: Brussels Is Winning the Political Argument, but Can It Win the Economic War? - EU Today",
+     "source": "EU Today",
+     "date": "Fri, 11 Dec 2026 18:45:27 GMT"
     }
    ],
    "source": "Google News"
@@ -88,15 +109,20 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.95,
+   "pic_couverture": 0.93,
    "reference": "24 h",
    "titres_6h": 13,
-   "titres_24h": 54,
-   "escalade": 17,
+   "titres_24h": 55,
+   "escalade": 15,
    "apaisement": 3,
-   "ton": 0.4,
+   "ton": 0.33,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Integration process, Rama confirms closure of two more chapters - www.dukagjini.com",
+     "source": "www.dukagjini.com",
+     "date": "Fri, 11 Dec 2026 19:08:13 GMT"
+    },
     {
      "titre": "Tragedy in Italy: Three Albanians lose their lives to carbon monoxide - www.dukagjini.com",
      "source": "www.dukagjini.com",
@@ -111,11 +137,6 @@
      "titre": "Russia's Galuzin Meets Indian Ambassador Kumar to Discuss Ukraine Crisis - Wisevoter",
      "source": "Wisevoter",
      "date": "Fri, 11 Dec 2026 16:14:00 GMT"
-    },
-    {
-     "titre": "What Russia’s War Is Doing to Nature, Through a Dolphin’s Eyes - UNITED24 Media",
-     "source": "UNITED24 Media",
-     "date": "Fri, 11 Dec 2026 15:58:08 GMT"
     }
    ],
    "source": "Google News"
@@ -123,34 +144,34 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "élevé",
-   "pic_couverture": 2.07,
+   "pic_couverture": 2.02,
    "reference": "24 h",
-   "titres_6h": 38,
-   "titres_24h": 93,
-   "escalade": 5,
-   "apaisement": 3,
+   "titres_6h": 37,
+   "titres_24h": 92,
+   "escalade": 6,
+   "apaisement": 4,
    "ton": 0.03,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Blockchain.com wins full Nigerian SEC registration - Crypto News",
+     "titre": "US Regulators Push 2027 Crypto Rules Even After Senate Stalls CLARITY Act - Bitcoin Magazine",
+     "source": "Bitcoin Magazine",
+     "date": "Fri, 11 Dec 2026 18:41:02 GMT"
+    },
+    {
+     "titre": "Bitcoin would recover 'pretty fast' if hackers stole and dumped Satoshi's coins, BitGo CEO says - The Block",
+     "source": "The Block",
+     "date": "Fri, 11 Dec 2026 18:39:00 GMT"
+    },
+    {
+     "titre": "SEC paves way for crypto market expansion with Quidax, Luno, BC Access full licences - Business News Nigeria",
+     "source": "Business News Nigeria",
+     "date": "Fri, 11 Dec 2026 18:34:33 GMT"
+    },
+    {
+     "titre": "Blockchain.com wins Nigerian SEC approval in under four months - Crypto News",
      "source": "Crypto News",
      "date": "Fri, 11 Dec 2026 18:16:43 GMT"
-    },
-    {
-     "titre": "Goldman Sachs scraps its Bitcoin ETF before launch - Yahoo Finance",
-     "source": "Yahoo Finance",
-     "date": "Fri, 11 Dec 2026 17:52:22 GMT"
-    },
-    {
-     "titre": "Goldman Sachs drops plans for Bitcoin Premium Income ETF after NEOS acquisition - The Block",
-     "source": "The Block",
-     "date": "Fri, 11 Dec 2026 17:51:00 GMT"
-    },
-    {
-     "titre": "Are Investors Starting to Pull Their Money Out of Bitcoin and XRP ETFs? - 24/7 Wall St.",
-     "source": "24/7 Wall St.",
-     "date": "Fri, 11 Dec 2026 17:43:00 GMT"
     }
    ],
    "source": "Google News"
@@ -158,15 +179,20 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.59,
+   "pic_couverture": 0.65,
    "reference": "24 h",
-   "titres_6h": 9,
-   "titres_24h": 55,
+   "titres_6h": 10,
+   "titres_24h": 56,
    "escalade": 19,
    "apaisement": 5,
-   "ton": 0.61,
+   "ton": 0.58,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Trump-Xi Miami G20 meet aimed at avoiding all-out trade war: Ex USTR official Cutler - Dailyhunt",
+     "source": "Dailyhunt",
+     "date": "Fri, 11 Dec 2026 19:09:28 GMT"
+    },
     {
      "titre": "Trump Hosts G20 in Miami: Brazil Seeks to Break Consensus with China, Canada on US tariffs | Vantage - Firstpost",
      "source": "Firstpost",
@@ -181,11 +207,6 @@
      "titre": "USTR accuses S. Korean auto firms of 'laundering' Chinese inputs in defense of targeted tariffs - Yonhap News Agency",
      "source": "Yonhap News Agency",
      "date": "Fri, 11 Dec 2026 17:16:45 GMT"
-    },
-    {
-     "titre": "US China Trade War Truce Set to Be Extended, Trump Says - Gotrade",
-     "source": "Gotrade",
-     "date": "Fri, 11 Dec 2026 16:42:00 GMT"
     }
    ],
    "source": "Google News"
@@ -280,6 +301,10 @@
    {
     "t": 1797013872278,
     "c6": 0
+   },
+   {
+    "t": 1797016456781,
+    "c6": 17
    }
   ],
   "XAUUSD": [
@@ -370,6 +395,10 @@
    {
     "t": 1797013872278,
     "c6": 12
+   },
+   {
+    "t": 1797016456781,
+    "c6": 13
    }
   ],
   "EURUSD": [
@@ -459,6 +488,10 @@
    },
    {
     "t": 1797013872278,
+    "c6": 70
+   },
+   {
+    "t": 1797016456781,
     "c6": 70
    }
   ],
@@ -550,6 +583,10 @@
    {
     "t": 1797013872278,
     "c6": 13
+   },
+   {
+    "t": 1797016456781,
+    "c6": 13
    }
   ],
   "BTCUSD": [
@@ -640,6 +677,10 @@
    {
     "t": 1797013872278,
     "c6": 38
+   },
+   {
+    "t": 1797016456781,
+    "c6": 37
    }
   ],
   "AUDUSD": [
@@ -730,6 +771,10 @@
    {
     "t": 1797013872278,
     "c6": 9
+   },
+   {
+    "t": 1797016456781,
+    "c6": 10
    }
   ]
  }
