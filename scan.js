@@ -136,6 +136,22 @@ function geoOuverts(msgs, moves) {
   }
 }
 
+/* ---------- canaux Telegram suivis (Olinvest, Kasper, Quantis) : confluences, jamais exécutés ---------- */
+const CANAUX = (() => { try { return JSON.parse(fs.readFileSync('/tmp/canaux.json', 'utf8')); } catch (e) { return []; } })();
+const canalTxt = m => `${m.canal} : ${m.type === 'signal' ? `signal ${m.sens}` : `analyse${m.sens ? ' ' + (m.sens === 'ACHAT' ? 'haussière' : 'baissière') : ''}`}${m.entree ? ` @ ${m.entree}` : ''}${m.zone ? ` (zone ${m.zone[0]}–${m.zone[1]})` : ''}${m.stop ? ` · SL ${m.stop}` : ''}${m.tps && m.tps.length ? ` · TP ${m.tps.join(' / ')}` : ''}`;
+/* lignes de confluence pour une zone : ce que les canaux disent du même actif depuis 12 h */
+function canauxZone(sym, sens) {
+  const M = CANAUX.filter(m => m.actif === sym && m.sens && now - m.t < 12 * 36e5).slice(-3);
+  return M.map(m => `${m.sens === sens ? '✅ dans ton sens' : '⚠️ sens opposé'} · ${canalTxt(m)}`);
+}
+/* nouveau signal d'un canal sur un actif où un trade du bot est ouvert : confirmation ou alerte */
+function canauxOuverts(msgs) {
+  const dej = ETAT.canaux_t || now - 15 * 6e4; ETAT.canaux_t = now;
+  for (const m of CANAUX.filter(x => x.t > dej && x.sens && x.type === 'signal'))
+    for (const s of hist.filter(x => x.statut === 'ouvert' && x.symbole === m.actif))
+      msgs.push(`📡 ${CFG[s.symbole] ? CFG[s.symbole].name : s.symbole} ${s.sens} en cours · ${m.sens === s.sens ? '✅ confirmé par' : '⚠️ CONTREDIT par'} ${canalTxt(m)}`);
+}
+
 /* ---------- Telegram ---------- */
 async function tg(text) {
   const tok = process.env.TELEGRAM_TOKEN; if (!tok) { console.error('[telegram] pas de token :', text.split('\n')[0]); return; }
@@ -270,7 +286,7 @@ function zoneAlerts(msgs, status) {
       const plus = [z.fresh ? 'zone fraîche' : `retestée ${z.touches}×`, z.fvg ? 'FVG' : null, z.multi ? 'vue en H1 et H4' : null,
         FB.hit ? (FB.ote ? 'OTE Fibonacci 61,8–78,6 %' : 'retracement Fibonacci 50–88,6 %') : null,
         [asie.AH, asie.AL].some(p => p && p >= z.lo - 0.25 * a && p <= z.hi + 0.25 * a) ? 'alignée sur le haut/bas asiatique' : null, gz ? 'confluence gamma' : null].filter(Boolean);
-      msgs.push([`📍 ${sym} · ${sens} · ${lots.toFixed(lots < 1 ? 3 : 2)} lot (si entrée à la zone) · DANS LA ZONE ${ETz.txt}${FZ.htf_contre ? ' · ⚠️ CONTRE-TENDANCE' : ''}`, `ATTENTE DE CONFIRMATION : ne rentre pas encore.`, ...(GEO[sym] && ['élevé', 'extrême'].includes(GEO[sym].niveau) ? [geoTxt(GEO[sym]) + (GEO[sym].sens_probable && GEO[sym].sens_probable * dirZ < 0 ? ' · CONTRE cette zone' : ''), geoTitre(GEO[sym])].filter(Boolean) : []), ...(FZ.htf_contre ? [`⚠️ Contre la structure H4 : trade plus risqué. Si confirmé : 0,5 % de risque, 50 % fermés à 1R + break-even, le reste à la 1re cible.`] : []), '',
+      msgs.push([`📍 ${sym} · ${sens} · ${lots.toFixed(lots < 1 ? 3 : 2)} lot (si entrée à la zone) · DANS LA ZONE ${ETz.txt}${FZ.htf_contre ? ' · ⚠️ CONTRE-TENDANCE' : ''}`, `ATTENTE DE CONFIRMATION : ne rentre pas encore.`, ...canauxZone(sym, dirZ > 0 ? 'ACHAT' : 'VENTE').map(l => '📡 ' + l), ...(GEO[sym] && ['élevé', 'extrême'].includes(GEO[sym].niveau) ? [geoTxt(GEO[sym]) + (GEO[sym].sens_probable && GEO[sym].sens_probable * dirZ < 0 ? ' · CONTRE cette zone' : ''), geoTitre(GEO[sym])].filter(Boolean) : []), ...(FZ.htf_contre ? [`⚠️ Contre la structure H4 : trade plus risqué. Si confirmé : 0,5 % de risque, 50 % fermés à 1R + break-even, le reste à la 1re cible.`] : []), '',
         `${z.flip ? 'Zone flip ' + z.tf + ' (' + (sup ? 'résistance' : 'support') + ')' : (sup ? 'Supply ' : 'Demand ') + z.tf} ${fmt(z.lo, d)} – ${fmt(z.hi, d)}, prix ${fmt(P, d)}`,
         `Note ${ETz.n}/5 : ${ETz.raisons.join(', ')}`, plus.length ? 'Atouts : ' + plus.join(', ') : '', ...IMz.lignes.map(l => '◦ ' + l), ...(VPz ? [`◦ VPIN ${fmt(VPz.vpin, 2)} (${Math.round(VPz.pct * 100)}e percentile sur 3 j${VPz.pct >= 0.8 ? ', flux informé élevé' : ''}) · flux sur 1 h : ${VPz.desequilibre > 0.08 ? 'acheteurs agressifs dominants' : VPz.desequilibre < -0.08 ? 'vendeurs agressifs dominants' : 'équilibré'}`] : []),
         bz * dirZ <= -0.35 ? 'Attention : contre le biais macro.' : '', '',
@@ -329,6 +345,7 @@ function briefing(msgs) {
   const moves = [];
   for (const s of hist.filter(x => x.statut === 'ouvert')) { const before = s.etapes || 0; const r = track(s); if (s.gestion === 'suivi') { if ((s.etapes || 0) > before && s.statut === 'ouvert') moves.push(s); } else if (before < 1 && (s.etapes || 0) >= 1 && s.statut === 'ouvert') toBE.push(s); if (r) msgs.push(`${CFG[s.symbole].name} ${s.sens} du ${hm(s.t)} : ${r.msg}${s.statut === 'clos' ? ` (${s.r > 0 ? '+' : ''}${fmt(s.r, 2)} R)` : ''}`); }
   try { geoOuverts(msgs, moves); } catch (e) { console.error('[géopolitique]', e.message); }
+  try { canauxOuverts(msgs); } catch (e) { console.error('[canaux]', e.message); }
   for (const sym of IN.setups === false ? [] : IN.actifs_scannes || []) {
     const A = IN.actifs[sym]; if (!A) { status.actifs[sym] = 'bougies indisponibles'; continue; }
     const N = newsFor(sym), r = detect(sym, A, IN.contexte, N);

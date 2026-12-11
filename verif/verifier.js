@@ -56,6 +56,7 @@ check('démo alignée sur le suivi : TP1 au prix du signal, TP1 encaissé au mar
   check('comptes cTrader : Alpine seul (annonces, sens inverse en gestion contre-tendance), PTB retiré', !cpt.some(a => a.compte === 49663471) && cpt.some(a => a.compte === 49822512 && a.fermer_avant_annonce_min >= 6 && a.inverse_autorise === true && (a.symboles.GER40 || []).includes('DAXEUR')) && /inverse && !sig\.contre_trade/.test(CC));
   check('comptes cTrader : branchés sur la veille (ordres) et le scan (stops, fermetures, contrôles)', /CTX\.executer\(rec/.test(V) && /CTX\.deplacer\(s\.cle, s\.t/.test(SC) && /CTX\.fermer\(s\.cle, s\.t\)/.test(SC) && /CTX\.controles\(/.test(SC) && /perteJour > limJour/.test(CC) && /plancher/.test(CC));
   check('comptes cTrader : module chargeable', (() => { try { require(path.join(RACINE, 'ctrader_comptes.js')); return true; } catch (e) { return false; } })()); }
+check('canaux Telegram : lecture chiffrée (dépôt public), confluences dans les alertes, jamais exécutés', /Fernet/.test(lire('canaux.py')) && !/print\(.*texte/.test(lire('canaux.py')) && /python canaux\.py/.test(lire('scan_boucle.sh')) && /canauxZone\(sym/.test(SC) && /canauxOuverts\(msgs\)/.test(SC) && !/canaux/.test(lire('executor.js')) && !/canaux/.test(lire('ctrader_comptes.js')));
 check('scan : pas de journée Fed bloquée', !/nyDay\(e\.t\) === nyDay\(now\)/.test(SC));
 check('veille : 60 min avant / 30 min après', /a - 60 \* 6e4 && Date\.now\(\) <= a \+ 30 \* 6e4/.test(V));
 check('démo : 60 min avant / 30 min après', /a - 60 \* 6e4 && now <= a \+ 30 \* 6e4/.test(EX));

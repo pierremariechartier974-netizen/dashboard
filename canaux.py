@@ -1,0 +1,179 @@
+"""Lecture des canaux Telegram auxquels Pierre est abonné (Olinvest privé, Kasper Trading Academy, Quantis),
+avec SON compte Telegram (API MTProto, bibliothèque Telethon), en lecture seule.
+
+Le dépôt est PUBLIC : rien du contenu des canaux ne doit apparaître en clair, ni dans le dépôt, ni dans les journaux GitHub.
+  - mémoire chiffrée : signals/canaux.enc (clé dérivée du secret TG_API_HASH) ;
+  - copie en clair uniquement dans /tmp (le temps du job), lue par le scan pour les confluences ;
+  - les journaux n'affichent que des compteurs.
+Secrets : TG_API_ID, TG_API_HASH, TG_SESSION (créé par le workflow « Connexion Telegram »).
+Usage : python canaux.py          → lit les nouveaux messages
+        python canaux.py connexion → connexion guidée (code reçu sur Telegram, renvoyé au bot avec des tirets)
+"""
+import asyncio
+import base64
+import hashlib
+import json
+import os
+import re
+import sys
+import time
+
+import requests
+
+ENC = os.path.join("signals", "canaux.enc")
+CLAIR = "/tmp/canaux.json"
+CONF = os.path.join("signals", "canaux_conf.json")
+GARDE = 7 * 86400
+
+ACTIFS = [  # symbole du bot, motifs reconnus dans les messages
+    ("XAUUSD", r"\b(XAU\s*/?\s*USD|GOLD|OR)\b"),
+    ("EURUSD", r"\bEUR\s*/?\s*USD\b"),
+    ("GER40", r"\b(GER\s*40|DE\s*40|DAX(\s*40)?|GER30|DAXEUR)\b"),
+    ("BTCUSD", r"\b(BTC(\s*/?\s*USDT?)?|BITCOIN)\b"),
+    ("USOIL", r"\b(US\s*OIL|WTI(USD)?|XTI\s*USD|CRUDE|P[ÉE]TROLE)\b"),
+    ("AUDUSD", r"\bAUD\s*/?\s*USD\b"),
+    ("US100", r"\b(NAS\s*100|NASDAQ|US\s*100|USTEC|NDX)\b"),
+    ("US30", r"\b(US\s*30|DOW|DJ30|WS30)\b"),
+    ("US500", r"\b(US\s*500|SPX(500)?|S\s*&\s*P\s*500)\b"),
+    ("GBPUSD", r"\bGBP\s*/?\s*USD\b"),
+    ("USDJPY", r"\bUSD\s*/?\s*JPY\b"),
+    ("XAGUSD", r"\b(XAG\s*/?\s*USD|SILVER|ARGENT)\b"),
+]
+ACHAT = r"\b(BUY|ACHAT|ACHETER|LONG|ACHÈTE|ACHETE|BULLISH|HAUSSIER)\b"
+VENTE = r"\b(SELL|VENTE|VENDRE|SHORT|VENDS|BEARISH|BAISSIER)\b"
+NUM = r"(\d{1,6}(?:[.,]\d{1,5})?)"
+
+
+def cle():
+    h = hashlib.sha256((os.environ.get("TG_API_HASH", "") + "|canaux-sdo").encode()).digest()
+    return base64.urlsafe_b64encode(h)
+
+
+def charger():
+    from cryptography.fernet import Fernet
+    try:
+        return json.loads(Fernet(cle()).decrypt(open(ENC, "rb").read()))
+    except Exception:  # noqa
+        return {"vus": {}, "messages": []}
+
+
+def sauver(etat):
+    from cryptography.fernet import Fernet
+    os.makedirs("signals", exist_ok=True)
+    open(ENC, "wb").write(Fernet(cle()).encrypt(json.dumps(etat, ensure_ascii=False).encode()))
+    json.dump(etat["messages"], open(CLAIR, "w"), ensure_ascii=False)
+
+
+def niveau(txt, mots):
+    m = re.search(r"(?:%s)\s*[:=@\-]?\s*%s" % (mots, NUM), txt, re.I)
+    return float(m.group(m.lastindex).replace(",", ".")) if m else None
+
+
+def analyser(txt):
+    """Signal (actif + sens + stop) ou analyse (actif + biais), sinon None."""
+    txt = re.sub(r"(\d)[\s\u202f\u00a0](?=\d{3}\b)", r"\1", txt)  # 25 800 → 25800
+    T = txt.upper()
+    actif = next((s for s, p in ACTIFS if re.search(p, T)), None)
+    if not actif:
+        return None
+    a, v = len(re.findall(ACHAT, T, re.I)), len(re.findall(VENTE, T, re.I))
+    sens = "ACHAT" if a > v else "VENTE" if v > a else None
+    sl = niveau(txt, r"SL|STOP\s*LOSS|STOP")
+    entree = niveau(txt, r"ENTR[ÉE]E|ENTRY|ENTER|@|PRICE|PRIX|BUY\s*LIMIT|SELL\s*LIMIT|BUY|SELL|ACHAT|VENTE")
+    tps = [float(x.replace(",", ".")) for x in re.findall(r"TP\s*(?:\d\b)?\s*[:=@\-]?\s*%s" % NUM, txt, re.I)]
+    zone = re.search(r"%s\s*[-–/à]\s*%s" % (NUM, NUM), txt)
+    return {"actif": actif, "sens": sens, "type": "signal" if sens and sl else "analyse",
+            "entree": entree, "stop": sl, "tps": tps[:5],
+            "zone": sorted([float(zone.group(1).replace(",", ".")), float(zone.group(2).replace(",", "."))]) if zone else None}
+
+
+def tg_bot(texte):
+    tok, chat = os.environ.get("TELEGRAM_TOKEN"), os.environ.get("TELEGRAM_CHAT_ID")
+    if not chat and os.path.exists(os.path.join("signals", "telegram_chat.txt")):
+        chat = open(os.path.join("signals", "telegram_chat.txt")).read().strip()
+    if tok and chat:
+        requests.post(f"https://api.telegram.org/bot{tok}/sendMessage", json={"chat_id": chat, "text": texte}, timeout=20)
+    return tok, chat
+
+
+async def lire():
+    from telethon import TelegramClient
+    from telethon.sessions import StringSession
+    conf = json.load(open(CONF, encoding="utf-8")) if os.path.exists(CONF) else {"canaux": ["olinvest", "kasper", "quantis"]}
+    etat = charger()
+    async with TelegramClient(StringSession(os.environ["TG_SESSION"]), int(os.environ["TG_API_ID"]), os.environ["TG_API_HASH"]) as c:
+        dialogues = [d for d in await c.get_dialogs(limit=300) if (d.is_channel or d.is_group)]
+        cibles = [d for d in dialogues if any(n.lower() in (d.name or "").lower() for n in conf["canaux"])]
+        nouveaux = 0
+        for d in cibles:
+            dernier = etat["vus"].get(str(d.id), 0)
+            async for m in c.iter_messages(d, limit=40, min_id=dernier):
+                if not m.message or time.time() - m.date.timestamp() > 2 * 86400:
+                    continue
+                p = analyser(m.message)
+                etat["messages"].append({"canal": d.name, "id": m.id, "t": int(m.date.timestamp() * 1000),
+                                         "texte": m.message[:1500], **(p or {"type": "autre"})})
+                etat["vus"][str(d.id)] = max(etat["vus"].get(str(d.id), 0), m.id)
+                nouveaux += 1
+        etat["canaux_trouves"] = [d.name for d in cibles]
+    etat["messages"] = [x for x in etat["messages"] if time.time() * 1000 - x["t"] < GARDE * 1000][-600:]
+    etat["le"] = int(time.time() * 1000)
+    sauver(etat)
+    print(f"[canaux] {len(cibles)} canal(aux) lus, {nouveaux} nouveau(x) message(s)", file=sys.stderr)
+
+
+async def connexion():
+    """Connexion guidée : Telegram envoie un code ; Pierre le renvoie AU BOT avec des tirets (1-2-3-4-5),
+    sinon Telegram annule un code partagé dans une conversation. La session est envoyée au bot, jamais dans les journaux."""
+    from telethon import TelegramClient
+    from telethon.errors import SessionPasswordNeededError
+    from telethon.sessions import StringSession
+    tok, chat = tg_bot("🔐 Connexion de ton compte Telegram au bot (lecture seule des canaux de signaux)…")
+    c = TelegramClient(StringSession(), int(os.environ["TG_API_ID"]), os.environ["TG_API_HASH"])
+    await c.connect()
+    tel = os.environ["TG_PHONE"]
+    envoi = await c.send_code_request(tel)
+    debut = int(time.time())
+    tg_bot("📩 Telegram vient de t'envoyer un code de connexion.\nRéponds ICI avec le code séparé par des tirets, par exemple : 1-2-3-4-5\n"
+           "(sans les tirets, Telegram l'annulerait). Tu as 10 minutes.")
+    code, off = None, None
+    while time.time() - debut < 600 and not code:
+        u = requests.get(f"https://api.telegram.org/bot{tok}/getUpdates", params={"timeout": 30, **({"offset": off} if off else {})}, timeout=40).json()
+        for x in u.get("result", []):
+            off = x["update_id"] + 1
+            m = x.get("message") or {}
+            if str((m.get("chat") or {}).get("id")) == str(chat) and m.get("date", 0) >= debut - 5:
+                chiffres = re.sub(r"\D", "", m.get("text", ""))
+                if 5 <= len(chiffres) <= 6:
+                    code = chiffres
+    if not code:
+        tg_bot("⌛ Pas de code reçu en 10 minutes : relance le workflow « Connexion Telegram ».")
+        return
+    try:
+        await c.sign_in(tel, code, phone_code_hash=envoi.phone_code_hash)
+    except SessionPasswordNeededError:
+        if not os.environ.get("TG_2FA"):
+            tg_bot("🔑 Ton compte a un mot de passe (validation en deux étapes). Ajoute-le dans le secret GitHub TG_2FA puis relance le workflow.")
+            return
+        await c.sign_in(password=os.environ["TG_2FA"])
+    s = c.session.save()
+    noms = [d.name for d in await c.get_dialogs(limit=300) if (d.is_channel or d.is_group)]
+    conf = json.load(open(CONF, encoding="utf-8")) if os.path.exists(CONF) else {"canaux": ["olinvest", "kasper", "quantis"]}
+    trouves = [n for n in noms if any(k.lower() in (n or "").lower() for k in conf["canaux"])]
+    await c.disconnect()
+    tg_bot("✅ Connecté. Canaux reconnus : " + (", ".join(trouves) or "aucun (dis à Claude leurs noms exacts)"))
+    tg_bot("Copie le texte ci-dessous dans le secret GitHub TG_SESSION, puis SUPPRIME ce message (il donne accès à ton compte Telegram) :")
+    tg_bot(s)
+
+
+if __name__ == "__main__":
+    if not all(os.environ.get(k) for k in ("TG_API_ID", "TG_API_HASH")):
+        print("[canaux] TG_API_ID / TG_API_HASH absents : rien à faire", file=sys.stderr)
+        sys.exit(0)
+    if len(sys.argv) > 1 and sys.argv[1] == "connexion":
+        asyncio.run(connexion())
+    elif os.environ.get("TG_SESSION"):
+        try:
+            asyncio.run(lire())
+        except Exception as e:  # noqa
+            print(f"[canaux] lecture impossible : {type(e).__name__}", file=sys.stderr)  # jamais le contenu

@@ -7,6 +7,7 @@ git config user.email "scanner-sdo@users.noreply.github.com"
 DEBUT=$(date +%s); DUREE=$((330 * 60)); DERNIER_DASH=0
 while [ $(( $(date +%s) - DEBUT )) -lt $DUREE ]; do
   git rebase --abort 2>/dev/null; git pull -q --rebase -X theirs || { git fetch -q origin main && git reset -q --hard origin/main; }
+  python canaux.py || true  # canaux Telegram (Olinvest, Kasper, Quantis) : lecture seule, contenu chiffré
   if python scan_fetch.py /tmp/scan_in.json; then
     node scan.js /tmp/scan_in.json || echo "scan.js en erreur"
   else
