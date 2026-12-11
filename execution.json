@@ -84,8 +84,8 @@
           "WTI"
         ]
       },
-      "_regles": "Alpine Standard : blocage et clôture à -3 % sur la journée (alerte), tolérance jusqu'à 6 % puis 9 % ; bot : 3 %/jour, plancher à 6 % ; cool-down jusqu'au lundi 14/12 inclus ; annonces : positions fermées 10 min avant (règle des ±5 min) ; sens inverse en gestion contre-tendance",
-      "pause_jusqu_au": "2026-12-14T23:59:00+04:00"
+      "_regles": "Alpine Standard : blocage et clôture à -3 % sur la journée (alerte), tolérance jusqu'à 6 % puis 9 % ; bot : 3 %/jour, plancher à 6 % ; cool-down jusqu'au 14/12 à 14 h 57 UTC (18 h 57 La Réunion) ; annonces : positions fermées 10 min avant (règle des ±5 min) ; sens inverse en gestion contre-tendance",
+      "pause_jusqu_au": "2026-12-14T14:57:00Z"
     }
   ]
 }
