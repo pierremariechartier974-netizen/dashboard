@@ -1,16 +1,16 @@
 {
- "le": 1796965274126,
+ "le": 1796967967801,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.24,
+   "pic_couverture": 0.25,
    "reference": "24 h",
    "titres_6h": 7,
-   "titres_24h": 94,
-   "escalade": 24,
+   "titres_24h": 92,
+   "escalade": 18,
    "apaisement": 3,
-   "ton": 0.49,
+   "ton": 0.5,
    "sens_probable": 0,
    "titres": [
     {
@@ -24,9 +24,9 @@
      "date": "Fri, 11 Dec 2026 03:58:04 GMT"
     },
     {
-     "titre": "AMERICAN ENERGY SNAPSHOT: America’s Strategic Petroleum Reserve - EnergyNow.com",
-     "source": "EnergyNow.com",
-     "date": "Fri, 11 Dec 2026 03:28:18 GMT"
+     "titre": "Oil falls after U.S. House vote to curb Iran war, Netanyahu ouster - CNBC",
+     "source": "CNBC",
+     "date": "Fri, 11 Dec 2026 03:40:00 GMT"
     },
     {
      "titre": "US claims Iran left with no oil at sea as Hormuz proposal still on table - Shipping Telegraph",
@@ -39,24 +39,19 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.79,
+   "pic_couverture": 0.69,
    "reference": "24 h",
-   "titres_6h": 10,
+   "titres_6h": 9,
    "titres_24h": 48,
-   "escalade": 11,
+   "escalade": 12,
    "apaisement": 2,
-   "ton": 0.47,
+   "ton": 0.5,
    "sens_probable": 0,
    "titres": [
     {
      "titre": "Reliance Industries, ONGC, and Oil India Near Joint Venezuela Oil Agreement With PDVSA - Sahi",
      "source": "Sahi",
      "date": "Fri, 11 Dec 2026 04:11:10 GMT"
-    },
-    {
-     "titre": "Oil falls after U.S. House vote to curb Iran war, Netanyahu ouster - CNBC",
-     "source": "CNBC",
-     "date": "Fri, 11 Dec 2026 03:40:00 GMT"
     },
     {
      "titre": "Ports, gold and power: Inside the UAE’s expanding role in Africa - Hiiraan Online",
@@ -67,6 +62,11 @@
      "titre": "Deutsche Bank's 2027 Geopolitical Outlook: A Lame-Duck Trump, Europe's Political Reckoning and a Fragile China Truce - The Dark Side Of The Boom",
      "source": "The Dark Side Of The Boom",
      "date": "Fri, 11 Dec 2026 03:30:32 GMT"
+    },
+    {
+     "titre": "Eetha vs Maatrubhumi Box Office Week 1: Shraddha Kapoor’s film takes on Salman Khan’s war movie, and how - Livemint",
+     "source": "Livemint",
+     "date": "Fri, 11 Dec 2026 03:26:25 GMT"
     }
    ],
    "source": "Google News"
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.23,
+   "pic_couverture": 0.47,
    "reference": "24 h",
-   "titres_6h": 7,
-   "titres_24h": 98,
-   "escalade": 26,
-   "apaisement": 4,
-   "ton": 0.59,
+   "titres_6h": 13,
+   "titres_24h": 96,
+   "escalade": 28,
+   "apaisement": 5,
+   "ton": 0.61,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "French FM calls on China to help avoid Ukraine war escalation - Arab News",
-     "source": "Arab News",
-     "date": "Fri, 11 Dec 2026 03:55:26 GMT"
+     "titre": "Russians Are Testing the Limits of Georgian Hospitality - Bloomberg.com",
+     "source": "Bloomberg.com",
+     "date": "Fri, 11 Dec 2026 05:30:00 GMT"
     },
     {
-     "titre": "A monster FPV: Ukraine puts TV guidance in the Flamingo cruise missile - The Strategist | ASPI's analysis and commentary site",
-     "source": "The Strategist | ASPI's analysis and commentary site",
-     "date": "Fri, 11 Dec 2026 02:34:03 GMT"
+     "titre": "KuCoin calls EU sanctions plan as confusing, says it was never heard - CoinDesk",
+     "source": "CoinDesk",
+     "date": "Fri, 11 Dec 2026 05:10:48 GMT"
     },
     {
-     "titre": "Ukraine war briefing: Russian missiles hammer Kyiv and Dnipro as Putin vows to fight on - The Guardian",
-     "source": "The Guardian",
-     "date": "Fri, 11 Dec 2026 01:21:00 GMT"
+     "titre": "From Brazil to the Philippines. Russia is recruiting soldiers for its war across the globe - Defence24.com",
+     "source": "Defence24.com",
+     "date": "Fri, 11 Dec 2026 05:00:02 GMT"
     },
     {
-     "titre": "Head of Nuclear Watchdog Calls War With Iran a ‘Waste of Time’ - The New York Times",
-     "source": "The New York Times",
-     "date": "Fri, 11 Dec 2026 01:00:07 GMT"
+     "titre": "Ukraine-Russia war latest: Kyiv and Dnipro hammered with ballistic missiles as Putin warns of wider conflict - Yahoo News New Zealand",
+     "source": "Yahoo News New Zealand",
+     "date": "Fri, 11 Dec 2026 04:38:25 GMT"
     }
    ],
    "source": "Google News"
@@ -109,62 +109,104 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 0.18,
    "reference": "24 h",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
+   "titres_6h": 3,
+   "titres_24h": 52,
+   "escalade": 4,
    "apaisement": 0,
-   "ton": 0.0,
+   "ton": 0.27,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Von der Leyen will not run for a third term as President of the European Commission - Українські Національні Новини (УНН)",
+     "source": "Українські Національні Новини (УНН)",
+     "date": "Fri, 11 Dec 2026 04:30:37 GMT"
+    },
+    {
+     "titre": "Von der Leyen rules out seeking 3rd term as European Commission president - Anadolu Ajansı",
+     "source": "Anadolu Ajansı",
+     "date": "Fri, 11 Dec 2026 03:24:02 GMT"
+    },
+    {
+     "titre": "German far-right party AfD declares every minute there is a business going bankrupt - Laodong.vn",
+     "source": "Laodong.vn",
+     "date": "Fri, 11 Dec 2026 03:08:09 GMT"
+    },
+    {
+     "titre": "Cold weather hits Germany right as wind lull forces grid to use more expensive fossil fuels - The Cool Down",
+     "source": "The Cool Down",
+     "date": "Thu, 10 Dec 2026 23:23:00 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 0.46,
    "reference": "24 h",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
+   "titres_6h": 13,
+   "titres_24h": 97,
+   "escalade": 5,
    "apaisement": 0,
-   "ton": 0.0,
+   "ton": 0.11,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "KuCoin calls EU sanctions plan as confusing, says it was never heard - CoinDesk",
+     "source": "CoinDesk",
+     "date": "Fri, 11 Dec 2026 05:10:48 GMT"
+    },
+    {
+     "titre": "Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading - Cryptonews.net",
+     "source": "Cryptonews.net",
+     "date": "Fri, 11 Dec 2026 05:09:50 GMT"
+    },
+    {
+     "titre": "US Spot-Bitcoin ETFs See $41.05 Million of Net Outflows After Four Trading Days - bloomingbit",
+     "source": "bloomingbit",
+     "date": "Fri, 11 Dec 2026 05:07:11 GMT"
+    },
+    {
+     "titre": "Crypto Market Today, Dec. 10: Bitcoin Falls Back Below $50,000 as Sticky Inflation and Quantum Computing Fears Rattle Crypto - The Globe and Mail",
+     "source": "The Globe and Mail",
+     "date": "Fri, 11 Dec 2026 03:45:24 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.8,
+   "pic_couverture": 0.75,
    "reference": "24 h",
-   "titres_6h": 12,
-   "titres_24h": 57,
-   "escalade": 12,
-   "apaisement": 11,
-   "ton": 0.03,
+   "titres_6h": 10,
+   "titres_24h": 50,
+   "escalade": 10,
+   "apaisement": 6,
+   "ton": 0.2,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Live: French FM calls on China to help avoid Ukraine war escalation - AOL.co.uk",
-     "source": "AOL.co.uk",
+     "titre": "Trump says expects to extend China trade truce - myRepublica",
+     "source": "myRepublica",
+     "date": "Fri, 11 Dec 2026 04:23:44 GMT"
+    },
+    {
+     "titre": "News & Analysis - HF Markets",
+     "source": "HF Markets",
+     "date": "Fri, 11 Dec 2026 04:11:05 GMT"
+    },
+    {
+     "titre": "Live: French FM calls on China to help avoid Ukraine war escalation - Yahoo News Canada",
+     "source": "Yahoo News Canada",
      "date": "Fri, 11 Dec 2026 03:57:00 GMT"
     },
     {
      "titre": "French FM calls on China to help avoid Ukraine war escalation - Arab News",
      "source": "Arab News",
      "date": "Fri, 11 Dec 2026 03:55:26 GMT"
-    },
-    {
-     "titre": "Trump says the US will extend the trade truce with China - portalcripto.com.br",
-     "source": "portalcripto.com.br",
-     "date": "Fri, 11 Dec 2026 03:19:50 GMT"
-    },
-    {
-     "titre": "Iron ore heads for weekly loss as China stimulus hopes fade - TradingView",
-     "source": "TradingView",
-     "date": "Fri, 11 Dec 2026 02:48:00 GMT"
     }
    ],
    "source": "Google News"
@@ -187,6 +229,10 @@
    {
     "t": 1796965274126,
     "c6": 7
+   },
+   {
+    "t": 1796967967801,
+    "c6": 7
    }
   ],
   "XAUUSD": [
@@ -205,6 +251,10 @@
    {
     "t": 1796965274126,
     "c6": 10
+   },
+   {
+    "t": 1796967967801,
+    "c6": 9
    }
   ],
   "EURUSD": [
@@ -223,6 +273,10 @@
    {
     "t": 1796965274126,
     "c6": 7
+   },
+   {
+    "t": 1796967967801,
+    "c6": 13
    }
   ],
   "GER40": [
@@ -241,6 +295,10 @@
    {
     "t": 1796965274126,
     "c6": 0
+   },
+   {
+    "t": 1796967967801,
+    "c6": 3
    }
   ],
   "BTCUSD": [
@@ -259,6 +317,10 @@
    {
     "t": 1796965274126,
     "c6": 0
+   },
+   {
+    "t": 1796967967801,
+    "c6": 13
    }
   ],
   "AUDUSD": [
@@ -277,6 +339,10 @@
    {
     "t": 1796965274126,
     "c6": 12
+   },
+   {
+    "t": 1796967967801,
+    "c6": 10
    }
   ]
  }
