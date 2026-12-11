@@ -21,6 +21,11 @@ while [ $(( $(date +%s) - DEBUT )) -lt $DUREE ]; do
   if [ $(( $(date +%s) - DERNIER_DASH )) -ge 3500 ]; then
     gh workflow run update.yml --ref main -R "$GITHUB_REPOSITORY" >/dev/null 2>&1 && DERNIER_DASH=$(date +%s)
   fi
+  # veille géopolitique : relancée si plus vieille que 40 min (les crons GitHub sont irréguliers)
+  GEO_T=$(python -c "import json;print(int(json.load(open('signals/geopol.json')).get('le',0)/1000))" 2>/dev/null || echo 0)
+  if [ $(( $(date +%s) - GEO_T )) -ge 2400 ] && [ $(( $(date +%s) - ${DERNIER_GEO:-0} )) -ge 1500 ]; then
+    gh workflow run geopol.yml --ref main -R "$GITHUB_REPOSITORY" >/dev/null 2>&1 && DERNIER_GEO=$(date +%s)
+  fi
   # attend le prochain multiple de 5 minutes (+20 s pour laisser les bougies se clôturer)
   MAINTENANT=$(date +%s); PROCHAIN=$(( (MAINTENANT / 300 + 1) * 300 + 20 ))
   sleep $(( PROCHAIN - MAINTENANT ))
