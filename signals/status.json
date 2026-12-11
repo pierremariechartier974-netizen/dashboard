@@ -1,5 +1,5 @@
 {
- "le": 1796999720766,
+ "le": 1797000020605,
  "fenetre": "session de New York",
  "setups": true,
  "actifs": {
@@ -7,7 +7,7 @@
   "EURUSD": "demand H1 touchée, CHoCH M5 pas encore validé ; aucune supply touchée",
   "GER40": "demand H4 touchée, CHoCH M5 pas encore validé ; aucune supply touchée",
   "BTCUSD": "demand H1 touchée, CHoCH M5 pas encore validé ; CHoCH M5 trop ancien (plus de 30 min)",
-  "USOIL": "aucune demand touchée ; aucune supply touchée",
+  "USOIL": "aucune demand touchée ; stop trop large (entrée tardive)",
   "AUDUSD": "aucune demand touchée ; aucune supply touchée"
  },
  "sources": {
