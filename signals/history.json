@@ -2325,9 +2325,11 @@
    "m5": false
   },
   "statut": "ouvert",
-  "etapes": 0,
+  "etapes": 1,
   "stop_initial": 47152,
-  "tp1_pris": false,
-  "stop_courant": 47152
+  "tp1_pris": true,
+  "stop_courant": 46785,
+  "tp1_annonce": true,
+  "nouveau_stop": 46785
  }
 ]
