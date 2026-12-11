@@ -1,13 +1,13 @@
 {
- "le": 1796972721423,
+ "le": 1796973020706,
  "fenetre": "session asiatique",
  "setups": true,
  "actifs": {
-  "XAUUSD": "aucune supply touchée ; contre la structure HTF et le biais macro",
-  "EURUSD": "aucune demand touchée ; supply Asie touchée, CHoCH M5 pas encore validé",
+  "XAUUSD": "CHoCH M5 trop ancien (plus de 30 min) ; aucune supply touchée",
+  "EURUSD": "dans la zone VENTE 1,07814 – 1,08061 : veille M1 lancée",
   "GER40": "demand H1 touchée, CHoCH M5 pas encore validé ; aucune supply touchée",
   "BTCUSD": "CHoCH M5 trop ancien (plus de 30 min) ; supply H1 touchée, CHoCH M5 pas encore validé",
-  "USOIL": "demand Asie touchée, CHoCH M5 pas encore validé ; CHoCH M5 trop ancien (plus de 30 min)",
+  "USOIL": "demand Asie touchée, CHoCH M5 pas encore validé ; aucune supply touchée",
   "AUDUSD": "aucune demand touchée ; aucune supply touchée"
  },
  "sources": {
