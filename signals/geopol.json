@@ -1,37 +1,37 @@
 {
- "le": 1796984166921,
+ "le": 1796986861368,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.36,
+   "pic_couverture": 0.62,
    "reference": "24 h",
-   "titres_6h": 10,
-   "titres_24h": 93,
-   "escalade": 11,
-   "apaisement": 2,
-   "ton": 0.36,
+   "titres_6h": 16,
+   "titres_24h": 94,
+   "escalade": 9,
+   "apaisement": 1,
+   "ton": 0.32,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Iran says two oil tankers hit naval mines in Strait of Hormuz - Al Arabiya English",
-     "source": "Al Arabiya English",
-     "date": "Fri, 11 Dec 2026 10:06:00 GMT"
+     "titre": "Explosion and fire on two oil tankers in the Strait of Hormuz · Near East News - Howl.Link",
+     "source": "Howl.Link",
+     "date": "Fri, 11 Dec 2026 10:52:42 GMT"
     },
     {
-     "titre": "Global oil surplus to hit 2.6 million bpd in 2027 amid Hormuz risks, says Kpler's Amena Bakr - CNBC TV18",
-     "source": "CNBC TV18",
-     "date": "Fri, 11 Dec 2026 10:01:37 GMT"
+     "titre": "Iran says two oil tankers hit naval mines in Hormuz - Egyptian Gazette",
+     "source": "Egyptian Gazette",
+     "date": "Fri, 11 Dec 2026 10:51:11 GMT"
     },
     {
-     "titre": "Cardinal Energy sanctions crude oil pipeline - World Pipelines",
-     "source": "World Pipelines",
-     "date": "Fri, 11 Dec 2026 09:45:00 GMT"
+     "titre": "Iran Says 2 Oil Tankers Hit Naval Mines in Strait of Hormuz - شبكة تواصل الإخبارية",
+     "source": "شبكة تواصل الإخبارية",
+     "date": "Fri, 11 Dec 2026 10:49:45 GMT"
     },
     {
-     "titre": "Yet another tanker hits naval mine, catches fire in Hormuz - Mehr News Agency",
-     "source": "Mehr News Agency",
-     "date": "Fri, 11 Dec 2026 08:30:00 GMT"
+     "titre": "Iran says 2 oil tankers catch fire after hitting naval mines in Strait of Hormuz - Anadolu Ajansı",
+     "source": "Anadolu Ajansı",
+     "date": "Fri, 11 Dec 2026 10:40:49 GMT"
     }
    ],
    "source": "Google News"
@@ -39,48 +39,69 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 1.7,
    "reference": "24 h",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 13,
+   "titres_24h": 36,
+   "escalade": 12,
+   "apaisement": 5,
+   "ton": 0.32,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "🛑Escalation in the Middle East is moving further away. - XTB.com",
+     "source": "XTB.com",
+     "date": "Fri, 11 Dec 2026 10:23:01 GMT"
+    },
+    {
+     "titre": "GOLD MINE WAR! Police Mineral Unit on spot for chasing away locals, handing deposits to outsiders! - Red Pepper",
+     "source": "Red Pepper",
+     "date": "Fri, 11 Dec 2026 09:20:29 GMT"
+    },
+    {
+     "titre": "Ominous Symbolism: How the Bialowieza Agreement led to a war on Ukraine - EADaily",
+     "source": "EADaily",
+     "date": "Fri, 11 Dec 2026 09:15:00 GMT"
+    },
+    {
+     "titre": "Gold hit by liquidation flows as equity selloff deepens, while Eisenkot raises hopes of Iran de-escalation - investingLive",
+     "source": "investingLive",
+     "date": "Fri, 11 Dec 2026 08:58:09 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "EURUSD": {
    "nom": "EUR/USD",
-   "niveau": "élevé",
-   "pic_couverture": 2.09,
+   "niveau": "normal",
+   "pic_couverture": 1.62,
    "reference": "24 h",
-   "titres_6h": 39,
-   "titres_24h": 95,
-   "escalade": 35,
+   "titres_6h": 34,
+   "titres_24h": 97,
+   "escalade": 32,
    "apaisement": 3,
-   "ton": 0.7,
-   "sens_probable": -1,
+   "ton": 0.64,
+   "sens_probable": 0,
    "titres": [
     {
-     "titre": "US Government Commission Examines How to Help Ukraine Survive Another Winter of Russian Attacks - Kyiv Post",
-     "source": "Kyiv Post",
-     "date": "Fri, 11 Dec 2026 10:07:30 GMT"
+     "titre": "Zelensky’s Deluded Belief in Ukrainian Victory Is Prolonging War | Opinion - Newsweek",
+     "source": "Newsweek",
+     "date": "Fri, 11 Dec 2026 10:54:00 GMT"
     },
     {
-     "titre": "At least 7 killed as Russia, Ukraine trade blame over overnight strikes - Anadolu Ajansı",
-     "source": "Anadolu Ajansı",
-     "date": "Fri, 11 Dec 2026 09:46:52 GMT"
+     "titre": "Putin stands firm on Ukraine war, warns West against confrontation - Daily Sabah",
+     "source": "Daily Sabah",
+     "date": "Fri, 11 Dec 2026 10:47:49 GMT"
     },
     {
-     "titre": "Dutch gov't files lawsuit to block article on intelligence services' role in Ukraine war - NL Times",
-     "source": "NL Times",
-     "date": "Fri, 11 Dec 2026 09:35:50 GMT"
+     "titre": "Car explodes in Kyiv, killing at least 4 people, Ukrainian capital's mayor says - CBS News",
+     "source": "CBS News",
+     "date": "Fri, 11 Dec 2026 10:34:00 GMT"
     },
     {
-     "titre": "Switzerland Joins Growing List of European Nations Refusing to Play Ice Hockey Against Russia - UNITED24 Media",
-     "source": "UNITED24 Media",
-     "date": "Fri, 11 Dec 2026 09:23:56 GMT"
+     "titre": "Russian strikes kill six, target key infrastructure across Ukraine - Al Jazeera",
+     "source": "Al Jazeera",
+     "date": "Fri, 11 Dec 2026 10:29:31 GMT"
     }
    ],
    "source": "Google News"
@@ -88,15 +109,25 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.69,
+   "pic_couverture": 0.95,
    "reference": "24 h",
-   "titres_6h": 9,
-   "titres_24h": 48,
-   "escalade": 5,
+   "titres_6h": 12,
+   "titres_24h": 50,
+   "escalade": 6,
    "apaisement": 0,
-   "ton": 0.38,
+   "ton": 0.33,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Tehran Closes Gov Offices Saturday Amid Energy Crisis - Daily Beirut",
+     "source": "Daily Beirut",
+     "date": "Fri, 11 Dec 2026 10:52:48 GMT"
+    },
+    {
+     "titre": "China and Russia step into the Democratic Republic of Congo’s Crisis - The Tanzania Times",
+     "source": "The Tanzania Times",
+     "date": "Fri, 11 Dec 2026 10:24:23 GMT"
+    },
     {
      "titre": "Kremlin Conceals Russia’s Deepening Demographic Crisis - Oj - Odessa Journal",
      "source": "Odessa Journal",
@@ -106,16 +137,6 @@
      "titre": "Zelensky Claims Trump Administration Lacked Desire for Ukraine's Victory - Ratopati",
      "source": "Ratopati",
      "date": "Fri, 11 Dec 2026 09:46:06 GMT"
-    },
-    {
-     "titre": "HUR: Russia classified data on its \"demographic pit\" amid the war against Ukraine - Українські Національні Новини (УНН)",
-     "source": "Українські Національні Новини (УНН)",
-     "date": "Fri, 11 Dec 2026 09:22:42 GMT"
-    },
-    {
-     "titre": "Ministers consider stockpiling cables to keep lights on during war - The Telegraph",
-     "source": "The Telegraph",
-     "date": "Fri, 11 Dec 2026 08:31:00 GMT"
     }
    ],
    "source": "Google News"
@@ -123,34 +144,34 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.97,
+   "pic_couverture": 1.32,
    "reference": "24 h",
-   "titres_6h": 24,
+   "titres_6h": 30,
    "titres_24h": 98,
-   "escalade": 4,
+   "escalade": 5,
    "apaisement": 2,
-   "ton": 0.05,
+   "ton": 0.07,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Bitcoin Fell Below $50,000 for the First Time Since 2024. Here's What History Says Happens Next. - AOL.com",
-     "source": "AOL.com",
-     "date": "Fri, 11 Dec 2026 10:06:01 GMT"
+     "titre": "Quidax gets full SEC licence as Nigeria finally names its regulated crypto exchanges - Startup Fortune",
+     "source": "Startup Fortune",
+     "date": "Fri, 11 Dec 2026 10:55:53 GMT"
     },
     {
-     "titre": "Bitcoin Weekly Forecast: Renewed ETF inflows offer little sign of an end to the BTC sell-off - www.tmgm.com",
-     "source": "www.tmgm.com",
-     "date": "Fri, 11 Dec 2026 09:39:51 GMT"
+     "titre": "Nigeria crypto exchanges: 3 win full SEC registration - DNE Africa",
+     "source": "DNE Africa",
+     "date": "Fri, 11 Dec 2026 10:34:00 GMT"
     },
     {
-     "titre": "Bitcoin ETFs Snap Inflow Streak as BTC Price Crashes Below $47,000 - Coinpaper",
-     "source": "Coinpaper",
-     "date": "Fri, 11 Dec 2026 09:37:35 GMT"
+     "titre": "Bitcoin Fell Below $50,000 for the First Time Since 2024. Here's What History Says Happens Next. - The Globe and Mail",
+     "source": "The Globe and Mail",
+     "date": "Fri, 11 Dec 2026 10:27:40 GMT"
     },
     {
-     "titre": "Bitcoin Weekly Forecast: BTC sell-off looks far from over despite renewed ETF inflows - FXStreet",
-     "source": "FXStreet",
-     "date": "Fri, 11 Dec 2026 09:32:32 GMT"
+     "titre": "What changes when Bitcoin and Ether ETFs trade in Abu Dhabi and New York? - Crypto News",
+     "source": "Crypto News",
+     "date": "Fri, 11 Dec 2026 10:20:34 GMT"
     }
    ],
    "source": "Google News"
@@ -158,15 +179,20 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.68,
+   "pic_couverture": 0.86,
    "reference": "24 h",
-   "titres_6h": 10,
+   "titres_6h": 12,
    "titres_24h": 54,
-   "escalade": 11,
-   "apaisement": 7,
-   "ton": 0.17,
+   "escalade": 12,
+   "apaisement": 6,
+   "ton": 0.24,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "China Signals Stimulus Status Quo Heading Into 2027 - marketscreener.com",
+     "source": "marketscreener.com",
+     "date": "Fri, 11 Dec 2026 10:15:22 GMT"
+    },
     {
      "titre": "China Calls for Practical Dialogue with Taliban, Lifting of Sanctions - thekabultribune.com",
      "source": "thekabultribune.com",
@@ -178,14 +204,9 @@
      "date": "Fri, 11 Dec 2026 07:52:07 GMT"
     },
     {
-     "titre": "Trump: US, China to extend truce - Northwest Arkansas Democrat-Gazette",
-     "source": "Northwest Arkansas Democrat-Gazette",
-     "date": "Fri, 11 Dec 2026 07:45:00 GMT"
-    },
-    {
-     "titre": "Iron ore logs weekly loss as China stimulus hopes fade - TradingView",
-     "source": "TradingView",
-     "date": "Fri, 11 Dec 2026 07:22:00 GMT"
+     "titre": "Trump Tariffs Eroding US Standing in Global South, Survey Shows - Yahoo! Finance Canada",
+     "source": "Yahoo! Finance Canada",
+     "date": "Fri, 11 Dec 2026 07:51:00 GMT"
     }
    ],
    "source": "Google News"
@@ -236,6 +257,10 @@
    {
     "t": 1796984166921,
     "c6": 10
+   },
+   {
+    "t": 1796986861368,
+    "c6": 16
    }
   ],
   "XAUUSD": [
@@ -282,6 +307,10 @@
    {
     "t": 1796984166921,
     "c6": 0
+   },
+   {
+    "t": 1796986861368,
+    "c6": 13
    }
   ],
   "EURUSD": [
@@ -328,6 +357,10 @@
    {
     "t": 1796984166921,
     "c6": 39
+   },
+   {
+    "t": 1796986861368,
+    "c6": 34
    }
   ],
   "GER40": [
@@ -374,6 +407,10 @@
    {
     "t": 1796984166921,
     "c6": 9
+   },
+   {
+    "t": 1796986861368,
+    "c6": 12
    }
   ],
   "BTCUSD": [
@@ -420,6 +457,10 @@
    {
     "t": 1796984166921,
     "c6": 24
+   },
+   {
+    "t": 1796986861368,
+    "c6": 30
    }
   ],
   "AUDUSD": [
@@ -466,6 +507,10 @@
    {
     "t": 1796984166921,
     "c6": 10
+   },
+   {
+    "t": 1796986861368,
+    "c6": 12
    }
   ]
  }
