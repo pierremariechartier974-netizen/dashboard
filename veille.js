@@ -158,7 +158,7 @@ function choch(B, from, k = 2) {
   const r0 = Math.abs(S.entree - S.stop), ideal = S.zone && S.fvg ? [Math.min(S.zone[0], S.fvg[0]), Math.max(S.zone[1], S.fvg[1])] : S.zone || S.fvg || (dir < 0 ? [S.entree, S.entree + 0.35 * r0] : [S.entree - 0.35 * r0, S.entree]), src = S.zone ? 'zone complète' : S.fvg ? 'FVG M5' : S.type === 'OR' ? 'autour du 50 % de l\'OPR' : 'zone du signal', risk0 = Math.abs(S.entree - S.stop), nm = NAME[S.symbole] || S.symbole;
   console.error('[veille]', nm, S.sens, 'zone', ideal, src);
   let inZone = -1, said = false, last = 0, k = 0, parti = false, POOLWAIT = null, attFvg = false;
-  let GESTION = 'stop_au_dela', MARGE = 0.3, QUALITE = true; try { const RJ = JSON.parse(fs.readFileSync(path.join('signals', 'rules.json'), 'utf8')); GESTION = RJ.gestion_liquidite || GESTION; MARGE = RJ.marge_liquidite_atr || MARGE; QUALITE = RJ.mode_qualite !== false; } catch (e) { }
+  let GESTION = 'stop_au_dela', MARGE = 0.3, QUALITE = true, CONTRE_ACTIF = true; try { const RJ = JSON.parse(fs.readFileSync(path.join('signals', 'rules.json'), 'utf8')); GESTION = RJ.gestion_liquidite || GESTION; MARGE = RJ.marge_liquidite_atr || MARGE; QUALITE = RJ.mode_qualite !== false; CONTRE_ACTIF = RJ.contre_tendance !== false; } catch (e) { }
   const NOMLIQ = { AH: 'haut asiatique', AL: 'bas asiatique', PDH: 'plus haut d\'hier', PDL: 'plus bas d\'hier', PWH: 'plus haut de la semaine dernière', PWL: 'plus bas de la semaine dernière', EQH: 'equal highs', EQL: 'equal lows' };
   while (Date.now() - T0 < DUREE) {
     const all = await m1(); if (!all) { await sleep(60e3); continue; }
@@ -201,7 +201,7 @@ function choch(B, from, k = 2) {
         if (QUALITE) {
           /* avec la gestion « suivi », seuls les trades contre la structure H4 restent perdants (−0,67 R) : on les écarte ;
              contre l'EMA200, liquidité collée ou flux contraire restent positifs (+0,2 à +0,4 R) : pris à 0,5 % de risque */
-          if (V0.htf_contre) { await tg(`Pas de signal · ${nm} ${S.sens} : confirmé en M1 mais contre la structure H4. Trade écarté.` + planManuel(e, sl, dir)); return; }
+          if (V0.htf_contre && !CONTRE_ACTIF) { await tg(`Pas de signal · ${nm} ${S.sens} : confirmé en M1 mais contre la structure H4 (contre-tendance coupée par l'apprentissage : négative sur 30 trades). Trade écarté.` + planManuel(e, sl, dir)); return; }
           const fvg5 = B5.some((b, i) => i >= 2 && (dir > 0 ? B5[i - 2].h < b.l : B5[i - 2].l > b.h));
           if (!fvg5) { if (!attFvg) { attFvg = true; console.error('[veille] CHoCH M1 sans FVG M5 : attente'); } continue; }
         }
@@ -222,8 +222,8 @@ function choch(B, from, k = 2) {
         const SUIVI = SORTIE === 'suivi';
         /* trade en sens inverse d'un trade encore ouvert sur le même actif : c'est un retracement contre la tendance en cours.
            On ne touche pas au trade initial ; celui-ci est sécurisé vite : risque 0,5 %, TP1 à 1R (50 %) + break-even, le reste vise la 1re cible seulement */
-        const CONTRE = opposeOuvert(S.symbole, S.sens);
-        if (CONTRE && SUIVI) { BE_R = 1; TP1_R = 1; TP1_PART = 0.5; CIB = CIB.slice(0, 1); RF.facteur = Math.min(RF.facteur, 0.5); RF.raisons.push(`en sens inverse de la ${CONTRE.sens.toLowerCase()} en cours`); }
+        const CONTRE = opposeOuvert(S.symbole, S.sens) || (V0.htf_contre ? { tendance: true } : null);
+        if (CONTRE && SUIVI) { BE_R = 1; TP1_R = 1; TP1_PART = 0.5; CIB = CIB.slice(0, 1); RF.facteur = Math.min(RF.facteur, 0.5); if (CONTRE.sens) RF.raisons.push(`en sens inverse de la ${CONTRE.sens.toLowerCase()} en cours`); }
         const pr = v => +v.toFixed(d);
         /* limite de perte du jour (base Upcomers 5 000 $ : 3 %) : pertes clôturées du jour + risque des trades encore ouverts + ce trade */
         /* annonce forte dans l'heure qui vient (ou il y a moins de 30 min) : pas de signal */
@@ -232,10 +232,10 @@ function choch(B, from, k = 2) {
         const LJ = limiteJour(RF.facteur);
         if (LJ.bloque) { await tg(`⛔ ${nm} ${S.sens} confirmé en M1, mais PAS DE SIGNAL : limite de perte du jour.\nBilan du jour ${LJ.perte.toFixed(1).replace('.', ',')} %, risque encore ouvert ${String(LJ.ouvert).replace('.', ',')} % : ce trade pourrait faire dépasser −2,5 %. Plus de trade aujourd'hui, compteur remis à zéro à minuit.`); return; }
         const lotBase = lots && S.usd ? lots * (5000 / 100) / S.usd * RF.facteur : null;
-        await tg([`${dir > 0 ? '🟢🟢 BUY NOW' : '🔴🔴 SELL NOW'} · ${S.symbole} · ${lotBase ? lotBase.toFixed(lotBase < 1 ? 3 : 2) + ' lot' : ''}`,
+        await tg([`${dir > 0 ? '🟢🟢 BUY NOW' : '🔴🔴 SELL NOW'} · ${S.symbole} · ${lotBase ? lotBase.toFixed(lotBase < 1 ? 3 : 2) + ' lot' : ''}${CONTRE ? ' · ⚠️ CONTRE-TENDANCE' : ''}`,
           `${nm} : ${dir > 0 ? 'ACHÈTE' : 'VENDS'} MAINTENANT à ≈ ${fmt(e)} · stop ${fmt(sl)}${lotBase ? ` (taille pour Upcomers 5 000 $, ${String(RF.facteur).replace('.', ',')} % de risque)` : ''}`, 'Confirmé en M1', '',
           `Entrée ≈ ${fmt(e)}`, `Stop ${fmt(sl)} (écart ${fmt(risk)})`,
-...(SUIVI && CONTRE ? [`⚠️ Trade CONTRE la ${CONTRE.sens.toLowerCase()} en cours sur cet actif (stop ${fmt(CONTRE.stop_courant ?? CONTRE.stop)}) : on ne la ferme pas, on sécurise vite celui-ci`, `• TP1 ${fmt(e + dir * risk)} (1R) : fermer 50 % et stop au break-even`, `• reste : TP à ${fmt(CIB[0].p)} (${CIB[0].n}, ${String(CIB[0].rr).replace('.', ',')}R)`] : []),
+...(SUIVI && CONTRE ? [CONTRE.sens ? `⚠️ Trade CONTRE la ${CONTRE.sens.toLowerCase()} en cours sur cet actif (stop ${fmt(CONTRE.stop_courant ?? CONTRE.stop)}) : on ne la ferme pas, on sécurise vite celui-ci` : `⚠️ CONTRE-TENDANCE (structure H4 contraire) : trade plus risqué, on sécurise vite`, `• TP1 ${fmt(e + dir * risk)} (1R) : fermer 50 % et stop au break-even`, `• reste : TP à ${fmt(CIB[0].p)} (${CIB[0].n}, ${String(CIB[0].rr).replace('.', ',')}R)`] : []),
 ...(SUIVI && !CONTRE ? [`Gestion : TP1 puis on laisse courir le reste de cible en cible`, ...(TP1_PART ? [`• TP1 ${fmt(e + dir * TP1_R * risk)} (${String(TP1_R).replace('.', ',')}R) : fermer ${Math.round(TP1_PART * 100)} %`] : []), `• à ${String(BE_R).replace('.', ',')}R (${fmt(e + dir * BE_R * risk)}) : stop au break-even`, ...(mineur2R ? [`• obstacle mineur à ${fmt(mineur2R.p)} (${mineur2R.n}, ${rr(mineur2R.p).toFixed(1).replace('.', ',')}R) : ${/M15/.test(mineur2R.n) ? 'zone M15, souvent traversée' : 'zone déjà testée, devrait céder'}`] : []), `• reste : à la 1re cible, stop à +1R, puis sur chaque cible franchie`,
             'Cibles :', ...CIB.map((c, ix) => `  ${ix + 1}. ${fmt(c.p)} · ${c.n} · ${String(c.rr).replace('.', ',')}R`)] : SUIVI ? [] : [`TP1 ${fmt(tp1)} : 1R, 25 % puis break-even`, `TP2 ${fmt(tp2)} : ${rr(tp2).toFixed(1).replace('.', ',')}R, 50 à 60 %`, tp3 ? `TP3 ${fmt(tp3)} : ${rr(tp3).toFixed(1).replace('.', ',')}R${S.cible3 ? ' (' + S.cible3 + ')' : ''}, reliquat` : 'TP3 : laisse courir le reliquat sur la prochaine liquidité']),
           ...(lots && S.usd ? [RF.facteur < 1 ? `Taille pour ${String(RF.facteur).replace(".", ",")} % de risque (réduite : ${RF.raisons.join(', ')}) :` : 'Taille pour 1 % de risque :', ...COMPTES.filter(c => !c.seul || c.seul === S.symbole).map(c => { const l = lots * (c.cap / 100) / S.usd * RF.facteur; return `• ${c.nom} : ${l.toFixed(l < 1 ? 3 : 2)} lot`; }),
@@ -246,7 +246,7 @@ function choch(B, from, k = 2) {
           ...(S.confirmations || []).map(c => '• ' + c),
           SOURCE === 'OANDA' || SOURCE === 'Swissquote' || SOURCE === 'Capital.com' ? `Prix ${SOURCE} en temps réel : vérifie l\'écart avec ta plateforme avant d\'entrer.` : 'Prix Yahoo en différé : vérifie sur ta plateforme avant d\'entrer.'].join('\n'));
         /* enregistre le signal confirmé : le scanner le suit (TP, break-even, stop) et l'apprentissage l'utilise */
-        const rec = { ...S, gestion: SUIVI ? 'suivi' : 'partiels', be_r: BE_R, tp1_r: SUIVI && TP1_PART ? TP1_R : undefined, tp1_part: SUIVI && TP1_PART ? TP1_PART : undefined, cibles: SUIVI ? CIB : undefined, risque_facteur: RF.facteur, contre_trade: CONTRE ? CONTRE.sens : undefined, t: B[c1.i].t + 6e4, t_potentiel: S.t, entree: pr(e), stop: pr(sl), tp1: pr(tp1), tp2: SUIVI ? CIB[0].p : pr(tp2), tp3: SUIVI ? CIB[CIB.length - 1].p : pr(tp3 || tp2), lots: lots ? +lots.toFixed(lots < 1 ? 3 : 2) : S.lots, confirme: { m1: true, m3: !!c3, m5: !!c5 }, statut: 'ouvert', etapes: 0 };
+        const rec = { ...S, gestion: SUIVI ? 'suivi' : 'partiels', be_r: BE_R, tp1_r: SUIVI && TP1_PART ? TP1_R : undefined, tp1_part: SUIVI && TP1_PART ? TP1_PART : undefined, cibles: SUIVI ? CIB : undefined, risque_facteur: RF.facteur, contre_trade: CONTRE ? (CONTRE.sens || 'tendance H4') : undefined, t: B[c1.i].t + 6e4, t_potentiel: S.t, entree: pr(e), stop: pr(sl), tp1: pr(tp1), tp2: SUIVI ? CIB[0].p : pr(tp2), tp3: SUIVI ? CIB[CIB.length - 1].p : pr(tp3 || tp2), lots: lots ? +lots.toFixed(lots < 1 ? 3 : 2) : S.lots, confirme: { m1: true, m3: !!c3, m5: !!c5 }, statut: 'ouvert', etapes: 0 };
         delete rec.annonces;
         try { fs.mkdirSync(path.join('signals', 'confirmes'), { recursive: true }); fs.writeFileSync(path.join('signals', 'confirmes', String(S.cle).replace(/[^A-Za-z0-9._-]+/g, '_') + '_' + rec.t + '.json'), JSON.stringify(rec, null, 1)); } catch (err) { console.error(err.message); }
         try {

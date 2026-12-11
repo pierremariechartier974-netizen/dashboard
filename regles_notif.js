@@ -20,6 +20,8 @@ if (A.marge_liquidite_atr !== B.marge_liquidite_atr && B.gestion_liquidite === '
 const S = (REP.sorties || {}).qualite || {}, rS = k => S[k] && S[k].r_moyen;
 if (A.gestion_sortie !== B.gestion_sortie) lignes.push(`🎯 Gestion de sortie : « ${SORT[A.gestion_sortie] || A.gestion_sortie} » → « ${SORT[B.gestion_sortie] || B.gestion_sortie} »\n   Trades qualité (${S.n || '?'}) : suivi BE 1,5R ${R(rS('suivi_be15'))}, TP 2R fixe ${R(rS('fixe2'))}, 1re cible ${R(rS('c1'))}.`);
 if (A.be_r !== B.be_r) lignes.push(`🛡️ Break-even : à ${A.be_r ?? '—'}R → à ${B.be_r}R\n   Trades qualité : BE 1R ${R(rS('suivi_be1'))}, BE 1,5R ${R(rS('suivi_be15'))}, BE 2R ${R(rS('suivi_be2'))}.`);
+if ((A.contre_tendance !== false) !== (B.contre_tendance !== false)) { const C = REP.contre_tendance || {};
+  lignes.push(`↩️ Trades contre-tendance : ${B.contre_tendance === false ? 'COUPÉS' : 'RÉACTIVÉS'}\n   ${(C.reels || {}).n ?? '?'} trades réels, moyenne ${R((C.reels || {}).r_moyen)} ; backtest gestion rapide ${R((C.backtest || {}).gestion_rapide)} (${(C.backtest || {}).n ?? '?'} trades).`); }
 for (const k of ['tp1_r', 'tp1_part', 'mode_qualite']) if (A[k] !== B[k]) lignes.push(`⚙️ ${k} : ${A[k]} → ${B[k]}`);
 const lab = r => (r.conditions || []).map(c => c.libelle || c.v), ca = lab(A), cb = lab(B);
 const plus = cb.filter(x => !ca.includes(x)), moins = ca.filter(x => !cb.includes(x));

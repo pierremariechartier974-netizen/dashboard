@@ -22,6 +22,7 @@ const toBars = a => (a || []).map(x => ({ t: x[0], o: x[1], h: x[2], l: x[3], c:
 
 /* ---------- détection d'un setup (moteur partagé avec le backtest) ---------- */
 const ENGINE = require('./engine.js');
+let CONTRE_ACTIF = true; try { CONTRE_ACTIF = JSON.parse(fs.readFileSync(path.join(DIR, 'rules.json'), 'utf8')).contre_tendance !== false; } catch (e) { }
 const RULES = fs.existsSync(path.join(DIR, 'rules.json')) ? JSON.parse(fs.readFileSync(path.join(DIR, 'rules.json'), 'utf8')).conditions : ENGINE.DEFAULT_RULES;
 const MODEL = fs.existsSync(path.join(DIR, 'model.json')) ? JSON.parse(fs.readFileSync(path.join(DIR, 'model.json'), 'utf8')) : null;
 /* séries intermarché (DXY, taux 10 ans, S&P 500, Nasdaq, VIX) en M5 */
@@ -238,7 +239,8 @@ function zoneAlerts(msgs, status) {
         ema50_h1_aligne: I ? (dirZ > 0 ? P > I.ema50 : P < I.ema50) ? 1 : 0 : 0, ema200_h1_aligne: I ? (dirZ > 0 ? P > I.ema200 : P < I.ema200) ? 1 : 0 : 0, inter_aligne: IMz.aligne, inter_contre: IMz.contre, biais_macro_aligne: bz * dirZ >= 0.35 ? 1 : 0, gamma_confluence: gz ? 1 : 0, achat: dirZ > 0 ? 1 : 0, zone_flip: z.flip ? 1 : 0 });
       const ETz = ENGINE.etoiles(FZ);
       if (ETz.n < MIN_ETOILES) continue;
-      if (FZ.htf_contre) continue; /* mode qualité : pas de zone contre la structure H4 (contre l'EMA200 ou le flux : risque réduit à 0,5 % au signal) */
+      /* contre la structure H4 : zone signalée en CONTRE-TENDANCE (gestion rapide à 0,5 %) tant que l'apprentissage ne l'a pas coupée */
+      if (FZ.htf_contre && !CONTRE_ACTIF) continue;
       ETAT[`ep|${sym}|${z.type}|${z.lo.toFixed(d)}|${z.hi.toFixed(d)}`] = { entree: now };
       /* plan de référence : stop au-delà de la zone, cibles sur la liquidité opposée (la veille resserre le stop sur la structure M1) */
       const stop = sup ? z.hi + 0.1 * a : z.lo - 0.1 * a, risk = Math.abs(P - stop);
@@ -250,7 +252,7 @@ function zoneAlerts(msgs, status) {
       const plus = [z.fresh ? 'zone fraîche' : `retestée ${z.touches}×`, z.fvg ? 'FVG' : null, z.multi ? 'vue en H1 et H4' : null,
         FB.hit ? (FB.ote ? 'OTE Fibonacci 61,8–78,6 %' : 'retracement Fibonacci 50–88,6 %') : null,
         [asie.AH, asie.AL].some(p => p && p >= z.lo - 0.25 * a && p <= z.hi + 0.25 * a) ? 'alignée sur le haut/bas asiatique' : null, gz ? 'confluence gamma' : null].filter(Boolean);
-      msgs.push([`📍 ${sym} · ${sens} · ${lots.toFixed(lots < 1 ? 3 : 2)} lot (si entrée à la zone) · DANS LA ZONE ${ETz.txt}`, `ATTENTE DE CONFIRMATION : ne rentre pas encore.`, '',
+      msgs.push([`📍 ${sym} · ${sens} · ${lots.toFixed(lots < 1 ? 3 : 2)} lot (si entrée à la zone) · DANS LA ZONE ${ETz.txt}${FZ.htf_contre ? ' · ⚠️ CONTRE-TENDANCE' : ''}`, `ATTENTE DE CONFIRMATION : ne rentre pas encore.`, ...(FZ.htf_contre ? [`⚠️ Contre la structure H4 : trade plus risqué. Si confirmé : 0,5 % de risque, 50 % fermés à 1R + break-even, le reste à la 1re cible.`] : []), '',
         `${z.flip ? 'Zone flip ' + z.tf + ' (' + (sup ? 'résistance' : 'support') + ')' : (sup ? 'Supply ' : 'Demand ') + z.tf} ${fmt(z.lo, d)} – ${fmt(z.hi, d)}, prix ${fmt(P, d)}`,
         `Note ${ETz.n}/5 : ${ETz.raisons.join(', ')}`, plus.length ? 'Atouts : ' + plus.join(', ') : '', ...IMz.lignes.map(l => '◦ ' + l), ...(VPz ? [`◦ VPIN ${fmt(VPz.vpin, 2)} (${Math.round(VPz.pct * 100)}e percentile sur 3 j${VPz.pct >= 0.8 ? ', flux informé élevé' : ''}) · flux sur 1 h : ${VPz.desequilibre > 0.08 ? 'acheteurs agressifs dominants' : VPz.desequilibre < -0.08 ? 'vendeurs agressifs dominants' : 'équilibré'}`] : []),
         bz * dirZ <= -0.35 ? 'Attention : contre le biais macro.' : '', '',

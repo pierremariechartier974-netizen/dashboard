@@ -128,7 +128,16 @@ const adopt = !same && learned.length > 0 && evNew.test.n >= 8 && evNew.test.r_m
 const finalRules = (adopt ? learned : CUR).map(c => ({ v: c.v, val: c.val, libelle: c.libelle || label(c.v, c.val) }));
 const versions = (RULES && RULES.versions) || [{ date: '2026-12-06', conditions: ENGINE.DEFAULT_RULES.map(c => label(c.v, c.val)), motif: 'règles initiales choisies d\'après le premier backtest' }];
 versions.push({ date: new Date().toISOString().slice(0, 10), proposees: learned.map(c => c.libelle), adoptees: adopt, test_actuelles: evCur.test, test_proposees: evNew.test, motif: adopt ? 'adoptées : meilleur R moyen sur la période de test' : same ? 'identiques aux règles en place' : 'refusées : pas assez meilleures sur la période de test' });
-fs.writeFileSync(path.join(OUT, 'rules.json'), JSON.stringify({ ...(rd('rules.json', {}) || {}), conditions: finalRules, mis_a_jour_le: new Date().toISOString(), version_variables: V, gestion_liquidite: GESTION_LIQ || 'stop_au_dela', gestion_sortie: SORTIE, be_r: BE_R, mode_qualite: (rd('rules.json', {}) || {}).mode_qualite !== false, marge_liquidite_atr: MARGE_LIQ, versions: versions.slice(-30) }, null, 1));
+/* contre-tendance (structure H4 contraire, ou sens inverse d'un trade ouvert) : gestion rapide 50 % à 1R + BE, reste 1re cible.
+   Gardée tant qu'elle n'a pas prouvé le contraire : coupée si ≥ 30 trades réels clôturés avec une moyenne négative */
+let CONTRE_ACTIF = (rd('rules.json', {}) || {}).contre_tendance !== false;
+{ const H = rd('history.json', []) || [], reels = H.filter(h => h.contre_trade && h.statut === 'clos' && isFinite(h.r));
+  const bt = S.filter(s => s.sx && s.base && s.sx.contre != null && ENGINE.etoiles(s.f).n >= 4 && s.f.fvg_m5 && !s.f.obst_majeur_2r && s.f.htf_contre);
+  const moy = a => a.length ? +(a.reduce((x, y) => x + y, 0) / a.length).toFixed(3) : null;
+  const C = { reels: { n: reels.length, r_moyen: moy(reels.map(h => h.r)) }, backtest: { n: bt.length, gestion_rapide: moy(bt.map(s => s.sx.contre)), gestion_longue: moy(bt.map(s => s.sx.suivi_be15)) } };
+  if (reels.length >= 30) CONTRE_ACTIF = C.reels.r_moyen >= 0;
+  C.actif = CONTRE_ACTIF; report.contre_tendance = C; }
+fs.writeFileSync(path.join(OUT, 'rules.json'), JSON.stringify({ ...(rd('rules.json', {}) || {}), contre_tendance: CONTRE_ACTIF, conditions: finalRules, mis_a_jour_le: new Date().toISOString(), version_variables: V, gestion_liquidite: GESTION_LIQ || 'stop_au_dela', gestion_sortie: SORTIE, be_r: BE_R, mode_qualite: (rd('rules.json', {}) || {}).mode_qualite !== false, marge_liquidite_atr: MARGE_LIQ, versions: versions.slice(-30) }, null, 1));
 report.regles = { en_place: finalRules.map(c => c.libelle), adoptees_cette_semaine: adopt, proposees: learned.map(c => c.libelle),
   comparaison_test: { sans_filtre: evBase.test, regles_precedentes: evCur.test, regles_proposees: evNew.test },
   scanner_en_direct: stat(S.filter(s => ok(s, finalRules) && inHours(s.hr))), toutes_heures: stat(S.filter(s => ok(s, finalRules))), tous_les_setups: stat(S),
