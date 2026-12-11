@@ -17,9 +17,11 @@ async function apprendre(CAPX, epics) {
   const E = lire(), now = Date.now();
   E.prime_pct = E.prime_pct || {}; E.spreads = E.spreads || {}; E.mesures = E.mesures || {};
   try {
-    const de = new Date(now - 14 * 864e5).toISOString().slice(0, 19);
-    const tr = (await CAPX.api('GET', `/api/v1/history/transactions?from=${de}`)).transactions || [];
-    const ac = (await CAPX.api('GET', `/api/v1/history/activity?from=${de}&detailed=true`)).activities || [];
+    /* l'historique Capital.com se lit par tranches d'un jour (7 derniers jours) */
+    const tr = [], ac = [], iso = t => new Date(t).toISOString().slice(0, 19);
+    for (let k = 7; k >= 1; k--) { const de = iso(now - k * 864e5), a = iso(now - (k - 1) * 864e5);
+      try { tr.push(...((await CAPX.api('GET', `/api/v1/history/transactions?from=${de}&to=${a}`)).transactions || [])); } catch (e) { console.error('[frais] transactions', e.message); }
+      try { ac.push(...((await CAPX.api('GET', `/api/v1/history/activity?from=${de}&to=${a}&detailed=true`)).activities || [])); } catch (e) { console.error('[frais] activité', e.message); } }
     const stops = ac.filter(a => a.source === 'SL' && a.type === 'POSITION' && a.details && a.details.size && a.details.level);
     const par = {};
     for (const t of tr.filter(x => x.transactionType === 'TRADE_COMMISSION_GSL')) {
