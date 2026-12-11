@@ -1,8 +1,43 @@
 {
- "le": 1797008475162,
+ "le": 1797011175985,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
+   "niveau": "normal",
+   "pic_couverture": 0.96,
+   "reference": "24 h",
+   "titres_6h": 22,
+   "titres_24h": 91,
+   "escalade": 28,
+   "apaisement": 4,
+   "ton": 0.45,
+   "sens_probable": 0,
+   "titres": [
+    {
+     "titre": "WTI Crude Oil Falls More Than 6% as Record Hormuz Oil Volumes Weigh on Prices - Wisevoter",
+     "source": "Wisevoter",
+     "date": "Fri, 11 Dec 2026 16:54:00 GMT"
+    },
+    {
+     "titre": "Why Iranian, Houthi Threats to Red Sea Shipping Matter More For Oil Now - EnergyNow",
+     "source": "EnergyNow",
+     "date": "Fri, 11 Dec 2026 16:28:19 GMT"
+    },
+    {
+     "titre": "The United States extended the sanctions waiver for the Serbian oil company controlled by Russians - Українські Національні Новини (УНН)",
+     "source": "Українські Національні Новини (УНН)",
+     "date": "Fri, 11 Dec 2026 16:19:53 GMT"
+    },
+    {
+     "titre": "What to Know About the U.S. Blockade of Cuba - The New York Times",
+     "source": "The New York Times",
+     "date": "Fri, 11 Dec 2026 15:39:35 GMT"
+    }
+   ],
+   "source": "Google News"
+  },
+  "XAUUSD": {
+   "nom": "Or",
    "niveau": "normal",
    "pic_couverture": 0.0,
    "reference": "24 h",
@@ -15,72 +50,37 @@
    "titres": [],
    "source": "Google News"
   },
-  "XAUUSD": {
-   "nom": "Or",
-   "niveau": "normal",
-   "pic_couverture": 1.18,
-   "reference": "24 h",
-   "titres_6h": 13,
-   "titres_24h": 46,
-   "escalade": 17,
-   "apaisement": 8,
-   "ton": 0.31,
-   "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Q&A: Watches of Switzerland boss on gold prices, tariffs and a resilient luxury customer - Retail Week",
-     "source": "Retail Week",
-     "date": "Fri, 11 Dec 2026 15:41:15 GMT"
-    },
-    {
-     "titre": "Bets on Trump tariff U-turn slash cost of aluminum for US buyers - Mining.com",
-     "source": "Mining.com",
-     "date": "Fri, 11 Dec 2026 15:08:00 GMT"
-    },
-    {
-     "titre": "Economist Nouriel Roubini's Exclusive Interview On Iran War & Global Headwinds |Frankly Speaking - Times Now",
-     "source": "Times Now",
-     "date": "Fri, 11 Dec 2026 14:34:05 GMT"
-    },
-    {
-     "titre": "Oil prices fall nearly 6% on hopes of Iran war de-escalation - Livemint",
-     "source": "Livemint",
-     "date": "Fri, 11 Dec 2026 14:28:06 GMT"
-    }
-   ],
-   "source": "Google News"
-  },
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "extrême",
-   "pic_couverture": 5.04,
+   "pic_couverture": 9.3,
    "reference": "24 h",
-   "titres_6h": 47,
-   "titres_24h": 75,
-   "escalade": 44,
-   "apaisement": 6,
-   "ton": 0.6,
+   "titres_6h": 62,
+   "titres_24h": 82,
+   "escalade": 45,
+   "apaisement": 13,
+   "ton": 0.44,
    "sens_probable": -1,
    "titres": [
     {
-     "titre": "House Panel Questions Trump's Russia Talks Amid Baltic Threats - Legis1",
-     "source": "Legis1",
-     "date": "Fri, 11 Dec 2026 16:45:09 GMT"
+     "titre": "Thai Foreign Minister Says a Thai Recruited for Russia's War Has Died - Stop Russian Recruiters",
+     "source": "Stop Russian Recruiters",
+     "date": "Fri, 11 Dec 2026 17:43:58 GMT"
     },
     {
-     "titre": "EU Permanent Representatives agree on 22nd package of sanctions against Russia - EU NEIGHBOURS east",
-     "source": "EU NEIGHBOURS east",
-     "date": "Fri, 11 Dec 2026 16:41:36 GMT"
+     "titre": "Zelensky thanks EU for new Russia sanctions - Breakingthenews.net",
+     "source": "Breakingthenews.net",
+     "date": "Fri, 11 Dec 2026 17:40:00 GMT"
     },
     {
-     "titre": "Car bomb kills 4 in Kyiv as Russian strikes leave dozens dead in Ukraine - Al Jazeera",
-     "source": "Al Jazeera",
-     "date": "Fri, 11 Dec 2026 16:41:15 GMT"
+     "titre": "Trump Says Putin Agrees to ‘Holiday Ceasefire’ in Phone Call - Bloomberg.com",
+     "source": "Bloomberg.com",
+     "date": "Fri, 11 Dec 2026 17:38:00 GMT"
     },
     {
-     "titre": "Ukraine says 25 killed in 2 Russian attacks on public transportation in Zaporizhzhia - Anadolu Ajansı",
-     "source": "Anadolu Ajansı",
-     "date": "Fri, 11 Dec 2026 16:35:45 GMT"
+     "titre": "Ukraine expects the EU to officially approve the 22nd package of sanctions against the Russian Federation on December 14 — Zelenskyy - Українські Національні Новини (УНН)",
+     "source": "Українські Національні Новини (УНН)",
+     "date": "Fri, 11 Dec 2026 17:36:58 GMT"
     }
    ],
    "source": "Google News"
@@ -88,10 +88,10 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 1.11,
+   "pic_couverture": 0.95,
    "reference": "24 h",
-   "titres_6h": 14,
-   "titres_24h": 52,
+   "titres_6h": 12,
+   "titres_24h": 50,
    "escalade": 15,
    "apaisement": 2,
    "ton": 0.42,
@@ -122,37 +122,16 @@
   },
   "BTCUSD": {
    "nom": "BTC",
-   "niveau": "élevé",
-   "pic_couverture": 1.83,
+   "niveau": "normal",
+   "pic_couverture": 0.0,
    "reference": "24 h",
-   "titres_6h": 36,
-   "titres_24h": 95,
-   "escalade": 6,
-   "apaisement": 3,
-   "ton": 0.05,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Goldman Sachs scraps plans for Bitcoin income ETF after closing NEOS deal - Crypto Briefing",
-     "source": "Crypto Briefing",
-     "date": "Fri, 11 Dec 2026 16:55:06 GMT"
-    },
-    {
-     "titre": "Washington court says Coinbase staking is not a security, tosses $4 million state fine - Fortune",
-     "source": "Fortune",
-     "date": "Fri, 11 Dec 2026 16:45:00 GMT"
-    },
-    {
-     "titre": "BlackRock’s iShares opens a physical ETF pop-up in Manhattan’s Meatpacking District - Crypto Briefing",
-     "source": "Crypto Briefing",
-     "date": "Fri, 11 Dec 2026 16:32:38 GMT"
-    },
-    {
-     "titre": "Bitwise and Janus Henderson launch AI infrastructure credit ETF - Crypto Briefing",
-     "source": "Crypto Briefing",
-     "date": "Fri, 11 Dec 2026 16:31:39 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "AUDUSD": {
@@ -251,6 +230,10 @@
    {
     "t": 1797008475162,
     "c6": 0
+   },
+   {
+    "t": 1797011175985,
+    "c6": 22
    }
   ],
   "XAUUSD": [
@@ -333,6 +316,10 @@
    {
     "t": 1797008475162,
     "c6": 13
+   },
+   {
+    "t": 1797011175985,
+    "c6": 0
    }
   ],
   "EURUSD": [
@@ -415,6 +402,10 @@
    {
     "t": 1797008475162,
     "c6": 47
+   },
+   {
+    "t": 1797011175985,
+    "c6": 62
    }
   ],
   "GER40": [
@@ -497,6 +488,10 @@
    {
     "t": 1797008475162,
     "c6": 14
+   },
+   {
+    "t": 1797011175985,
+    "c6": 12
    }
   ],
   "BTCUSD": [
@@ -579,6 +574,10 @@
    {
     "t": 1797008475162,
     "c6": 36
+   },
+   {
+    "t": 1797011175985,
+    "c6": 0
    }
   ],
   "AUDUSD": [
@@ -660,6 +659,10 @@
    },
    {
     "t": 1797008475162,
+    "c6": 0
+   },
+   {
+    "t": 1797011175985,
     "c6": 0
    }
   ]
