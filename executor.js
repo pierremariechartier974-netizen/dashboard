@@ -55,9 +55,14 @@ async function execute(sig, plan, now = Date.now()) {
 async function executeCapital(sig, plan, now) {
   if (!CAPX.estDemo() || CONF.compte_reel) return { ok: false, msg: 'Capital.com : exécution limitée au compte démo' };
   if (!sig.epic) return { ok: false, msg: 'marché Capital.com inconnu pour ce signal (scan sur une autre source)' };
-  /* le compte démo est sans mode couverture : un ordre en sens inverse FERMERAIT la position ouverte au lieu d'en ouvrir une nouvelle */
-  try { const opp = (await CAPX.positions()).find(p => p.market && p.market.epic === sig.epic && p.position && p.position.direction === (sig.sens === 'ACHAT' ? 'SELL' : 'BUY'));
-    if (opp) return { ok: false, msg: `position ${opp.position.direction === 'SELL' ? 'VENTE' : 'ACHAT'} déjà ouverte sur ${sig.epic} : un ordre inverse la fermerait (compte sans mode couverture), ordre non passé` }; } catch (e) { }
+  /* position ouverte en sens inverse sur ce marché : sans mode couverture, l'ordre FERMERAIT la position existante.
+     On active le mode couverture (achat et vente coexistent) ; si c'est impossible, on ne passe pas l'ordre */
+  let POS = []; try { POS = await CAPX.positions(); } catch (e) { }
+  const opp = POS.find(p => p.market && p.market.epic === sig.epic && p.position && p.position.direction === (sig.sens === 'ACHAT' ? 'SELL' : 'BUY'));
+  if (opp) {
+    let couv = false; try { couv = !!(await CAPX.api('GET', '/api/v1/accounts/preferences')).hedgingMode; if (!couv) { await CAPX.api('PUT', '/api/v1/accounts/preferences', { hedgingMode: true }); couv = !!(await CAPX.api('GET', '/api/v1/accounts/preferences')).hedgingMode; } } catch (e) { console.error('[démo] mode couverture', e.message); }
+    if (!couv) return { ok: false, msg: `position ${opp.position.direction === 'SELL' ? 'VENTE' : 'ACHAT'} déjà ouverte sur ${sig.epic} et mode couverture impossible à activer : l'ordre la fermerait, ordre non passé` };
+  }
   const acc = await CAPX.compte(), dir = sig.sens === 'ACHAT' ? 1 : -1, risque = acc.solde * CONF.risque_pct / 100 * (sig.risque_facteur || 1), eurusd = sig.eurusd || 1.08;
   const d = ({ EURUSD: 5, AUDUSD: 5, BTCUSD: 0, GER40: 1 })[sig.symbole] ?? 2, tick = Math.pow(10, -d);
   let stop = plan.sl, notes = [], c = null, T = null, px = null, R = null, tp = null, fx = 1;

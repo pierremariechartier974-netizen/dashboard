@@ -44,7 +44,7 @@ check('apprentissage : alerte Telegram si une règle change', /regles_notif\.js 
 check('suivi : rejoué depuis le stop initial (pas de faux break-even sur une mèche antérieure)', /let st = 0, sl = s\.stop_initial/.test(SC));
 check('suivi clôturé → position démo fermée', /EX\.fermerPosition\(s\.cle, s\.t\)/.test(SC) && /CAPX\.fermer\(id\)/.test(EX) && /async function fermer\(dealId\)/.test(lire('capital_exec.js')));
 check('démo : break-even = prix d\'exécution + spread + frais', /M\.spread \* 1\.1/.test(EX) && /deplacerStop\(s\.cle, s\.stop_courant, s\.etapes === 1\)/.test(SC));
-check('pas de trade en sens inverse d\'un trade ouvert (veille + démo sans couverture)', /opposeOuvert\(S\.symbole, S\.sens\)/.test(V) && /un ordre inverse la fermerait/.test(EX));
+check('trade en sens inverse : trade initial conservé (mode couverture), 0,5 %, TP1 1R 50 % + BE, 1re cible', /BE_R = 1; TP1_R = 1; TP1_PART = 0\.5; CIB = CIB\.slice\(0, 1\); RF\.facteur = Math\.min\(RF\.facteur, 0\.5\)/.test(V) && /hedgingMode: true/.test(EX) && !/if \(OP\)/.test(V));
 check('scan : pas de journée Fed bloquée', !/nyDay\(e\.t\) === nyDay\(now\)/.test(SC));
 check('veille : 60 min avant / 30 min après', /a - 60 \* 6e4 && Date\.now\(\) <= a \+ 30 \* 6e4/.test(V));
 check('démo : 60 min avant / 30 min après', /a - 60 \* 6e4 && now <= a \+ 30 \* 6e4/.test(EX));
