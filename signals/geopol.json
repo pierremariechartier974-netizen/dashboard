@@ -1,27 +1,27 @@
 {
- "le": 1796992263517,
+ "le": 1796994961812,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.86,
+   "pic_couverture": 0.9,
    "reference": "24 h",
-   "titres_6h": 21,
-   "titres_24h": 94,
-   "escalade": 10,
+   "titres_6h": 22,
+   "titres_24h": 95,
+   "escalade": 12,
    "apaisement": 1,
-   "ton": 0.3,
+   "ton": 0.34,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "COMMENTARY: Weekend Reads: Iran oil sanctions buster, critical minerals gap, AI threat to GDP - Reuters",
+     "source": "Reuters",
+     "date": "Fri, 11 Dec 2026 12:14:57 GMT"
+    },
     {
      "titre": "ROI-Weekend Reads: Iran oil sanctions buster, critical minerals gap, AI threat to GDP - marketscreener.com",
      "source": "marketscreener.com",
      "date": "Fri, 11 Dec 2026 12:09:44 GMT"
-    },
-    {
-     "titre": "IRGC: Two oil tankers violating Hormuz regulations hit naval mines, catch fire - PressTV",
-     "source": "PressTV",
-     "date": "Fri, 11 Dec 2026 11:39:02 GMT"
     },
     {
      "titre": "Shafaq News..IRGC Navy: Two oil tankers struck Hormuz mines - شفق نيوز",
@@ -29,9 +29,9 @@
      "date": "Fri, 11 Dec 2026 11:11:27 GMT"
     },
     {
-     "titre": "Explosion and fire on two oil tankers in the Strait of Hormuz · Near East News - Howl.Link",
-     "source": "Howl.Link",
-     "date": "Fri, 11 Dec 2026 10:52:42 GMT"
+     "titre": "Ukrainian forces strike five of Russia's largest oil refineries since Oct 30 - Ukrinform",
+     "source": "Ukrinform",
+     "date": "Fri, 11 Dec 2026 11:03:06 GMT"
     }
    ],
    "source": "Google News"
@@ -39,89 +39,73 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.29,
+   "pic_couverture": 0.0,
    "reference": "24 h",
-   "titres_6h": 12,
-   "titres_24h": 40,
-   "escalade": 13,
-   "apaisement": 5,
-   "ton": 0.35,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Gold price in Pakistan drops Rs11,500 per tola - Aaj English TV",
-     "source": "Aaj English TV",
-     "date": "Fri, 11 Dec 2026 10:29:53 GMT"
-    },
-    {
-     "titre": "🛑Escalation in the Middle East is moving further away. - XTB.com",
-     "source": "XTB.com",
-     "date": "Fri, 11 Dec 2026 10:23:01 GMT"
-    },
-    {
-     "titre": "Gadi Eisenkot Lost Son, Nephews To Gaza War. He Vows To End It As Israel’s PM - Free Press Journal",
-     "source": "Free Press Journal",
-     "date": "Fri, 11 Dec 2026 09:33:23 GMT"
-    },
-    {
-     "titre": "GOLD MINE WAR! Police Mineral Unit on spot for chasing away locals, handing deposits to outsiders! - Red Pepper",
-     "source": "Red Pepper",
-     "date": "Fri, 11 Dec 2026 09:20:29 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "élevé",
-   "pic_couverture": 2.4,
+   "pic_couverture": 2.35,
    "reference": "24 h",
-   "titres_6h": 40,
-   "titres_24h": 90,
-   "escalade": 38,
-   "apaisement": 3,
-   "ton": 0.67,
+   "titres_6h": 36,
+   "titres_24h": 82,
+   "escalade": 37,
+   "apaisement": 2,
+   "ton": 0.69,
    "sens_probable": -1,
    "titres": [
     {
-     "titre": "EU Urges Sanctions Review Over Russia’s Recruitment of Foreign Fighters - The Defense Post",
-     "source": "The Defense Post",
-     "date": "Fri, 11 Dec 2026 12:17:31 GMT"
+     "titre": "EU Council approves nearly $3.2B in fresh aid for Ukraine - Anadolu Ajansı",
+     "source": "Anadolu Ajansı",
+     "date": "Fri, 11 Dec 2026 13:07:29 GMT"
     },
     {
-     "titre": "More than a dozen killed in Russian strikes on Ukraine overnight and into Friday - KTVN",
-     "source": "KTVN",
-     "date": "Fri, 11 Dec 2026 12:17:03 GMT"
+     "titre": "No, Jared Kushner, Diplomacy Isn’t Golf - The Atlantic",
+     "source": "The Atlantic",
+     "date": "Fri, 11 Dec 2026 13:00:00 GMT"
     },
     {
-     "titre": "4 killed in car explosion in central Kyiv, Ukraine's police say - ABC News - Breaking News, Latest News and Videos",
-     "source": "ABC News - Breaking News, Latest News and Videos",
-     "date": "Fri, 11 Dec 2026 11:59:31 GMT"
+     "titre": "Putin vows to continue Ukraine war - Yahoo",
+     "source": "Yahoo",
+     "date": "Fri, 11 Dec 2026 12:51:24 GMT"
     },
     {
-     "titre": "Car Bomb Explodes in Kyiv, a New Type of Attack in Ukraine’s Capital - The New York Times",
-     "source": "The New York Times",
-     "date": "Fri, 11 Dec 2026 11:54:07 GMT"
+     "titre": "How Ukraine Gained the Advantage - Foreign Affairs",
+     "source": "Foreign Affairs",
+     "date": "Fri, 11 Dec 2026 12:35:30 GMT"
     }
    ],
    "source": "Google News"
   },
   "GER40": {
    "nom": "DAX",
-   "niveau": "normal",
-   "pic_couverture": 1.69,
+   "niveau": "élevé",
+   "pic_couverture": 1.94,
    "reference": "24 h",
-   "titres_6h": 18,
-   "titres_24h": 50,
-   "escalade": 9,
-   "apaisement": 0,
-   "ton": 0.41,
-   "sens_probable": 0,
+   "titres_6h": 20,
+   "titres_24h": 51,
+   "escalade": 11,
+   "apaisement": 1,
+   "ton": 0.4,
+   "sens_probable": -1,
    "titres": [
     {
-     "titre": "Russia Is Approaching a Critical Threshold: When the War Could Turn into a Crisis for the Kremlin - 24 Канал",
-     "source": "24 Канал",
-     "date": "Fri, 11 Dec 2026 12:00:00 GMT"
+     "titre": "Escalating war, harsh winter and constant fear – we need peace now - United Nations in Ukraine",
+     "source": "United Nations in Ukraine",
+     "date": "Fri, 11 Dec 2026 13:01:17 GMT"
+    },
+    {
+     "titre": "Russia strikes Ukrainian infrastructure as Kyiv reports 110 frontline clashes - سانا",
+     "source": "سانا",
+     "date": "Fri, 11 Dec 2026 12:37:53 GMT"
     },
     {
      "titre": "Ukraine Faces Controversy Over Detention and Abuse Amid Conscription Crisis - news.sbs.co.kr",
@@ -132,11 +116,6 @@
      "titre": "Iran declares nationwide Saturday shutdown as energy crisis deepens - Türkiye Today",
      "source": "Türkiye Today",
      "date": "Fri, 11 Dec 2026 11:45:11 GMT"
-    },
-    {
-     "titre": "Don’t count on oil prices. L’affaire Jensen. The analytical crisis of modern war & RIP Hannes Heer. - Adam Tooze | Substack",
-     "source": "Adam Tooze | Substack",
-     "date": "Fri, 11 Dec 2026 11:01:59 GMT"
     }
    ],
    "source": "Google News"
@@ -144,24 +123,24 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.25,
+   "pic_couverture": 1.2,
    "reference": "24 h",
    "titres_6h": 28,
-   "titres_24h": 95,
-   "escalade": 3,
-   "apaisement": 3,
-   "ton": 0.0,
+   "titres_24h": 98,
+   "escalade": 4,
+   "apaisement": 2,
+   "ton": 0.04,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Nigeria’s SEC clears three crypto exchanges in one week - Condia",
-     "source": "Condia",
-     "date": "Fri, 11 Dec 2026 12:17:18 GMT"
+     "titre": "Crypto ETF Outflows Wipe Out Post-Peak Gains - Briefs Finance",
+     "source": "Briefs Finance",
+     "date": "Fri, 11 Dec 2026 12:50:00 GMT"
     },
     {
-     "titre": "Bitcoin price prediction: $46,200 support in focus after ETF outflows - Traders Union",
-     "source": "Traders Union",
-     "date": "Fri, 11 Dec 2026 12:14:58 GMT"
+     "titre": "Bitcoin Price Prediction: BTC Nears $46,000 as Bears Target New Lows - Coinpaper",
+     "source": "Coinpaper",
+     "date": "Fri, 11 Dec 2026 12:47:46 GMT"
     },
     {
      "titre": "Bitcoin ETFs Reveal Investor Pain After 50% Drop - Briefs Finance",
@@ -179,19 +158,19 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.68,
+   "pic_couverture": 0.61,
    "reference": "24 h",
-   "titres_6h": 10,
-   "titres_24h": 54,
+   "titres_6h": 9,
+   "titres_24h": 53,
    "escalade": 12,
-   "apaisement": 6,
-   "ton": 0.25,
+   "apaisement": 5,
+   "ton": 0.32,
    "sens_probable": 0,
    "titres": [
     {
      "titre": "Trump’s Tariffs Undermine US Standing in the Global South - Bloomberg",
      "source": "Bloomberg",
-     "date": "Fri, 11 Dec 2026 12:00:01 GMT"
+     "date": "Fri, 11 Dec 2026 12:15:39 GMT"
     },
     {
      "titre": "How Trump and Xi went from tariff war to trade truce - The Standard (HK)",
@@ -269,6 +248,10 @@
    {
     "t": 1796992263517,
     "c6": 21
+   },
+   {
+    "t": 1796994961812,
+    "c6": 22
    }
   ],
   "XAUUSD": [
@@ -327,6 +310,10 @@
    {
     "t": 1796992263517,
     "c6": 12
+   },
+   {
+    "t": 1796994961812,
+    "c6": 0
    }
   ],
   "EURUSD": [
@@ -385,6 +372,10 @@
    {
     "t": 1796992263517,
     "c6": 40
+   },
+   {
+    "t": 1796994961812,
+    "c6": 36
    }
   ],
   "GER40": [
@@ -443,6 +434,10 @@
    {
     "t": 1796992263517,
     "c6": 18
+   },
+   {
+    "t": 1796994961812,
+    "c6": 20
    }
   ],
   "BTCUSD": [
@@ -500,6 +495,10 @@
    },
    {
     "t": 1796992263517,
+    "c6": 28
+   },
+   {
+    "t": 1796994961812,
     "c6": 28
    }
   ],
@@ -559,6 +558,10 @@
    {
     "t": 1796992263517,
     "c6": 10
+   },
+   {
+    "t": 1796994961812,
+    "c6": 9
    }
   ]
  }
