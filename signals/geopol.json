@@ -1,15 +1,15 @@
 {
- "le": 1796959509079,
+ "le": 1796959782435,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": null,
+   "pic_couverture": 1.63,
    "escalade": 4,
    "apaisement": 0,
    "ton": 0.4,
    "sens_probable": 0,
-   "score": 0.8,
+   "score": 1.74,
    "titres": [
     {
      "titre": "Brent Crude Oil Price Jumps After Attack on Iran’s South Pars Field - EnergyNow.com",
@@ -32,17 +32,17 @@
      "date": "Thu, 10 Dec 2026 19:44:11 GMT"
     }
    ],
-   "source": "Google News"
+   "source": "Google News + GDELT (volume)"
   },
   "XAUUSD": {
    "nom": "Or",
-   "niveau": "normal",
-   "pic_couverture": null,
+   "niveau": "élevé",
+   "pic_couverture": 2.22,
    "escalade": 9,
    "apaisement": 1,
    "ton": 0.8,
-   "sens_probable": 0,
-   "score": 1.6,
+   "sens_probable": 1,
+   "score": 3.43,
    "titres": [
     {
      "titre": "Head of Nuclear Watchdog Calls War With Iran a ‘Waste of Time’ - The New York Times",
@@ -65,17 +65,17 @@
      "date": "Thu, 10 Dec 2026 14:57:08 GMT"
     }
    ],
-   "source": "Google News"
+   "source": "Google News + GDELT (volume)"
   },
   "EURUSD": {
    "nom": "EUR/USD",
-   "niveau": "normal",
-   "pic_couverture": null,
+   "niveau": "élevé",
+   "pic_couverture": 2.75,
    "escalade": 6,
    "apaisement": 2,
    "ton": 0.4,
-   "sens_probable": 0,
-   "score": 0.8,
+   "sens_probable": -1,
+   "score": 3.43,
    "titres": [
     {
      "titre": "Trump set to impose sweeping tariffs on 60 trade partners - ABC News - Breaking News, Latest News and Videos",
@@ -93,22 +93,22 @@
      "date": "Thu, 10 Dec 2026 11:59:10 GMT"
     },
     {
-     "titre": "NATO Allies at Odds Over Ukraine Drone Strikes in Baltic Sea - gCaptain",
-     "source": "gCaptain",
-     "date": "Thu, 10 Dec 2026 16:44:46 GMT"
+     "titre": "Ukraine could need $900 billion for postwar defense without NATO, FT reports - The Kyiv Independent",
+     "source": "The Kyiv Independent",
+     "date": "Thu, 10 Dec 2026 13:28:24 GMT"
     }
    ],
-   "source": "Google News"
+   "source": "Google News + GDELT (volume)"
   },
   "GER40": {
    "nom": "DAX",
-   "niveau": "normal",
-   "pic_couverture": null,
+   "niveau": "élevé",
+   "pic_couverture": 2.73,
    "escalade": 5,
    "apaisement": 0,
    "ton": 0.5,
-   "sens_probable": 0,
-   "score": 1.0,
+   "sens_probable": -1,
+   "score": 3.59,
    "titres": [
     {
      "titre": "Transport, Telecommunications and Energy Council (Energy), 10 December 2026 - Council, European Union",
@@ -116,9 +116,9 @@
      "date": "Thu, 10 Dec 2026 17:58:55 GMT"
     },
     {
-     "titre": "Von der Leyen rules out seeking 3rd term as European Commission president - Anadolu Ajansı",
+     "titre": "Threat perception in Europe: Is there a fear of war on the streets? - Anadolu Ajansı",
      "source": "Anadolu Ajansı",
-     "date": "Fri, 11 Dec 2026 03:24:02 GMT"
+     "date": "Thu, 10 Dec 2026 14:14:10 GMT"
     },
     {
      "titre": "How Russia's war in Ukraine is changing life in Kaliningrad - DW.com",
@@ -131,7 +131,7 @@
      "date": "Thu, 10 Dec 2026 16:26:00 GMT"
     }
    ],
-   "source": "Google News"
+   "source": "Google News + GDELT (volume)"
   },
   "BTCUSD": {
    "nom": "BTC",
@@ -168,13 +168,13 @@
   },
   "AUDUSD": {
    "nom": "AUD/USD",
-   "niveau": "normal",
-   "pic_couverture": null,
+   "niveau": "élevé",
+   "pic_couverture": 1.95,
    "escalade": 1,
    "apaisement": 1,
    "ton": 0.0,
    "sens_probable": 0,
-   "score": 0.0,
+   "score": 1.43,
    "titres": [
     {
      "titre": "COMMENTARY: China is iron ore's elephant, but the little guys matter too - Reuters",
@@ -197,7 +197,7 @@
      "date": "Thu, 10 Dec 2026 23:30:48 GMT"
     }
    ],
-   "source": "Google News"
+   "source": "Google News + GDELT (volume)"
   }
  }
 }
