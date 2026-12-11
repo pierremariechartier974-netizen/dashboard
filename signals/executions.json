@@ -207,5 +207,30 @@
    "stop élargi de 80.89 à 80.46 (distance minimale imposée par Capital.com), taille réduite pour rester à 1 %"
   ],
   "ferme": true
+ },
+ {
+  "cle": "BTCUSD|-1|46337",
+  "signal_t": 1796984880000,
+  "t": 1796984928894,
+  "symbole": "BTCUSD",
+  "sens": "VENTE",
+  "broker": "capital",
+  "compte": "334380963688952094",
+  "epic": "BTCUSD",
+  "entree_prevue": 46785,
+  "prix": 46742.1,
+  "stop": 47152,
+  "stop_signal": 47152,
+  "tp": 45000,
+  "taille": 0.0606,
+  "dealId": "00000000-7a3e-fa0e-04a3-f5b70055311e",
+  "dealReference": "o_a2e4ab7b-e71d-496e-8fe6-c111573d9b37",
+  "garanti": true,
+  "dealIdTP1": "00000000-7a3e-fa1d-04a3-f5b70055311e",
+  "tailleTP1": 0.0303,
+  "risque": 24.84,
+  "devise": "USD",
+  "solde": 4971.84,
+  "notes": []
  }
 ]
