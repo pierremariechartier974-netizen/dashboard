@@ -52,8 +52,9 @@ def gdelt(q, mode, timespan, n=10):
             r = requests.get(url, timeout=30, headers=UA)
             if r.status_code == 200 and r.text.strip().startswith("{"):
                 return r.json()
-        except Exception:  # noqa
-            pass
+            print(f"[gdelt] {r.status_code} {r.text[:160]!r}", file=sys.stderr)
+        except Exception as e:  # noqa
+            print(f"[gdelt] {type(e).__name__}", file=sys.stderr)
         time.sleep(8)
     return None
 
