@@ -44,6 +44,7 @@ check('apprentissage : alerte Telegram si une règle change', /regles_notif\.js 
 check('suivi : rejoué depuis le stop initial (pas de faux break-even sur une mèche antérieure)', /let st = 0, sl = s\.stop_initial/.test(SC));
 check('suivi clôturé → position démo fermée', /EX\.fermerPosition\(s\.cle, s\.t\)/.test(SC) && /CAPX\.fermer\(id\)/.test(EX) && /async function fermer\(dealId\)/.test(lire('capital_exec.js')));
 check('démo : break-even = prix d\'exécution + spread + frais', /M\.spread \* 1\.1/.test(EX) && /deplacerStop\(s\.cle, s\.stop_courant, s\.etapes === 1\)/.test(SC));
+check('pas de trade en sens inverse d\'un trade ouvert (veille + démo sans couverture)', /opposeOuvert\(S\.symbole, S\.sens\)/.test(V) && /un ordre inverse la fermerait/.test(EX));
 check('scan : pas de journée Fed bloquée', !/nyDay\(e\.t\) === nyDay\(now\)/.test(SC));
 check('veille : 60 min avant / 30 min après', /a - 60 \* 6e4 && Date\.now\(\) <= a \+ 30 \* 6e4/.test(V));
 check('démo : 60 min avant / 30 min après', /a - 60 \* 6e4 && now <= a \+ 30 \* 6e4/.test(EX));
@@ -86,12 +87,12 @@ if (z) {
   check('scan : zone détectée et veille lancée', !!S, 'aucun signal de zone transmis à la veille');
   if (S) {
     fs.writeFileSync(path.join(TMP, 'veille_sig.json'), JSON.stringify(S));
-    /* veille simulée : prix M1 Capital.com stables dans le temps (repli dans la zone avec sweep de la liquidité du bord de zone, cassure = CHoCH, puis FVG M5 ; valable en « stop au-delà » comme en « attendre le sweep ») */
+    /* veille simulée : prix M1 Capital.com stables dans le temps (repli dans la zone puis mèche qui balaie la liquidité au-delà du stop, clôture au-dessus, cassure = CHoCH, puis FVG M5 ; valable en « stop au-delà » comme en « attendre le sweep ») */
     const lo = S.zone[0], hi = S.zone[1], mid = (lo + hi) / 2, a = S.atr || 5, dS = S.sens === 'ACHAT' ? 1 : -1;
     const vhook = `let fake=Date.now();Date.now=()=>fake;global.setTimeout=(f,ms)=>{fake+=ms;setImmediate(f)};
 global.fetch=async(u,o)=>{const R=(s,j)=>({ok:s<300,status:s,headers:{get:()=>'t'},json:async()=>j});
  if(u.includes('/session'))return R(200,{});
- if(u.includes('/prices/')){const arr=[],T0m=Math.floor(${S.t}/6e4)*6e4-5*6e4,W=${(hi - lo)},D=${dS};const EX=${dS > 0 ? lo - Math.min(0.05 * (hi - lo), 0.5 * (lo - S.stop)) : hi + Math.min(0.05 * (hi - lo), 0.5 * (S.stop - hi))},H=${mid}+D*0.1*W;const P=j=>j<0?${mid}+D*0.2*W:j<=5?${mid}+D*(0.2*W-j*0.06*W):j<=8?${mid}-D*0.1*W+D*(j-5)*0.0667*W:j<=14?H+(EX-H)*(j-8)/6:EX+D*(j-14)*0.12*W;for(let i=200;i>=0;i--){const t=Math.floor((fake-i*6e4)/6e4)*6e4;const p=P(Math.round((t-T0m)/6e4));arr.push({snapshotTimeUTC:new Date(t).toISOString().slice(0,19),openPrice:{bid:p-.05,ask:p+.05},highPrice:{bid:p+${a * 0.03},ask:p+${a * 0.03}},lowPrice:{bid:p-${a * 0.03},ask:p-${a * 0.03}},closePrice:{bid:p,ask:p+.05}})}return R(200,{prices:arr})}
+ if(u.includes('/prices/')){const arr=[],T0m=Math.floor(${S.t}/6e4)*6e4-5*6e4,W=${(hi - lo)},D=${dS};const EX=${dS > 0 ? lo - Math.min(0.05 * (hi - lo), 0.5 * (lo - S.stop)) : hi + Math.min(0.05 * (hi - lo), 0.5 * (S.stop - hi))},H=${mid}+D*0.1*W;const P=j=>j<0?${mid}+D*0.2*W:j<=5?${mid}+D*(0.2*W-j*0.06*W):j<=8?${mid}-D*0.1*W+D*(j-5)*0.0667*W:j<=14?H+(EX-H)*(j-8)/6:EX+D*(j-14)*0.12*W;for(let i=200;i>=0;i--){const t=Math.floor((fake-i*6e4)/6e4)*6e4;const jj=Math.round((t-T0m)/6e4),p=P(jj),SW=jj===14;const HI=SW&&D<0?${Math.max(hi, S.stop) + 0.8 * a}:p+${a * 0.03},LO=SW&&D>0?${Math.min(lo, S.stop) - 0.8 * a}:p-${a * 0.03};arr.push({snapshotTimeUTC:new Date(t).toISOString().slice(0,19),openPrice:{bid:p-.05,ask:p+.05},highPrice:{bid:HI,ask:HI},lowPrice:{bid:LO,ask:LO},closePrice:{bid:p,ask:p+.05}})}return R(200,{prices:arr})}
  if(u.endsWith('/accounts'))return R(200,{accounts:[{accountId:'X',preferred:true,currency:'USD',balance:{balance:5000,available:5000}}]});
  if(u.includes('/markets/'))return R(200,{dealingRules:{minDealSize:{value:0.01},minSizeIncrement:{value:0.01}},instrument:{currency:'USD',marginFactor:5},snapshot:{bid:${mid},offer:${mid + 0.1}}});
  if(u.endsWith('/positions')&&o&&o.method==='POST'){require('fs').appendFileSync('ordres.txt',o.body+'\\n');return R(200,{dealReference:'ref'})}

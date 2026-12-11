@@ -13,6 +13,11 @@ const sleep = ms => new Promise(r => setTimeout(r, ms));
 
 /* bilan du jour (heure de La Réunion) à partir des signaux suivis par le scanner, en % du compte (1 R = 1 %) */
 const LIMITE_JOUR = 2.5;
+/* trade encore ouvert en sens inverse sur le même actif (suivi du bot) : on ne le contredit pas */
+function opposeOuvert(sym, sens) {
+  try { return JSON.parse(fs.readFileSync(path.join('signals', 'history.json'), 'utf8')).find(h => h.statut === 'ouvert' && h.symbole === sym && h.sens !== sens) || null; } catch (e) { return null; }
+}
+
 function limiteJour(risqueNouveau = 1) {
   /* la veille peut tourner plusieurs heures : on récupère d'abord l'état à jour du dépôt (trades ouverts ou clôturés par les autres veilles) */
   try { require('child_process').execSync('git pull -q --rebase -X theirs', { stdio: 'ignore', timeout: 30000 }); } catch (e) { console.error('[veille] état non rafraîchi'); }
@@ -220,6 +225,8 @@ function choch(B, from, k = 2) {
         /* annonce forte dans l'heure qui vient (ou il y a moins de 30 min) : pas de signal */
         const ann = (S.annonces || []).find(a => Date.now() >= a - 60 * 6e4 && Date.now() <= a + 30 * 6e4);
         if (ann) { await tg(`Pas de signal · ${nm} ${S.sens} : confirmé en M1, mais annonce forte à ${new Date(ann).toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit', timeZone: 'Indian/Reunion' })} (moins d'1 h). Trade écarté.` + planManuel(e, sl, dir)); return; }
+        const OP = opposeOuvert(S.symbole, S.sens);
+        if (OP) { await tg(`Pas de signal · ${nm} ${S.sens} : confirmé en M1, mais une ${OP.sens.toLowerCase()} est encore en cours sur cet actif (stop à ${fmt(OP.stop_courant ?? OP.stop)}). Je ne prends pas de trade en sens inverse tant qu'elle n'est pas clôturée.` + planManuel(e, sl, dir)); return; }
         const LJ = limiteJour(RF.facteur);
         if (LJ.bloque) { await tg(`⛔ ${nm} ${S.sens} confirmé en M1, mais PAS DE SIGNAL : limite de perte du jour.\nBilan du jour ${LJ.perte.toFixed(1).replace('.', ',')} %, risque encore ouvert ${String(LJ.ouvert).replace('.', ',')} % : ce trade pourrait faire dépasser −2,5 %. Plus de trade aujourd'hui, compteur remis à zéro à minuit.`); return; }
         const lotBase = lots && S.usd ? lots * (5000 / 100) / S.usd * RF.facteur : null;

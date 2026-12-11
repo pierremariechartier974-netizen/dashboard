@@ -55,6 +55,9 @@ async function execute(sig, plan, now = Date.now()) {
 async function executeCapital(sig, plan, now) {
   if (!CAPX.estDemo() || CONF.compte_reel) return { ok: false, msg: 'Capital.com : exécution limitée au compte démo' };
   if (!sig.epic) return { ok: false, msg: 'marché Capital.com inconnu pour ce signal (scan sur une autre source)' };
+  /* le compte démo est sans mode couverture : un ordre en sens inverse FERMERAIT la position ouverte au lieu d'en ouvrir une nouvelle */
+  try { const opp = (await CAPX.positions()).find(p => p.market && p.market.epic === sig.epic && p.position && p.position.direction === (sig.sens === 'ACHAT' ? 'SELL' : 'BUY'));
+    if (opp) return { ok: false, msg: `position ${opp.position.direction === 'SELL' ? 'VENTE' : 'ACHAT'} déjà ouverte sur ${sig.epic} : un ordre inverse la fermerait (compte sans mode couverture), ordre non passé` }; } catch (e) { }
   const acc = await CAPX.compte(), dir = sig.sens === 'ACHAT' ? 1 : -1, risque = acc.solde * CONF.risque_pct / 100 * (sig.risque_facteur || 1), eurusd = sig.eurusd || 1.08;
   const d = ({ EURUSD: 5, AUDUSD: 5, BTCUSD: 0, GER40: 1 })[sig.symbole] ?? 2, tick = Math.pow(10, -d);
   let stop = plan.sl, notes = [], c = null, T = null, px = null, R = null, tp = null, fx = 1;
