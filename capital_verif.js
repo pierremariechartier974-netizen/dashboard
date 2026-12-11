@@ -2,6 +2,7 @@
 const X = require('./capital_exec.js');
 (async () => {
   try { const p = await X.api('GET', '/api/v1/accounts/preferences'); console.log('PREFS', JSON.stringify(p)); } catch (e) { console.log('PREFS ERREUR', e.message); }
+  try { const tr = await X.api('GET', `/api/v1/history/transactions?from=${new Date(Date.now() - 30 * 36e5).toISOString().slice(0, 19)}`); for (const x of (tr.transactions || [])) console.log('TRANS', x.dateUtc || x.date, x.instrumentName, x.transactionType, x.note, x.size, x.currency); } catch (e) { console.log('TRANS ERREUR', e.message); }
   try { const a = await X.api('GET', `/api/v1/history/activity?from=${new Date(Date.now() - 20 * 36e5).toISOString().slice(0, 19)}&detailed=true`); for (const x of (a.activities || [])) console.log('ACT', x.dateUTC, x.epic, x.type, x.status, x.source, JSON.stringify(x.details && { dir: x.details.direction, size: x.details.size, lvl: x.details.level, actions: x.details.actions }).slice(0, 300)); } catch (e) { console.log('ACT ERREUR', e.message); }
   console.log('serveur démo :', X.estDemo());
   const a = await X.compte(); console.log(`compte ${a.id} · devise ${a.devise} · solde ${a.solde} · disponible ${a.dispo}`);
