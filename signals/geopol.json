@@ -1,5 +1,5 @@
 {
- "le": 1797005770707,
+ "le": 1797008475162,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
@@ -18,13 +18,13 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.66,
+   "pic_couverture": 1.18,
    "reference": "24 h",
-   "titres_6h": 16,
-   "titres_24h": 45,
-   "escalade": 16,
+   "titres_6h": 13,
+   "titres_24h": 46,
+   "escalade": 17,
    "apaisement": 8,
-   "ton": 0.27,
+   "ton": 0.31,
    "sens_probable": 0,
    "titres": [
     {
@@ -43,9 +43,9 @@
      "date": "Fri, 11 Dec 2026 14:34:05 GMT"
     },
     {
-     "titre": "Will a mysterious disease create 'superhumans' and gold prices jump 40%? Baba Vanga's... - Moneycontrol.com",
-     "source": "Moneycontrol.com",
-     "date": "Fri, 11 Dec 2026 14:05:29 GMT"
+     "titre": "Oil prices fall nearly 6% on hopes of Iran war de-escalation - Livemint",
+     "source": "Livemint",
+     "date": "Fri, 11 Dec 2026 14:28:06 GMT"
     }
    ],
    "source": "Google News"
@@ -53,34 +53,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "extrême",
-   "pic_couverture": 4.55,
+   "pic_couverture": 5.04,
    "reference": "24 h",
-   "titres_6h": 44,
-   "titres_24h": 73,
-   "escalade": 42,
-   "apaisement": 7,
-   "ton": 0.57,
+   "titres_6h": 47,
+   "titres_24h": 75,
+   "escalade": 44,
+   "apaisement": 6,
+   "ton": 0.6,
    "sens_probable": -1,
    "titres": [
     {
-     "titre": "US envoy says ‘considerable’ work remains on Ukraine - Arab News",
-     "source": "Arab News",
-     "date": "Fri, 11 Dec 2026 16:02:30 GMT"
+     "titre": "House Panel Questions Trump's Russia Talks Amid Baltic Threats - Legis1",
+     "source": "Legis1",
+     "date": "Fri, 11 Dec 2026 16:45:09 GMT"
     },
     {
-     "titre": "What Russia’s War Is Doing to Nature, Through a Dolphin’s Eyes - UNITED24 Media",
-     "source": "UNITED24 Media",
-     "date": "Fri, 11 Dec 2026 15:58:08 GMT"
+     "titre": "EU Permanent Representatives agree on 22nd package of sanctions against Russia - EU NEIGHBOURS east",
+     "source": "EU NEIGHBOURS east",
+     "date": "Fri, 11 Dec 2026 16:41:36 GMT"
     },
     {
-     "titre": "EU sanctions Russia's banks, soldiers and athletes as Bulgaria lifts veto - Euronews.com",
-     "source": "Euronews.com",
-     "date": "Fri, 11 Dec 2026 15:54:19 GMT"
+     "titre": "Car bomb kills 4 in Kyiv as Russian strikes leave dozens dead in Ukraine - Al Jazeera",
+     "source": "Al Jazeera",
+     "date": "Fri, 11 Dec 2026 16:41:15 GMT"
     },
     {
-     "titre": "EU ambassadors agree on 22nd package of Russia sanctions - The Kyiv Independent",
-     "source": "The Kyiv Independent",
-     "date": "Fri, 11 Dec 2026 15:50:21 GMT"
+     "titre": "Ukraine says 25 killed in 2 Russian attacks on public transportation in Zaporizhzhia - Anadolu Ajansı",
+     "source": "Anadolu Ajansı",
+     "date": "Fri, 11 Dec 2026 16:35:45 GMT"
     }
    ],
    "source": "Google News"
@@ -88,15 +88,20 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 1.54,
+   "pic_couverture": 1.11,
    "reference": "24 h",
-   "titres_6h": 18,
-   "titres_24h": 53,
-   "escalade": 14,
+   "titres_6h": 14,
+   "titres_24h": 52,
+   "escalade": 15,
    "apaisement": 2,
-   "ton": 0.41,
+   "ton": 0.42,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Russia's Galuzin Meets Indian Ambassador Kumar to Discuss Ukraine Crisis - Wisevoter",
+     "source": "Wisevoter",
+     "date": "Fri, 11 Dec 2026 16:14:00 GMT"
+    },
     {
      "titre": "What Russia’s War Is Doing to Nature, Through a Dolphin’s Eyes - UNITED24 Media",
      "source": "UNITED24 Media",
@@ -111,46 +116,41 @@
      "titre": "Russia's population is shrinking at record rates - Прямий",
      "source": "Прямий",
      "date": "Fri, 11 Dec 2026 15:47:59 GMT"
-    },
-    {
-     "titre": "The Main Intelligence Directorate explained why Russia has classified demographic data even at the regional level - LIGA.net",
-     "source": "LIGA.net",
-     "date": "Fri, 11 Dec 2026 14:57:22 GMT"
     }
    ],
    "source": "Google News"
   },
   "BTCUSD": {
    "nom": "BTC",
-   "niveau": "normal",
-   "pic_couverture": 1.55,
+   "niveau": "élevé",
+   "pic_couverture": 1.83,
    "reference": "24 h",
-   "titres_6h": 33,
-   "titres_24h": 97,
-   "escalade": 5,
-   "apaisement": 1,
-   "ton": 0.07,
+   "titres_6h": 36,
+   "titres_24h": 95,
+   "escalade": 6,
+   "apaisement": 3,
+   "ton": 0.05,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Lummis bill: ETF issuers must hold fork assets 180 days - 99Bitcoins",
-     "source": "99Bitcoins",
-     "date": "Fri, 11 Dec 2026 16:07:10 GMT"
+     "titre": "Goldman Sachs scraps plans for Bitcoin income ETF after closing NEOS deal - Crypto Briefing",
+     "source": "Crypto Briefing",
+     "date": "Fri, 11 Dec 2026 16:55:06 GMT"
     },
     {
-     "titre": "SEC staff grants no-action relief for Fiat Chain’s ‘use it or lose it’ WIT token - Cryptonews",
-     "source": "Cryptonews",
-     "date": "Fri, 11 Dec 2026 16:06:03 GMT"
+     "titre": "Washington court says Coinbase staking is not a security, tosses $4 million state fine - Fortune",
+     "source": "Fortune",
+     "date": "Fri, 11 Dec 2026 16:45:00 GMT"
     },
     {
-     "titre": "Austrian Regulator Targets Crypto Market Abuse and Unlicensed Platforms in 2027 - Finance Magnates",
-     "source": "Finance Magnates",
-     "date": "Fri, 11 Dec 2026 15:36:17 GMT"
+     "titre": "BlackRock’s iShares opens a physical ETF pop-up in Manhattan’s Meatpacking District - Crypto Briefing",
+     "source": "Crypto Briefing",
+     "date": "Fri, 11 Dec 2026 16:32:38 GMT"
     },
     {
-     "titre": "Israel Crypto Reforms Face Uncertainty As Eisenkot Takes Office - Coinpedia",
-     "source": "Coinpedia",
-     "date": "Fri, 11 Dec 2026 15:19:34 GMT"
+     "titre": "Bitwise and Janus Henderson launch AI infrastructure credit ETF - Crypto Briefing",
+     "source": "Crypto Briefing",
+     "date": "Fri, 11 Dec 2026 16:31:39 GMT"
     }
    ],
    "source": "Google News"
@@ -158,36 +158,15 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.64,
+   "pic_couverture": 0.0,
    "reference": "24 h",
-   "titres_6h": 10,
-   "titres_24h": 57,
-   "escalade": 18,
-   "apaisement": 4,
-   "ton": 0.61,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "US Trade Representative Targets South Korean Cars, Alleging \"Chinese Parts Origin Laundering\"…Pressure via Targeted Tariffs - BigGo Finance",
-     "source": "BigGo Finance",
-     "date": "Fri, 11 Dec 2026 15:32:10 GMT"
-    },
-    {
-     "titre": "China’s growing retaliatory toolkit - Brookings",
-     "source": "Brookings",
-     "date": "Fri, 11 Dec 2026 14:46:45 GMT"
-    },
-    {
-     "titre": "“Korean Cars Make Money in the U.S. by Laundering Chinese Parts”... U.S. Trade Representative Makes a Case for “Targeted Tariffs” - 파이낸셜뉴스",
-     "source": "파이낸셜뉴스",
-     "date": "Fri, 11 Dec 2026 14:25:53 GMT"
-    },
-    {
-     "titre": "Sanctions-hit Russia looks to expand reach in China’s rescue helicopter market - The Star",
-     "source": "The Star",
-     "date": "Fri, 11 Dec 2026 14:23:00 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   }
  },
@@ -268,6 +247,10 @@
    {
     "t": 1797005770707,
     "c6": 0
+   },
+   {
+    "t": 1797008475162,
+    "c6": 0
    }
   ],
   "XAUUSD": [
@@ -346,6 +329,10 @@
    {
     "t": 1797005770707,
     "c6": 16
+   },
+   {
+    "t": 1797008475162,
+    "c6": 13
    }
   ],
   "EURUSD": [
@@ -424,6 +411,10 @@
    {
     "t": 1797005770707,
     "c6": 44
+   },
+   {
+    "t": 1797008475162,
+    "c6": 47
    }
   ],
   "GER40": [
@@ -502,6 +493,10 @@
    {
     "t": 1797005770707,
     "c6": 18
+   },
+   {
+    "t": 1797008475162,
+    "c6": 14
    }
   ],
   "BTCUSD": [
@@ -580,6 +575,10 @@
    {
     "t": 1797005770707,
     "c6": 33
+   },
+   {
+    "t": 1797008475162,
+    "c6": 36
    }
   ],
   "AUDUSD": [
@@ -658,6 +657,10 @@
    {
     "t": 1797005770707,
     "c6": 10
+   },
+   {
+    "t": 1797008475162,
+    "c6": 0
    }
   ]
  }
