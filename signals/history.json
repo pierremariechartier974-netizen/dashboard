@@ -1444,7 +1444,7 @@
    "Retour au 50 % (3 778,31)"
   ],
   "fenetre": "ouverture de New York",
-  "statut": "ouvert",
+  "statut": "clos",
   "etapes": 4,
   "v": 10,
   "compte": "Upcomers 5 000 $",
@@ -1577,7 +1577,10 @@
   "tp1_pris": true,
   "tp1_annonce": true,
   "stop_courant": 3690.5,
-  "nouveau_stop": 3690.5
+  "nouveau_stop": 3690.5,
+  "issue": "stop suiveur après la cible 3",
+  "r": 6.35,
+  "clos_le": 1796975421288
  },
  {
   "cle": "XAUUSD|1|3717.74",
