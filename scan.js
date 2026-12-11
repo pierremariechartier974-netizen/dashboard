@@ -352,6 +352,13 @@ function briefing(msgs) {
   try { const EX = require('./executor.js'); if (EX.ready() && (!ETAT.frais || now - ETAT.frais.t > 36e5)) { ETAT.frais = { t: now }; await require('./frais.js').apprendre(require('./capital_exec.js'), [...new Set(Object.values(EX.CONF.epics || {}).concat(['GOLD', 'EURUSD', 'DE40', 'BTCUSD', 'OIL_CRUDE', 'AUDUSD']))]); } } catch (e) { console.error('[frais]', e.message); }
   /* trades « suivi » clôturés par le suivi : fermeture de ce qui resterait ouvert sur le compte démo */
   try { const EX = require('./executor.js'); if (EX.ready()) for (const s of hist.filter(x => x.gestion === 'suivi' && x.statut === 'clos' && x.clos_le > now - 864e5)) { const n = await EX.fermerPosition(s.cle, s.t); if (n) msgs.push(`${CFG[s.symbole] ? CFG[s.symbole].name : s.symbole} ${s.sens} : ${n} position(s) fermée(s) sur le compte démo (${s.issue}, ${s.r > 0 ? '+' : ''}${String(s.r).replace('.', ',')}R au suivi).`); } } catch (e) { console.error('[démo] fermeture', e.message); }
+  /* comptes cTrader des prop firms (PTB, Alpine) : même gestion que la démo + contrôles propres à chaque compte */
+  try { const CTX = require('./ctrader_comptes.js'); if (CTX.pret()) {
+    for (const s of moves) for (const l of await CTX.deplacer(s.cle, s.t, s.stop_courant, !!s.tp1_pris)) msgs.push(`${CFG[s.symbole].name} ${s.sens} · ${l}`);
+    for (const s of hist.filter(x => x.gestion === 'suivi' && x.statut === 'clos' && x.clos_le > now - 864e5)) for (const l of await CTX.fermer(s.cle, s.t)) msgs.push(`${CFG[s.symbole] ? CFG[s.symbole].name : s.symbole} ${s.sens} clôturé au suivi (${s.issue}) · ${l}`);
+    const CURS = Object.fromEntries(Object.entries(CFG).map(([k, v]) => [k, v.curs]));
+    for (const l of await CTX.controles((IN.annonces || []).filter(e => e.imp === 'High').map(e => ({ t: e.t, cur: e.cur })), CURS, now)) msgs.push('🏦 ' + l);
+  } } catch (e) { console.error('[cTrader comptes]', e.message); msgs.push('⚠️ Comptes cTrader : ' + e.message); }
   try { const EX = require('./executor.js'); if (EX.ready()) for (const s of toBE) { const n = await EX.breakEven(s.cle); if (n) msgs.push(`${CFG[s.symbole].name} ${s.sens} : TP1 atteint, stop déplacé au point d'entrée sur ${n} position(s) du compte ${EX.CONF.compte_reel ? 'réel' : 'démo'}.`); } } catch (e) { msgs.push('Break-even automatique impossible : ' + e.message); }
   for (const m of msgs) await tg(m);
   /* lance la veille M5 / M3 / M1 pour chaque setup potentiel (workflow veille.yml) */

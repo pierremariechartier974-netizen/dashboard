@@ -52,6 +52,10 @@ check('démo alignée sur le suivi : TP1 au prix du signal, TP1 encaissé au mar
   const d1 = FRA.decision({ R: 367, spread: 50, prime: 117, etoiles: 4, cibleRR: 3 }), d2 = FRA.decision({ R: 367, spread: 50, prime: 117, etoiles: 5, cibleRR: 3 }), d3 = FRA.decision({ R: 100, spread: 50, prime: 30, etoiles: 5, cibleRR: 6 }), d4 = FRA.decision({ R: 400, spread: 5, prime: 1, etoiles: 4, cibleRR: 2 });
   check('frais : 0,45R refusé en 4★, pris à 0,5 % en 5★ avec 2R nets, refusé au-delà de 0,6R, normal sinon', !d1.ok && d2.ok && d2.facteur === 0.5 && !d3.ok && d4.ok && d4.facteur === 1 && d4.taille < 1, JSON.stringify([d1.ok, d2.facteur, d3.ok, d4.facteur]));
   check('frais : branchés sur la veille et la démo', /FRA\.decision\(/.test(V) && /CAPX\.taille\(sig\.epic, risque, R \+ prime, fx\)/.test(EX) && /frais\.js'\)\.apprendre/.test(SC)); }
+{ const CC = lire('ctrader_comptes.js'), EJ = JSON.parse(lire('execution.json')), cpt = EJ.comptes_ctrader || [];
+  check('comptes cTrader : PTB (clôture du soir, limites funded) et Alpine (annonces, pas de sens inverse) configurés', cpt.some(a => a.compte === 49663471 && a.cloture_soir && a.perte_max_jour_pct <= 2 && a.max_risque_trade_pct <= 2) && cpt.some(a => a.compte === 49822512 && a.fermer_avant_annonce_min >= 6 && a.inverse_autorise === false && (a.symboles.GER40 || []).includes('DAXEUR')));
+  check('comptes cTrader : branchés sur la veille (ordres) et le scan (stops, fermetures, contrôles)', /CTX\.executer\(rec/.test(V) && /CTX\.deplacer\(s\.cle, s\.t/.test(SC) && /CTX\.fermer\(s\.cle, s\.t\)/.test(SC) && /CTX\.controles\(/.test(SC) && /perteJour > limJour/.test(CC) && /plancher/.test(CC));
+  check('comptes cTrader : module chargeable', (() => { try { require(path.join(RACINE, 'ctrader_comptes.js')); return true; } catch (e) { return false; } })()); }
 check('scan : pas de journée Fed bloquée', !/nyDay\(e\.t\) === nyDay\(now\)/.test(SC));
 check('veille : 60 min avant / 30 min après', /a - 60 \* 6e4 && Date\.now\(\) <= a \+ 30 \* 6e4/.test(V));
 check('démo : 60 min avant / 30 min après', /a - 60 \* 6e4 && now <= a \+ 30 \* 6e4/.test(EX));

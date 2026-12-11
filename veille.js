@@ -269,6 +269,8 @@ function choch(B, from, k = 2) {
           const EX = require('./executor.js');
           if (EX.CONF.actif) { const r = await EX.execute(rec, { e, sl, tp1, tp2, tp3: tp3 || tp2 }); await tg(r.ok ? `🤖 ${S.symbole} · ${r.rec ? r.rec.taille : ''} · ordre passé automatiquement sur le compte démo ${EX.CONF.broker === 'capital' ? 'Capital.com' : 'cTrader ' + EX.CONF.compte_id} : ${r.msg}` : `🤖 Pas d'ordre automatique : ${r.msg}.`); }
         } catch (err) { await tg(`Exécution automatique impossible : ${err.message}${/TOKEN|token/.test(err.message) ? '. Le jeton cTrader a sans doute expiré : refais l\'étape « Playground » et mets à jour le secret CTRADER_ACCESS_TOKEN.' : ''}`); }
+        /* comptes cTrader des prop firms : chacun avec ses propres garde-fous */
+        try { const CTX = require('./ctrader_comptes.js'); if (CTX.pret()) { const L = await CTX.executer(rec, { e, sl, tp1, tp2, tp3: tp3 || tp2 }); if (L.length) await tg(`🏦 ${S.symbole} ${S.sens} · comptes cTrader :\n` + L.join('\n')); } } catch (err) { await tg(`🏦 Comptes cTrader : ${err.message}`); }
         return;
       }
     }

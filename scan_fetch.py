@@ -7,7 +7,8 @@ Hors fenêtre, ne récupère que les actifs qui ont un signal encore ouvert (sui
 
 Usage : python scan_fetch.py <sortie.json> [--force]
 """
-import json, os, sys
+import json
+import time, os, sys
 from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
@@ -205,8 +206,22 @@ def main():
             data["geopolitique"] = g
     except Exception:  # noqa
         pass
+    # annonces toujours chargées (les comptes cTrader comme Alpine ferment avant les annonces fortes, même hors session),
+    # avec un cache de 30 min pour ne pas solliciter Forex Factory à chaque passage
+    cache = "/tmp/annonces_cache.json"
+    try:
+        c = json.load(open(cache))
+        if not active and time.time() - c["t"] < 1800:
+            data["annonces"] = c["a"]
+    except Exception:  # noqa
+        pass
+    if "annonces" not in data:
+        try:
+            data["annonces"] = M.calendar()
+            json.dump({"t": time.time(), "a": data["annonces"]}, open(cache, "w"))
+        except Exception:  # noqa
+            pass
     if active:
-        data["annonces"] = M.calendar()
         data["correlations"] = correlations()
     json.dump(data, open(out_path, "w"))
     print(f"{now:%H:%M} La Réunion · fenêtre : {data['fenetre']} · scan : {active} · suivi : {sorted(open_syms)}", file=sys.stderr)

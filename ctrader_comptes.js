@@ -1,0 +1,142 @@
+/* Exécution et gestion sur les comptes cTrader des prop firms (PTB, Alpine…), en plus de la démo Capital.com.
+   Configuration : execution.json → "comptes_ctrader". Journal : signals/executions_ct.json. État (soldes) : signals/comptes_etat.json.
+   Chaque compte a ses propres garde-fous : risque par trade, perte du jour, perte maximale (fixe ou qui suit le plus haut solde),
+   clôture du soir (PTB), fermeture avant les annonces fortes (Alpine Standard), pas de trade en sens inverse si interdit. */
+const fs = require('fs'), path = require('path'), CT = require('./ctrader.js');
+const CONF = JSON.parse(fs.readFileSync(path.join(__dirname, 'execution.json'), 'utf8'));
+const LOG = path.join('signals', 'executions_ct.json'), ETATF = path.join('signals', 'comptes_etat.json');
+const rd = (f, d) => { try { return JSON.parse(fs.readFileSync(f, 'utf8')); } catch (e) { return d; } };
+const wr = (f, v) => fs.writeFileSync(f, JSON.stringify(v, null, 1));
+const COMPTES = (CONF.comptes_ctrader || []).filter(a => a.actif !== false && a.compte);
+const pret = () => COMPTES.length && process.env.CTRADER_CLIENT_ID && process.env.CTRADER_CLIENT_SECRET && process.env.CTRADER_ACCESS_TOKEN;
+const jour = t => new Intl.DateTimeFormat('en-CA', { timeZone: 'Indian/Reunion' }).format(t);
+const heureNY = t => { const p = new Intl.DateTimeFormat('en-GB', { timeZone: 'America/New_York', hour: '2-digit', minute: '2-digit', hour12: false }).format(t).split(':'); return +p[0] * 60 + +p[1]; };
+const noms = (A, sym) => (A.symboles && A.symboles[sym]) || CONF.symboles[sym] || [sym];
+const SIDE = { 1: 'ACHAT', 2: 'VENTE', BUY: 'ACHAT', SELL: 'VENTE' };
+
+/* soirée PTB : pas de nouveau trade après 16 h 30 (New York), tout est fermé à partir de 16 h 45, reprise à 18 h */
+function soir(A, t) { if (!A.cloture_soir) return null; const m = heureNY(t); return m >= 16 * 60 + 30 && m < 18 * 60 ? (m >= 16 * 60 + 45 ? 'fermer' : 'bloquer') : null; }
+
+/* solde du jour (début de journée, heure de La Réunion) et plus haut solde, pour les limites de perte */
+function suivreSolde(A, solde, t) {
+  const E = rd(ETATF, {}), k = String(A.compte), e = E[k] = E[k] || {};
+  if (e.jour !== jour(t)) { e.jour = jour(t); e.debut = solde; }
+  e.max = Math.max(e.max || A.depart || solde, solde); e.solde = solde; e.le = t; wr(ETATF, E); return e;
+}
+
+/* risque encore ouvert sur le compte : trades du bot toujours ouverts et pas encore sécurisés (stop pas encore au break-even) */
+function risqueOuvert(A, pos) {
+  const ouverts = new Set(pos.map(p => p.tradeData.label));
+  return rd(LOG, []).filter(r => String(r.compte) === String(A.compte) && !r.ferme && r.stop_actuel == null && ouverts.has(r.label)).reduce((s, r) => s + (r.risque_usd || 0), 0);
+}
+
+function garde(A, sig, plan, now, solde, e, pos) {
+  if (!(A.actifs || CONF.actifs_autorises).includes(sig.symbole)) return `${sig.symbole} non autorisé sur ce compte`;
+  const s = soir(A, now); if (s) return 'fin de journée PTB (positions fermées le soir) : pas de nouveau trade avant 18 h New York';
+  const ann = (sig.annonces || []).find(a => now >= a - (A.annonce_avant_min || 60) * 6e4 && now <= a + (A.annonce_apres_min || 30) * 6e4); if (ann) return 'annonce forte proche';
+  if (A.inverse_autorise === false && pos.some(p => p.tradeData.label && p.tradeData.label.startsWith('SDO') && SIDE[p.tradeData.tradeSide] !== sig.sens && p._sym === sig.symbole)) return 'position en sens inverse déjà ouverte (interdit sur ce compte)';
+  return null;
+}
+
+/* volume cTrader (centièmes d'unité) pour risquer `risque` dollars sur `dist` de prix */
+const volume = (sym, risque, dist, conv) => { const step = +sym.stepVolume || 100, v = Math.floor(risque / (dist * conv) * 100 / step) * step; return v; };
+const rel = (sym, d) => { const dg = sym.digits != null ? +sym.digits : 5; return Math.round(d * Math.pow(10, dg)) * Math.pow(10, 5 - dg) / 100000; };
+
+async function executerCompte(A, sig, plan, now) {
+  const c = await CT.session(A.compte, false);
+  try {
+    const sym = await CT.findSymbol(c, A.compte, noms(A, sig.symbole)); if (!sym) return { ok: false, msg: `symbole ${sig.symbole} introuvable` };
+    const tr = await CT.trader(c, A.compte), solde = tr.balance, e = suivreSolde(A, solde, now);
+    const pos = await CT.positions(c, A.compte); for (const p of pos) if (+p.tradeData.symbolId === +sym.symbolId) p._sym = sig.symbole;
+    const why = garde(A, sig, plan, now, solde, e, pos); if (why) return { ok: false, msg: why };
+    const conv = /EUR$/.test(sym.symbolName) || sig.symbole === 'GER40' ? (sig.eurusd || 1.08) : 1;
+    const dist = Math.abs(plan.e - plan.sl), risquePct = Math.min(A.risque_pct * (sig.risque_facteur || 1), A.max_risque_trade_pct || 99), risque = solde * risquePct / 100;
+    /* limites de perte : perte du jour + risque déjà ouvert + ce trade ; perte maximale (fixe ou suiveuse) */
+    const ouvert = risqueOuvert(A, pos);
+    const perteJour = (e.debut - solde) + ouvert + risque, limJour = (e.debut || solde) * A.perte_max_jour_pct / 100;
+    if (perteJour > limJour) return { ok: false, msg: `limite du jour du compte (${A.perte_max_jour_pct} %) : ${(e.debut - solde).toFixed(0)} $ perdus, ${ouvert.toFixed(0)} $ en risque` };
+    const plancher = A.perte_max_type === 'suiveuse' ? e.max * (1 - A.perte_max_pct / 100) : A.depart * (1 - A.perte_max_pct / 100);
+    if (solde - ouvert - risque < plancher + (A.marge_securite || 0)) return { ok: false, msg: `trop près de la perte maximale du compte (plancher ${plancher.toFixed(0)} $)` };
+    const V = volume(sym, risque, dist, conv), min = +sym.minVolume || +sym.stepVolume || 100;
+    if (V < min) return { ok: false, msg: `risque de ${risque.toFixed(0)} $ trop faible pour le volume minimum` };
+    /* deux positions comme sur la démo : part TP1 (au niveau du signal) + reste jusqu'à la dernière cible */
+    const dir = sig.sens === 'ACHAT' ? 1 : -1, part = sig.tp1_part && sig.tp1_r ? sig.tp1_part : 0, step = +sym.stepVolume || 100;
+    const v1 = part ? Math.floor(V * part / step) * step : 0, avec1 = v1 >= min && V - v1 >= min;
+    const fin = sig.cibles && sig.cibles.length ? sig.cibles[sig.cibles.length - 1].p : plan.e + dir * 2 * dist;
+    const label = 'SDO-' + sig.t, legs = [], sl = rel(sym, dist);
+    const r = await CT.marketOrder(c, A.compte, sym.symbolId, sig.sens, avec1 ? V - v1 : V, sl, rel(sym, Math.abs(fin - plan.e)), label);
+    legs.push({ positionId: (r.position || {}).positionId, volume: avec1 ? V - v1 : V, role: 'reste', prix: (r.position || {}).price });
+    if (avec1) { try { const r1 = await CT.marketOrder(c, A.compte, sym.symbolId, sig.sens, v1, sl, rel(sym, sig.tp1_r * dist), label);
+      legs.push({ positionId: (r1.position || {}).positionId, volume: v1, role: 'tp1', prix: (r1.position || {}).price }); } catch (err) { } }
+    const rec = { compte: A.compte, nom: A.nom, cle: sig.cle, signal_t: sig.t, t: now, symbole: sig.symbole, sens: sig.sens, symbole_ct: sym.symbolName, symbolId: sym.symbolId, entree: plan.e, stop: plan.sl, label, legs, risque_usd: +risque.toFixed(2), risque_pct: +risquePct.toFixed(2), solde };
+    const L = rd(LOG, []); L.push(rec); wr(LOG, L.slice(-400));
+    return { ok: true, rec, msg: `${sym.symbolName} ${sig.sens} ${(V / 100).toLocaleString('fr-FR')} unités${avec1 ? ` (dont ${(v1 / 100).toLocaleString('fr-FR')} avec TP1)` : ''}, risque ${risque.toFixed(0)} $ (${String(+risquePct.toFixed(2)).replace('.', ',')} %)` };
+  } finally { c.close(); }
+}
+
+/* exécution sur tous les comptes cTrader configurés ; renvoie une ligne de compte rendu par compte */
+async function executer(sig, plan, now = Date.now()) {
+  if (!pret()) return [];
+  const out = [];
+  for (const A of COMPTES) { try { const r = await executerCompte(A, sig, plan, now); out.push(`${r.ok ? '✅' : '⏸️'} ${A.nom} : ${r.msg}`); } catch (e) { out.push(`⚠️ ${A.nom} : ${e.message}`); } }
+  return out;
+}
+
+/* gestion : stop déplacé (jamais en arrière) ; si le suivi a compté le TP1 et que la position TP1 est encore ouverte, encaissée au marché */
+async function deplacer(cle, signalT, niveau, tp1Pris) {
+  if (!pret()) return [];
+  const L = rd(LOG, []), out = [];
+  for (const rec of L.filter(r => r.cle === cle && (!signalT || r.signal_t === signalT) && !r.ferme)) {
+    const A = COMPTES.find(a => String(a.compte) === String(rec.compte)); if (!A) continue;
+    const c = await CT.session(rec.compte, false);
+    try {
+      const pos = (await CT.positions(c, rec.compte)).filter(p => p.tradeData.label === rec.label), dir = rec.sens === 'ACHAT' ? 1 : -1;
+      if (!pos.length) { rec.ferme = true; continue; }
+      for (const p of pos) {
+        const leg = rec.legs.find(l => String(l.positionId) === String(p.positionId));
+        if (leg && leg.role === 'tp1' && tp1Pris) { await CT.closePosition(c, rec.compte, p.positionId, p.tradeData.volume); out.push(`${A.nom} : TP1 encaissé au marché`); continue; }
+        if (p.stopLoss != null && (dir > 0 ? niveau <= p.stopLoss : niveau >= p.stopLoss)) continue;
+        try { await CT.amendSL(c, rec.compte, p.positionId, niveau, p.takeProfit); } catch (e) { console.error('[cTrader] stop', A.nom, e.message); }
+      }
+      rec.stop_actuel = niveau; out.push(`${A.nom} : stop à ${niveau}`);
+    } finally { c.close(); }
+  }
+  wr(LOG, L); return out;
+}
+
+/* fermeture de ce qui reste ouvert pour un signal (le suivi l'a clôturé) */
+async function fermer(cle, signalT) {
+  if (!pret()) return [];
+  const L = rd(LOG, []), out = [];
+  for (const rec of L.filter(r => r.cle === cle && (!signalT || r.signal_t === signalT) && !r.ferme)) {
+    const c = await CT.session(rec.compte, false);
+    try { const pos = (await CT.positions(c, rec.compte)).filter(p => p.tradeData.label === rec.label);
+      for (const p of pos) await CT.closePosition(c, rec.compte, p.positionId, p.tradeData.volume);
+      rec.ferme = true; if (pos.length) out.push(`${rec.nom} : ${pos.length} position(s) fermée(s)`);
+    } catch (e) { console.error('[cTrader] fermeture', e.message); } finally { c.close(); }
+  }
+  wr(LOG, L); return out;
+}
+
+/* contrôles à chaque scan : clôture du soir (PTB), fermeture 10 min avant une annonce forte (Alpine Standard), soldes à jour */
+async function controles(annonces, CURS, now = Date.now()) {
+  if (!pret()) return [];
+  const out = [], L = rd(LOG, []);
+  for (const A of COMPTES) {
+    const s = soir(A, now), proche = (annonces || []).filter(a => A.fermer_avant_annonce_min && a.t > now && a.t - now <= A.fermer_avant_annonce_min * 6e4);
+    let c; try {
+      c = await CT.session(A.compte, false); const tr = await CT.trader(c, A.compte); suivreSolde(A, tr.balance, now);
+      if (s !== 'fermer' && !proche.length) continue;
+      /* le soir : tout ; avant une annonce : seulement les actifs concernés par la devise de l'annonce */
+      const recs = L.filter(r => String(r.compte) === String(A.compte) && !r.ferme), visé = r => s === 'fermer' || proche.some(a => ((CURS || {})[r.symbole] || []).includes(a.cur));
+      const labels = new Set(recs.filter(visé).map(r => r.label)), avantNews = proche[0] && proche[0].t;
+      const pos = (await CT.positions(c, A.compte)).filter(p => labels.has(p.tradeData.label));
+      for (const p of pos) await CT.closePosition(c, A.compte, p.positionId, p.tradeData.volume);
+      for (const rec of recs.filter(visé)) rec.ferme = true;
+      if (pos.length) out.push(`${A.nom} : ${pos.length} position(s) fermée(s) — ${s === 'fermer' ? 'clôture du soir (PTB)' : `annonce forte à ${new Date(avantNews).toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit', timeZone: 'Indian/Reunion' })} (règle des 5 min d'Alpine)`}`);
+    } catch (e) { console.error('[cTrader] contrôles', A.nom, e.message); } finally { if (c) c.close(); }
+  }
+  wr(LOG, L); return out;
+}
+
+module.exports = { pret, executer, deplacer, fermer, controles, COMPTES, soir };
