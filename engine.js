@@ -360,6 +360,14 @@ var ENGINE = (function () {
           if ((sl - e) * dir < 0) sl = e; beFait = true; } }
       return n ? (B[n - 1].c - e) * dir / R : 0; };
     out.retour_sortie = retour('sortie'); out.retour_secu = retour('secu');
+    /* contre-tendance : 50 % fermés à 1R + break-even, le reste à la 1re cible (2R si aucune) */
+    var contre = function () { var sl = s.sl, t1 = false, i, tg = C[0] != null ? C[0] : e + dir * 2 * R;
+      for (i = 0; i < n; i++) { var b = B[i];
+        if (dir > 0 ? b.l <= sl : b.h >= sl) return t1 ? 0.5 + 0.5 * (sl - e) * dir / R : (sl - e) * dir / R;
+        if (!t1 && (dir > 0 ? b.h >= e + R : b.l <= e - R)) { t1 = true; sl = e; }
+        if (t1 && (dir > 0 ? b.h >= tg : b.l <= tg)) return 0.5 + 0.5 * Math.abs(tg - e) / R; }
+      var fin = n ? (B[n - 1].c - e) * dir / R : 0; return t1 ? 0.5 + 0.5 * fin : fin; };
+    out.contre = contre();
     var sl = s.sl, k = 0, i, fin = null, mx = 0;
     for (i = 0; i < n && fin == null; i++) { var b = B[i];
       if (dir > 0 ? b.l <= sl : b.h >= sl) { fin = (sl - e) * dir / R; break; }
