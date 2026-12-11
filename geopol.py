@@ -39,20 +39,22 @@ APAISEMENT = r"\b(ceasefire|truce|peace|talks|deal|agreement|de-?escalat\w*|ease
 
 
 T0 = time.time()
-BUDGET = 100  # secondes max pour toute la veille (le scan tourne toutes les 5 min)
+BUDGET = 420  # secondes max (tourne dans son propre workflow toutes les 30 min, pas dans le scan)
 
 
 def gdelt(q, mode, timespan, n=10):
     """GDELT : un seul essai court (l'API limite à une requête toutes les 5 s et sature souvent)."""
-    if time.time() - T0 > BUDGET * 0.6:
+    if time.time() - T0 > BUDGET:
         return None
     url = f"https://api.gdeltproject.org/api/v2/doc/doc?query={quote(q)}&mode={mode}&timespan={timespan}&format=json&maxrecords={n}&sort=datedesc"
-    try:
-        r = requests.get(url, timeout=10, headers=UA)
-        if r.status_code == 200 and r.text.strip().startswith("{"):
-            return r.json()
-    except Exception:  # noqa
-        pass
+    for i in range(2):
+        try:
+            r = requests.get(url, timeout=30, headers=UA)
+            if r.status_code == 200 and r.text.strip().startswith("{"):
+                return r.json()
+        except Exception:  # noqa
+            pass
+        time.sleep(8)
     return None
 
 
@@ -96,9 +98,11 @@ def analyse(sym, th):
     ton = (esc - apa) / n  # > 0 : escalade dominante
     pic = ratio or 1.0
     score = (pic - 1) * 1.5 + max(ton, 0) * 2 if ton >= 0 else (pic - 1) * 1.5
-    niveau = "extrême" if pic >= 2.5 and ton >= 0.4 and esc >= 4 else "élevé" if (pic >= 1.6 and abs(ton) >= 0.25) or (ton >= 0.3 and esc >= 3) else "normal"
+    # le niveau vient du PIC de couverture mondiale (GDELT, 6 h vs 7 j) : les mots de la requête figurent par construction dans les titres,
+    # ils ne servent qu'à donner le sens (escalade ou apaisement). Sans mesure de volume, on reste prudent : « normal ».
+    niveau = "extrême" if ratio and pic >= 3 and ton >= 0.3 else "élevé" if ratio and pic >= 1.8 else "normal"
     sens = 0
-    if niveau != "normal" and abs(ton) >= 0.25:
+    if niveau != "normal" and abs(ton) >= 0.2:
         sens = th["escalade"] * (1 if ton > 0 else -1)  # +1 : pression haussière sur l'actif
     return {"nom": th["nom"], "niveau": niveau, "pic_couverture": round(pic, 2) if ratio else None, "escalade": esc, "apaisement": apa, "ton": round(ton, 2),
             "sens_probable": sens, "score": round(score, 2), "titres": uniq[:4], "source": source}

@@ -46,6 +46,7 @@ check('suivi clôturé → position démo fermée', /EX\.fermerPosition\(s\.cle,
 check('démo : break-even = prix d\'exécution + spread + frais', /M\.spread \* 1\.1/.test(EX) && /deplacerStop\(s\.cle, s\.stop_courant, s\.etapes === 1\)/.test(SC));
 check('trade en sens inverse : trade initial conservé (mode couverture), 0,5 %, TP1 1R 50 % + BE, 1re cible', /BE_R = 1; TP1_R = 1; TP1_PART = 0\.5; CIB = CIB\.slice\(0, 1\); RF\.facteur = Math\.min\(RF\.facteur, 0\.5\)/.test(V) && /hedgingMode: true/.test(EX) && !/if \(OP\)/.test(V));
 check('contre-tendance H4 : signalée et gérée vite tant que l\'apprentissage ne la coupe pas', /FZ\.htf_contre && !CONTRE_ACTIF/.test(SC) && /V0\.htf_contre && !CONTRE_ACTIF/.test(V) && /V0\.htf_contre \? \{ tendance: true \}/.test(V) && /contre_tendance: CONTRE_ACTIF/.test(lire('backtest.js')));
+check('géopolitique : veille 30 min, briefing, risque réduit, trades ouverts sécurisés', fs.existsSync(path.join(RACINE, 'geopol.py')) && /cron: "7,37/.test(lire('.github/workflows/geopol.yml')) && /data\["geopolitique"\]/.test(lire('scan_fetch.py')) && /geoOuverts\(msgs, moves\)/.test(SC) && /s\.geo_be_t && b\.t >= s\.geo_be_t/.test(SC) && /risque géopolitique \$\{GEO\.niveau\}/.test(V));
 check('scan : pas de journée Fed bloquée', !/nyDay\(e\.t\) === nyDay\(now\)/.test(SC));
 check('veille : 60 min avant / 30 min après', /a - 60 \* 6e4 && Date\.now\(\) <= a \+ 30 \* 6e4/.test(V));
 check('démo : 60 min avant / 30 min après', /a - 60 \* 6e4 && now <= a \+ 30 \* 6e4/.test(EX));

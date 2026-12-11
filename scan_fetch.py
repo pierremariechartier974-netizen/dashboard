@@ -199,6 +199,12 @@ def main():
         f, src = FX.flux_btc(4)
         if f:
             data["actifs"]["BTCUSD"]["flux"], data["actifs"]["BTCUSD"]["flux_source"] = f, src
+    try:  # veille géopolitique (workflow séparé toutes les 30 min)
+        g = json.load(open(os.path.join("signals", "geopol.json"), encoding="utf-8"))
+        if ms - g.get("le", 0) < 2 * 3600 * 1000:
+            data["geopolitique"] = g
+    except Exception:  # noqa
+        pass
     if active:
         data["annonces"] = M.calendar()
         data["correlations"] = correlations()

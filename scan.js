@@ -100,6 +100,7 @@ function trackSuivi(s) {
   const BE = s.be_r || 1;
   const niveau = k => k === 0 ? s.stop_initial : k === 1 ? s.entree : k === 2 ? s.entree + dir * R : C[k - 3].p;
   for (const b of B) {
+    if (s.geo_be_t && b.t >= s.geo_be_t && st < 1) { st = 1; sl = niveau(1); }
     if (touche(b, sl)) { r = (sl - s.entree) * dir / R; ev = st === 0 ? 'stop' : st === 1 ? 'break-even' : `stop suiveur après la cible ${st - 1}`; break; }
     if (st < 1 && hit(b, s.entree + dir * BE * R)) { st = 1; sl = niveau(1); msg = `${String(BE).replace('.', ',')}R atteint : stop au break-even`; }
     if (s.tp1_part && !s.tp1_pris && hit(b, s.entree + dir * s.tp1_r * R)) { s.tp1_pris = true; msg = `TP1 ${String(s.tp1_r).replace('.', ',')}R atteint : ${Math.round(s.tp1_part * 100)} % encaissés, le reste suit les cibles`; }
@@ -116,6 +117,23 @@ function trackSuivi(s) {
   if (now - s.t > 72 * 36e5) { const last = B[B.length - 1]; s.statut = 'clos'; s.issue = 'clôturé après 72 h'; s.r = +mix(last ? (last.c - s.entree) * dir / R : 0).toFixed(2); s.clos_le = now; return { msg: 'clôturé après 72 h', s }; }
   if (changed) { s.nouveau_stop = sl; return { msg, s }; }
   return null;
+}
+
+/* ---------- géopolitique ---------- */
+const GEO = (IN.geopolitique && IN.geopolitique.actifs) || {};
+const geoTxt = g => `${g.niveau === 'extrême' ? '🔴' : '🟠'} ${g.nom} : risque géopolitique ${g.niveau}${g.pic_couverture ? ` (couverture ×${String(g.pic_couverture).replace('.', ',')} vs 7 j)` : ''}${g.sens_probable ? ` → pression ${g.sens_probable > 0 ? 'haussière' : 'baissière'} probable (${g.escalade >= g.apaisement ? 'escalade' : 'apaisement'})` : ''}`;
+const geoTitre = g => (g.titres || [])[0] ? `   « ${g.titres[0].titre.replace(/ - [^-]+$/, '').slice(0, 110)} »` : '';
+/* trades ouverts : alerte quand le risque géopolitique de l'actif monte ; si le trade va contre la pression probable et a déjà 1R, stop au break-even */
+function geoOuverts(msgs, moves) {
+  for (const s of hist.filter(x => x.statut === 'ouvert')) {
+    const g = GEO[s.symbole]; if (!g || !['élevé', 'extrême'].includes(g.niveau)) continue;
+    const k = `geo|${s.cle}|${s.t}`, rang = g.niveau === 'extrême' ? 2 : 1; if (ETAT[k] && ETAT[k].rang >= rang) continue; ETAT[k] = { t: now, rang };
+    const A = IN.actifs[s.symbole], dir = s.sens === 'ACHAT' ? 1 : -1, R = Math.abs(s.entree - (s.stop_initial ?? s.stop));
+    const last = A && A.m5 && A.m5.length ? A.m5[A.m5.length - 1][4] : null, rNow = last != null && R ? (last - s.entree) * dir / R : null, contre = g.sens_probable && g.sens_probable * dir < 0;
+    let action = contre ? 'le trade va CONTRE la pression probable : surveille-le de près.' : 'la pression probable va dans le sens du trade.';
+    if (contre && rNow != null && rNow >= 1 && (s.etapes || 0) < 1) { s.geo_be_t = now; s.etapes = 1; s.stop_courant = s.entree; action = `trade à ${rNow.toFixed(1).replace('.', ',')}R et contre la pression probable : je sécurise, stop au break-even.`; moves.push(s); }
+    msgs.push([`🌍 ${CFG[s.symbole] ? CFG[s.symbole].name : s.symbole} ${s.sens} en cours : ${geoTxt(g).replace(/^\S+ /, '')}`, geoTitre(g), `→ ${action}`].filter(Boolean).join('\n'));
+  }
 }
 
 /* ---------- Telegram ---------- */
@@ -252,7 +270,7 @@ function zoneAlerts(msgs, status) {
       const plus = [z.fresh ? 'zone fraîche' : `retestée ${z.touches}×`, z.fvg ? 'FVG' : null, z.multi ? 'vue en H1 et H4' : null,
         FB.hit ? (FB.ote ? 'OTE Fibonacci 61,8–78,6 %' : 'retracement Fibonacci 50–88,6 %') : null,
         [asie.AH, asie.AL].some(p => p && p >= z.lo - 0.25 * a && p <= z.hi + 0.25 * a) ? 'alignée sur le haut/bas asiatique' : null, gz ? 'confluence gamma' : null].filter(Boolean);
-      msgs.push([`📍 ${sym} · ${sens} · ${lots.toFixed(lots < 1 ? 3 : 2)} lot (si entrée à la zone) · DANS LA ZONE ${ETz.txt}${FZ.htf_contre ? ' · ⚠️ CONTRE-TENDANCE' : ''}`, `ATTENTE DE CONFIRMATION : ne rentre pas encore.`, ...(FZ.htf_contre ? [`⚠️ Contre la structure H4 : trade plus risqué. Si confirmé : 0,5 % de risque, 50 % fermés à 1R + break-even, le reste à la 1re cible.`] : []), '',
+      msgs.push([`📍 ${sym} · ${sens} · ${lots.toFixed(lots < 1 ? 3 : 2)} lot (si entrée à la zone) · DANS LA ZONE ${ETz.txt}${FZ.htf_contre ? ' · ⚠️ CONTRE-TENDANCE' : ''}`, `ATTENTE DE CONFIRMATION : ne rentre pas encore.`, ...(GEO[sym] && ['élevé', 'extrême'].includes(GEO[sym].niveau) ? [geoTxt(GEO[sym]) + (GEO[sym].sens_probable && GEO[sym].sens_probable * dirZ < 0 ? ' · CONTRE cette zone' : ''), geoTitre(GEO[sym])].filter(Boolean) : []), ...(FZ.htf_contre ? [`⚠️ Contre la structure H4 : trade plus risqué. Si confirmé : 0,5 % de risque, 50 % fermés à 1R + break-even, le reste à la 1re cible.`] : []), '',
         `${z.flip ? 'Zone flip ' + z.tf + ' (' + (sup ? 'résistance' : 'support') + ')' : (sup ? 'Supply ' : 'Demand ') + z.tf} ${fmt(z.lo, d)} – ${fmt(z.hi, d)}, prix ${fmt(P, d)}`,
         `Note ${ETz.n}/5 : ${ETz.raisons.join(', ')}`, plus.length ? 'Atouts : ' + plus.join(', ') : '', ...IMz.lignes.map(l => '◦ ' + l), ...(VPz ? [`◦ VPIN ${fmt(VPz.vpin, 2)} (${Math.round(VPz.pct * 100)}e percentile sur 3 j${VPz.pct >= 0.8 ? ', flux informé élevé' : ''}) · flux sur 1 h : ${VPz.desequilibre > 0.08 ? 'acheteurs agressifs dominants' : VPz.desequilibre < -0.08 ? 'vendeurs agressifs dominants' : 'équilibré'}`] : []),
         bz * dirZ <= -0.35 ? 'Attention : contre le biais macro.' : '', '',
@@ -295,6 +313,7 @@ function briefing(msgs) {
     return k === 'US10Y' ? `Taux 10 ans US ${sens}` : `${ENGINE.NOMS[k]} ${fmt(B[j].c, 2)} (${mv.pct > 0 ? '+' : ''}${fmt(mv.pct, 2)} %, ${sens})`; }).filter(Boolean);
   if (im.length) { lines.push('Intermarché sur 3 h : ' + im.join(' · ')); const dxy = CORR.DXY && ENGINE.idxAt(CORR.DXY, now) > 37 ? ENGINE.zmove(CORR.DXY, ENGINE.idxAt(CORR.DXY, now), 36) : null; if (dxy && Math.abs(dxy.z) >= 1) lines.push(`→ Dollar ${dxy.z > 0 ? 'fort : pression baissière sur l\'or et l\'EUR/USD' : 'faible : soutien pour l\'or et l\'EUR/USD'}.`); lines.push(''); }
   const N = (IN.annonces || []).filter(e => e.imp === 'High' && e.t > now && e.t < now + 10 * 36e5);
+  { const G = Object.entries(GEO).filter(([k, g]) => CFG[k] && ['élevé', 'extrême'].includes(g.niveau)); lines.push(G.length ? ['🌍 Géopolitique :', ...G.flatMap(([, g]) => [geoTxt(g), geoTitre(g)].filter(Boolean))].join('\n') : (IN.geopolitique ? '🌍 Géopolitique : rien d\'inhabituel sur tes actifs.' : '🌍 Géopolitique : données indisponibles.')); lines.push(''); }
   lines.push(N.length ? 'Annonces fortes à venir : ' + N.map(e => `${e.cur} ${e.title} ${hm(e.t)}`).join(' ; ') : 'Pas d\'annonce forte dans les 10 prochaines heures.');
   const opens = OPENING.OPENS.map(o => ({ o, ts: OPENING.openTs(o, now) })).filter(x => x.ts > now && x.ts < now + 4 * 36e5);
   if (opens.length) lines.push('Ouvertures : ' + opens.map(x => `${x.o.nom} à ${new Date(x.ts).toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit', timeZone: 'Indian/Reunion' })}`).join(' ; ') + ' (OPR suivi en direct).');
@@ -309,6 +328,7 @@ function briefing(msgs) {
   const toBE = [];
   const moves = [];
   for (const s of hist.filter(x => x.statut === 'ouvert')) { const before = s.etapes || 0; const r = track(s); if (s.gestion === 'suivi') { if ((s.etapes || 0) > before && s.statut === 'ouvert') moves.push(s); } else if (before < 1 && (s.etapes || 0) >= 1 && s.statut === 'ouvert') toBE.push(s); if (r) msgs.push(`${CFG[s.symbole].name} ${s.sens} du ${hm(s.t)} : ${r.msg}${s.statut === 'clos' ? ` (${s.r > 0 ? '+' : ''}${fmt(s.r, 2)} R)` : ''}`); }
+  try { geoOuverts(msgs, moves); } catch (e) { console.error('[géopolitique]', e.message); }
   for (const sym of IN.setups === false ? [] : IN.actifs_scannes || []) {
     const A = IN.actifs[sym]; if (!A) { status.actifs[sym] = 'bougies indisponibles'; continue; }
     const N = newsFor(sym), r = detect(sym, A, IN.contexte, N);

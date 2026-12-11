@@ -195,7 +195,12 @@ function choch(B, from, k = 2) {
         if (V0.ema200_h1_aligne === 0) RF.raisons.push('contre l\'EMA200 H1');
         if (V0.flux_contre) RF.raisons.push('flux d\'ordres (VPIN) contre le trade');
         if (noteLiq && !POOLWAIT) RF.raisons.push('liquidité non prise près du stop');
+        /* risque géopolitique (veille GDELT / Google News, moins de 2 h) : risque réduit ; extrême et contre la pression probable : pas de trade */
+        let GEO = null; try { const G = JSON.parse(fs.readFileSync(path.join('signals', 'geopol.json'), 'utf8')); if (Date.now() - G.le < 2 * 36e5) GEO = (G.actifs || {})[S.symbole] || null; } catch (e) { }
+        const geoRisque = GEO && ['élevé', 'extrême'].includes(GEO.niveau), geoContre = geoRisque && GEO.sens_probable && GEO.sens_probable * dir < 0;
+        if (geoRisque) RF.raisons.push(`risque géopolitique ${GEO.niveau}${geoContre ? ' et contre la pression probable' : ''}`);
         if (RF.raisons.length) RF.facteur = 0.5;
+        if (GEO && GEO.niveau === 'extrême' && geoContre) { await tg(`Pas de signal · ${nm} ${S.sens} : confirmé en M1, mais risque géopolitique EXTRÊME qui pousse dans l'autre sens (${GEO.escalade >= GEO.apaisement ? 'escalade' : 'apaisement'}${(GEO.titres || [])[0] ? ` : « ${GEO.titres[0].titre.replace(/ - [^-]+$/, '').slice(0, 100)} »` : ''}). Trade écarté.` + planManuel(e, sl, dir)); return; }
         /* mode qualité (backtest : 4-5 étoiles sans facteur de risque + FVG M5 = +0,43 R/trade contre +0,15 R pour tous les 4-5 étoiles) :
            pas de signal s'il reste un facteur de risque ; on attend une FVG M5 dans le sens du trade avant d'envoyer */
         if (QUALITE) {
