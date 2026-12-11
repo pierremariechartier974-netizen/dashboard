@@ -121,7 +121,7 @@ function trackSuivi(s) {
 
 /* ---------- géopolitique ---------- */
 const GEO = (IN.geopolitique && IN.geopolitique.actifs) || {};
-const geoTxt = g => `${g.niveau === 'extrême' ? '🔴' : '🟠'} ${g.nom} : risque géopolitique ${g.niveau}${g.pic_couverture ? ` (couverture ×${String(g.pic_couverture).replace('.', ',')} vs 7 j)` : ''}${g.sens_probable ? ` → pression ${g.sens_probable > 0 ? 'haussière' : 'baissière'} probable (${g.escalade >= g.apaisement ? 'escalade' : 'apaisement'})` : ''}`;
+const geoTxt = g => `${g.niveau === 'extrême' ? '🔴' : '🟠'} ${g.nom} : risque géopolitique ${g.niveau}${g.pic_couverture ? ` (couverture ×${String(g.pic_couverture).replace('.', ',')} vs ${g.reference || '7 j'})` : ''}${g.sens_probable ? ` → pression ${g.sens_probable > 0 ? 'haussière' : 'baissière'} probable (${g.escalade >= g.apaisement ? 'escalade' : 'apaisement'})` : ''}`;
 const geoTitre = g => (g.titres || [])[0] ? `   « ${g.titres[0].titre.replace(/ - [^-]+$/, '').slice(0, 110)} »` : '';
 /* trades ouverts : alerte quand le risque géopolitique de l'actif monte ; si le trade va contre la pression probable et a déjà 1R, stop au break-even */
 function geoOuverts(msgs, moves) {

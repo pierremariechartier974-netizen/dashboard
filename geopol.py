@@ -1,8 +1,7 @@
-"""Veille géopolitique par actif (sources gratuites, sans clé) : GDELT (volume d'articles et titres mondiaux),
-Google News RSS en secours. Mise en cache 30 min dans signals/geopol.json.
+"""Veille géopolitique par actif (source gratuite, sans clé) : titres Google News des dernières 24 h. Mise en cache 30 min dans signals/geopol.json.
 
 Pour chaque actif : niveau normal / élevé / extrême selon le pic de couverture médiatique des 6 dernières heures
-par rapport à la moyenne des 7 jours, et le vocabulaire d'escalade ou d'apaisement des titres récents.
+par rapport à la normale de l'actif, et le vocabulaire d'escalade ou d'apaisement des titres récents.
 Sens probable de l'impact : escalade → pétrole et or en hausse, DAX et AUD en baisse ; apaisement → l'inverse.
 """
 import json
@@ -12,6 +11,7 @@ import sys
 import time
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
+from email.utils import parsedate_to_datetime
 from urllib.parse import quote
 
 import requests
@@ -21,9 +21,9 @@ TTL = 30 * 60
 UA = {"user-agent": "Mozilla/5.0 (scanner SDO)"}
 
 THEMES = {
-    "USOIL": {"q": '(OPEC OR "oil supply" OR "crude oil" OR "Strait of Hormuz" OR "Red Sea" OR "oil sanctions" OR "oil embargo" OR "refinery attack")',
+    "USOIL": {"q": '(oil OR crude OR OPEC OR Brent) (attack OR strike OR sanctions OR embargo OR Hormuz OR "Red Sea" OR "supply cut" OR "output cut" OR blockade OR ceasefire)',
               "escalade": +1, "nom": "Pétrole"},
-    "XAUUSD": {"q": '(war OR invasion OR "missile strike" OR "nuclear" OR sanctions OR "safe haven" OR "trade war" OR tariffs)',
+    "XAUUSD": {"q": '(gold OR "safe haven" OR geopolitical) (war OR invasion OR missile OR nuclear OR sanctions OR escalation OR ceasefire OR tariffs)',
                "escalade": +1, "nom": "Or"},
     "EURUSD": {"q": '(Ukraine OR Russia OR "European Union" OR ECB OR "EU tariffs" OR NATO) (war OR sanctions OR tariffs OR escalation OR ceasefire)',
                "escalade": -1, "nom": "EUR/USD"},
@@ -38,29 +38,8 @@ ESCALADE = r"\b(attack|attacks|strike|strikes|missile|missiles|drone|war|invasio
 APAISEMENT = r"\b(ceasefire|truce|peace|talks|deal|agreement|de-?escalat\w*|eases?|easing|lift\w* sanctions|resum\w*|reopen\w*|output hike|raises? output|approv\w*)\b"
 
 
-T0 = time.time()
-BUDGET = 420  # secondes max (tourne dans son propre workflow toutes les 30 min, pas dans le scan)
-
-
-def gdelt(q, mode, timespan, n=10):
-    """GDELT : un seul essai court (l'API limite à une requête toutes les 5 s et sature souvent)."""
-    if time.time() - T0 > BUDGET:
-        return None
-    url = f"https://api.gdeltproject.org/api/v2/doc/doc?query={quote(q)}&mode={mode}&timespan={timespan}&format=json&maxrecords={n}&sort=datedesc"
-    for i in range(2):
-        try:
-            r = requests.get(url, timeout=30, headers=UA)
-            if r.status_code == 200 and r.text.strip().startswith("{"):
-                return r.json()
-            print(f"[gdelt] {r.status_code} {r.text[:160]!r}", file=sys.stderr)
-        except Exception as e:  # noqa
-            print(f"[gdelt] {type(e).__name__}", file=sys.stderr)
-        time.sleep(8)
-    return None
-
-
 def google_news(q):
-    q2 = re.sub(r'[()"]', " ", q).replace(" OR ", " OR ")
+    q2 = q
     try:
         r = requests.get(f"https://news.google.com/rss/search?q={quote(q2 + ' when:1d')}&hl=en-US&gl=US&ceid=US:en", timeout=20, headers=UA)
         root = ET.fromstring(r.content)
@@ -69,44 +48,41 @@ def google_news(q):
         return []
 
 
-def analyse(sym, th):
-    vol = gdelt(th["q"], "timelinevolraw", "7d")
-    if vol is not None:
-        time.sleep(5.2)  # GDELT : une requête toutes les 5 s
-    ratio, source = None, "Google News"
-    try:
-        pts = [(datetime.strptime(p["date"], "%Y%m%dT%H%M%SZ").replace(tzinfo=timezone.utc), float(p["value"])) for p in vol["timeline"][0]["data"]]
-        if pts:
-            fin = pts[-1][0].timestamp()
-            rec = [v for t, v in pts if t.timestamp() > fin - 6 * 3600]
-            base = [v for t, v in pts if t.timestamp() <= fin - 6 * 3600]
-            if rec and base and sum(base) > 0:
-                ratio = (sum(rec) / len(rec)) / (sum(base) / len(base))
-    except Exception:  # noqa
-        pass
-    titres = google_news(th["q"])  # titres des dernières 24 h (rapide et fiable)
-    if ratio:
-        source += " + GDELT (volume)"
+def analyse(sym, th, histo):
+    """Pic de couverture = titres des 6 dernières heures rapportés à la normale de l'actif.
+    Normale : moyenne des mesures des 7 derniers jours (gardées dans signals/geopol.json) ; tant qu'il n'y en a pas assez,
+    on compare au rythme des 24 dernières heures. (GDELT a été abandonné : il refuse les requêtes venant de GitHub.)"""
+    titres = google_news(th["q"])
+    now = time.time()
+    for t in titres:
+        try:
+            t["ts"] = parsedate_to_datetime(t["date"]).timestamp()
+        except Exception:  # noqa
+            t["ts"] = None
     vus, uniq = set(), []
-    for t in titres:  # titres en double (même dépêche reprise)
-        k = re.sub(r"\W+", "", t["titre"].lower())[:60]
+    for t in titres:  # même dépêche reprise par plusieurs sites
+        k = re.sub(r"\W+", "", re.sub(r" - [^-]+$", "", t["titre"]).lower())[:60]
         if k and k not in vus:
             vus.add(k)
             uniq.append(t)
-    esc = sum(1 for t in uniq if re.search(ESCALADE, t["titre"], re.I))
-    apa = sum(1 for t in uniq if re.search(APAISEMENT, t["titre"], re.I))
-    n = max(len(uniq), 1)
-    ton = (esc - apa) / n  # > 0 : escalade dominante
-    pic = ratio or 1.0
-    score = (pic - 1) * 1.5 + max(ton, 0) * 2 if ton >= 0 else (pic - 1) * 1.5
-    # le niveau vient du PIC de couverture mondiale (GDELT, 6 h vs 7 j) : les mots de la requête figurent par construction dans les titres,
-    # ils ne servent qu'à donner le sens (escalade ou apaisement). Sans mesure de volume, on reste prudent : « normal ».
-    niveau = "extrême" if ratio and pic >= 3 and ton >= 0.3 else "élevé" if ratio and pic >= 1.8 else "normal"
-    sens = 0
-    if niveau != "normal" and abs(ton) >= 0.2:
-        sens = th["escalade"] * (1 if ton > 0 else -1)  # +1 : pression haussière sur l'actif
-    return {"nom": th["nom"], "niveau": niveau, "pic_couverture": round(pic, 2) if ratio else None, "escalade": esc, "apaisement": apa, "ton": round(ton, 2),
-            "sens_probable": sens, "score": round(score, 2), "titres": uniq[:4], "source": source}
+    c6 = sum(1 for t in uniq if t["ts"] and now - t["ts"] <= 6 * 3600)
+    c24 = sum(1 for t in uniq if t["ts"] and now - t["ts"] <= 24 * 3600)
+    passe = [x["c6"] for x in histo if now - x["t"] / 1000 > 6 * 3600]
+    if len(passe) >= 24:
+        base, ref = max(sum(passe) / len(passe), 1.0), "7 j"
+    else:
+        base, ref = max((c24 - c6) / 3, 1.0), "24 h"
+    pic = c6 / base
+    recents = [t for t in uniq if t["ts"] and now - t["ts"] <= 12 * 3600] or uniq
+    esc = sum(1 for t in recents if re.search(ESCALADE, t["titre"], re.I))
+    apa = sum(1 for t in recents if re.search(APAISEMENT, t["titre"], re.I))
+    ton = (esc - apa) / max(len(recents), 1)
+    niveau = "extrême" if pic >= 3 and c6 >= 8 and ton >= 0.3 else "élevé" if pic >= 1.8 and c6 >= 5 else "normal"
+    sens = th["escalade"] * (1 if ton > 0 else -1) if niveau != "normal" and abs(ton) >= 0.2 else 0  # +1 : pression haussière sur l'actif
+    recents.sort(key=lambda t: t["ts"] or 0, reverse=True)
+    return {"nom": th["nom"], "niveau": niveau, "pic_couverture": round(pic, 2), "reference": ref, "titres_6h": c6, "titres_24h": c24,
+            "escalade": esc, "apaisement": apa, "ton": round(ton, 2), "sens_probable": sens,
+            "titres": [{k: t[k] for k in ("titre", "source", "date")} for t in recents[:4]], "source": "Google News"}
 
 
 def etat(force=False):
@@ -116,12 +92,16 @@ def etat(force=False):
             return c
     except Exception:  # noqa
         c = None
-    out = {"le": int(time.time() * 1000), "actifs": {}}
+    out = {"le": int(time.time() * 1000), "actifs": {}, "historique": {}}
+    H = (c or {}).get("historique", {})
     for sym, th in THEMES.items():
+        histo = [x for x in H.get(sym, []) if out["le"] - x["t"] < 7 * 864e5]
         try:
-            out["actifs"][sym] = analyse(sym, th)
+            out["actifs"][sym] = analyse(sym, th, histo)
+            histo.append({"t": out["le"], "c6": out["actifs"][sym]["titres_6h"]})
         except Exception as e:  # noqa
             out["actifs"][sym] = {"nom": th["nom"], "niveau": "inconnu", "erreur": type(e).__name__}
+        out["historique"][sym] = histo[-400:]
     # si tout a échoué, on garde l'ancien état plutôt que rien
     if c and all(v.get("niveau") == "inconnu" for v in out["actifs"].values()):
         return c
@@ -133,6 +113,6 @@ def etat(force=False):
 if __name__ == "__main__":
     e = etat(force="--force" in sys.argv)
     for k, v in e["actifs"].items():
-        print(f"{k:7} {v.get('niveau'):8} pic {v.get('pic_couverture')} esc {v.get('escalade')} apa {v.get('apaisement')} sens {v.get('sens_probable')} ({v.get('source')})")
+        print(f"{k:7} {v.get('niveau'):8} pic {v.get('pic_couverture')} ({v.get('reference')}) 6h {v.get('titres_6h')} 24h {v.get('titres_24h')} esc {v.get('escalade')} apa {v.get('apaisement')} sens {v.get('sens_probable')}")
         for t in v.get("titres", [])[:3]:
             print("   -", t["titre"][:140], "·", t["source"])
