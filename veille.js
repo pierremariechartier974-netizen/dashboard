@@ -230,13 +230,23 @@ function choch(B, from, k = 2) {
         const CONTRE = opposeOuvert(S.symbole, S.sens) || (V0.htf_contre ? { tendance: true } : null);
         if (CONTRE && SUIVI) { BE_R = 1; TP1_R = 1; TP1_PART = 0.5; CIB = CIB.slice(0, 1); RF.facteur = Math.min(RF.facteur, 0.5); if (CONTRE.sens) RF.raisons.push(`en sens inverse de la ${CONTRE.sens.toLowerCase()} en cours`); }
         const pr = v => +v.toFixed(d);
+        /* frais : spread du moment + prime du stop garanti (apprise sur la démo), en R. Taille calculée frais compris ;
+           frais lourds : seulement les 5 étoiles qui visent 2R nets, à 0,5 % ; spread démesuré : pas de trade */
+        let FR = null, DEC = null;
+        try { const FRA = require('./frais.js'); let spNow = null;
+          if (CAP_OK && S.epic) { try { spNow = (await require('./capital_exec.js').marche(S.epic)).spread; } catch (err) { } }
+          FR = FRA.cout(S.epic, e, spNow); DEC = FRA.decision({ R: risk, spread: FR.spread, prime: FR.prime, etoiles: S.etoiles || 0, cibleRR: CIB.length ? CIB[CIB.length - 1].rr : 2 });
+        } catch (err) { console.error('[frais]', err.message); }
+        const txtFrais = () => `spread ${fmt(FR.spread)}${FR.anormal ? ` (anormal : habituellement ${fmt(FR.typique)})` : ''} + prime du stop garanti ≈ ${fmt(FR.prime)} = ${DEC.cR.toFixed(2).replace('.', ',')}R`;
+        if (DEC && !DEC.ok) { await tg(`Pas de signal · ${nm} ${S.sens} : confirmé en M1, mais frais trop lourds : ${txtFrais()} pour un stop de ${fmt(risk)}. ${DEC.raison[0].toUpperCase() + DEC.raison.slice(1)}. Trade écarté.` + planManuel(e, sl, dir)); return; }
+        if (DEC && DEC.facteur < 1) { RF.facteur = Math.min(RF.facteur, DEC.facteur); RF.raisons.push('frais élevés'); }
         /* limite de perte du jour (base Upcomers 5 000 $ : 3 %) : pertes clôturées du jour + risque des trades encore ouverts + ce trade */
         /* annonce forte dans l'heure qui vient (ou il y a moins de 30 min) : pas de signal */
         const ann = (S.annonces || []).find(a => Date.now() >= a - 60 * 6e4 && Date.now() <= a + 30 * 6e4);
         if (ann) { await tg(`Pas de signal · ${nm} ${S.sens} : confirmé en M1, mais annonce forte à ${new Date(ann).toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit', timeZone: 'Indian/Reunion' })} (moins d'1 h). Trade écarté.` + planManuel(e, sl, dir)); return; }
         const LJ = limiteJour(RF.facteur);
         if (LJ.bloque) { await tg(`⛔ ${nm} ${S.sens} confirmé en M1, mais PAS DE SIGNAL : limite de perte du jour.\nBilan du jour ${LJ.perte.toFixed(1).replace('.', ',')} %, risque encore ouvert ${String(LJ.ouvert).replace('.', ',')} % : ce trade pourrait faire dépasser −2,5 %. Plus de trade aujourd'hui, compteur remis à zéro à minuit.`); return; }
-        const lotBase = lots && S.usd ? lots * (5000 / 100) / S.usd * RF.facteur : null;
+        const lotBase = lots && S.usd ? lots * (5000 / 100) / S.usd * RF.facteur * (FR ? risk / (risk + FR.spread) : 1) : null; /* ton compte : spread compris (pas de prime de stop garanti) */
         await tg([`${dir > 0 ? '🟢🟢 BUY NOW' : '🔴🔴 SELL NOW'} · ${S.symbole} · ${lotBase ? lotBase.toFixed(lotBase < 1 ? 3 : 2) + ' lot' : ''}${CONTRE ? ' · ⚠️ CONTRE-TENDANCE' : ''}`,
           `${nm} : ${dir > 0 ? 'ACHÈTE' : 'VENDS'} MAINTENANT à ≈ ${fmt(e)} · stop ${fmt(sl)}${lotBase ? ` (taille pour Upcomers 5 000 $, ${String(RF.facteur).replace('.', ',')} % de risque)` : ''}`, 'Confirmé en M1', '',
           `Entrée ≈ ${fmt(e)}`, `Stop ${fmt(sl)} (écart ${fmt(risk)})`,
@@ -248,10 +258,11 @@ function choch(B, from, k = 2) {
           `Confirmation : CHoCH M1 ${dir < 0 ? 'sous' : 'au-dessus de'} ${fmt(c1.lvl)} après ${dir < 0 ? 'le plus haut' : 'le plus bas'} ${fmt(c1.extreme)} · M3 ${c3 ? 'oui' : 'pas encore'} · M5 ${c5 ? 'oui' : 'pas encore'}.`,
           ...(noteLiq ? ['⚠️ ' + noteLiq] : []),
           ...(LJ.perte < 0 || LJ.ouvert ? [`Jour : ${LJ.perte.toFixed(1).replace('.', ',')} % clôturé, ${LJ.ouvert} % encore en risque (limite −2,5 %)`] : []),
+          ...(FR && DEC && (DEC.cR >= 0.1 || FR.anormal) ? [`💸 Frais : ${txtFrais()} → taille ajustée${DEC.note ? ' · ' + DEC.note : ''}`] : []),
           ...(S.confirmations || []).map(c => '• ' + c),
           SOURCE === 'OANDA' || SOURCE === 'Swissquote' || SOURCE === 'Capital.com' ? `Prix ${SOURCE} en temps réel : vérifie l\'écart avec ta plateforme avant d\'entrer.` : 'Prix Yahoo en différé : vérifie sur ta plateforme avant d\'entrer.'].join('\n'));
         /* enregistre le signal confirmé : le scanner le suit (TP, break-even, stop) et l'apprentissage l'utilise */
-        const rec = { ...S, gestion: SUIVI ? 'suivi' : 'partiels', be_r: BE_R, tp1_r: SUIVI && TP1_PART ? TP1_R : undefined, tp1_part: SUIVI && TP1_PART ? TP1_PART : undefined, cibles: SUIVI ? CIB : undefined, risque_facteur: RF.facteur, contre_trade: CONTRE ? (CONTRE.sens || 'tendance H4') : undefined, t: B[c1.i].t + 6e4, t_potentiel: S.t, entree: pr(e), stop: pr(sl), tp1: pr(tp1), tp2: SUIVI ? CIB[0].p : pr(tp2), tp3: SUIVI ? CIB[CIB.length - 1].p : pr(tp3 || tp2), lots: lots ? +lots.toFixed(lots < 1 ? 3 : 2) : S.lots, confirme: { m1: true, m3: !!c3, m5: !!c5 }, statut: 'ouvert', etapes: 0 };
+        const rec = { ...S, gestion: SUIVI ? 'suivi' : 'partiels', be_r: BE_R, tp1_r: SUIVI && TP1_PART ? TP1_R : undefined, tp1_part: SUIVI && TP1_PART ? TP1_PART : undefined, cibles: SUIVI ? CIB : undefined, risque_facteur: RF.facteur, frais: FR && DEC ? { spread: FR.spread, prime: +FR.prime.toPrecision(4), r: +DEC.cR.toFixed(3) } : undefined, contre_trade: CONTRE ? (CONTRE.sens || 'tendance H4') : undefined, t: B[c1.i].t + 6e4, t_potentiel: S.t, entree: pr(e), stop: pr(sl), tp1: pr(tp1), tp2: SUIVI ? CIB[0].p : pr(tp2), tp3: SUIVI ? CIB[CIB.length - 1].p : pr(tp3 || tp2), lots: lots ? +lots.toFixed(lots < 1 ? 3 : 2) : S.lots, confirme: { m1: true, m3: !!c3, m5: !!c5 }, statut: 'ouvert', etapes: 0 };
         delete rec.annonces;
         try { fs.mkdirSync(path.join('signals', 'confirmes'), { recursive: true }); fs.writeFileSync(path.join('signals', 'confirmes', String(S.cle).replace(/[^A-Za-z0-9._-]+/g, '_') + '_' + rec.t + '.json'), JSON.stringify(rec, null, 1)); } catch (err) { console.error(err.message); }
         try {

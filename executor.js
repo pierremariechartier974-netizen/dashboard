@@ -73,8 +73,10 @@ async function executeCapital(sig, plan, now) {
     fx = T0.devise === acc.devise ? 1 : T0.devise === 'EUR' && acc.devise === 'USD' ? eurusd : T0.devise === 'USD' && acc.devise === 'EUR' ? 1 / eurusd : 1;
     px = dir > 0 ? +T0.offer || plan.e : +T0.bid || plan.e; spr = T0.offer && T0.bid ? Math.abs(T0.offer - T0.bid) : 0;
     if (dir > 0 ? px <= stop : px >= stop) return { ok: false, msg: 'le prix a déjà dépassé le stop' };
+    if (essai === 1 && spr) stop = stop - dir * spr; /* le stop se déclenche sur le prix de sortie : un spread de marge pour ne pas sortir sur un simple écartement */
     R = Math.abs(px - stop);
-    T = await CAPX.taille(sig.epic, risque, R, fx);
+    let prime = 0; try { prime = require('./frais.js').cout(sig.epic, px, spr).prime; } catch (e) { }
+    T = await CAPX.taille(sig.epic, risque, R + prime, fx); /* perte au stop, prime du stop garanti comprise = risque prévu */
     /* marge : si la taille demande plus de 80 % de la marge disponible (levier limité, ex. crypto 2:1), on la réduit et on le signale */
     if (T.marge_pct && acc.dispo > 0) { const marge = T.taille * px * T.marge_pct / 100 * fx, maxi = acc.dispo * 0.8;
       if (marge > maxi) { const t2 = Math.floor(T.taille * maxi / marge / T.step + 1e-9) * T.step; notes.push(`taille réduite de ${T.taille} à ${+t2.toFixed(6)} : marge disponible insuffisante (levier limité sur ${sig.epic})`); T.taille = +t2.toFixed(6); } }
