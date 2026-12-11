@@ -62,8 +62,8 @@
       "depart": 5000,
       "risque_pct": 1,
       "max_risque_trade_pct": 1,
-      "perte_max_jour_pct": 2,
-      "perte_max_pct": 4.5,
+      "perte_max_jour_pct": 3,
+      "perte_max_pct": 6,
       "perte_max_type": "suiveuse",
       "fermer_avant_annonce_min": 10,
       "inverse_autorise": true,
@@ -84,7 +84,8 @@
           "WTI"
         ]
       },
-      "_regles": "compte Standard : rien d'ouvert ni de fermé à ±5 min d'une annonce forte (positions fermées 10 min avant) ; plafond suiveur 5 %, 3 %/jour (Base Camp) avec marge ; sens inverse autorisé avec la gestion contre-tendance (0,5 %, 50 % à 1R + BE, reste 1re cible)"
+      "_regles": "Alpine Standard : blocage et clôture à -3 % sur la journée (alerte), tolérance jusqu'à 6 % puis 9 % ; bot : 3 %/jour, plancher à 6 % ; cool-down jusqu'au lundi 14/12 inclus ; annonces : positions fermées 10 min avant (règle des ±5 min) ; sens inverse en gestion contre-tendance",
+      "pause_jusqu_au": "2026-12-14T23:59:00+04:00"
     }
   ]
 }
