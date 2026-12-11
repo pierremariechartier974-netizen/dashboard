@@ -1,53 +1,37 @@
 {
- "le": 1797003069294,
+ "le": 1797005770707,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 1.09,
+   "pic_couverture": 0.0,
    "reference": "24 h",
-   "titres_6h": 24,
-   "titres_24h": 90,
-   "escalade": 23,
-   "apaisement": 4,
-   "ton": 0.44,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "What is the UK planning against Argentina over the Falklands? Blocking Milei's oil sanctions - Nacionale",
-     "source": "Nacionale",
-     "date": "Fri, 11 Dec 2026 15:26:40 GMT"
-    },
-    {
-     "titre": "UK Drafts Retaliatory Legislation Against Argentina Over Sea Lion Oil Field Sanctions Threat - Wisevoter",
-     "source": "Wisevoter",
-     "date": "Fri, 11 Dec 2026 14:51:00 GMT"
-    },
-    {
-     "titre": "Ukraine confirms strike on oil refinery at Russia's Ust-Luga port - RBC-Ukraine",
-     "source": "RBC-Ukraine",
-     "date": "Fri, 11 Dec 2026 14:50:43 GMT"
-    },
-    {
-     "titre": "Iran’s Measures to Break the Blockade - WANA News Agency",
-     "source": "WANA News Agency",
-     "date": "Fri, 11 Dec 2026 14:44:26 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.31,
+   "pic_couverture": 1.66,
    "reference": "24 h",
-   "titres_6h": 14,
-   "titres_24h": 46,
-   "escalade": 14,
+   "titres_6h": 16,
+   "titres_24h": 45,
+   "escalade": 16,
    "apaisement": 8,
-   "ton": 0.21,
+   "ton": 0.27,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Q&A: Watches of Switzerland boss on gold prices, tariffs and a resilient luxury customer - Retail Week",
+     "source": "Retail Week",
+     "date": "Fri, 11 Dec 2026 15:41:15 GMT"
+    },
     {
      "titre": "Bets on Trump tariff U-turn slash cost of aluminum for US buyers - Mining.com",
      "source": "Mining.com",
@@ -62,11 +46,6 @@
      "titre": "Will a mysterious disease create 'superhumans' and gold prices jump 40%? Baba Vanga's... - Moneycontrol.com",
      "source": "Moneycontrol.com",
      "date": "Fri, 11 Dec 2026 14:05:29 GMT"
-    },
-    {
-     "titre": "What was the most significant geopolitical event of 2026? - Britain’s World",
-     "source": "Britain’s World",
-     "date": "Fri, 11 Dec 2026 14:00:04 GMT"
     }
    ],
    "source": "Google News"
@@ -74,34 +53,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "extrême",
-   "pic_couverture": 3.6,
+   "pic_couverture": 4.55,
    "reference": "24 h",
-   "titres_6h": 42,
-   "titres_24h": 77,
-   "escalade": 36,
+   "titres_6h": 44,
+   "titres_24h": 73,
+   "escalade": 42,
    "apaisement": 7,
-   "ton": 0.49,
+   "ton": 0.57,
    "sens_probable": -1,
    "titres": [
     {
-     "titre": "EU rules out compromises on European security in Ukraine peace talks - Anadolu Ajansı",
-     "source": "Anadolu Ajansı",
-     "date": "Fri, 11 Dec 2026 15:23:03 GMT"
+     "titre": "US envoy says ‘considerable’ work remains on Ukraine - Arab News",
+     "source": "Arab News",
+     "date": "Fri, 11 Dec 2026 16:02:30 GMT"
     },
     {
-     "titre": "Ukraine Facility: Council approves a tenth payment of just under €3 billion to support Kyiv’s recovery and modernisation - PubAffairs Bruxelles",
-     "source": "PubAffairs Bruxelles",
-     "date": "Fri, 11 Dec 2026 15:12:42 GMT"
+     "titre": "What Russia’s War Is Doing to Nature, Through a Dolphin’s Eyes - UNITED24 Media",
+     "source": "UNITED24 Media",
+     "date": "Fri, 11 Dec 2026 15:58:08 GMT"
     },
     {
-     "titre": "5. Russia's Military Maps Paint a Misleading Picture of the Ukraine War - Crude Oil Prices Today | OilPrice.com",
-     "source": "Crude Oil Prices Today | OilPrice.com",
-     "date": "Fri, 11 Dec 2026 15:00:00 GMT"
+     "titre": "EU sanctions Russia's banks, soldiers and athletes as Bulgaria lifts veto - Euronews.com",
+     "source": "Euronews.com",
+     "date": "Fri, 11 Dec 2026 15:54:19 GMT"
     },
     {
-     "titre": "Kushner says no final commitments made on Ukraine security guarantees after Brussels talks - Anadolu Ajansı",
-     "source": "Anadolu Ajansı",
-     "date": "Fri, 11 Dec 2026 14:57:00 GMT"
+     "titre": "EU ambassadors agree on 22nd package of Russia sanctions - The Kyiv Independent",
+     "source": "The Kyiv Independent",
+     "date": "Fri, 11 Dec 2026 15:50:21 GMT"
     }
    ],
    "source": "Google News"
@@ -109,34 +88,34 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 1.38,
+   "pic_couverture": 1.54,
    "reference": "24 h",
-   "titres_6h": 17,
-   "titres_24h": 54,
-   "escalade": 13,
-   "apaisement": 1,
-   "ton": 0.44,
+   "titres_6h": 18,
+   "titres_24h": 53,
+   "escalade": 14,
+   "apaisement": 2,
+   "ton": 0.41,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "What Russia’s War Is Doing to Nature, Through a Dolphin’s Eyes - UNITED24 Media",
+     "source": "UNITED24 Media",
+     "date": "Fri, 11 Dec 2026 15:58:08 GMT"
+    },
+    {
+     "titre": "Neutral Nations Extend Conscription and Ease Deployment Rules - 조선일보",
+     "source": "조선일보",
+     "date": "Fri, 11 Dec 2026 15:51:24 GMT"
+    },
+    {
+     "titre": "Russia's population is shrinking at record rates - Прямий",
+     "source": "Прямий",
+     "date": "Fri, 11 Dec 2026 15:47:59 GMT"
+    },
     {
      "titre": "The Main Intelligence Directorate explained why Russia has classified demographic data even at the regional level - LIGA.net",
      "source": "LIGA.net",
      "date": "Fri, 11 Dec 2026 14:57:22 GMT"
-    },
-    {
-     "titre": "EU Weighs Tourist Visa Ban for 140M Russians as France, Italy and Spain Resist Tougher Sanctions - Kyiv Post",
-     "source": "Kyiv Post",
-     "date": "Fri, 11 Dec 2026 14:07:56 GMT"
-    },
-    {
-     "titre": "German public cools on Merz foreign policy, calls for changes on Ukraine, Middle East - Anadolu Ajansı",
-     "source": "Anadolu Ajansı",
-     "date": "Fri, 11 Dec 2026 13:17:31 GMT"
-    },
-    {
-     "titre": "Escalating war, harsh winter and constant fear – we need peace now - United Nations in Ukraine",
-     "source": "United Nations in Ukraine",
-     "date": "Fri, 11 Dec 2026 13:01:17 GMT"
     }
    ],
    "source": "Google News"
@@ -144,29 +123,71 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 1.55,
    "reference": "24 h",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 33,
+   "titres_24h": 97,
+   "escalade": 5,
+   "apaisement": 1,
+   "ton": 0.07,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Lummis bill: ETF issuers must hold fork assets 180 days - 99Bitcoins",
+     "source": "99Bitcoins",
+     "date": "Fri, 11 Dec 2026 16:07:10 GMT"
+    },
+    {
+     "titre": "SEC staff grants no-action relief for Fiat Chain’s ‘use it or lose it’ WIT token - Cryptonews",
+     "source": "Cryptonews",
+     "date": "Fri, 11 Dec 2026 16:06:03 GMT"
+    },
+    {
+     "titre": "Austrian Regulator Targets Crypto Market Abuse and Unlicensed Platforms in 2027 - Finance Magnates",
+     "source": "Finance Magnates",
+     "date": "Fri, 11 Dec 2026 15:36:17 GMT"
+    },
+    {
+     "titre": "Israel Crypto Reforms Face Uncertainty As Eisenkot Takes Office - Coinpedia",
+     "source": "Coinpedia",
+     "date": "Fri, 11 Dec 2026 15:19:34 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 0.64,
    "reference": "24 h",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 10,
+   "titres_24h": 57,
+   "escalade": 18,
+   "apaisement": 4,
+   "ton": 0.61,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "US Trade Representative Targets South Korean Cars, Alleging \"Chinese Parts Origin Laundering\"…Pressure via Targeted Tariffs - BigGo Finance",
+     "source": "BigGo Finance",
+     "date": "Fri, 11 Dec 2026 15:32:10 GMT"
+    },
+    {
+     "titre": "China’s growing retaliatory toolkit - Brookings",
+     "source": "Brookings",
+     "date": "Fri, 11 Dec 2026 14:46:45 GMT"
+    },
+    {
+     "titre": "“Korean Cars Make Money in the U.S. by Laundering Chinese Parts”... U.S. Trade Representative Makes a Case for “Targeted Tariffs” - 파이낸셜뉴스",
+     "source": "파이낸셜뉴스",
+     "date": "Fri, 11 Dec 2026 14:25:53 GMT"
+    },
+    {
+     "titre": "Sanctions-hit Russia looks to expand reach in China’s rescue helicopter market - The Star",
+     "source": "The Star",
+     "date": "Fri, 11 Dec 2026 14:23:00 GMT"
+    }
+   ],
    "source": "Google News"
   }
  },
@@ -243,6 +264,10 @@
    {
     "t": 1797003069294,
     "c6": 24
+   },
+   {
+    "t": 1797005770707,
+    "c6": 0
    }
   ],
   "XAUUSD": [
@@ -317,6 +342,10 @@
    {
     "t": 1797003069294,
     "c6": 14
+   },
+   {
+    "t": 1797005770707,
+    "c6": 16
    }
   ],
   "EURUSD": [
@@ -391,6 +420,10 @@
    {
     "t": 1797003069294,
     "c6": 42
+   },
+   {
+    "t": 1797005770707,
+    "c6": 44
    }
   ],
   "GER40": [
@@ -465,6 +498,10 @@
    {
     "t": 1797003069294,
     "c6": 17
+   },
+   {
+    "t": 1797005770707,
+    "c6": 18
    }
   ],
   "BTCUSD": [
@@ -539,6 +576,10 @@
    {
     "t": 1797003069294,
     "c6": 0
+   },
+   {
+    "t": 1797005770707,
+    "c6": 33
    }
   ],
   "AUDUSD": [
@@ -613,6 +654,10 @@
    {
     "t": 1797003069294,
     "c6": 0
+   },
+   {
+    "t": 1797005770707,
+    "c6": 10
    }
   ]
  }
