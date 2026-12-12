@@ -9,6 +9,9 @@ const DIR = 'signals', HIST = path.join(DIR, 'history.json'), STAT = path.join(D
 fs.mkdirSync(DIR, { recursive: true });
 const hist = fs.existsSync(HIST) ? JSON.parse(fs.readFileSync(HIST, 'utf8')) : [];
 const now = IN.maintenant || Date.now();
+/* alerte TradingView (workflow alerte-tv) : { sym, prix, sens, texte } → analyse de cette seule zone, rien d'autre */
+const TV = process.env.ALERTE_TV ? (() => { try { return JSON.parse(process.env.ALERTE_TV); } catch (e) { return null; } })() : null;
+const TVR = [];
 /* base des signaux : compte Upcomers 5 000 $ (1 % de risque par trade, perte nette maximale 2,5 % par jour) */
 const BASE = { nom: 'Upcomers 5 000 $', cap: 5000, perte_max_jour_pct: 2.5 };
 const CFG = { XAUUSD: { name: 'Or', cap: BASE.cap, acct: BASE.nom, cs: 100, curs: ['USD'] }, EURUSD: { name: 'EUR/USD', cap: BASE.cap, acct: BASE.nom, cs: 100000, curs: ['EUR', 'USD'] },
@@ -246,7 +249,7 @@ function openings(msgs) {
    Épisode de zone (ETAT ep|actif|type|bas|haut) : ouvert à l'entrée, fermé quand le prix sort de la zone (réaction > 0,5 ATR H1) ou la casse.
    Une zone qui recoupe un épisode ouvert, ou fermé depuis moins de 3 h, ne redéclenche rien. */
 function zoneAlerts(msgs, status) {
-  for (const sym of IN.actifs_scannes || []) {
+  for (const sym of TV ? [TV.sym] : IN.actifs_scannes || []) {
     const X = sdFor(sym); if (!X || !X.sd) continue;
     const A = IN.actifs[sym]; if (!A || now - A.m5[A.m5.length - 1][0] > 40 * 60e3) continue;
     const { sd, P, d } = X, a = sd.atr, C = CFG[sym], ctx = IN.contexte && IN.contexte.actifs ? IN.contexte.actifs[sym] : null;
@@ -262,9 +265,12 @@ function zoneAlerts(msgs, status) {
     const asie = {}; sd.liq.forEach(q => { if (q.name === 'AH' || q.name === 'AL') asie[q.name] = q.p; });
     /* 2. entrée dans une nouvelle zone */
     for (const z of sd.zones) {
-      const sup = z.type === 'supply', inside = P >= z.lo - 0.05 * a && P <= z.hi + 0.05 * a;
-      if (!inside || actif(z.type, z.lo, z.hi)) continue;
-      const dirZ = sup ? -1 : 1, FB = ENGINE.fibCheck(z, dirZ, sd); if (z.flip && !FB.hit) continue;
+      const tol = TV ? 0.3 * a : 0.05 * a, dedans = x => x != null && x >= z.lo - tol && x <= z.hi + tol;
+      const sup = z.type === 'supply', inside = TV && TV.prix != null ? dedans(TV.prix) || (Math.abs(P - TV.prix) < 0.5 * a && dedans(P)) : dedans(P);
+      if (!inside) continue;
+      const nomZ = `${z.flip ? 'zone flip' : sup ? 'supply' : 'demand'} ${z.tf} ${fmt(z.lo, d)}–${fmt(z.hi, d)}`;
+      if (actif(z.type, z.lo, z.hi)) { if (TV) TVR.push(`${nomZ} : déjà signalée, la veille M1 est en cours ou vient de se terminer.`); continue; }
+      const dirZ = sup ? -1 : 1, FB = ENGINE.fibCheck(z, dirZ, sd); if (z.flip && !FB.hit) { if (TV) TVR.push(`${nomZ} : zone flip hors du retracement Fibonacci 50–88,6 %.`); continue; }
       const h1b = toBars(A.h1 || []), b4 = h1b.length > 200 ? ENGINE.lastBOS(SDO.resample(h1b, 4), 2) : 0, I = h1b.length > 200 ? ENGINE.htf(h1b, SDO.resample(h1b, 4)) : null;
       const IMz = ENGINE.intermarket(sym, toBars(A.m5), dirZ, null, CORR), bz = ctx && ctx.biais ? ctx.biais.score : 0;
       const gz = ctx && ctx.gamma ? ctx.gamma.murs.find(w => (sup ? w.name[0] === 'R' : w.name[0] === 'S') && w.prix >= z.lo - 0.15 * sd.atrD && w.prix <= z.hi + 0.15 * sd.atrD) : null;
@@ -272,9 +278,10 @@ function zoneAlerts(msgs, status) {
       const FZ = ({ vpin_eleve: VPz && VPz.pct >= 0.8 ? 1 : 0, flux_aligne: VPz && VPz.desequilibre * dirZ >= 0.08 ? 1 : 0, flux_contre: VPz && VPz.desequilibre * dirZ <= -0.08 ? 1 : 0, zone_h4: z.tf === 'H4' ? 1 : 0, zone_h1_h4: z.multi ? 1 : 0, zone_fraiche: z.fresh ? 1 : 0, zone_fvg: z.fvg ? 1 : 0, zone_fib: FB.hit ? 1 : 0, htf_aligne: b4 === dirZ ? 1 : 0, htf_contre: b4 === -dirZ ? 1 : 0,
         ema50_h1_aligne: I ? (dirZ > 0 ? P > I.ema50 : P < I.ema50) ? 1 : 0 : 0, ema200_h1_aligne: I ? (dirZ > 0 ? P > I.ema200 : P < I.ema200) ? 1 : 0 : 0, inter_aligne: IMz.aligne, inter_contre: IMz.contre, biais_macro_aligne: bz * dirZ >= 0.35 ? 1 : 0, gamma_confluence: gz ? 1 : 0, achat: dirZ > 0 ? 1 : 0, zone_flip: z.flip ? 1 : 0 });
       const ETz = ENGINE.etoiles(FZ);
-      if (ETz.n < MIN_ETOILES) continue;
+      if (ETz.n < MIN_ETOILES) { if (TV) TVR.push(`${nomZ} : note ${ETz.n}/5 seulement (minimum ${MIN_ETOILES}/5)${ETz.raisons.length ? ' : ' + ETz.raisons.join(', ') : ''}.`); continue; }
       /* contre la structure H4 : zone signalée en CONTRE-TENDANCE (gestion rapide à 0,5 %) tant que l'apprentissage ne l'a pas coupée */
-      if (FZ.htf_contre && !CONTRE_ACTIF) continue;
+      if (FZ.htf_contre && !CONTRE_ACTIF) { if (TV) TVR.push(`${nomZ} : contre la structure H4 (contre-tendance coupée par l'apprentissage).`); continue; }
+      if (TV) TV.ok = true;
       ETAT[`ep|${sym}|${z.type}|${z.lo.toFixed(d)}|${z.hi.toFixed(d)}`] = { entree: now };
       /* plan de référence : stop au-delà de la zone, cibles sur la liquidité opposée (la veille resserre le stop sur la structure M1) */
       const stop = sup ? z.hi + 0.1 * a : z.lo - 0.1 * a, risk = Math.abs(P - stop);
@@ -286,6 +293,7 @@ function zoneAlerts(msgs, status) {
       const plus = [z.fresh ? 'zone fraîche' : `retestée ${z.touches}×`, z.fvg ? 'FVG' : null, z.multi ? 'vue en H1 et H4' : null,
         FB.hit ? (FB.ote ? 'OTE Fibonacci 61,8–78,6 %' : 'retracement Fibonacci 50–88,6 %') : null,
         [asie.AH, asie.AL].some(p => p && p >= z.lo - 0.25 * a && p <= z.hi + 0.25 * a) ? 'alignée sur le haut/bas asiatique' : null, gz ? 'confluence gamma' : null].filter(Boolean);
+      if (TV) msgs.push(`📈 Ton alerte TradingView (« ${String(TV.texte || '').slice(0, 120)} ») : ✅ PERTINENTE${TV.sens && TV.sens !== sens ? ` — attention, tu parlais d'un ${TV.sens.toLowerCase()}, la zone donne un${sens === 'VENTE' ? 'e' : ''} ${sens.toLowerCase()}` : ''}. Détails ci-dessous, la veille M1 démarre.`);
       msgs.push([`📍 ${sym} · ${sens} · ${lots.toFixed(lots < 1 ? 3 : 2)} lot (si entrée à la zone) · DANS LA ZONE ${ETz.txt}${FZ.htf_contre ? ' · ⚠️ CONTRE-TENDANCE' : ''}`, `ATTENTE DE CONFIRMATION : ne rentre pas encore.`, ...canauxZone(sym, dirZ > 0 ? 'ACHAT' : 'VENTE').map(l => '📡 ' + l), ...(GEO[sym] && ['élevé', 'extrême'].includes(GEO[sym].niveau) ? [geoTxt(GEO[sym]) + (GEO[sym].sens_probable && GEO[sym].sens_probable * dirZ < 0 ? ' · CONTRE cette zone' : ''), geoTitre(GEO[sym])].filter(Boolean) : []), ...(FZ.htf_contre ? [`⚠️ Contre la structure H4 : trade plus risqué. Si confirmé : 0,5 % de risque, 50 % fermés à 1R + break-even, le reste à la 1re cible.`] : []), '',
         `${z.flip ? 'Zone flip ' + z.tf + ' (' + (sup ? 'résistance' : 'support') + ')' : (sup ? 'Supply ' : 'Demand ') + z.tf} ${fmt(z.lo, d)} – ${fmt(z.hi, d)}, prix ${fmt(P, d)}`,
         `Note ${ETz.n}/5 : ${ETz.raisons.join(', ')}`, plus.length ? 'Atouts : ' + plus.join(', ') : '', ...IMz.lignes.map(l => '◦ ' + l), ...(VPz ? [`◦ VPIN ${fmt(VPz.vpin, 2)} (${Math.round(VPz.pct * 100)}e percentile sur 3 j${VPz.pct >= 0.8 ? ', flux informé élevé' : ''}) · flux sur 1 h : ${VPz.desequilibre > 0.08 ? 'acheteurs agressifs dominants' : VPz.desequilibre < -0.08 ? 'vendeurs agressifs dominants' : 'équilibré'}`] : []),
@@ -336,7 +344,38 @@ function briefing(msgs) {
   if (lines.length > 3) { msgs.unshift(lines.join('\n')); ETAT[key] = now; }
 }
 
+async function lancerVeilles() {
+  for (const s of POTS) {
+    if (!process.env.GITHUB_TOKEN || !process.env.GITHUB_REPOSITORY) { console.error('[veille] pas de jeton GitHub'); continue; }
+    const sig = { ...s, type: s.type || 'SDO', annonces: (IN.annonces || []).filter(e => e.imp === 'High' && CFG[s.symbole].curs.includes(e.cur) && e.t > now - 30 * 6e4 && e.t < Math.max(now + 3 * 36e5, s.fin_veille || 0) + 36e5).map(e => e.t), eurusd: IN.contexte && IN.contexte.actifs && IN.contexte.actifs.EURUSD ? IN.contexte.actifs.EURUSD.prix_reference : 1.08 };
+    try { const r = await fetch(`https://api.github.com/repos/${process.env.GITHUB_REPOSITORY}/actions/workflows/veille.yml/dispatches`, { method: 'POST', headers: { authorization: 'Bearer ' + process.env.GITHUB_TOKEN, accept: 'application/vnd.github+json', 'content-type': 'application/json' }, body: JSON.stringify({ ref: 'main', inputs: { signal: JSON.stringify(sig) } }) }); console.error('[veille]', s.symbole, r.status); } catch (e) { console.error('[veille]', e.message); }
+  }
+}
+
+/* alerte TradingView : verdict sur la zone de l'alerte ; si pertinente, message de zone + veille M1 (même filtres que le scan) */
+async function modeTV() {
+  const msgs = [], status = { actifs: {} };
+  if (!TV || !TV.sym || !CFG[TV.sym]) { await tg(`📈 Alerte TradingView reçue (« ${String((TV && TV.texte) || '').slice(0, 150)} ») mais je n'ai pas reconnu l'actif. Actifs suivis : ${Object.keys(CFG).join(', ')}.`); return; }
+  const X = sdFor(TV.sym), A = IN.actifs[TV.sym];
+  if (!X || !X.sd || !A || !A.m5 || !A.m5.length || now - A.m5[A.m5.length - 1][0] > 40 * 60e3) { await tg(`📈 Alerte TradingView sur ${TV.sym} : pas de cotation récente (marché fermé ?), analyse impossible pour l'instant.`); return; }
+  try { zoneAlerts(msgs, status); } catch (e) { console.error('[tv]', e.message); }
+  if (!TV.ok) {
+    const { sd, P, d } = X, a = sd.atr, ref = TV.prix || P;
+    const proches = sd.zones.map(z => ({ z, dist: ref < z.lo ? z.lo - ref : ref > z.hi ? ref - z.hi : 0 })).sort((x, y) => x.dist - y.dist).slice(0, 3);
+    const liq = sd.liq.filter(q => Math.abs(q.p - ref) <= 0.5 * a).map(q => `${q.name} ${fmt(q.p, d)}`);
+    msgs.push([`📈 Ton alerte TradingView (« ${String(TV.texte || '').slice(0, 120)} ») : ❌ PAS PERTINENTE pour la méthode SDO, pas de veille lancée.`,
+      `${CFG[TV.sym].name} ${fmt(P, d)}${TV.prix ? ` (alerte à ${fmt(TV.prix, d)})` : ''}`,
+      ...(TVR.length ? TVR.map(r => '• ' + r) : ['• Aucune zone supply/demand H1/H4 à ce niveau (tolérance 0,3 ATR H1).']),
+      liq.length ? `Liquidité à proximité : ${liq.join(' · ')} (risque de mèche avant la réaction)` : '',
+      proches.length ? 'Zones les plus proches : ' + proches.map(({ z, dist }) => `${z.type} ${z.tf} ${fmt(z.lo, d)}–${fmt(z.hi, d)}${z.fresh ? ' fraîche' : ` (${z.touches}× testée)`}${z.fvg ? ' FVG' : ''} à ${(dist / a).toFixed(1).replace('.', ',')} ATR`).join(' · ') : ''].filter(Boolean).join('\n'));
+  }
+  for (const m of msgs) await tg(m);
+  await lancerVeilles();
+  fs.writeFileSync(ETAT_F, JSON.stringify(ETAT)); /* l'épisode de zone est mémorisé : le scan ne relancera pas la même veille */
+}
+
 (async () => {
+  if (TV) return modeTV();
   const status = { le: now, fenetre: IN.fenetre, setups: IN.setups !== false, actifs: {}, sources: Object.fromEntries(Object.entries(IN.actifs || {}).map(([k, v]) => [k, v.source || 'Yahoo'])) }, msgs = [];
   /* signaux confirmés par la veille (fichiers écrits par veille.js) */
   const CF = path.join(DIR, 'confirmes');
@@ -379,11 +418,7 @@ function briefing(msgs) {
   try { const EX = require('./executor.js'); if (EX.ready()) for (const s of toBE) { const n = await EX.breakEven(s.cle); if (n) msgs.push(`${CFG[s.symbole].name} ${s.sens} : TP1 atteint, stop déplacé au point d'entrée sur ${n} position(s) du compte ${EX.CONF.compte_reel ? 'réel' : 'démo'}.`); } } catch (e) { msgs.push('Break-even automatique impossible : ' + e.message); }
   for (const m of msgs) await tg(m);
   /* lance la veille M5 / M3 / M1 pour chaque setup potentiel (workflow veille.yml) */
-  for (const s of POTS) {
-    if (!process.env.GITHUB_TOKEN || !process.env.GITHUB_REPOSITORY) { console.error('[veille] pas de jeton GitHub'); continue; }
-    const sig = { ...s, type: s.type || 'SDO', annonces: (IN.annonces || []).filter(e => e.imp === 'High' && CFG[s.symbole].curs.includes(e.cur) && e.t > now - 30 * 6e4 && e.t < Math.max(now + 3 * 36e5, s.fin_veille || 0) + 36e5).map(e => e.t), eurusd: IN.contexte && IN.contexte.actifs && IN.contexte.actifs.EURUSD ? IN.contexte.actifs.EURUSD.prix_reference : 1.08 };
-    try { const r = await fetch(`https://api.github.com/repos/${process.env.GITHUB_REPOSITORY}/actions/workflows/veille.yml/dispatches`, { method: 'POST', headers: { authorization: 'Bearer ' + process.env.GITHUB_TOKEN, accept: 'application/vnd.github+json', 'content-type': 'application/json' }, body: JSON.stringify({ ref: 'main', inputs: { signal: JSON.stringify(sig) } }) }); console.error('[veille]', s.symbole, r.status); } catch (e) { console.error('[veille]', e.message); }
-  }
+  await lancerVeilles();
   const closed = hist.filter(h => h.statut === 'clos' && h.issue !== 'expiré');
   status.stats = { signaux: hist.length, clos: closed.length, gagnants: closed.filter(h => h.r > 0).length, r_total: +closed.reduce((a, h) => a + h.r, 0).toFixed(2) };
   fs.writeFileSync(HIST, JSON.stringify(hist.slice(-500), null, 1));

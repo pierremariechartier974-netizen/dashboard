@@ -57,6 +57,8 @@ check('démo alignée sur le suivi : TP1 au prix du signal, TP1 encaissé au mar
   check('comptes cTrader : branchés sur la veille (ordres) et le scan (stops, fermetures, contrôles)', /CTX\.executer\(rec/.test(V) && /CTX\.deplacer\(s\.cle, s\.t/.test(SC) && /CTX\.fermer\(s\.cle, s\.t\)/.test(SC) && /CTX\.controles\(/.test(SC) && /perteJour > limJour/.test(CC) && /plancher/.test(CC));
   check('comptes cTrader : module chargeable', (() => { try { require(path.join(RACINE, 'ctrader_comptes.js')); return true; } catch (e) { return false; } })()); }
 check('canaux Telegram : lecture chiffrée (dépôt public), confluences dans les alertes, jamais exécutés', /Fernet/.test(lire('canaux.py')) && !/print\(.*texte/.test(lire('canaux.py')) && /python canaux\.py/.test(lire('scan_boucle.sh')) && /canauxZone\(sym/.test(SC) && /canauxOuverts\(msgs\)/.test(SC) && !/canaux/.test(lire('executor.js')) && !/canaux/.test(lire('ctrader_comptes.js')));
+{ const W = lire('.github/workflows/alerte-tv.yml');
+  check('alertes TradingView : verdict + veille si pertinente, texte jamais injecté dans le shell', /if \(TV\) return modeTV\(\)/.test(SC) && /TVR\.push/.test(SC) && /MESSAGE: \$\{\{ github\.event\.client_payload\.message/.test(W) && !/run:[^\n]*client_payload/.test(W) && fs.existsSync(path.join(RACINE, 'relais-tradingview', 'worker.js')) && fs.existsSync(path.join(RACINE, 'alerte_tv.js'))); }
 check('scan : pas de journée Fed bloquée', !/nyDay\(e\.t\) === nyDay\(now\)/.test(SC));
 check('veille : 60 min avant / 30 min après', /a - 60 \* 6e4 && Date\.now\(\) <= a \+ 30 \* 6e4/.test(V));
 check('démo : 60 min avant / 30 min après', /a - 60 \* 6e4 && now <= a \+ 30 \* 6e4/.test(EX));
