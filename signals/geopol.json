@@ -1,37 +1,37 @@
 {
- "le": 1797048953182,
+ "le": 1797051656832,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 1.04,
+   "pic_couverture": 0.88,
    "reference": "7 j",
-   "titres_6h": 13,
-   "titres_24h": 93,
-   "escalade": 28,
-   "apaisement": 3,
-   "ton": 0.66,
+   "titres_6h": 11,
+   "titres_24h": 94,
+   "escalade": 24,
+   "apaisement": 1,
+   "ton": 0.68,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "U.S. Tightens Grip on Iran: Tanker Struck in the Gulf as Blockade Aims to Zero Out Crude Exports - Focus On Africa",
+     "source": "Focus On Africa",
+     "date": "Sat, 12 Dec 2026 04:15:25 GMT"
+    },
     {
      "titre": "Two Oil Tankers Explode After Hitting Mines in Hormuz Strait - Dailyhunt",
      "source": "Dailyhunt",
      "date": "Sat, 12 Dec 2026 02:25:14 GMT"
     },
     {
+     "titre": "Iran strikes Fujairah oil zone as UAE intercepts missiles and shifts schools online - News On AIR",
+     "source": "News On AIR",
+     "date": "Sat, 12 Dec 2026 01:58:30 GMT"
+    },
+    {
      "titre": "Oil falls to lowest level since August amid US economy slowdown concerns - Business Standard",
      "source": "Business Standard",
      "date": "Sat, 12 Dec 2026 01:52:40 GMT"
-    },
-    {
-     "titre": "US blockade pushes Iran towards oil crisis, raises concerns over Strait of Hormuz: Report | World News - Hindustan Times",
-     "source": "Hindustan Times",
-     "date": "Sat, 12 Dec 2026 01:25:31 GMT"
-    },
-    {
-     "titre": "Iran war live: Oil prices plunge more than 6% to lowest levels since August - Arabian Business",
-     "source": "Arabian Business",
-     "date": "Sat, 12 Dec 2026 00:56:42 GMT"
     }
    ],
    "source": "Google News"
@@ -39,13 +39,13 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.34,
+   "pic_couverture": 0.23,
    "reference": "7 j",
-   "titres_6h": 3,
-   "titres_24h": 49,
-   "escalade": 6,
+   "titres_6h": 2,
+   "titres_24h": 48,
+   "escalade": 5,
    "apaisement": 2,
-   "ton": 0.31,
+   "ton": 0.25,
    "sens_probable": 0,
    "titres": [
     {
@@ -74,13 +74,13 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.52,
+   "pic_couverture": 0.49,
    "reference": "7 j",
-   "titres_6h": 20,
+   "titres_6h": 19,
    "titres_24h": 92,
-   "escalade": 39,
-   "apaisement": 28,
-   "ton": 0.15,
+   "escalade": 34,
+   "apaisement": 27,
+   "ton": 0.1,
    "sens_probable": 0,
    "titres": [
     {
@@ -109,9 +109,9 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.6,
+   "pic_couverture": 0.41,
    "reference": "7 j",
-   "titres_6h": 6,
+   "titres_6h": 4,
    "titres_24h": 58,
    "escalade": 2,
    "apaisement": 2,
@@ -124,6 +124,11 @@
      "date": "Sat, 12 Dec 2026 03:42:00 GMT"
     },
     {
+     "titre": "The German village that slashed its energy bills - DW.com",
+     "source": "DW.com",
+     "date": "Sat, 12 Dec 2026 01:56:44 GMT"
+    },
+    {
      "titre": "Australia: The political significance of the SEP’s election campaign in Victoria - World Socialist Web Site",
      "source": "World Socialist Web Site",
      "date": "Sat, 12 Dec 2026 01:52:22 GMT"
@@ -132,11 +137,6 @@
      "titre": "Ex-British Diplomat Shows Everyday Life In Tehran Amid US Claims Of Iran's Economic Crisis - The Times of India",
      "source": "The Times of India",
      "date": "Sat, 12 Dec 2026 00:52:01 GMT"
-    },
-    {
-     "titre": "Born from Russia’s invasion: Ukrainian developer turns Kyiv’s air defence crisis into video game (VIDEO) - Malay Mail",
-     "source": "Malay Mail",
-     "date": "Fri, 11 Dec 2026 23:00:52 GMT"
     }
    ],
    "source": "Google News"
@@ -144,13 +144,13 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.26,
+   "pic_couverture": 0.27,
    "reference": "7 j",
    "titres_6h": 6,
    "titres_24h": 94,
-   "escalade": 2,
-   "apaisement": 3,
-   "ton": -0.03,
+   "escalade": 1,
+   "apaisement": 1,
+   "ton": 0.0,
    "sens_probable": 0,
    "titres": [
     {
@@ -169,9 +169,9 @@
      "date": "Sat, 12 Dec 2026 00:32:05 GMT"
     },
     {
-     "titre": "Blockchain.com Secures Full SEC Registration to Expand Regulated Crypto Trading in Nigeria - Cryptonews.net",
-     "source": "Cryptonews.net",
-     "date": "Sat, 12 Dec 2026 00:04:28 GMT"
+     "titre": "Why Bitwise Is Publishing Its ETF Addresses - CoinDesk",
+     "source": "CoinDesk",
+     "date": "Sat, 12 Dec 2026 00:05:08 GMT"
     }
    ],
    "source": "Google News"
@@ -179,13 +179,13 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.32,
+   "pic_couverture": 0.21,
    "reference": "7 j",
-   "titres_6h": 3,
+   "titres_6h": 2,
    "titres_24h": 42,
-   "escalade": 11,
-   "apaisement": 1,
-   "ton": 0.67,
+   "escalade": 10,
+   "apaisement": 0,
+   "ton": 0.77,
    "sens_probable": 0,
    "titres": [
     {
@@ -357,6 +357,10 @@
    {
     "t": 1797048953182,
     "c6": 13
+   },
+   {
+    "t": 1797051656832,
+    "c6": 11
    }
   ],
   "XAUUSD": [
@@ -503,6 +507,10 @@
    {
     "t": 1797048953182,
     "c6": 3
+   },
+   {
+    "t": 1797051656832,
+    "c6": 2
    }
   ],
   "EURUSD": [
@@ -649,6 +657,10 @@
    {
     "t": 1797048953182,
     "c6": 20
+   },
+   {
+    "t": 1797051656832,
+    "c6": 19
    }
   ],
   "GER40": [
@@ -795,6 +807,10 @@
    {
     "t": 1797048953182,
     "c6": 6
+   },
+   {
+    "t": 1797051656832,
+    "c6": 4
    }
   ],
   "BTCUSD": [
@@ -940,6 +956,10 @@
    },
    {
     "t": 1797048953182,
+    "c6": 6
+   },
+   {
+    "t": 1797051656832,
     "c6": 6
    }
   ],
@@ -1087,6 +1107,10 @@
    {
     "t": 1797048953182,
     "c6": 3
+   },
+   {
+    "t": 1797051656832,
+    "c6": 2
    }
   ]
  }
