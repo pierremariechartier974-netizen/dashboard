@@ -1,16 +1,16 @@
 {
- "le": 1797038162605,
+ "le": 1797040851276,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.73,
-   "reference": "24 h",
-   "titres_6h": 17,
-   "titres_24h": 87,
-   "escalade": 29,
+   "pic_couverture": 1.27,
+   "reference": "7 j",
+   "titres_6h": 15,
+   "titres_24h": 86,
+   "escalade": 28,
    "apaisement": 3,
-   "ton": 0.65,
+   "ton": 0.68,
    "sens_probable": 0,
    "titres": [
     {
@@ -29,9 +29,9 @@
      "date": "Fri, 11 Dec 2026 22:53:12 GMT"
     },
     {
-     "titre": "Global Oil Inventories Depleted, Next Price Spike Could Roil Economies, Markets - EnergyNow.com",
+     "titre": "Missiles Targeting Saudi Oil Refineries Shot Down, Sources Say - EnergyNow.com",
      "source": "EnergyNow.com",
-     "date": "Fri, 11 Dec 2026 22:37:52 GMT"
+     "date": "Fri, 11 Dec 2026 22:50:48 GMT"
     }
    ],
    "source": "Google News"
@@ -39,13 +39,13 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.38,
-   "reference": "24 h",
-   "titres_6h": 5,
+   "pic_couverture": 0.43,
+   "reference": "7 j",
+   "titres_6h": 4,
    "titres_24h": 45,
-   "escalade": 10,
-   "apaisement": 4,
-   "ton": 0.32,
+   "escalade": 9,
+   "apaisement": 2,
+   "ton": 0.44,
    "sens_probable": 0,
    "titres": [
     {
@@ -74,15 +74,20 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.55,
-   "reference": "24 h",
-   "titres_6h": 31,
+   "pic_couverture": 0.74,
+   "reference": "7 j",
+   "titres_6h": 24,
    "titres_24h": 91,
-   "escalade": 41,
-   "apaisement": 26,
-   "ton": 0.19,
+   "escalade": 42,
+   "apaisement": 25,
+   "ton": 0.22,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Russia strikes Ukrainian passenger busses, killing 25 - The Jerusalem Post",
+     "source": "The Jerusalem Post",
+     "date": "Sat, 12 Dec 2026 01:25:05 GMT"
+    },
     {
      "titre": "Russia agrees to holiday ceasefire in Ukraine after Trump-Putin call - The Washington Post",
      "source": "The Washington Post",
@@ -97,11 +102,6 @@
      "titre": "What the AfD’s Win Means for Germany, Ukraine, and European Security | CFR - Small Wars Journal",
      "source": "Small Wars Journal",
      "date": "Fri, 11 Dec 2026 23:44:13 GMT"
-    },
-    {
-     "titre": "Why Zelenskyy says he's 'worried' about France's presidential election - PBS",
-     "source": "PBS",
-     "date": "Fri, 11 Dec 2026 23:21:12 GMT"
     }
    ],
    "source": "Google News"
@@ -109,26 +109,47 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.0,
-   "reference": "24 h",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "pic_couverture": 0.61,
+   "reference": "7 j",
+   "titres_6h": 6,
+   "titres_24h": 54,
+   "escalade": 5,
+   "apaisement": 3,
+   "ton": 0.1,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Australia: The political significance of the SEP’s election campaign in Victoria - World Socialist Web Site",
+     "source": "World Socialist Web Site",
+     "date": "Sat, 12 Dec 2026 01:52:22 GMT"
+    },
+    {
+     "titre": "Ex-British Diplomat Shows Everyday Life In Tehran Amid US Claims Of Iran's Economic Crisis - The Times of India",
+     "source": "The Times of India",
+     "date": "Sat, 12 Dec 2026 00:52:01 GMT"
+    },
+    {
+     "titre": "Born from Russia’s invasion: Ukrainian developer turns Kyiv’s air defence crisis into video game (VIDEO) - Malay Mail",
+     "source": "Malay Mail",
+     "date": "Fri, 11 Dec 2026 23:00:52 GMT"
+    },
+    {
+     "titre": "Russian Oil Exports by Arctic Route Jump Amid World Freight Crisis, Data Shows - EnergyNow.com",
+     "source": "EnergyNow.com",
+     "date": "Fri, 11 Dec 2026 21:56:57 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.53,
-   "reference": "24 h",
-   "titres_6h": 14,
+   "pic_couverture": 0.43,
+   "reference": "7 j",
+   "titres_6h": 9,
    "titres_24h": 94,
-   "escalade": 4,
-   "apaisement": 5,
+   "escalade": 2,
+   "apaisement": 3,
    "ton": -0.02,
    "sens_probable": 0,
    "titres": [
@@ -136,6 +157,11 @@
      "titre": "Goldman Sachs Scraps Bitcoin ETF - PYMNTS.com",
      "source": "PYMNTS.com",
      "date": "Sat, 12 Dec 2026 00:32:05 GMT"
+    },
+    {
+     "titre": "Bitcoin Price Outlook: ETF Outflows, Yields and $80K Support - IG",
+     "source": "IG",
+     "date": "Fri, 11 Dec 2026 23:58:33 GMT"
     },
     {
      "titre": "Goldman Bought an Income ETF Manager. Eight Days Later It Withdrew Its Own Bitcoin Fund. - Cryptonews.net",
@@ -146,11 +172,6 @@
      "titre": "Bitcoin Under Pressure: ETF Outflows and Quantum Fears - IG",
      "source": "IG",
      "date": "Fri, 11 Dec 2026 22:49:24 GMT"
-    },
-    {
-     "titre": "Why Do People Think XRP Will Reach $10,000? - 24/7 Wall St.",
-     "source": "24/7 Wall St.",
-     "date": "Fri, 11 Dec 2026 22:11:00 GMT"
     }
    ],
    "source": "Google News"
@@ -158,15 +179,36 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.0,
-   "reference": "24 h",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "pic_couverture": 0.56,
+   "reference": "7 j",
+   "titres_6h": 5,
+   "titres_24h": 51,
+   "escalade": 17,
+   "apaisement": 1,
+   "ton": 0.8,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Trump’s Tariffs Undermine US Standing in the Global South - Bloomberg",
+     "source": "Bloomberg",
+     "date": "Sat, 12 Dec 2026 00:01:51 GMT"
+    },
+    {
+     "titre": "EU to propose tariffs and export curbs to cut China reliance, Bloomberg reports - Digg",
+     "source": "Digg",
+     "date": "Fri, 11 Dec 2026 23:25:44 GMT"
+    },
+    {
+     "titre": "Morgan Stanley Warns US-China AI Race Could Spark New Trade War by Mid-2027 - Wisevoter",
+     "source": "Wisevoter",
+     "date": "Fri, 11 Dec 2026 21:37:00 GMT"
+    },
+    {
+     "titre": "Measuring Sanctions by the Thermostat - Michael Hudson",
+     "source": "Michael Hudson",
+     "date": "Fri, 11 Dec 2026 21:09:11 GMT"
+    }
+   ],
    "source": "Google News"
   }
  },
@@ -299,6 +341,10 @@
    {
     "t": 1797038162605,
     "c6": 17
+   },
+   {
+    "t": 1797040851276,
+    "c6": 15
    }
   ],
   "XAUUSD": [
@@ -429,6 +475,10 @@
    {
     "t": 1797038162605,
     "c6": 5
+   },
+   {
+    "t": 1797040851276,
+    "c6": 4
    }
   ],
   "EURUSD": [
@@ -559,6 +609,10 @@
    {
     "t": 1797038162605,
     "c6": 31
+   },
+   {
+    "t": 1797040851276,
+    "c6": 24
    }
   ],
   "GER40": [
@@ -689,6 +743,10 @@
    {
     "t": 1797038162605,
     "c6": 0
+   },
+   {
+    "t": 1797040851276,
+    "c6": 6
    }
   ],
   "BTCUSD": [
@@ -819,6 +877,10 @@
    {
     "t": 1797038162605,
     "c6": 14
+   },
+   {
+    "t": 1797040851276,
+    "c6": 9
    }
   ],
   "AUDUSD": [
@@ -949,6 +1011,10 @@
    {
     "t": 1797038162605,
     "c6": 0
+   },
+   {
+    "t": 1797040851276,
+    "c6": 5
    }
   ]
  }
