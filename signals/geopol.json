@@ -1,10 +1,10 @@
 {
- "le": 1797090057325,
+ "le": 1797092758812,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 1.4,
+   "pic_couverture": 1.41,
    "reference": "7 j",
    "titres_6h": 17,
    "titres_24h": 96,
@@ -13,11 +13,6 @@
    "ton": 0.59,
    "sens_probable": 0,
    "titres": [
-    {
-     "titre": "Oil tanker fire in the Strait of Hormuz and Washington imposes alternative routes for dozens of ships - جريدة القدس",
-     "source": "جريدة القدس",
-     "date": "Sat, 12 Dec 2026 15:15:05 GMT"
-    },
     {
      "titre": "'Iran's oil is replaceable': Bessent says US blockade has cut off Iran's oil supply to... - Moneycontrol.com",
      "source": "Moneycontrol.com",
@@ -32,6 +27,11 @@
      "titre": "Bessent: Blockade cut off Iran's oil exports to China - Breakingthenews.net",
      "source": "Breakingthenews.net",
      "date": "Sat, 12 Dec 2026 14:21:00 GMT"
+    },
+    {
+     "titre": "'Hormuz Blockade Has Cut Off Iran's Oil Exports To China': US Treasury Secretary Scott Bessent - News18",
+     "source": "News18",
+     "date": "Sat, 12 Dec 2026 14:08:10 GMT"
     }
    ],
    "source": "Google News"
@@ -39,15 +39,20 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.15,
+   "pic_couverture": 1.02,
    "reference": "7 j",
-   "titres_6h": 8,
-   "titres_24h": 46,
+   "titres_6h": 7,
+   "titres_24h": 49,
    "escalade": 8,
    "apaisement": 1,
-   "ton": 0.44,
+   "ton": 0.41,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Fox News Host Calls Tammy's Duckworth's Protest Of Iran War 'Performative Victimhood' - HuffPost",
+     "source": "HuffPost",
+     "date": "Sat, 12 Dec 2026 15:08:52 GMT"
+    },
     {
      "titre": "Brent Plunges to $85, WTI to $77 After US Vote on Iran War - HDFC Sky",
      "source": "HDFC Sky",
@@ -57,11 +62,6 @@
      "titre": "Fortnite Infinite Guide: How to Get Epic and Gold Guns - games.gg",
      "source": "games.gg",
      "date": "Sat, 12 Dec 2026 14:14:46 GMT"
-    },
-    {
-     "titre": "UK nuclear agency hit by cyber breach, operations suspended - The News International",
-     "source": "The News International",
-     "date": "Sat, 12 Dec 2026 13:08:00 GMT"
     },
     {
      "titre": "George Answers Your Questions: Poland, Projectiles and Tensions in NATO - Geopolitical Futures",
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.91,
+   "pic_couverture": 0.86,
    "reference": "7 j",
-   "titres_6h": 31,
+   "titres_6h": 29,
    "titres_24h": 97,
-   "escalade": 21,
+   "escalade": 25,
    "apaisement": 19,
-   "ton": 0.04,
+   "ton": 0.12,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Costa welcomes prospect of Christmas, New Year, Ukraine war ceasefire - Euronews.com",
-     "source": "Euronews.com",
-     "date": "Sat, 12 Dec 2026 15:16:23 GMT"
+     "titre": "Bus strikes kill 25 in Ukraine as truce deal takes shape - Taipei Times",
+     "source": "Taipei Times",
+     "date": "Sat, 12 Dec 2026 16:00:00 GMT"
     },
     {
-     "titre": "Why Putin’s greatest fear is his own troops - New York Post",
-     "source": "New York Post",
-     "date": "Sat, 12 Dec 2026 15:00:00 GMT"
+     "titre": "EU agrees to ban Russian athletes from competing - Taipei Times",
+     "source": "Taipei Times",
+     "date": "Sat, 12 Dec 2026 16:00:00 GMT"
     },
     {
-     "titre": "Putin’s Pinoy pawns: Filipinos in Russia’s war of aggression against Ukraine - VERA Files",
-     "source": "VERA Files",
-     "date": "Sat, 12 Dec 2026 14:49:40 GMT"
+     "titre": "War in Ukraine: In Zaporizhzhia, 'we realize just how much the Russians want to destroy us' - Le Monde.fr",
+     "source": "Le Monde.fr",
+     "date": "Sat, 12 Dec 2026 15:51:41 GMT"
     },
     {
-     "titre": "Finnish Army chief explains how Finland plans to defend itself against Russia - Українська правда",
-     "source": "Українська правда",
-     "date": "Sat, 12 Dec 2026 14:37:00 GMT"
+     "titre": "Serbian Authorities Are Not Ruling Out Sabotage as Possible Cause of Explosion - The New York Times",
+     "source": "The New York Times",
+     "date": "Sat, 12 Dec 2026 15:32:22 GMT"
     }
    ],
    "source": "Google News"
@@ -109,15 +109,25 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 1.72,
+   "pic_couverture": 1.74,
    "reference": "7 j",
    "titres_6h": 14,
-   "titres_24h": 58,
-   "escalade": 9,
+   "titres_24h": 55,
+   "escalade": 11,
    "apaisement": 3,
-   "ton": 0.27,
+   "ton": 0.33,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Ukraine, Conte: Stop sending weapons to Kyiv – it’s dragging us into war - Il Sole 24 ORE",
+     "source": "Il Sole 24 ORE",
+     "date": "Sat, 12 Dec 2026 16:16:05 GMT"
+    },
+    {
+     "titre": "Russia’s hybrid war against Europe’s military industry; German expert also raises questions about explosion in Serbia - www.dukagjini.com",
+     "source": "www.dukagjini.com",
+     "date": "Sat, 12 Dec 2026 15:53:32 GMT"
+    },
     {
      "titre": "President Donald Trump Won't Last Past 2027, One Analyst Predicts: 'The Only Question Is How Horrible the Constitutional Crisis Will Be' - National Security Journal",
      "source": "National Security Journal",
@@ -127,16 +137,6 @@
      "titre": "Belgium government collapses, PM resigns after budget talks fail - France 24",
      "source": "France 24",
      "date": "Sat, 12 Dec 2026 15:04:37 GMT"
-    },
-    {
-     "titre": "G20 Summit in Miami: Trump Hosts World Leaders Amid Global Divisions, Ukraine War and Questions Over Relevance - Republic World",
-     "source": "Republic World",
-     "date": "Sat, 12 Dec 2026 14:25:19 GMT"
-    },
-    {
-     "titre": "Belgium's prime minister resigns after failing to break budget deadlock - KTVN",
-     "source": "KTVN",
-     "date": "Sat, 12 Dec 2026 14:21:21 GMT"
     }
    ],
    "source": "Google News"
@@ -144,34 +144,34 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.04,
+   "pic_couverture": 1.11,
    "reference": "7 j",
-   "titres_6h": 19,
+   "titres_6h": 20,
    "titres_24h": 95,
-   "escalade": 0,
+   "escalade": 2,
    "apaisement": 1,
-   "ton": -0.03,
+   "ton": 0.03,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Goldman Withdraws Bitcoin Premium Income ETF Filing After NEOS Deal - Briefs Finance",
+     "titre": "Why one day lasts 72 hours for the new 3x Bitcoin ETF - CryptoSlate",
+     "source": "CryptoSlate",
+     "date": "Sat, 12 Dec 2026 16:00:32 GMT"
+    },
+    {
+     "titre": "Bitcoin Price Prediction: BTC Could Rally to $60K as ETF Inflows Turn Positive - FXEmpire",
+     "source": "FXEmpire",
+     "date": "Sat, 12 Dec 2026 15:54:06 GMT"
+    },
+    {
+     "titre": "Triple-Leveraged Bitcoin ETF Drops 16.5% on Debut - Briefs Finance",
      "source": "Briefs Finance",
-     "date": "Sat, 12 Dec 2026 14:37:00 GMT"
+     "date": "Sat, 12 Dec 2026 15:52:00 GMT"
     },
     {
-     "titre": "Vitalik urges aggressive cuts to data collection amid ‘cybersecurity apocalypse’ - Cryptopolitan",
-     "source": "Cryptopolitan",
-     "date": "Sat, 12 Dec 2026 14:26:19 GMT"
-    },
-    {
-     "titre": "Bitcoin rebounds toward $48,000 despite ETF outflows - Traders Union",
-     "source": "Traders Union",
-     "date": "Sat, 12 Dec 2026 13:55:28 GMT"
-    },
-    {
-     "titre": "iShares Semiconductor ETF sits 38% below its peak amid AI sector volatility - Crypto Briefing",
-     "source": "Crypto Briefing",
-     "date": "Sat, 12 Dec 2026 13:40:10 GMT"
+     "titre": "SEC Grants Full Registration To Three Crypto Exchange - The Whistler Newspaper",
+     "source": "The Whistler Newspaper",
+     "date": "Sat, 12 Dec 2026 14:51:30 GMT"
     }
    ],
    "source": "Google News"
@@ -179,13 +179,13 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.8,
+   "pic_couverture": 0.4,
    "reference": "7 j",
-   "titres_6h": 6,
-   "titres_24h": 32,
+   "titres_6h": 3,
+   "titres_24h": 31,
    "escalade": 7,
-   "apaisement": 2,
-   "ton": 0.42,
+   "apaisement": 1,
+   "ton": 0.55,
    "sens_probable": 0,
    "titres": [
     {
@@ -194,14 +194,14 @@
      "date": "Sat, 12 Dec 2026 15:31:00 GMT"
     },
     {
-     "titre": "China's expanding economic retaliation toolkit raises risks for US supply chains: Report - Dailyhunt",
-     "source": "Dailyhunt",
-     "date": "Sat, 12 Dec 2026 14:55:00 GMT"
-    },
-    {
      "titre": "US battery and storage tariff probe widens - CEO Magazyn",
      "source": "CEO Magazyn",
      "date": "Sat, 12 Dec 2026 14:49:03 GMT"
+    },
+    {
+     "titre": "China's expanding economic retaliation toolkit raises risks for US supply chains: Report - www.indiagazette.com",
+     "source": "www.indiagazette.com",
+     "date": "Sat, 12 Dec 2026 11:16:00 GMT"
     },
     {
      "titre": "U.S. Trade and Tech Pressure on Asia Could Be Mexico’s Opening - The New York Times",
@@ -421,6 +421,10 @@
    {
     "t": 1797090057325,
     "c6": 17
+   },
+   {
+    "t": 1797092758812,
+    "c6": 17
    }
   ],
   "XAUUSD": [
@@ -631,6 +635,10 @@
    {
     "t": 1797090057325,
     "c6": 8
+   },
+   {
+    "t": 1797092758812,
+    "c6": 7
    }
   ],
   "EURUSD": [
@@ -841,6 +849,10 @@
    {
     "t": 1797090057325,
     "c6": 31
+   },
+   {
+    "t": 1797092758812,
+    "c6": 29
    }
   ],
   "GER40": [
@@ -1050,6 +1062,10 @@
    },
    {
     "t": 1797090057325,
+    "c6": 14
+   },
+   {
+    "t": 1797092758812,
     "c6": 14
    }
   ],
@@ -1261,6 +1277,10 @@
    {
     "t": 1797090057325,
     "c6": 19
+   },
+   {
+    "t": 1797092758812,
+    "c6": 20
    }
   ],
   "AUDUSD": [
@@ -1471,6 +1491,10 @@
    {
     "t": 1797090057325,
     "c6": 6
+   },
+   {
+    "t": 1797092758812,
+    "c6": 3
    }
   ]
  }
