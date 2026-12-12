@@ -1,37 +1,37 @@
 {
- "le": 1797087359854,
+ "le": 1797090057325,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 1.23,
+   "pic_couverture": 1.4,
    "reference": "7 j",
-   "titres_6h": 15,
+   "titres_6h": 17,
    "titres_24h": 96,
-   "escalade": 17,
+   "escalade": 18,
    "apaisement": 1,
-   "ton": 0.64,
+   "ton": 0.59,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Oil tanker fire in the Strait of Hormuz and Washington imposes alternative routes for dozens of ships - جريدة القدس",
+     "source": "جريدة القدس",
+     "date": "Sat, 12 Dec 2026 15:15:05 GMT"
+    },
     {
      "titre": "'Iran's oil is replaceable': Bessent says US blockade has cut off Iran's oil supply to... - Moneycontrol.com",
      "source": "Moneycontrol.com",
      "date": "Sat, 12 Dec 2026 14:49:03 GMT"
     },
     {
+     "titre": "US Treasury Secretary Says Blockade Has Cut Off Iran’s Oil Exports to China - Kurdistan24",
+     "source": "Kurdistan24",
+     "date": "Sat, 12 Dec 2026 14:38:23 GMT"
+    },
+    {
      "titre": "Bessent: Blockade cut off Iran's oil exports to China - Breakingthenews.net",
      "source": "Breakingthenews.net",
      "date": "Sat, 12 Dec 2026 14:21:00 GMT"
-    },
-    {
-     "titre": "'Hormuz Blockade Has Cut Off Iran's Oil Exports To China': US Treasury Secretary Scott Bessent - News18",
-     "source": "News18",
-     "date": "Sat, 12 Dec 2026 14:08:10 GMT"
-    },
-    {
-     "titre": "Blockade halts Iran’s oil exports to China as Chinese crude imports rise 20% in November - PrimeXBT",
-     "source": "PrimeXBT",
-     "date": "Sat, 12 Dec 2026 14:02:10 GMT"
     }
    ],
    "source": "Google News"
@@ -39,34 +39,34 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.99,
+   "pic_couverture": 1.15,
    "reference": "7 j",
-   "titres_6h": 7,
-   "titres_24h": 50,
-   "escalade": 6,
-   "apaisement": 2,
-   "ton": 0.27,
+   "titres_6h": 8,
+   "titres_24h": 46,
+   "escalade": 8,
+   "apaisement": 1,
+   "ton": 0.44,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Brent Plunges to $85, WTI to $77 After US Vote on Iran War - HDFC Sky",
+     "source": "HDFC Sky",
+     "date": "Sat, 12 Dec 2026 14:50:18 GMT"
+    },
     {
      "titre": "Fortnite Infinite Guide: How to Get Epic and Gold Guns - games.gg",
      "source": "games.gg",
      "date": "Sat, 12 Dec 2026 14:14:46 GMT"
     },
     {
+     "titre": "UK nuclear agency hit by cyber breach, operations suspended - The News International",
+     "source": "The News International",
+     "date": "Sat, 12 Dec 2026 13:08:00 GMT"
+    },
+    {
      "titre": "George Answers Your Questions: Poland, Projectiles and Tensions in NATO - Geopolitical Futures",
      "source": "Geopolitical Futures",
      "date": "Sat, 12 Dec 2026 13:00:17 GMT"
-    },
-    {
-     "titre": "Oil Slides to $84.77 as Iran War Hopes Grow, but Goldman Warns of $140: Is the Relief Short-Lived? - NiftyTrader",
-     "source": "NiftyTrader",
-     "date": "Sat, 12 Dec 2026 12:49:46 GMT"
-    },
-    {
-     "titre": "Gold prices bounce back sharply after Friday's steep fall - Aaj English TV",
-     "source": "Aaj English TV",
-     "date": "Sat, 12 Dec 2026 12:07:16 GMT"
     }
    ],
    "source": "Google News"
@@ -74,48 +74,69 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 0.91,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 31,
+   "titres_24h": 97,
+   "escalade": 21,
+   "apaisement": 19,
+   "ton": 0.04,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Costa welcomes prospect of Christmas, New Year, Ukraine war ceasefire - Euronews.com",
+     "source": "Euronews.com",
+     "date": "Sat, 12 Dec 2026 15:16:23 GMT"
+    },
+    {
+     "titre": "Why Putin’s greatest fear is his own troops - New York Post",
+     "source": "New York Post",
+     "date": "Sat, 12 Dec 2026 15:00:00 GMT"
+    },
+    {
+     "titre": "Putin’s Pinoy pawns: Filipinos in Russia’s war of aggression against Ukraine - VERA Files",
+     "source": "VERA Files",
+     "date": "Sat, 12 Dec 2026 14:49:40 GMT"
+    },
+    {
+     "titre": "Finnish Army chief explains how Finland plans to defend itself against Russia - Українська правда",
+     "source": "Українська правда",
+     "date": "Sat, 12 Dec 2026 14:37:00 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 1.22,
+   "pic_couverture": 1.72,
    "reference": "7 j",
-   "titres_6h": 10,
-   "titres_24h": 57,
-   "escalade": 8,
-   "apaisement": 1,
-   "ton": 0.37,
+   "titres_6h": 14,
+   "titres_24h": 58,
+   "escalade": 9,
+   "apaisement": 3,
+   "ton": 0.27,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Trump has phone call with Putin to support a swift end to Ukraine war - TVB",
-     "source": "TVB",
-     "date": "Sat, 12 Dec 2026 14:05:00 GMT"
+     "titre": "President Donald Trump Won't Last Past 2027, One Analyst Predicts: 'The Only Question Is How Horrible the Constitutional Crisis Will Be' - National Security Journal",
+     "source": "National Security Journal",
+     "date": "Sat, 12 Dec 2026 15:26:04 GMT"
     },
     {
-     "titre": "Global leaders head to Miami for the G20. - Uzalendo News",
-     "source": "Uzalendo News",
-     "date": "Sat, 12 Dec 2026 13:58:11 GMT"
+     "titre": "Belgium government collapses, PM resigns after budget talks fail - France 24",
+     "source": "France 24",
+     "date": "Sat, 12 Dec 2026 15:04:37 GMT"
     },
     {
-     "titre": "Global leaders head to Miami for the G20 as questions abound about relevance of big global forums - MyNorthwest.com",
-     "source": "MyNorthwest.com",
-     "date": "Sat, 12 Dec 2026 13:11:56 GMT"
+     "titre": "G20 Summit in Miami: Trump Hosts World Leaders Amid Global Divisions, Ukraine War and Questions Over Relevance - Republic World",
+     "source": "Republic World",
+     "date": "Sat, 12 Dec 2026 14:25:19 GMT"
     },
     {
-     "titre": "'Eastern Ukraine’ is No More: War and Identity in Post-Euromaidan Dnipropetrovsk - E-International Relations",
-     "source": "E-International Relations",
-     "date": "Sat, 12 Dec 2026 12:42:28 GMT"
+     "titre": "Belgium's prime minister resigns after failing to break budget deadlock - KTVN",
+     "source": "KTVN",
+     "date": "Sat, 12 Dec 2026 14:21:21 GMT"
     }
    ],
    "source": "Google News"
@@ -123,19 +144,24 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.98,
+   "pic_couverture": 1.04,
    "reference": "7 j",
-   "titres_6h": 18,
-   "titres_24h": 96,
-   "escalade": 1,
+   "titres_6h": 19,
+   "titres_24h": 95,
+   "escalade": 0,
    "apaisement": 1,
-   "ton": 0.0,
+   "ton": -0.03,
    "sens_probable": 0,
    "titres": [
     {
      "titre": "Goldman Withdraws Bitcoin Premium Income ETF Filing After NEOS Deal - Briefs Finance",
      "source": "Briefs Finance",
      "date": "Sat, 12 Dec 2026 14:37:00 GMT"
+    },
+    {
+     "titre": "Vitalik urges aggressive cuts to data collection amid ‘cybersecurity apocalypse’ - Cryptopolitan",
+     "source": "Cryptopolitan",
+     "date": "Sat, 12 Dec 2026 14:26:19 GMT"
     },
     {
      "titre": "Bitcoin rebounds toward $48,000 despite ETF outflows - Traders Union",
@@ -146,11 +172,6 @@
      "titre": "iShares Semiconductor ETF sits 38% below its peak amid AI sector volatility - Crypto Briefing",
      "source": "Crypto Briefing",
      "date": "Sat, 12 Dec 2026 13:40:10 GMT"
-    },
-    {
-     "titre": "NEOS Bitcoin High Income ETF fell 23.22% in Nov... - Pluang",
-     "source": "Pluang",
-     "date": "Sat, 12 Dec 2026 13:34:59 GMT"
     }
    ],
    "source": "Google News"
@@ -158,15 +179,20 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.53,
+   "pic_couverture": 0.8,
    "reference": "7 j",
-   "titres_6h": 4,
-   "titres_24h": 30,
-   "escalade": 8,
-   "apaisement": 1,
-   "ton": 0.78,
+   "titres_6h": 6,
+   "titres_24h": 32,
+   "escalade": 7,
+   "apaisement": 2,
+   "ton": 0.42,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "China Expands Trade Restrictions and Export Controls Against US, Brookings Report Finds - Wisevoter",
+     "source": "Wisevoter",
+     "date": "Sat, 12 Dec 2026 15:31:00 GMT"
+    },
     {
      "titre": "China's expanding economic retaliation toolkit raises risks for US supply chains: Report - Dailyhunt",
      "source": "Dailyhunt",
@@ -178,14 +204,9 @@
      "date": "Sat, 12 Dec 2026 14:49:03 GMT"
     },
     {
-     "titre": "EU to propose tariffs and export curbs to cut China reliance, Bloomberg reports - Digg",
-     "source": "Digg",
-     "date": "Sat, 12 Dec 2026 09:46:37 GMT"
-    },
-    {
-     "titre": "China: Security Council should respect Sudan's sovereignty in sanctions regime - chinadailyhk",
-     "source": "chinadailyhk",
-     "date": "Sat, 12 Dec 2026 09:21:33 GMT"
+     "titre": "U.S. Trade and Tech Pressure on Asia Could Be Mexico’s Opening - The New York Times",
+     "source": "The New York Times",
+     "date": "Sat, 12 Dec 2026 10:01:37 GMT"
     }
    ],
    "source": "Google News"
@@ -396,6 +417,10 @@
    {
     "t": 1797087359854,
     "c6": 15
+   },
+   {
+    "t": 1797090057325,
+    "c6": 17
    }
   ],
   "XAUUSD": [
@@ -602,6 +627,10 @@
    {
     "t": 1797087359854,
     "c6": 7
+   },
+   {
+    "t": 1797090057325,
+    "c6": 8
    }
   ],
   "EURUSD": [
@@ -808,6 +837,10 @@
    {
     "t": 1797087359854,
     "c6": 0
+   },
+   {
+    "t": 1797090057325,
+    "c6": 31
    }
   ],
   "GER40": [
@@ -1014,6 +1047,10 @@
    {
     "t": 1797087359854,
     "c6": 10
+   },
+   {
+    "t": 1797090057325,
+    "c6": 14
    }
   ],
   "BTCUSD": [
@@ -1220,6 +1257,10 @@
    {
     "t": 1797087359854,
     "c6": 18
+   },
+   {
+    "t": 1797090057325,
+    "c6": 19
    }
   ],
   "AUDUSD": [
@@ -1426,6 +1467,10 @@
    {
     "t": 1797087359854,
     "c6": 4
+   },
+   {
+    "t": 1797090057325,
+    "c6": 6
    }
   ]
  }
