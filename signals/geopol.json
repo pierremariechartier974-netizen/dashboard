@@ -1,18 +1,28 @@
 {
- "le": 1797062454769,
+ "le": 1797065153129,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.39,
+   "pic_couverture": 0.54,
    "reference": "7 j",
-   "titres_6h": 5,
-   "titres_24h": 97,
-   "escalade": 21,
-   "apaisement": 2,
-   "ton": 0.58,
+   "titres_6h": 7,
+   "titres_24h": 88,
+   "escalade": 27,
+   "apaisement": 1,
+   "ton": 0.7,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Iraq, Saudi Arabia, and UAE expand oil pipelines to bypass Strait of Hormuz - IraqiNews",
+     "source": "IraqiNews",
+     "date": "Sat, 12 Dec 2026 08:24:19 GMT"
+    },
+    {
+     "titre": "Why Niger is targeting China’s CNPC with sanctions in US$5b oil stand-off - South China Morning Post",
+     "source": "South China Morning Post",
+     "date": "Sat, 12 Dec 2026 08:00:06 GMT"
+    },
     {
      "titre": "Oil Prices Fall as New Israeli Government Eases Risk of Unilateral Iran Attack - Haaretz",
      "source": "Haaretz",
@@ -22,16 +32,6 @@
      "titre": "US Naval Blockade Collapses Iran Oil Revenue Sparking Escalation | Naval blockade - YouTube - Howl.Link",
      "source": "Howl.Link",
      "date": "Sat, 12 Dec 2026 06:47:33 GMT"
-    },
-    {
-     "titre": "Three Oil Tankers Reportedly Strike Naval Mines in Strait of Hormuz, Explosions Trigger Fires - Hindusthan Samachar English",
-     "source": "Hindusthan Samachar English",
-     "date": "Sat, 12 Dec 2026 06:17:17 GMT"
-    },
-    {
-     "titre": "U.S. Tightens Grip on Iran: Tanker Struck in the Gulf as Blockade Aims to Zero Out Crude Exports - Focus On Africa",
-     "source": "Focus On Africa",
-     "date": "Sat, 12 Dec 2026 04:15:25 GMT"
     }
    ],
    "source": "Google News"
@@ -39,15 +39,20 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.24,
+   "pic_couverture": 0.12,
    "reference": "7 j",
-   "titres_6h": 2,
-   "titres_24h": 51,
-   "escalade": 4,
+   "titres_6h": 1,
+   "titres_24h": 47,
+   "escalade": 3,
    "apaisement": 2,
-   "ton": 0.25,
+   "ton": 0.12,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Crude oil tanks 7% over the week; gold, silver prices tumble; key factors to know - Dailyhunt",
+     "source": "Dailyhunt",
+     "date": "Sat, 12 Dec 2026 06:10:15 GMT"
+    },
     {
      "titre": "Brent crude falls 7% to $84 amid easing geopolitical tensions - Realnews Magazine",
      "source": "Realnews Magazine",
@@ -62,11 +67,6 @@
      "titre": "Iran war live: Oil prices plunge more than 6% to lowest levels since August - Arabian Business",
      "source": "Arabian Business",
      "date": "Sat, 12 Dec 2026 00:56:42 GMT"
-    },
-    {
-     "titre": "GoFundMe war erupts around wife targeted in firefighter ex's bomb plot - Daily Mail",
-     "source": "Daily Mail",
-     "date": "Fri, 11 Dec 2026 22:42:38 GMT"
     }
    ],
    "source": "Google News"
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.49,
+   "pic_couverture": 0.57,
    "reference": "7 j",
-   "titres_6h": 19,
+   "titres_6h": 22,
    "titres_24h": 92,
-   "escalade": 22,
-   "apaisement": 21,
+   "escalade": 21,
+   "apaisement": 20,
    "ton": 0.02,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "The U.S. ambassador to NATO allows for a broader agreement after a ceasefire between Ukraine and Russia - Українські Національні Новини (УНН)",
-     "source": "Українські Національні Новини (УНН)",
-     "date": "Sat, 12 Dec 2026 07:55:40 GMT"
+     "titre": "Daily Update: Russia Loses 1,645 Troops, 30 Artillery Systems and 1,147 Drones in One Day - UNITED24 Media",
+     "source": "UNITED24 Media",
+     "date": "Sat, 12 Dec 2026 08:40:16 GMT"
     },
     {
-     "titre": "Ukraine War, Day 1,752: Russia Murders 27 In Bus Attacks In Zaporizhzhia - EA WorldView",
-     "source": "EA WorldView",
-     "date": "Sat, 12 Dec 2026 07:48:02 GMT"
+     "titre": "Zelenskyy renews invitation for Trump to visit Ukraine as holiday ceasefires are set - KTVN",
+     "source": "KTVN",
+     "date": "Sat, 12 Dec 2026 08:26:00 GMT"
     },
     {
-     "titre": "General Staff: Russia has lost 1,682,559 troops in Ukraine since Feb. 24, 2022 - The Kyiv Independent",
-     "source": "The Kyiv Independent",
-     "date": "Sat, 12 Dec 2026 07:30:17 GMT"
+     "titre": "Putin Agrees To New Year, Orthodox Christmas Ceasefire In Ukraine War, Trump Says - Arise News",
+     "source": "Arise News",
+     "date": "Sat, 12 Dec 2026 08:18:50 GMT"
     },
     {
-     "titre": "Trump announces holiday ceasefire between Russia and Ukraine, prisoner swap - Free Press Kashmir",
-     "source": "Free Press Kashmir",
-     "date": "Sat, 12 Dec 2026 07:27:45 GMT"
+     "titre": "Trump says Putin agrees to holiday ceasefire with Ukraine - VOV World",
+     "source": "VOV World",
+     "date": "Sat, 12 Dec 2026 08:17:00 GMT"
     }
    ],
    "source": "Google News"
@@ -109,15 +109,20 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.33,
+   "pic_couverture": 0.43,
    "reference": "7 j",
-   "titres_6h": 3,
+   "titres_6h": 4,
    "titres_24h": 55,
    "escalade": 5,
    "apaisement": 1,
-   "ton": 0.27,
+   "ton": 0.25,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Russia’s oil crisis: What Ukrainian attacks on refineries mean for India - The Financial Express",
+     "source": "The Financial Express",
+     "date": "Sat, 12 Dec 2026 08:28:16 GMT"
+    },
     {
      "titre": "Socialism AI Version 2: Augmented intelligence and the political education of the working class - World Socialist Web Site",
      "source": "World Socialist Web Site",
@@ -132,11 +137,6 @@
      "titre": "How Saudi Arabia's Houthi threat is creating an ammo crisis for Ukraine - The Times of India",
      "source": "The Times of India",
      "date": "Sat, 12 Dec 2026 03:42:00 GMT"
-    },
-    {
-     "titre": "The German village that slashed its energy bills - DW.com",
-     "source": "DW.com",
-     "date": "Sat, 12 Dec 2026 01:56:44 GMT"
     }
    ],
    "source": "Google News"
@@ -144,34 +144,34 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.37,
+   "pic_couverture": 0.47,
    "reference": "7 j",
-   "titres_6h": 8,
+   "titres_6h": 10,
    "titres_24h": 94,
-   "escalade": 1,
+   "escalade": 0,
    "apaisement": 1,
-   "ton": 0.0,
+   "ton": -0.04,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Bitcoin holders sent 99,000 BTC to exchanges as ETFs bled billions, so who was buying? - CryptoSlate",
+     "source": "CryptoSlate",
+     "date": "Sat, 12 Dec 2026 08:30:52 GMT"
+    },
+    {
+     "titre": "Bitcoin falls below $47K, SEC, Sui updates | Weekly recap - Crypto News",
+     "source": "Crypto News",
+     "date": "Sat, 12 Dec 2026 08:17:09 GMT"
+    },
     {
      "titre": "Goldman Sachs Pulled Bitcoin ETF Plan After Buying Manager of Similar Fund - bloomingbit",
      "source": "bloomingbit",
      "date": "Sat, 12 Dec 2026 07:46:09 GMT"
     },
     {
-     "titre": "US Regulators Push 2027 Crypto Rules Even After Senate Stalls CLARITY Act - Cryptonews.net",
-     "source": "Cryptonews.net",
-     "date": "Sat, 12 Dec 2026 07:34:38 GMT"
-    },
-    {
-     "titre": "How to Read Bitcoin and Ethereum ETF Outflows to Spot Market Trends - FinanceFeeds",
-     "source": "FinanceFeeds",
-     "date": "Sat, 12 Dec 2026 07:06:27 GMT"
-    },
-    {
-     "titre": "Crypto ETFs attract $527M as Fidelity leads Bitcoin fund recovery - Crypto News",
-     "source": "Crypto News",
-     "date": "Sat, 12 Dec 2026 06:32:00 GMT"
+     "titre": "Goldman Sachs Abandons Its Bitcoin Premium Income ETF, Says ‘No Plans To Proceed’ — BTC On Track To Post Second Worst Month This Year - TradingView",
+     "source": "TradingView",
+     "date": "Sat, 12 Dec 2026 07:38:00 GMT"
     }
    ],
    "source": "Google News"
@@ -179,34 +179,34 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 0.33,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 37,
-   "escalade": 6,
+   "titres_6h": 3,
+   "titres_24h": 36,
+   "escalade": 7,
    "apaisement": 0,
-   "ton": 0.86,
+   "ton": 0.78,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Could South Korea Shine if the U.S. Sanctions Chinese Robots? [Weekend Money] - 아시아경제",
+     "source": "아시아경제",
+     "date": "Sat, 12 Dec 2026 08:15:00 GMT"
+    },
+    {
+     "titre": "Why Niger is targeting China’s CNPC with sanctions in US$5b oil stand-off - South China Morning Post",
+     "source": "South China Morning Post",
+     "date": "Sat, 12 Dec 2026 08:00:06 GMT"
+    },
+    {
+     "titre": "China's C919 aircraft surpasses 10 million passenger trips - The Star",
+     "source": "The Star",
+     "date": "Sat, 12 Dec 2026 06:46:00 GMT"
+    },
     {
      "titre": "Trump’s Tariffs Undermine US Standing in the Global South - Bloomberg",
      "source": "Bloomberg",
      "date": "Sat, 12 Dec 2026 00:01:51 GMT"
-    },
-    {
-     "titre": "EU to propose tariffs and export curbs to cut China reliance, Bloomberg reports - Digg",
-     "source": "Digg",
-     "date": "Fri, 11 Dec 2026 23:25:44 GMT"
-    },
-    {
-     "titre": "Chinese Cars Can’t Cross From Canada to U.S., Trump’s Envoy Says - EnergyNow.com",
-     "source": "EnergyNow.com",
-     "date": "Fri, 11 Dec 2026 22:43:49 GMT"
-    },
-    {
-     "titre": "Morgan Stanley Warns US-China AI Race Could Spark New Trade War by Mid-2027 - Wisevoter",
-     "source": "Wisevoter",
-     "date": "Fri, 11 Dec 2026 21:37:00 GMT"
     }
    ],
    "source": "Google News"
@@ -377,6 +377,10 @@
    {
     "t": 1797062454769,
     "c6": 5
+   },
+   {
+    "t": 1797065153129,
+    "c6": 7
    }
   ],
   "XAUUSD": [
@@ -543,6 +547,10 @@
    {
     "t": 1797062454769,
     "c6": 2
+   },
+   {
+    "t": 1797065153129,
+    "c6": 1
    }
   ],
   "EURUSD": [
@@ -709,6 +717,10 @@
    {
     "t": 1797062454769,
     "c6": 19
+   },
+   {
+    "t": 1797065153129,
+    "c6": 22
    }
   ],
   "GER40": [
@@ -875,6 +887,10 @@
    {
     "t": 1797062454769,
     "c6": 3
+   },
+   {
+    "t": 1797065153129,
+    "c6": 4
    }
   ],
   "BTCUSD": [
@@ -1041,6 +1057,10 @@
    {
     "t": 1797062454769,
     "c6": 8
+   },
+   {
+    "t": 1797065153129,
+    "c6": 10
    }
   ],
   "AUDUSD": [
@@ -1207,6 +1227,10 @@
    {
     "t": 1797062454769,
     "c6": 0
+   },
+   {
+    "t": 1797065153129,
+    "c6": 3
    }
   ]
  }
