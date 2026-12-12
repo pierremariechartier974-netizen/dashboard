@@ -1,16 +1,16 @@
 {
- "le": 1797046257311,
+ "le": 1797048953182,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 1.46,
+   "pic_couverture": 1.04,
    "reference": "7 j",
-   "titres_6h": 18,
-   "titres_24h": 91,
-   "escalade": 27,
+   "titres_6h": 13,
+   "titres_24h": 93,
+   "escalade": 28,
    "apaisement": 3,
-   "ton": 0.63,
+   "ton": 0.66,
    "sens_probable": 0,
    "titres": [
     {
@@ -19,19 +19,19 @@
      "date": "Sat, 12 Dec 2026 02:25:14 GMT"
     },
     {
-     "titre": "Iran strikes Fujairah oil zone as UAE intercepts missiles and shifts schools online - News On AIR",
-     "source": "News On AIR",
-     "date": "Sat, 12 Dec 2026 01:58:30 GMT"
-    },
-    {
      "titre": "Oil falls to lowest level since August amid US economy slowdown concerns - Business Standard",
      "source": "Business Standard",
      "date": "Sat, 12 Dec 2026 01:52:40 GMT"
     },
     {
-     "titre": "U.S. naval blockade, how Trump choked off Iran’s oil - Rolling Out",
-     "source": "Rolling Out",
-     "date": "Sat, 12 Dec 2026 00:12:41 GMT"
+     "titre": "US blockade pushes Iran towards oil crisis, raises concerns over Strait of Hormuz: Report | World News - Hindustan Times",
+     "source": "Hindustan Times",
+     "date": "Sat, 12 Dec 2026 01:25:31 GMT"
+    },
+    {
+     "titre": "Iran war live: Oil prices plunge more than 6% to lowest levels since August - Arabian Business",
+     "source": "Arabian Business",
+     "date": "Sat, 12 Dec 2026 00:56:42 GMT"
     }
    ],
    "source": "Google News"
@@ -39,13 +39,13 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.44,
+   "pic_couverture": 0.34,
    "reference": "7 j",
-   "titres_6h": 4,
-   "titres_24h": 45,
-   "escalade": 7,
+   "titres_6h": 3,
+   "titres_24h": 49,
+   "escalade": 6,
    "apaisement": 2,
-   "ton": 0.33,
+   "ton": 0.31,
    "sens_probable": 0,
    "titres": [
     {
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.67,
+   "pic_couverture": 0.52,
    "reference": "7 j",
-   "titres_6h": 24,
-   "titres_24h": 90,
-   "escalade": 41,
+   "titres_6h": 20,
+   "titres_24h": 92,
+   "escalade": 39,
    "apaisement": 28,
-   "ton": 0.17,
+   "ton": 0.15,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "UK to Bar Putin From G20 Summit, Deliver ‘Hard Truths’ to Moscow - Kyiv Post",
-     "source": "Kyiv Post",
-     "date": "Sat, 12 Dec 2026 03:14:43 GMT"
-    },
-    {
      "titre": "Russia agrees to holiday ceasefire in Ukraine after Trump-Putin call - The Washington Post",
      "source": "The Washington Post",
-     "date": "Sat, 12 Dec 2026 03:09:24 GMT"
+     "date": "Sat, 12 Dec 2026 04:14:56 GMT"
     },
     {
-     "titre": "Europe Is On the Brink of War. Nobody Wants To Admit It. - WSJ",
-     "source": "WSJ",
-     "date": "Sat, 12 Dec 2026 03:00:00 GMT"
+     "titre": "DW News. . At least 25 people were killed after Russian strikes hit two buses in Zaporizhzhia, in southern Ukraine, according to Ukrainian officials.\n\nThe attack occurred just hours before US President Donald Trump and the Kremlin announced that Russian President Vladimir Putin had agreed to two temporary ceasefires along the front line over the New Year and Orthodox Christmas in early January. #dwnews\n\n#Ukraine #Zaporizhzhia #ukraineceasefire - Facebook",
+     "source": "Facebook",
+     "date": "Sat, 12 Dec 2026 03:40:08 GMT"
     },
     {
-     "titre": "Ukraine war briefing: Putin agrees to holiday ceasefire and prisoner swap in ‘constructive’ Trump call - The Guardian",
-     "source": "The Guardian",
-     "date": "Sat, 12 Dec 2026 02:56:00 GMT"
+     "titre": "Trump says Putin has agreed to two holiday ceasefires in Ukraine war - The National",
+     "source": "The National",
+     "date": "Sat, 12 Dec 2026 03:33:45 GMT"
+    },
+    {
+     "titre": "Trump announces holiday ceasefire between Russia and Ukraine - Qazinform",
+     "source": "Qazinform",
+     "date": "Sat, 12 Dec 2026 03:31:46 GMT"
     }
    ],
    "source": "Google News"
@@ -112,12 +112,17 @@
    "pic_couverture": 0.6,
    "reference": "7 j",
    "titres_6h": 6,
-   "titres_24h": 56,
-   "escalade": 3,
-   "apaisement": 3,
+   "titres_24h": 58,
+   "escalade": 2,
+   "apaisement": 2,
    "ton": 0.0,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "How Saudi Arabia's Houthi threat is creating an ammo crisis for Ukraine - The Times of India",
+     "source": "The Times of India",
+     "date": "Sat, 12 Dec 2026 03:42:00 GMT"
+    },
     {
      "titre": "Australia: The political significance of the SEP’s election campaign in Victoria - World Socialist Web Site",
      "source": "World Socialist Web Site",
@@ -132,11 +137,6 @@
      "titre": "Born from Russia’s invasion: Ukrainian developer turns Kyiv’s air defence crisis into video game (VIDEO) - Malay Mail",
      "source": "Malay Mail",
      "date": "Fri, 11 Dec 2026 23:00:52 GMT"
-    },
-    {
-     "titre": "Енергетска криза во Косово: граѓаните по два часа дневно без струја - Слободен печат",
-     "source": "Слободен печат",
-     "date": "Fri, 11 Dec 2026 22:45:07 GMT"
     }
    ],
    "source": "Google News"
@@ -144,15 +144,20 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.32,
+   "pic_couverture": 0.26,
    "reference": "7 j",
-   "titres_6h": 7,
+   "titres_6h": 6,
    "titres_24h": 94,
    "escalade": 2,
    "apaisement": 3,
    "ton": -0.03,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "The Fed can make Bitcoin trades cheaper to finance without cutting interest rates - CryptoSlate",
+     "source": "CryptoSlate",
+     "date": "Sat, 12 Dec 2026 03:30:00 GMT"
+    },
     {
      "titre": "Bitcoin struggles in thin liquidity after short-lived rebound - The Business Times",
      "source": "The Business Times",
@@ -167,11 +172,6 @@
      "titre": "Blockchain.com Secures Full SEC Registration to Expand Regulated Crypto Trading in Nigeria - Cryptonews.net",
      "source": "Cryptonews.net",
      "date": "Sat, 12 Dec 2026 00:04:28 GMT"
-    },
-    {
-     "titre": "Bitcoin Price Outlook: ETF Outflows, Yields and $80K Support - IG",
-     "source": "IG",
-     "date": "Fri, 11 Dec 2026 23:58:33 GMT"
     }
    ],
    "source": "Google News"
@@ -179,20 +179,15 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.54,
+   "pic_couverture": 0.32,
    "reference": "7 j",
-   "titres_6h": 5,
-   "titres_24h": 46,
-   "escalade": 12,
+   "titres_6h": 3,
+   "titres_24h": 42,
+   "escalade": 11,
    "apaisement": 1,
-   "ton": 0.69,
+   "ton": 0.67,
    "sens_probable": 0,
    "titres": [
-    {
-     "titre": "Trump-Xi Miami G20 meet aimed at avoiding all-out trade war: Ex USTR official Cutler - Times of Oman",
-     "source": "Times of Oman",
-     "date": "Sat, 12 Dec 2026 02:25:00 GMT"
-    },
     {
      "titre": "Trump’s Tariffs Undermine US Standing in the Global South - Bloomberg",
      "source": "Bloomberg",
@@ -207,6 +202,11 @@
      "titre": "Chinese Cars Can’t Cross From Canada to U.S., Trump’s Envoy Says - EnergyNow.com",
      "source": "EnergyNow.com",
      "date": "Fri, 11 Dec 2026 22:43:49 GMT"
+    },
+    {
+     "titre": "Morgan Stanley Warns US-China AI Race Could Spark New Trade War by Mid-2027 - Wisevoter",
+     "source": "Wisevoter",
+     "date": "Fri, 11 Dec 2026 21:37:00 GMT"
     }
    ],
    "source": "Google News"
@@ -353,6 +353,10 @@
    {
     "t": 1797046257311,
     "c6": 18
+   },
+   {
+    "t": 1797048953182,
+    "c6": 13
    }
   ],
   "XAUUSD": [
@@ -495,6 +499,10 @@
    {
     "t": 1797046257311,
     "c6": 4
+   },
+   {
+    "t": 1797048953182,
+    "c6": 3
    }
   ],
   "EURUSD": [
@@ -637,6 +645,10 @@
    {
     "t": 1797046257311,
     "c6": 24
+   },
+   {
+    "t": 1797048953182,
+    "c6": 20
    }
   ],
   "GER40": [
@@ -778,6 +790,10 @@
    },
    {
     "t": 1797046257311,
+    "c6": 6
+   },
+   {
+    "t": 1797048953182,
     "c6": 6
    }
   ],
@@ -921,6 +937,10 @@
    {
     "t": 1797046257311,
     "c6": 7
+   },
+   {
+    "t": 1797048953182,
+    "c6": 6
    }
   ],
   "AUDUSD": [
@@ -1063,6 +1083,10 @@
    {
     "t": 1797046257311,
     "c6": 5
+   },
+   {
+    "t": 1797048953182,
+    "c6": 3
    }
   ]
  }
