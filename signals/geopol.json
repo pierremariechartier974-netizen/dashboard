@@ -1,18 +1,39 @@
 {
- "le": 1797057060792,
+ "le": 1797059759888,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 0.55,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 7,
+   "titres_24h": 93,
+   "escalade": 21,
+   "apaisement": 2,
+   "ton": 0.56,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Oil Prices Fall as New Israeli Government Eases Risk of Unilateral Iran Attack - Haaretz",
+     "source": "Haaretz",
+     "date": "Sat, 12 Dec 2026 06:55:00 GMT"
+    },
+    {
+     "titre": "Three Oil Tankers Reportedly Strike Naval Mines in Strait of Hormuz, Explosions Trigger Fires - Hindusthan Samachar English",
+     "source": "Hindusthan Samachar English",
+     "date": "Sat, 12 Dec 2026 06:17:17 GMT"
+    },
+    {
+     "titre": "Oil tanker struck by unknown projectile near entrance to Strait of Hormuz, UKMTO says - The Jerusalem Post",
+     "source": "The Jerusalem Post",
+     "date": "Sat, 12 Dec 2026 06:16:08 GMT"
+    },
+    {
+     "titre": "U.S. Tightens Grip on Iran: Tanker Struck in the Gulf as Blockade Aims to Zero Out Crude Exports - Focus On Africa",
+     "source": "Focus On Africa",
+     "date": "Sat, 12 Dec 2026 04:15:25 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "XAUUSD": {
@@ -32,29 +53,71 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 0.43,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 17,
+   "titres_24h": 92,
+   "escalade": 26,
+   "apaisement": 21,
+   "ton": 0.1,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Putin’s Proposed Holiday Ceasefire Tests the Credibility of Washington’s Peace Diplomacy - EU Today",
+     "source": "EU Today",
+     "date": "Sat, 12 Dec 2026 07:00:00 GMT"
+    },
+    {
+     "titre": "Russia agrees to holiday ceasefire in Ukraine after Trump-Putin call - The Washington Post",
+     "source": "The Washington Post",
+     "date": "Sat, 12 Dec 2026 06:06:44 GMT"
+    },
+    {
+     "titre": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires - BBC",
+     "source": "BBC",
+     "date": "Sat, 12 Dec 2026 06:02:14 GMT"
+    },
+    {
+     "titre": "EU ambassadors agree 22nd Russia sanctions package, activating combatant visa ban and restricting Russian athletes - EUalive",
+     "source": "EUalive",
+     "date": "Sat, 12 Dec 2026 05:42:17 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 0.52,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 5,
+   "titres_24h": 55,
+   "escalade": 3,
+   "apaisement": 1,
+   "ton": 0.14,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Socialism AI Version 2: Augmented intelligence and the political education of the working class - World Socialist Web Site",
+     "source": "World Socialist Web Site",
+     "date": "Sat, 12 Dec 2026 05:22:27 GMT"
+    },
+    {
+     "titre": "The succession Europe ignores. Why Belarus’s next crisis will catch the West unready? - Defence24.com",
+     "source": "Defence24.com",
+     "date": "Sat, 12 Dec 2026 05:00:04 GMT"
+    },
+    {
+     "titre": "How Saudi Arabia's Houthi threat is creating an ammo crisis for Ukraine - The Times of India",
+     "source": "The Times of India",
+     "date": "Sat, 12 Dec 2026 03:42:00 GMT"
+    },
+    {
+     "titre": "The German village that slashed its energy bills - DW.com",
+     "source": "DW.com",
+     "date": "Sat, 12 Dec 2026 01:56:44 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "BTCUSD": {
@@ -77,12 +140,33 @@
    "pic_couverture": 0.0,
    "reference": "7 j",
    "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
+   "titres_24h": 37,
+   "escalade": 5,
    "apaisement": 0,
-   "ton": 0.0,
+   "ton": 0.83,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Trump’s Tariffs Undermine US Standing in the Global South - Bloomberg",
+     "source": "Bloomberg",
+     "date": "Sat, 12 Dec 2026 00:01:51 GMT"
+    },
+    {
+     "titre": "EU to propose tariffs and export curbs to cut China reliance, Bloomberg reports - Digg",
+     "source": "Digg",
+     "date": "Fri, 11 Dec 2026 23:25:44 GMT"
+    },
+    {
+     "titre": "Chinese Cars Can’t Cross From Canada to U.S., Trump’s Envoy Says - EnergyNow.com",
+     "source": "EnergyNow.com",
+     "date": "Fri, 11 Dec 2026 22:43:49 GMT"
+    },
+    {
+     "titre": "Morgan Stanley Warns US-China AI Race Could Spark New Trade War by Mid-2027 - Wisevoter",
+     "source": "Wisevoter",
+     "date": "Fri, 11 Dec 2026 21:37:00 GMT"
+    }
+   ],
    "source": "Google News"
   }
  },
@@ -243,6 +327,10 @@
    {
     "t": 1797057060792,
     "c6": 0
+   },
+   {
+    "t": 1797059759888,
+    "c6": 7
    }
   ],
   "XAUUSD": [
@@ -400,6 +488,10 @@
    },
    {
     "t": 1797057060792,
+    "c6": 0
+   },
+   {
+    "t": 1797059759888,
     "c6": 0
    }
   ],
@@ -559,6 +651,10 @@
    {
     "t": 1797057060792,
     "c6": 0
+   },
+   {
+    "t": 1797059759888,
+    "c6": 17
    }
   ],
   "GER40": [
@@ -717,6 +813,10 @@
    {
     "t": 1797057060792,
     "c6": 0
+   },
+   {
+    "t": 1797059759888,
+    "c6": 5
    }
   ],
   "BTCUSD": [
@@ -875,6 +975,10 @@
    {
     "t": 1797057060792,
     "c6": 0
+   },
+   {
+    "t": 1797059759888,
+    "c6": 0
    }
   ],
   "AUDUSD": [
@@ -1032,6 +1136,10 @@
    },
    {
     "t": 1797057060792,
+    "c6": 0
+   },
+   {
+    "t": 1797059759888,
     "c6": 0
    }
   ]
