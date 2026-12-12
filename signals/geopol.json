@@ -1,16 +1,16 @@
 {
- "le": 1797117055696,
+ "le": 1797119767773,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 1.07,
+   "pic_couverture": 0.73,
    "reference": "7 j",
-   "titres_6h": 13,
-   "titres_24h": 65,
-   "escalade": 19,
+   "titres_6h": 9,
+   "titres_24h": 61,
+   "escalade": 21,
    "apaisement": 1,
-   "ton": 0.53,
+   "ton": 0.57,
    "sens_probable": 0,
    "titres": [
     {
@@ -19,19 +19,19 @@
      "date": "Sat, 12 Dec 2026 22:42:28 GMT"
     },
     {
+     "titre": "Strait of Hormuz Blockade | China Iran Oil Exports | Scott Bessent Statement - Aaj News - Aaj English TV",
+     "source": "Aaj English TV",
+     "date": "Sat, 12 Dec 2026 20:07:05 GMT"
+    },
+    {
      "titre": "Iran reports explosions and fires involving oil tankers in Strait of Hormuz - News On AIR",
      "source": "News On AIR",
      "date": "Sat, 12 Dec 2026 19:40:52 GMT"
     },
     {
-     "titre": "Exclusive: US Envoy Sergio Gor On Russian Oil Sanctions: 'India Has Diversified Its Sources' - NDTV",
-     "source": "NDTV",
-     "date": "Sat, 12 Dec 2026 19:07:34 GMT"
-    },
-    {
-     "titre": "War and US blockade batter Iran's trade with major partners - Iran International",
-     "source": "Iran International",
-     "date": "Sat, 12 Dec 2026 18:32:35 GMT"
+     "titre": "Supertanker with 2 million barrels of oil severely damaged in Hormuz - 1News.az",
+     "source": "1News.az",
+     "date": "Sat, 12 Dec 2026 19:40:44 GMT"
     }
    ],
    "source": "Google News"
@@ -39,13 +39,13 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.2,
+   "pic_couverture": 1.19,
    "reference": "7 j",
    "titres_6h": 8,
    "titres_24h": 47,
-   "escalade": 12,
+   "escalade": 13,
    "apaisement": 1,
-   "ton": 0.5,
+   "ton": 0.52,
    "sens_probable": 0,
    "titres": [
     {
@@ -74,15 +74,25 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.05,
+   "pic_couverture": 0.83,
    "reference": "7 j",
-   "titres_6h": 33,
+   "titres_6h": 26,
    "titres_24h": 99,
-   "escalade": 40,
-   "apaisement": 19,
+   "escalade": 38,
+   "apaisement": 18,
    "ton": 0.29,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Trump says war in Ukraine needs to end, confident Putin will stop escalations - CBS News",
+     "source": "CBS News",
+     "date": "Sat, 12 Dec 2026 23:43:48 GMT"
+    },
+    {
+     "titre": "Zelensky addresses relationship with Trump amid tensions over war with Russia - The Washington Post",
+     "source": "The Washington Post",
+     "date": "Sat, 12 Dec 2026 23:17:51 GMT"
+    },
     {
      "titre": "Ukraine News Today: Breaking Updates & Live Coverage - December 13, 2026 from Kyiv Post - Kyiv Post",
      "source": "Kyiv Post",
@@ -92,16 +102,6 @@
      "titre": "Car bomb kills Ukrainian military officers in Kyiv - The Washington Post",
      "source": "The Washington Post",
      "date": "Sat, 12 Dec 2026 23:04:20 GMT"
-    },
-    {
-     "titre": "Called ungrateful by US Secretary of State, Zelenskyy names price Ukraine pays. It gives its people's lives to keep NATO out of war, he says - Euromaidan Press",
-     "source": "Euromaidan Press",
-     "date": "Sat, 12 Dec 2026 22:42:31 GMT"
-    },
-    {
-     "titre": "Mexico Seeks to Locate Nationals Recruited for the War Between Russia and Ukraine - Mexico Solidarity Media",
-     "source": "Mexico Solidarity Media",
-     "date": "Sat, 12 Dec 2026 22:41:57 GMT"
     }
    ],
    "source": "Google News"
@@ -109,20 +109,15 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 1.54,
+   "pic_couverture": 1.4,
    "reference": "7 j",
-   "titres_6h": 13,
+   "titres_6h": 12,
    "titres_24h": 55,
-   "escalade": 11,
+   "escalade": 10,
    "apaisement": 2,
-   "ton": 0.3,
+   "ton": 0.31,
    "sens_probable": 0,
    "titres": [
-    {
-     "titre": "Putin must accept that Russia is not winning in Ukraine, British PM says - The New Voice of Ukraine",
-     "source": "The New Voice of Ukraine",
-     "date": "Sat, 12 Dec 2026 22:24:00 GMT"
-    },
     {
      "titre": "Private dinner with Xi Jinping and meeting with Erdoğan – Trump’s G20 agenda - www.dukagjini.com",
      "source": "www.dukagjini.com",
@@ -137,6 +132,11 @@
      "titre": "NATO’s Energy Security and the Cost of Canadian Hydrogen – NAOC - NATO Association",
      "source": "NATO Association",
      "date": "Sat, 12 Dec 2026 20:20:04 GMT"
+    },
+    {
+     "titre": "Massive protests in Germany against the AfD, calls for review of party ban - dukagjini.com",
+     "source": "dukagjini.com",
+     "date": "Sat, 12 Dec 2026 20:00:40 GMT"
     }
    ],
    "source": "Google News"
@@ -154,6 +154,11 @@
    "sens_probable": 0,
    "titres": [
     {
+     "titre": "US spot Bitcoin ETFs took in $571 million this week. Fidelity alone drew $606 million - CryptoSlate",
+     "source": "CryptoSlate",
+     "date": "Sat, 12 Dec 2026 23:10:21 GMT"
+    },
+    {
      "titre": "Fidelity's FBTC Led $197.2 Million in Bitcoin (BTC) ETF Outflows on Friday - Cryptonews.net",
      "source": "Cryptonews.net",
      "date": "Sat, 12 Dec 2026 22:01:48 GMT"
@@ -167,11 +172,6 @@
      "titre": "Could XRP Ever Be as Big as Bitcoin? - 24/7 Wall St.",
      "source": "24/7 Wall St.",
      "date": "Sat, 12 Dec 2026 21:03:00 GMT"
-    },
-    {
-     "titre": "Hyperliquid’s entry into crypto ETFs reveals who decides which tokens investors own - CryptoSlate",
-     "source": "CryptoSlate",
-     "date": "Sat, 12 Dec 2026 20:10:50 GMT"
     }
    ],
    "source": "Google News"
@@ -179,15 +179,20 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.58,
+   "pic_couverture": 0.74,
    "reference": "7 j",
-   "titres_6h": 4,
+   "titres_6h": 5,
    "titres_24h": 37,
    "escalade": 5,
-   "apaisement": 3,
-   "ton": 0.17,
+   "apaisement": 4,
+   "ton": 0.08,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "US sees no grand trade bargain with China - The Hans India",
+     "source": "The Hans India",
+     "date": "Sat, 12 Dec 2026 23:04:58 GMT"
+    },
     {
      "titre": "Trump to Host Xi at Florida G20 as U.S.-China Trade Truce Nears Deadline - www.tokenpost.com",
      "source": "www.tokenpost.com",
@@ -202,11 +207,6 @@
      "titre": "Trump to sign trade deal with Vietnam during G20 summit, White House says - WTVB",
      "source": "WTVB",
      "date": "Sat, 12 Dec 2026 19:10:29 GMT"
-    },
-    {
-     "titre": "Trump set to add new sweeping tariffs, undeterred by midterms defeat: report - DD News",
-     "source": "DD News",
-     "date": "Sat, 12 Dec 2026 18:38:23 GMT"
     }
    ],
    "source": "Google News"
@@ -461,6 +461,10 @@
    {
     "t": 1797117055696,
     "c6": 13
+   },
+   {
+    "t": 1797119767773,
+    "c6": 9
    }
   ],
   "XAUUSD": [
@@ -710,6 +714,10 @@
    },
    {
     "t": 1797117055696,
+    "c6": 8
+   },
+   {
+    "t": 1797119767773,
     "c6": 8
    }
   ],
@@ -961,6 +969,10 @@
    {
     "t": 1797117055696,
     "c6": 33
+   },
+   {
+    "t": 1797119767773,
+    "c6": 26
    }
   ],
   "GER40": [
@@ -1211,6 +1223,10 @@
    {
     "t": 1797117055696,
     "c6": 13
+   },
+   {
+    "t": 1797119767773,
+    "c6": 12
    }
   ],
   "BTCUSD": [
@@ -1460,6 +1476,10 @@
    },
    {
     "t": 1797117055696,
+    "c6": 11
+   },
+   {
+    "t": 1797119767773,
     "c6": 11
    }
   ],
@@ -1711,6 +1731,10 @@
    {
     "t": 1797117055696,
     "c6": 4
+   },
+   {
+    "t": 1797119767773,
+    "c6": 5
    }
   ]
  }
