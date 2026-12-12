@@ -1,18 +1,23 @@
 {
- "le": 1797079260020,
+ "le": 1797081966243,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 1.03,
+   "pic_couverture": 1.04,
    "reference": "7 j",
    "titres_6h": 13,
-   "titres_24h": 97,
+   "titres_24h": 96,
    "escalade": 12,
    "apaisement": 1,
    "ton": 0.5,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "The successful blockade has effectively cut off Iran's oil exports to China, once its biggest customer - Crypto Briefing",
+     "source": "Crypto Briefing",
+     "date": "Sat, 12 Dec 2026 13:16:55 GMT"
+    },
     {
      "titre": "Two oil tankers explode in the Strait of Hormuz: IRGC issues warning - TodayPress.tv",
      "source": "TodayPress.tv",
@@ -27,11 +32,6 @@
      "titre": "Two oil tankers hit naval mines in Strait of Hormuz - AzerNews",
      "source": "AzerNews",
      "date": "Sat, 12 Dec 2026 11:04:00 GMT"
-    },
-    {
-     "titre": "Explosion on a supertanker carrying 2 million barrels of oil in Hormuz - Haberler.com",
-     "source": "Haberler.com",
-     "date": "Sat, 12 Dec 2026 10:51:51 GMT"
     }
    ],
    "source": "Google News"
@@ -39,15 +39,25 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.53,
+   "pic_couverture": 0.54,
    "reference": "7 j",
    "titres_6h": 4,
-   "titres_24h": 49,
+   "titres_24h": 54,
    "escalade": 4,
    "apaisement": 2,
-   "ton": 0.22,
+   "ton": 0.18,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "George Answers Your Questions: Poland, Projectiles and Tensions in NATO - Geopolitical Futures",
+     "source": "Geopolitical Futures",
+     "date": "Sat, 12 Dec 2026 13:00:17 GMT"
+    },
+    {
+     "titre": "China summons GM, other US automakers over connected-vehicle security bill - Business Recorder",
+     "source": "Business Recorder",
+     "date": "Sat, 12 Dec 2026 12:00:26 GMT"
+    },
     {
      "titre": "Crude oil tanks 7% over the week; gold, silver prices tumble; key factors to know - Dailyhunt",
      "source": "Dailyhunt",
@@ -57,22 +67,117 @@
      "titre": "Obiettivi di Warhammer 40,000: Dawn of War IV - games.gg",
      "source": "games.gg",
      "date": "Sat, 12 Dec 2026 09:50:27 GMT"
-    },
-    {
-     "titre": "Weekly Review: FXCM Reports Third-Party Data Breach; Brokers Adopt Four Models to Enter Prediction Markets - TradingView",
-     "source": "TradingView",
-     "date": "Sat, 12 Dec 2026 07:00:00 GMT"
-    },
-    {
-     "titre": "\"On these titanium legs\": Tammy Duckworth uses artificial legs to climb Senate steps in protest over Iran war funding vote - primetimer.com",
-     "source": "primetimer.com",
-     "date": "Sat, 12 Dec 2026 06:42:00 GMT"
     }
    ],
    "source": "Google News"
   },
   "EURUSD": {
    "nom": "EUR/USD",
+   "niveau": "normal",
+   "pic_couverture": 0.94,
+   "reference": "7 j",
+   "titres_6h": 33,
+   "titres_24h": 98,
+   "escalade": 22,
+   "apaisement": 18,
+   "ton": 0.09,
+   "sens_probable": 0,
+   "titres": [
+    {
+     "titre": "EA-Ukraine VideoCast: “Trump Is In Putin’s Pocket” - EA WorldView",
+     "source": "EA WorldView",
+     "date": "Sat, 12 Dec 2026 13:19:38 GMT"
+    },
+    {
+     "titre": "Matthew Whitaker Calls Holiday Ceasefire ‘Good News’ for Broader Peace Deal - Kyiv Post",
+     "source": "Kyiv Post",
+     "date": "Sat, 12 Dec 2026 13:16:29 GMT"
+    },
+    {
+     "titre": "How Is War Affecting Ukraine’s Gen Alpha? 48 Hours in One Town After Russian Occupation - UNITED24 Media",
+     "source": "UNITED24 Media",
+     "date": "Sat, 12 Dec 2026 12:47:36 GMT"
+    },
+    {
+     "titre": "'Eastern Ukraine’ is No More: War and Identity in Post-Euromaidan Dnipropetrovsk - E-International Relations",
+     "source": "E-International Relations",
+     "date": "Sat, 12 Dec 2026 12:42:28 GMT"
+    }
+   ],
+   "source": "Google News"
+  },
+  "GER40": {
+   "nom": "DAX",
+   "niveau": "normal",
+   "pic_couverture": 1.42,
+   "reference": "7 j",
+   "titres_6h": 12,
+   "titres_24h": 57,
+   "escalade": 11,
+   "apaisement": 2,
+   "ton": 0.39,
+   "sens_probable": 0,
+   "titres": [
+    {
+     "titre": "Global leaders head to Miami for the G20 as questions abound about relevance of big global forums - MyNorthwest.com",
+     "source": "MyNorthwest.com",
+     "date": "Sat, 12 Dec 2026 13:11:56 GMT"
+    },
+    {
+     "titre": "Seven dead and more than 1,300 injured in explosion in Serbia - dukagjini.com",
+     "source": "dukagjini.com",
+     "date": "Sat, 12 Dec 2026 13:06:18 GMT"
+    },
+    {
+     "titre": "Palestinian basketball player among 10 people killed in Israeli strikes on Gaza - www.dukagjini.com",
+     "source": "www.dukagjini.com",
+     "date": "Sat, 12 Dec 2026 12:47:01 GMT"
+    },
+    {
+     "titre": "'Eastern Ukraine’ is No More: War and Identity in Post-Euromaidan Dnipropetrovsk - E-International Relations",
+     "source": "E-International Relations",
+     "date": "Sat, 12 Dec 2026 12:42:28 GMT"
+    }
+   ],
+   "source": "Google News"
+  },
+  "BTCUSD": {
+   "nom": "BTC",
+   "niveau": "normal",
+   "pic_couverture": 1.06,
+   "reference": "7 j",
+   "titres_6h": 20,
+   "titres_24h": 94,
+   "escalade": 1,
+   "apaisement": 0,
+   "ton": 0.03,
+   "sens_probable": 0,
+   "titres": [
+    {
+     "titre": "How a Bitcoin income ETF lost 23% in November even after paying investors - CryptoSlate",
+     "source": "CryptoSlate",
+     "date": "Sat, 12 Dec 2026 13:00:26 GMT"
+    },
+    {
+     "titre": "Best Crypto Options Trading Platforms in 2026: Who Can Use Them - CryptoNinjas",
+     "source": "CryptoNinjas",
+     "date": "Sat, 12 Dec 2026 12:06:58 GMT"
+    },
+    {
+     "titre": "Investors Poured $769 Million Into Fidelity's Bitcoin ETF. Then the Fed Hiked - Yahoo Finance",
+     "source": "Yahoo Finance",
+     "date": "Sat, 12 Dec 2026 11:50:51 GMT"
+    },
+    {
+     "titre": "Bitcoin BTC (BTC-USD) Live Price, News, Chart and Price History - Yahoo Finance UK",
+     "source": "Yahoo Finance UK",
+     "date": "Sat, 12 Dec 2026 11:47:57 GMT"
+    }
+   ],
+   "source": "Google News"
+  },
+  "AUDUSD": {
+   "nom": "AUD/USD",
    "niveau": "normal",
    "pic_couverture": 0.0,
    "reference": "7 j",
@@ -83,111 +188,6 @@
    "ton": 0.0,
    "sens_probable": 0,
    "titres": [],
-   "source": "Google News"
-  },
-  "GER40": {
-   "nom": "DAX",
-   "niveau": "normal",
-   "pic_couverture": 1.06,
-   "reference": "7 j",
-   "titres_6h": 9,
-   "titres_24h": 59,
-   "escalade": 8,
-   "apaisement": 2,
-   "ton": 0.32,
-   "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Why Ukraine talks aren’t leading to peace - The Bell",
-     "source": "The Bell",
-     "date": "Sat, 12 Dec 2026 12:14:04 GMT"
-    },
-    {
-     "titre": "Maryland Governor Calls State's Housing Situation a Crisis as Renter Costs Climb - Wisevoter",
-     "source": "Wisevoter",
-     "date": "Sat, 12 Dec 2026 11:14:00 GMT"
-    },
-    {
-     "titre": "From Germany and France to Spain and Italy, Europe’s rightward turn and the unravelling of the old political order - The Indian Express",
-     "source": "The Indian Express",
-     "date": "Sat, 12 Dec 2026 10:41:22 GMT"
-    },
-    {
-     "titre": "FACTBOX – G20 in numbers: How much of the world does it represent? - Anadolu Ajansı",
-     "source": "Anadolu Ajansı",
-     "date": "Sat, 12 Dec 2026 10:39:58 GMT"
-    }
-   ],
-   "source": "Google News"
-  },
-  "BTCUSD": {
-   "nom": "BTC",
-   "niveau": "normal",
-   "pic_couverture": 0.98,
-   "reference": "7 j",
-   "titres_6h": 19,
-   "titres_24h": 93,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
-   "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Investors Poured $769 Million Into Fidelity's Bitcoin ETF. Then the Fed Hiked - Yahoo Finance",
-     "source": "Yahoo Finance",
-     "date": "Sat, 12 Dec 2026 11:50:51 GMT"
-    },
-    {
-     "titre": "Bitcoin BTC (BTC-USD) Live Price, News, Chart and Price History - Yahoo Finance UK",
-     "source": "Yahoo Finance UK",
-     "date": "Sat, 12 Dec 2026 11:47:57 GMT"
-    },
-    {
-     "titre": "Bitcoin long liquidations hit $224.41 million a... - Pluang",
-     "source": "Pluang",
-     "date": "Sat, 12 Dec 2026 11:40:56 GMT"
-    },
-    {
-     "titre": "Bitcoin ETF Inflows Return as Small Wallets Add $800M in BTC, Analyst Calls the Rebound a 'Nothing Burger' - BigGo Finance",
-     "source": "BigGo Finance",
-     "date": "Sat, 12 Dec 2026 11:35:00 GMT"
-    }
-   ],
-   "source": "Google News"
-  },
-  "AUDUSD": {
-   "nom": "AUD/USD",
-   "niveau": "normal",
-   "pic_couverture": 0.74,
-   "reference": "7 j",
-   "titres_6h": 6,
-   "titres_24h": 36,
-   "escalade": 6,
-   "apaisement": 2,
-   "ton": 0.5,
-   "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "EU to propose tariffs and export curbs to cut China reliance, Bloomberg reports - Digg",
-     "source": "Digg",
-     "date": "Sat, 12 Dec 2026 09:46:37 GMT"
-    },
-    {
-     "titre": "China: Security Council should respect Sudan's sovereignty in sanctions regime - chinadailyhk",
-     "source": "chinadailyhk",
-     "date": "Sat, 12 Dec 2026 09:21:33 GMT"
-    },
-    {
-     "titre": "Could South Korea Shine if the U.S. Sanctions Chinese Robots? [Weekend Money] - 아시아경제",
-     "source": "아시아경제",
-     "date": "Sat, 12 Dec 2026 08:15:00 GMT"
-    },
-    {
-     "titre": "Why Niger is targeting China’s CNPC with sanctions in US$5b oil stand-off - South China Morning Post",
-     "source": "South China Morning Post",
-     "date": "Sat, 12 Dec 2026 08:00:06 GMT"
-    }
-   ],
    "source": "Google News"
   }
  },
@@ -384,6 +384,10 @@
    {
     "t": 1797079260020,
     "c6": 13
+   },
+   {
+    "t": 1797081966243,
+    "c6": 13
    }
   ],
   "XAUUSD": [
@@ -577,6 +581,10 @@
    },
    {
     "t": 1797079260020,
+    "c6": 4
+   },
+   {
+    "t": 1797081966243,
     "c6": 4
    }
   ],
@@ -772,6 +780,10 @@
    {
     "t": 1797079260020,
     "c6": 0
+   },
+   {
+    "t": 1797081966243,
+    "c6": 33
    }
   ],
   "GER40": [
@@ -966,6 +978,10 @@
    {
     "t": 1797079260020,
     "c6": 9
+   },
+   {
+    "t": 1797081966243,
+    "c6": 12
    }
   ],
   "BTCUSD": [
@@ -1160,6 +1176,10 @@
    {
     "t": 1797079260020,
     "c6": 19
+   },
+   {
+    "t": 1797081966243,
+    "c6": 20
    }
   ],
   "AUDUSD": [
@@ -1354,6 +1374,10 @@
    {
     "t": 1797079260020,
     "c6": 6
+   },
+   {
+    "t": 1797081966243,
+    "c6": 0
    }
   ]
  }
