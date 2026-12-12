@@ -1,0 +1,19 @@
+name: Test du relais TradingView
+on: workflow_dispatch
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Envoi d'une fausse alerte au relais (comme TradingView)
+        env:
+          RELAIS_URL: ${{ secrets.RELAIS_URL }}
+        run: |
+          if [ -z "$RELAIS_URL" ]; then echo "Secret RELAIS_URL absent"; exit 1; fi
+          code=$(curl -s -o /tmp/r.txt -w '%{http_code}' -X POST -H 'content-type: text/plain' --data 'BTCUSD test relais' "$RELAIS_URL")
+          echo "Réponse du relais : HTTP $code · $(head -c 80 /tmp/r.txt)"
+          case "$code" in
+            200) echo "OK : le relais a transmis à GitHub (une analyse « Alerte TradingView » va démarrer)";;
+            403) echo "Clé refusée : la valeur après ?cle= ne correspond pas à la variable CLE du Worker"; exit 1;;
+            502) echo "Le relais n'arrive pas à joindre GitHub : jeton GH_TOKEN (Contents : Read and write) ou variable REPO"; exit 1;;
+            *) echo "Adresse du relais injoignable ou incorrecte"; exit 1;;
+          esac
