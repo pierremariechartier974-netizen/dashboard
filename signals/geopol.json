@@ -1,18 +1,28 @@
 {
- "le": 1797108959137,
+ "le": 1797111657748,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 1.26,
+   "pic_couverture": 1.32,
    "reference": "7 j",
-   "titres_6h": 15,
+   "titres_6h": 16,
    "titres_24h": 98,
    "escalade": 19,
    "apaisement": 1,
-   "ton": 0.51,
+   "ton": 0.53,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Iran reports explosions and fires involving oil tankers in Strait of Hormuz - News On AIR",
+     "source": "News On AIR",
+     "date": "Sat, 12 Dec 2026 19:40:52 GMT"
+    },
+    {
+     "titre": "Supertanker with 2 million barrels of oil severely damaged in Hormuz - 1News.az",
+     "source": "1News.az",
+     "date": "Sat, 12 Dec 2026 19:40:44 GMT"
+    },
     {
      "titre": "Exclusive: US Envoy Sergio Gor On Russian Oil Sanctions: 'India Has Diversified Its Sources' - NDTV",
      "source": "NDTV",
@@ -22,16 +32,6 @@
      "titre": "War and US blockade batter Iran's trade with major partners - Iran International",
      "source": "Iran International",
      "date": "Sat, 12 Dec 2026 18:32:35 GMT"
-    },
-    {
-     "titre": "Oil tanker carrying 19 Indians attacked in Strait of Hormuz, all Indians safe - India Today",
-     "source": "India Today",
-     "date": "Sat, 12 Dec 2026 18:00:59 GMT"
-    },
-    {
-     "titre": "Oil tanker carrying 19 Indian seafarers targeted in Strait of Hormuz attack, all crew safe: Sonowal - The New Indian Express",
-     "source": "The New Indian Express",
-     "date": "Sat, 12 Dec 2026 17:59:03 GMT"
     }
    ],
    "source": "Google News"
@@ -39,13 +39,13 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.76,
+   "pic_couverture": 0.6,
    "reference": "7 j",
-   "titres_6h": 5,
-   "titres_24h": 44,
-   "escalade": 9,
+   "titres_6h": 4,
+   "titres_24h": 46,
+   "escalade": 10,
    "apaisement": 1,
-   "ton": 0.5,
+   "ton": 0.53,
    "sens_probable": 0,
    "titres": [
     {
@@ -54,19 +54,19 @@
      "date": "Sat, 12 Dec 2026 19:19:38 GMT"
     },
     {
-     "titre": "Christmas class war: The Aussie Santas earning $600 an hour - Herald Sun",
-     "source": "Herald Sun",
-     "date": "Sat, 12 Dec 2026 18:06:37 GMT"
+     "titre": "Financial Times: Dan Gertler wins reprieve from US sanctions over alleged Congo corruption - https://thesentry.org/",
+     "source": "https://thesentry.org/",
+     "date": "Sat, 12 Dec 2026 18:41:55 GMT"
+    },
+    {
+     "titre": "Christmas class war: The Adelaide Santas earning $150 an hour - Adelaide Now",
+     "source": "Adelaide Now",
+     "date": "Sat, 12 Dec 2026 18:01:09 GMT"
     },
     {
      "titre": "TUI Shares Surge on Higher Earnings Outlook Despite Rising Fuel Costs - WSJ",
      "source": "WSJ",
      "date": "Sat, 12 Dec 2026 17:39:19 GMT"
-    },
-    {
-     "titre": "Oil Prices Drop 5% as Iran War Risk Premium Begins to Fade - Hokanews",
-     "source": "Hokanews",
-     "date": "Sat, 12 Dec 2026 15:24:00 GMT"
     }
    ],
    "source": "Google News"
@@ -78,11 +78,16 @@
    "reference": "7 j",
    "titres_6h": 29,
    "titres_24h": 100,
-   "escalade": 35,
-   "apaisement": 25,
-   "ton": 0.15,
+   "escalade": 39,
+   "apaisement": 23,
+   "ton": 0.23,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "A soldier moves his chin in Britain and controls a drone in Ukraine - The Times",
+     "source": "The Times",
+     "date": "Sat, 12 Dec 2026 21:00:00 GMT"
+    },
     {
      "titre": "Trump claims Putin 'will stop' escalating Ukraine war, urges Zelensky to go to Moscow for talks - France 24",
      "source": "France 24",
@@ -94,29 +99,24 @@
      "date": "Sat, 12 Dec 2026 20:36:55 GMT"
     },
     {
-     "titre": "Trump says war in Ukraine needs to end, confident Putin will stop escalations - CBS News",
-     "source": "CBS News",
-     "date": "Sat, 12 Dec 2026 20:18:37 GMT"
-    },
-    {
-     "titre": "Trump Flees Reporters When Pressed on Putin and Ukraine-Russia War - The Daily Beast",
-     "source": "The Daily Beast",
-     "date": "Sat, 12 Dec 2026 20:18:19 GMT"
+     "titre": "Trump Flees Reporters When Pressed on Putin and Ukraine-Russia War - NewsBreak: Local News & Alerts",
+     "source": "NewsBreak: Local News & Alerts",
+     "date": "Sat, 12 Dec 2026 20:31:21 GMT"
     }
    ],
    "source": "Google News"
   },
   "GER40": {
    "nom": "DAX",
-   "niveau": "normal",
-   "pic_couverture": 1.7,
+   "niveau": "élevé",
+   "pic_couverture": 1.8,
    "reference": "7 j",
-   "titres_6h": 14,
-   "titres_24h": 54,
+   "titres_6h": 15,
+   "titres_24h": 59,
    "escalade": 13,
-   "apaisement": 1,
-   "ton": 0.44,
-   "sens_probable": 0,
+   "apaisement": 4,
+   "ton": 0.27,
+   "sens_probable": -1,
    "titres": [
     {
      "titre": "Super Imperialism Found the Wrong Readers` - Michael Hudson",
@@ -144,15 +144,20 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.13,
+   "pic_couverture": 0.9,
    "reference": "7 j",
-   "titres_6h": 20,
-   "titres_24h": 97,
-   "escalade": 1,
-   "apaisement": 3,
-   "ton": -0.04,
+   "titres_6h": 16,
+   "titres_24h": 95,
+   "escalade": 3,
+   "apaisement": 2,
+   "ton": 0.02,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Could XRP Ever Be as Big as Bitcoin? - 24/7 Wall St.",
+     "source": "24/7 Wall St.",
+     "date": "Sat, 12 Dec 2026 21:03:00 GMT"
+    },
     {
      "titre": "Hyperliquid’s entry into crypto ETFs reveals who decides which tokens investors own - CryptoSlate",
      "source": "CryptoSlate",
@@ -167,11 +172,6 @@
      "titre": "Is Wall Street Losing Confidence in Bitcoin After the Latest Crash? - 24/7 Wall St.",
      "source": "24/7 Wall St.",
      "date": "Sat, 12 Dec 2026 19:59:00 GMT"
-    },
-    {
-     "titre": "Goldman withdraws its Bitcoin income ETF propos... - Pluang",
-     "source": "Pluang",
-     "date": "Sat, 12 Dec 2026 18:33:45 GMT"
     }
    ],
    "source": "Google News"
@@ -179,15 +179,20 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.57,
+   "pic_couverture": 0.43,
    "reference": "7 j",
-   "titres_6h": 4,
-   "titres_24h": 40,
+   "titres_6h": 3,
+   "titres_24h": 38,
    "escalade": 5,
-   "apaisement": 1,
-   "ton": 0.33,
+   "apaisement": 2,
+   "ton": 0.25,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Trump to Host Xi at Florida G20 as U.S.-China Trade Truce Nears Deadline - www.tokenpost.com",
+     "source": "www.tokenpost.com",
+     "date": "Sat, 12 Dec 2026 20:34:00 GMT"
+    },
     {
      "titre": "Trump to sign trade deal with Vietnam during G20 summit, White House says - WTVB",
      "source": "WTVB",
@@ -202,11 +207,6 @@
      "titre": "China Expands Trade Restrictions and Export Controls Against US, Brookings Report Finds - Wisevoter",
      "source": "Wisevoter",
      "date": "Sat, 12 Dec 2026 15:31:00 GMT"
-    },
-    {
-     "titre": "China’s military ties with Pakistan raise concerns over regional security: Report - IANS LIVE",
-     "source": "IANS LIVE",
-     "date": "Sat, 12 Dec 2026 15:09:00 GMT"
     }
    ],
    "source": "Google News"
@@ -449,6 +449,10 @@
    {
     "t": 1797108959137,
     "c6": 15
+   },
+   {
+    "t": 1797111657748,
+    "c6": 16
    }
   ],
   "XAUUSD": [
@@ -687,6 +691,10 @@
    {
     "t": 1797108959137,
     "c6": 5
+   },
+   {
+    "t": 1797111657748,
+    "c6": 4
    }
   ],
   "EURUSD": [
@@ -924,6 +932,10 @@
    },
    {
     "t": 1797108959137,
+    "c6": 29
+   },
+   {
+    "t": 1797111657748,
     "c6": 29
    }
   ],
@@ -1163,6 +1175,10 @@
    {
     "t": 1797108959137,
     "c6": 14
+   },
+   {
+    "t": 1797111657748,
+    "c6": 15
    }
   ],
   "BTCUSD": [
@@ -1401,6 +1417,10 @@
    {
     "t": 1797108959137,
     "c6": 20
+   },
+   {
+    "t": 1797111657748,
+    "c6": 16
    }
   ],
   "AUDUSD": [
@@ -1639,6 +1659,10 @@
    {
     "t": 1797108959137,
     "c6": 4
+   },
+   {
+    "t": 1797111657748,
+    "c6": 3
    }
   ]
  }
