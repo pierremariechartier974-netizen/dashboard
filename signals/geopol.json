@@ -1,16 +1,16 @@
 {
- "le": 1797035458398,
+ "le": 1797038162605,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.69,
+   "pic_couverture": 0.73,
    "reference": "24 h",
-   "titres_6h": 16,
-   "titres_24h": 86,
-   "escalade": 27,
-   "apaisement": 2,
-   "ton": 0.68,
+   "titres_6h": 17,
+   "titres_24h": 87,
+   "escalade": 29,
+   "apaisement": 3,
+   "ton": 0.65,
    "sens_probable": 0,
    "titres": [
     {
@@ -19,19 +19,19 @@
      "date": "Sat, 12 Dec 2026 00:12:41 GMT"
     },
     {
-     "titre": "UKMTO: Armed Attack Targets Oil Tanker in the Gulf of Aden - يمن مونيتور",
-     "source": "يمن مونيتور",
-     "date": "Fri, 11 Dec 2026 22:00:31 GMT"
+     "titre": "Iran’s Guards claim strike on US radar in Bahrain, warn firms over Hormuz oil trade - investingLive",
+     "source": "investingLive",
+     "date": "Fri, 11 Dec 2026 23:31:50 GMT"
     },
     {
-     "titre": "US Considers Tapping Oil at Military Bases to Refill Reserve - EnergyNow.com",
+     "titre": "Two Tankers Carrying Saudi Oil Attacked in Strait of Hormuz - EnergyNow.com",
      "source": "EnergyNow.com",
-     "date": "Fri, 11 Dec 2026 21:56:24 GMT"
+     "date": "Fri, 11 Dec 2026 22:53:12 GMT"
     },
     {
-     "titre": "New UAE Pipeline Bypassing Hormuz Now 50% Complete, ADNOC CEO Says - EnergyNow.com",
+     "titre": "Global Oil Inventories Depleted, Next Price Spike Could Roil Economies, Markets - EnergyNow.com",
      "source": "EnergyNow.com",
-     "date": "Fri, 11 Dec 2026 21:56:20 GMT"
+     "date": "Fri, 11 Dec 2026 22:37:52 GMT"
     }
    ],
    "source": "Google News"
@@ -39,13 +39,13 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.58,
+   "pic_couverture": 0.38,
    "reference": "24 h",
-   "titres_6h": 7,
-   "titres_24h": 43,
-   "escalade": 12,
-   "apaisement": 5,
-   "ton": 0.33,
+   "titres_6h": 5,
+   "titres_24h": 45,
+   "escalade": 10,
+   "apaisement": 4,
+   "ton": 0.32,
    "sens_probable": 0,
    "titres": [
     {
@@ -73,20 +73,25 @@
   },
   "EURUSD": {
    "nom": "EUR/USD",
-   "niveau": "élevé",
-   "pic_couverture": 2.29,
+   "niveau": "normal",
+   "pic_couverture": 1.55,
    "reference": "24 h",
-   "titres_6h": 39,
-   "titres_24h": 90,
-   "escalade": 43,
+   "titres_6h": 31,
+   "titres_24h": 91,
+   "escalade": 41,
    "apaisement": 26,
-   "ton": 0.21,
-   "sens_probable": -1,
+   "ton": 0.19,
+   "sens_probable": 0,
    "titres": [
     {
      "titre": "Russia agrees to holiday ceasefire in Ukraine after Trump-Putin call - The Washington Post",
      "source": "The Washington Post",
-     "date": "Sat, 12 Dec 2026 00:07:06 GMT"
+     "date": "Sat, 12 Dec 2026 01:14:56 GMT"
+    },
+    {
+     "titre": "Zelenskyy invites Trump to war-torn Ukraine during phone call: 'See and hear for himself' - Fox News",
+     "source": "Fox News",
+     "date": "Sat, 12 Dec 2026 00:23:59 GMT"
     },
     {
      "titre": "What the AfD’s Win Means for Germany, Ukraine, and European Security | CFR - Small Wars Journal",
@@ -97,11 +102,6 @@
      "titre": "Why Zelenskyy says he's 'worried' about France's presidential election - PBS",
      "source": "PBS",
      "date": "Fri, 11 Dec 2026 23:21:12 GMT"
-    },
-    {
-     "titre": "How Russia’s Oil Outpost in India Is Sending Fuel Back Home - The New York Times",
-     "source": "The New York Times",
-     "date": "Fri, 11 Dec 2026 23:08:54 GMT"
     }
    ],
    "source": "Google News"
@@ -109,54 +109,33 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.36,
+   "pic_couverture": 0.0,
    "reference": "24 h",
-   "titres_6h": 6,
-   "titres_24h": 56,
-   "escalade": 6,
-   "apaisement": 4,
-   "ton": 0.09,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Putin, Trump hold phone talks on Ukraine crisis, holiday ceasefires - 巴士的報",
-     "source": "巴士的報",
-     "date": "Sat, 12 Dec 2026 00:27:08 GMT"
-    },
-    {
-     "titre": "China and Britain aim to strengthen military relations - www.dukagjini.com",
-     "source": "www.dukagjini.com",
-     "date": "Fri, 11 Dec 2026 22:00:05 GMT"
-    },
-    {
-     "titre": "Russian Oil Exports by Arctic Route Jump Amid World Freight Crisis, Data Shows - EnergyNow.com",
-     "source": "EnergyNow.com",
-     "date": "Fri, 11 Dec 2026 21:56:57 GMT"
-    },
-    {
-     "titre": "Energy crisis and flu: Iran closes schools and public institutions - www.dukagjini.com",
-     "source": "www.dukagjini.com",
-     "date": "Fri, 11 Dec 2026 21:13:14 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.78,
+   "pic_couverture": 0.53,
    "reference": "24 h",
-   "titres_6h": 19,
-   "titres_24h": 92,
-   "escalade": 5,
+   "titres_6h": 14,
+   "titres_24h": 94,
+   "escalade": 4,
    "apaisement": 5,
-   "ton": 0.0,
+   "ton": -0.02,
    "sens_probable": 0,
    "titres": [
     {
      "titre": "Goldman Sachs Scraps Bitcoin ETF - PYMNTS.com",
      "source": "PYMNTS.com",
-     "date": "Sat, 12 Dec 2026 00:27:29 GMT"
+     "date": "Sat, 12 Dec 2026 00:32:05 GMT"
     },
     {
      "titre": "Goldman Bought an Income ETF Manager. Eight Days Later It Withdrew Its Own Bitcoin Fund. - Cryptonews.net",
@@ -164,14 +143,14 @@
      "date": "Fri, 11 Dec 2026 23:34:28 GMT"
     },
     {
-     "titre": "Washington Tribunal Sides With Coinbase in Crypto Staking Dispute - CryptoRank",
-     "source": "CryptoRank",
-     "date": "Fri, 11 Dec 2026 23:17:35 GMT"
-    },
-    {
      "titre": "Bitcoin Under Pressure: ETF Outflows and Quantum Fears - IG",
      "source": "IG",
      "date": "Fri, 11 Dec 2026 22:49:24 GMT"
+    },
+    {
+     "titre": "Why Do People Think XRP Will Reach $10,000? - 24/7 Wall St.",
+     "source": "24/7 Wall St.",
+     "date": "Fri, 11 Dec 2026 22:11:00 GMT"
     }
    ],
    "source": "Google News"
@@ -179,36 +158,15 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.6,
+   "pic_couverture": 0.0,
    "reference": "24 h",
-   "titres_6h": 9,
-   "titres_24h": 54,
-   "escalade": 18,
-   "apaisement": 1,
-   "ton": 0.81,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Trump’s Tariffs Undermine US Standing in the Global South - Bloomberg",
-     "source": "Bloomberg",
-     "date": "Sat, 12 Dec 2026 00:01:51 GMT"
-    },
-    {
-     "titre": "EU to propose tariffs and export curbs to cut China reliance, Bloomberg reports - Digg",
-     "source": "Digg",
-     "date": "Fri, 11 Dec 2026 23:25:44 GMT"
-    },
-    {
-     "titre": "Morgan Stanley Warns US-China AI Race Could Spark New Trade War by Mid-2027 - Wisevoter",
-     "source": "Wisevoter",
-     "date": "Fri, 11 Dec 2026 21:37:00 GMT"
-    },
-    {
-     "titre": "Measuring Sanctions by the Thermostat - Michael Hudson",
-     "source": "Michael Hudson",
-     "date": "Fri, 11 Dec 2026 21:09:11 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   }
  },
@@ -337,6 +295,10 @@
    {
     "t": 1797035458398,
     "c6": 16
+   },
+   {
+    "t": 1797038162605,
+    "c6": 17
    }
   ],
   "XAUUSD": [
@@ -463,6 +425,10 @@
    {
     "t": 1797035458398,
     "c6": 7
+   },
+   {
+    "t": 1797038162605,
+    "c6": 5
    }
   ],
   "EURUSD": [
@@ -589,6 +555,10 @@
    {
     "t": 1797035458398,
     "c6": 39
+   },
+   {
+    "t": 1797038162605,
+    "c6": 31
    }
   ],
   "GER40": [
@@ -715,6 +685,10 @@
    {
     "t": 1797035458398,
     "c6": 6
+   },
+   {
+    "t": 1797038162605,
+    "c6": 0
    }
   ],
   "BTCUSD": [
@@ -841,6 +815,10 @@
    {
     "t": 1797035458398,
     "c6": 19
+   },
+   {
+    "t": 1797038162605,
+    "c6": 14
    }
   ],
   "AUDUSD": [
@@ -967,6 +945,10 @@
    {
     "t": 1797035458398,
     "c6": 9
+   },
+   {
+    "t": 1797038162605,
+    "c6": 0
    }
   ]
  }
