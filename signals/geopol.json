@@ -1,18 +1,23 @@
 {
- "le": 1797114353185,
+ "le": 1797117055696,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 1.16,
+   "pic_couverture": 1.07,
    "reference": "7 j",
-   "titres_6h": 14,
-   "titres_24h": 92,
+   "titres_6h": 13,
+   "titres_24h": 65,
    "escalade": 19,
    "apaisement": 1,
    "ton": 0.53,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "The Houthis claim attacks on an oil pipeline, the port of Jeddah, and other Saudi targets - Demócrata",
+     "source": "Demócrata",
+     "date": "Sat, 12 Dec 2026 22:42:28 GMT"
+    },
     {
      "titre": "Iran reports explosions and fires involving oil tankers in Strait of Hormuz - News On AIR",
      "source": "News On AIR",
@@ -27,11 +32,6 @@
      "titre": "War and US blockade batter Iran's trade with major partners - Iran International",
      "source": "Iran International",
      "date": "Sat, 12 Dec 2026 18:32:35 GMT"
-    },
-    {
-     "titre": "Oil tanker carrying 19 Indians attacked in Strait of Hormuz, all Indians safe - India Today",
-     "source": "India Today",
-     "date": "Sat, 12 Dec 2026 18:00:59 GMT"
     }
    ],
    "source": "Google News"
@@ -39,15 +39,20 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.36,
+   "pic_couverture": 1.2,
    "reference": "7 j",
-   "titres_6h": 9,
-   "titres_24h": 44,
-   "escalade": 13,
+   "titres_6h": 8,
+   "titres_24h": 47,
+   "escalade": 12,
    "apaisement": 1,
-   "ton": 0.55,
+   "ton": 0.5,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Iran war raises costs for Americans at gas stations and grocery stores - Crypto Briefing",
+     "source": "Crypto Briefing",
+     "date": "Sat, 12 Dec 2026 22:44:58 GMT"
+    },
     {
      "titre": "KRX gold price plunges 24% this year... the largest annual decline since launch - 재경일보",
      "source": "재경일보",
@@ -62,11 +67,6 @@
      "titre": "Brent crude slides as inventories rise and geopolitical risk premium eases - www.equiti.com",
      "source": "www.equiti.com",
      "date": "Sat, 12 Dec 2026 19:19:38 GMT"
-    },
-    {
-     "titre": "Tariff war and geopolitical turmoil fuel Ottawa’s reset with India - Politico",
-     "source": "Politico",
-     "date": "Sat, 12 Dec 2026 19:00:00 GMT"
     }
    ],
    "source": "Google News"
@@ -74,50 +74,55 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.89,
+   "pic_couverture": 1.05,
    "reference": "7 j",
-   "titres_6h": 28,
+   "titres_6h": 33,
    "titres_24h": 99,
-   "escalade": 39,
-   "apaisement": 22,
-   "ton": 0.24,
+   "escalade": 40,
+   "apaisement": 19,
+   "ton": 0.29,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Putin must pay for his war — seizing state assets is just the start - The Times",
-     "source": "The Times",
-     "date": "Sat, 12 Dec 2026 22:00:00 GMT"
+     "titre": "Ukraine News Today: Breaking Updates & Live Coverage - December 13, 2026 from Kyiv Post - Kyiv Post",
+     "source": "Kyiv Post",
+     "date": "Sat, 12 Dec 2026 23:04:33 GMT"
     },
     {
-     "titre": "British Ambassador Colin Crooks Warns Russia Can Never Be Korea's Friend - 조선일보",
-     "source": "조선일보",
-     "date": "Sat, 12 Dec 2026 21:56:15 GMT"
+     "titre": "Car bomb kills Ukrainian military officers in Kyiv - The Washington Post",
+     "source": "The Washington Post",
+     "date": "Sat, 12 Dec 2026 23:04:20 GMT"
     },
     {
-     "titre": "Trump urges Zelenskyy to make deal to end Ukraine war | #AJ shorts - Modern Ghana",
-     "source": "Modern Ghana",
-     "date": "Sat, 12 Dec 2026 21:50:00 GMT"
+     "titre": "Called ungrateful by US Secretary of State, Zelenskyy names price Ukraine pays. It gives its people's lives to keep NATO out of war, he says - Euromaidan Press",
+     "source": "Euromaidan Press",
+     "date": "Sat, 12 Dec 2026 22:42:31 GMT"
     },
     {
-     "titre": "Putin will loom over Trump’s Florida G-20 summit from Moscow - Los Angeles Times",
-     "source": "Los Angeles Times",
-     "date": "Sat, 12 Dec 2026 21:42:08 GMT"
+     "titre": "Mexico Seeks to Locate Nationals Recruited for the War Between Russia and Ukraine - Mexico Solidarity Media",
+     "source": "Mexico Solidarity Media",
+     "date": "Sat, 12 Dec 2026 22:41:57 GMT"
     }
    ],
    "source": "Google News"
   },
   "GER40": {
    "nom": "DAX",
-   "niveau": "élevé",
-   "pic_couverture": 1.8,
+   "niveau": "normal",
+   "pic_couverture": 1.54,
    "reference": "7 j",
-   "titres_6h": 15,
-   "titres_24h": 56,
-   "escalade": 12,
+   "titres_6h": 13,
+   "titres_24h": 55,
+   "escalade": 11,
    "apaisement": 2,
-   "ton": 0.32,
-   "sens_probable": -1,
+   "ton": 0.3,
+   "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Putin must accept that Russia is not winning in Ukraine, British PM says - The New Voice of Ukraine",
+     "source": "The New Voice of Ukraine",
+     "date": "Sat, 12 Dec 2026 22:24:00 GMT"
+    },
     {
      "titre": "Private dinner with Xi Jinping and meeting with Erdoğan – Trump’s G20 agenda - www.dukagjini.com",
      "source": "www.dukagjini.com",
@@ -132,11 +137,6 @@
      "titre": "NATO’s Energy Security and the Cost of Canadian Hydrogen – NAOC - NATO Association",
      "source": "NATO Association",
      "date": "Sat, 12 Dec 2026 20:20:04 GMT"
-    },
-    {
-     "titre": "Massive protests in Germany against the AfD, calls for review of party ban - dukagjini.com",
-     "source": "dukagjini.com",
-     "date": "Sat, 12 Dec 2026 20:00:40 GMT"
     }
    ],
    "source": "Google News"
@@ -144,13 +144,13 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.85,
+   "pic_couverture": 0.62,
    "reference": "7 j",
-   "titres_6h": 15,
+   "titres_6h": 11,
    "titres_24h": 97,
-   "escalade": 2,
+   "escalade": 1,
    "apaisement": 2,
-   "ton": 0.0,
+   "ton": -0.03,
    "sens_probable": 0,
    "titres": [
     {
@@ -179,19 +179,24 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.43,
+   "pic_couverture": 0.58,
    "reference": "7 j",
-   "titres_6h": 3,
+   "titres_6h": 4,
    "titres_24h": 37,
    "escalade": 5,
-   "apaisement": 2,
-   "ton": 0.27,
+   "apaisement": 3,
+   "ton": 0.17,
    "sens_probable": 0,
    "titres": [
     {
      "titre": "Trump to Host Xi at Florida G20 as U.S.-China Trade Truce Nears Deadline - www.tokenpost.com",
      "source": "www.tokenpost.com",
      "date": "Sat, 12 Dec 2026 20:34:00 GMT"
+    },
+    {
+     "titre": "Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit - CNBC",
+     "source": "CNBC",
+     "date": "Sat, 12 Dec 2026 20:28:14 GMT"
     },
     {
      "titre": "Trump to sign trade deal with Vietnam during G20 summit, White House says - WTVB",
@@ -202,11 +207,6 @@
      "titre": "Trump set to add new sweeping tariffs, undeterred by midterms defeat: report - DD News",
      "source": "DD News",
      "date": "Sat, 12 Dec 2026 18:38:23 GMT"
-    },
-    {
-     "titre": "China Expands Trade Restrictions and Export Controls Against US, Brookings Report Finds - Wisevoter",
-     "source": "Wisevoter",
-     "date": "Sat, 12 Dec 2026 15:31:00 GMT"
     }
    ],
    "source": "Google News"
@@ -457,6 +457,10 @@
    {
     "t": 1797114353185,
     "c6": 14
+   },
+   {
+    "t": 1797117055696,
+    "c6": 13
    }
   ],
   "XAUUSD": [
@@ -703,6 +707,10 @@
    {
     "t": 1797114353185,
     "c6": 9
+   },
+   {
+    "t": 1797117055696,
+    "c6": 8
    }
   ],
   "EURUSD": [
@@ -949,6 +957,10 @@
    {
     "t": 1797114353185,
     "c6": 28
+   },
+   {
+    "t": 1797117055696,
+    "c6": 33
    }
   ],
   "GER40": [
@@ -1195,6 +1207,10 @@
    {
     "t": 1797114353185,
     "c6": 15
+   },
+   {
+    "t": 1797117055696,
+    "c6": 13
    }
   ],
   "BTCUSD": [
@@ -1441,6 +1457,10 @@
    {
     "t": 1797114353185,
     "c6": 15
+   },
+   {
+    "t": 1797117055696,
+    "c6": 11
    }
   ],
   "AUDUSD": [
@@ -1687,6 +1707,10 @@
    {
     "t": 1797114353185,
     "c6": 3
+   },
+   {
+    "t": 1797117055696,
+    "c6": 4
    }
   ]
  }
