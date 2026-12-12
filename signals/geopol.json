@@ -1,16 +1,16 @@
 {
- "le": 1797106259485,
+ "le": 1797108959137,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 1.51,
+   "pic_couverture": 1.26,
    "reference": "7 j",
-   "titres_6h": 18,
-   "titres_24h": 99,
+   "titres_6h": 15,
+   "titres_24h": 98,
    "escalade": 19,
    "apaisement": 1,
-   "ton": 0.49,
+   "ton": 0.51,
    "sens_probable": 0,
    "titres": [
     {
@@ -39,11 +39,11 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.06,
+   "pic_couverture": 0.76,
    "reference": "7 j",
-   "titres_6h": 7,
-   "titres_24h": 46,
-   "escalade": 10,
+   "titres_6h": 5,
+   "titres_24h": 44,
+   "escalade": 9,
    "apaisement": 1,
    "ton": 0.5,
    "sens_probable": 0,
@@ -54,9 +54,9 @@
      "date": "Sat, 12 Dec 2026 19:19:38 GMT"
     },
     {
-     "titre": "Christmas class war: The Aussie Santas earning $600 an hour - Townsville Bulletin",
-     "source": "Townsville Bulletin",
-     "date": "Sat, 12 Dec 2026 18:01:51 GMT"
+     "titre": "Christmas class war: The Aussie Santas earning $600 an hour - Herald Sun",
+     "source": "Herald Sun",
+     "date": "Sat, 12 Dec 2026 18:06:37 GMT"
     },
     {
      "titre": "TUI Shares Surge on Higher Earnings Outlook Despite Rising Fuel Costs - WSJ",
@@ -64,9 +64,9 @@
      "date": "Sat, 12 Dec 2026 17:39:19 GMT"
     },
     {
-     "titre": "Japan's rearmament reaches island paradise where war ghosts linger - NST Online",
-     "source": "NST Online",
-     "date": "Sat, 12 Dec 2026 16:17:31 GMT"
+     "titre": "Oil Prices Drop 5% as Iran War Risk Premium Begins to Fade - Hokanews",
+     "source": "Hokanews",
+     "date": "Sat, 12 Dec 2026 15:24:00 GMT"
     }
    ],
    "source": "Google News"
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.87,
+   "pic_couverture": 0.92,
    "reference": "7 j",
-   "titres_6h": 28,
+   "titres_6h": 29,
    "titres_24h": 100,
-   "escalade": 32,
-   "apaisement": 24,
-   "ton": 0.12,
+   "escalade": 35,
+   "apaisement": 25,
+   "ton": 0.15,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Trump says Putin will ‘stop’ escalation and responds to Ukraine invite - The Independent",
-     "source": "The Independent",
-     "date": "Sat, 12 Dec 2026 20:00:00 GMT"
+     "titre": "Trump claims Putin 'will stop' escalating Ukraine war, urges Zelensky to go to Moscow for talks - France 24",
+     "source": "France 24",
+     "date": "Sat, 12 Dec 2026 20:45:50 GMT"
     },
     {
-     "titre": "Serbia: How hard have the blasts hit its arms industry? - DW.com",
-     "source": "DW.com",
-     "date": "Sat, 12 Dec 2026 19:05:19 GMT"
+     "titre": "'As soon as they have peace, I'll go' — Trump responds to Zelensky invitation to visit Ukraine - The Kyiv Independent",
+     "source": "The Kyiv Independent",
+     "date": "Sat, 12 Dec 2026 20:36:55 GMT"
     },
     {
-     "titre": "Trump raised voice during tense call with Zelenskyy over Ukraine war: Report - Anadolu Ajansı",
-     "source": "Anadolu Ajansı",
-     "date": "Sat, 12 Dec 2026 19:04:45 GMT"
+     "titre": "Trump says war in Ukraine needs to end, confident Putin will stop escalations - CBS News",
+     "source": "CBS News",
+     "date": "Sat, 12 Dec 2026 20:18:37 GMT"
     },
     {
-     "titre": "Trump calls for end to Ukraine war, urges Zelenskyy to make peace - Anadolu Ajansı",
-     "source": "Anadolu Ajansı",
-     "date": "Sat, 12 Dec 2026 18:34:50 GMT"
+     "titre": "Trump Flees Reporters When Pressed on Putin and Ukraine-Russia War - The Daily Beast",
+     "source": "The Daily Beast",
+     "date": "Sat, 12 Dec 2026 20:18:19 GMT"
     }
    ],
    "source": "Google News"
@@ -109,15 +109,25 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 1.72,
+   "pic_couverture": 1.7,
    "reference": "7 j",
    "titres_6h": 14,
-   "titres_24h": 55,
+   "titres_24h": 54,
    "escalade": 13,
-   "apaisement": 2,
-   "ton": 0.41,
+   "apaisement": 1,
+   "ton": 0.44,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Super Imperialism Found the Wrong Readers` - Michael Hudson",
+     "source": "Michael Hudson",
+     "date": "Sat, 12 Dec 2026 20:29:01 GMT"
+    },
+    {
+     "titre": "NATO’s Energy Security and the Cost of Canadian Hydrogen – NAOC - NATO Association",
+     "source": "NATO Association",
+     "date": "Sat, 12 Dec 2026 20:20:04 GMT"
+    },
     {
      "titre": "Massive protests in Germany against the AfD, calls for review of party ban - dukagjini.com",
      "source": "dukagjini.com",
@@ -127,16 +137,6 @@
      "titre": "Hampton Police and Fire Crews Help Man in Mental Health Crisis Exit Vehicle - Wisevoter",
      "source": "Wisevoter",
      "date": "Sat, 12 Dec 2026 19:29:00 GMT"
-    },
-    {
-     "titre": "Lisbon and Rome see mass protests over housing crisis and soaring living costs - Euronews.com",
-     "source": "Euronews.com",
-     "date": "Sat, 12 Dec 2026 18:27:40 GMT"
-    },
-    {
-     "titre": "German home could cut energy bills up to 76% with solar, batteries, a heat pump, and an EV, study finds - Yahoo Finance UK",
-     "source": "Yahoo Finance UK",
-     "date": "Sat, 12 Dec 2026 18:06:00 GMT"
     }
    ],
    "source": "Google News"
@@ -147,12 +147,22 @@
    "pic_couverture": 1.13,
    "reference": "7 j",
    "titres_6h": 20,
-   "titres_24h": 96,
+   "titres_24h": 97,
    "escalade": 1,
-   "apaisement": 2,
-   "ton": -0.02,
+   "apaisement": 3,
+   "ton": -0.04,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Hyperliquid’s entry into crypto ETFs reveals who decides which tokens investors own - CryptoSlate",
+     "source": "CryptoSlate",
+     "date": "Sat, 12 Dec 2026 20:10:50 GMT"
+    },
+    {
+     "titre": "Bitcoin Slides Below $47,000 as ETF Outflows Resume and Fed Tightening Weighs on Crypto - BigGo Finance",
+     "source": "BigGo Finance",
+     "date": "Sat, 12 Dec 2026 20:05:00 GMT"
+    },
     {
      "titre": "Is Wall Street Losing Confidence in Bitcoin After the Latest Crash? - 24/7 Wall St.",
      "source": "24/7 Wall St.",
@@ -162,16 +172,6 @@
      "titre": "Goldman withdraws its Bitcoin income ETF propos... - Pluang",
      "source": "Pluang",
      "date": "Sat, 12 Dec 2026 18:33:45 GMT"
-    },
-    {
-     "titre": "BlackRock opens a two-day store that sells nothing - www.thestreet.com",
-     "source": "www.thestreet.com",
-     "date": "Sat, 12 Dec 2026 18:15:47 GMT"
-    },
-    {
-     "titre": "Goldman Drops Bitcoin Income ETF Filing - Briefs Finance",
-     "source": "Briefs Finance",
-     "date": "Sat, 12 Dec 2026 18:15:00 GMT"
     }
    ],
    "source": "Google News"
@@ -179,24 +179,24 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.84,
+   "pic_couverture": 0.57,
    "reference": "7 j",
-   "titres_6h": 6,
-   "titres_24h": 37,
-   "escalade": 6,
+   "titres_6h": 4,
+   "titres_24h": 40,
+   "escalade": 5,
    "apaisement": 1,
-   "ton": 0.42,
+   "ton": 0.33,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Trump to sign trade deal with Vietnam during G20 summit, White House says - WTVB",
+     "source": "WTVB",
+     "date": "Sat, 12 Dec 2026 19:10:29 GMT"
+    },
     {
      "titre": "Trump set to add new sweeping tariffs, undeterred by midterms defeat: report - DD News",
      "source": "DD News",
      "date": "Sat, 12 Dec 2026 18:38:23 GMT"
-    },
-    {
-     "titre": "Trump to sign trade deal with Vietnam during G20 summit, White House says - KELO-AM",
-     "source": "KELO-AM",
-     "date": "Sat, 12 Dec 2026 18:30:27 GMT"
     },
     {
      "titre": "China Expands Trade Restrictions and Export Controls Against US, Brookings Report Finds - Wisevoter",
@@ -204,9 +204,9 @@
      "date": "Sat, 12 Dec 2026 15:31:00 GMT"
     },
     {
-     "titre": "US weighs new tariffs on batteries, storage systems and inverters - CEO Magazyn",
-     "source": "CEO Magazyn",
-     "date": "Sat, 12 Dec 2026 14:49:03 GMT"
+     "titre": "China’s military ties with Pakistan raise concerns over regional security: Report - IANS LIVE",
+     "source": "IANS LIVE",
+     "date": "Sat, 12 Dec 2026 15:09:00 GMT"
     }
    ],
    "source": "Google News"
@@ -445,6 +445,10 @@
    {
     "t": 1797106259485,
     "c6": 18
+   },
+   {
+    "t": 1797108959137,
+    "c6": 15
    }
   ],
   "XAUUSD": [
@@ -679,6 +683,10 @@
    {
     "t": 1797106259485,
     "c6": 7
+   },
+   {
+    "t": 1797108959137,
+    "c6": 5
    }
   ],
   "EURUSD": [
@@ -913,6 +921,10 @@
    {
     "t": 1797106259485,
     "c6": 28
+   },
+   {
+    "t": 1797108959137,
+    "c6": 29
    }
   ],
   "GER40": [
@@ -1146,6 +1158,10 @@
    },
    {
     "t": 1797106259485,
+    "c6": 14
+   },
+   {
+    "t": 1797108959137,
     "c6": 14
    }
   ],
@@ -1381,6 +1397,10 @@
    {
     "t": 1797106259485,
     "c6": 20
+   },
+   {
+    "t": 1797108959137,
+    "c6": 20
    }
   ],
   "AUDUSD": [
@@ -1615,6 +1635,10 @@
    {
     "t": 1797106259485,
     "c6": 6
+   },
+   {
+    "t": 1797108959137,
+    "c6": 4
    }
   ]
  }
