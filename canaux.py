@@ -134,15 +134,30 @@ async def connexion():
     tel = os.environ["TG_PHONE"]
     envoi = await c.send_code_request(tel)
     debut = int(time.time())
-    tg_bot("📩 Telegram vient de t'envoyer un code de connexion.\nRéponds ICI avec le code séparé par des tirets, par exemple : 1-2-3-4-5\n"
-           "(sans les tirets, Telegram l'annulerait). Tu as 10 minutes.")
-    code, off = None, None
+    VOIE = {"SentCodeTypeApp": "dans l'application Telegram (conversation officielle « Telegram », coche bleue, sur un appareil déjà connecté)",
+            "SentCodeTypeSms": "par SMS", "SentCodeTypeCall": "par appel vocal", "SentCodeTypeFlashCall": "par un appel manqué (le code = les derniers chiffres du numéro)",
+            "SentCodeTypeMissedCall": "par un appel manqué (le code = les derniers chiffres du numéro)", "SentCodeTypeEmailCode": "par e-mail (l'adresse de connexion de ton compte Telegram)",
+            "SentCodeTypeFragmentSms": "par SMS via Fragment", "SentCodeTypeFirebaseSms": "par SMS", "SentCodeTypeSetUpEmailRequired": "— Telegram exige d'abord d'ajouter un e-mail de connexion (Réglages → Confidentialité et sécurité → E-mail de connexion)"}
+    voie = lambda t: VOIE.get(type(t).__name__, type(t).__name__)
+    print(f"[connexion] code envoyé : {type(envoi.type).__name__}, suivant : {type(envoi.next_type).__name__ if envoi.next_type else '-'}", file=sys.stderr)
+    tg_bot(f"📩 Telegram dit avoir envoyé le code {voie(envoi.type)}.\nRéponds ICI avec le code séparé par des tirets, par exemple : 1-2-3-4-5\n"
+           "(sans les tirets, Telegram l'annulerait). Tu as 10 minutes ; s'il n'arrive pas, je demande un renvoi par une autre voie dans 2 minutes.")
+    code, off, renvoye = None, None, False
     while time.time() - debut < 600 and not code:
+        if not renvoye and time.time() - debut > 120 and envoi.next_type:
+            try:
+                from telethon.tl.functions.auth import ResendCodeRequest
+                envoi = await c(ResendCodeRequest(tel, envoi.phone_code_hash))
+                print(f"[connexion] renvoi : {type(envoi.type).__name__}", file=sys.stderr)
+                tg_bot(f"🔁 Nouveau code demandé, envoyé {voie(envoi.type)}. Le précédent n'est plus valable.")
+            except Exception as e:  # noqa
+                print(f"[connexion] renvoi impossible : {type(e).__name__}", file=sys.stderr)
+            renvoye = True
         u = requests.get(f"https://api.telegram.org/bot{tok}/getUpdates", params={"timeout": 30, **({"offset": off} if off else {})}, timeout=40).json()
         for x in u.get("result", []):
             off = x["update_id"] + 1
             m = x.get("message") or {}
-            if str((m.get("chat") or {}).get("id")) == str(chat) and m.get("date", 0) >= debut - 5:
+            if str((m.get("chat") or {}).get("id")) == str(chat) and m.get("date", 0) >= debut:
                 chiffres = re.sub(r"\D", "", m.get("text", ""))
                 if 5 <= len(chiffres) <= 6:
                     code = chiffres
@@ -152,10 +167,19 @@ async def connexion():
     try:
         await c.sign_in(tel, code, phone_code_hash=envoi.phone_code_hash)
     except SessionPasswordNeededError:
+        pass
+    except Exception as e:  # noqa
+        tg_bot(f"❌ Code refusé par Telegram ({type(e).__name__}). Relance le workflow et envoie le code le plus récent.")
+        return
+    if not await c.is_user_authorized():
         if not os.environ.get("TG_2FA"):
             tg_bot("🔑 Ton compte a un mot de passe (validation en deux étapes). Ajoute-le dans le secret GitHub TG_2FA puis relance le workflow.")
             return
-        await c.sign_in(password=os.environ["TG_2FA"])
+        try:
+            await c.sign_in(password=os.environ["TG_2FA"])
+        except Exception as e:  # noqa
+            tg_bot(f"❌ Mot de passe de validation en deux étapes refusé ({type(e).__name__}) : vérifie le secret TG_2FA.")
+            return
     s = c.session.save()
     noms = [d.name for d in await c.get_dialogs(limit=300) if (d.is_channel or d.is_group)]
     conf = json.load(open(CONF, encoding="utf-8")) if os.path.exists(CONF) else {"canaux": ["olinvest", "kasper", "quantis"]}
