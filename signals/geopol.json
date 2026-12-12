@@ -1,18 +1,23 @@
 {
- "le": 1797065153129,
+ "le": 1797067857008,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.54,
+   "pic_couverture": 0.68,
    "reference": "7 j",
-   "titres_6h": 7,
-   "titres_24h": 88,
+   "titres_6h": 9,
+   "titres_24h": 90,
    "escalade": 27,
    "apaisement": 1,
-   "ton": 0.7,
+   "ton": 0.62,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "‘The Light Switch in My Office Is on My Wall’: Iran’s Pezeshkian Slams Trump and Bessent, While US Oil Bl - Benzinga",
+     "source": "Benzinga",
+     "date": "Sat, 12 Dec 2026 08:41:35 GMT"
+    },
     {
      "titre": "Iraq, Saudi Arabia, and UAE expand oil pipelines to bypass Strait of Hormuz - IraqiNews",
      "source": "IraqiNews",
@@ -27,11 +32,6 @@
      "titre": "Oil Prices Fall as New Israeli Government Eases Risk of Unilateral Iran Attack - Haaretz",
      "source": "Haaretz",
      "date": "Sat, 12 Dec 2026 06:55:00 GMT"
-    },
-    {
-     "titre": "US Naval Blockade Collapses Iran Oil Revenue Sparking Escalation | Naval blockade - YouTube - Howl.Link",
-     "source": "Howl.Link",
-     "date": "Sat, 12 Dec 2026 06:47:33 GMT"
     }
    ],
    "source": "Google News"
@@ -39,69 +39,48 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.12,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 1,
-   "titres_24h": 47,
-   "escalade": 3,
-   "apaisement": 2,
-   "ton": 0.12,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Crude oil tanks 7% over the week; gold, silver prices tumble; key factors to know - Dailyhunt",
-     "source": "Dailyhunt",
-     "date": "Sat, 12 Dec 2026 06:10:15 GMT"
-    },
-    {
-     "titre": "Brent crude falls 7% to $84 amid easing geopolitical tensions - Realnews Magazine",
-     "source": "Realnews Magazine",
-     "date": "Sat, 12 Dec 2026 02:26:29 GMT"
-    },
-    {
-     "titre": "Gold falls sharply from all-time peak of Rs585,000 per tola - Dawn",
-     "source": "Dawn",
-     "date": "Sat, 12 Dec 2026 02:20:41 GMT"
-    },
-    {
-     "titre": "Iran war live: Oil prices plunge more than 6% to lowest levels since August - Arabian Business",
-     "source": "Arabian Business",
-     "date": "Sat, 12 Dec 2026 00:56:42 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.57,
+   "pic_couverture": 0.58,
    "reference": "7 j",
    "titres_6h": 22,
-   "titres_24h": 92,
-   "escalade": 21,
-   "apaisement": 20,
-   "ton": 0.02,
+   "titres_24h": 93,
+   "escalade": 20,
+   "apaisement": 16,
+   "ton": 0.1,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Putin Agrees to Holiday Ceasefire in Ukraine - The Moscow Times",
+     "source": "The Moscow Times",
+     "date": "Sat, 12 Dec 2026 09:29:32 GMT"
+    },
+    {
+     "titre": "Putin agrees to holiday ceasefire - France 24",
+     "source": "France 24",
+     "date": "Sat, 12 Dec 2026 09:05:35 GMT"
+    },
     {
      "titre": "Daily Update: Russia Loses 1,645 Troops, 30 Artillery Systems and 1,147 Drones in One Day - UNITED24 Media",
      "source": "UNITED24 Media",
      "date": "Sat, 12 Dec 2026 08:40:16 GMT"
     },
     {
-     "titre": "Zelenskyy renews invitation for Trump to visit Ukraine as holiday ceasefires are set - KTVN",
-     "source": "KTVN",
-     "date": "Sat, 12 Dec 2026 08:26:00 GMT"
-    },
-    {
-     "titre": "Putin Agrees To New Year, Orthodox Christmas Ceasefire In Ukraine War, Trump Says - Arise News",
-     "source": "Arise News",
-     "date": "Sat, 12 Dec 2026 08:18:50 GMT"
-    },
-    {
-     "titre": "Trump says Putin agrees to holiday ceasefire with Ukraine - VOV World",
-     "source": "VOV World",
-     "date": "Sat, 12 Dec 2026 08:17:00 GMT"
+     "titre": "Putin agrees to a holiday ceasefire in Ukraine - Newswav",
+     "source": "Newswav",
+     "date": "Sat, 12 Dec 2026 08:38:35 GMT"
     }
    ],
    "source": "Google News"
@@ -109,34 +88,34 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.43,
+   "pic_couverture": 0.66,
    "reference": "7 j",
-   "titres_6h": 4,
-   "titres_24h": 55,
-   "escalade": 5,
+   "titres_6h": 6,
+   "titres_24h": 57,
+   "escalade": 6,
    "apaisement": 1,
-   "ton": 0.25,
+   "ton": 0.29,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "From Ukraine to Central Asia: the US geoeconomic strategy - Crisis Monitor",
+     "source": "Crisis Monitor",
+     "date": "Sat, 12 Dec 2026 09:20:49 GMT"
+    },
     {
      "titre": "Russia’s oil crisis: What Ukrainian attacks on refineries mean for India - The Financial Express",
      "source": "The Financial Express",
      "date": "Sat, 12 Dec 2026 08:28:16 GMT"
     },
     {
+     "titre": "Europe on the Brink: Is the Ukraine War Becoming a Continental Powder Keg? - MM News",
+     "source": "MM News",
+     "date": "Sat, 12 Dec 2026 07:21:53 GMT"
+    },
+    {
      "titre": "Socialism AI Version 2: Augmented intelligence and the political education of the working class - World Socialist Web Site",
      "source": "World Socialist Web Site",
      "date": "Sat, 12 Dec 2026 05:22:27 GMT"
-    },
-    {
-     "titre": "The succession Europe ignores. Why Belarus’s next crisis will catch the West unready? - Defence24.com",
-     "source": "Defence24.com",
-     "date": "Sat, 12 Dec 2026 05:00:04 GMT"
-    },
-    {
-     "titre": "How Saudi Arabia's Houthi threat is creating an ammo crisis for Ukraine - The Times of India",
-     "source": "The Times of India",
-     "date": "Sat, 12 Dec 2026 03:42:00 GMT"
     }
    ],
    "source": "Google News"
@@ -144,34 +123,34 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.47,
+   "pic_couverture": 0.57,
    "reference": "7 j",
-   "titres_6h": 10,
+   "titres_6h": 12,
    "titres_24h": 94,
    "escalade": 0,
-   "apaisement": 1,
-   "ton": -0.04,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Ark Innovation ETF adds AMD, SpaceX and CoreWeave shares during pullbacks - Crypto Briefing",
+     "source": "Crypto Briefing",
+     "date": "Sat, 12 Dec 2026 09:14:26 GMT"
+    },
+    {
+     "titre": "Bitcoin falls below $47,000 after Fed rate hike as SEC proposes crypto custody rules - PrimeXBT",
+     "source": "PrimeXBT",
+     "date": "Sat, 12 Dec 2026 09:01:51 GMT"
+    },
+    {
+     "titre": "Goldman Sachs withdrew eight amendments for its proposed Bitcoin income ETF before any shares were sold. - Pluang",
+     "source": "Pluang",
+     "date": "Sat, 12 Dec 2026 08:44:15 GMT"
+    },
     {
      "titre": "Bitcoin holders sent 99,000 BTC to exchanges as ETFs bled billions, so who was buying? - CryptoSlate",
      "source": "CryptoSlate",
      "date": "Sat, 12 Dec 2026 08:30:52 GMT"
-    },
-    {
-     "titre": "Bitcoin falls below $47K, SEC, Sui updates | Weekly recap - Crypto News",
-     "source": "Crypto News",
-     "date": "Sat, 12 Dec 2026 08:17:09 GMT"
-    },
-    {
-     "titre": "Goldman Sachs Pulled Bitcoin ETF Plan After Buying Manager of Similar Fund - bloomingbit",
-     "source": "bloomingbit",
-     "date": "Sat, 12 Dec 2026 07:46:09 GMT"
-    },
-    {
-     "titre": "Goldman Sachs Abandons Its Bitcoin Premium Income ETF, Says ‘No Plans To Proceed’ — BTC On Track To Post Second Worst Month This Year - TradingView",
-     "source": "TradingView",
-     "date": "Sat, 12 Dec 2026 07:38:00 GMT"
     }
    ],
    "source": "Google News"
@@ -179,15 +158,20 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.33,
+   "pic_couverture": 0.45,
    "reference": "7 j",
-   "titres_6h": 3,
-   "titres_24h": 36,
+   "titres_6h": 4,
+   "titres_24h": 38,
    "escalade": 7,
    "apaisement": 0,
    "ton": 0.78,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "China: Security Council should respect Sudan's sovereignty in sanctions regime - chinadailyhk",
+     "source": "chinadailyhk",
+     "date": "Sat, 12 Dec 2026 09:21:33 GMT"
+    },
     {
      "titre": "Could South Korea Shine if the U.S. Sanctions Chinese Robots? [Weekend Money] - 아시아경제",
      "source": "아시아경제",
@@ -202,11 +186,6 @@
      "titre": "China's C919 aircraft surpasses 10 million passenger trips - The Star",
      "source": "The Star",
      "date": "Sat, 12 Dec 2026 06:46:00 GMT"
-    },
-    {
-     "titre": "Trump’s Tariffs Undermine US Standing in the Global South - Bloomberg",
-     "source": "Bloomberg",
-     "date": "Sat, 12 Dec 2026 00:01:51 GMT"
     }
    ],
    "source": "Google News"
@@ -381,6 +360,10 @@
    {
     "t": 1797065153129,
     "c6": 7
+   },
+   {
+    "t": 1797067857008,
+    "c6": 9
    }
   ],
   "XAUUSD": [
@@ -551,6 +534,10 @@
    {
     "t": 1797065153129,
     "c6": 1
+   },
+   {
+    "t": 1797067857008,
+    "c6": 0
    }
   ],
   "EURUSD": [
@@ -720,6 +707,10 @@
    },
    {
     "t": 1797065153129,
+    "c6": 22
+   },
+   {
+    "t": 1797067857008,
     "c6": 22
    }
   ],
@@ -891,6 +882,10 @@
    {
     "t": 1797065153129,
     "c6": 4
+   },
+   {
+    "t": 1797067857008,
+    "c6": 6
    }
   ],
   "BTCUSD": [
@@ -1061,6 +1056,10 @@
    {
     "t": 1797065153129,
     "c6": 10
+   },
+   {
+    "t": 1797067857008,
+    "c6": 12
    }
   ],
   "AUDUSD": [
@@ -1231,6 +1230,10 @@
    {
     "t": 1797065153129,
     "c6": 3
+   },
+   {
+    "t": 1797067857008,
+    "c6": 4
    }
   ]
  }
