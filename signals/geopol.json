@@ -1,37 +1,37 @@
 {
- "le": 1797070555080,
+ "le": 1797071428159,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.76,
+   "pic_couverture": 0.91,
    "reference": "7 j",
-   "titres_6h": 10,
-   "titres_24h": 96,
-   "escalade": 24,
+   "titres_6h": 12,
+   "titres_24h": 95,
+   "escalade": 25,
    "apaisement": 1,
-   "ton": 0.57,
+   "ton": 0.59,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Explosion, fire on Giant oil tanker South of Strait of Hormuz - وكالة سبأ",
+     "source": "وكالة سبأ",
+     "date": "Sat, 12 Dec 2026 10:24:53 GMT"
+    },
     {
      "titre": "Security Incident Involving an Oil Tanker in the Strait of Hormuz - خبرگزاری صدای افغان(آوا)",
      "source": "خبرگزاری صدای افغان(آوا)",
      "date": "Sat, 12 Dec 2026 09:28:52 GMT"
     },
     {
+     "titre": "Iran’s IRGC says two oil tankers hit naval mines in Strait of Hormuz - Rudaw",
+     "source": "Rudaw",
+     "date": "Sat, 12 Dec 2026 09:16:38 GMT"
+    },
+    {
      "titre": "‘The Light Switch in My Office Is on My Wall’: Iran’s Pezeshkian Slams Trump and Bessent, While US Oil Bl - Benzinga",
      "source": "Benzinga",
      "date": "Sat, 12 Dec 2026 08:41:35 GMT"
-    },
-    {
-     "titre": "Iraq, Saudi Arabia, and UAE expand oil pipelines to bypass Strait of Hormuz - IraqiNews",
-     "source": "IraqiNews",
-     "date": "Sat, 12 Dec 2026 08:24:19 GMT"
-    },
-    {
-     "titre": "Why Niger is targeting China’s CNPC with sanctions in US$5b oil stand-off - South China Morning Post",
-     "source": "South China Morning Post",
-     "date": "Sat, 12 Dec 2026 08:00:06 GMT"
     }
    ],
    "source": "Google News"
@@ -39,15 +39,20 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.37,
+   "pic_couverture": 0.49,
    "reference": "7 j",
-   "titres_6h": 3,
-   "titres_24h": 47,
-   "escalade": 4,
+   "titres_6h": 4,
+   "titres_24h": 50,
+   "escalade": 3,
    "apaisement": 2,
-   "ton": 0.25,
+   "ton": 0.12,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Weekly Review: FXCM Reports Third-Party Data Breach; Brokers Adopt Four Models to Enter Prediction Markets - TradingView",
+     "source": "TradingView",
+     "date": "Sat, 12 Dec 2026 07:00:00 GMT"
+    },
     {
      "titre": "\"On these titanium legs\": Tammy Duckworth uses artificial legs to climb Senate steps in protest over Iran war funding vote - primetimer.com",
      "source": "primetimer.com",
@@ -62,11 +67,6 @@
      "titre": "Crude oil tanks 7% over the week; gold, silver prices tumble; key factors to know - Dailyhunt",
      "source": "Dailyhunt",
      "date": "Sat, 12 Dec 2026 06:10:15 GMT"
-    },
-    {
-     "titre": "Lower gold prices boost Indian demand; activity remains muted in other hubs - Mining.com",
-     "source": "Mining.com",
-     "date": "Sat, 12 Dec 2026 04:13:53 GMT"
     }
    ],
    "source": "Google News"
@@ -74,15 +74,20 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.53,
+   "pic_couverture": 0.64,
    "reference": "7 j",
-   "titres_6h": 20,
-   "titres_24h": 94,
-   "escalade": 16,
+   "titres_6h": 24,
+   "titres_24h": 93,
+   "escalade": 17,
    "apaisement": 14,
-   "ton": 0.06,
+   "ton": 0.08,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "US clashes with Russia over Sudan sanctions as UN faces possible leadership vacuum for first time in 65 years - Business Insider Africa",
+     "source": "Business Insider Africa",
+     "date": "Sat, 12 Dec 2026 10:19:47 GMT"
+    },
     {
      "titre": "Why Europe faces a high-stakes G20 test as Donald Trump hosts Miami summit - South China Morning Post",
      "source": "South China Morning Post",
@@ -97,11 +102,6 @@
      "titre": "EU Agrees On 22nd Package Of Sanctions Against Russia - REFORM.news",
      "source": "REFORM.news",
      "date": "Sat, 12 Dec 2026 09:43:44 GMT"
-    },
-    {
-     "titre": "Putin Agrees to Holiday Ceasefire in Ukraine - The Moscow Times",
-     "source": "The Moscow Times",
-     "date": "Sat, 12 Dec 2026 09:29:32 GMT"
     }
    ],
    "source": "Google News"
@@ -109,15 +109,20 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.56,
+   "pic_couverture": 0.67,
    "reference": "7 j",
-   "titres_6h": 5,
-   "titres_24h": 59,
+   "titres_6h": 6,
+   "titres_24h": 54,
    "escalade": 6,
    "apaisement": 1,
-   "ton": 0.31,
+   "ton": 0.33,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Iran War Could Usher in a New Energy World Order - The New York Times",
+     "source": "The New York Times",
+     "date": "Sat, 12 Dec 2026 10:01:04 GMT"
+    },
     {
      "titre": "From Ukraine to Central Asia: the US geoeconomic strategy - Crisis Monitor",
      "source": "Crisis Monitor",
@@ -132,11 +137,6 @@
      "titre": "Europe on the Brink: Is the Ukraine War Becoming a Continental Powder Keg? - MM News",
      "source": "MM News",
      "date": "Sat, 12 Dec 2026 07:21:53 GMT"
-    },
-    {
-     "titre": "Socialism AI Version 2: Augmented intelligence and the political education of the working class - World Socialist Web Site",
-     "source": "World Socialist Web Site",
-     "date": "Sat, 12 Dec 2026 05:22:27 GMT"
     }
    ],
    "source": "Google News"
@@ -159,6 +159,11 @@
      "date": "Sat, 12 Dec 2026 09:14:26 GMT"
     },
     {
+     "titre": "Defiance Quantum ETF (QTUM) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+     "source": "Yahoo! Finance Canada",
+     "date": "Sat, 12 Dec 2026 09:14:03 GMT"
+    },
+    {
      "titre": "Bitcoin holders sent 99,000 BTC to exchanges as ETFs bled billions, so who was buying? - CryptoSlate",
      "source": "CryptoSlate",
      "date": "Sat, 12 Dec 2026 08:30:52 GMT"
@@ -167,11 +172,6 @@
      "titre": "Bitcoin falls below $47K, SEC proposes crypto custody rules, Sui goes post-quantum | Weekly recap - Crypto News",
      "source": "Crypto News",
      "date": "Sat, 12 Dec 2026 08:17:09 GMT"
-    },
-    {
-     "titre": "Goldman Sachs Pulled Bitcoin ETF Plan After Buying Manager of Similar Fund - bloomingbit",
-     "source": "bloomingbit",
-     "date": "Sat, 12 Dec 2026 07:46:09 GMT"
     }
    ],
    "source": "Google News"
@@ -182,7 +182,7 @@
    "pic_couverture": 0.57,
    "reference": "7 j",
    "titres_6h": 5,
-   "titres_24h": 38,
+   "titres_24h": 40,
    "escalade": 7,
    "apaisement": 1,
    "ton": 0.75,
@@ -389,6 +389,10 @@
    {
     "t": 1797070555080,
     "c6": 10
+   },
+   {
+    "t": 1797071428159,
+    "c6": 12
    }
   ],
   "XAUUSD": [
@@ -567,6 +571,10 @@
    {
     "t": 1797070555080,
     "c6": 3
+   },
+   {
+    "t": 1797071428159,
+    "c6": 4
    }
   ],
   "EURUSD": [
@@ -745,6 +753,10 @@
    {
     "t": 1797070555080,
     "c6": 20
+   },
+   {
+    "t": 1797071428159,
+    "c6": 24
    }
   ],
   "GER40": [
@@ -923,6 +935,10 @@
    {
     "t": 1797070555080,
     "c6": 5
+   },
+   {
+    "t": 1797071428159,
+    "c6": 6
    }
   ],
   "BTCUSD": [
@@ -1101,6 +1117,10 @@
    {
     "t": 1797070555080,
     "c6": 12
+   },
+   {
+    "t": 1797071428159,
+    "c6": 12
    }
   ],
   "AUDUSD": [
@@ -1278,6 +1298,10 @@
    },
    {
     "t": 1797070555080,
+    "c6": 5
+   },
+   {
+    "t": 1797071428159,
     "c6": 5
    }
   ]
