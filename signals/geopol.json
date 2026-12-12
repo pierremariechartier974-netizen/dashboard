@@ -1,18 +1,23 @@
 {
- "le": 1797067857008,
+ "le": 1797070555080,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.68,
+   "pic_couverture": 0.76,
    "reference": "7 j",
-   "titres_6h": 9,
-   "titres_24h": 90,
-   "escalade": 27,
+   "titres_6h": 10,
+   "titres_24h": 96,
+   "escalade": 24,
    "apaisement": 1,
-   "ton": 0.62,
+   "ton": 0.57,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Security Incident Involving an Oil Tanker in the Strait of Hormuz - خبرگزاری صدای افغان(آوا)",
+     "source": "خبرگزاری صدای افغان(آوا)",
+     "date": "Sat, 12 Dec 2026 09:28:52 GMT"
+    },
     {
      "titre": "‘The Light Switch in My Office Is on My Wall’: Iran’s Pezeshkian Slams Trump and Bessent, While US Oil Bl - Benzinga",
      "source": "Benzinga",
@@ -27,11 +32,6 @@
      "titre": "Why Niger is targeting China’s CNPC with sanctions in US$5b oil stand-off - South China Morning Post",
      "source": "South China Morning Post",
      "date": "Sat, 12 Dec 2026 08:00:06 GMT"
-    },
-    {
-     "titre": "Oil Prices Fall as New Israeli Government Eases Risk of Unilateral Iran Attack - Haaretz",
-     "source": "Haaretz",
-     "date": "Sat, 12 Dec 2026 06:55:00 GMT"
     }
    ],
    "source": "Google News"
@@ -39,48 +39,69 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 0.37,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 3,
+   "titres_24h": 47,
+   "escalade": 4,
+   "apaisement": 2,
+   "ton": 0.25,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "\"On these titanium legs\": Tammy Duckworth uses artificial legs to climb Senate steps in protest over Iran war funding vote - primetimer.com",
+     "source": "primetimer.com",
+     "date": "Sat, 12 Dec 2026 06:42:00 GMT"
+    },
+    {
+     "titre": "Crude Oil Falls Over 6% as US Vote Eases Iran War Fears - Business Post Nigeria",
+     "source": "Business Post Nigeria",
+     "date": "Sat, 12 Dec 2026 06:38:11 GMT"
+    },
+    {
+     "titre": "Crude oil tanks 7% over the week; gold, silver prices tumble; key factors to know - Dailyhunt",
+     "source": "Dailyhunt",
+     "date": "Sat, 12 Dec 2026 06:10:15 GMT"
+    },
+    {
+     "titre": "Lower gold prices boost Indian demand; activity remains muted in other hubs - Mining.com",
+     "source": "Mining.com",
+     "date": "Sat, 12 Dec 2026 04:13:53 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.58,
+   "pic_couverture": 0.53,
    "reference": "7 j",
-   "titres_6h": 22,
-   "titres_24h": 93,
-   "escalade": 20,
-   "apaisement": 16,
-   "ton": 0.1,
+   "titres_6h": 20,
+   "titres_24h": 94,
+   "escalade": 16,
+   "apaisement": 14,
+   "ton": 0.06,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Why Europe faces a high-stakes G20 test as Donald Trump hosts Miami summit - South China Morning Post",
+     "source": "South China Morning Post",
+     "date": "Sat, 12 Dec 2026 10:00:09 GMT"
+    },
+    {
+     "titre": "Trump raised his voice at Zelenskyy, accused him of not wanting to end the war — Axios - The New Voice of Ukraine",
+     "source": "The New Voice of Ukraine",
+     "date": "Sat, 12 Dec 2026 09:55:00 GMT"
+    },
+    {
+     "titre": "EU Agrees On 22nd Package Of Sanctions Against Russia - REFORM.news",
+     "source": "REFORM.news",
+     "date": "Sat, 12 Dec 2026 09:43:44 GMT"
+    },
     {
      "titre": "Putin Agrees to Holiday Ceasefire in Ukraine - The Moscow Times",
      "source": "The Moscow Times",
      "date": "Sat, 12 Dec 2026 09:29:32 GMT"
-    },
-    {
-     "titre": "Putin agrees to holiday ceasefire - France 24",
-     "source": "France 24",
-     "date": "Sat, 12 Dec 2026 09:05:35 GMT"
-    },
-    {
-     "titre": "Daily Update: Russia Loses 1,645 Troops, 30 Artillery Systems and 1,147 Drones in One Day - UNITED24 Media",
-     "source": "UNITED24 Media",
-     "date": "Sat, 12 Dec 2026 08:40:16 GMT"
-    },
-    {
-     "titre": "Putin agrees to a holiday ceasefire in Ukraine - Newswav",
-     "source": "Newswav",
-     "date": "Sat, 12 Dec 2026 08:38:35 GMT"
     }
    ],
    "source": "Google News"
@@ -88,13 +109,13 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.66,
+   "pic_couverture": 0.56,
    "reference": "7 j",
-   "titres_6h": 6,
-   "titres_24h": 57,
+   "titres_6h": 5,
+   "titres_24h": 59,
    "escalade": 6,
    "apaisement": 1,
-   "ton": 0.29,
+   "ton": 0.31,
    "sens_probable": 0,
    "titres": [
     {
@@ -123,10 +144,10 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.57,
+   "pic_couverture": 0.59,
    "reference": "7 j",
    "titres_6h": 12,
-   "titres_24h": 94,
+   "titres_24h": 93,
    "escalade": 0,
    "apaisement": 0,
    "ton": 0.0,
@@ -138,19 +159,19 @@
      "date": "Sat, 12 Dec 2026 09:14:26 GMT"
     },
     {
-     "titre": "Bitcoin falls below $47,000 after Fed rate hike as SEC proposes crypto custody rules - PrimeXBT",
-     "source": "PrimeXBT",
-     "date": "Sat, 12 Dec 2026 09:01:51 GMT"
-    },
-    {
-     "titre": "Goldman Sachs withdrew eight amendments for its proposed Bitcoin income ETF before any shares were sold. - Pluang",
-     "source": "Pluang",
-     "date": "Sat, 12 Dec 2026 08:44:15 GMT"
-    },
-    {
      "titre": "Bitcoin holders sent 99,000 BTC to exchanges as ETFs bled billions, so who was buying? - CryptoSlate",
      "source": "CryptoSlate",
      "date": "Sat, 12 Dec 2026 08:30:52 GMT"
+    },
+    {
+     "titre": "Bitcoin falls below $47K, SEC proposes crypto custody rules, Sui goes post-quantum | Weekly recap - Crypto News",
+     "source": "Crypto News",
+     "date": "Sat, 12 Dec 2026 08:17:09 GMT"
+    },
+    {
+     "titre": "Goldman Sachs Pulled Bitcoin ETF Plan After Buying Manager of Similar Fund - bloomingbit",
+     "source": "bloomingbit",
+     "date": "Sat, 12 Dec 2026 07:46:09 GMT"
     }
    ],
    "source": "Google News"
@@ -158,13 +179,13 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.45,
+   "pic_couverture": 0.57,
    "reference": "7 j",
-   "titres_6h": 4,
+   "titres_6h": 5,
    "titres_24h": 38,
    "escalade": 7,
-   "apaisement": 0,
-   "ton": 0.78,
+   "apaisement": 1,
+   "ton": 0.75,
    "sens_probable": 0,
    "titres": [
     {
@@ -183,9 +204,9 @@
      "date": "Sat, 12 Dec 2026 08:00:06 GMT"
     },
     {
-     "titre": "China's C919 aircraft surpasses 10 million passenger trips - The Star",
-     "source": "The Star",
-     "date": "Sat, 12 Dec 2026 06:46:00 GMT"
+     "titre": "US rules Mexico's factory policies 'unreasonable,' opening door to tariffs - MLQ.ai",
+     "source": "MLQ.ai",
+     "date": "Sat, 12 Dec 2026 07:22:36 GMT"
     }
    ],
    "source": "Google News"
@@ -364,6 +385,10 @@
    {
     "t": 1797067857008,
     "c6": 9
+   },
+   {
+    "t": 1797070555080,
+    "c6": 10
    }
   ],
   "XAUUSD": [
@@ -538,6 +563,10 @@
    {
     "t": 1797067857008,
     "c6": 0
+   },
+   {
+    "t": 1797070555080,
+    "c6": 3
    }
   ],
   "EURUSD": [
@@ -712,6 +741,10 @@
    {
     "t": 1797067857008,
     "c6": 22
+   },
+   {
+    "t": 1797070555080,
+    "c6": 20
    }
   ],
   "GER40": [
@@ -886,6 +919,10 @@
    {
     "t": 1797067857008,
     "c6": 6
+   },
+   {
+    "t": 1797070555080,
+    "c6": 5
    }
   ],
   "BTCUSD": [
@@ -1059,6 +1096,10 @@
    },
    {
     "t": 1797067857008,
+    "c6": 12
+   },
+   {
+    "t": 1797070555080,
     "c6": 12
    }
   ],
@@ -1234,6 +1275,10 @@
    {
     "t": 1797067857008,
     "c6": 4
+   },
+   {
+    "t": 1797070555080,
+    "c6": 5
    }
   ]
  }
