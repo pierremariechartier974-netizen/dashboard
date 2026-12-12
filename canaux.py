@@ -180,6 +180,53 @@ async def connexion():
         except Exception as e:  # noqa
             tg_bot(f"❌ Mot de passe de validation en deux étapes refusé ({type(e).__name__}) : vérifie le secret TG_2FA.")
             return
+    await finir_connexion(c)
+
+
+async def connexion_qr():
+    """Connexion par QR code (quand Telegram ne délivre pas le code) : le bot t'envoie un QR à scanner avec ton téléphone
+    (Telegram → Paramètres → Appareils → Connecter un appareil), affiché sur un AUTRE écran (ordinateur, tablette).
+    Le QR change toutes les ~25 s : le bot renvoie le nouveau à chaque fois."""
+    import io
+    import qrcode
+    from telethon import TelegramClient
+    from telethon.errors import SessionPasswordNeededError
+    from telethon.sessions import StringSession
+    tok, chat = tg_bot("🔐 Connexion par QR code : ouvre CETTE conversation sur un autre écran (ordinateur ou tablette : web.telegram.org), "
+                       "puis sur ton téléphone : Telegram → Paramètres → Appareils → Connecter un appareil, et scanne le QR. Tu as 5 minutes.")
+    c = TelegramClient(StringSession(), int(os.environ["TG_API_ID"]), os.environ["TG_API_HASH"])
+    await c.connect()
+    qr = await c.qr_login()
+    debut, ok, dernier_msg = time.time(), False, None
+    while time.time() - debut < 300 and not ok:
+        img = qrcode.make(qr.url)
+        buf = io.BytesIO()
+        img.save(buf, format="PNG")
+        if dernier_msg:
+            requests.post(f"https://api.telegram.org/bot{tok}/deleteMessage", json={"chat_id": chat, "message_id": dernier_msg}, timeout=20)
+        r = requests.post(f"https://api.telegram.org/bot{tok}/sendPhoto", data={"chat_id": chat, "caption": "QR de connexion (valable ~25 s, renouvelé automatiquement)"},
+                          files={"photo": ("qr.png", buf.getvalue())}, timeout=30).json()
+        dernier_msg = (r.get("result") or {}).get("message_id")
+        try:
+            await qr.wait(timeout=25)
+            ok = True
+        except asyncio.TimeoutError:
+            await qr.recreate()
+        except SessionPasswordNeededError:
+            if not os.environ.get("TG_2FA"):
+                tg_bot("🔑 Ajoute ton mot de passe de validation en deux étapes dans le secret TG_2FA puis relance.")
+                return
+            await c.sign_in(password=os.environ["TG_2FA"])
+            ok = True
+    if dernier_msg:
+        requests.post(f"https://api.telegram.org/bot{tok}/deleteMessage", json={"chat_id": chat, "message_id": dernier_msg}, timeout=20)
+    if not ok:
+        tg_bot("⌛ QR non scanné en 5 minutes : relance le workflow (mode qr).")
+        return
+    await finir_connexion(c)
+
+
+async def finir_connexion(c):
     s = c.session.save()
     noms = [d.name for d in await c.get_dialogs(limit=300) if (d.is_channel or d.is_group)]
     conf = json.load(open(CONF, encoding="utf-8")) if os.path.exists(CONF) else {"canaux": ["olinvest", "kasper", "quantis"]}
@@ -196,6 +243,8 @@ if __name__ == "__main__":
         sys.exit(0)
     if len(sys.argv) > 1 and sys.argv[1] == "connexion":
         asyncio.run(connexion())
+    elif len(sys.argv) > 1 and sys.argv[1] == "qr":
+        asyncio.run(connexion_qr())
     elif os.environ.get("TG_SESSION"):
         try:
             asyncio.run(lire())

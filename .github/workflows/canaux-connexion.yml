@@ -1,5 +1,9 @@
 name: Connexion Telegram (canaux de signaux)
-on: workflow_dispatch
+on:
+  workflow_dispatch:
+    inputs:
+      mode: { description: 'code (reçu dans Telegram) ou qr (QR à scanner depuis un autre écran)', type: choice, options: [qr, code], default: qr }
+concurrency: { group: connexion-telegram, cancel-in-progress: true }
 jobs:
   c:
     runs-on: ubuntu-latest
@@ -8,7 +12,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
-      - run: pip install telethon cryptography requests
+      - run: pip install telethon cryptography requests "qrcode[pil]"
       - name: Connexion guidée (le code est à renvoyer au bot avec des tirets)
         env:
           TG_API_ID: ${{ secrets.TG_API_ID }}
@@ -17,4 +21,4 @@ jobs:
           TG_2FA: ${{ secrets.TG_2FA }}
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-        run: python canaux.py connexion
+        run: python canaux.py ${{ inputs.mode == 'code' && 'connexion' || 'qr' }}
