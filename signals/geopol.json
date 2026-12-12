@@ -1,18 +1,28 @@
 {
- "le": 1797081966243,
+ "le": 1797084679248,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 1.04,
+   "pic_couverture": 1.05,
    "reference": "7 j",
    "titres_6h": 13,
-   "titres_24h": 96,
-   "escalade": 12,
+   "titres_24h": 86,
+   "escalade": 13,
    "apaisement": 1,
-   "ton": 0.5,
+   "ton": 0.55,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "US sanctions global network it says helped transport Iranian oil in latest economic pressure tactic - New Castle News",
+     "source": "New Castle News",
+     "date": "Sat, 12 Dec 2026 13:39:36 GMT"
+    },
+    {
+     "titre": "Blockade Effectively Halts Iran’s Oil Exports to China - www.tokenpost.com",
+     "source": "www.tokenpost.com",
+     "date": "Sat, 12 Dec 2026 13:17:12 GMT"
+    },
     {
      "titre": "The successful blockade has effectively cut off Iran's oil exports to China, once its biggest customer - Crypto Briefing",
      "source": "Crypto Briefing",
@@ -22,16 +32,6 @@
      "titre": "Two oil tankers explode in the Strait of Hormuz: IRGC issues warning - TodayPress.tv",
      "source": "TodayPress.tv",
      "date": "Sat, 12 Dec 2026 12:30:29 GMT"
-    },
-    {
-     "titre": "Saudi Arabia pays for Hormuz risk with widest Asian crude discount since at least 2003 - IntelliNews",
-     "source": "IntelliNews",
-     "date": "Sat, 12 Dec 2026 11:54:06 GMT"
-    },
-    {
-     "titre": "Two oil tankers hit naval mines in Strait of Hormuz - AzerNews",
-     "source": "AzerNews",
-     "date": "Sat, 12 Dec 2026 11:04:00 GMT"
     }
    ],
    "source": "Google News"
@@ -39,13 +39,13 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.54,
+   "pic_couverture": 0.83,
    "reference": "7 j",
-   "titres_6h": 4,
-   "titres_24h": 54,
-   "escalade": 4,
+   "titres_6h": 6,
+   "titres_24h": 50,
+   "escalade": 5,
    "apaisement": 2,
-   "ton": 0.18,
+   "ton": 0.25,
    "sens_probable": 0,
    "titres": [
     {
@@ -54,19 +54,19 @@
      "date": "Sat, 12 Dec 2026 13:00:17 GMT"
     },
     {
-     "titre": "China summons GM, other US automakers over connected-vehicle security bill - Business Recorder",
-     "source": "Business Recorder",
-     "date": "Sat, 12 Dec 2026 12:00:26 GMT"
+     "titre": "Hawkish Fed outlook, AI policy and geopolitical risks to shape global markets in 2027: Goldman Sachs - Lokmat Times",
+     "source": "Lokmat Times",
+     "date": "Sat, 12 Dec 2026 12:20:13 GMT"
+    },
+    {
+     "titre": "Gold prices bounce back sharply after Friday's steep fall - Aaj English TV",
+     "source": "Aaj English TV",
+     "date": "Sat, 12 Dec 2026 12:07:16 GMT"
     },
     {
      "titre": "Crude oil tanks 7% over the week; gold, silver prices tumble; key factors to know - Dailyhunt",
      "source": "Dailyhunt",
      "date": "Sat, 12 Dec 2026 11:18:39 GMT"
-    },
-    {
-     "titre": "Obiettivi di Warhammer 40,000: Dawn of War IV - games.gg",
-     "source": "games.gg",
-     "date": "Sat, 12 Dec 2026 09:50:27 GMT"
     }
    ],
    "source": "Google News"
@@ -74,22 +74,27 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.94,
+   "pic_couverture": 0.84,
    "reference": "7 j",
-   "titres_6h": 33,
-   "titres_24h": 98,
+   "titres_6h": 29,
+   "titres_24h": 97,
    "escalade": 22,
-   "apaisement": 18,
-   "ton": 0.09,
+   "apaisement": 17,
+   "ton": 0.11,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Ukraine War, Day 1,752: Russia Murders 27 In Bus Attacks In Zaporizhzhia - EA WorldView",
+     "source": "EA WorldView",
+     "date": "Sat, 12 Dec 2026 13:33:35 GMT"
+    },
     {
      "titre": "EA-Ukraine VideoCast: “Trump Is In Putin’s Pocket” - EA WorldView",
      "source": "EA WorldView",
      "date": "Sat, 12 Dec 2026 13:19:38 GMT"
     },
     {
-     "titre": "Matthew Whitaker Calls Holiday Ceasefire ‘Good News’ for Broader Peace Deal - Kyiv Post",
+     "titre": "US Ambassador to NATO Calls Holiday Ceasefire ‘Good News’ for Broader Deal - Kyiv Post",
      "source": "Kyiv Post",
      "date": "Sat, 12 Dec 2026 13:16:29 GMT"
     },
@@ -97,11 +102,6 @@
      "titre": "How Is War Affecting Ukraine’s Gen Alpha? 48 Hours in One Town After Russian Occupation - UNITED24 Media",
      "source": "UNITED24 Media",
      "date": "Sat, 12 Dec 2026 12:47:36 GMT"
-    },
-    {
-     "titre": "'Eastern Ukraine’ is No More: War and Identity in Post-Euromaidan Dnipropetrovsk - E-International Relations",
-     "source": "E-International Relations",
-     "date": "Sat, 12 Dec 2026 12:42:28 GMT"
     }
    ],
    "source": "Google News"
@@ -109,34 +109,34 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 1.42,
+   "pic_couverture": 1.33,
    "reference": "7 j",
-   "titres_6h": 12,
+   "titres_6h": 11,
    "titres_24h": 57,
-   "escalade": 11,
+   "escalade": 8,
    "apaisement": 2,
-   "ton": 0.39,
+   "ton": 0.32,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Global leaders head to Miami for the G20 as questions abound about relevance of big global forums - MyNorthwest.com",
-     "source": "MyNorthwest.com",
-     "date": "Sat, 12 Dec 2026 13:11:56 GMT"
+     "titre": "Global leaders head to Miami for the G20. - Uzalendo News",
+     "source": "Uzalendo News",
+     "date": "Sat, 12 Dec 2026 13:58:11 GMT"
     },
     {
-     "titre": "Seven dead and more than 1,300 injured in explosion in Serbia - dukagjini.com",
-     "source": "dukagjini.com",
-     "date": "Sat, 12 Dec 2026 13:06:18 GMT"
-    },
-    {
-     "titre": "Palestinian basketball player among 10 people killed in Israeli strikes on Gaza - www.dukagjini.com",
-     "source": "www.dukagjini.com",
-     "date": "Sat, 12 Dec 2026 12:47:01 GMT"
+     "titre": "Global leaders head to Miami for the G20 as questions abound about relevance of big global forums - Huron Daily Tribune",
+     "source": "Huron Daily Tribune",
+     "date": "Sat, 12 Dec 2026 13:29:54 GMT"
     },
     {
      "titre": "'Eastern Ukraine’ is No More: War and Identity in Post-Euromaidan Dnipropetrovsk - E-International Relations",
      "source": "E-International Relations",
      "date": "Sat, 12 Dec 2026 12:42:28 GMT"
+    },
+    {
+     "titre": "Why Ukraine talks aren’t leading to peace - The Bell",
+     "source": "The Bell",
+     "date": "Sat, 12 Dec 2026 12:14:04 GMT"
     }
    ],
    "source": "Google News"
@@ -144,34 +144,34 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.06,
+   "pic_couverture": 1.08,
    "reference": "7 j",
    "titres_6h": 20,
-   "titres_24h": 94,
-   "escalade": 1,
+   "titres_24h": 96,
+   "escalade": 0,
    "apaisement": 0,
-   "ton": 0.03,
+   "ton": 0.0,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Bitcoin rebounds toward $48,000 despite ETF outflows - Traders Union",
+     "source": "Traders Union",
+     "date": "Sat, 12 Dec 2026 13:55:28 GMT"
+    },
+    {
+     "titre": "iShares Semiconductor ETF sits 38% below its peak amid AI sector volatility - Crypto Briefing",
+     "source": "Crypto Briefing",
+     "date": "Sat, 12 Dec 2026 13:40:10 GMT"
+    },
+    {
+     "titre": "NEOS Bitcoin High Income ETF fell 23.22% in Nov... - Pluang",
+     "source": "Pluang",
+     "date": "Sat, 12 Dec 2026 13:34:59 GMT"
+    },
     {
      "titre": "How a Bitcoin income ETF lost 23% in November even after paying investors - CryptoSlate",
      "source": "CryptoSlate",
      "date": "Sat, 12 Dec 2026 13:00:26 GMT"
-    },
-    {
-     "titre": "Best Crypto Options Trading Platforms in 2026: Who Can Use Them - CryptoNinjas",
-     "source": "CryptoNinjas",
-     "date": "Sat, 12 Dec 2026 12:06:58 GMT"
-    },
-    {
-     "titre": "Investors Poured $769 Million Into Fidelity's Bitcoin ETF. Then the Fed Hiked - Yahoo Finance",
-     "source": "Yahoo Finance",
-     "date": "Sat, 12 Dec 2026 11:50:51 GMT"
-    },
-    {
-     "titre": "Bitcoin BTC (BTC-USD) Live Price, News, Chart and Price History - Yahoo Finance UK",
-     "source": "Yahoo Finance UK",
-     "date": "Sat, 12 Dec 2026 11:47:57 GMT"
     }
    ],
    "source": "Google News"
@@ -179,15 +179,36 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 0.39,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 3,
+   "titres_24h": 33,
+   "escalade": 6,
+   "apaisement": 3,
+   "ton": 0.33,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "EU to propose tariffs and export curbs to cut China reliance, Bloomberg reports - Digg",
+     "source": "Digg",
+     "date": "Sat, 12 Dec 2026 09:46:37 GMT"
+    },
+    {
+     "titre": "China: Security Council should respect Sudan's sovereignty in sanctions regime - chinadailyhk",
+     "source": "chinadailyhk",
+     "date": "Sat, 12 Dec 2026 09:21:33 GMT"
+    },
+    {
+     "titre": "Could South Korea Shine if the U.S. Sanctions Chinese Robots? [Weekend Money] - 아시아경제",
+     "source": "아시아경제",
+     "date": "Sat, 12 Dec 2026 08:15:00 GMT"
+    },
+    {
+     "titre": "Why Niger is targeting China’s CNPC with sanctions in US$5b oil stand-off - South China Morning Post",
+     "source": "South China Morning Post",
+     "date": "Sat, 12 Dec 2026 08:00:06 GMT"
+    }
+   ],
    "source": "Google News"
   }
  },
@@ -388,6 +409,10 @@
    {
     "t": 1797081966243,
     "c6": 13
+   },
+   {
+    "t": 1797084679248,
+    "c6": 13
    }
   ],
   "XAUUSD": [
@@ -586,6 +611,10 @@
    {
     "t": 1797081966243,
     "c6": 4
+   },
+   {
+    "t": 1797084679248,
+    "c6": 6
    }
   ],
   "EURUSD": [
@@ -784,6 +813,10 @@
    {
     "t": 1797081966243,
     "c6": 33
+   },
+   {
+    "t": 1797084679248,
+    "c6": 29
    }
   ],
   "GER40": [
@@ -982,6 +1015,10 @@
    {
     "t": 1797081966243,
     "c6": 12
+   },
+   {
+    "t": 1797084679248,
+    "c6": 11
    }
   ],
   "BTCUSD": [
@@ -1179,6 +1216,10 @@
    },
    {
     "t": 1797081966243,
+    "c6": 20
+   },
+   {
+    "t": 1797084679248,
     "c6": 20
    }
   ],
@@ -1378,6 +1419,10 @@
    {
     "t": 1797081966243,
     "c6": 0
+   },
+   {
+    "t": 1797084679248,
+    "c6": 3
    }
   ]
  }
