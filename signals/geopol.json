@@ -1,37 +1,37 @@
 {
- "le": 1797032761898,
+ "le": 1797035458398,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.58,
+   "pic_couverture": 0.69,
    "reference": "24 h",
-   "titres_6h": 14,
-   "titres_24h": 87,
-   "escalade": 32,
-   "apaisement": 5,
-   "ton": 0.59,
+   "titres_6h": 16,
+   "titres_24h": 86,
+   "escalade": 27,
+   "apaisement": 2,
+   "ton": 0.68,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "U.S. naval blockade, how Trump choked off Iran’s oil - Rolling Out",
+     "source": "Rolling Out",
+     "date": "Sat, 12 Dec 2026 00:12:41 GMT"
+    },
     {
      "titre": "UKMTO: Armed Attack Targets Oil Tanker in the Gulf of Aden - يمن مونيتور",
      "source": "يمن مونيتور",
      "date": "Fri, 11 Dec 2026 22:00:31 GMT"
     },
     {
+     "titre": "US Considers Tapping Oil at Military Bases to Refill Reserve - EnergyNow.com",
+     "source": "EnergyNow.com",
+     "date": "Fri, 11 Dec 2026 21:56:24 GMT"
+    },
+    {
      "titre": "New UAE Pipeline Bypassing Hormuz Now 50% Complete, ADNOC CEO Says - EnergyNow.com",
      "source": "EnergyNow.com",
      "date": "Fri, 11 Dec 2026 21:56:20 GMT"
-    },
-    {
-     "titre": "US Says Blockade Diverts 170 Vessels and Cuts Oil Revenue - SuaraGarut.ID",
-     "source": "SuaraGarut.ID",
-     "date": "Fri, 11 Dec 2026 21:44:00 GMT"
-    },
-    {
-     "titre": "What to Know About the U.S. Blockade of Cuba - The New York Times",
-     "source": "The New York Times",
-     "date": "Fri, 11 Dec 2026 21:37:04 GMT"
     }
    ],
    "source": "Google News"
@@ -39,13 +39,13 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.62,
+   "pic_couverture": 0.58,
    "reference": "24 h",
-   "titres_6h": 8,
-   "titres_24h": 47,
-   "escalade": 14,
-   "apaisement": 6,
-   "ton": 0.35,
+   "titres_6h": 7,
+   "titres_24h": 43,
+   "escalade": 12,
+   "apaisement": 5,
+   "ton": 0.33,
    "sens_probable": 0,
    "titres": [
     {
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "élevé",
-   "pic_couverture": 4.26,
+   "pic_couverture": 2.29,
    "reference": "24 h",
-   "titres_6h": 54,
-   "titres_24h": 92,
-   "escalade": 44,
-   "apaisement": 29,
-   "ton": 0.18,
-   "sens_probable": 0,
+   "titres_6h": 39,
+   "titres_24h": 90,
+   "escalade": 43,
+   "apaisement": 26,
+   "ton": 0.21,
+   "sens_probable": -1,
    "titres": [
+    {
+     "titre": "Russia agrees to holiday ceasefire in Ukraine after Trump-Putin call - The Washington Post",
+     "source": "The Washington Post",
+     "date": "Sat, 12 Dec 2026 00:07:06 GMT"
+    },
+    {
+     "titre": "What the AfD’s Win Means for Germany, Ukraine, and European Security | CFR - Small Wars Journal",
+     "source": "Small Wars Journal",
+     "date": "Fri, 11 Dec 2026 23:44:13 GMT"
+    },
     {
      "titre": "Why Zelenskyy says he's 'worried' about France's presidential election - PBS",
      "source": "PBS",
      "date": "Fri, 11 Dec 2026 23:21:12 GMT"
     },
     {
-     "titre": "Russia's Putin agrees to a holiday ceasefire in Ukraine - Reuters",
-     "source": "Reuters",
-     "date": "Fri, 11 Dec 2026 22:30:06 GMT"
-    },
-    {
-     "titre": "Russia-Ukraine war: Is Trump’s “Holiday Ceasefire” for real? - Vox",
-     "source": "Vox",
-     "date": "Fri, 11 Dec 2026 22:30:00 GMT"
-    },
-    {
-     "titre": "Trump says Putin agreed to holiday ceasefire in Ukraine - ABC News - Breaking News, Latest News and Videos",
-     "source": "ABC News - Breaking News, Latest News and Videos",
-     "date": "Fri, 11 Dec 2026 22:15:52 GMT"
+     "titre": "How Russia’s Oil Outpost in India Is Sending Fuel Back Home - The New York Times",
+     "source": "The New York Times",
+     "date": "Fri, 11 Dec 2026 23:08:54 GMT"
     }
    ],
    "source": "Google News"
@@ -109,34 +109,34 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.43,
+   "pic_couverture": 0.36,
    "reference": "24 h",
-   "titres_6h": 7,
+   "titres_6h": 6,
    "titres_24h": 56,
-   "escalade": 7,
-   "apaisement": 5,
-   "ton": 0.08,
+   "escalade": 6,
+   "apaisement": 4,
+   "ton": 0.09,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Putin, Trump hold phone talks on Ukraine crisis, holiday ceasefires - 巴士的報",
+     "source": "巴士的報",
+     "date": "Sat, 12 Dec 2026 00:27:08 GMT"
+    },
     {
      "titre": "China and Britain aim to strengthen military relations - www.dukagjini.com",
      "source": "www.dukagjini.com",
      "date": "Fri, 11 Dec 2026 22:00:05 GMT"
     },
     {
+     "titre": "Russian Oil Exports by Arctic Route Jump Amid World Freight Crisis, Data Shows - EnergyNow.com",
+     "source": "EnergyNow.com",
+     "date": "Fri, 11 Dec 2026 21:56:57 GMT"
+    },
+    {
      "titre": "Energy crisis and flu: Iran closes schools and public institutions - www.dukagjini.com",
      "source": "www.dukagjini.com",
      "date": "Fri, 11 Dec 2026 21:13:14 GMT"
-    },
-    {
-     "titre": "Russia's population crisis: Kremlin hides true scale of decline - RBC-Ukraine",
-     "source": "RBC-Ukraine",
-     "date": "Fri, 11 Dec 2026 20:05:00 GMT"
-    },
-    {
-     "titre": "Putin, Trump hold phone talks on Ukraine crisis, holiday ceasefires - Xinhua",
-     "source": "Xinhua",
-     "date": "Fri, 11 Dec 2026 19:48:15 GMT"
     }
    ],
    "source": "Google News"
@@ -144,34 +144,34 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.77,
+   "pic_couverture": 0.78,
    "reference": "24 h",
    "titres_6h": 19,
-   "titres_24h": 93,
-   "escalade": 6,
+   "titres_24h": 92,
+   "escalade": 5,
    "apaisement": 5,
-   "ton": 0.02,
+   "ton": 0.0,
    "sens_probable": 0,
    "titres": [
     {
+     "titre": "Goldman Sachs Scraps Bitcoin ETF - PYMNTS.com",
+     "source": "PYMNTS.com",
+     "date": "Sat, 12 Dec 2026 00:27:29 GMT"
+    },
+    {
      "titre": "Goldman Bought an Income ETF Manager. Eight Days Later It Withdrew Its Own Bitcoin Fund. - Cryptonews.net",
      "source": "Cryptonews.net",
-     "date": "Fri, 11 Dec 2026 23:09:48 GMT"
+     "date": "Fri, 11 Dec 2026 23:34:28 GMT"
+    },
+    {
+     "titre": "Washington Tribunal Sides With Coinbase in Crypto Staking Dispute - CryptoRank",
+     "source": "CryptoRank",
+     "date": "Fri, 11 Dec 2026 23:17:35 GMT"
     },
     {
      "titre": "Bitcoin Under Pressure: ETF Outflows and Quantum Fears - IG",
      "source": "IG",
      "date": "Fri, 11 Dec 2026 22:49:24 GMT"
-    },
-    {
-     "titre": "Goldman Sachs Scraps Bitcoin Income ETF After $2.25 Billion NEOS Deal - FinanceFeeds",
-     "source": "FinanceFeeds",
-     "date": "Fri, 11 Dec 2026 21:56:57 GMT"
-    },
-    {
-     "titre": "SEC proposes changes to short-selling rules adopted after GameStop - Crypto Briefing",
-     "source": "Crypto Briefing",
-     "date": "Fri, 11 Dec 2026 21:27:53 GMT"
     }
    ],
    "source": "Google News"
@@ -179,15 +179,25 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.7,
+   "pic_couverture": 0.6,
    "reference": "24 h",
-   "titres_6h": 10,
-   "titres_24h": 53,
+   "titres_6h": 9,
+   "titres_24h": 54,
    "escalade": 18,
-   "apaisement": 2,
-   "ton": 0.76,
+   "apaisement": 1,
+   "ton": 0.81,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Trump’s Tariffs Undermine US Standing in the Global South - Bloomberg",
+     "source": "Bloomberg",
+     "date": "Sat, 12 Dec 2026 00:01:51 GMT"
+    },
+    {
+     "titre": "EU to propose tariffs and export curbs to cut China reliance, Bloomberg reports - Digg",
+     "source": "Digg",
+     "date": "Fri, 11 Dec 2026 23:25:44 GMT"
+    },
     {
      "titre": "Morgan Stanley Warns US-China AI Race Could Spark New Trade War by Mid-2027 - Wisevoter",
      "source": "Wisevoter",
@@ -197,16 +207,6 @@
      "titre": "Measuring Sanctions by the Thermostat - Michael Hudson",
      "source": "Michael Hudson",
      "date": "Fri, 11 Dec 2026 21:09:11 GMT"
-    },
-    {
-     "titre": "Morgan Stanley says brace for AI to reignite the US-China trade war - Business Insider",
-     "source": "Business Insider",
-     "date": "Fri, 11 Dec 2026 20:50:00 GMT"
-    },
-    {
-     "titre": "Trump-Xi Miami G20 meeting aimed at avoiding all-out trade war, says former USTR official - Lokmat Times",
-     "source": "Lokmat Times",
-     "date": "Fri, 11 Dec 2026 19:18:45 GMT"
     }
    ],
    "source": "Google News"
@@ -333,6 +333,10 @@
    {
     "t": 1797032761898,
     "c6": 14
+   },
+   {
+    "t": 1797035458398,
+    "c6": 16
    }
   ],
   "XAUUSD": [
@@ -455,6 +459,10 @@
    {
     "t": 1797032761898,
     "c6": 8
+   },
+   {
+    "t": 1797035458398,
+    "c6": 7
    }
   ],
   "EURUSD": [
@@ -577,6 +585,10 @@
    {
     "t": 1797032761898,
     "c6": 54
+   },
+   {
+    "t": 1797035458398,
+    "c6": 39
    }
   ],
   "GER40": [
@@ -699,6 +711,10 @@
    {
     "t": 1797032761898,
     "c6": 7
+   },
+   {
+    "t": 1797035458398,
+    "c6": 6
    }
   ],
   "BTCUSD": [
@@ -820,6 +836,10 @@
    },
    {
     "t": 1797032761898,
+    "c6": 19
+   },
+   {
+    "t": 1797035458398,
     "c6": 19
    }
   ],
@@ -943,6 +963,10 @@
    {
     "t": 1797032761898,
     "c6": 10
+   },
+   {
+    "t": 1797035458398,
+    "c6": 9
    }
   ]
  }
