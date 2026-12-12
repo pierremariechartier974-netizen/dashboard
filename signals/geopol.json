@@ -1,30 +1,51 @@
 {
- "le": 1797073857800,
+ "le": 1797076588378,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 1.08,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 14,
+   "titres_24h": 97,
+   "escalade": 14,
+   "apaisement": 1,
+   "ton": 0.59,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Two oil tankers hit naval mines in Strait of Hormuz - AzerNews",
+     "source": "AzerNews",
+     "date": "Sat, 12 Dec 2026 11:04:00 GMT"
+    },
+    {
+     "titre": "Explosion on a supertanker carrying 2 million barrels of oil in Hormuz - Haberler.com",
+     "source": "Haberler.com",
+     "date": "Sat, 12 Dec 2026 10:51:51 GMT"
+    },
+    {
+     "titre": "US extends sanctions waiver for Russian-owned Serbian oil firm - Macau Business",
+     "source": "Macau Business",
+     "date": "Sat, 12 Dec 2026 10:33:24 GMT"
+    },
+    {
+     "titre": "Explosion, fire on Giant oil tanker South of Strait of Hormuz - وكالة سبأ",
+     "source": "وكالة سبأ",
+     "date": "Sat, 12 Dec 2026 10:24:53 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.63,
+   "pic_couverture": 0.77,
    "reference": "7 j",
-   "titres_6h": 5,
-   "titres_24h": 49,
-   "escalade": 3,
+   "titres_6h": 6,
+   "titres_24h": 52,
+   "escalade": 4,
    "apaisement": 2,
-   "ton": 0.12,
+   "ton": 0.22,
    "sens_probable": 0,
    "titres": [
     {
@@ -53,50 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.78,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 29,
-   "titres_24h": 96,
-   "escalade": 19,
-   "apaisement": 17,
-   "ton": 0.05,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "EXCLUSIVE: Former Balkan leader delivers grim Ukraine war prediction as Trump pushes for peace - Fox News",
-     "source": "Fox News",
-     "date": "Sat, 12 Dec 2026 11:00:48 GMT"
-    },
-    {
-     "titre": "Russia-Ukraine War Persists Despite Nearly Two Years Of U.S.-Led Talks - Forbes",
-     "source": "Forbes",
-     "date": "Sat, 12 Dec 2026 11:00:00 GMT"
-    },
-    {
-     "titre": "Putin agrees to a holiday ceasefire in Ukraine - Media Selangor",
-     "source": "Media Selangor",
-     "date": "Sat, 12 Dec 2026 10:38:07 GMT"
-    },
-    {
-     "titre": "US clashes with Russia over Sudan sanctions as UN faces possible leadership vacuum for first time in 65 years - Business Insider Africa",
-     "source": "Business Insider Africa",
-     "date": "Sat, 12 Dec 2026 10:19:47 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.91,
+   "pic_couverture": 0.92,
    "reference": "7 j",
    "titres_6h": 8,
    "titres_24h": 59,
-   "escalade": 6,
+   "escalade": 7,
    "apaisement": 1,
-   "ton": 0.36,
+   "ton": 0.32,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Maryland Governor Calls State's Housing Situation a Crisis as Renter Costs Climb - Wisevoter",
+     "source": "Wisevoter",
+     "date": "Sat, 12 Dec 2026 11:14:00 GMT"
+    },
     {
      "titre": "From Germany and France to Spain and Italy, Europe’s rightward turn and the unravelling of the old political order - The Indian Express",
      "source": "The Indian Express",
@@ -111,11 +116,6 @@
      "titre": "Iran War Could Usher in a New Energy World Order - The New York Times",
      "source": "The New York Times",
      "date": "Sat, 12 Dec 2026 10:01:04 GMT"
-    },
-    {
-     "titre": "From Ukraine to Central Asia: the US geoeconomic strategy - Crisis Monitor",
-     "source": "Crisis Monitor",
-     "date": "Sat, 12 Dec 2026 09:20:49 GMT"
     }
    ],
    "source": "Google News"
@@ -123,34 +123,50 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 0.91,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
+   "titres_6h": 18,
+   "titres_24h": 92,
    "escalade": 0,
    "apaisement": 0,
    "ton": 0.0,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Bitcoin ETF Inflows Return as Small Wallets Add $800M in BTC, Analyst Calls the Rebound a 'Nothing Burger' - BigGo Finance",
+     "source": "BigGo Finance",
+     "date": "Sat, 12 Dec 2026 11:35:00 GMT"
+    },
+    {
+     "titre": "Bitcoin Looks Like A 'Nothing Burger,' Says Analyst After BTC ETF Inflows End Six-Week Outflow Streak - Yahoo Finance",
+     "source": "Yahoo Finance",
+     "date": "Sat, 12 Dec 2026 11:08:51 GMT"
+    },
+    {
+     "titre": "Bitcoin Looks Like A 'Nothing Burger,' But Small Investors Are Buying At Fastest Pace In 3 Years - Stocktwits",
+     "source": "Stocktwits",
+     "date": "Sat, 12 Dec 2026 10:45:02 GMT"
+    },
+    {
+     "titre": "Investors Poured $769 Million Into Fidelity's Bitcoin ETF. Then the Fed Hiked - BeInCrypto",
+     "source": "BeInCrypto",
+     "date": "Sat, 12 Dec 2026 10:26:45 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.7,
+   "pic_couverture": 0.6,
    "reference": "7 j",
-   "titres_6h": 6,
-   "titres_24h": 37,
-   "escalade": 7,
-   "apaisement": 1,
-   "ton": 0.67,
+   "titres_6h": 5,
+   "titres_24h": 36,
+   "escalade": 6,
+   "apaisement": 0,
+   "ton": 1.0,
    "sens_probable": 0,
    "titres": [
-    {
-     "titre": "U.S. Trade and Tech Pressure on Asia Could Be Mexico’s Opening - The New York Times",
-     "source": "The New York Times",
-     "date": "Sat, 12 Dec 2026 10:01:37 GMT"
-    },
     {
      "titre": "China: Security Council should respect Sudan's sovereignty in sanctions regime - chinadailyhk",
      "source": "chinadailyhk",
@@ -165,6 +181,11 @@
      "titre": "Why Niger is targeting China’s CNPC with sanctions in US$5b oil stand-off - South China Morning Post",
      "source": "South China Morning Post",
      "date": "Sat, 12 Dec 2026 08:00:06 GMT"
+    },
+    {
+     "titre": "US rules Mexico's factory policies 'unreasonable,' opening door to tariffs - MLQ.ai",
+     "source": "MLQ.ai",
+     "date": "Sat, 12 Dec 2026 07:22:36 GMT"
     }
    ],
    "source": "Google News"
@@ -355,6 +376,10 @@
    {
     "t": 1797073857800,
     "c6": 0
+   },
+   {
+    "t": 1797076588378,
+    "c6": 14
    }
   ],
   "XAUUSD": [
@@ -541,6 +566,10 @@
    {
     "t": 1797073857800,
     "c6": 5
+   },
+   {
+    "t": 1797076588378,
+    "c6": 6
    }
   ],
   "EURUSD": [
@@ -727,6 +756,10 @@
    {
     "t": 1797073857800,
     "c6": 29
+   },
+   {
+    "t": 1797076588378,
+    "c6": 0
    }
   ],
   "GER40": [
@@ -912,6 +945,10 @@
    },
    {
     "t": 1797073857800,
+    "c6": 8
+   },
+   {
+    "t": 1797076588378,
     "c6": 8
    }
   ],
@@ -1099,6 +1136,10 @@
    {
     "t": 1797073857800,
     "c6": 0
+   },
+   {
+    "t": 1797076588378,
+    "c6": 18
    }
   ],
   "AUDUSD": [
@@ -1285,6 +1326,10 @@
    {
     "t": 1797073857800,
     "c6": 6
+   },
+   {
+    "t": 1797076588378,
+    "c6": 5
    }
   ]
  }
