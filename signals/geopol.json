@@ -1,18 +1,28 @@
 {
- "le": 1797076588378,
+ "le": 1797079260020,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 1.08,
+   "pic_couverture": 1.03,
    "reference": "7 j",
-   "titres_6h": 14,
+   "titres_6h": 13,
    "titres_24h": 97,
-   "escalade": 14,
+   "escalade": 12,
    "apaisement": 1,
-   "ton": 0.59,
+   "ton": 0.5,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Two oil tankers explode in the Strait of Hormuz: IRGC issues warning - TodayPress.tv",
+     "source": "TodayPress.tv",
+     "date": "Sat, 12 Dec 2026 12:30:29 GMT"
+    },
+    {
+     "titre": "Saudi Arabia pays for Hormuz risk with widest Asian crude discount since at least 2003 - IntelliNews",
+     "source": "IntelliNews",
+     "date": "Sat, 12 Dec 2026 11:54:06 GMT"
+    },
     {
      "titre": "Two oil tankers hit naval mines in Strait of Hormuz - AzerNews",
      "source": "AzerNews",
@@ -22,16 +32,6 @@
      "titre": "Explosion on a supertanker carrying 2 million barrels of oil in Hormuz - Haberler.com",
      "source": "Haberler.com",
      "date": "Sat, 12 Dec 2026 10:51:51 GMT"
-    },
-    {
-     "titre": "US extends sanctions waiver for Russian-owned Serbian oil firm - Macau Business",
-     "source": "Macau Business",
-     "date": "Sat, 12 Dec 2026 10:33:24 GMT"
-    },
-    {
-     "titre": "Explosion, fire on Giant oil tanker South of Strait of Hormuz - وكالة سبأ",
-     "source": "وكالة سبأ",
-     "date": "Sat, 12 Dec 2026 10:24:53 GMT"
     }
    ],
    "source": "Google News"
@@ -39,15 +39,20 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.77,
+   "pic_couverture": 0.53,
    "reference": "7 j",
-   "titres_6h": 6,
-   "titres_24h": 52,
+   "titres_6h": 4,
+   "titres_24h": 49,
    "escalade": 4,
    "apaisement": 2,
    "ton": 0.22,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Crude oil tanks 7% over the week; gold, silver prices tumble; key factors to know - Dailyhunt",
+     "source": "Dailyhunt",
+     "date": "Sat, 12 Dec 2026 11:18:39 GMT"
+    },
     {
      "titre": "Obiettivi di Warhammer 40,000: Dawn of War IV - games.gg",
      "source": "games.gg",
@@ -62,11 +67,6 @@
      "titre": "\"On these titanium legs\": Tammy Duckworth uses artificial legs to climb Senate steps in protest over Iran war funding vote - primetimer.com",
      "source": "primetimer.com",
      "date": "Sat, 12 Dec 2026 06:42:00 GMT"
-    },
-    {
-     "titre": "Crude Oil Falls Over 6% as US Vote Eases Iran War Fears - Business Post Nigeria",
-     "source": "Business Post Nigeria",
-     "date": "Sat, 12 Dec 2026 06:38:11 GMT"
     }
    ],
    "source": "Google News"
@@ -88,15 +88,20 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.92,
+   "pic_couverture": 1.06,
    "reference": "7 j",
-   "titres_6h": 8,
+   "titres_6h": 9,
    "titres_24h": 59,
-   "escalade": 7,
-   "apaisement": 1,
+   "escalade": 8,
+   "apaisement": 2,
    "ton": 0.32,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Why Ukraine talks aren’t leading to peace - The Bell",
+     "source": "The Bell",
+     "date": "Sat, 12 Dec 2026 12:14:04 GMT"
+    },
     {
      "titre": "Maryland Governor Calls State's Housing Situation a Crisis as Renter Costs Climb - Wisevoter",
      "source": "Wisevoter",
@@ -111,11 +116,6 @@
      "titre": "FACTBOX – G20 in numbers: How much of the world does it represent? - Anadolu Ajansı",
      "source": "Anadolu Ajansı",
      "date": "Sat, 12 Dec 2026 10:39:58 GMT"
-    },
-    {
-     "titre": "Iran War Could Usher in a New Energy World Order - The New York Times",
-     "source": "The New York Times",
-     "date": "Sat, 12 Dec 2026 10:01:04 GMT"
     }
    ],
    "source": "Google News"
@@ -123,34 +123,34 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.91,
+   "pic_couverture": 0.98,
    "reference": "7 j",
-   "titres_6h": 18,
-   "titres_24h": 92,
+   "titres_6h": 19,
+   "titres_24h": 93,
    "escalade": 0,
    "apaisement": 0,
    "ton": 0.0,
    "sens_probable": 0,
    "titres": [
     {
+     "titre": "Investors Poured $769 Million Into Fidelity's Bitcoin ETF. Then the Fed Hiked - Yahoo Finance",
+     "source": "Yahoo Finance",
+     "date": "Sat, 12 Dec 2026 11:50:51 GMT"
+    },
+    {
+     "titre": "Bitcoin BTC (BTC-USD) Live Price, News, Chart and Price History - Yahoo Finance UK",
+     "source": "Yahoo Finance UK",
+     "date": "Sat, 12 Dec 2026 11:47:57 GMT"
+    },
+    {
+     "titre": "Bitcoin long liquidations hit $224.41 million a... - Pluang",
+     "source": "Pluang",
+     "date": "Sat, 12 Dec 2026 11:40:56 GMT"
+    },
+    {
      "titre": "Bitcoin ETF Inflows Return as Small Wallets Add $800M in BTC, Analyst Calls the Rebound a 'Nothing Burger' - BigGo Finance",
      "source": "BigGo Finance",
      "date": "Sat, 12 Dec 2026 11:35:00 GMT"
-    },
-    {
-     "titre": "Bitcoin Looks Like A 'Nothing Burger,' Says Analyst After BTC ETF Inflows End Six-Week Outflow Streak - Yahoo Finance",
-     "source": "Yahoo Finance",
-     "date": "Sat, 12 Dec 2026 11:08:51 GMT"
-    },
-    {
-     "titre": "Bitcoin Looks Like A 'Nothing Burger,' But Small Investors Are Buying At Fastest Pace In 3 Years - Stocktwits",
-     "source": "Stocktwits",
-     "date": "Sat, 12 Dec 2026 10:45:02 GMT"
-    },
-    {
-     "titre": "Investors Poured $769 Million Into Fidelity's Bitcoin ETF. Then the Fed Hiked - BeInCrypto",
-     "source": "BeInCrypto",
-     "date": "Sat, 12 Dec 2026 10:26:45 GMT"
     }
    ],
    "source": "Google News"
@@ -158,15 +158,20 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.6,
+   "pic_couverture": 0.74,
    "reference": "7 j",
-   "titres_6h": 5,
+   "titres_6h": 6,
    "titres_24h": 36,
    "escalade": 6,
-   "apaisement": 0,
-   "ton": 1.0,
+   "apaisement": 2,
+   "ton": 0.5,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "EU to propose tariffs and export curbs to cut China reliance, Bloomberg reports - Digg",
+     "source": "Digg",
+     "date": "Sat, 12 Dec 2026 09:46:37 GMT"
+    },
     {
      "titre": "China: Security Council should respect Sudan's sovereignty in sanctions regime - chinadailyhk",
      "source": "chinadailyhk",
@@ -181,11 +186,6 @@
      "titre": "Why Niger is targeting China’s CNPC with sanctions in US$5b oil stand-off - South China Morning Post",
      "source": "South China Morning Post",
      "date": "Sat, 12 Dec 2026 08:00:06 GMT"
-    },
-    {
-     "titre": "US rules Mexico's factory policies 'unreasonable,' opening door to tariffs - MLQ.ai",
-     "source": "MLQ.ai",
-     "date": "Sat, 12 Dec 2026 07:22:36 GMT"
     }
    ],
    "source": "Google News"
@@ -380,6 +380,10 @@
    {
     "t": 1797076588378,
     "c6": 14
+   },
+   {
+    "t": 1797079260020,
+    "c6": 13
    }
   ],
   "XAUUSD": [
@@ -570,6 +574,10 @@
    {
     "t": 1797076588378,
     "c6": 6
+   },
+   {
+    "t": 1797079260020,
+    "c6": 4
    }
   ],
   "EURUSD": [
@@ -759,6 +767,10 @@
    },
    {
     "t": 1797076588378,
+    "c6": 0
+   },
+   {
+    "t": 1797079260020,
     "c6": 0
    }
   ],
@@ -950,6 +962,10 @@
    {
     "t": 1797076588378,
     "c6": 8
+   },
+   {
+    "t": 1797079260020,
+    "c6": 9
    }
   ],
   "BTCUSD": [
@@ -1140,6 +1156,10 @@
    {
     "t": 1797076588378,
     "c6": 18
+   },
+   {
+    "t": 1797079260020,
+    "c6": 19
    }
   ],
   "AUDUSD": [
@@ -1330,6 +1350,10 @@
    {
     "t": 1797076588378,
     "c6": 5
+   },
+   {
+    "t": 1797079260020,
+    "c6": 6
    }
   ]
  }
