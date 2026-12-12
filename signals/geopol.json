@@ -1,16 +1,16 @@
 {
- "le": 1797051656832,
+ "le": 1797054359106,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.88,
+   "pic_couverture": 0.72,
    "reference": "7 j",
-   "titres_6h": 11,
-   "titres_24h": 94,
-   "escalade": 24,
+   "titres_6h": 9,
+   "titres_24h": 93,
+   "escalade": 23,
    "apaisement": 1,
-   "ton": 0.68,
+   "ton": 0.61,
    "sens_probable": 0,
    "titres": [
     {
@@ -42,10 +42,10 @@
    "pic_couverture": 0.23,
    "reference": "7 j",
    "titres_6h": 2,
-   "titres_24h": 48,
+   "titres_24h": 51,
    "escalade": 5,
    "apaisement": 2,
-   "ton": 0.25,
+   "ton": 0.27,
    "sens_probable": 0,
    "titres": [
     {
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.49,
+   "pic_couverture": 0.46,
    "reference": "7 j",
-   "titres_6h": 19,
+   "titres_6h": 18,
    "titres_24h": 92,
-   "escalade": 34,
-   "apaisement": 27,
-   "ton": 0.1,
+   "escalade": 33,
+   "apaisement": 24,
+   "ton": 0.14,
    "sens_probable": 0,
    "titres": [
     {
      "titre": "Russia agrees to holiday ceasefire in Ukraine after Trump-Putin call - The Washington Post",
      "source": "The Washington Post",
-     "date": "Sat, 12 Dec 2026 04:14:56 GMT"
+     "date": "Sat, 12 Dec 2026 05:44:56 GMT"
     },
     {
-     "titre": "DW News. . At least 25 people were killed after Russian strikes hit two buses in Zaporizhzhia, in southern Ukraine, according to Ukrainian officials.\n\nThe attack occurred just hours before US President Donald Trump and the Kremlin announced that Russian President Vladimir Putin had agreed to two temporary ceasefires along the front line over the New Year and Orthodox Christmas in early January. #dwnews\n\n#Ukraine #Zaporizhzhia #ukraineceasefire - Facebook",
-     "source": "Facebook",
-     "date": "Sat, 12 Dec 2026 03:40:08 GMT"
+     "titre": "EU ambassadors agree 22nd Russia sanctions package, activating combatant visa ban and restricting Russian athletes - EUalive",
+     "source": "EUalive",
+     "date": "Sat, 12 Dec 2026 05:42:27 GMT"
     },
     {
-     "titre": "Trump says Putin has agreed to two holiday ceasefires in Ukraine war - The National",
-     "source": "The National",
-     "date": "Sat, 12 Dec 2026 03:33:45 GMT"
+     "titre": "Zelensky says Ukraine has already had ‘some periods’ without US intelligence and missiles - Washington Examiner",
+     "source": "Washington Examiner",
+     "date": "Sat, 12 Dec 2026 04:10:30 GMT"
     },
     {
-     "titre": "Trump announces holiday ceasefire between Russia and Ukraine - Qazinform",
-     "source": "Qazinform",
-     "date": "Sat, 12 Dec 2026 03:31:46 GMT"
+     "titre": "World in Brief: Russia and Ukraine signal support for ceasefire; America’s government avoids shutdown - The Economist",
+     "source": "The Economist",
+     "date": "Sat, 12 Dec 2026 04:10:20 GMT"
     }
    ],
    "source": "Google News"
@@ -109,15 +109,25 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.41,
+   "pic_couverture": 0.61,
    "reference": "7 j",
-   "titres_6h": 4,
-   "titres_24h": 58,
-   "escalade": 2,
+   "titres_6h": 6,
+   "titres_24h": 60,
+   "escalade": 3,
    "apaisement": 2,
-   "ton": 0.0,
+   "ton": 0.06,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Socialism AI Version 2: Augmented intelligence and the political education of the working class - World Socialist Web Site",
+     "source": "World Socialist Web Site",
+     "date": "Sat, 12 Dec 2026 05:22:27 GMT"
+    },
+    {
+     "titre": "The succession Europe ignores. Why Belarus’s next crisis will catch the West unready? - Defence24.com",
+     "source": "Defence24.com",
+     "date": "Sat, 12 Dec 2026 05:00:04 GMT"
+    },
     {
      "titre": "How Saudi Arabia's Houthi threat is creating an ammo crisis for Ukraine - The Times of India",
      "source": "The Times of India",
@@ -127,16 +137,6 @@
      "titre": "The German village that slashed its energy bills - DW.com",
      "source": "DW.com",
      "date": "Sat, 12 Dec 2026 01:56:44 GMT"
-    },
-    {
-     "titre": "Australia: The political significance of the SEP’s election campaign in Victoria - World Socialist Web Site",
-     "source": "World Socialist Web Site",
-     "date": "Sat, 12 Dec 2026 01:52:22 GMT"
-    },
-    {
-     "titre": "Ex-British Diplomat Shows Everyday Life In Tehran Amid US Claims Of Iran's Economic Crisis - The Times of India",
-     "source": "The Times of India",
-     "date": "Sat, 12 Dec 2026 00:52:01 GMT"
     }
    ],
    "source": "Google News"
@@ -144,15 +144,20 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.27,
+   "pic_couverture": 0.44,
    "reference": "7 j",
-   "titres_6h": 6,
-   "titres_24h": 94,
-   "escalade": 1,
-   "apaisement": 1,
-   "ton": 0.0,
+   "titres_6h": 10,
+   "titres_24h": 93,
+   "escalade": 3,
+   "apaisement": 2,
+   "ton": 0.03,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Bitcoin Price Prediction: Can BTC Recover After Its 2026 Crash? - CryptoRank",
+     "source": "CryptoRank",
+     "date": "Sat, 12 Dec 2026 03:49:23 GMT"
+    },
     {
      "titre": "The Fed can make Bitcoin trades cheaper to finance without cutting interest rates - CryptoSlate",
      "source": "CryptoSlate",
@@ -164,14 +169,9 @@
      "date": "Sat, 12 Dec 2026 02:26:00 GMT"
     },
     {
-     "titre": "Goldman Sachs Scraps Bitcoin ETF - PYMNTS.com",
-     "source": "PYMNTS.com",
-     "date": "Sat, 12 Dec 2026 00:32:05 GMT"
-    },
-    {
-     "titre": "Why Bitwise Is Publishing Its ETF Addresses - CoinDesk",
-     "source": "CoinDesk",
-     "date": "Sat, 12 Dec 2026 00:05:08 GMT"
+     "titre": "Solana Price Prediction: SOL Falls Below $60 Despite Renewed ETF Inflows - CryptoRank",
+     "source": "CryptoRank",
+     "date": "Sat, 12 Dec 2026 02:10:28 GMT"
     }
    ],
    "source": "Google News"
@@ -179,13 +179,13 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.21,
+   "pic_couverture": 0.11,
    "reference": "7 j",
-   "titres_6h": 2,
-   "titres_24h": 42,
-   "escalade": 10,
+   "titres_6h": 1,
+   "titres_24h": 43,
+   "escalade": 9,
    "apaisement": 0,
-   "ton": 0.77,
+   "ton": 0.82,
    "sens_probable": 0,
    "titres": [
     {
@@ -361,6 +361,10 @@
    {
     "t": 1797051656832,
     "c6": 11
+   },
+   {
+    "t": 1797054359106,
+    "c6": 9
    }
   ],
   "XAUUSD": [
@@ -510,6 +514,10 @@
    },
    {
     "t": 1797051656832,
+    "c6": 2
+   },
+   {
+    "t": 1797054359106,
     "c6": 2
    }
   ],
@@ -661,6 +669,10 @@
    {
     "t": 1797051656832,
     "c6": 19
+   },
+   {
+    "t": 1797054359106,
+    "c6": 18
    }
   ],
   "GER40": [
@@ -811,6 +823,10 @@
    {
     "t": 1797051656832,
     "c6": 4
+   },
+   {
+    "t": 1797054359106,
+    "c6": 6
    }
   ],
   "BTCUSD": [
@@ -961,6 +977,10 @@
    {
     "t": 1797051656832,
     "c6": 6
+   },
+   {
+    "t": 1797054359106,
+    "c6": 10
    }
   ],
   "AUDUSD": [
@@ -1111,6 +1131,10 @@
    {
     "t": 1797051656832,
     "c6": 2
+   },
+   {
+    "t": 1797054359106,
+    "c6": 1
    }
   ]
  }
