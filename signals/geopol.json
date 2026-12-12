@@ -1,16 +1,16 @@
 {
- "le": 1797059759888,
+ "le": 1797062454769,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.55,
+   "pic_couverture": 0.39,
    "reference": "7 j",
-   "titres_6h": 7,
-   "titres_24h": 93,
+   "titres_6h": 5,
+   "titres_24h": 97,
    "escalade": 21,
    "apaisement": 2,
-   "ton": 0.56,
+   "ton": 0.58,
    "sens_probable": 0,
    "titres": [
     {
@@ -19,14 +19,14 @@
      "date": "Sat, 12 Dec 2026 06:55:00 GMT"
     },
     {
+     "titre": "US Naval Blockade Collapses Iran Oil Revenue Sparking Escalation | Naval blockade - YouTube - Howl.Link",
+     "source": "Howl.Link",
+     "date": "Sat, 12 Dec 2026 06:47:33 GMT"
+    },
+    {
      "titre": "Three Oil Tankers Reportedly Strike Naval Mines in Strait of Hormuz, Explosions Trigger Fires - Hindusthan Samachar English",
      "source": "Hindusthan Samachar English",
      "date": "Sat, 12 Dec 2026 06:17:17 GMT"
-    },
-    {
-     "titre": "Oil tanker struck by unknown projectile near entrance to Strait of Hormuz, UKMTO says - The Jerusalem Post",
-     "source": "The Jerusalem Post",
-     "date": "Sat, 12 Dec 2026 06:16:08 GMT"
     },
     {
      "titre": "U.S. Tightens Grip on Iran: Tanker Struck in the Gulf as Blockade Aims to Zero Out Crude Exports - Focus On Africa",
@@ -39,48 +39,69 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 0.24,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 2,
+   "titres_24h": 51,
+   "escalade": 4,
+   "apaisement": 2,
+   "ton": 0.25,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Brent crude falls 7% to $84 amid easing geopolitical tensions - Realnews Magazine",
+     "source": "Realnews Magazine",
+     "date": "Sat, 12 Dec 2026 02:26:29 GMT"
+    },
+    {
+     "titre": "Gold falls sharply from all-time peak of Rs585,000 per tola - Dawn",
+     "source": "Dawn",
+     "date": "Sat, 12 Dec 2026 02:20:41 GMT"
+    },
+    {
+     "titre": "Iran war live: Oil prices plunge more than 6% to lowest levels since August - Arabian Business",
+     "source": "Arabian Business",
+     "date": "Sat, 12 Dec 2026 00:56:42 GMT"
+    },
+    {
+     "titre": "GoFundMe war erupts around wife targeted in firefighter ex's bomb plot - Daily Mail",
+     "source": "Daily Mail",
+     "date": "Fri, 11 Dec 2026 22:42:38 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.43,
+   "pic_couverture": 0.49,
    "reference": "7 j",
-   "titres_6h": 17,
+   "titres_6h": 19,
    "titres_24h": 92,
-   "escalade": 26,
+   "escalade": 22,
    "apaisement": 21,
-   "ton": 0.1,
+   "ton": 0.02,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Putin’s Proposed Holiday Ceasefire Tests the Credibility of Washington’s Peace Diplomacy - EU Today",
-     "source": "EU Today",
-     "date": "Sat, 12 Dec 2026 07:00:00 GMT"
+     "titre": "The U.S. ambassador to NATO allows for a broader agreement after a ceasefire between Ukraine and Russia - Українські Національні Новини (УНН)",
+     "source": "Українські Національні Новини (УНН)",
+     "date": "Sat, 12 Dec 2026 07:55:40 GMT"
     },
     {
-     "titre": "Russia agrees to holiday ceasefire in Ukraine after Trump-Putin call - The Washington Post",
-     "source": "The Washington Post",
-     "date": "Sat, 12 Dec 2026 06:06:44 GMT"
+     "titre": "Ukraine War, Day 1,752: Russia Murders 27 In Bus Attacks In Zaporizhzhia - EA WorldView",
+     "source": "EA WorldView",
+     "date": "Sat, 12 Dec 2026 07:48:02 GMT"
     },
     {
-     "titre": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires - BBC",
-     "source": "BBC",
-     "date": "Sat, 12 Dec 2026 06:02:14 GMT"
+     "titre": "General Staff: Russia has lost 1,682,559 troops in Ukraine since Feb. 24, 2022 - The Kyiv Independent",
+     "source": "The Kyiv Independent",
+     "date": "Sat, 12 Dec 2026 07:30:17 GMT"
     },
     {
-     "titre": "EU ambassadors agree 22nd Russia sanctions package, activating combatant visa ban and restricting Russian athletes - EUalive",
-     "source": "EUalive",
-     "date": "Sat, 12 Dec 2026 05:42:17 GMT"
+     "titre": "Trump announces holiday ceasefire between Russia and Ukraine, prisoner swap - Free Press Kashmir",
+     "source": "Free Press Kashmir",
+     "date": "Sat, 12 Dec 2026 07:27:45 GMT"
     }
    ],
    "source": "Google News"
@@ -88,13 +109,13 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.52,
+   "pic_couverture": 0.33,
    "reference": "7 j",
-   "titres_6h": 5,
+   "titres_6h": 3,
    "titres_24h": 55,
-   "escalade": 3,
+   "escalade": 5,
    "apaisement": 1,
-   "ton": 0.14,
+   "ton": 0.27,
    "sens_probable": 0,
    "titres": [
     {
@@ -123,15 +144,36 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 0.37,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
+   "titres_6h": 8,
+   "titres_24h": 94,
+   "escalade": 1,
+   "apaisement": 1,
    "ton": 0.0,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Goldman Sachs Pulled Bitcoin ETF Plan After Buying Manager of Similar Fund - bloomingbit",
+     "source": "bloomingbit",
+     "date": "Sat, 12 Dec 2026 07:46:09 GMT"
+    },
+    {
+     "titre": "US Regulators Push 2027 Crypto Rules Even After Senate Stalls CLARITY Act - Cryptonews.net",
+     "source": "Cryptonews.net",
+     "date": "Sat, 12 Dec 2026 07:34:38 GMT"
+    },
+    {
+     "titre": "How to Read Bitcoin and Ethereum ETF Outflows to Spot Market Trends - FinanceFeeds",
+     "source": "FinanceFeeds",
+     "date": "Sat, 12 Dec 2026 07:06:27 GMT"
+    },
+    {
+     "titre": "Crypto ETFs attract $527M as Fidelity leads Bitcoin fund recovery - Crypto News",
+     "source": "Crypto News",
+     "date": "Sat, 12 Dec 2026 06:32:00 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "AUDUSD": {
@@ -141,9 +183,9 @@
    "reference": "7 j",
    "titres_6h": 0,
    "titres_24h": 37,
-   "escalade": 5,
+   "escalade": 6,
    "apaisement": 0,
-   "ton": 0.83,
+   "ton": 0.86,
    "sens_probable": 0,
    "titres": [
     {
@@ -331,6 +373,10 @@
    {
     "t": 1797059759888,
     "c6": 7
+   },
+   {
+    "t": 1797062454769,
+    "c6": 5
    }
   ],
   "XAUUSD": [
@@ -493,6 +539,10 @@
    {
     "t": 1797059759888,
     "c6": 0
+   },
+   {
+    "t": 1797062454769,
+    "c6": 2
    }
   ],
   "EURUSD": [
@@ -655,6 +705,10 @@
    {
     "t": 1797059759888,
     "c6": 17
+   },
+   {
+    "t": 1797062454769,
+    "c6": 19
    }
   ],
   "GER40": [
@@ -817,6 +871,10 @@
    {
     "t": 1797059759888,
     "c6": 5
+   },
+   {
+    "t": 1797062454769,
+    "c6": 3
    }
   ],
   "BTCUSD": [
@@ -979,6 +1037,10 @@
    {
     "t": 1797059759888,
     "c6": 0
+   },
+   {
+    "t": 1797062454769,
+    "c6": 8
    }
   ],
   "AUDUSD": [
@@ -1140,6 +1202,10 @@
    },
    {
     "t": 1797059759888,
+    "c6": 0
+   },
+   {
+    "t": 1797062454769,
     "c6": 0
    }
   ]
