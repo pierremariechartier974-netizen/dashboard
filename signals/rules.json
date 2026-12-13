@@ -16,13 +16,13 @@
    "libelle": "pas de : Zone vue en H1 et H4"
   }
  ],
- "mis_a_jour_le": "2026-12-10T02:44:17.742Z",
+ "mis_a_jour_le": "2026-12-13T08:12:37.242Z",
  "version_variables": 10,
  "gestion_liquidite": "attendre_sweep",
  "gestion_sortie": "suivi",
  "be_r": 1.5,
  "mode_qualite": true,
- "marge_liquidite_atr": 0.15,
+ "marge_liquidite_atr": 0.3,
  "versions": [
   {
    "date": "2026-12-06",
@@ -413,8 +413,34 @@
     "stops": 20
    },
    "motif": "refusées : pas assez meilleures sur la période de test"
+  },
+  {
+   "date": "2026-12-13",
+   "proposees": [
+    "Prix du bon côté de l'EMA200 H1 requis",
+    "pas de : Liquidité non prise collée au stop",
+    "pas de : Flux contre le trade (BTC)",
+    "pas de : Flux acheteur/vendeur dans le sens du trade (BTC)"
+   ],
+   "adoptees": false,
+   "test_actuelles": {
+    "n": 70,
+    "reussite": 0.286,
+    "r_moyen": 0.016,
+    "r_total": 1.14,
+    "stops": 37
+   },
+   "test_proposees": {
+    "n": 77,
+    "reussite": 0.26,
+    "r_moyen": -0.122,
+    "r_total": -9.38,
+    "stops": 46
+   },
+   "motif": "refusées : pas assez meilleures sur la période de test"
   }
  ],
  "tp1_r": 2,
- "tp1_part": 0.25
+ "tp1_part": 0.25,
+ "contre_tendance": true
 }
