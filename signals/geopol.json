@@ -1,72 +1,51 @@
 {
- "le": 1797146762192,
+ "le": 1797149461489,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.71,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 9,
-   "titres_24h": 58,
-   "escalade": 11,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
    "apaisement": 0,
-   "ton": 0.73,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Ansar member critically injured in crude bomb attack in Madaripur - The Business Standard",
-     "source": "The Business Standard",
-     "date": "Sun, 13 Dec 2026 07:19:11 GMT"
-    },
-    {
-     "titre": "Two strikes, 21 days apart: Oil tanker carrying 19 Indians hit again in Strait of Hormuz, all safe - Moneycontrol.com",
-     "source": "Moneycontrol.com",
-     "date": "Sun, 13 Dec 2026 07:02:40 GMT"
-    },
-    {
-     "titre": "Houthis claim attacks on Saudi oil pipeline, Riyadh financial district, Jeddah Port - The Express Tribune",
-     "source": "The Express Tribune",
-     "date": "Sun, 13 Dec 2026 06:45:00 GMT"
-    },
-    {
-     "titre": "Live - Houthis claim Saudi pipeline attack, Iran extends strikes to UAE's Fujairah - Iran International",
-     "source": "Iran International",
-     "date": "Sun, 13 Dec 2026 06:12:03 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "XAUUSD": {
    "nom": "Or",
    "niveau": "élevé",
-   "pic_couverture": 2.08,
+   "pic_couverture": 1.93,
    "reference": "7 j",
-   "titres_6h": 14,
-   "titres_24h": 47,
-   "escalade": 9,
+   "titres_6h": 13,
+   "titres_24h": 48,
+   "escalade": 10,
    "apaisement": 5,
-   "ton": 0.2,
+   "ton": 0.25,
    "sens_probable": 1,
    "titres": [
+    {
+     "titre": "Quant (QNT) Enters Next Week With Several Bullish Catalysts! - CaptainAltcoin",
+     "source": "CaptainAltcoin",
+     "date": "Sun, 13 Dec 2026 07:32:16 GMT"
+    },
+    {
+     "titre": "Aussie’s emotional world title win with accused war criminal in his corner - Nine.com.au",
+     "source": "Nine.com.au",
+     "date": "Sun, 13 Dec 2026 07:24:38 GMT"
+    },
     {
      "titre": "Looking Ahead 2027: Baba Vangas Alarming Predictions About A Mysterious Disease, Putin And A Global Crisis - ABP Live English",
      "source": "ABP Live English",
      "date": "Sun, 13 Dec 2026 07:15:18 GMT"
     },
     {
-     "titre": "Sialkot Stallions and Karachi Dolphins set to return in upcoming National T20 Cup - Dawn",
-     "source": "Dawn",
-     "date": "Sun, 13 Dec 2026 06:57:51 GMT"
-    },
-    {
      "titre": "Race for next UN Secretary-General and battle for its future - The Nation Newspaper",
      "source": "The Nation Newspaper",
      "date": "Sun, 13 Dec 2026 06:49:17 GMT"
-    },
-    {
-     "titre": "Nikos Kouremenos: Russia uses Orthodoxy to exert geopolitical influence - Philenews",
-     "source": "Philenews",
-     "date": "Sun, 13 Dec 2026 06:00:00 GMT"
     }
    ],
    "source": "Google News"
@@ -74,19 +53,24 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.97,
+   "pic_couverture": 0.94,
    "reference": "7 j",
-   "titres_6h": 30,
-   "titres_24h": 100,
-   "escalade": 30,
-   "apaisement": 14,
-   "ton": 0.31,
+   "titres_6h": 29,
+   "titres_24h": 99,
+   "escalade": 28,
+   "apaisement": 12,
+   "ton": 0.33,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "​1754 Days of russia-Ukraine War – russian Casualties in Ukraine - Defense Express",
-     "source": "Defense Express",
-     "date": "Sun, 13 Dec 2026 07:21:17 GMT"
+     "titre": "Russia's new 'war tax': The soaring cost of defending against drones - Sky News",
+     "source": "Sky News",
+     "date": "Sun, 13 Dec 2026 07:48:37 GMT"
+    },
+    {
+     "titre": "Merz's Russia War Strategy Backfires; Germans Turn Against Military Plans - The Times of India",
+     "source": "The Times of India",
+     "date": "Sun, 13 Dec 2026 07:42:01 GMT"
     },
     {
      "titre": "Ukraine War, Day 1,753: Trump — Putin to Attend G20 Summit Virtually - EA WorldView",
@@ -97,11 +81,6 @@
      "titre": "Russia and Ukraine Announce Christmas Truce With Differing Dates - 조선일보",
      "source": "조선일보",
      "date": "Sun, 13 Dec 2026 07:01:46 GMT"
-    },
-    {
-     "titre": "Ukrainian steel town in dire straits as Russia's war grinds on - DW.com",
-     "source": "DW.com",
-     "date": "Sun, 13 Dec 2026 06:53:24 GMT"
     }
    ],
    "source": "Google News"
@@ -109,34 +88,34 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.87,
+   "pic_couverture": 1.52,
    "reference": "7 j",
-   "titres_6h": 8,
-   "titres_24h": 56,
-   "escalade": 5,
+   "titres_6h": 14,
+   "titres_24h": 57,
+   "escalade": 6,
    "apaisement": 1,
-   "ton": 0.22,
+   "ton": 0.24,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Looking Ahead 2027: Baba Vangas Alarming Predictions About A Mysterious Disease, Putin And A Global Crisis - ABP Live English",
-     "source": "ABP Live English",
-     "date": "Sun, 13 Dec 2026 07:15:18 GMT"
+     "titre": "US Blockade of Iran’s Oil Exports Puts China’s Energy Trade Under Pressure as Middle East Shipping Crisis Deepens - Business Upturn",
+     "source": "Business Upturn",
+     "date": "Sun, 13 Dec 2026 08:05:25 GMT"
     },
     {
-     "titre": "Race for next UN Secretary-General and battle for its future - The Nation Newspaper",
-     "source": "The Nation Newspaper",
-     "date": "Sun, 13 Dec 2026 06:49:17 GMT"
+     "titre": "Trump upends the calculus of the Ukraine crisis—notable shifts in the American narrative regarding the war with Russia - صوت الإمارات",
+     "source": "صوت الإمارات",
+     "date": "Sun, 13 Dec 2026 07:46:24 GMT"
     },
     {
-     "titre": "Belgian prime minister resigns, country plunges into political crisis - dukagjini.com",
-     "source": "dukagjini.com",
-     "date": "Sun, 13 Dec 2026 06:45:24 GMT"
+     "titre": "Trump says Putin will \"zoom\" into G20, sidelines Zelenskyy - ANI News",
+     "source": "ANI News",
+     "date": "Sun, 13 Dec 2026 07:35:00 GMT"
     },
     {
-     "titre": "Nikos Kouremenos: Russia uses Orthodoxy to exert geopolitical influence - Philenews",
-     "source": "Philenews",
-     "date": "Sun, 13 Dec 2026 06:00:00 GMT"
+     "titre": "How Eastern Europe can teach Germany to adapt in a crisis - DW.com",
+     "source": "DW.com",
+     "date": "Sun, 13 Dec 2026 07:30:00 GMT"
     }
    ],
    "source": "Google News"
@@ -144,54 +123,54 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.68,
+   "pic_couverture": 0.91,
    "reference": "7 j",
-   "titres_6h": 12,
+   "titres_6h": 16,
    "titres_24h": 94,
    "escalade": 0,
-   "apaisement": 4,
-   "ton": -0.14,
+   "apaisement": 3,
+   "ton": -0.1,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "After Six Weeks of Outflows, Bitcoin ETFs Make Their Return to Green - Cointribune",
-     "source": "Cointribune",
-     "date": "Sun, 13 Dec 2026 07:05:00 GMT"
+     "titre": "Bitcoin ETFs lose $197 million as the price sits under $50,000 - Startup Fortune",
+     "source": "Startup Fortune",
+     "date": "Sun, 13 Dec 2026 08:07:00 GMT"
     },
     {
-     "titre": "Bitcoin ETF outflows are narrowing, suggesting selling pressure may ease, but no return of capital is confirmed. - Pluang",
-     "source": "Pluang",
-     "date": "Sun, 13 Dec 2026 07:04:36 GMT"
-    },
-    {
-     "titre": "Bitcoin ETF 30-Day Net Outflows Show Signs of Easing Pressure - www.tokenpost.com",
+     "titre": "Bitcoin Rebounds to $48,597 as ETF Inflows Turn Positive - www.tokenpost.com",
      "source": "www.tokenpost.com",
-     "date": "Sun, 13 Dec 2026 06:51:16 GMT"
+     "date": "Sun, 13 Dec 2026 07:50:57 GMT"
     },
     {
-     "titre": "US Spot Bitcoin ETFs Record $197.2M Outflows on Friday - KuCoin",
-     "source": "KuCoin",
-     "date": "Sun, 13 Dec 2026 06:42:40 GMT"
+     "titre": "Why is Bitcoin price up today as ETF inflows return despite $2 billion in whale selling? - Crypto News",
+     "source": "Crypto News",
+     "date": "Sun, 13 Dec 2026 07:45:00 GMT"
+    },
+    {
+     "titre": "Bitcoin ETFs recorded $571 million in weekly in... - Pluang",
+     "source": "Pluang",
+     "date": "Sun, 13 Dec 2026 07:34:44 GMT"
     }
    ],
    "source": "Google News"
   },
   "AUDUSD": {
    "nom": "AUD/USD",
-   "niveau": "élevé",
-   "pic_couverture": 2.03,
+   "niveau": "normal",
+   "pic_couverture": 1.4,
    "reference": "7 j",
-   "titres_6h": 13,
-   "titres_24h": 34,
-   "escalade": 6,
-   "apaisement": 8,
-   "ton": -0.11,
+   "titres_6h": 9,
+   "titres_24h": 31,
+   "escalade": 5,
+   "apaisement": 6,
+   "ton": -0.06,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Trump and Xi prepare to meet at G20 as Nvidia fallout leaves a rockier path for US-China relations - The Business Times",
-     "source": "The Business Times",
-     "date": "Sun, 13 Dec 2026 07:22:00 GMT"
+     "titre": "On G20 sidelines, Trump and Xi to seek stability ahead of rockier 2027 - Dawn",
+     "source": "Dawn",
+     "date": "Sun, 13 Dec 2026 07:43:22 GMT"
     },
     {
      "titre": "Trump and Xi Jinping to Hold Their Final Meeting of the Year ... U.S.-China Trade Barbs Ahead of G20 - 파이낸셜뉴스",
@@ -199,14 +178,14 @@
      "date": "Sun, 13 Dec 2026 06:23:57 GMT"
     },
     {
+     "titre": "China leapfrogs traditional markets as SA agricultural exports surge 48% - African Insider",
+     "source": "African Insider",
+     "date": "Sun, 13 Dec 2026 06:19:38 GMT"
+    },
+    {
      "titre": "Trump to sign Vietnam trade deal at Dec 14–15 G20 summit - Nation Thailand",
      "source": "Nation Thailand",
      "date": "Sun, 13 Dec 2026 06:18:00 GMT"
-    },
-    {
-     "titre": "India-Canada trade deal: Textile exporters eye 10% market share, tariff edge over China - Moneycontrol.com",
-     "source": "Moneycontrol.com",
-     "date": "Sun, 13 Dec 2026 06:12:13 GMT"
     }
    ],
    "source": "Google News"
@@ -509,6 +488,10 @@
    {
     "t": 1797146762192,
     "c6": 9
+   },
+   {
+    "t": 1797149461489,
+    "c6": 0
    }
   ],
   "XAUUSD": [
@@ -807,6 +790,10 @@
    {
     "t": 1797146762192,
     "c6": 14
+   },
+   {
+    "t": 1797149461489,
+    "c6": 13
    }
   ],
   "EURUSD": [
@@ -1105,6 +1092,10 @@
    {
     "t": 1797146762192,
     "c6": 30
+   },
+   {
+    "t": 1797149461489,
+    "c6": 29
    }
   ],
   "GER40": [
@@ -1403,6 +1394,10 @@
    {
     "t": 1797146762192,
     "c6": 8
+   },
+   {
+    "t": 1797149461489,
+    "c6": 14
    }
   ],
   "BTCUSD": [
@@ -1701,6 +1696,10 @@
    {
     "t": 1797146762192,
     "c6": 12
+   },
+   {
+    "t": 1797149461489,
+    "c6": 16
    }
   ],
   "AUDUSD": [
@@ -1999,6 +1998,10 @@
    {
     "t": 1797146762192,
     "c6": 13
+   },
+   {
+    "t": 1797149461489,
+    "c6": 9
    }
   ]
  }
