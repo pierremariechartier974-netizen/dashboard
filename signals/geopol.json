@@ -1,16 +1,16 @@
 {
- "le": 1797157562700,
+ "le": 1797160262604,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 1.39,
+   "pic_couverture": 1.23,
    "reference": "7 j",
-   "titres_6h": 17,
-   "titres_24h": 64,
-   "escalade": 15,
+   "titres_6h": 15,
+   "titres_24h": 60,
+   "escalade": 13,
    "apaisement": 0,
-   "ton": 0.58,
+   "ton": 0.57,
    "sens_probable": 0,
    "titres": [
     {
@@ -38,35 +38,35 @@
   },
   "XAUUSD": {
    "nom": "Or",
-   "niveau": "normal",
-   "pic_couverture": 1.49,
+   "niveau": "élevé",
+   "pic_couverture": 1.96,
    "reference": "7 j",
-   "titres_6h": 10,
+   "titres_6h": 13,
    "titres_24h": 51,
-   "escalade": 8,
-   "apaisement": 5,
-   "ton": 0.14,
-   "sens_probable": 0,
+   "escalade": 11,
+   "apaisement": 6,
+   "ton": 0.2,
+   "sens_probable": 1,
    "titres": [
+    {
+     "titre": "Is Washington applying different nuclear standards in the Middle East? - Middle East Monitor",
+     "source": "Middle East Monitor",
+     "date": "Sun, 13 Dec 2026 10:50:00 GMT"
+    },
+    {
+     "titre": "New Book: “The Rush” by Nathaniel Philbrick - The City University of New York",
+     "source": "The City University of New York",
+     "date": "Sun, 13 Dec 2026 10:31:42 GMT"
+    },
+    {
+     "titre": "Russia Now Has Sarmat Missile System on Combat Duty, Putin Says - Livemint",
+     "source": "Livemint",
+     "date": "Sun, 13 Dec 2026 10:22:56 GMT"
+    },
     {
      "titre": "Aussie’s emotional world title win with accused war criminal in his corner - Nine.com.au",
      "source": "Nine.com.au",
-     "date": "Sun, 13 Dec 2026 09:43:26 GMT"
-    },
-    {
-     "titre": "European leaders to urge Trump at G20 summit not to end Ukraine support - The New Voice of Ukraine",
-     "source": "The New Voice of Ukraine",
-     "date": "Sun, 13 Dec 2026 09:26:00 GMT"
-    },
-    {
-     "titre": "Quant (QNT) Enters Next Week With Several Bullish Catalysts! - CaptainAltcoin",
-     "source": "CaptainAltcoin",
-     "date": "Sun, 13 Dec 2026 07:32:11 GMT"
-    },
-    {
-     "titre": "Looking Ahead 2027: Baba Vangas Alarming Predictions About A Mysterious Disease, Putin And A Global Crisis - ABP Live English",
-     "source": "ABP Live English",
-     "date": "Sun, 13 Dec 2026 07:15:18 GMT"
+     "date": "Sun, 13 Dec 2026 10:17:36 GMT"
     }
    ],
    "source": "Google News"
@@ -74,80 +74,59 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.31,
+   "pic_couverture": 1.45,
    "reference": "7 j",
-   "titres_6h": 39,
-   "titres_24h": 92,
-   "escalade": 33,
-   "apaisement": 10,
-   "ton": 0.41,
+   "titres_6h": 43,
+   "titres_24h": 91,
+   "escalade": 34,
+   "apaisement": 11,
+   "ton": 0.38,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Russia Ukraine War - WV News",
-     "source": "WV News",
-     "date": "Sun, 13 Dec 2026 10:01:49 GMT"
+     "titre": "The Russian Federation launched another 1,700 drones and 80 missiles at Ukraine: Zelenskyy urged partners in a message not to forget who the real aggressor is - Українські Національні Новини (УНН)",
+     "source": "Українські Національні Новини (УНН)",
+     "date": "Sun, 13 Dec 2026 11:05:00 GMT"
     },
     {
-     "titre": "FP-9: The Curious Case of Ukraine's Missing Kremlincracker Missile - Newsweek",
-     "source": "Newsweek",
-     "date": "Sun, 13 Dec 2026 10:00:00 GMT"
+     "titre": "Ukraine News Today: Breaking Updates & Live Coverage - December 13, 2026 from Kyiv Post - Kyiv Post",
+     "source": "Kyiv Post",
+     "date": "Sun, 13 Dec 2026 11:01:20 GMT"
     },
     {
-     "titre": "Ukraine slows Russian advances as strikes put power grid, civilians at risk - Business Standard",
-     "source": "Business Standard",
-     "date": "Sun, 13 Dec 2026 09:59:28 GMT"
+     "titre": "NATO Must Strengthen Deterrence to Prevent Russian Escalation - National Review",
+     "source": "National Review",
+     "date": "Sun, 13 Dec 2026 11:00:00 GMT"
     },
     {
-     "titre": "Ukraine war threatens Black Sea trade as Russian territorial gains slow - Investing.com India",
-     "source": "Investing.com India",
-     "date": "Sun, 13 Dec 2026 09:56:57 GMT"
+     "titre": "‘Coward’: Trump condemned over response to Zelensky’s Ukraine invitation - Indy100",
+     "source": "Indy100",
+     "date": "Sun, 13 Dec 2026 10:49:56 GMT"
     }
    ],
    "source": "Google News"
   },
   "GER40": {
    "nom": "DAX",
-   "niveau": "élevé",
-   "pic_couverture": 2.35,
+   "niveau": "normal",
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 21,
-   "titres_24h": 58,
-   "escalade": 7,
-   "apaisement": 2,
-   "ton": 0.19,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "FP-9: The Curious Case of Ukraine's Missing Kremlincracker Missile - Newsweek",
-     "source": "Newsweek",
-     "date": "Sun, 13 Dec 2026 10:00:00 GMT"
-    },
-    {
-     "titre": "Trump Plays Down Reports of Possible US Military Action Against Cuba - Tempo.co English",
-     "source": "Tempo.co English",
-     "date": "Sun, 13 Dec 2026 09:51:16 GMT"
-    },
-    {
-     "titre": "Burnham begs Trump to get a grip on 'significant' AI risks as he heads for G20 summit today - NewsBreak: Local News & Alerts",
-     "source": "NewsBreak: Local News & Alerts",
-     "date": "Sun, 13 Dec 2026 08:57:24 GMT"
-    },
-    {
-     "titre": "Iran’s Energy Crisis Deepens as Public Disillusionment with Political Factions Grows - Jerusalem Center for Security and Foreign Affairs",
-     "source": "Jerusalem Center for Security and Foreign Affairs",
-     "date": "Sun, 13 Dec 2026 08:51:23 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.24,
+   "pic_couverture": 1.3,
    "reference": "7 j",
-   "titres_6h": 21,
-   "titres_24h": 90,
+   "titres_6h": 22,
+   "titres_24h": 91,
    "escalade": 0,
    "apaisement": 3,
    "ton": -0.09,
@@ -164,14 +143,14 @@
      "date": "Sun, 13 Dec 2026 09:49:06 GMT"
     },
     {
-     "titre": "3x Bitcoin ETF BITH falls 16.5% on debut - 99Bitcoins",
-     "source": "99Bitcoins",
-     "date": "Sun, 13 Dec 2026 09:21:57 GMT"
+     "titre": "Wall Street’s Bitcoin ETF Holdings Hit Record High Before December’s Brutal Selloff: Report - Stocktwits",
+     "source": "Stocktwits",
+     "date": "Sun, 13 Dec 2026 09:38:00 GMT"
     },
     {
-     "titre": "Maxine Waters wins Financial Services chair vote 153-107 - Cryptonews",
-     "source": "Cryptonews",
-     "date": "Sun, 13 Dec 2026 09:18:29 GMT"
+     "titre": "3x Bitcoin ETF BITH fell 16.5% on debut; issuer warns a 33% daily drop could wipe it out - 99Bitcoins",
+     "source": "99Bitcoins",
+     "date": "Sun, 13 Dec 2026 09:21:57 GMT"
     }
    ],
    "source": "Google News"
@@ -179,15 +158,25 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "élevé",
-   "pic_couverture": 1.96,
+   "pic_couverture": 2.11,
    "reference": "7 j",
-   "titres_6h": 13,
-   "titres_24h": 32,
+   "titres_6h": 14,
+   "titres_24h": 34,
    "escalade": 8,
-   "apaisement": 5,
-   "ton": 0.14,
-   "sens_probable": 0,
+   "apaisement": 2,
+   "ton": 0.3,
+   "sens_probable": -1,
    "titres": [
+    {
+     "titre": "Editorial: Uncle Sam is giving back billions in refunds for illegal tariffs. How much did you get? - Chicago Tribune",
+     "source": "Chicago Tribune",
+     "date": "Sun, 13 Dec 2026 11:00:35 GMT"
+    },
+    {
+     "titre": "World Uyghur Congress intensifies international campaign against China over human rights concerns - ANI News",
+     "source": "ANI News",
+     "date": "Sun, 13 Dec 2026 10:47:00 GMT"
+    },
     {
      "titre": "🇺🇸🇨🇳 Fmr. U.S. Ambassador to the UN John Bolton: Americans are paying Trump's tariffs on China \"I think Trump's entire tariff strategy for the last two years is a disaster for the United States. It causes economic harm to the American people. It raises their price - X",
      "source": "X",
@@ -197,16 +186,6 @@
      "titre": "Could Pakistan’s Gwadar port offer Iran trade lifeline as US sanctions bite? - Al-Monitor",
      "source": "Al-Monitor",
      "date": "Sun, 13 Dec 2026 09:12:12 GMT"
-    },
-    {
-     "titre": "Chinese Cars Can’t Cross From Canada to U.S., Trump’s Envoy Says - EnergyNow.com",
-     "source": "EnergyNow.com",
-     "date": "Sun, 13 Dec 2026 08:45:16 GMT"
-    },
-    {
-     "titre": "Europe Recalibrates Ties With the U.S. and China as Nvidia Chip Scandal Deepens Suspicions - Wisevoter",
-     "source": "Wisevoter",
-     "date": "Sun, 13 Dec 2026 08:21:00 GMT"
     }
    ],
    "source": "Google News"
@@ -525,6 +504,10 @@
    {
     "t": 1797157562700,
     "c6": 17
+   },
+   {
+    "t": 1797160262604,
+    "c6": 15
    }
   ],
   "XAUUSD": [
@@ -839,6 +822,10 @@
    {
     "t": 1797157562700,
     "c6": 10
+   },
+   {
+    "t": 1797160262604,
+    "c6": 13
    }
   ],
   "EURUSD": [
@@ -1153,6 +1140,10 @@
    {
     "t": 1797157562700,
     "c6": 39
+   },
+   {
+    "t": 1797160262604,
+    "c6": 43
    }
   ],
   "GER40": [
@@ -1467,6 +1458,10 @@
    {
     "t": 1797157562700,
     "c6": 21
+   },
+   {
+    "t": 1797160262604,
+    "c6": 0
    }
   ],
   "BTCUSD": [
@@ -1781,6 +1776,10 @@
    {
     "t": 1797157562700,
     "c6": 21
+   },
+   {
+    "t": 1797160262604,
+    "c6": 22
    }
   ],
   "AUDUSD": [
@@ -2095,6 +2094,10 @@
    {
     "t": 1797157562700,
     "c6": 13
+   },
+   {
+    "t": 1797160262604,
+    "c6": 14
    }
   ]
  }
