@@ -144,4 +144,31 @@ async function controles(annonces, CURS, now = Date.now()) {
   wr(LOG, L); return out;
 }
 
-module.exports = { pret, executer, deplacer, fermer, controles, COMPTES, soir };
+/* positions ouvertes à la main (sans étiquette SDO) sur chaque compte, pour la surveillance */
+async function positionsManuelles() {
+  if (!pret()) return [];
+  const out = [];
+  for (const A of COMPTES) {
+    let c; try {
+      c = await CT.session(A.compte, false);
+      const tr = await CT.trader(c, A.compte), pos = (await CT.positions(c, A.compte)).filter(p => !(p.tradeData.label || '').startsWith('SDO'));
+      if (!pos.length) continue;
+      const L = (await c.send(CT.PT.SYMBOLS, { ctidTraderAccountId: +A.compte })).symbol || [], up = s => String(s || '').toUpperCase().replace(/[^A-Z0-9]/g, '');
+      const nomDe = id => (L.find(s => +s.symbolId === +id) || {}).symbolName;
+      const symDe = n => Object.keys(CONF.symboles).find(k => noms(A, k).some(x => up(x) === up(n))) || null;
+      const ids = [...new Set(pos.map(p => +p.tradeData.symbolId))], det = ((await c.send(CT.PT.SYMBOL_BY_ID, { ctidTraderAccountId: +A.compte, symbolId: ids })).symbol || []);
+      for (const p of pos) { const n = nomDe(p.tradeData.symbolId), dg = (det.find(s => +s.symbolId === +p.tradeData.symbolId) || {}).digits;
+        out.push({ compte: A.compte, nom: A.nom, solde: tr.balance, positionId: p.positionId, symbole_ct: n, sym: symDe(n), sens: p.tradeData.tradeSide === 1 ? 'ACHAT' : 'VENTE',
+          volume: p.tradeData.volume, unites: p.tradeData.volume / 100, entree: p.price, stop: p.stopLoss ?? null, tp: p.takeProfit ?? null, ouverte_t: +p.tradeData.openTimestamp || null, digits: dg != null ? +dg : 2 }); }
+    } catch (e) { console.error('[cTrader] positions manuelles', A.nom, e.message); } finally { if (c) c.close(); }
+  }
+  return out;
+}
+
+/* stop de secours sur une position manuelle (le take profit éventuel est conservé) */
+async function placerStop(compte, positionId, niveau, tp) {
+  const c = await CT.session(compte, false);
+  try { await CT.amendSL(c, compte, positionId, niveau, tp); return true; } finally { c.close(); }
+}
+
+module.exports = { pret, executer, deplacer, fermer, controles, COMPTES, soir, positionsManuelles, placerStop };

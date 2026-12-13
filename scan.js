@@ -155,6 +155,55 @@ function canauxOuverts(msgs) {
       msgs.push(`📡 ${CFG[s.symbole] ? CFG[s.symbole].name : s.symbole} ${s.sens} en cours · ${m.sens === s.sens ? '✅ confirmé par' : '⚠️ CONTREDIT par'} ${canalTxt(m)}`);
 }
 
+/* ---------- surveillance des positions ouvertes À LA MAIN sur les comptes cTrader (Alpine) ----------
+   Alertes une seule fois par sujet : position détectée (lecture SDO), stop absent (stop de secours au bout de 10 min),
+   risque > 1,2 %, paliers 1R / 1,5R / 2R, annonce forte proche (règle des ±5 min), limite du jour proche, canal qui contredit. */
+async function surveillerManuelles(msgs) {
+  const CTX = require('./ctrader_comptes.js'); if (!CTX.pret()) return;
+  const L = await CTX.positionsManuelles(), E = (() => { try { return JSON.parse(fs.readFileSync(path.join(DIR, 'comptes_etat.json'), 'utf8')); } catch (e) { return {}; } })();
+  const eur = IN.contexte && IN.contexte.actifs && IN.contexte.actifs.EURUSD ? IN.contexte.actifs.EURUSD.prix_reference : 1.08;
+  for (const p of L) {
+    const k = `man|${p.compte}|${p.positionId}`, S = ETAT[k] = ETAT[k] || { t: now, f: {} }; S.t = now;
+    const dir = p.sens === 'ACHAT' ? 1 : -1, conv = p.sym === 'GER40' ? eur : 1, nm = p.sym && CFG[p.sym] ? CFG[p.sym].name : p.symbole_ct, dg = p.digits;
+    const X = p.sym ? sdFor(p.sym) : null, P = X ? X.P : null, a = X && X.sd ? X.sd.atr : p.entree * 0.004;
+    const R = p.stop != null ? Math.abs(p.entree - p.stop) : null, perteStop = p.stop != null ? (p.entree - p.stop) * dir * p.unites * conv : null;
+    const risquePct = perteStop != null && perteStop > 0 ? perteStop / p.solde * 100 : 0, rNow = R && P != null ? (P - p.entree) * dir / R : null;
+    const tete = `👁️ ${p.nom} · ${nm} ${p.sens} manuel ${p.unites.toLocaleString('fr-FR')} unités @ ${fmt(p.entree, dg)}`;
+    if (!S.f.vue) { S.f.vue = 1;
+      const L2 = [`${tete} · stop ${p.stop != null ? fmt(p.stop, dg) : 'AUCUN'} · TP ${p.tp != null ? fmt(p.tp, dg) : '—'}${p.stop != null ? ` · risque ${risquePct.toFixed(2).replace('.', ',')} %` : ''}`];
+      if (X && X.sd) { const sd = X.sd, z = sd.zones.find(z => p.entree >= z.lo - 0.3 * a && p.entree <= z.hi + 0.3 * a);
+        L2.push(z ? `${(z.type === 'demand') === (dir > 0) ? '✅' : '⚠️'} entrée dans une ${z.type} ${z.tf} ${fmt(z.lo, dg)}–${fmt(z.hi, dg)}${(z.type === 'demand') === (dir > 0) ? '' : ' (zone de sens opposé)'}` : '⚠️ entrée hors zone SDO H1/H4');
+        try { const h1b = toBars(IN.actifs[p.sym].h1 || []), b4 = h1b.length > 200 ? ENGINE.lastBOS(SDO.resample(h1b, 4), 2) : 0; if (b4) L2.push(b4 === dir ? '✅ dans le sens de la structure H4' : '⚠️ CONTRE la structure H4 : gestion rapide conseillée (50 % à 1R + BE)'); } catch (e) { }
+        if (p.stop != null) { const liq = sd.liq.find(q => (dir > 0 ? q.p < p.stop && q.p > p.stop - 0.3 * a : q.p > p.stop && q.p < p.stop + 0.3 * a)); if (liq) L2.push(`⚠️ liquidité ${liq.name} ${fmt(liq.p, dg)} juste derrière ton stop : risque de chasse au stop`); }
+        if (R) { const obs = sd.zones.filter(o => o.type === (dir > 0 ? 'supply' : 'demand') && (dir > 0 ? o.lo > p.entree && o.lo < p.entree + 2 * R : o.hi < p.entree && o.hi > p.entree - 2 * R) && ENGINE.obstacleMajeur(o)); if (obs.length) L2.push(`⚠️ obstacle majeur avant 2R : ${obs[0].type} ${obs[0].tf} ${fmt(obs[0].lo, dg)}–${fmt(obs[0].hi, dg)}`); } }
+      msgs.push(L2.join('\n')); }
+    /* stop absent : alerte, puis stop de secours au bout de 10 min (risque 1 % du compte, au moins 0,3 ATR H1) */
+    if (p.stop == null) {
+      if (!S.f.sans_sl) { S.f.sans_sl = now; msgs.push(`🚨 ${tete} SANS STOP. Si tu n'en mets pas, je place un stop de secours dans 10 minutes (1 % du compte).`); }
+      else if (now - S.f.sans_sl >= 10 * 6e4 && !S.f.sl_place && P != null) {
+        let dist = 0.01 * p.solde / (p.unites * conv), note = '';
+        if (dist < 0.3 * a) { dist = 0.3 * a; note = ` ⚠️ taille trop grosse : ce stop représente ${(dist * p.unites * conv / p.solde * 100).toFixed(1).replace('.', ',')} % du compte.`; }
+        let niv = p.entree - dir * dist; if (dir > 0 ? niv >= P - 0.1 * a : niv <= P + 0.1 * a) { niv = P - dir * 0.3 * a; note += ' Le prix était déjà au-delà : stop placé à 0,3 ATR du prix actuel.'; }
+        niv = +niv.toFixed(dg);
+        try { await CTX.placerStop(p.compte, p.positionId, niv, p.tp); S.f.sl_place = now; msgs.push(`🛡️ ${tete} : stop de secours placé à ${fmt(niv, dg)}.${note}`); }
+        catch (e) { msgs.push(`🚨 ${tete} : impossible de placer le stop de secours (${e.message}). Mets un stop toi-même.`); S.f.sl_place = now; } }
+    }
+    if (risquePct > 1.2 && !S.f.risque) { S.f.risque = 1; msgs.push(`⚠️ ${tete} : risque au stop ${risquePct.toFixed(2).replace('.', ',')} % du compte (> 1 %).`); }
+    /* paliers de gestion (suggestions, la position n'est pas touchée) */
+    if (rNow != null) for (const [seuil, cle, txt] of [[1, 'r1', 'pense à sécuriser'], [1.5, 'r15', 'break-even conseillé (ta règle : BE à 1,5R)'], [2, 'r2', 'TP1 conseillé : 25 % (ou 50 % si contre-tendance) et laisse courir le reste']])
+      if (rNow >= seuil && !S.f[cle]) { S.f[cle] = 1; msgs.push(`📈 ${tete} : +${String(seuil).replace('.', ',')}R atteint (prix ${fmt(P, dg)}) → ${txt}.`); }
+    /* annonce forte dans les 10 min (règle Alpine des ±5 min : la position manuelle n'est PAS fermée automatiquement) */
+    const ann = (IN.annonces || []).find(e => e.imp === 'High' && p.sym && CFG[p.sym].curs.includes(e.cur) && e.t > now && e.t - now <= 10 * 6e4);
+    if (ann && S.f.annonce !== ann.t) { S.f.annonce = ann.t; msgs.push(`📰 ${tete} : annonce forte ${ann.cur} ${ann.title || ''} à ${new Date(ann.t).toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit', timeZone: 'Indian/Reunion' })}. Règle Alpine : rien d'ouvert ni de fermé à ±5 min. Ta position manuelle n'est pas fermée automatiquement.`); }
+    /* limite du jour proche (perte réalisée + perte latente) */
+    const e = E[String(p.compte)], latente = P != null ? (P - p.entree) * dir * p.unites * conv : 0;
+    if (e && e.debut) { const perte = (e.debut - p.solde - latente) / e.debut * 100; if (perte >= 2.2 && S.f.jour !== e.jour) { S.f.jour = e.jour; msgs.push(`🛑 ${p.nom} : perte du jour à ${perte.toFixed(2).replace('.', ',')} % (limite 3 %, blocage Alpine). Position ${nm} ${p.sens} encore ouverte.`); } }
+    /* canal qui contredit la position */
+    for (const m of CANAUX.filter(m => m.actif === p.sym && m.type === 'signal' && m.sens && m.sens !== p.sens && m.t > (p.ouverte_t || now - 864e5)))
+      if (!(S.f.canaux || []).includes(m.id)) { S.f.canaux = [...(S.f.canaux || []), m.id]; msgs.push(`📡 ${tete} : ⚠️ CONTREDIT par ${canalTxt(m)}`); }
+  }
+}
+
 /* ---------- Telegram ---------- */
 async function tg(text) {
   const tok = process.env.TELEGRAM_TOKEN; if (!tok) { console.error('[telegram] pas de token :', text.split('\n')[0]); return; }
@@ -413,6 +462,7 @@ async function modeTV() {
     for (const s of moves) for (const l of await CTX.deplacer(s.cle, s.t, s.stop_courant, !!s.tp1_pris)) msgs.push(`${CFG[s.symbole].name} ${s.sens} · ${l}`);
     for (const s of hist.filter(x => x.gestion === 'suivi' && x.statut === 'clos' && x.clos_le > now - 864e5)) for (const l of await CTX.fermer(s.cle, s.t)) msgs.push(`${CFG[s.symbole] ? CFG[s.symbole].name : s.symbole} ${s.sens} clôturé au suivi (${s.issue}) · ${l}`);
     const CURS = Object.fromEntries(Object.entries(CFG).map(([k, v]) => [k, v.curs]));
+    try { await surveillerManuelles(msgs); } catch (e) { console.error('[positions manuelles]', e.message); }
     for (const l of await CTX.controles((IN.annonces || []).filter(e => e.imp === 'High').map(e => ({ t: e.t, cur: e.cur })), CURS, now)) msgs.push('🏦 ' + l);
   } } catch (e) { console.error('[cTrader comptes]', e.message); msgs.push('⚠️ Comptes cTrader : ' + e.message); }
   try { const EX = require('./executor.js'); if (EX.ready()) for (const s of toBE) { const n = await EX.breakEven(s.cle); if (n) msgs.push(`${CFG[s.symbole].name} ${s.sens} : TP1 atteint, stop déplacé au point d'entrée sur ${n} position(s) du compte ${EX.CONF.compte_reel ? 'réel' : 'démo'}.`); } } catch (e) { msgs.push('Break-even automatique impossible : ' + e.message); }
