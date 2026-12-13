@@ -1,30 +1,51 @@
 {
- "le": 1797203464138,
+ "le": 1797206178860,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 0.24,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
+   "titres_6h": 3,
+   "titres_24h": 50,
+   "escalade": 4,
    "apaisement": 0,
-   "ton": 0.0,
+   "ton": 0.19,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Iran claims five tankers hit Hormuz mines, US denies it: two stories for oil traders - investingLive",
+     "source": "investingLive",
+     "date": "Sun, 13 Dec 2026 22:51:06 GMT"
+    },
+    {
+     "titre": "Two more oil tankers on fire after striking mines in Strait of Hormuz: IRGC - نورنیوز",
+     "source": "نورنیوز",
+     "date": "Sun, 13 Dec 2026 18:37:51 GMT"
+    },
+    {
+     "titre": "Iran’s IRGC says three ‘violating’ oil tankers explode after hitting mines in Strait of Hormuz - Social News XYZ",
+     "source": "Social News XYZ",
+     "date": "Sun, 13 Dec 2026 18:06:48 GMT"
+    },
+    {
+     "titre": "IRGC says five oil tankers exploded after hitting Hormuz naval mines today - Middle East Eye",
+     "source": "Middle East Eye",
+     "date": "Sun, 13 Dec 2026 16:54:00 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.65,
+   "pic_couverture": 1.25,
    "reference": "7 j",
-   "titres_6h": 13,
-   "titres_24h": 53,
+   "titres_6h": 10,
+   "titres_24h": 52,
    "escalade": 15,
    "apaisement": 4,
-   "ton": 0.32,
+   "ton": 0.34,
    "sens_probable": 0,
    "titres": [
     {
@@ -53,19 +74,24 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.81,
+   "pic_couverture": 0.78,
    "reference": "7 j",
-   "titres_6h": 25,
-   "titres_24h": 80,
-   "escalade": 29,
+   "titres_6h": 24,
+   "titres_24h": 82,
+   "escalade": 25,
    "apaisement": 4,
-   "ton": 0.54,
+   "ton": 0.47,
    "sens_probable": 0,
    "titres": [
     {
+     "titre": "Is Russia at war with Europe? No, but Putin now says Russia is 'ready' if Europe attacks - Nacionale",
+     "source": "Nacionale",
+     "date": "Sun, 13 Dec 2026 23:25:23 GMT"
+    },
+    {
      "titre": "Ukraine News Today: Breaking Updates & Live Coverage - December 14, 2026 from Kyiv Post - Kyiv Post",
      "source": "Kyiv Post",
-     "date": "Sun, 13 Dec 2026 23:03:01 GMT"
+     "date": "Sun, 13 Dec 2026 23:23:34 GMT"
     },
     {
      "titre": "Trump and Zelensky Clash Again as Ukraine Funding Nears $200 Billion - The South Shore Press",
@@ -73,14 +99,9 @@
      "date": "Sun, 13 Dec 2026 22:55:19 GMT"
     },
     {
-     "titre": "Russia has accelerated its air war against Ukraine, and air defenses are unable to adapt to new threats in time – Le Monde - Українські Національні Новини (УНН)",
-     "source": "Українські Національні Новини (УНН)",
-     "date": "Sun, 13 Dec 2026 22:37:40 GMT"
-    },
-    {
-     "titre": "Inside Russia’s State-Sponsored Death Cult: The Dead Young Men Are Teaching the Next Generation - The Baltic Sentinel",
-     "source": "The Baltic Sentinel",
-     "date": "Sun, 13 Dec 2026 22:28:28 GMT"
+     "titre": "Southeast Asians recruited for civilian jobs sent to Russia's front lines - upi",
+     "source": "upi",
+     "date": "Sun, 13 Dec 2026 22:47:24 GMT"
     }
    ],
    "source": "Google News"
@@ -88,13 +109,13 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 1.23,
+   "pic_couverture": 1.02,
    "reference": "7 j",
-   "titres_6h": 12,
-   "titres_24h": 57,
-   "escalade": 9,
+   "titres_6h": 10,
+   "titres_24h": 56,
+   "escalade": 7,
    "apaisement": 1,
-   "ton": 0.29,
+   "ton": 0.25,
    "sens_probable": 0,
    "titres": [
     {
@@ -123,19 +144,24 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.85,
+   "pic_couverture": 0.79,
    "reference": "7 j",
-   "titres_6h": 15,
-   "titres_24h": 95,
-   "escalade": 5,
+   "titres_6h": 14,
+   "titres_24h": 96,
+   "escalade": 4,
    "apaisement": 1,
-   "ton": 0.09,
+   "ton": 0.07,
    "sens_probable": 0,
    "titres": [
     {
+     "titre": "What Could Chainlink, Avalanche and Hedera Be Worth if Bitcoin Hits $70,000? - 24/7 Wall St.",
+     "source": "24/7 Wall St.",
+     "date": "Sun, 13 Dec 2026 23:17:00 GMT"
+    },
+    {
      "titre": "Crypto Market Today, Dec. 13: Bitcoin Hovers Near $48,000 as Historic 10-Week Losing Streak Looms - The Globe and Mail",
      "source": "The Globe and Mail",
-     "date": "Sun, 13 Dec 2026 22:29:18 GMT"
+     "date": "Sun, 13 Dec 2026 22:53:25 GMT"
     },
     {
      "titre": "Bitcoin Clings to $48,000 as ETF Buying Returns, Whales Unload $2 Billion - BigGo Finance",
@@ -143,14 +169,9 @@
      "date": "Sun, 13 Dec 2026 22:05:00 GMT"
     },
     {
-     "titre": "Cryptohack Roundup: Race to Upgrade Cryptography - BankInfoSecurity",
-     "source": "BankInfoSecurity",
-     "date": "Sun, 13 Dec 2026 21:23:46 GMT"
-    },
-    {
-     "titre": "BTC NTA 11-12-2026 $1.89045 - BusinessDesk",
-     "source": "BusinessDesk",
-     "date": "Sun, 13 Dec 2026 21:12:35 GMT"
+     "titre": "Direxion Semiconductor Bear 3X ETF Tokenized bStocks Price (SOXSB/USD) Today | Live Price, Market Cap & Chart - Binance",
+     "source": "Binance",
+     "date": "Sun, 13 Dec 2026 22:00:08 GMT"
     }
    ],
    "source": "Google News"
@@ -158,9 +179,9 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 1.26,
+   "pic_couverture": 0.99,
    "reference": "7 j",
-   "titres_6h": 9,
+   "titres_6h": 7,
    "titres_24h": 32,
    "escalade": 5,
    "apaisement": 4,
@@ -576,6 +597,10 @@
    {
     "t": 1797203464138,
     "c6": 0
+   },
+   {
+    "t": 1797206178860,
+    "c6": 3
    }
   ],
   "XAUUSD": [
@@ -962,6 +987,10 @@
    {
     "t": 1797203464138,
     "c6": 13
+   },
+   {
+    "t": 1797206178860,
+    "c6": 10
    }
   ],
   "EURUSD": [
@@ -1348,6 +1377,10 @@
    {
     "t": 1797203464138,
     "c6": 25
+   },
+   {
+    "t": 1797206178860,
+    "c6": 24
    }
   ],
   "GER40": [
@@ -1734,6 +1767,10 @@
    {
     "t": 1797203464138,
     "c6": 12
+   },
+   {
+    "t": 1797206178860,
+    "c6": 10
    }
   ],
   "BTCUSD": [
@@ -2120,6 +2157,10 @@
    {
     "t": 1797203464138,
     "c6": 15
+   },
+   {
+    "t": 1797206178860,
+    "c6": 14
    }
   ],
   "AUDUSD": [
@@ -2506,6 +2547,10 @@
    {
     "t": 1797203464138,
     "c6": 9
+   },
+   {
+    "t": 1797206178860,
+    "c6": 7
    }
   ]
  }
