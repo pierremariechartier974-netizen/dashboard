@@ -1,18 +1,23 @@
 {
- "le": 1797122459269,
+ "le": 1797125159756,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.48,
+   "pic_couverture": 0.47,
    "reference": "7 j",
    "titres_6h": 6,
-   "titres_24h": 61,
-   "escalade": 21,
-   "apaisement": 1,
-   "ton": 0.57,
+   "titres_24h": 60,
+   "escalade": 19,
+   "apaisement": 0,
+   "ton": 0.61,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Three Middle Eastern countries are expanding oil pipelines to bypass the Strait of Hormuz. - Vietnam.vn",
+     "source": "Vietnam.vn",
+     "date": "Sun, 13 Dec 2026 00:44:45 GMT"
+    },
     {
      "titre": "US extends sanctions waiver for Russian-owned Serbian oil firm - Business Recorder",
      "source": "Business Recorder",
@@ -27,11 +32,6 @@
      "titre": "Strait of Hormuz Blockade | China Iran Oil Exports | Scott Bessent Statement - Aaj News - Aaj English TV",
      "source": "Aaj English TV",
      "date": "Sat, 12 Dec 2026 20:07:05 GMT"
-    },
-    {
-     "titre": "Iran reports explosions and fires involving oil tankers in Strait of Hormuz - News On AIR",
-     "source": "News On AIR",
-     "date": "Sat, 12 Dec 2026 19:40:52 GMT"
     }
    ],
    "source": "Google News"
@@ -39,24 +39,24 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.89,
+   "pic_couverture": 0.74,
    "reference": "7 j",
-   "titres_6h": 6,
-   "titres_24h": 46,
-   "escalade": 12,
+   "titres_6h": 5,
+   "titres_24h": 45,
+   "escalade": 11,
    "apaisement": 1,
-   "ton": 0.55,
+   "ton": 0.59,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Gold Heads for Worst Year on Record in Korea, Down 24% - Seoul Economic Daily",
+     "source": "Seoul Economic Daily",
+     "date": "Sun, 13 Dec 2026 01:12:32 GMT"
+    },
     {
      "titre": "US extends sanctions waiver for Russian-owned Serbian oil firm - Business Recorder",
      "source": "Business Recorder",
      "date": "Sat, 12 Dec 2026 23:57:58 GMT"
-    },
-    {
-     "titre": "Iran war raises costs for Americans at gas stations and grocery stores - Crypto Briefing",
-     "source": "Crypto Briefing",
-     "date": "Sat, 12 Dec 2026 22:44:58 GMT"
     },
     {
      "titre": "KRX gold price plunges 24% this year... the largest annual decline since launch - 재경일보",
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.67,
+   "pic_couverture": 0.61,
    "reference": "7 j",
-   "titres_6h": 21,
-   "titres_24h": 99,
-   "escalade": 38,
-   "apaisement": 15,
+   "titres_6h": 19,
+   "titres_24h": 98,
+   "escalade": 35,
+   "apaisement": 14,
    "ton": 0.36,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Zelensky addresses relationship with Trump amid tensions over war with Russia - The Washington Post",
+     "source": "The Washington Post",
+     "date": "Sun, 13 Dec 2026 00:47:51 GMT"
+    },
     {
      "titre": "Car bomb kills Ukrainian military officers in Kyiv - The Washington Post",
      "source": "The Washington Post",
      "date": "Sun, 13 Dec 2026 00:34:20 GMT"
     },
     {
-     "titre": "Trump says war in Ukraine needs to end, confident Putin will stop escalations - CBS News",
-     "source": "CBS News",
-     "date": "Sat, 12 Dec 2026 23:43:48 GMT"
-    },
-    {
-     "titre": "Zelensky addresses relationship with Trump amid tensions over war with Russia - The Washington Post",
-     "source": "The Washington Post",
-     "date": "Sat, 12 Dec 2026 23:17:51 GMT"
-    },
-    {
      "titre": "Ukraine News Today: Breaking Updates & Live Coverage - December 13, 2026 from Kyiv Post - Kyiv Post",
      "source": "Kyiv Post",
      "date": "Sat, 12 Dec 2026 23:04:33 GMT"
+    },
+    {
+     "titre": "Called ungrateful by US Secretary of State, Zelenskyy names price Ukraine pays. It gives its people's lives to keep NATO out of war, he says - Euromaidan Press",
+     "source": "Euromaidan Press",
+     "date": "Sat, 12 Dec 2026 22:42:31 GMT"
     }
    ],
    "source": "Google News"
@@ -109,13 +109,13 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 1.04,
+   "pic_couverture": 0.92,
    "reference": "7 j",
-   "titres_6h": 9,
-   "titres_24h": 56,
-   "escalade": 12,
+   "titres_6h": 8,
+   "titres_24h": 52,
+   "escalade": 9,
    "apaisement": 2,
-   "ton": 0.33,
+   "ton": 0.3,
    "sens_probable": 0,
    "titres": [
     {
@@ -144,15 +144,25 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.61,
+   "pic_couverture": 0.72,
    "reference": "7 j",
-   "titres_6h": 11,
-   "titres_24h": 96,
+   "titres_6h": 13,
+   "titres_24h": 94,
    "escalade": 1,
    "apaisement": 2,
    "ton": -0.03,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Historical Data for Leverage Shares 2x Long Anthropic Daily ETF (Derivatives) in USD - CryptoRank",
+     "source": "CryptoRank",
+     "date": "Sun, 13 Dec 2026 01:20:15 GMT"
+    },
+    {
+     "titre": "Ethereum price at $1,467: Ether lags Bitcoin's rebound - CryptoTicker.io",
+     "source": "CryptoTicker.io",
+     "date": "Sun, 13 Dec 2026 01:17:25 GMT"
+    },
     {
      "titre": "Bitcoin Price Prediction: Where Will BTC Finish 2026? - Coinpaper",
      "source": "Coinpaper",
@@ -162,16 +172,6 @@
      "titre": "XRP vs. Bitcoin ETFs: Which Crypto Is Losing Institutional Support Faster? - Coinpaper",
      "source": "Coinpaper",
      "date": "Sun, 13 Dec 2026 00:24:08 GMT"
-    },
-    {
-     "titre": "US spot Bitcoin ETFs took in $571 million this week. Fidelity alone drew $606 million - CryptoSlate",
-     "source": "CryptoSlate",
-     "date": "Sat, 12 Dec 2026 23:10:21 GMT"
-    },
-    {
-     "titre": "Fidelity's FBTC Led $197.2 Million in Bitcoin (BTC) ETF Outflows on Friday - Cryptonews.net",
-     "source": "Cryptonews.net",
-     "date": "Sat, 12 Dec 2026 22:01:48 GMT"
     }
    ],
    "source": "Google News"
@@ -179,13 +179,13 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.89,
+   "pic_couverture": 0.75,
    "reference": "7 j",
-   "titres_6h": 6,
-   "titres_24h": 36,
-   "escalade": 5,
+   "titres_6h": 5,
+   "titres_24h": 35,
+   "escalade": 4,
    "apaisement": 5,
-   "ton": 0.0,
+   "ton": -0.07,
    "sens_probable": 0,
    "titres": [
     {
@@ -469,6 +469,10 @@
    {
     "t": 1797122459269,
     "c6": 6
+   },
+   {
+    "t": 1797125159756,
+    "c6": 6
    }
   ],
   "XAUUSD": [
@@ -727,6 +731,10 @@
    {
     "t": 1797122459269,
     "c6": 6
+   },
+   {
+    "t": 1797125159756,
+    "c6": 5
    }
   ],
   "EURUSD": [
@@ -985,6 +993,10 @@
    {
     "t": 1797122459269,
     "c6": 21
+   },
+   {
+    "t": 1797125159756,
+    "c6": 19
    }
   ],
   "GER40": [
@@ -1243,6 +1255,10 @@
    {
     "t": 1797122459269,
     "c6": 9
+   },
+   {
+    "t": 1797125159756,
+    "c6": 8
    }
   ],
   "BTCUSD": [
@@ -1501,6 +1517,10 @@
    {
     "t": 1797122459269,
     "c6": 11
+   },
+   {
+    "t": 1797125159756,
+    "c6": 13
    }
   ],
   "AUDUSD": [
@@ -1759,6 +1779,10 @@
    {
     "t": 1797122459269,
     "c6": 6
+   },
+   {
+    "t": 1797125159756,
+    "c6": 5
    }
   ]
  }
