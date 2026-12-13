@@ -1,16 +1,16 @@
 {
- "le": 1797187299324,
+ "le": 1797189968053,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.91,
+   "pic_couverture": 0.99,
    "reference": "7 j",
-   "titres_6h": 11,
-   "titres_24h": 55,
-   "escalade": 11,
+   "titres_6h": 12,
+   "titres_24h": 54,
+   "escalade": 8,
    "apaisement": 0,
-   "ton": 0.28,
+   "ton": 0.23,
    "sens_probable": 0,
    "titres": [
     {
@@ -24,34 +24,39 @@
      "date": "Sun, 13 Dec 2026 16:54:00 GMT"
     },
     {
+     "titre": "Two more oil tankers explode in Strait of Hormuz, bringing total to five - وكالة سبأ",
+     "source": "وكالة سبأ",
+     "date": "Sun, 13 Dec 2026 16:52:30 GMT"
+    },
+    {
      "titre": "Five Oil Tankers Explode in Strait of Hormuz, Iran’s IRGC Claims - Kurdistan24",
      "source": "Kurdistan24",
      "date": "Sun, 13 Dec 2026 16:30:00 GMT"
-    },
-    {
-     "titre": "Iran claims explosions on three oil tankers in Strait of Hormuz - Daily Observer",
-     "source": "Daily Observer",
-     "date": "Sun, 13 Dec 2026 16:16:23 GMT"
     }
    ],
    "source": "Google News"
   },
   "XAUUSD": {
    "nom": "Or",
-   "niveau": "extrême",
-   "pic_couverture": 3.04,
+   "niveau": "élevé",
+   "pic_couverture": 2.6,
    "reference": "7 j",
-   "titres_6h": 22,
-   "titres_24h": 54,
+   "titres_6h": 19,
+   "titres_24h": 52,
    "escalade": 15,
    "apaisement": 3,
-   "ton": 0.33,
+   "ton": 0.34,
    "sens_probable": 1,
    "titres": [
     {
      "titre": "Israel’s Eisenkot seeks reset in EU relations, urges removal of sanctions proposals (EUAD) - Seeking Alpha",
      "source": "Seeking Alpha",
      "date": "Sun, 13 Dec 2026 18:22:26 GMT"
+    },
+    {
+     "titre": "Oil slumps as US House backs Iran war powers resolution, lifting equities and trimming yields - VT Markets",
+     "source": "VT Markets",
+     "date": "Sun, 13 Dec 2026 18:13:20 GMT"
     },
     {
      "titre": "Gold Star family demands answers on Iranian attack that hit strategic U.S. position - CBS News",
@@ -62,11 +67,6 @@
      "titre": "Peru ends informal miners’ permit with one-year grace period - Mining.com",
      "source": "Mining.com",
      "date": "Sun, 13 Dec 2026 18:10:34 GMT"
-    },
-    {
-     "titre": "No final Saudi nuclear power deal until Riyadh recognizes Israel, US says - Mining.com",
-     "source": "Mining.com",
-     "date": "Sun, 13 Dec 2026 17:58:18 GMT"
     }
    ],
    "source": "Google News"
@@ -74,19 +74,19 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.96,
+   "pic_couverture": 0.75,
    "reference": "7 j",
-   "titres_6h": 29,
-   "titres_24h": 85,
-   "escalade": 41,
-   "apaisement": 7,
-   "ton": 0.5,
+   "titres_6h": 23,
+   "titres_24h": 82,
+   "escalade": 35,
+   "apaisement": 6,
+   "ton": 0.45,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Ukraine's Zelenskyy Pushes Back on Russia's Return as Trump Urges a Deal Before G20 - Around Prague",
-     "source": "Around Prague",
-     "date": "Sun, 13 Dec 2026 18:23:11 GMT"
+     "titre": "The British-funded AI brain maximising Russian losses on the battlefield - The Times",
+     "source": "The Times",
+     "date": "Sun, 13 Dec 2026 18:45:47 GMT"
     },
     {
      "titre": "Ukraine hits back on battlefield while suffering under strikes - www.daily-sun.com",
@@ -94,14 +94,14 @@
      "date": "Sun, 13 Dec 2026 18:00:00 GMT"
     },
     {
-     "titre": "Zelensky addresses relationship with Trump amid tensions over war with Russia - The Washington Post",
-     "source": "The Washington Post",
-     "date": "Sun, 13 Dec 2026 17:40:57 GMT"
-    },
-    {
      "titre": "Merz will raise the issue of Russia's war against Ukraine at the G20 summit in Miami - UA.NEWS",
      "source": "UA.NEWS",
      "date": "Sun, 13 Dec 2026 17:39:31 GMT"
+    },
+    {
+     "titre": "Ukraine News Today: Breaking Updates & Live Coverage - December 13, 2026 from Kyiv Post - Kyiv Post",
+     "source": "Kyiv Post",
+     "date": "Sun, 13 Dec 2026 17:28:50 GMT"
     }
    ],
    "source": "Google News"
@@ -109,34 +109,34 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 1.06,
+   "pic_couverture": 0.95,
    "reference": "7 j",
-   "titres_6h": 10,
-   "titres_24h": 56,
+   "titres_6h": 9,
+   "titres_24h": 58,
    "escalade": 9,
    "apaisement": 0,
-   "ton": 0.26,
+   "ton": 0.27,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Europe’s Power Spike Week Is a Winter Warning, and Its Factories Are Already Paying - Energy News Beat",
+     "source": "Energy News Beat",
+     "date": "Sun, 13 Dec 2026 19:08:52 GMT"
+    },
+    {
+     "titre": "Zelenskyy Warns Allies Against Restoring Russia International Status - Limapagi",
+     "source": "Limapagi",
+     "date": "Sun, 13 Dec 2026 19:08:00 GMT"
+    },
     {
      "titre": "Global depopulation crisis: Birth rates fall worldwide - UkrMedia News",
      "source": "UkrMedia News",
      "date": "Sun, 13 Dec 2026 17:38:50 GMT"
     },
     {
-     "titre": "Chinese President Xi Jinping arrives in Miami for G20 summit - Anadolu Ajansı",
-     "source": "Anadolu Ajansı",
-     "date": "Sun, 13 Dec 2026 17:17:57 GMT"
-    },
-    {
-     "titre": "Zelensky urges Ukraine’s allies not to ignore escalating Russian attacks - صوت الإمارات",
-     "source": "صوت الإمارات",
-     "date": "Sun, 13 Dec 2026 16:19:30 GMT"
-    },
-    {
-     "titre": "G20 leaders do not expect any results from meeting with Trump - FT - Українські Національні Новини (УНН)",
-     "source": "Українські Національні Новини (УНН)",
-     "date": "Sun, 13 Dec 2026 16:02:04 GMT"
+     "titre": "Sudan’s war and the crisis of diplomatic credibility - Pakistan Today",
+     "source": "Pakistan Today",
+     "date": "Sun, 13 Dec 2026 17:26:28 GMT"
     }
    ],
    "source": "Google News"
@@ -144,34 +144,34 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.59,
+   "pic_couverture": 1.46,
    "reference": "7 j",
-   "titres_6h": 27,
-   "titres_24h": 95,
+   "titres_6h": 25,
+   "titres_24h": 94,
    "escalade": 3,
-   "apaisement": 4,
-   "ton": -0.02,
+   "apaisement": 2,
+   "ton": 0.02,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Behind the Crypto Holdings of 317 Institutional Investors - Coindoo",
+     "source": "Coindoo",
+     "date": "Sun, 13 Dec 2026 19:13:42 GMT"
+    },
+    {
+     "titre": "Goldman Sachs withdrew its planned Bitcoin inco... - Pluang",
+     "source": "Pluang",
+     "date": "Sun, 13 Dec 2026 19:03:43 GMT"
+    },
+    {
+     "titre": "Goldman Sachs Withdraws Bitcoin ETF After Seven Effective-Date Delays - www.tokenpost.com",
+     "source": "www.tokenpost.com",
+     "date": "Sun, 13 Dec 2026 18:41:55 GMT"
+    },
     {
      "titre": "Why Goldman Sachs Quietly Pulled the Plug on Its Bitcoin ETF Just Before Launch - CryptoPotato",
      "source": "CryptoPotato",
      "date": "Sun, 13 Dec 2026 18:25:00 GMT"
-    },
-    {
-     "titre": "Bitcoin Price Shows Early Momentum Recovery - The Cryptonomist",
-     "source": "The Cryptonomist",
-     "date": "Sun, 13 Dec 2026 17:51:29 GMT"
-    },
-    {
-     "titre": "Bitcoin Hit a Classic Bear-Market Signal, Then Bounced 11% - Coindoo",
-     "source": "Coindoo",
-     "date": "Sun, 13 Dec 2026 17:18:37 GMT"
-    },
-    {
-     "titre": "Sanctioned Russian firm A7 swapped Moscow cash for Tether's USDT in $10 billion scheme: FT - The Block",
-     "source": "The Block",
-     "date": "Sun, 13 Dec 2026 17:01:00 GMT"
     }
    ],
    "source": "Google News"
@@ -179,15 +179,20 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.7,
+   "pic_couverture": 0.55,
    "reference": "7 j",
-   "titres_6h": 5,
-   "titres_24h": 36,
+   "titres_6h": 4,
+   "titres_24h": 35,
    "escalade": 11,
-   "apaisement": 4,
-   "ton": 0.33,
+   "apaisement": 3,
+   "ton": 0.42,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "U.S. and Chinese Leaders Meet Again as Trade Truce Nears Expiry - 조선일보",
+     "source": "조선일보",
+     "date": "Sun, 13 Dec 2026 18:45:00 GMT"
+    },
     {
      "titre": "Trade, war and AI: The big issues facing world leaders at the G20 this week - SBS",
      "source": "SBS",
@@ -202,11 +207,6 @@
      "titre": "Tariff Enforcement and D&O Risk Exposure - The D&O Diary",
      "source": "The D&O Diary",
      "date": "Sun, 13 Dec 2026 17:32:22 GMT"
-    },
-    {
-     "titre": "U.S. and Chinese Leaders Meet Again as Trade Truce Nears Expiry - 조선일보",
-     "source": "조선일보",
-     "date": "Sun, 13 Dec 2026 17:15:00 GMT"
     }
    ],
    "source": "Google News"
@@ -573,6 +573,10 @@
    {
     "t": 1797187299324,
     "c6": 11
+   },
+   {
+    "t": 1797189968053,
+    "c6": 12
    }
   ],
   "XAUUSD": [
@@ -935,6 +939,10 @@
    {
     "t": 1797187299324,
     "c6": 22
+   },
+   {
+    "t": 1797189968053,
+    "c6": 19
    }
   ],
   "EURUSD": [
@@ -1297,6 +1305,10 @@
    {
     "t": 1797187299324,
     "c6": 29
+   },
+   {
+    "t": 1797189968053,
+    "c6": 23
    }
   ],
   "GER40": [
@@ -1659,6 +1671,10 @@
    {
     "t": 1797187299324,
     "c6": 10
+   },
+   {
+    "t": 1797189968053,
+    "c6": 9
    }
   ],
   "BTCUSD": [
@@ -2021,6 +2037,10 @@
    {
     "t": 1797187299324,
     "c6": 27
+   },
+   {
+    "t": 1797189968053,
+    "c6": 25
    }
   ],
   "AUDUSD": [
@@ -2383,6 +2403,10 @@
    {
     "t": 1797187299324,
     "c6": 5
+   },
+   {
+    "t": 1797189968053,
+    "c6": 4
    }
   ]
  }
