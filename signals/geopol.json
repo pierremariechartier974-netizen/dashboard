@@ -1,58 +1,53 @@
 {
- "le": 1797160262604,
+ "le": 1797162955015,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 1.23,
+   "pic_couverture": 1.49,
    "reference": "7 j",
-   "titres_6h": 15,
+   "titres_6h": 18,
    "titres_24h": 60,
    "escalade": 13,
    "apaisement": 0,
-   "ton": 0.57,
+   "ton": 0.5,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Iran says three oil tankers caught fire after hitting Hormuz mines - Latest news from Azerbaijan",
-     "source": "Latest news from Azerbaijan",
-     "date": "Sun, 13 Dec 2026 09:13:22 GMT"
+     "titre": "Iran’s IRGC claims three oil tankers hit mines in Hormuz - Rudaw",
+     "source": "Rudaw",
+     "date": "Sun, 13 Dec 2026 11:03:19 GMT"
     },
     {
-     "titre": "Explosions and fires strike three oil tankers in the Strait of Hormuz - صوت الإمارات",
-     "source": "صوت الإمارات",
-     "date": "Sun, 13 Dec 2026 09:05:54 GMT"
-    },
-    {
-     "titre": "3 violating tankers burned in Hormuz after hitting naval mine - Mehr News Agency",
-     "source": "Mehr News Agency",
-     "date": "Sun, 13 Dec 2026 09:03:00 GMT"
+     "titre": "Iran says 3 oil tankers hit naval mines, catch fire near Strait of Hormuz - Türkiye Today",
+     "source": "Türkiye Today",
+     "date": "Sun, 13 Dec 2026 10:25:58 GMT"
     },
     {
      "titre": "IRGC: Three Oil Tankers Explode in Strait of Hormuz Despite US Escort - WANA News Agency",
      "source": "WANA News Agency",
-     "date": "Sun, 13 Dec 2026 09:02:09 GMT"
+     "date": "Sun, 13 Dec 2026 10:11:09 GMT"
+    },
+    {
+     "titre": "Supertanker carrying two million barrels of oil catches fire in Strait of Hormuz - UkrMedia News",
+     "source": "UkrMedia News",
+     "date": "Sun, 13 Dec 2026 10:08:39 GMT"
     }
    ],
    "source": "Google News"
   },
   "XAUUSD": {
    "nom": "Or",
-   "niveau": "élevé",
-   "pic_couverture": 1.96,
+   "niveau": "normal",
+   "pic_couverture": 1.35,
    "reference": "7 j",
-   "titres_6h": 13,
-   "titres_24h": 51,
-   "escalade": 11,
+   "titres_6h": 9,
+   "titres_24h": 49,
+   "escalade": 8,
    "apaisement": 6,
-   "ton": 0.2,
-   "sens_probable": 1,
+   "ton": 0.09,
+   "sens_probable": 0,
    "titres": [
-    {
-     "titre": "Is Washington applying different nuclear standards in the Middle East? - Middle East Monitor",
-     "source": "Middle East Monitor",
-     "date": "Sun, 13 Dec 2026 10:50:00 GMT"
-    },
     {
      "titre": "New Book: “The Rush” by Nathaniel Philbrick - The City University of New York",
      "source": "The City University of New York",
@@ -67,6 +62,11 @@
      "titre": "Aussie’s emotional world title win with accused war criminal in his corner - Nine.com.au",
      "source": "Nine.com.au",
      "date": "Sun, 13 Dec 2026 10:17:36 GMT"
+    },
+    {
+     "titre": "'Gukesh taught India how to dream': Olympic gold medallist Abhinav Bindra - The Times of India",
+     "source": "The Times of India",
+     "date": "Sun, 13 Dec 2026 09:08:00 GMT"
     }
    ],
    "source": "Google News"
@@ -74,83 +74,104 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.45,
+   "pic_couverture": 1.48,
    "reference": "7 j",
-   "titres_6h": 43,
-   "titres_24h": 91,
+   "titres_6h": 44,
+   "titres_24h": 89,
    "escalade": 34,
-   "apaisement": 11,
-   "ton": 0.38,
+   "apaisement": 10,
+   "ton": 0.39,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "The Russian Federation launched another 1,700 drones and 80 missiles at Ukraine: Zelenskyy urged partners in a message not to forget who the real aggressor is - Українські Національні Новини (УНН)",
-     "source": "Українські Національні Новини (УНН)",
-     "date": "Sun, 13 Dec 2026 11:05:00 GMT"
+     "titre": "Zelenskyy warns partners against welcoming Russia back as Trump presses him to 'make a deal' - KTVN",
+     "source": "KTVN",
+     "date": "Sun, 13 Dec 2026 11:40:34 GMT"
     },
     {
-     "titre": "Ukraine News Today: Breaking Updates & Live Coverage - December 13, 2026 from Kyiv Post - Kyiv Post",
-     "source": "Kyiv Post",
-     "date": "Sun, 13 Dec 2026 11:01:20 GMT"
+     "titre": "Weakened Trump goes to G20 in Florida in search of win - WNWN-FM",
+     "source": "WNWN-FM",
+     "date": "Sun, 13 Dec 2026 11:21:56 GMT"
     },
     {
-     "titre": "NATO Must Strengthen Deterrence to Prevent Russian Escalation - National Review",
-     "source": "National Review",
-     "date": "Sun, 13 Dec 2026 11:00:00 GMT"
+     "titre": "Russia has prepared itself for a European attack, Putin claims - The Independent",
+     "source": "The Independent",
+     "date": "Sun, 13 Dec 2026 11:18:00 GMT"
     },
     {
-     "titre": "‘Coward’: Trump condemned over response to Zelensky’s Ukraine invitation - Indy100",
-     "source": "Indy100",
-     "date": "Sun, 13 Dec 2026 10:49:56 GMT"
+     "titre": "Zelenskyy urges G20 leaders to remember Russia started the war - TRT World",
+     "source": "TRT World",
+     "date": "Sun, 13 Dec 2026 11:16:29 GMT"
     }
    ],
    "source": "Google News"
   },
   "GER40": {
    "nom": "DAX",
-   "niveau": "normal",
-   "pic_couverture": 0.0,
+   "niveau": "élevé",
+   "pic_couverture": 2.73,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
-   "sens_probable": 0,
-   "titres": [],
+   "titres_6h": 24,
+   "titres_24h": 59,
+   "escalade": 8,
+   "apaisement": 1,
+   "ton": 0.23,
+   "sens_probable": -1,
+   "titres": [
+    {
+     "titre": "Retail Industry Body Calls Cybersecurity Crisis Meeting as AI-Driven Attacks Target Christmas Trade - Wisevoter",
+     "source": "Wisevoter",
+     "date": "Sun, 13 Dec 2026 11:42:00 GMT"
+    },
+    {
+     "titre": "Birol Urges Importers to Prioritize Electrification Over Volatile Fuel Markets - Wisevoter",
+     "source": "Wisevoter",
+     "date": "Sun, 13 Dec 2026 11:23:00 GMT"
+    },
+    {
+     "titre": "Zelenskyy says G20 must remember Russia started the war - Al Arabiya English",
+     "source": "Al Arabiya English",
+     "date": "Sun, 13 Dec 2026 10:42:00 GMT"
+    },
+    {
+     "titre": "FP-9: The Curious Case of Ukraine's Missing Kremlincracker Missile - Newsweek",
+     "source": "Newsweek",
+     "date": "Sun, 13 Dec 2026 10:00:00 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.3,
+   "pic_couverture": 1.37,
    "reference": "7 j",
-   "titres_6h": 22,
-   "titres_24h": 91,
-   "escalade": 0,
+   "titres_6h": 23,
+   "titres_24h": 92,
+   "escalade": 1,
    "apaisement": 3,
-   "ton": -0.09,
+   "ton": -0.05,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Bitcoin’s Quantum Defense, Polymarket Sues Utah, and More – Weekly Recap - Bitcoin News",
+     "source": "Bitcoin News",
+     "date": "Sun, 13 Dec 2026 11:48:59 GMT"
+    },
+    {
+     "titre": "Bitcoin Dominance Could Fall in 2027, Opening Doors for Altcoins - The Market Periodical",
+     "source": "The Market Periodical",
+     "date": "Sun, 13 Dec 2026 11:44:54 GMT"
+    },
+    {
+     "titre": "Bitcoin ETFs End Six-Week Outflow Streak With $571 Million in Weekly Inflows - Kriptofoni",
+     "source": "Kriptofoni",
+     "date": "Sun, 13 Dec 2026 11:14:00 GMT"
+    },
     {
      "titre": "Peter Thiel’s hedge fund makes semiconductor ETF its largest holding - Crypto Briefing",
      "source": "Crypto Briefing",
      "date": "Sun, 13 Dec 2026 10:18:23 GMT"
-    },
-    {
-     "titre": "Bitcoin ETFs Pull In $570M, Ending Six-Week Outflow Streak - Bitcoin Foundation",
-     "source": "Bitcoin Foundation",
-     "date": "Sun, 13 Dec 2026 09:49:06 GMT"
-    },
-    {
-     "titre": "Wall Street’s Bitcoin ETF Holdings Hit Record High Before December’s Brutal Selloff: Report - Stocktwits",
-     "source": "Stocktwits",
-     "date": "Sun, 13 Dec 2026 09:38:00 GMT"
-    },
-    {
-     "titre": "3x Bitcoin ETF BITH fell 16.5% on debut; issuer warns a 33% daily drop could wipe it out - 99Bitcoins",
-     "source": "99Bitcoins",
-     "date": "Sun, 13 Dec 2026 09:21:57 GMT"
     }
    ],
    "source": "Google News"
@@ -158,15 +179,20 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "élevé",
-   "pic_couverture": 2.11,
+   "pic_couverture": 1.95,
    "reference": "7 j",
-   "titres_6h": 14,
-   "titres_24h": 34,
-   "escalade": 8,
+   "titres_6h": 13,
+   "titres_24h": 32,
+   "escalade": 9,
    "apaisement": 2,
-   "ton": 0.3,
+   "ton": 0.37,
    "sens_probable": -1,
    "titres": [
+    {
+     "titre": "Beijing summons US carmakers over bill to ban Chinese cars, tech - South China Morning Post",
+     "source": "South China Morning Post",
+     "date": "Sun, 13 Dec 2026 11:06:19 GMT"
+    },
     {
      "titre": "Editorial: Uncle Sam is giving back billions in refunds for illegal tariffs. How much did you get? - Chicago Tribune",
      "source": "Chicago Tribune",
@@ -181,11 +207,6 @@
      "titre": "🇺🇸🇨🇳 Fmr. U.S. Ambassador to the UN John Bolton: Americans are paying Trump's tariffs on China \"I think Trump's entire tariff strategy for the last two years is a disaster for the United States. It causes economic harm to the American people. It raises their price - X",
      "source": "X",
      "date": "Sun, 13 Dec 2026 09:40:00 GMT"
-    },
-    {
-     "titre": "Could Pakistan’s Gwadar port offer Iran trade lifeline as US sanctions bite? - Al-Monitor",
-     "source": "Al-Monitor",
-     "date": "Sun, 13 Dec 2026 09:12:12 GMT"
     }
    ],
    "source": "Google News"
@@ -508,6 +529,10 @@
    {
     "t": 1797160262604,
     "c6": 15
+   },
+   {
+    "t": 1797162955015,
+    "c6": 18
    }
   ],
   "XAUUSD": [
@@ -826,6 +851,10 @@
    {
     "t": 1797160262604,
     "c6": 13
+   },
+   {
+    "t": 1797162955015,
+    "c6": 9
    }
   ],
   "EURUSD": [
@@ -1144,6 +1173,10 @@
    {
     "t": 1797160262604,
     "c6": 43
+   },
+   {
+    "t": 1797162955015,
+    "c6": 44
    }
   ],
   "GER40": [
@@ -1462,6 +1495,10 @@
    {
     "t": 1797160262604,
     "c6": 0
+   },
+   {
+    "t": 1797162955015,
+    "c6": 24
    }
   ],
   "BTCUSD": [
@@ -1780,6 +1817,10 @@
    {
     "t": 1797160262604,
     "c6": 22
+   },
+   {
+    "t": 1797162955015,
+    "c6": 23
    }
   ],
   "AUDUSD": [
@@ -2098,6 +2139,10 @@
    {
     "t": 1797160262604,
     "c6": 14
+   },
+   {
+    "t": 1797162955015,
+    "c6": 13
    }
   ]
  }
