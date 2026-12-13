@@ -1,16 +1,16 @@
 {
- "le": 1797130560133,
+ "le": 1797133260326,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.63,
+   "pic_couverture": 0.7,
    "reference": "7 j",
-   "titres_6h": 8,
-   "titres_24h": 62,
-   "escalade": 17,
+   "titres_6h": 9,
+   "titres_24h": 63,
+   "escalade": 15,
    "apaisement": 0,
-   "ton": 0.59,
+   "ton": 0.56,
    "sens_probable": 0,
    "titres": [
     {
@@ -39,34 +39,34 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.04,
+   "pic_couverture": 1.2,
    "reference": "7 j",
-   "titres_6h": 7,
-   "titres_24h": 45,
-   "escalade": 8,
-   "apaisement": 1,
-   "ton": 0.47,
+   "titres_6h": 8,
+   "titres_24h": 43,
+   "escalade": 6,
+   "apaisement": 2,
+   "ton": 0.29,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Putin agrees to New Year, Christmas ceasefire in Ukraine, says Trump - Business Standard",
+     "source": "Business Standard",
+     "date": "Sun, 13 Dec 2026 03:00:09 GMT"
+    },
     {
      "titre": "From LNG to uranium: Piyush Goyal flags Canada's role in India's energy security push, nuclear... - Moneycontrol.com",
      "source": "Moneycontrol.com",
      "date": "Sun, 13 Dec 2026 02:45:03 GMT"
     },
     {
+     "titre": "Obiettivi di Europa Universalis V - games.gg",
+     "source": "games.gg",
+     "date": "Sun, 13 Dec 2026 02:11:07 GMT"
+    },
+    {
      "titre": "Heating oil costs as much as $12 a gallon in some Bering Sea communities. A new program aims to help - Anchorage Daily News",
      "source": "Anchorage Daily News",
      "date": "Sun, 13 Dec 2026 01:35:07 GMT"
-    },
-    {
-     "titre": "Gold Heads for Worst Year on Record in Korea, Down 24% - Seoul Economic Daily",
-     "source": "Seoul Economic Daily",
-     "date": "Sun, 13 Dec 2026 01:12:32 GMT"
-    },
-    {
-     "titre": "Financial Times: Dan Gertler wins reprieve from US sanctions over alleged Congo corruption - https://thesentry.org/",
-     "source": "https://thesentry.org/",
-     "date": "Sun, 13 Dec 2026 00:41:55 GMT"
     }
    ],
    "source": "Google News"
@@ -74,15 +74,20 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.7,
+   "pic_couverture": 0.67,
    "reference": "7 j",
-   "titres_6h": 22,
+   "titres_6h": 21,
    "titres_24h": 99,
-   "escalade": 35,
-   "apaisement": 11,
-   "ton": 0.44,
+   "escalade": 32,
+   "apaisement": 9,
+   "ton": 0.48,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Ukraine war briefing: Putin to join G20 via video call, Trump says, as Zelenskyy slams Kyiv’s absence - The Guardian",
+     "source": "The Guardian",
+     "date": "Sun, 13 Dec 2026 03:30:00 GMT"
+    },
     {
      "titre": "Russia’s War Empowers Ukrainian Women – Analysis - Eurasia Review",
      "source": "Eurasia Review",
@@ -97,11 +102,6 @@
      "titre": "Forgotten Ukrainians Living In Russia Expose The Kremlin’s Hypocrisy – Analysis - Eurasia Review",
      "source": "Eurasia Review",
      "date": "Sun, 13 Dec 2026 02:36:37 GMT"
-    },
-    {
-     "titre": "RUSSIA: European Union set to impose 22nd sanctions package, including visa bans on “Russian teams and athletes competing under the Russian flag” - The Sports Examiner",
-     "source": "The Sports Examiner",
-     "date": "Sun, 13 Dec 2026 02:14:51 GMT"
     }
    ],
    "source": "Google News"
@@ -112,12 +112,17 @@
    "pic_couverture": 0.67,
    "reference": "7 j",
    "titres_6h": 6,
-   "titres_24h": 55,
+   "titres_24h": 57,
    "escalade": 9,
-   "apaisement": 3,
-   "ton": 0.24,
+   "apaisement": 2,
+   "ton": 0.29,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Race for next UN Secretary-Generaland battle for its future - Tribune Online",
+     "source": "Tribune Online",
+     "date": "Sun, 13 Dec 2026 02:55:00 GMT"
+    },
     {
      "titre": "The Lamps Are Going Out All Over Europe - Power Line",
      "source": "Power Line",
@@ -132,11 +137,6 @@
      "titre": "Russian forces increased Kherson attacks by up to 30% after Oleshky humanitarian ceasefire, Zelensky says - The Kyiv Independent",
      "source": "The Kyiv Independent",
      "date": "Sat, 12 Dec 2026 22:45:17 GMT"
-    },
-    {
-     "titre": "Putin must accept that Russia is not winning in Ukraine, British PM says - The New Voice of Ukraine",
-     "source": "The New Voice of Ukraine",
-     "date": "Sat, 12 Dec 2026 22:24:00 GMT"
     }
    ],
    "source": "Google News"
@@ -144,34 +144,34 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.5,
+   "pic_couverture": 0.61,
    "reference": "7 j",
-   "titres_6h": 9,
-   "titres_24h": 90,
+   "titres_6h": 11,
+   "titres_24h": 94,
    "escalade": 1,
    "apaisement": 1,
    "ton": 0.0,
    "sens_probable": 0,
    "titres": [
     {
+     "titre": "Goldman Sachs (GS) Shelves Bitcoin ETF After $2.25 Billion Acquisition - Simply Wall St",
+     "source": "Simply Wall St",
+     "date": "Sun, 13 Dec 2026 03:19:47 GMT"
+    },
+    {
      "titre": "Bitcoin Whales Stay Active Below $50,000, but Are They Buying? - TradingView",
      "source": "TradingView",
-     "date": "Sun, 13 Dec 2026 02:18:55 GMT"
+     "date": "Sun, 13 Dec 2026 02:18:00 GMT"
     },
     {
-     "titre": "Historical Data for Leverage Shares 2x Long Anthropic Daily ETF (Derivatives) in USD - CryptoRank",
+     "titre": "Leverage Shares 2x Long Anthropic Daily ETF (Derivatives) Exchanges ANUU Markets | Buy & Sell & Trade - CryptoRank",
      "source": "CryptoRank",
-     "date": "Sun, 13 Dec 2026 01:20:15 GMT"
+     "date": "Sun, 13 Dec 2026 01:20:16 GMT"
     },
     {
-     "titre": "Bitcoin Price Prediction: Where Will BTC Finish 2026? - Coinpaper",
-     "source": "Coinpaper",
-     "date": "Sun, 13 Dec 2026 00:29:08 GMT"
-    },
-    {
-     "titre": "XRP vs. Bitcoin ETFs: Which Crypto Is Losing Institutional Support Faster? - Coinpaper",
-     "source": "Coinpaper",
-     "date": "Sun, 13 Dec 2026 00:24:08 GMT"
+     "titre": "Ethereum price at $1,467: Ether lags Bitcoin's rebound - CryptoTicker.io",
+     "source": "CryptoTicker.io",
+     "date": "Sun, 13 Dec 2026 01:17:25 GMT"
     }
    ],
    "source": "Google News"
@@ -179,15 +179,20 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 1.21,
+   "pic_couverture": 1.37,
    "reference": "7 j",
-   "titres_6h": 8,
-   "titres_24h": 35,
-   "escalade": 4,
+   "titres_6h": 9,
+   "titres_24h": 36,
+   "escalade": 5,
    "apaisement": 6,
-   "ton": -0.14,
+   "ton": -0.07,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "David Sacks Warns Of 'Very High Chance' Of US-China Trade War In 2027 — 'People Are Sleeping' - Benzinga",
+     "source": "Benzinga",
+     "date": "Sun, 13 Dec 2026 03:02:13 GMT"
+    },
     {
      "titre": "US tariffs leave Indian exporters exposed, market cushioned - Multibagg AI",
      "source": "Multibagg AI",
@@ -202,11 +207,6 @@
      "titre": "Canada seals India trade deal after China outreach, as Trump tariff threat looms - South China Morning Post",
      "source": "South China Morning Post",
      "date": "Sun, 13 Dec 2026 01:53:10 GMT"
-    },
-    {
-     "titre": "Trump, Xi to seek stability ahead of rockier 2027 - Free Malaysia Today",
-     "source": "Free Malaysia Today",
-     "date": "Sun, 13 Dec 2026 01:37:37 GMT"
     }
    ],
    "source": "Google News"
@@ -485,6 +485,10 @@
    {
     "t": 1797130560133,
     "c6": 8
+   },
+   {
+    "t": 1797133260326,
+    "c6": 9
    }
   ],
   "XAUUSD": [
@@ -759,6 +763,10 @@
    {
     "t": 1797130560133,
     "c6": 7
+   },
+   {
+    "t": 1797133260326,
+    "c6": 8
    }
   ],
   "EURUSD": [
@@ -1033,6 +1041,10 @@
    {
     "t": 1797130560133,
     "c6": 22
+   },
+   {
+    "t": 1797133260326,
+    "c6": 21
    }
   ],
   "GER40": [
@@ -1306,6 +1318,10 @@
    },
    {
     "t": 1797130560133,
+    "c6": 6
+   },
+   {
+    "t": 1797133260326,
     "c6": 6
    }
   ],
@@ -1581,6 +1597,10 @@
    {
     "t": 1797130560133,
     "c6": 9
+   },
+   {
+    "t": 1797133260326,
+    "c6": 11
    }
   ],
   "AUDUSD": [
@@ -1855,6 +1875,10 @@
    {
     "t": 1797130560133,
     "c6": 8
+   },
+   {
+    "t": 1797133260326,
+    "c6": 9
    }
   ]
  }
