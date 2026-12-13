@@ -1,65 +1,86 @@
 {
- "le": 1797198067154,
+ "le": 1797200763792,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.65,
+   "pic_couverture": 0.48,
    "reference": "7 j",
-   "titres_6h": 8,
-   "titres_24h": 50,
+   "titres_6h": 6,
+   "titres_24h": 51,
    "escalade": 4,
    "apaisement": 0,
-   "ton": 0.15,
+   "ton": 0.17,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Two more oil tankers on fire after striking mines in Strait of Hormuz: IRGC - نورنیوز",
+     "source": "نورنیوز",
+     "date": "Sun, 13 Dec 2026 18:37:51 GMT"
+    },
     {
      "titre": "Iran’s IRGC says three ‘violating’ oil tankers explode after hitting mines in Strait of Hormuz - Social News XYZ",
      "source": "Social News XYZ",
      "date": "Sun, 13 Dec 2026 18:06:48 GMT"
     },
     {
+     "titre": "IRGC Says Three Oil Tankers Exploded After Striking Naval Mines In Strait Of Hormuz: 22 outlets compared - NewsCord",
+     "source": "NewsCord",
+     "date": "Sun, 13 Dec 2026 17:13:10 GMT"
+    },
+    {
      "titre": "IRGC says five oil tankers exploded after hitting Hormuz naval mines today - Middle East Eye",
      "source": "Middle East Eye",
      "date": "Sun, 13 Dec 2026 16:54:00 GMT"
-    },
-    {
-     "titre": "Two more oil tankers explode in Strait of Hormuz, bringing total to five - وكالة سبأ",
-     "source": "وكالة سبأ",
-     "date": "Sun, 13 Dec 2026 16:52:30 GMT"
-    },
-    {
-     "titre": "Five Oil Tankers Explode in Strait of Hormuz, Iran’s IRGC Claims - Kurdistan24",
-     "source": "Kurdistan24",
-     "date": "Sun, 13 Dec 2026 16:30:00 GMT"
     }
    ],
    "source": "Google News"
   },
   "XAUUSD": {
    "nom": "Or",
-   "niveau": "normal",
-   "pic_couverture": 0.0,
+   "niveau": "élevé",
+   "pic_couverture": 1.81,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
-   "sens_probable": 0,
-   "titres": [],
+   "titres_6h": 14,
+   "titres_24h": 54,
+   "escalade": 15,
+   "apaisement": 5,
+   "ton": 0.28,
+   "sens_probable": 1,
+   "titres": [
+    {
+     "titre": "War, trade, and the AI threat: What to expect from this week's G20 summit - explainer - The Jerusalem Post",
+     "source": "The Jerusalem Post",
+     "date": "Sun, 13 Dec 2026 22:09:46 GMT"
+    },
+    {
+     "titre": "Germany set to approve record €7 billion arms deal with Israel’s Elbit despite domestic opposition - Ynetnews",
+     "source": "Ynetnews",
+     "date": "Sun, 13 Dec 2026 21:55:03 GMT"
+    },
+    {
+     "titre": "Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war - Ada Derana",
+     "source": "Ada Derana",
+     "date": "Sun, 13 Dec 2026 18:39:11 GMT"
+    },
+    {
+     "titre": "Israel’s Eisenkot seeks reset in EU relations, urges removal of sanctions proposals (EUAD) - Seeking Alpha",
+     "source": "Seeking Alpha",
+     "date": "Sun, 13 Dec 2026 18:22:26 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.68,
+   "pic_couverture": 0.71,
    "reference": "7 j",
-   "titres_6h": 21,
+   "titres_6h": 22,
    "titres_24h": 82,
-   "escalade": 32,
-   "apaisement": 5,
-   "ton": 0.5,
+   "escalade": 30,
+   "apaisement": 6,
+   "ton": 0.45,
    "sens_probable": 0,
    "titres": [
     {
@@ -88,15 +109,25 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 1.14,
+   "pic_couverture": 1.03,
    "reference": "7 j",
-   "titres_6h": 11,
-   "titres_24h": 56,
+   "titres_6h": 10,
+   "titres_24h": 57,
    "escalade": 7,
    "apaisement": 0,
-   "ton": 0.23,
+   "ton": 0.24,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Ten reasons why the new year will be both fearful and cheerful – weekly briefing - Counterfire",
+     "source": "Counterfire",
+     "date": "Sun, 13 Dec 2026 21:55:40 GMT"
+    },
+    {
+     "titre": "Milwaukee mosque attack result of 'normalization of bigotry': Mamdani - Anadolu Ajansı",
+     "source": "Anadolu Ajansı",
+     "date": "Sun, 13 Dec 2026 20:56:49 GMT"
+    },
     {
      "titre": "Italian left enters into crisis over Ukraine and puts its alliance against Meloni at risk - Demócrata",
      "source": "Demócrata",
@@ -106,16 +137,6 @@
      "titre": "Zelenskyy Warns Allies Against Restoring Russia International Status - Limapagi",
      "source": "Limapagi",
      "date": "Sun, 13 Dec 2026 19:08:00 GMT"
-    },
-    {
-     "titre": "Europe’s Power Spike Week Is a Winter Warning, and Its Factories Are Already Paying - Energy News Beat",
-     "source": "Energy News Beat",
-     "date": "Sun, 13 Dec 2026 19:04:54 GMT"
-    },
-    {
-     "titre": "Cost of living crisis? Queensland, NZ, Bali top list for Christmas travel rush - Brisbane Times",
-     "source": "Brisbane Times",
-     "date": "Sun, 13 Dec 2026 18:00:00 GMT"
     }
    ],
    "source": "Google News"
@@ -123,11 +144,11 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.97,
+   "pic_couverture": 0.8,
    "reference": "7 j",
-   "titres_6h": 17,
-   "titres_24h": 94,
-   "escalade": 6,
+   "titres_6h": 14,
+   "titres_24h": 95,
+   "escalade": 5,
    "apaisement": 1,
    "ton": 0.09,
    "sens_probable": 0,
@@ -158,36 +179,15 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.98,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 7,
-   "titres_24h": 34,
-   "escalade": 7,
-   "apaisement": 3,
-   "ton": 0.29,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "DW News. . What if cars on European roads could be controlled remotely from China or the US? Brussels has unveiled new proposals to reduce Europe's dependence on foreign products and give it more trade leverage. #dwbusiness - Facebook",
-     "source": "Facebook",
-     "date": "Sun, 13 Dec 2026 21:15:56 GMT"
-    },
-    {
-     "titre": "U.S. LNG Orders, Warship Cooperation Offer South Korean Shipbuilders Two Q1 2027 Tailwinds - 파이낸셜뉴스",
-     "source": "파이낸셜뉴스",
-     "date": "Sun, 13 Dec 2026 20:29:00 GMT"
-    },
-    {
-     "titre": "China spent as much as $5 trillion in recent years to give its companies a competitive edge - Fortune",
-     "source": "Fortune",
-     "date": "Sun, 13 Dec 2026 19:51:00 GMT"
-    },
-    {
-     "titre": "U.S. and Chinese Leaders Meet Again as Trade Truce Nears Expiry - 조선일보",
-     "source": "조선일보",
-     "date": "Sun, 13 Dec 2026 18:54:47 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   }
  },
@@ -568,6 +568,10 @@
    {
     "t": 1797198067154,
     "c6": 8
+   },
+   {
+    "t": 1797200763792,
+    "c6": 6
    }
   ],
   "XAUUSD": [
@@ -946,6 +950,10 @@
    {
     "t": 1797198067154,
     "c6": 0
+   },
+   {
+    "t": 1797200763792,
+    "c6": 14
    }
   ],
   "EURUSD": [
@@ -1324,6 +1332,10 @@
    {
     "t": 1797198067154,
     "c6": 21
+   },
+   {
+    "t": 1797200763792,
+    "c6": 22
    }
   ],
   "GER40": [
@@ -1702,6 +1714,10 @@
    {
     "t": 1797198067154,
     "c6": 11
+   },
+   {
+    "t": 1797200763792,
+    "c6": 10
    }
   ],
   "BTCUSD": [
@@ -2080,6 +2096,10 @@
    {
     "t": 1797198067154,
     "c6": 17
+   },
+   {
+    "t": 1797200763792,
+    "c6": 14
    }
   ],
   "AUDUSD": [
@@ -2458,6 +2478,10 @@
    {
     "t": 1797198067154,
     "c6": 7
+   },
+   {
+    "t": 1797200763792,
+    "c6": 0
    }
   ]
  }
