@@ -1,16 +1,16 @@
 {
- "le": 1797138663282,
+ "le": 1797141354818,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.62,
+   "pic_couverture": 0.54,
    "reference": "7 j",
-   "titres_6h": 8,
+   "titres_6h": 7,
    "titres_24h": 62,
-   "escalade": 14,
+   "escalade": 11,
    "apaisement": 0,
-   "ton": 0.61,
+   "ton": 0.65,
    "sens_probable": 0,
    "titres": [
     {
@@ -39,48 +39,69 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 1.48,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 10,
+   "titres_24h": 44,
+   "escalade": 10,
+   "apaisement": 4,
+   "ton": 0.38,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Oil prices slump 6% to lowest since August on easing Iran war concerns - Business Standard",
+     "source": "Business Standard",
+     "date": "Sun, 13 Dec 2026 03:48:06 GMT"
+    },
+    {
+     "titre": "Putin agrees to New Year, Christmas ceasefire in Ukraine, says Trump - Business Standard",
+     "source": "Business Standard",
+     "date": "Sun, 13 Dec 2026 03:00:09 GMT"
+    },
+    {
+     "titre": "December 11 1971 Bangladesh Liberation War History | From the road of exile to the road of freedom - The Daily Star",
+     "source": "The Daily Star",
+     "date": "Sun, 13 Dec 2026 02:50:47 GMT"
+    },
+    {
+     "titre": "From LNG to uranium: Piyush Goyal flags Canada's role in India's energy security push, nuclear... - Moneycontrol.com",
+     "source": "Moneycontrol.com",
+     "date": "Sun, 13 Dec 2026 02:45:03 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.7,
+   "pic_couverture": 0.74,
    "reference": "7 j",
-   "titres_6h": 22,
+   "titres_6h": 23,
    "titres_24h": 99,
-   "escalade": 29,
-   "apaisement": 13,
-   "ton": 0.32,
+   "escalade": 27,
+   "apaisement": 11,
+   "ton": 0.35,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Ukraine News Today: Breaking Updates & Live Coverage - December 13, 2026 from Kyiv Post - Kyiv Post",
-     "source": "Kyiv Post",
-     "date": "Sun, 13 Dec 2026 05:01:20 GMT"
+     "titre": "Trump Urges Zelenskyy to Negotiate With Putin - Benzinga",
+     "source": "Benzinga",
+     "date": "Sun, 13 Dec 2026 05:46:26 GMT"
     },
     {
-     "titre": "Trump's Putin Friendship Under Fire; Internet Gives POTUS A BRUTAL Ukraine War Reality Check - The Times of India",
-     "source": "The Times of India",
-     "date": "Sun, 13 Dec 2026 04:36:01 GMT"
+     "titre": "Zelensky addresses relationship with Trump amid tensions over war with Russia - The Washington Post",
+     "source": "The Washington Post",
+     "date": "Sun, 13 Dec 2026 05:39:22 GMT"
     },
     {
-     "titre": "Holiday ceasefire could pave way for broader peace deal within months, US envoy to NATO says - The New Voice of Ukraine",
-     "source": "The New Voice of Ukraine",
-     "date": "Sun, 13 Dec 2026 04:30:00 GMT"
+     "titre": "Russian Strikes Kill Civilians in Zaporizhzhia as Trump Says Putin Will Stop Escalation: 12 outlets compared - NewsCord",
+     "source": "NewsCord",
+     "date": "Sun, 13 Dec 2026 05:22:06 GMT"
     },
     {
-     "titre": "Ukraine war briefing: Putin agrees to holiday ceasefire and prisoner swap in ‘constructive’ Trump call - The Guardian",
-     "source": "The Guardian",
-     "date": "Sun, 13 Dec 2026 04:19:00 GMT"
+     "titre": "Russian invasion of Ukraine: Europe is on brink of war and nobody wants to admit it - The Australian",
+     "source": "The Australian",
+     "date": "Sun, 13 Dec 2026 05:19:39 GMT"
     }
    ],
    "source": "Google News"
@@ -88,29 +109,60 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 0.76,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 7,
+   "titres_24h": 54,
+   "escalade": 6,
+   "apaisement": 2,
+   "ton": 0.2,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "English Universities Face Deepening Financial Crisis as 58 Report Actual Concerns - Wisevoter",
+     "source": "Wisevoter",
+     "date": "Sun, 13 Dec 2026 05:22:00 GMT"
+    },
+    {
+     "titre": "Hormuz Crisis Cuts Deep Into Gulf Economies as Shock Spreads to the Horn of Africa - Garowe Online",
+     "source": "Garowe Online",
+     "date": "Sun, 13 Dec 2026 05:00:00 GMT"
+    },
+    {
+     "titre": "Behind India's GDP growth curtain - Fortune India",
+     "source": "Fortune India",
+     "date": "Sun, 13 Dec 2026 04:34:47 GMT"
+    },
+    {
+     "titre": "Trump: Not Thinking About Cuba Action 'Quite Yet' - Kurdistan24",
+     "source": "Kurdistan24",
+     "date": "Sun, 13 Dec 2026 04:09:20 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.5,
+   "pic_couverture": 0.61,
    "reference": "7 j",
-   "titres_6h": 9,
+   "titres_6h": 11,
    "titres_24h": 94,
-   "escalade": 1,
+   "escalade": 0,
    "apaisement": 2,
-   "ton": -0.04,
+   "ton": -0.07,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Bitcoin Bears Take a Hit: Nearly 8,000 BTC in Shorts Liquidated on Binance - Cryptonews.net",
+     "source": "Cryptonews.net",
+     "date": "Sun, 13 Dec 2026 05:30:30 GMT"
+    },
+    {
+     "titre": "SEC registered crypto exchanges in Nigeria: the first three - www.techcityng.com",
+     "source": "www.techcityng.com",
+     "date": "Sun, 13 Dec 2026 05:16:33 GMT"
+    },
     {
      "titre": "Bitcoin Selling Pressure Eases? Short Term Holder Inflows Drop 77% - TradingView",
      "source": "TradingView",
@@ -120,16 +172,6 @@
      "titre": "Bitcoin ETFs Shed $197 Million, Hedge Funds Add Shorts Again - NewsBTC",
      "source": "NewsBTC",
      "date": "Sun, 13 Dec 2026 03:42:00 GMT"
-    },
-    {
-     "titre": "Goldman Sachs (GS) Shelves Bitcoin ETF After $2.25 Billion Acquisition - Simply Wall St",
-     "source": "Simply Wall St",
-     "date": "Sun, 13 Dec 2026 03:19:47 GMT"
-    },
-    {
-     "titre": "Bitcoin Whales Stay Active Below $50,000, but Are They Buying? - TradingView",
-     "source": "TradingView",
-     "date": "Sun, 13 Dec 2026 02:18:00 GMT"
     }
    ],
    "source": "Google News"
@@ -142,14 +184,14 @@
    "titres_6h": 8,
    "titres_24h": 35,
    "escalade": 4,
-   "apaisement": 5,
-   "ton": -0.07,
+   "apaisement": 6,
+   "ton": -0.14,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Trump and Xi prepare to meet again as Nvidia fallout leaves a rockier path for US-China relations - MyNorthwest.com",
-     "source": "MyNorthwest.com",
-     "date": "Sun, 13 Dec 2026 05:06:20 GMT"
+     "titre": "Trump and Xi prepare to meet again as Nvidia fallout leaves a rockier path for US-China relations - The New Indian Express",
+     "source": "The New Indian Express",
+     "date": "Sun, 13 Dec 2026 05:16:02 GMT"
     },
     {
      "titre": "Trump and Xi to Meet as US-China Trade Tensions Persist - Sri Lanka Guardian",
@@ -162,9 +204,9 @@
      "date": "Sun, 13 Dec 2026 03:02:13 GMT"
     },
     {
-     "titre": "Brazil may break G20 consensus in Miami and line up with China, Canada on US tariffs - The Star",
-     "source": "The Star",
-     "date": "Sun, 13 Dec 2026 01:55:00 GMT"
+     "titre": "Trump-Xi meeting puts trade truce to 'final exam' - Philstar.com",
+     "source": "Philstar.com",
+     "date": "Sun, 13 Dec 2026 02:12:00 GMT"
     }
    ],
    "source": "Google News"
@@ -455,6 +497,10 @@
    {
     "t": 1797138663282,
     "c6": 8
+   },
+   {
+    "t": 1797141354818,
+    "c6": 7
    }
   ],
   "XAUUSD": [
@@ -741,6 +787,10 @@
    {
     "t": 1797138663282,
     "c6": 0
+   },
+   {
+    "t": 1797141354818,
+    "c6": 10
    }
   ],
   "EURUSD": [
@@ -1027,6 +1077,10 @@
    {
     "t": 1797138663282,
     "c6": 22
+   },
+   {
+    "t": 1797141354818,
+    "c6": 23
    }
   ],
   "GER40": [
@@ -1313,6 +1367,10 @@
    {
     "t": 1797138663282,
     "c6": 0
+   },
+   {
+    "t": 1797141354818,
+    "c6": 7
    }
   ],
   "BTCUSD": [
@@ -1599,6 +1657,10 @@
    {
     "t": 1797138663282,
     "c6": 9
+   },
+   {
+    "t": 1797141354818,
+    "c6": 11
    }
   ],
   "AUDUSD": [
@@ -1884,6 +1946,10 @@
    },
    {
     "t": 1797138663282,
+    "c6": 8
+   },
+   {
+    "t": 1797141354818,
     "c6": 8
    }
   ]
