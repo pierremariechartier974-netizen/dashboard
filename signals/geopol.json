@@ -1,18 +1,23 @@
 {
- "le": 1797179690342,
+ "le": 1797182159927,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 1.27,
+   "pic_couverture": 1.52,
    "reference": "7 j",
-   "titres_6h": 15,
+   "titres_6h": 18,
    "titres_24h": 63,
-   "escalade": 11,
+   "escalade": 12,
    "apaisement": 0,
-   "ton": 0.3,
+   "ton": 0.29,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "IRGC says five oil tankers exploded after hitting Hormuz naval mines today - Middle East Eye",
+     "source": "Middle East Eye",
+     "date": "Sun, 13 Dec 2026 16:54:00 GMT"
+    },
     {
      "titre": "Five Oil Tankers Explode in Strait of Hormuz, Iran’s IRGC Claims - Kurdistan24",
      "source": "Kurdistan24",
@@ -27,11 +32,6 @@
      "titre": "Iran’s Revolutionary Guard says 2 more oil tankers struck mines in Strait of Hormuz - Anadolu Ajansı",
      "source": "Anadolu Ajansı",
      "date": "Sun, 13 Dec 2026 16:07:53 GMT"
-    },
-    {
-     "titre": "Iran’s authorities defiant as US eyes squeezed Chinese oil exports - Al Jazeera",
-     "source": "Al Jazeera",
-     "date": "Sun, 13 Dec 2026 15:56:15 GMT"
     }
    ],
    "source": "Google News"
@@ -39,10 +39,10 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "élevé",
-   "pic_couverture": 2.54,
+   "pic_couverture": 2.37,
    "reference": "7 j",
-   "titres_6h": 18,
-   "titres_24h": 51,
+   "titres_6h": 17,
+   "titres_24h": 50,
    "escalade": 13,
    "apaisement": 2,
    "ton": 0.35,
@@ -74,15 +74,25 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.21,
+   "pic_couverture": 0.9,
    "reference": "7 j",
-   "titres_6h": 36,
-   "titres_24h": 88,
+   "titres_6h": 27,
+   "titres_24h": 87,
    "escalade": 37,
-   "apaisement": 7,
-   "ton": 0.45,
+   "apaisement": 6,
+   "ton": 0.48,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Zelenskyy: Russia Is Welcomed on the International Stage While Trying to Plunge Ukraine into Darkness - REFORM.news",
+     "source": "REFORM.news",
+     "date": "Sun, 13 Dec 2026 16:47:22 GMT"
+    },
+    {
+     "titre": "Ukraine war latest: Russia's 'most powerful' missile Sarmat enters active service, Putin claims - The Kyiv Independent",
+     "source": "The Kyiv Independent",
+     "date": "Sun, 13 Dec 2026 16:37:46 GMT"
+    },
     {
      "titre": "Events for 13 December 2026 - INSIGHT EU MONITORING",
      "source": "INSIGHT EU MONITORING",
@@ -92,16 +102,6 @@
      "titre": "Trump-Putin-Zelensky: Meetings, calls and missed chances in Russia-Ukraine war ahead of G20 - شبكة تواصل الإخبارية",
      "source": "شبكة تواصل الإخبارية",
      "date": "Sun, 13 Dec 2026 16:02:43 GMT"
-    },
-    {
-     "titre": "Canada and India reach trade deal to eliminate almost all tariffs - The Washington Post",
-     "source": "The Washington Post",
-     "date": "Sun, 13 Dec 2026 15:52:29 GMT"
-    },
-    {
-     "titre": "Ukraine hits back on battlefield while suffering under Russian strikes - Reuters",
-     "source": "Reuters",
-     "date": "Sun, 13 Dec 2026 15:43:53 GMT"
     }
    ],
    "source": "Google News"
@@ -109,15 +109,20 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 1.63,
+   "pic_couverture": 1.54,
    "reference": "7 j",
-   "titres_6h": 15,
+   "titres_6h": 14,
    "titres_24h": 59,
-   "escalade": 10,
+   "escalade": 9,
    "apaisement": 0,
-   "ton": 0.27,
+   "ton": 0.25,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Trump suggests U.S. could intervene in Cuba before end of his term - NBC News",
+     "source": "NBC News",
+     "date": "Sun, 13 Dec 2026 16:32:19 GMT"
+    },
     {
      "titre": "Zelensky urges Ukraine’s allies not to ignore escalating Russian attacks - صوت الإمارات",
      "source": "صوت الإمارات",
@@ -129,14 +134,9 @@
      "date": "Sun, 13 Dec 2026 16:02:04 GMT"
     },
     {
-     "titre": "Europe Is On the Brink of War. Nobody Wants To Admit It. - WSJ",
-     "source": "WSJ",
-     "date": "Sun, 13 Dec 2026 15:34:09 GMT"
-    },
-    {
-     "titre": "ECB Expected to Raise Interest Rates Again Amid Inflation Concerns - Ratopati",
-     "source": "Ratopati",
-     "date": "Sun, 13 Dec 2026 14:01:44 GMT"
+     "titre": "Middle East and north Africa - The Guardian",
+     "source": "The Guardian",
+     "date": "Sun, 13 Dec 2026 15:47:47 GMT"
     }
    ],
    "source": "Google News"
@@ -144,34 +144,34 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.67,
+   "pic_couverture": 1.73,
    "reference": "7 j",
-   "titres_6h": 28,
-   "titres_24h": 93,
-   "escalade": 2,
-   "apaisement": 3,
+   "titres_6h": 29,
+   "titres_24h": 95,
+   "escalade": 3,
+   "apaisement": 4,
    "ton": -0.02,
    "sens_probable": 0,
    "titres": [
     {
+     "titre": "Sanctioned Russian firm A7 swapped Moscow cash for Tether's USDT in $10 billion scheme: FT - The Block",
+     "source": "The Block",
+     "date": "Sun, 13 Dec 2026 17:01:00 GMT"
+    },
+    {
+     "titre": "Spot Bitcoin ETFs keep most of their inflows despite a roughly 60% price drop - Crypto Briefing",
+     "source": "Crypto Briefing",
+     "date": "Sun, 13 Dec 2026 16:53:37 GMT"
+    },
+    {
+     "titre": "SEC approves three crypto platforms in Nigeria - Punch Newspapers",
+     "source": "Punch Newspapers",
+     "date": "Sun, 13 Dec 2026 16:31:57 GMT"
+    },
+    {
      "titre": "Bitcoin Hits $48,360 as ETF Inflows Return Despite $2B Whale Selling - KuCoin",
      "source": "KuCoin",
      "date": "Sun, 13 Dec 2026 15:35:59 GMT"
-    },
-    {
-     "titre": "Bitcoin Retests $50,000 as Weekly ETF Flows Turn Positive for First Time in Six Weeks - TradingView",
-     "source": "TradingView",
-     "date": "Sun, 13 Dec 2026 15:25:44 GMT"
-    },
-    {
-     "titre": "BlackRock Bitcoin ETF flashes major crash signal - Finbold",
-     "source": "Finbold",
-     "date": "Sun, 13 Dec 2026 15:23:11 GMT"
-    },
-    {
-     "titre": "Bitcoin ETFs Draw $571 Million, Ending Six-Week Outflow Streak - FinanceFeeds",
-     "source": "FinanceFeeds",
-     "date": "Sun, 13 Dec 2026 14:38:46 GMT"
     }
    ],
    "source": "Google News"
@@ -179,13 +179,13 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.86,
+   "pic_couverture": 0.42,
    "reference": "7 j",
-   "titres_6h": 6,
-   "titres_24h": 33,
+   "titres_6h": 3,
+   "titres_24h": 34,
    "escalade": 10,
    "apaisement": 4,
-   "ton": 0.29,
+   "ton": 0.27,
    "sens_probable": 0,
    "titres": [
     {
@@ -204,9 +204,9 @@
      "date": "Sun, 13 Dec 2026 13:08:40 GMT"
     },
     {
-     "titre": "Beijing summons US carmakers over bill to ban Chinese cars, tech - South China Morning Post",
-     "source": "South China Morning Post",
-     "date": "Sun, 13 Dec 2026 11:06:19 GMT"
+     "titre": "Trump and Xi prepare to meet again as Nvidia fallout leaves a rockier path for US-China relations - ABC News - Breaking News, Latest News and Videos",
+     "source": "ABC News - Breaking News, Latest News and Videos",
+     "date": "Sun, 13 Dec 2026 11:15:00 GMT"
     }
    ],
    "source": "Google News"
@@ -561,6 +561,10 @@
    {
     "t": 1797179690342,
     "c6": 15
+   },
+   {
+    "t": 1797182159927,
+    "c6": 18
    }
   ],
   "XAUUSD": [
@@ -911,6 +915,10 @@
    {
     "t": 1797179690342,
     "c6": 18
+   },
+   {
+    "t": 1797182159927,
+    "c6": 17
    }
   ],
   "EURUSD": [
@@ -1261,6 +1269,10 @@
    {
     "t": 1797179690342,
     "c6": 36
+   },
+   {
+    "t": 1797182159927,
+    "c6": 27
    }
   ],
   "GER40": [
@@ -1611,6 +1623,10 @@
    {
     "t": 1797179690342,
     "c6": 15
+   },
+   {
+    "t": 1797182159927,
+    "c6": 14
    }
   ],
   "BTCUSD": [
@@ -1961,6 +1977,10 @@
    {
     "t": 1797179690342,
     "c6": 28
+   },
+   {
+    "t": 1797182159927,
+    "c6": 29
    }
   ],
   "AUDUSD": [
@@ -2311,6 +2331,10 @@
    {
     "t": 1797179690342,
     "c6": 6
+   },
+   {
+    "t": 1797182159927,
+    "c6": 3
    }
   ]
  }
