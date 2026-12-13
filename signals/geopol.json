@@ -1,16 +1,16 @@
 {
- "le": 1797192667304,
+ "le": 1797195364341,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.73,
+   "pic_couverture": 0.65,
    "reference": "7 j",
-   "titres_6h": 9,
-   "titres_24h": 52,
-   "escalade": 6,
+   "titres_6h": 8,
+   "titres_24h": 50,
+   "escalade": 5,
    "apaisement": 0,
-   "ton": 0.18,
+   "ton": 0.17,
    "sens_probable": 0,
    "titres": [
     {
@@ -38,16 +38,37 @@
   },
   "XAUUSD": {
    "nom": "Or",
-   "niveau": "normal",
-   "pic_couverture": 0.0,
+   "niveau": "élevé",
+   "pic_couverture": 2.39,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
-   "sens_probable": 0,
-   "titres": [],
+   "titres_6h": 18,
+   "titres_24h": 53,
+   "escalade": 17,
+   "apaisement": 3,
+   "ton": 0.4,
+   "sens_probable": 1,
+   "titres": [
+    {
+     "titre": "Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war - Ada Derana",
+     "source": "Ada Derana",
+     "date": "Sun, 13 Dec 2026 18:39:11 GMT"
+    },
+    {
+     "titre": "Israel’s Eisenkot seeks reset in EU relations, urges removal of sanctions proposals (EUAD) - Seeking Alpha",
+     "source": "Seeking Alpha",
+     "date": "Sun, 13 Dec 2026 18:22:26 GMT"
+    },
+    {
+     "titre": "Oil slumps as US House backs Iran war powers resolution, lifting equities and trimming yields - VT Markets",
+     "source": "VT Markets",
+     "date": "Sun, 13 Dec 2026 18:13:20 GMT"
+    },
+    {
+     "titre": "Gold Star family demands answers on Iranian attack that hit strategic U.S. position - CBS News",
+     "source": "CBS News",
+     "date": "Sun, 13 Dec 2026 18:11:28 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "EURUSD": {
@@ -57,30 +78,30 @@
    "reference": "7 j",
    "titres_6h": 20,
    "titres_24h": 82,
-   "escalade": 34,
-   "apaisement": 6,
+   "escalade": 33,
+   "apaisement": 5,
    "ton": 0.47,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Are altered allegiances affecting the Ukraine war? - Al Jazeera",
-     "source": "Al Jazeera",
-     "date": "Sun, 13 Dec 2026 19:51:06 GMT"
-    },
-    {
-     "titre": "The British-funded AI brain maximising Russian losses on the battlefield - The Times",
-     "source": "The Times",
-     "date": "Sun, 13 Dec 2026 18:45:47 GMT"
-    },
-    {
-     "titre": "Zelensky warns countries about welcoming Russia — amid Trump’s pressure for ‘deal’ with Moscow - New York Post",
+     "titre": "Trump tells Zelensky not to expect more Patriot interceptors, despite stockpiles in Europe: report - New York Post",
      "source": "New York Post",
-     "date": "Sun, 13 Dec 2026 18:02:00 GMT"
+     "date": "Sun, 13 Dec 2026 20:40:00 GMT"
     },
     {
-     "titre": "Ukraine hits back on battlefield while suffering under strikes - www.daily-sun.com",
-     "source": "www.daily-sun.com",
-     "date": "Sun, 13 Dec 2026 18:00:00 GMT"
+     "titre": "'Cannon fodder:' Kyiv calls for international action to halt Russia hiring foreign fighters - TVP World",
+     "source": "TVP World",
+     "date": "Sun, 13 Dec 2026 20:24:00 GMT"
+    },
+    {
+     "titre": "‘Putin must pay’: Zaluzhnyi calls for confiscation of frozen Russian assets - The New Voice of Ukraine",
+     "source": "The New Voice of Ukraine",
+     "date": "Sun, 13 Dec 2026 20:20:00 GMT"
+    },
+    {
+     "titre": "Russia and Ukraine to Observe Holiday Ceasefire, Undertake Prisoner Exchange - Modern Diplomacy",
+     "source": "Modern Diplomacy",
+     "date": "Sun, 13 Dec 2026 20:15:00 GMT"
     }
    ],
    "source": "Google News"
@@ -88,7 +109,7 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 1.15,
+   "pic_couverture": 1.14,
    "reference": "7 j",
    "titres_6h": 11,
    "titres_24h": 57,
@@ -98,9 +119,9 @@
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Europe’s Power Spike Week Is a Winter Warning, and Its Factories Are Already Paying - Energy News Beat",
-     "source": "Energy News Beat",
-     "date": "Sun, 13 Dec 2026 19:08:52 GMT"
+     "titre": "Italian left enters into crisis over Ukraine and puts its alliance against Meloni at risk - Demócrata",
+     "source": "Demócrata",
+     "date": "Sun, 13 Dec 2026 20:33:00 GMT"
     },
     {
      "titre": "Zelenskyy Warns Allies Against Restoring Russia International Status - Limapagi",
@@ -108,14 +129,14 @@
      "date": "Sun, 13 Dec 2026 19:08:00 GMT"
     },
     {
+     "titre": "Europe’s Power Spike Week Is a Winter Warning, and Its Factories Are Already Paying - Energy News Beat",
+     "source": "Energy News Beat",
+     "date": "Sun, 13 Dec 2026 19:04:54 GMT"
+    },
+    {
      "titre": "GPs to shoulder National Health Service crisis burden, whilst being broken under strain - World Socialist Web Site",
      "source": "World Socialist Web Site",
      "date": "Sun, 13 Dec 2026 18:05:24 GMT"
-    },
-    {
-     "titre": "Cost of living crisis? Queensland, NZ, Bali top list for Christmas travel rush - Brisbane Times",
-     "source": "Brisbane Times",
-     "date": "Sun, 13 Dec 2026 18:00:00 GMT"
     }
    ],
    "source": "Google News"
@@ -123,15 +144,20 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.28,
+   "pic_couverture": 1.04,
    "reference": "7 j",
-   "titres_6h": 22,
+   "titres_6h": 18,
    "titres_24h": 94,
-   "escalade": 4,
-   "apaisement": 2,
-   "ton": 0.04,
+   "escalade": 5,
+   "apaisement": 1,
+   "ton": 0.08,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "New Jersey Lawmakers Propose Statewide Ban on Cryptocurrency ATMs Over Fraud Losses - Wisevoter",
+     "source": "Wisevoter",
+     "date": "Sun, 13 Dec 2026 20:21:00 GMT"
+    },
     {
      "titre": "Behind the Crypto Holdings of 317 Institutional Investors - Coindoo",
      "source": "Coindoo",
@@ -146,11 +172,6 @@
      "titre": "Goldman Sachs Withdraws Bitcoin Premium Income ETF Days Before Launch - PrimeXBT",
      "source": "PrimeXBT",
      "date": "Sun, 13 Dec 2026 19:01:41 GMT"
-    },
-    {
-     "titre": "Goldman Sachs Withdraws Bitcoin ETF After Seven Effective-Date Delays - www.tokenpost.com",
-     "source": "www.tokenpost.com",
-     "date": "Sun, 13 Dec 2026 18:41:55 GMT"
     }
    ],
    "source": "Google News"
@@ -158,15 +179,20 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.83,
+   "pic_couverture": 0.97,
    "reference": "7 j",
-   "titres_6h": 6,
+   "titres_6h": 7,
    "titres_24h": 35,
    "escalade": 11,
    "apaisement": 4,
    "ton": 0.39,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "U.S. LNG Orders, Warship Cooperation Offer South Korean Shipbuilders Two Q1 2027 Tailwinds - 파이낸셜뉴스",
+     "source": "파이낸셜뉴스",
+     "date": "Sun, 13 Dec 2026 20:29:00 GMT"
+    },
     {
      "titre": "China spent as much as $5 trillion in recent years to give its companies a competitive edge - Fortune",
      "source": "Fortune",
@@ -175,17 +201,12 @@
     {
      "titre": "U.S. and Chinese Leaders Meet Again as Trade Truce Nears Expiry - 조선일보",
      "source": "조선일보",
-     "date": "Sun, 13 Dec 2026 18:45:00 GMT"
+     "date": "Sun, 13 Dec 2026 18:54:47 GMT"
     },
     {
      "titre": "Trade, war and AI: The big issues facing world leaders at the G20 this week - SBS",
      "source": "SBS",
      "date": "Sun, 13 Dec 2026 18:39:05 GMT"
-    },
-    {
-     "titre": "Ministers consider big UK tariffs on Chinese cars - The Times",
-     "source": "The Times",
-     "date": "Sun, 13 Dec 2026 17:51:41 GMT"
     }
    ],
    "source": "Google News"
@@ -560,6 +581,10 @@
    {
     "t": 1797192667304,
     "c6": 9
+   },
+   {
+    "t": 1797195364341,
+    "c6": 8
    }
   ],
   "XAUUSD": [
@@ -930,6 +955,10 @@
    {
     "t": 1797192667304,
     "c6": 0
+   },
+   {
+    "t": 1797195364341,
+    "c6": 18
    }
   ],
   "EURUSD": [
@@ -1299,6 +1328,10 @@
    },
    {
     "t": 1797192667304,
+    "c6": 20
+   },
+   {
+    "t": 1797195364341,
     "c6": 20
    }
   ],
@@ -1670,6 +1703,10 @@
    {
     "t": 1797192667304,
     "c6": 11
+   },
+   {
+    "t": 1797195364341,
+    "c6": 11
    }
   ],
   "BTCUSD": [
@@ -2040,6 +2077,10 @@
    {
     "t": 1797192667304,
     "c6": 22
+   },
+   {
+    "t": 1797195364341,
+    "c6": 18
    }
   ],
   "AUDUSD": [
@@ -2410,6 +2451,10 @@
    {
     "t": 1797192667304,
     "c6": 6
+   },
+   {
+    "t": 1797195364341,
+    "c6": 7
    }
   ]
  }
