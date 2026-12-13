@@ -27,6 +27,12 @@ while [ $(( $(date +%s) - DEBUT )) -lt $DUREE ]; do
   if [ $(( $(date +%s) - GEO_T )) -ge 2400 ] && [ $(( $(date +%s) - ${DERNIER_GEO:-0} )) -ge 1500 ]; then
     gh workflow run geopol.yml --ref main -R "$GITHUB_REPOSITORY" >/dev/null 2>&1 && DERNIER_GEO=$(date +%s)
   fi
+  # apprentissage du samedi : relancé si le cron GitHub ne l'a pas fait (samedi après 19 h 45 UTC ou dimanche, dernier backtest de plus de 6 jours)
+  BT_T=$(python -c "import json,datetime;print(int(datetime.datetime.fromisoformat(json.load(open('signals/backtest.json'))['genere_le'].replace('Z','+00:00')).timestamp()))" 2>/dev/null || echo 0)
+  J=$(date -u +%u); HM=$(date -u +%H%M)
+  if { [ "$J" = 7 ] || { [ "$J" = 6 ] && [ "$HM" -ge 1945 ]; }; } && [ $(( $(date +%s) - BT_T )) -ge 518400 ] && [ -z "${BT_LANCE:-}" ]; then
+    gh workflow run backtest.yml --ref main -R "$GITHUB_REPOSITORY" >/dev/null 2>&1 && BT_LANCE=1
+  fi
   # attend le prochain multiple de 5 minutes (+20 s pour laisser les bougies se clôturer)
   MAINTENANT=$(date +%s); PROCHAIN=$(( (MAINTENANT / 300 + 1) * 300 + 20 ))
   sleep $(( PROCHAIN - MAINTENANT ))

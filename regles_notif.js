@@ -31,10 +31,28 @@ if (plus.length || moins.length) {
     `   Période de test : anciennes ${R((c.regles_precedentes || {}).r_moyen)} (${(c.regles_precedentes || {}).n ?? '?'} trades), nouvelles ${R((c.regles_proposees || {}).r_moyen)} (${(c.regles_proposees || {}).n ?? '?'} trades).`);
 }
 
-const texte = lignes.length ? `🧠 Apprentissage : ${lignes.length} règle(s) modifiée(s) par le backtest\n\n${lignes.join('\n\n')}\n\nAppliqué dès le prochain scan. Si tu n'es pas d'accord, dis-le-moi et on revient en arrière.` : null;
+/* bilan de la semaine, envoyé chaque samedi même si aucune règle ne change */
+const bilan = (() => {
+  const L = [], f = x => x == null ? '—' : String(x).replace('.', ',');
+  const P = REP.periode || {}, E = REP.echantillons || {};
+  L.push(`📚 Données : ${E.utilisables ?? '?'} setups analysés du ${P.debut || '?'} au ${P.fin || '?'} (dont ${E.signaux_reels ?? 0} signaux réels du bot).`);
+  const Q = (REP.sorties || {}).qualite || {}, rq = k => Q[k] && Q[k].r_moyen;
+  if (Q.n) L.push(`🎯 Setups qualité (4-5★, FVG, sens H4, sans obstacle majeur) : ${Q.n} trades · gestion actuelle (BE 1,5R, TP1 2R, suivi) ${R(rq('suivi_be15'))} par trade · TP fixe 2R ${R(rq('fixe2'))}.`);
+  const A = REP.par_actif || {}, act = Object.entries(A).filter(([, v]) => v.direct && v.direct.n).sort((x, y) => y[1].direct.r_moyen - x[1].direct.r_moyen);
+  if (act.length) L.push('📊 Par actif (setups retenus) : ' + act.map(([k, v]) => `${k} ${R(v.direct.r_moyen)} (${v.direct.n})`).join(' · '));
+  const V = (REP.liquidite || {}).variantes || {}; if (Object.keys(V).length) L.push(`💧 Liquidité collée au stop : attendre le sweep ${R(V.attendre_sweep)} · stop au-delà ${R(V.stop_au_dela)} · rien ${R(V.rien)} → règle : « ${LIQ[B.gestion_liquidite] || B.gestion_liquidite} ».`);
+  const C = REP.contre_tendance; if (C) L.push(`↩️ Contre-tendance : ${C.reels.n} trade(s) réel(s) ${R(C.reels.r_moyen)} · backtest gestion rapide ${R(C.backtest.gestion_rapide)} contre ${R(C.backtest.gestion_longue)} en gestion longue (${C.backtest.n}) → ${C.actif ? 'gardée' : 'coupée'}${C.reels.n < 30 ? ` (décision à 30 trades réels)` : ''}.`);
+  try { const H = JSON.parse(fs.readFileSync(path.join('signals', 'history.json'), 'utf8')).filter(x => x.statut === 'clos' && isFinite(x.r) && (x.clos_le || x.t) > Date.now() - 7 * 864e5);
+    if (H.length) { const tot = H.reduce((s, x) => s + x.r, 0), g = H.filter(x => x.r > 0).length; L.push(`🗓️ Semaine écoulée (signaux du bot) : ${H.length} trade(s) clôturé(s), ${g} gagnant(s), total ${R(tot)} — ${H.map(x => `${x.symbole} ${x.sens.toLowerCase()} ${R(x.r)}`).join(', ')}.`); }
+    else L.push('🗓️ Semaine écoulée : aucun trade du bot clôturé.'); } catch (e) { }
+  const T = (REP.regles || {}).comparaison_test; if (!lignes.length && T && T.regles_proposees) L.push(`🔬 Nouvelles conditions testées : ${R(T.regles_proposees.r_moyen)} (${T.regles_proposees.n}) contre ${R(T.regles_precedentes.r_moyen)} (${T.regles_precedentes.n}) avec les règles actuelles → règles actuelles conservées.`);
+  return L.join('\n');
+})();
+const texte = lignes.length
+  ? `🧠 Apprentissage du samedi : ${lignes.length} règle(s) modifiée(s)\n\n${lignes.join('\n\n')}\n\nAppliqué dès le prochain scan. Si tu n'es pas d'accord, dis-le-moi et on revient en arrière.\n\n${bilan}`
+  : `🧠 Apprentissage du samedi : aucune règle modifiée, la méthode actuelle reste la meilleure.\n\n${bilan}`;
 module.exports = { texte };
 if (require.main === module) (async () => {
-  if (!texte) return console.log('Aucune règle modifiée.');
   console.log(texte);
   const tok = process.env.TELEGRAM_TOKEN, f = path.join('signals', 'telegram_chat.txt'), chat = process.env.TELEGRAM_CHAT_ID || (fs.existsSync(f) ? fs.readFileSync(f, 'utf8').trim() : '');
   if (!tok || !chat) return console.error('[telegram] pas de token ou de chat');
