@@ -1,18 +1,23 @@
 {
- "le": 1797119767773,
+ "le": 1797122459269,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.73,
+   "pic_couverture": 0.48,
    "reference": "7 j",
-   "titres_6h": 9,
+   "titres_6h": 6,
    "titres_24h": 61,
    "escalade": 21,
    "apaisement": 1,
    "ton": 0.57,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "US extends sanctions waiver for Russian-owned Serbian oil firm - Business Recorder",
+     "source": "Business Recorder",
+     "date": "Sat, 12 Dec 2026 23:57:58 GMT"
+    },
     {
      "titre": "The Houthis claim attacks on an oil pipeline, the port of Jeddah, and other Saudi targets - Demócrata",
      "source": "Demócrata",
@@ -27,11 +32,6 @@
      "titre": "Iran reports explosions and fires involving oil tankers in Strait of Hormuz - News On AIR",
      "source": "News On AIR",
      "date": "Sat, 12 Dec 2026 19:40:52 GMT"
-    },
-    {
-     "titre": "Supertanker with 2 million barrels of oil severely damaged in Hormuz - 1News.az",
-     "source": "1News.az",
-     "date": "Sat, 12 Dec 2026 19:40:44 GMT"
     }
    ],
    "source": "Google News"
@@ -39,15 +39,20 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.19,
+   "pic_couverture": 0.89,
    "reference": "7 j",
-   "titres_6h": 8,
-   "titres_24h": 47,
-   "escalade": 13,
+   "titres_6h": 6,
+   "titres_24h": 46,
+   "escalade": 12,
    "apaisement": 1,
-   "ton": 0.52,
+   "ton": 0.55,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "US extends sanctions waiver for Russian-owned Serbian oil firm - Business Recorder",
+     "source": "Business Recorder",
+     "date": "Sat, 12 Dec 2026 23:57:58 GMT"
+    },
     {
      "titre": "Iran war raises costs for Americans at gas stations and grocery stores - Crypto Briefing",
      "source": "Crypto Briefing",
@@ -62,11 +67,6 @@
      "titre": "Oil falls over 5pc after US House vote to curb Iran war, Netanyahu ouster - Herald.co.zw",
      "source": "Herald.co.zw",
      "date": "Sat, 12 Dec 2026 22:01:47 GMT"
-    },
-    {
-     "titre": "Brent crude slides as inventories rise and geopolitical risk premium eases - www.equiti.com",
-     "source": "www.equiti.com",
-     "date": "Sat, 12 Dec 2026 19:19:38 GMT"
     }
    ],
    "source": "Google News"
@@ -74,15 +74,20 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.83,
+   "pic_couverture": 0.67,
    "reference": "7 j",
-   "titres_6h": 26,
+   "titres_6h": 21,
    "titres_24h": 99,
    "escalade": 38,
-   "apaisement": 18,
-   "ton": 0.29,
+   "apaisement": 15,
+   "ton": 0.36,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Car bomb kills Ukrainian military officers in Kyiv - The Washington Post",
+     "source": "The Washington Post",
+     "date": "Sun, 13 Dec 2026 00:34:20 GMT"
+    },
     {
      "titre": "Trump says war in Ukraine needs to end, confident Putin will stop escalations - CBS News",
      "source": "CBS News",
@@ -97,11 +102,6 @@
      "titre": "Ukraine News Today: Breaking Updates & Live Coverage - December 13, 2026 from Kyiv Post - Kyiv Post",
      "source": "Kyiv Post",
      "date": "Sat, 12 Dec 2026 23:04:33 GMT"
-    },
-    {
-     "titre": "Car bomb kills Ukrainian military officers in Kyiv - The Washington Post",
-     "source": "The Washington Post",
-     "date": "Sat, 12 Dec 2026 23:04:20 GMT"
     }
    ],
    "source": "Google News"
@@ -109,34 +109,34 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 1.4,
+   "pic_couverture": 1.04,
    "reference": "7 j",
-   "titres_6h": 12,
-   "titres_24h": 55,
-   "escalade": 10,
+   "titres_6h": 9,
+   "titres_24h": 56,
+   "escalade": 12,
    "apaisement": 2,
-   "ton": 0.31,
+   "ton": 0.33,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "The Lamps Are Going Out All Over Europe - Power Line",
+     "source": "Power Line",
+     "date": "Sun, 13 Dec 2026 00:15:36 GMT"
+    },
+    {
+     "titre": "Russian forces increased Kherson attacks by up to 30% after Oleshky humanitarian ceasefire, Zelensky says - The Kyiv Independent",
+     "source": "The Kyiv Independent",
+     "date": "Sat, 12 Dec 2026 22:45:17 GMT"
+    },
+    {
+     "titre": "Putin must accept that Russia is not winning in Ukraine, British PM says - The New Voice of Ukraine",
+     "source": "The New Voice of Ukraine",
+     "date": "Sat, 12 Dec 2026 22:24:00 GMT"
+    },
     {
      "titre": "Private dinner with Xi Jinping and meeting with Erdoğan – Trump’s G20 agenda - www.dukagjini.com",
      "source": "www.dukagjini.com",
      "date": "Sat, 12 Dec 2026 22:15:43 GMT"
-    },
-    {
-     "titre": "Super Imperialism Found the Wrong Readers` - Michael Hudson",
-     "source": "Michael Hudson",
-     "date": "Sat, 12 Dec 2026 20:29:01 GMT"
-    },
-    {
-     "titre": "NATO’s Energy Security and the Cost of Canadian Hydrogen – NAOC - NATO Association",
-     "source": "NATO Association",
-     "date": "Sat, 12 Dec 2026 20:20:04 GMT"
-    },
-    {
-     "titre": "Massive protests in Germany against the AfD, calls for review of party ban - dukagjini.com",
-     "source": "dukagjini.com",
-     "date": "Sat, 12 Dec 2026 20:00:40 GMT"
     }
    ],
    "source": "Google News"
@@ -144,15 +144,25 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.62,
+   "pic_couverture": 0.61,
    "reference": "7 j",
    "titres_6h": 11,
-   "titres_24h": 97,
+   "titres_24h": 96,
    "escalade": 1,
    "apaisement": 2,
    "ton": -0.03,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Bitcoin Price Prediction: Where Will BTC Finish 2026? - Coinpaper",
+     "source": "Coinpaper",
+     "date": "Sun, 13 Dec 2026 00:29:08 GMT"
+    },
+    {
+     "titre": "XRP vs. Bitcoin ETFs: Which Crypto Is Losing Institutional Support Faster? - Coinpaper",
+     "source": "Coinpaper",
+     "date": "Sun, 13 Dec 2026 00:24:08 GMT"
+    },
     {
      "titre": "US spot Bitcoin ETFs took in $571 million this week. Fidelity alone drew $606 million - CryptoSlate",
      "source": "CryptoSlate",
@@ -162,16 +172,6 @@
      "titre": "Fidelity's FBTC Led $197.2 Million in Bitcoin (BTC) ETF Outflows on Friday - Cryptonews.net",
      "source": "Cryptonews.net",
      "date": "Sat, 12 Dec 2026 22:01:48 GMT"
-    },
-    {
-     "titre": "Bitcoin down about 45% in 2026 as gold slides roughly 14% - TradingView",
-     "source": "TradingView",
-     "date": "Sat, 12 Dec 2026 21:49:14 GMT"
-    },
-    {
-     "titre": "Could XRP Ever Be as Big as Bitcoin? - 24/7 Wall St.",
-     "source": "24/7 Wall St.",
-     "date": "Sat, 12 Dec 2026 21:03:00 GMT"
     }
    ],
    "source": "Google News"
@@ -179,15 +179,25 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.74,
+   "pic_couverture": 0.89,
    "reference": "7 j",
-   "titres_6h": 5,
-   "titres_24h": 37,
+   "titres_6h": 6,
+   "titres_24h": 36,
    "escalade": 5,
-   "apaisement": 4,
-   "ton": 0.08,
+   "apaisement": 5,
+   "ton": 0.0,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Canada and India reach free trade deal as Modi echoes Carney’s Davos message - PBS",
+     "source": "PBS",
+     "date": "Sun, 13 Dec 2026 00:07:00 GMT"
+    },
+    {
+     "titre": "Businesses keen on steadier trade ties - China Daily Global Edition",
+     "source": "China Daily Global Edition",
+     "date": "Sat, 12 Dec 2026 23:57:16 GMT"
+    },
     {
      "titre": "US sees no grand trade bargain with China - The Hans India",
      "source": "The Hans India",
@@ -197,16 +207,6 @@
      "titre": "Trump to Host Xi at Florida G20 as U.S.-China Trade Truce Nears Deadline - www.tokenpost.com",
      "source": "www.tokenpost.com",
      "date": "Sat, 12 Dec 2026 20:34:00 GMT"
-    },
-    {
-     "titre": "Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit - CNBC",
-     "source": "CNBC",
-     "date": "Sat, 12 Dec 2026 20:28:14 GMT"
-    },
-    {
-     "titre": "Trump to sign trade deal with Vietnam during G20 summit, White House says - WTVB",
-     "source": "WTVB",
-     "date": "Sat, 12 Dec 2026 19:10:29 GMT"
     }
    ],
    "source": "Google News"
@@ -465,6 +465,10 @@
    {
     "t": 1797119767773,
     "c6": 9
+   },
+   {
+    "t": 1797122459269,
+    "c6": 6
    }
   ],
   "XAUUSD": [
@@ -719,6 +723,10 @@
    {
     "t": 1797119767773,
     "c6": 8
+   },
+   {
+    "t": 1797122459269,
+    "c6": 6
    }
   ],
   "EURUSD": [
@@ -973,6 +981,10 @@
    {
     "t": 1797119767773,
     "c6": 26
+   },
+   {
+    "t": 1797122459269,
+    "c6": 21
    }
   ],
   "GER40": [
@@ -1227,6 +1239,10 @@
    {
     "t": 1797119767773,
     "c6": 12
+   },
+   {
+    "t": 1797122459269,
+    "c6": 9
    }
   ],
   "BTCUSD": [
@@ -1480,6 +1496,10 @@
    },
    {
     "t": 1797119767773,
+    "c6": 11
+   },
+   {
+    "t": 1797122459269,
     "c6": 11
    }
   ],
@@ -1735,6 +1755,10 @@
    {
     "t": 1797119767773,
     "c6": 5
+   },
+   {
+    "t": 1797122459269,
+    "c6": 6
    }
   ]
  }
