@@ -1,53 +1,37 @@
 {
- "le": 1797200763792,
+ "le": 1797203464138,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.48,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 6,
-   "titres_24h": 51,
-   "escalade": 4,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
    "apaisement": 0,
-   "ton": 0.17,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Two more oil tankers on fire after striking mines in Strait of Hormuz: IRGC - نورنیوز",
-     "source": "نورنیوز",
-     "date": "Sun, 13 Dec 2026 18:37:51 GMT"
-    },
-    {
-     "titre": "Iran’s IRGC says three ‘violating’ oil tankers explode after hitting mines in Strait of Hormuz - Social News XYZ",
-     "source": "Social News XYZ",
-     "date": "Sun, 13 Dec 2026 18:06:48 GMT"
-    },
-    {
-     "titre": "IRGC Says Three Oil Tankers Exploded After Striking Naval Mines In Strait Of Hormuz: 22 outlets compared - NewsCord",
-     "source": "NewsCord",
-     "date": "Sun, 13 Dec 2026 17:13:10 GMT"
-    },
-    {
-     "titre": "IRGC says five oil tankers exploded after hitting Hormuz naval mines today - Middle East Eye",
-     "source": "Middle East Eye",
-     "date": "Sun, 13 Dec 2026 16:54:00 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "XAUUSD": {
    "nom": "Or",
-   "niveau": "élevé",
-   "pic_couverture": 1.81,
+   "niveau": "normal",
+   "pic_couverture": 1.65,
    "reference": "7 j",
-   "titres_6h": 14,
-   "titres_24h": 54,
+   "titres_6h": 13,
+   "titres_24h": 53,
    "escalade": 15,
-   "apaisement": 5,
-   "ton": 0.28,
-   "sens_probable": 1,
+   "apaisement": 4,
+   "ton": 0.32,
+   "sens_probable": 0,
    "titres": [
+    {
+     "titre": "The US Dollar vs. China’s Yuan: Is the Global Monetary Order Changing? - Modern Diplomacy",
+     "source": "Modern Diplomacy",
+     "date": "Sun, 13 Dec 2026 23:00:05 GMT"
+    },
     {
      "titre": "War, trade, and the AI threat: What to expect from this week's G20 summit - explainer - The Jerusalem Post",
      "source": "The Jerusalem Post",
@@ -59,14 +43,9 @@
      "date": "Sun, 13 Dec 2026 21:55:03 GMT"
     },
     {
-     "titre": "Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war - Ada Derana",
-     "source": "Ada Derana",
-     "date": "Sun, 13 Dec 2026 18:39:11 GMT"
-    },
-    {
-     "titre": "Israel’s Eisenkot seeks reset in EU relations, urges removal of sanctions proposals (EUAD) - Seeking Alpha",
-     "source": "Seeking Alpha",
-     "date": "Sun, 13 Dec 2026 18:22:26 GMT"
+     "titre": "Burnham Will Confront Putin at G20 and Risk Showdown With Trump - Livemint",
+     "source": "Livemint",
+     "date": "Sun, 13 Dec 2026 20:27:28 GMT"
     }
    ],
    "source": "Google News"
@@ -74,34 +53,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.71,
+   "pic_couverture": 0.81,
    "reference": "7 j",
-   "titres_6h": 22,
-   "titres_24h": 82,
-   "escalade": 30,
-   "apaisement": 6,
-   "ton": 0.45,
+   "titres_6h": 25,
+   "titres_24h": 80,
+   "escalade": 29,
+   "apaisement": 4,
+   "ton": 0.54,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Putin warns Europe, touts ‘Satan 2’ nuclear missile on ‘combat duty’ as leaders arrive for G20 - WFIW",
-     "source": "WFIW",
-     "date": "Sun, 13 Dec 2026 21:30:39 GMT"
+     "titre": "Ukraine News Today: Breaking Updates & Live Coverage - December 14, 2026 from Kyiv Post - Kyiv Post",
+     "source": "Kyiv Post",
+     "date": "Sun, 13 Dec 2026 23:03:01 GMT"
     },
     {
-     "titre": "Germany urges China to use its leverage over Putin to end Russia’s war on Ukraine - The New Voice of Ukraine",
-     "source": "The New Voice of Ukraine",
-     "date": "Sun, 13 Dec 2026 21:10:00 GMT"
+     "titre": "Trump and Zelensky Clash Again as Ukraine Funding Nears $200 Billion - The South Shore Press",
+     "source": "The South Shore Press",
+     "date": "Sun, 13 Dec 2026 22:55:19 GMT"
     },
     {
-     "titre": "Ex-Serbian president sees no quick end to Ukraine war - Fox News",
-     "source": "Fox News",
-     "date": "Sun, 13 Dec 2026 21:09:38 GMT"
+     "titre": "Russia has accelerated its air war against Ukraine, and air defenses are unable to adapt to new threats in time – Le Monde - Українські Національні Новини (УНН)",
+     "source": "Українські Національні Новини (УНН)",
+     "date": "Sun, 13 Dec 2026 22:37:40 GMT"
     },
     {
-     "titre": "CEO of Russia's sanctioned sovereign wealth fund positive on Ukraine talks and Trump plan - www.thenationalnews.com",
-     "source": "www.thenationalnews.com",
-     "date": "Sun, 13 Dec 2026 21:00:50 GMT"
+     "titre": "Inside Russia’s State-Sponsored Death Cult: The Dead Young Men Are Teaching the Next Generation - The Baltic Sentinel",
+     "source": "The Baltic Sentinel",
+     "date": "Sun, 13 Dec 2026 22:28:28 GMT"
     }
    ],
    "source": "Google News"
@@ -109,34 +88,34 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 1.03,
+   "pic_couverture": 1.23,
    "reference": "7 j",
-   "titres_6h": 10,
+   "titres_6h": 12,
    "titres_24h": 57,
-   "escalade": 7,
-   "apaisement": 0,
-   "ton": 0.24,
+   "escalade": 9,
+   "apaisement": 1,
+   "ton": 0.29,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "The Vigilant // SITREP Index 41 Guarded · De-escalating - Buttondown",
+     "source": "Buttondown",
+     "date": "Sun, 13 Dec 2026 22:57:34 GMT"
+    },
     {
      "titre": "Ten reasons why the new year will be both fearful and cheerful – weekly briefing - Counterfire",
      "source": "Counterfire",
      "date": "Sun, 13 Dec 2026 21:55:40 GMT"
     },
     {
+     "titre": "Europe Is On the Brink of War. Nobody Wants To Admit It. - WSJ",
+     "source": "WSJ",
+     "date": "Sun, 13 Dec 2026 21:46:09 GMT"
+    },
+    {
      "titre": "Milwaukee mosque attack result of 'normalization of bigotry': Mamdani - Anadolu Ajansı",
      "source": "Anadolu Ajansı",
      "date": "Sun, 13 Dec 2026 20:56:49 GMT"
-    },
-    {
-     "titre": "Italian left enters into crisis over Ukraine and puts its alliance against Meloni at risk - Demócrata",
-     "source": "Demócrata",
-     "date": "Sun, 13 Dec 2026 20:33:00 GMT"
-    },
-    {
-     "titre": "Zelenskyy Warns Allies Against Restoring Russia International Status - Limapagi",
-     "source": "Limapagi",
-     "date": "Sun, 13 Dec 2026 19:08:00 GMT"
     }
    ],
    "source": "Google News"
@@ -144,15 +123,25 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.8,
+   "pic_couverture": 0.85,
    "reference": "7 j",
-   "titres_6h": 14,
+   "titres_6h": 15,
    "titres_24h": 95,
    "escalade": 5,
    "apaisement": 1,
    "ton": 0.09,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Crypto Market Today, Dec. 13: Bitcoin Hovers Near $48,000 as Historic 10-Week Losing Streak Looms - The Globe and Mail",
+     "source": "The Globe and Mail",
+     "date": "Sun, 13 Dec 2026 22:29:18 GMT"
+    },
+    {
+     "titre": "Bitcoin Clings to $48,000 as ETF Buying Returns, Whales Unload $2 Billion - BigGo Finance",
+     "source": "BigGo Finance",
+     "date": "Sun, 13 Dec 2026 22:05:00 GMT"
+    },
     {
      "titre": "Cryptohack Roundup: Race to Upgrade Cryptography - BankInfoSecurity",
      "source": "BankInfoSecurity",
@@ -162,16 +151,6 @@
      "titre": "BTC NTA 11-12-2026 $1.89045 - BusinessDesk",
      "source": "BusinessDesk",
      "date": "Sun, 13 Dec 2026 21:12:35 GMT"
-    },
-    {
-     "titre": "Bitcoin ETF outflows as price stays below $50,000 - Startup Fortune",
-     "source": "Startup Fortune",
-     "date": "Sun, 13 Dec 2026 20:59:32 GMT"
-    },
-    {
-     "titre": "New Jersey Lawmakers Propose Statewide Ban on Cryptocurrency ATMs Over Fraud Losses - Wisevoter",
-     "source": "Wisevoter",
-     "date": "Sun, 13 Dec 2026 20:21:00 GMT"
     }
    ],
    "source": "Google News"
@@ -179,15 +158,36 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 1.26,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 9,
+   "titres_24h": 32,
+   "escalade": 5,
+   "apaisement": 4,
+   "ton": 0.08,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "US-China trade breakthrough ‘unlikely’ at G20, Xi-Trump meeting, companies say - South China Morning Post",
+     "source": "South China Morning Post",
+     "date": "Sun, 13 Dec 2026 21:48:20 GMT"
+    },
+    {
+     "titre": "DW News. . What if cars on European roads could be controlled remotely from China or the US? Brussels has unveiled new proposals to reduce Europe's dependence on foreign products and give it more trade leverage. #dwbusiness - Facebook",
+     "source": "Facebook",
+     "date": "Sun, 13 Dec 2026 21:15:56 GMT"
+    },
+    {
+     "titre": "Economist exposes hidden cost of Trump’s stock play and China deal - AlterNet",
+     "source": "AlterNet",
+     "date": "Sun, 13 Dec 2026 21:06:00 GMT"
+    },
+    {
+     "titre": "U.S. LNG Orders, Warship Cooperation Offer South Korean Shipbuilders Two Q1 2027 Tailwinds - 파이낸셜뉴스",
+     "source": "파이낸셜뉴스",
+     "date": "Sun, 13 Dec 2026 20:29:00 GMT"
+    }
+   ],
    "source": "Google News"
   }
  },
@@ -572,6 +572,10 @@
    {
     "t": 1797200763792,
     "c6": 6
+   },
+   {
+    "t": 1797203464138,
+    "c6": 0
    }
   ],
   "XAUUSD": [
@@ -954,6 +958,10 @@
    {
     "t": 1797200763792,
     "c6": 14
+   },
+   {
+    "t": 1797203464138,
+    "c6": 13
    }
   ],
   "EURUSD": [
@@ -1336,6 +1344,10 @@
    {
     "t": 1797200763792,
     "c6": 22
+   },
+   {
+    "t": 1797203464138,
+    "c6": 25
    }
   ],
   "GER40": [
@@ -1718,6 +1730,10 @@
    {
     "t": 1797200763792,
     "c6": 10
+   },
+   {
+    "t": 1797203464138,
+    "c6": 12
    }
   ],
   "BTCUSD": [
@@ -2100,6 +2116,10 @@
    {
     "t": 1797200763792,
     "c6": 14
+   },
+   {
+    "t": 1797203464138,
+    "c6": 15
    }
   ],
   "AUDUSD": [
@@ -2482,6 +2502,10 @@
    {
     "t": 1797200763792,
     "c6": 0
+   },
+   {
+    "t": 1797203464138,
+    "c6": 9
    }
   ]
  }
