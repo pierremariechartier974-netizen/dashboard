@@ -1,18 +1,23 @@
 {
- "le": 1797179160350,
+ "le": 1797179690342,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 1.36,
+   "pic_couverture": 1.27,
    "reference": "7 j",
-   "titres_6h": 16,
-   "titres_24h": 64,
-   "escalade": 13,
+   "titres_6h": 15,
+   "titres_24h": 63,
+   "escalade": 11,
    "apaisement": 0,
-   "ton": 0.34,
+   "ton": 0.3,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Five Oil Tankers Explode in Strait of Hormuz, Iran’s IRGC Claims - Kurdistan24",
+     "source": "Kurdistan24",
+     "date": "Sun, 13 Dec 2026 16:30:00 GMT"
+    },
     {
      "titre": "Iran claims explosions on three oil tankers in Strait of Hormuz - Daily Observer",
      "source": "Daily Observer",
@@ -27,11 +32,6 @@
      "titre": "Iran’s authorities defiant as US eyes squeezed Chinese oil exports - Al Jazeera",
      "source": "Al Jazeera",
      "date": "Sun, 13 Dec 2026 15:56:15 GMT"
-    },
-    {
-     "titre": "Four sent to jail over crude bomb attack on Asif Mahmud’s car - Daily Sun",
-     "source": "Daily Sun",
-     "date": "Sun, 13 Dec 2026 14:27:16 GMT"
     }
    ],
    "source": "Google News"
@@ -39,19 +39,24 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "élevé",
-   "pic_couverture": 2.55,
+   "pic_couverture": 2.54,
    "reference": "7 j",
    "titres_6h": 18,
    "titres_24h": 51,
-   "escalade": 12,
+   "escalade": 13,
    "apaisement": 2,
-   "ton": 0.33,
+   "ton": 0.35,
    "sens_probable": 1,
    "titres": [
     {
      "titre": "The Pendulum of Tenet: Why Christopher Nolan’s Spy Thriller Is Really About the War Between Past and Future - Vocal",
      "source": "Vocal",
      "date": "Sun, 13 Dec 2026 16:23:38 GMT"
+    },
+    {
+     "titre": "The Geopolitical Blind Spot In The West’s AI And Clean-Energy Nuclear Push - Forbes",
+     "source": "Forbes",
+     "date": "Sun, 13 Dec 2026 16:13:12 GMT"
     },
     {
      "titre": "New York Jewelers Accused of Evading Duty on $120M of Imports - Rapaport",
@@ -62,11 +67,6 @@
      "titre": "A surprise Christmas visitor for a nation at war | Holy Cow! History - Lompoc Record",
      "source": "Lompoc Record",
      "date": "Sun, 13 Dec 2026 15:00:00 GMT"
-    },
-    {
-     "titre": "Dollar departed from its safe-haven pattern after Trump’s tariff announcement - CEO Magazyn",
-     "source": "CEO Magazyn",
-     "date": "Sun, 13 Dec 2026 14:36:47 GMT"
     }
    ],
    "source": "Google News"
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.15,
+   "pic_couverture": 1.21,
    "reference": "7 j",
-   "titres_6h": 34,
-   "titres_24h": 87,
-   "escalade": 36,
-   "apaisement": 8,
-   "ton": 0.42,
+   "titres_6h": 36,
+   "titres_24h": 88,
+   "escalade": 37,
+   "apaisement": 7,
+   "ton": 0.45,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Events for 13 December 2026 - INSIGHT EU MONITORING",
+     "source": "INSIGHT EU MONITORING",
+     "date": "Sun, 13 Dec 2026 16:34:22 GMT"
+    },
     {
      "titre": "Trump-Putin-Zelensky: Meetings, calls and missed chances in Russia-Ukraine war ahead of G20 - شبكة تواصل الإخبارية",
      "source": "شبكة تواصل الإخبارية",
      "date": "Sun, 13 Dec 2026 16:02:43 GMT"
     },
     {
+     "titre": "Canada and India reach trade deal to eliminate almost all tariffs - The Washington Post",
+     "source": "The Washington Post",
+     "date": "Sun, 13 Dec 2026 15:52:29 GMT"
+    },
+    {
      "titre": "Ukraine hits back on battlefield while suffering under Russian strikes - Reuters",
      "source": "Reuters",
      "date": "Sun, 13 Dec 2026 15:43:53 GMT"
-    },
-    {
-     "titre": "G20 must remember Russia is the ‘aggressor’ in Ukraine, says Zelensky - Free Malaysia Today",
-     "source": "Free Malaysia Today",
-     "date": "Sun, 13 Dec 2026 15:18:01 GMT"
-    },
-    {
-     "titre": "Canada and India reach trade deal to eliminate almost all tariffs - The Washington Post",
-     "source": "The Washington Post",
-     "date": "Sun, 13 Dec 2026 15:02:03 GMT"
     }
    ],
    "source": "Google News"
@@ -109,13 +109,13 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 1.33,
+   "pic_couverture": 1.63,
    "reference": "7 j",
-   "titres_6h": 12,
-   "titres_24h": 60,
-   "escalade": 9,
+   "titres_6h": 15,
+   "titres_24h": 59,
+   "escalade": 10,
    "apaisement": 0,
-   "ton": 0.25,
+   "ton": 0.27,
    "sens_probable": 0,
    "titres": [
     {
@@ -129,14 +129,14 @@
      "date": "Sun, 13 Dec 2026 16:02:04 GMT"
     },
     {
+     "titre": "Europe Is On the Brink of War. Nobody Wants To Admit It. - WSJ",
+     "source": "WSJ",
+     "date": "Sun, 13 Dec 2026 15:34:09 GMT"
+    },
+    {
      "titre": "ECB Expected to Raise Interest Rates Again Amid Inflation Concerns - Ratopati",
      "source": "Ratopati",
      "date": "Sun, 13 Dec 2026 14:01:44 GMT"
-    },
-    {
-     "titre": "Moldova’s Breakaway Transnistria Region Votes for New Leader amid Economic Crisis - Kyiv Post",
-     "source": "Kyiv Post",
-     "date": "Sun, 13 Dec 2026 13:16:54 GMT"
     }
    ],
    "source": "Google News"
@@ -144,7 +144,7 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.68,
+   "pic_couverture": 1.67,
    "reference": "7 j",
    "titres_6h": 28,
    "titres_24h": 93,
@@ -182,10 +182,10 @@
    "pic_couverture": 0.86,
    "reference": "7 j",
    "titres_6h": 6,
-   "titres_24h": 34,
+   "titres_24h": 33,
    "escalade": 10,
    "apaisement": 4,
-   "ton": 0.27,
+   "ton": 0.29,
    "sens_probable": 0,
    "titres": [
     {
@@ -557,6 +557,10 @@
    {
     "t": 1797179160350,
     "c6": 16
+   },
+   {
+    "t": 1797179690342,
+    "c6": 15
    }
   ],
   "XAUUSD": [
@@ -902,6 +906,10 @@
    },
    {
     "t": 1797179160350,
+    "c6": 18
+   },
+   {
+    "t": 1797179690342,
     "c6": 18
    }
   ],
@@ -1249,6 +1257,10 @@
    {
     "t": 1797179160350,
     "c6": 34
+   },
+   {
+    "t": 1797179690342,
+    "c6": 36
    }
   ],
   "GER40": [
@@ -1595,6 +1607,10 @@
    {
     "t": 1797179160350,
     "c6": 12
+   },
+   {
+    "t": 1797179690342,
+    "c6": 15
    }
   ],
   "BTCUSD": [
@@ -1941,6 +1957,10 @@
    {
     "t": 1797179160350,
     "c6": 28
+   },
+   {
+    "t": 1797179690342,
+    "c6": 28
    }
   ],
   "AUDUSD": [
@@ -2286,6 +2306,10 @@
    },
    {
     "t": 1797179160350,
+    "c6": 6
+   },
+   {
+    "t": 1797179690342,
     "c6": 6
    }
   ]
