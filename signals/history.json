@@ -2334,5 +2334,36 @@
   "issue": "break-even",
   "r": 0.5,
   "clos_le": 1797004521482
+ },
+ {
+  "symbole": "XAUUSD",
+  "type": "ZONE",
+  "source": "Capital.com",
+  "epic": "GOLD",
+  "gestion": "suivi",
+  "sens": "ACHAT",
+  "t": 1797214562000,
+  "entree": 3717.69,
+  "stop": 3700.41,
+  "stop_initial": 3700.41,
+  "stop_courant": 3700.41,
+  "cle": "XAUUSD|1|3717.69",
+  "statut": "clos",
+  "issue": "stop",
+  "r": -1,
+  "clos_le": 1797222025985,
+  "etapes": 0,
+  "tp1_pris": false,
+  "be_r": 1.5,
+  "tp1_r": 2,
+  "tp1_part": 0.25,
+  "cibles": [
+   {
+    "p": 3859.56,
+    "n": "dernière cible",
+    "rr": 8.2
+   }
+  ],
+  "note": "reconstitué depuis le compte démo : la veille a passé l'ordre mais son enregistrement a échoué (corrigé)"
  }
 ]
