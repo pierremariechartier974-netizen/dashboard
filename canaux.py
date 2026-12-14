@@ -77,13 +77,20 @@ def analyser(txt):
     if not actif:
         return None
     a, v = len(re.findall(ACHAT, T, re.I)), len(re.findall(VENTE, T, re.I))
+    # formats Olinvest / Kasper : pastille 🔴 / 🟢 et « Zone Supply » / « Zone Demand »
+    a += 2 * len(re.findall(r"🟢|ZONE\s*(DE\s*)?DEMAN?DE?\b|\bDEMAND\b", T)); v += 2 * len(re.findall(r"🔴|ZONE\s*(DE\s*)?SUPPLY\b|\bSUPPLY\b|\bOFFRE\b", T))
     sens = "ACHAT" if a > v else "VENTE" if v > a else None
-    sl = niveau(txt, r"SL|STOP\s*LOSS|STOP")
+    sl = niveau(re.sub(r"(SL|STOP)[^\n]*PIPS?", "", txt, flags=re.I), r"SL|STOP\s*LOSS|STOP")
+    pips = re.search(r"(?:SL|STOP)[^\n]*?(\d+(?:[.,]\d+)?)\s*(?:[-–à]\s*(\d+(?:[.,]\d+)?))?\s*PIPS?", txt, re.I)
+    sl_pips = (float(pips.group(1).replace(",", ".")) + float((pips.group(2) or pips.group(1)).replace(",", "."))) / 2 if pips else None
     entree = niveau(txt, r"ENTR[ÉE]E|ENTRY|ENTER|@|PRICE|PRIX|BUY\s*LIMIT|SELL\s*LIMIT|BUY|SELL|ACHAT|VENTE")
-    tps = [float(x.replace(",", ".")) for x in re.findall(r"TP\s*(?:\d\b)?\s*[:=@\-]?\s*%s" % NUM, txt, re.I)]
+    # TP en prix uniquement (« TP2 : 3RR - 5RR » est un ratio, pas un prix)
+    tps = [float(m.group(1).replace(",", ".")) for m in re.finditer(r"TP\s*(?:\d\b)?\s*[:=@\-]?\s*%s(?!\s*(?:RR|R\b|:))" % NUM, txt, re.I) if float(m.group(1).replace(",", ".")) > 50 or actif in ("EURUSD", "AUDUSD", "GBPUSD")]
     zone = re.search(r"%s\s*[-–/à]\s*%s" % (NUM, NUM), txt)
-    return {"actif": actif, "sens": sens, "type": "signal" if sens and sl else "analyse",
-            "entree": entree, "stop": sl, "tps": tps[:5],
+    zone = re.search(r"%s\s*[-–/à]\s*%s" % (NUM, NUM), txt)
+    prevision = bool(re.search(r"PR[ÉE]VISION|SETUP|SIGNAL|ENTR[ÉE]E", T))
+    return {"actif": actif, "sens": sens, "type": "signal" if sens and (sl or sl_pips or (prevision and zone)) else "analyse",
+            "entree": entree, "stop": sl, "stop_pips": sl_pips, "tps": tps[:5],
             "zone": sorted([float(zone.group(1).replace(",", ".")), float(zone.group(2).replace(",", "."))]) if zone else None}
 
 
@@ -117,6 +124,11 @@ async def lire():
                 nouveaux += 1
         etat["canaux_trouves"] = [d.name for d in cibles]
     etat["messages"] = [x for x in etat["messages"] if time.time() * 1000 - x["t"] < GARDE * 1000][-600:]
+    for x in etat["messages"]:  # nouvelle lecture appliquée aussi aux messages déjà enregistrés
+        p = analyser(x.get("texte") or "")
+        for k in ("actif", "sens", "type", "entree", "stop", "stop_stop", "stop_pips", "tps", "zone"):
+            x.pop(k, None)
+        x.update(p or {"type": "autre"})
     etat["le"] = int(time.time() * 1000)
     sauver(etat)
     print(f"[canaux] {len(cibles)} canal(aux) lus, {nouveaux} nouveau(x) message(s)", file=sys.stderr)

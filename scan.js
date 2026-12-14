@@ -142,7 +142,7 @@ function geoOuverts(msgs, moves) {
 
 /* ---------- canaux Telegram suivis (Olinvest, Kasper, Quantis) : confluences, jamais exécutés ---------- */
 const CANAUX = (() => { try { return JSON.parse(fs.readFileSync('/tmp/canaux.json', 'utf8')); } catch (e) { return []; } })();
-const canalTxt = m => `${m.canal} : ${m.type === 'signal' ? `signal ${m.sens}` : `analyse${m.sens ? ' ' + (m.sens === 'ACHAT' ? 'haussière' : 'baissière') : ''}`}${m.entree ? ` @ ${m.entree}` : ''}${m.zone ? ` (zone ${m.zone[0]}–${m.zone[1]})` : ''}${m.stop ? ` · SL ${m.stop}` : ''}${m.tps && m.tps.length ? ` · TP ${m.tps.join(' / ')}` : ''}`;
+const canalTxt = m => `${m.canal} : ${m.type === 'signal' ? `signal ${m.sens}` : `analyse${m.sens ? ' ' + (m.sens === 'ACHAT' ? 'haussière' : 'baissière') : ''}`}${m.entree ? ` @ ${m.entree}` : ''}${m.zone ? ` (zone ${m.zone[0]}–${m.zone[1]})` : ''}${m.stop ? ` · SL ${m.stop}` : m.stop_pips ? ` · SL ≈ ${m.stop_pips} pips` : ''}${m.tps && m.tps.length ? ` · TP ${m.tps.join(' / ')}` : ''}`;
 /* lignes de confluence pour une zone : ce que les canaux disent du même actif depuis 12 h */
 function canauxZone(sym, sens) {
   const M = CANAUX.filter(m => m.actif === sym && m.sens && now - m.t < 12 * 36e5).slice(-3);
