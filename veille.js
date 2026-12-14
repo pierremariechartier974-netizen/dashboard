@@ -190,9 +190,21 @@ function choch(B, from, k = 2) {
         }
         /* stop juste AVANT le 0,786 de Fibonacci (moins de 0,3 ATR H1 au-delà) : la mèche va souvent chercher ce niveau.
            Le stop passe de l'autre côté du 0,786 (0,1 ATR de marge) ; la taille s'adapte pour garder le même risque */
-        if (S.fib && S.fib.f786 && S.atr) { const f = S.fib.f786, ecart = dir > 0 ? sl - f : f - sl;
-          if (ecart > 0 && ecart <= 0.3 * S.atr && Math.abs(e - (f - dir * 0.1 * S.atr)) <= 2.5 * Math.abs(e - sl)) {
-            sl = f - dir * 0.1 * S.atr; noteLiq = (noteLiq ? noteLiq + ' · ' : '') + `Stop placé au-delà du 0,786 de Fibonacci ${S.fib.tf} (${fmt(f)}) : il était juste avant, là où la mèche va souvent chercher`; FIBSTOP = 1; } }
+        /* stop au-delà du niveau de Fibonacci qui tient le mieux selon l'actif (étude H1 sur 2 ans) :
+           or → 0,764 (les retracements s'y arrêtent plus souvent qu'au 0,786) ; autres actifs → 0,886 (le 0,764/0,786 est traversé
+           2 fois sur 3 dans un retracement profond, le 0,886 tient 2 fois sur 3). Appliqué si le stop est moins profond que ce niveau,
+           et seulement si la cible la plus lointaine reste à 2R au moins et qu'aucun obstacle majeur ne bloque avant 2R avec ce stop.
+           La taille baisse d'autant : le risque en dollars reste le même. */
+        if (S.fib && S.atr) {
+          const cle = S.symbole === 'XAUUSD' ? 'f764' : 'f886', f = S.fib[cle] || (cle === 'f764' ? S.fib.f786 : null), nomF = cle === 'f764' ? '0,764' : '0,886';
+          if (f && (dir > 0 ? sl > f - 0.1 * S.atr : sl < f + 0.1 * S.atr) && (dir > 0 ? f < e : f > e)) {
+            const nsl = f - dir * 0.1 * S.atr, nr = Math.abs(e - nsl), OBj = (S.obstacles || []).filter(o => dir > 0 ? o.p > e : o.p < e);
+            const loin = Math.max(0, ...OBj.map(o => Math.abs(o.p - e)), S.tp3 ? Math.abs(S.tp3 - e) : 0, S.tp2 ? Math.abs(S.tp2 - e) : 0);
+            const bloque = OBj.find(o => o.zone && o.majeur !== false && Math.abs(o.p - e) < 2 * nr);
+            if (loin >= 2 * nr && !bloque) { const avant = Math.abs(e - sl); sl = nsl; FIBSTOP = cle;
+              noteLiq = (noteLiq ? noteLiq + ' · ' : '') + `Stop placé au-delà du ${nomF} de Fibonacci ${S.fib.tf} (${fmt(f)}) : stop ${(nr / avant).toFixed(1).replace('.', ',')}× plus large, taille réduite d'autant (même risque)`; }
+            else console.error('[veille] stop Fibonacci non appliqué :', loin < 2 * nr ? 'cible < 2R' : 'obstacle avant 2R');
+          } }
         if (POOLWAIT) noteLiq = `Entrée après le sweep de la liquidité ${NOMLIQ[POOLWAIT.name] || POOLWAIT.name} (${fmt(POOLWAIT.p)})`;
         /* risque réduit (0,5 %) si contre-tendance ou liquidité collée au stop */
         const V0 = S.variables || {}, RF = { facteur: 1, raisons: [] };

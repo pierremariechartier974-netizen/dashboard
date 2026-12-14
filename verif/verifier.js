@@ -64,7 +64,7 @@ check('canaux Telegram : lecture chiffrée (dépôt public), confluences dans le
 check('positions manuelles cTrader : surveillées (SDO, risque, paliers, annonces, limite du jour, canaux) + stop de secours après 10 min', /async function surveillerManuelles/.test(SC) && /surveillerManuelles\(msgs\)/.test(SC) && /10 \* 6e4 && !S\.f\.sl_place/.test(SC) && /0\.01 \* p\.solde/.test(SC) && /positionsManuelles/.test(lire('ctrader_comptes.js')) && /startsWith\('SDO'\)\)/.test(lire('ctrader_comptes.js')));
 check('apprentissage : bilan hebdo envoyé même sans changement, rattrapage si le cron du samedi ne passe pas', /aucune règle modifiée, la méthode actuelle/.test(lire('regles_notif.js')) && /gh workflow run backtest\.yml/.test(lire('scan_boucle.sh')));
 check('2e entrée : zone réarmée une fois après un stop si elle n\'est pas cassée, et seulement si tout est aligné (zone mitigée)', /h\.issue === 'stop'/.test(SC) && /dejaRearme/.test(SC) && /mitigee && \(ETz\.n < 5/.test(SC) && /\bre\|\$\{sym\}/.test(SC));
-check('stop au-delà du 0,786 Fibonacci quand il était juste avant', /fib: FB\.hit \?/.test(SC) && /S\.fib\.f786/.test(V) && /ecart <= 0\.3 \* S\.atr/.test(V));
+check('stop Fibonacci par actif (or 0,764, autres 0,886) si 2R et pas d\'obstacle majeur', /f764: lv\(0\.764\)/.test(SC) && /S\.symbole === 'XAUUSD' \? 'f764' : 'f886'/.test(V) && /loin >= 2 \* nr && !bloque/.test(V));
 check('scan : pas de journée Fed bloquée', !/nyDay\(e\.t\) === nyDay\(now\)/.test(SC));
 check('veille : 60 min avant / 30 min après', /a - 60 \* 6e4 && Date\.now\(\) <= a \+ 30 \* 6e4/.test(V));
 check('démo : 60 min avant / 30 min après', /a - 60 \* 6e4 && now <= a \+ 30 \* 6e4/.test(EX));
