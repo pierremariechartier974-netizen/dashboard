@@ -172,7 +172,10 @@ fs.rmSync(TMP, { recursive: true, force: true });
   check('Module intraday : impose son compte avant tout appel Capital', /process\.env\.CAPITAL_ACCOUNT_ID = C\.capital_compte_id;[\s\S]*require\('\.\.\/capital_exec\.js'\)/.test(IL), 'CAPITAL_ACCOUNT_ID non fixé avant le chargement');
   check('Module intraday : refuse tout ordre hors démo / hors Test Olinvest', /!CAP\.estDemo\(\) \|\| String\(acc\.id\) !== String\(C\.capital_compte_id\)/.test(IL), 'garde-fou absent');
   check('Module intraday : stop 5 $, 20 % à 1R, 50 % à 5R', EXC.intraday_olinvest && EXC.intraday_olinvest.stop_dollars === 5 && EXC.intraday_olinvest.gestion.p1 === 0.2 && EXC.intraday_olinvest.gestion.p2 === 0.5 && EXC.intraday_olinvest.gestion.r2 === 5, 'réglages changés');
-  check('Module intraday : BE avec spread', /1\.1 \* mk\.spread/.test(IL), 'BE sans spread'); }
+  check('Module intraday : BE avec spread', /1\.1 \* mk\.spread/.test(IL), 'BE sans spread');
+  check('Module intraday : ne touche jamais Alpine ni cTrader', !/ctrader/i.test(IL), 'le module intraday charge cTrader');
+  check('Bot principal : n\'utilise pas le module intraday', !['veille.js', 'scan.js', 'executor.js', 'ctrader_comptes.js'].some(f => /intraday/.test(lire(f))), 'mélange des deux stratégies');
+  check('Alpine : seul compte cTrader du bot principal', (EXC.comptes_ctrader || []).length === 1 && String(EXC.comptes_ctrader[0].compte) === '49822512', 'comptes cTrader modifiés'); }
 console.log(`Contrôle complet : ${ok.length} points OK, ${ko.length} problème(s)`);
 if (ko.length) { console.log('PROBLÈMES :\n- ' + ko.join('\n- ')); process.exitCode = 1; }
 else console.log('Tout est cohérent.');
