@@ -1,37 +1,37 @@
 {
- "le": 1797241278819,
+ "le": 1797243981937,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
-   "niveau": "normal",
-   "pic_couverture": 1.77,
+   "niveau": "élevé",
+   "pic_couverture": 1.85,
    "reference": "7 j",
-   "titres_6h": 21,
-   "titres_24h": 68,
+   "titres_6h": 22,
+   "titres_24h": 66,
    "escalade": 17,
-   "apaisement": 1,
-   "ton": 0.4,
-   "sens_probable": 0,
+   "apaisement": 0,
+   "ton": 0.41,
+   "sens_probable": 1,
    "titres": [
+    {
+     "titre": "Iran Strikes US Base in Kuwait as Three Oil Tankers Catch Fire near Hormuz - Palestine Chronicle",
+     "source": "Palestine Chronicle",
+     "date": "Mon, 14 Dec 2026 09:51:53 GMT"
+    },
+    {
+     "titre": "Gulf oil exports stall as Iran expands tanker strike range - The Arab Weekly",
+     "source": "The Arab Weekly",
+     "date": "Mon, 14 Dec 2026 09:49:54 GMT"
+    },
+    {
+     "titre": "Three oil tankers catch fire in Strait of Hormuz - Operativ Məlumat Mərkəzi",
+     "source": "Operativ Məlumat Mərkəzi",
+     "date": "Mon, 14 Dec 2026 09:40:00 GMT"
+    },
     {
      "titre": "UKMTO: Oil Tanker Hit by Projectile in Strait of Hormuz - Yemen Online",
      "source": "Yemen Online",
      "date": "Mon, 14 Dec 2026 09:31:00 GMT"
-    },
-    {
-     "titre": "Euro slips against Canadian Dollar as Hormuz tanker attack boosts oil - FXStreet",
-     "source": "FXStreet",
-     "date": "Mon, 14 Dec 2026 09:24:38 GMT"
-    },
-    {
-     "titre": "Oil Nudges Higher After Friday’s Losses Amid Surplus Prospects, Gulf Risks - WSJ",
-     "source": "WSJ",
-     "date": "Mon, 14 Dec 2026 09:01:00 GMT"
-    },
-    {
-     "titre": "Oil prices rise from four-month low over supply concerns amid escalating Hormuz attacks - The National",
-     "source": "The National",
-     "date": "Mon, 14 Dec 2026 09:00:00 GMT"
     }
    ],
    "source": "Google News"
@@ -42,12 +42,22 @@
    "pic_couverture": 1.89,
    "reference": "7 j",
    "titres_6h": 16,
-   "titres_24h": 48,
-   "escalade": 14,
-   "apaisement": 4,
-   "ton": 0.4,
+   "titres_24h": 50,
+   "escalade": 12,
+   "apaisement": 2,
+   "ton": 0.42,
    "sens_probable": 1,
    "titres": [
+    {
+     "titre": "Bitcoin's recovery stalls as hawkish Fed and geopolitical uncertainty limit the upside - investingLive",
+     "source": "investingLive",
+     "date": "Mon, 14 Dec 2026 09:52:09 GMT"
+    },
+    {
+     "titre": "Russia Has Sarmat Missile System on Combat Duty, Putin Says - Livemint",
+     "source": "Livemint",
+     "date": "Mon, 14 Dec 2026 09:39:32 GMT"
+    },
     {
      "titre": "The HUR has exposed Russian banks financing the Russian defense industry and facilitating sanctions evasion - Українські Національні Новини (УНН)",
      "source": "Українські Національні Новини (УНН)",
@@ -57,51 +67,41 @@
      "titre": "Gold comes under renewed pressure as Trump considers going on offensive against Iran. What's next? - investingLive",
      "source": "investingLive",
      "date": "Mon, 14 Dec 2026 08:57:47 GMT"
-    },
-    {
-     "titre": "Can you guess how oil, gold and the dollar moved in 2026? - Al Jazeera",
-     "source": "Al Jazeera",
-     "date": "Mon, 14 Dec 2026 08:46:09 GMT"
-    },
-    {
-     "titre": "Main - Odessa Journal",
-     "source": "Odessa Journal",
-     "date": "Mon, 14 Dec 2026 08:44:10 GMT"
     }
    ],
    "source": "Google News"
   },
   "EURUSD": {
    "nom": "EUR/USD",
-   "niveau": "normal",
-   "pic_couverture": 1.72,
+   "niveau": "élevé",
+   "pic_couverture": 1.92,
    "reference": "7 j",
-   "titres_6h": 51,
-   "titres_24h": 91,
-   "escalade": 47,
-   "apaisement": 9,
-   "ton": 0.53,
-   "sens_probable": 0,
+   "titres_6h": 57,
+   "titres_24h": 90,
+   "escalade": 52,
+   "apaisement": 6,
+   "ton": 0.59,
+   "sens_probable": -1,
    "titres": [
     {
-     "titre": "Russia likely to escalate attacks on Ukraine and avoid war with NATO, UK intelligence says - Big Rapids Pioneer",
-     "source": "Big Rapids Pioneer",
-     "date": "Mon, 14 Dec 2026 09:38:23 GMT"
+     "titre": "120 Zircon Missiles, 42% More Ballistic Attacks: UK Warns Russia Could Escalate in 2027 - Kyiv Post",
+     "source": "Kyiv Post",
+     "date": "Mon, 14 Dec 2026 10:23:48 GMT"
     },
     {
-     "titre": "EU set to approve 22nd Russia sanctions package: Kallas - Awaz The Voice",
-     "source": "Awaz The Voice",
-     "date": "Mon, 14 Dec 2026 09:36:42 GMT"
+     "titre": "Residents of city in Russian-controlled Ukraine describe life under drone attack - Forth.News",
+     "source": "Forth.News",
+     "date": "Mon, 14 Dec 2026 10:23:18 GMT"
     },
     {
-     "titre": "Trump hosts G20 leaders as trade tensions and global divisions loom - Howl.Link",
-     "source": "Howl.Link",
-     "date": "Mon, 14 Dec 2026 09:36:01 GMT"
+     "titre": "Trump Welcomes the World to Trumpworld - NOTUS",
+     "source": "NOTUS",
+     "date": "Mon, 14 Dec 2026 10:14:17 GMT"
     },
     {
-     "titre": "Smaller banks and renminbi fuel Russia’s war machine, study claims - TheBanker.com",
-     "source": "TheBanker.com",
-     "date": "Mon, 14 Dec 2026 09:34:55 GMT"
+     "titre": "Kremlin says no reaction from US on proposed fund for war-affected regions - Reuters",
+     "source": "Reuters",
+     "date": "Mon, 14 Dec 2026 10:05:54 GMT"
     }
    ],
    "source": "Google News"
@@ -109,15 +109,20 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "élevé",
-   "pic_couverture": 1.83,
+   "pic_couverture": 2.03,
    "reference": "7 j",
-   "titres_6h": 18,
+   "titres_6h": 20,
    "titres_24h": 57,
    "escalade": 5,
    "apaisement": 2,
-   "ton": 0.12,
+   "ton": 0.1,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "A G-20 Tailored for Donald Trump - El Mundo America",
+     "source": "El Mundo America",
+     "date": "Mon, 14 Dec 2026 09:53:00 GMT"
+    },
     {
      "titre": "Flashback 2026: How The Strait Of Hormuz Crisis Reshaped Global Oil Markets And Hit India - ABP Live English",
      "source": "ABP Live English",
@@ -129,14 +134,9 @@
      "date": "Mon, 14 Dec 2026 08:33:47 GMT"
     },
     {
-     "titre": "How India-EU FTA is a key step to build a multipolar world order - Social News XYZ",
-     "source": "Social News XYZ",
-     "date": "Mon, 14 Dec 2026 08:12:59 GMT"
-    },
-    {
-     "titre": "Pak’s winter energy crisis deepens as fuel prices rise, gas supplies remain limited - ANI News",
-     "source": "ANI News",
-     "date": "Mon, 14 Dec 2026 08:05:00 GMT"
+     "titre": "How India-EU FTA is a key step to build a multipolar world order - IANS LIVE",
+     "source": "IANS LIVE",
+     "date": "Mon, 14 Dec 2026 08:15:00 GMT"
     }
    ],
    "source": "Google News"
@@ -144,34 +144,34 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.3,
+   "pic_couverture": 1.47,
    "reference": "7 j",
-   "titres_6h": 23,
-   "titres_24h": 96,
-   "escalade": 3,
+   "titres_6h": 26,
+   "titres_24h": 93,
+   "escalade": 4,
    "apaisement": 1,
-   "ton": 0.05,
+   "ton": 0.07,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Bitcoin ETFs See First Weekly Inflows in Seven Weeks, Fidelity Leads Recovery - Coinpaper",
-     "source": "Coinpaper",
-     "date": "Mon, 14 Dec 2026 09:15:19 GMT"
+     "titre": "Crypto Today: Bitcoin, Ethereum and XRP trade in broad consolidation as ETF floors remain mixed - www.tmgm.com",
+     "source": "www.tmgm.com",
+     "date": "Mon, 14 Dec 2026 10:06:27 GMT"
     },
     {
-     "titre": "Bitwise to Launch Retail Crypto ETPs on Borsa Italiana in Historic Milestone - FF News",
-     "source": "FF News",
-     "date": "Mon, 14 Dec 2026 09:10:32 GMT"
+     "titre": "Is this the final bottom as Bitcoin, Ethereum and XRP broadly consolidate? - FXStreet",
+     "source": "FXStreet",
+     "date": "Mon, 14 Dec 2026 09:49:36 GMT"
     },
     {
-     "titre": "Lina Khan talks AI regulation on Bloomberg’s Odd Lots podcast - Crypto Briefing",
-     "source": "Crypto Briefing",
-     "date": "Mon, 14 Dec 2026 09:05:43 GMT"
+     "titre": "Blockchain.com gains Nigerian SEC registration - The Paypers",
+     "source": "The Paypers",
+     "date": "Mon, 14 Dec 2026 09:48:41 GMT"
     },
     {
-     "titre": "Bitcoin ETFs take in $571 million, ending six weeks of outflows - MLQ.ai",
-     "source": "MLQ.ai",
-     "date": "Mon, 14 Dec 2026 08:37:30 GMT"
+     "titre": "Bitcoin and Gold Took the Same Fed Hit, but Only Gold Is Up for December - BeInCrypto",
+     "source": "BeInCrypto",
+     "date": "Mon, 14 Dec 2026 09:41:50 GMT"
     }
    ],
    "source": "Google News"
@@ -179,34 +179,34 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "élevé",
-   "pic_couverture": 2.86,
+   "pic_couverture": 3.41,
    "reference": "7 j",
-   "titres_6h": 20,
-   "titres_24h": 44,
-   "escalade": 12,
-   "apaisement": 9,
-   "ton": 0.1,
-   "sens_probable": 0,
+   "titres_6h": 24,
+   "titres_24h": 47,
+   "escalade": 19,
+   "apaisement": 11,
+   "ton": 0.23,
+   "sens_probable": -1,
    "titres": [
     {
-     "titre": "Trump hosts G20 leaders as trade tensions and global divisions loom - Howl.Link",
-     "source": "Howl.Link",
-     "date": "Mon, 14 Dec 2026 09:36:01 GMT"
+     "titre": "Modi at G20: As trade deal nears, can India gain from Trump’s China tariffs? - شبكة تواصل الإخبارية",
+     "source": "شبكة تواصل الإخبارية",
+     "date": "Mon, 14 Dec 2026 10:14:55 GMT"
     },
     {
-     "titre": "Visa-free group travel: A new test for Vietnam-China tourism. - Vietnam.vn",
-     "source": "Vietnam.vn",
-     "date": "Mon, 14 Dec 2026 09:28:54 GMT"
+     "titre": "BGOV Bill Analysis: S. 4009, China Organ Harvesting Sanctions - Bloomberg Government News",
+     "source": "Bloomberg Government News",
+     "date": "Mon, 14 Dec 2026 10:02:00 GMT"
     },
     {
-     "titre": "US-China Trade Truce Faces Critical Deadline as G20 Summit Approaches - Global Trade Magazine",
-     "source": "Global Trade Magazine",
-     "date": "Mon, 14 Dec 2026 09:02:13 GMT"
+     "titre": "UN Extends Sudan Sanctions for Two Months - Oz Arab Media",
+     "source": "Oz Arab Media",
+     "date": "Mon, 14 Dec 2026 10:00:33 GMT"
     },
     {
-     "titre": "India's free trade agreements explained: From Canada and UK to EU, Australia and ongoing US talks - The Economic Times",
-     "source": "The Economic Times",
-     "date": "Mon, 14 Dec 2026 09:02:03 GMT"
+     "titre": "China opposes military threats, sanctions against Cuba - chinadailyhk",
+     "source": "chinadailyhk",
+     "date": "Mon, 14 Dec 2026 09:52:29 GMT"
     }
    ],
    "source": "Google News"
@@ -657,6 +657,10 @@
    {
     "t": 1797241278819,
     "c6": 21
+   },
+   {
+    "t": 1797243981937,
+    "c6": 22
    }
   ],
   "XAUUSD": [
@@ -1102,6 +1106,10 @@
    },
    {
     "t": 1797241278819,
+    "c6": 16
+   },
+   {
+    "t": 1797243981937,
     "c6": 16
    }
   ],
@@ -1549,6 +1557,10 @@
    {
     "t": 1797241278819,
     "c6": 51
+   },
+   {
+    "t": 1797243981937,
+    "c6": 57
    }
   ],
   "GER40": [
@@ -1995,6 +2007,10 @@
    {
     "t": 1797241278819,
     "c6": 18
+   },
+   {
+    "t": 1797243981937,
+    "c6": 20
    }
   ],
   "BTCUSD": [
@@ -2441,6 +2457,10 @@
    {
     "t": 1797241278819,
     "c6": 23
+   },
+   {
+    "t": 1797243981937,
+    "c6": 26
    }
   ],
   "AUDUSD": [
@@ -2887,6 +2907,10 @@
    {
     "t": 1797241278819,
     "c6": 20
+   },
+   {
+    "t": 1797243981937,
+    "c6": 24
    }
   ]
  }
