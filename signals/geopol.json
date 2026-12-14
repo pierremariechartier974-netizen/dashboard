@@ -1,18 +1,28 @@
 {
- "le": 1797262269066,
+ "le": 1797264972060,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
-   "niveau": "normal",
-   "pic_couverture": 1.54,
+   "niveau": "élevé",
+   "pic_couverture": 1.86,
    "reference": "7 j",
-   "titres_6h": 19,
+   "titres_6h": 23,
    "titres_24h": 59,
-   "escalade": 16,
+   "escalade": 17,
    "apaisement": 0,
    "ton": 0.41,
-   "sens_probable": 0,
+   "sens_probable": 1,
    "titres": [
+    {
+     "titre": "Oil Trades Near August Low as Glut Concerns Outweigh Hormuz - Bloomberg",
+     "source": "Bloomberg",
+     "date": "Mon, 14 Dec 2026 15:47:57 GMT"
+    },
+    {
+     "titre": "UKMTO: Oil Tanker Hit by Projectile in Strait of Hormuz - Yemen Online",
+     "source": "Yemen Online",
+     "date": "Mon, 14 Dec 2026 15:22:30 GMT"
+    },
     {
      "titre": "Oil rebounds from four-month low amid Hormuz, Kuwait attacks - Al-Monitor",
      "source": "Al-Monitor",
@@ -22,86 +32,55 @@
      "titre": "Iran dares Trump as oil exports dry up and domestic economy buckles - The Economic Times",
      "source": "The Economic Times",
      "date": "Mon, 14 Dec 2026 14:34:17 GMT"
-    },
-    {
-     "titre": "Saudi Arabia cuts oil production sharply as Hormuz attacks continue - The Arab Weekly",
-     "source": "The Arab Weekly",
-     "date": "Mon, 14 Dec 2026 14:22:03 GMT"
-    },
-    {
-     "titre": "Iran Didn't See This Coming At All: The U.S. Blockade Has Kept More Than $25 Billion in Iranian Crude Oil From Reaching Buyers - National Security Journal",
-     "source": "National Security Journal",
-     "date": "Mon, 14 Dec 2026 14:07:04 GMT"
     }
    ],
    "source": "Google News"
   },
   "XAUUSD": {
    "nom": "Or",
-   "niveau": "élevé",
-   "pic_couverture": 2.45,
+   "niveau": "normal",
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 21,
-   "titres_24h": 48,
-   "escalade": 17,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
    "apaisement": 0,
-   "ton": 0.53,
-   "sens_probable": 1,
-   "titres": [
-    {
-     "titre": "Nornickel sees global palladium market swinging to slight deficit this year - Mining.com",
-     "source": "Mining.com",
-     "date": "Mon, 14 Dec 2026 14:56:36 GMT"
-    },
-    {
-     "titre": "EU sanctions head of Rwanda Mines board for illicit Congo trade - Mining.com",
-     "source": "Mining.com",
-     "date": "Mon, 14 Dec 2026 14:36:18 GMT"
-    },
-    {
-     "titre": "Gold’s 2027 Tug-of-War: Fed Pressure Against Central Bank Demand - NAI500",
-     "source": "NAI500",
-     "date": "Mon, 14 Dec 2026 13:46:22 GMT"
-    },
-    {
-     "titre": "Other Sports: Olympics-EU sanctions on Russian athletes deepen crisis in international sport - The Star",
-     "source": "The Star",
-     "date": "Mon, 14 Dec 2026 13:15:00 GMT"
-    }
-   ],
+   "ton": 0.0,
+   "sens_probable": 0,
+   "titres": [],
    "source": "Google News"
   },
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "élevé",
-   "pic_couverture": 2.27,
+   "pic_couverture": 2.26,
    "reference": "7 j",
    "titres_6h": 67,
-   "titres_24h": 89,
-   "escalade": 55,
-   "apaisement": 17,
-   "ton": 0.45,
+   "titres_24h": 85,
+   "escalade": 51,
+   "apaisement": 18,
+   "ton": 0.42,
    "sens_probable": -1,
    "titres": [
     {
-     "titre": "Russia announces three 48-hour ceasefires in Ukraine for Christmas and New Year - TRT World",
-     "source": "TRT World",
-     "date": "Mon, 14 Dec 2026 15:23:06 GMT"
+     "titre": "From Election Interference to Video Games—EU Targets Russia’s War Propaganda Network - UNITED24 Media",
+     "source": "UNITED24 Media",
+     "date": "Mon, 14 Dec 2026 16:02:04 GMT"
     },
     {
-     "titre": "Russia confirms three holiday ceasefires in Ukraine - France 24",
-     "source": "France 24",
-     "date": "Mon, 14 Dec 2026 15:12:51 GMT"
+     "titre": "EU targets Russian sports teams and tightens visa rules with sweeping new sanctions package - Audacy",
+     "source": "Audacy",
+     "date": "Mon, 14 Dec 2026 16:02:00 GMT"
     },
     {
-     "titre": "EU slaps sanctions on Iranian state actors linked to cyberattacks on supermarkets - New York Daily News",
-     "source": "New York Daily News",
-     "date": "Mon, 14 Dec 2026 15:11:06 GMT"
+     "titre": "UK accuses Russia of cyberattack on energy sector - Taipei Times",
+     "source": "Taipei Times",
+     "date": "Mon, 14 Dec 2026 16:00:00 GMT"
     },
     {
-     "titre": "Russia could attack NATO within weeks or even days — The Atlantic - The New Voice of Ukraine",
-     "source": "The New Voice of Ukraine",
-     "date": "Mon, 14 Dec 2026 15:10:00 GMT"
+     "titre": "More than 1 in 5 Finnish firms report attempts to circumvent Russia sanctions: Survey - Anadolu Ajansı",
+     "source": "Anadolu Ajansı",
+     "date": "Mon, 14 Dec 2026 15:59:11 GMT"
     }
    ],
    "source": "Google News"
@@ -109,15 +88,20 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 1.78,
+   "pic_couverture": 1.77,
    "reference": "7 j",
    "titres_6h": 18,
-   "titres_24h": 40,
+   "titres_24h": 38,
    "escalade": 7,
    "apaisement": 5,
    "ton": 0.07,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Kyiv strikes Russian rubber plant linked to Iskander missile production - Daily Beirut",
+     "source": "Daily Beirut",
+     "date": "Mon, 14 Dec 2026 15:52:32 GMT"
+    },
     {
      "titre": "New EU sanctions against Russian athletes agreed ahead of LA Olympics - The Independent",
      "source": "The Independent",
@@ -132,11 +116,6 @@
      "titre": "EU sanctions on Russian athletes deepen crisis in international sport - Reuters",
      "source": "Reuters",
      "date": "Mon, 14 Dec 2026 14:11:32 GMT"
-    },
-    {
-     "titre": "Russia Agrees to Another Holiday Ceasefire on Catholic Christmas - Bloomberg",
-     "source": "Bloomberg",
-     "date": "Mon, 14 Dec 2026 13:57:09 GMT"
     }
    ],
    "source": "Google News"
@@ -144,71 +123,50 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "élevé",
-   "pic_couverture": 2.49,
+   "pic_couverture": 2.48,
    "reference": "7 j",
    "titres_6h": 43,
    "titres_24h": 95,
-   "escalade": 11,
+   "escalade": 13,
    "apaisement": 1,
-   "ton": 0.16,
+   "ton": 0.17,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Bitcoin market cap crashes below $1 trillion: Why Peter Schiff warns BTC USD holders of record losses in 2 - The Economic Times",
-     "source": "The Economic Times",
-     "date": "Mon, 14 Dec 2026 15:22:26 GMT"
+     "titre": "EU states agree on new sanctions against Russia, target Moscow's answer to Starlink - The Straits Times",
+     "source": "The Straits Times",
+     "date": "Mon, 14 Dec 2026 16:11:00 GMT"
     },
     {
-     "titre": "Strategy makes second straight 500 BTC purchase, lifts buyback authorization to $5B - Cryptopolitan",
-     "source": "Cryptopolitan",
-     "date": "Mon, 14 Dec 2026 15:22:17 GMT"
+     "titre": "U.S. spot bitcoin ETFs drew $571 million last w... - Pluang",
+     "source": "Pluang",
+     "date": "Mon, 14 Dec 2026 15:59:14 GMT"
     },
     {
-     "titre": "Bitcoin and Gold Took the Same Fed Hit, but Only Gold Is Up for December - BeInCrypto",
-     "source": "BeInCrypto",
-     "date": "Mon, 14 Dec 2026 15:00:00 GMT"
+     "titre": "$571 Million Flows Into Bitcoin ETFs After $7.8 Billion Exodus - Bitcoin News",
+     "source": "Bitcoin News",
+     "date": "Mon, 14 Dec 2026 15:47:16 GMT"
     },
     {
-     "titre": "CBN Opens Virtual Asset Office to Strengthen Crypto Regulation | - Business Post Nigeria",
-     "source": "Business Post Nigeria",
-     "date": "Mon, 14 Dec 2026 14:55:49 GMT"
+     "titre": "Wall Street’s Grand Bitcoin Experiment Is Showing Its Cracks - Bloomberg",
+     "source": "Bloomberg",
+     "date": "Mon, 14 Dec 2026 15:29:59 GMT"
     }
    ],
    "source": "Google News"
   },
   "AUDUSD": {
    "nom": "AUD/USD",
-   "niveau": "élevé",
-   "pic_couverture": 2.73,
+   "niveau": "normal",
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 20,
-   "titres_24h": 47,
-   "escalade": 25,
-   "apaisement": 12,
-   "ton": 0.36,
-   "sens_probable": -1,
-   "titres": [
-    {
-     "titre": "CFR's Rebecca Patterson on G20: If tariffs go up, China will retaliate - CNBC",
-     "source": "CNBC",
-     "date": "Mon, 14 Dec 2026 15:22:20 GMT"
-    },
-    {
-     "titre": "G20 Miami: The Trade War Is the Cold War - Live Trading News",
-     "source": "Live Trading News",
-     "date": "Mon, 14 Dec 2026 15:11:32 GMT"
-    },
-    {
-     "titre": "Trump sees trade, war and peace on agenda at G20 summit in Florida - Philenews",
-     "source": "Philenews",
-     "date": "Mon, 14 Dec 2026 15:06:18 GMT"
-    },
-    {
-     "titre": "EU sanctions head of Rwanda Mines board for illicit Congo trade - Mining.com",
-     "source": "Mining.com",
-     "date": "Mon, 14 Dec 2026 14:36:18 GMT"
-    }
-   ],
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
+   "sens_probable": 0,
+   "titres": [],
    "source": "Google News"
   }
  },
@@ -689,6 +647,10 @@
    {
     "t": 1797262269066,
     "c6": 19
+   },
+   {
+    "t": 1797264972060,
+    "c6": 23
    }
   ],
   "XAUUSD": [
@@ -1167,6 +1129,10 @@
    {
     "t": 1797262269066,
     "c6": 21
+   },
+   {
+    "t": 1797264972060,
+    "c6": 0
    }
   ],
   "EURUSD": [
@@ -1644,6 +1610,10 @@
    },
    {
     "t": 1797262269066,
+    "c6": 67
+   },
+   {
+    "t": 1797264972060,
     "c6": 67
    }
   ],
@@ -2123,6 +2093,10 @@
    {
     "t": 1797262269066,
     "c6": 18
+   },
+   {
+    "t": 1797264972060,
+    "c6": 18
    }
   ],
   "BTCUSD": [
@@ -2600,6 +2574,10 @@
    },
    {
     "t": 1797262269066,
+    "c6": 43
+   },
+   {
+    "t": 1797264972060,
     "c6": 43
    }
   ],
@@ -3079,6 +3057,10 @@
    {
     "t": 1797262269066,
     "c6": 20
+   },
+   {
+    "t": 1797264972060,
+    "c6": 0
    }
   ]
  }
