@@ -1,8 +1,43 @@
 {
- "le": 1797256876063,
+ "le": 1797259571200,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
+   "niveau": "élevé",
+   "pic_couverture": 1.96,
+   "reference": "7 j",
+   "titres_6h": 24,
+   "titres_24h": 62,
+   "escalade": 18,
+   "apaisement": 0,
+   "ton": 0.41,
+   "sens_probable": 1,
+   "titres": [
+    {
+     "titre": "Iran dares Trump as oil exports dry up and domestic economy buckles - The Economic Times",
+     "source": "The Economic Times",
+     "date": "Mon, 14 Dec 2026 14:34:17 GMT"
+    },
+    {
+     "titre": "Saudi Arabia cuts oil production sharply as Hormuz attacks continue - The Arab Weekly",
+     "source": "The Arab Weekly",
+     "date": "Mon, 14 Dec 2026 14:22:03 GMT"
+    },
+    {
+     "titre": "Iran Didn't See This Coming At All: The U.S. Blockade Has Kept More Than $25 Billion in Iranian Crude Oil From Reaching Buyers - National Security Journal",
+     "source": "National Security Journal",
+     "date": "Mon, 14 Dec 2026 14:07:04 GMT"
+    },
+    {
+     "titre": "US naval blockade has nearly halted Iranian oil... - Pluang",
+     "source": "Pluang",
+     "date": "Mon, 14 Dec 2026 13:59:37 GMT"
+    }
+   ],
+   "source": "Google News"
+  },
+  "XAUUSD": {
+   "nom": "Or",
    "niveau": "normal",
    "pic_couverture": 0.0,
    "reference": "7 j",
@@ -15,72 +50,37 @@
    "titres": [],
    "source": "Google News"
   },
-  "XAUUSD": {
-   "nom": "Or",
-   "niveau": "élevé",
-   "pic_couverture": 2.57,
-   "reference": "7 j",
-   "titres_6h": 22,
-   "titres_24h": 52,
-   "escalade": 18,
-   "apaisement": 2,
-   "ton": 0.48,
-   "sens_probable": 1,
-   "titres": [
-    {
-     "titre": "Gold’s 2027 Tug-of-War: Fed Pressure Against Central Bank Demand - NAI500",
-     "source": "NAI500",
-     "date": "Mon, 14 Dec 2026 13:47:32 GMT"
-    },
-    {
-     "titre": "Beijing’s nuclear arsenal gap derails Trump’s ambitious US-Russia-China arms control push - The Shillong Times",
-     "source": "The Shillong Times",
-     "date": "Mon, 14 Dec 2026 13:22:46 GMT"
-    },
-    {
-     "titre": "Other Sports: Olympics-EU sanctions on Russian athletes deepens crisis in international sport - The Star",
-     "source": "The Star",
-     "date": "Mon, 14 Dec 2026 13:15:00 GMT"
-    },
-    {
-     "titre": "Dangerous Escalation in Settler Attacks on Palestinian Vehicles in the West Bank - جريدة القدس",
-     "source": "جريدة القدس",
-     "date": "Mon, 14 Dec 2026 12:55:45 GMT"
-    }
-   ],
-   "source": "Google News"
-  },
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "élevé",
-   "pic_couverture": 2.43,
+   "pic_couverture": 2.52,
    "reference": "7 j",
-   "titres_6h": 72,
-   "titres_24h": 89,
-   "escalade": 58,
-   "apaisement": 15,
-   "ton": 0.51,
+   "titres_6h": 75,
+   "titres_24h": 91,
+   "escalade": 56,
+   "apaisement": 19,
+   "ton": 0.43,
    "sens_probable": -1,
    "titres": [
     {
-     "titre": "Russia confirms ceasefire for Christmas, New Year holidays - The Kyiv Independent",
-     "source": "The Kyiv Independent",
-     "date": "Mon, 14 Dec 2026 13:54:55 GMT"
+     "titre": "EU countries reached political agreement on 22nd package of Russia sanctions, Kallas says - www.marketscreener.com",
+     "source": "www.marketscreener.com",
+     "date": "Mon, 14 Dec 2026 14:31:32 GMT"
     },
     {
-     "titre": "Russia Expands Holiday Ceasefire in Ukraine to Cover Dec. 25 Christmas - The Moscow Times",
-     "source": "The Moscow Times",
-     "date": "Mon, 14 Dec 2026 13:52:12 GMT"
+     "titre": "Russia Announces Christmas Ceasefire With Ukraine - UNITED24 Media",
+     "source": "UNITED24 Media",
+     "date": "Mon, 14 Dec 2026 14:19:00 GMT"
     },
     {
-     "titre": "Chasing a Deal on the Russia-Ukraine War - Just Security",
-     "source": "Just Security",
-     "date": "Mon, 14 Dec 2026 13:52:02 GMT"
+     "titre": "Russian confirms Ukraine ceasefire over Christmas, New Year holidays - Yahoo",
+     "source": "Yahoo",
+     "date": "Mon, 14 Dec 2026 14:15:29 GMT"
     },
     {
-     "titre": "Russia says it will observe Ukraine ceasefire for Western Christmas on December 24-25 - Reuters",
-     "source": "Reuters",
-     "date": "Mon, 14 Dec 2026 13:51:42 GMT"
+     "titre": "Russia claims it will observe Christmas ceasefire with Ukraine - The Independent",
+     "source": "The Independent",
+     "date": "Mon, 14 Dec 2026 14:12:00 GMT"
     }
    ],
    "source": "Google News"
@@ -88,34 +88,34 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "élevé",
-   "pic_couverture": 2.01,
+   "pic_couverture": 1.89,
    "reference": "7 j",
-   "titres_6h": 20,
-   "titres_24h": 46,
-   "escalade": 8,
-   "apaisement": 3,
-   "ton": 0.18,
+   "titres_6h": 19,
+   "titres_24h": 42,
+   "escalade": 7,
+   "apaisement": 6,
+   "ton": 0.04,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Russia confirms dates of holiday ceasefire - Breakingthenews.net",
-     "source": "Breakingthenews.net",
-     "date": "Mon, 14 Dec 2026 13:18:00 GMT"
+     "titre": "Russia Announces Christmas Ceasefire with Ukraine from Dec 24 to 26 - The Diplomatic Insight",
+     "source": "The Diplomatic Insight",
+     "date": "Mon, 14 Dec 2026 14:39:31 GMT"
     },
     {
-     "titre": "Wheat Extends Drop on Argentina Outlook, Ukraine ‘Holiday’ Truce - Bloomberg",
-     "source": "Bloomberg",
-     "date": "Mon, 14 Dec 2026 13:16:11 GMT"
+     "titre": "Global South Pays the Price for the Middle East War and the Blockade of the Strait of Hormuz: Egyptian Economist - The Indian EYE",
+     "source": "The Indian EYE",
+     "date": "Mon, 14 Dec 2026 14:13:11 GMT"
     },
     {
-     "titre": "EU sanctions on Russian athletes deepens crisis in international sport - Reuters",
+     "titre": "EU sanctions on Russian athletes deepen crisis in international sport - Reuters",
      "source": "Reuters",
-     "date": "Mon, 14 Dec 2026 13:02:32 GMT"
+     "date": "Mon, 14 Dec 2026 14:11:32 GMT"
     },
     {
-     "titre": "Germany Cuts 2026 Growth Forecast to 1.2 Percent on Energy Crisis - MENAFN.com",
-     "source": "MENAFN.com",
-     "date": "Mon, 14 Dec 2026 12:11:04 GMT"
+     "titre": "Russia Agrees to Another Holiday Ceasefire on Catholic Christmas - Bloomberg",
+     "source": "Bloomberg",
+     "date": "Mon, 14 Dec 2026 13:57:09 GMT"
     }
    ],
    "source": "Google News"
@@ -136,16 +136,37 @@
   },
   "AUDUSD": {
    "nom": "AUD/USD",
-   "niveau": "normal",
-   "pic_couverture": 0.0,
+   "niveau": "élevé",
+   "pic_couverture": 2.9,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
-   "sens_probable": 0,
-   "titres": [],
+   "titres_6h": 21,
+   "titres_24h": 46,
+   "escalade": 23,
+   "apaisement": 11,
+   "ton": 0.35,
+   "sens_probable": -1,
+   "titres": [
+    {
+     "titre": "EU sanctions head of Rwanda Mines board for illicit Congo trade - Mining.com",
+     "source": "Mining.com",
+     "date": "Mon, 14 Dec 2026 14:36:18 GMT"
+    },
+    {
+     "titre": "EU sanctions Iran cyber unit over fridge sabotage - South China Morning Post",
+     "source": "South China Morning Post",
+     "date": "Mon, 14 Dec 2026 13:22:11 GMT"
+    },
+    {
+     "titre": "US, Iran keep up hostile rhetoric ahead of new sanctions - DD News",
+     "source": "DD News",
+     "date": "Mon, 14 Dec 2026 13:08:55 GMT"
+    },
+    {
+     "titre": "UK weighs higher Chinese EV tariffs – report - Yahoo Finance",
+     "source": "Yahoo Finance",
+     "date": "Mon, 14 Dec 2026 12:44:47 GMT"
+    }
+   ],
    "source": "Google News"
   }
  },
@@ -618,6 +639,10 @@
    {
     "t": 1797256876063,
     "c6": 0
+   },
+   {
+    "t": 1797259571200,
+    "c6": 24
    }
   ],
   "XAUUSD": [
@@ -1088,6 +1113,10 @@
    {
     "t": 1797256876063,
     "c6": 22
+   },
+   {
+    "t": 1797259571200,
+    "c6": 0
    }
   ],
   "EURUSD": [
@@ -1558,6 +1587,10 @@
    {
     "t": 1797256876063,
     "c6": 72
+   },
+   {
+    "t": 1797259571200,
+    "c6": 75
    }
   ],
   "GER40": [
@@ -2028,6 +2061,10 @@
    {
     "t": 1797256876063,
     "c6": 20
+   },
+   {
+    "t": 1797259571200,
+    "c6": 19
    }
   ],
   "BTCUSD": [
@@ -2497,6 +2534,10 @@
    },
    {
     "t": 1797256876063,
+    "c6": 0
+   },
+   {
+    "t": 1797259571200,
     "c6": 0
    }
   ],
@@ -2968,6 +3009,10 @@
    {
     "t": 1797256876063,
     "c6": 0
+   },
+   {
+    "t": 1797259571200,
+    "c6": 21
    }
   ]
  }
