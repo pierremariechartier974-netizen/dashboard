@@ -19,8 +19,12 @@ async def main(nom, n, deja, jour=None):
                     if m.date.strftime("%Y-%m-%d") < jour:
                         break
                     continue
-                if jour and m.message:
-                    out.append({"cle": f"{d.id}:{m.id}:txt", "canal": d.name, "date": m.date.isoformat(), "legende": m.message, "texte": ""})
+                if jour and (m.message or m.photo):
+                    img = None
+                    if m.photo:
+                        import base64
+                        img = base64.b64encode(await m.download_media(file=bytes)).decode()
+                    out.append({"cle": f"{d.id}:{m.id}:txt", "canal": d.name, "date": m.date.isoformat(), "legende": m.message or "", "texte": "", "image": img})
                 doc = getattr(m, "document", None)
                 if not doc or not (doc.mime_type or "").startswith(("video", "audio")) or f"{d.id}:{m.id}" in deja:
                     continue
