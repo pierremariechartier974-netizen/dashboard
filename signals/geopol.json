@@ -1,43 +1,78 @@
 {
- "le": 1797235876412,
+ "le": 1797238579125,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 1.6,
+   "pic_couverture": 1.35,
    "reference": "7 j",
-   "titres_6h": 19,
-   "titres_24h": 61,
-   "escalade": 12,
-   "apaisement": 1,
-   "ton": 0.37,
+   "titres_6h": 16,
+   "titres_24h": 67,
+   "escalade": 13,
+   "apaisement": 2,
+   "ton": 0.31,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Flashback 2026: How The Strait Of Hormuz Crisis Reshaped Global Oil Markets And Hit India - ABP Live English",
+     "source": "ABP Live English",
+     "date": "Mon, 14 Dec 2026 08:44:40 GMT"
+    },
+    {
+     "titre": "Oil tanker catches fire off Oman as Hormuz shipping risks mount - سانا",
+     "source": "سانا",
+     "date": "Mon, 14 Dec 2026 08:10:03 GMT"
+    },
     {
      "titre": "Oil Prices Rebound from 4-Month Lows on Houthi Attack Fears - Global Banking & Finance Review",
      "source": "Global Banking & Finance Review",
      "date": "Mon, 14 Dec 2026 07:37:34 GMT"
     },
     {
-     "titre": "COMMENTARY: Gulf oil exports stall as Iran expands tanker strike range - Reuters",
-     "source": "Reuters",
-     "date": "Mon, 14 Dec 2026 07:06:05 GMT"
-    },
-    {
-     "titre": "A projectile strikes an oil tanker as it departs the Strait of Hormuz - صوت الإمارات",
-     "source": "صوت الإمارات",
-     "date": "Mon, 14 Dec 2026 06:47:35 GMT"
-    },
-    {
-     "titre": "US denies Iranian claims of five oil tankers hitting mines in Strait of Hormuz - Munsif News 24x7",
-     "source": "Munsif News 24x7",
-     "date": "Mon, 14 Dec 2026 06:30:06 GMT"
+     "titre": "US denies Iranian claims of five oil tankers hitting mines in Strait of Hormuz - ANI News",
+     "source": "ANI News",
+     "date": "Mon, 14 Dec 2026 07:18:00 GMT"
     }
    ],
    "source": "Google News"
   },
   "XAUUSD": {
    "nom": "Or",
+   "niveau": "élevé",
+   "pic_couverture": 2.01,
+   "reference": "7 j",
+   "titres_6h": 17,
+   "titres_24h": 50,
+   "escalade": 13,
+   "apaisement": 4,
+   "ton": 0.35,
+   "sens_probable": 1,
+   "titres": [
+    {
+     "titre": "Can you guess how oil, gold and the dollar moved in 2026? - Al Jazeera",
+     "source": "Al Jazeera",
+     "date": "Mon, 14 Dec 2026 08:46:09 GMT"
+    },
+    {
+     "titre": "Main - Odessa Journal",
+     "source": "Odessa Journal",
+     "date": "Mon, 14 Dec 2026 08:44:10 GMT"
+    },
+    {
+     "titre": "EU to postpone lifting sanctions on Venezuela's Rodriguez at Spain's request, Kallas says - Business Recorder",
+     "source": "Business Recorder",
+     "date": "Mon, 14 Dec 2026 08:07:08 GMT"
+    },
+    {
+     "titre": "Iran War, Ukraine Conflict, and US-China Rivalry Dominate G20 Summit in Florida - Kurdistan24",
+     "source": "Kurdistan24",
+     "date": "Mon, 14 Dec 2026 07:39:00 GMT"
+    }
+   ],
+   "source": "Google News"
+  },
+  "EURUSD": {
+   "nom": "EUR/USD",
    "niveau": "normal",
    "pic_couverture": 0.0,
    "reference": "7 j",
@@ -50,72 +85,37 @@
    "titres": [],
    "source": "Google News"
   },
-  "EURUSD": {
-   "nom": "EUR/USD",
-   "niveau": "normal",
-   "pic_couverture": 1.31,
-   "reference": "7 j",
-   "titres_6h": 39,
-   "titres_24h": 92,
-   "escalade": 42,
-   "apaisement": 8,
-   "ton": 0.5,
-   "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "EU to postpone lifting sanctions on Venezuela's Rodriguez at Spain's request, Kallas says - Reuters",
-     "source": "Reuters",
-     "date": "Mon, 14 Dec 2026 07:56:55 GMT"
-    },
-    {
-     "titre": "Ukraine War, Day 1,754: Zelensky to G20 — Stand Up to Putin - EA WorldView",
-     "source": "EA WorldView",
-     "date": "Mon, 14 Dec 2026 07:52:30 GMT"
-    },
-    {
-     "titre": "Daily Update: Russia Loses 2,722 Troops, 46 Armored Vehicles and 35 Artillery Systems in One Day - UNITED24 Media",
-     "source": "UNITED24 Media",
-     "date": "Mon, 14 Dec 2026 07:43:27 GMT"
-    },
-    {
-     "titre": "Trump expects \"respect\" from leaders at the G20 summit amid Putin's participation - Українські Національні Новини (УНН)",
-     "source": "Українські Національні Новини (УНН)",
-     "date": "Mon, 14 Dec 2026 07:39:42 GMT"
-    }
-   ],
-   "source": "Google News"
-  },
   "GER40": {
    "nom": "DAX",
    "niveau": "élevé",
-   "pic_couverture": 1.82,
+   "pic_couverture": 1.92,
    "reference": "7 j",
-   "titres_6h": 18,
-   "titres_24h": 57,
-   "escalade": 9,
+   "titres_6h": 19,
+   "titres_24h": 58,
+   "escalade": 8,
    "apaisement": 3,
-   "ton": 0.22,
-   "sens_probable": -1,
+   "ton": 0.17,
+   "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Flashback 2026: How The Strait Of Hormuz Crisis Reshaped Global Oil Markets And Hit India - ABP Live English",
+     "source": "ABP Live English",
+     "date": "Mon, 14 Dec 2026 08:44:40 GMT"
+    },
+    {
+     "titre": "Future-proofing Europe’s energy system - EU Reporter",
+     "source": "EU Reporter",
+     "date": "Mon, 14 Dec 2026 08:33:47 GMT"
+    },
+    {
+     "titre": "How India-EU FTA is a key step to build a multipolar world order - Social News XYZ",
+     "source": "Social News XYZ",
+     "date": "Mon, 14 Dec 2026 08:12:59 GMT"
+    },
     {
      "titre": "Pak’s winter energy crisis deepens as fuel prices rise, gas supplies remain limited - ANI News",
      "source": "ANI News",
      "date": "Mon, 14 Dec 2026 08:05:00 GMT"
-    },
-    {
-     "titre": "Burnham: Russia likely behind energy cyberattack in June - Breakingthenews.net",
-     "source": "Breakingthenews.net",
-     "date": "Mon, 14 Dec 2026 07:49:00 GMT"
-    },
-    {
-     "titre": "No one with coeliac disease should be forgotten in a humanitarian crisis - Mynewsdesk",
-     "source": "Mynewsdesk",
-     "date": "Mon, 14 Dec 2026 07:45:00 GMT"
-    },
-    {
-     "titre": "Andhra Pradesh's farming revolution gives hope to a world hit by fertiliser crisis - India Today",
-     "source": "India Today",
-     "date": "Mon, 14 Dec 2026 07:37:51 GMT"
     }
    ],
    "source": "Google News"
@@ -123,34 +123,34 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.73,
+   "pic_couverture": 0.96,
    "reference": "7 j",
-   "titres_6h": 13,
-   "titres_24h": 96,
-   "escalade": 3,
+   "titres_6h": 17,
+   "titres_24h": 95,
+   "escalade": 4,
    "apaisement": 0,
-   "ton": 0.1,
+   "ton": 0.11,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "VanEck CEO Got His $60K Bitcoin Call Wrong But Says Michael Saylor, Coinbase And BlackRock Could Save BTC From Quantum Threat - TradingView",
-     "source": "TradingView",
-     "date": "Mon, 14 Dec 2026 07:32:00 GMT"
+     "titre": "Bitcoin ETFs take in $571 million, ending six weeks of outflows - MLQ.ai",
+     "source": "MLQ.ai",
+     "date": "Mon, 14 Dec 2026 08:37:30 GMT"
     },
     {
-     "titre": "Bitcoin (BTC) Price: First Weekly Gain in 10 Weeks Arrives With $571 Million ETF Inflows - CoinCentral - Howl.Link",
-     "source": "Howl.Link",
-     "date": "Mon, 14 Dec 2026 07:23:36 GMT"
+     "titre": "Bitcoin ETFs Lose $197 Million on Friday but End Six-Week Outflow Streak With $571 Million in Weekly Inflows - FinanceFeeds",
+     "source": "FinanceFeeds",
+     "date": "Mon, 14 Dec 2026 08:29:16 GMT"
     },
     {
-     "titre": "Bitcoin Price Forecast: BTC stalls as ETF inflows clash with Iran risk - FXStreet",
-     "source": "FXStreet",
-     "date": "Mon, 14 Dec 2026 07:03:37 GMT"
+     "titre": "Bitcoin Holds Near $47,000 as ETF Demand Recovers but Fed Tightening Weighs on Sentiment - FinanceFeeds",
+     "source": "FinanceFeeds",
+     "date": "Mon, 14 Dec 2026 08:19:38 GMT"
     },
     {
-     "titre": "Bitcoin’s forced selling is over, 10x Research says, as ETF inflows return - PrimeXBT",
-     "source": "PrimeXBT",
-     "date": "Mon, 14 Dec 2026 07:01:53 GMT"
+     "titre": "Crypto app Bamboo halts withdrawals after voluntary administration; $18.4 million in user funds at stake - The Block",
+     "source": "The Block",
+     "date": "Mon, 14 Dec 2026 08:18:00 GMT"
     }
    ],
    "source": "Google News"
@@ -158,34 +158,34 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "élevé",
-   "pic_couverture": 2.16,
+   "pic_couverture": 2.3,
    "reference": "7 j",
-   "titres_6h": 15,
-   "titres_24h": 44,
-   "escalade": 10,
+   "titres_6h": 16,
+   "titres_24h": 42,
+   "escalade": 12,
    "apaisement": 8,
-   "ton": 0.07,
+   "ton": 0.14,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "G20 Summit faces first-ever joint declaration failure as China, Brazil push back against US trade plan - Moneycontrol.com",
+     "source": "Moneycontrol.com",
+     "date": "Mon, 14 Dec 2026 08:27:45 GMT"
+    },
+    {
+     "titre": "Dutch PM Jetten to lobby against ASML restrictions, ICC sanctions in sidelines of G20 - NL Times",
+     "source": "NL Times",
+     "date": "Mon, 14 Dec 2026 08:17:51 GMT"
+    },
+    {
+     "titre": "China lifts export sanctions on Sindlhauser, the German coatings supplier to ASML - Startup Fortune",
+     "source": "Startup Fortune",
+     "date": "Mon, 14 Dec 2026 08:15:16 GMT"
+    },
     {
      "titre": "Factbox-India’s trade push: major deals sealed under Modi - WKZO",
      "source": "WKZO",
      "date": "Mon, 14 Dec 2026 08:05:29 GMT"
-    },
-    {
-     "titre": "US, Vietnam to sign trade deal; zero tariffs on US industrial goods: USTR - TNGlobal",
-     "source": "TNGlobal",
-     "date": "Mon, 14 Dec 2026 07:53:09 GMT"
-    },
-    {
-     "titre": "UK government considers major new tariffs on Chinese cars as imports continue to surge - Car Dealer Magazine",
-     "source": "Car Dealer Magazine",
-     "date": "Mon, 14 Dec 2026 07:35:00 GMT"
-    },
-    {
-     "titre": "Why Brazil And China Are Challenging Trump’s Trade Agenda At G20 - Outlook India",
-     "source": "Outlook India",
-     "date": "Mon, 14 Dec 2026 07:26:05 GMT"
     }
    ],
    "source": "Google News"
@@ -628,6 +628,10 @@
    {
     "t": 1797235876412,
     "c6": 19
+   },
+   {
+    "t": 1797238579125,
+    "c6": 16
    }
   ],
   "XAUUSD": [
@@ -1066,6 +1070,10 @@
    {
     "t": 1797235876412,
     "c6": 0
+   },
+   {
+    "t": 1797238579125,
+    "c6": 17
    }
   ],
   "EURUSD": [
@@ -1504,6 +1512,10 @@
    {
     "t": 1797235876412,
     "c6": 39
+   },
+   {
+    "t": 1797238579125,
+    "c6": 0
    }
   ],
   "GER40": [
@@ -1942,6 +1954,10 @@
    {
     "t": 1797235876412,
     "c6": 18
+   },
+   {
+    "t": 1797238579125,
+    "c6": 19
    }
   ],
   "BTCUSD": [
@@ -2380,6 +2396,10 @@
    {
     "t": 1797235876412,
     "c6": 13
+   },
+   {
+    "t": 1797238579125,
+    "c6": 17
    }
   ],
   "AUDUSD": [
@@ -2818,6 +2838,10 @@
    {
     "t": 1797235876412,
     "c6": 15
+   },
+   {
+    "t": 1797238579125,
+    "c6": 16
    }
   ]
  }
