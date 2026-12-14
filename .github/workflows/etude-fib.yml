@@ -1,0 +1,16 @@
+name: Étude Fibonacci (retracements)
+on: workflow_dispatch
+jobs:
+  e:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -r requirements.txt
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - run: |
+          python backtest_fetch.py /tmp/bt.json
+          node verif/fib_stats.js /tmp/bt.json
