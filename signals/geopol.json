@@ -1,18 +1,28 @@
 {
- "le": 1797222374990,
+ "le": 1797225068086,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 1.3,
+   "pic_couverture": 1.31,
    "reference": "7 j",
    "titres_6h": 16,
-   "titres_24h": 58,
-   "escalade": 7,
+   "titres_24h": 62,
+   "escalade": 8,
    "apaisement": 0,
-   "ton": 0.35,
+   "ton": 0.42,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Global Oil Prices Stabilize After Plunge as Overproduction Fears Overshadow Hormuz Tensions - news.sbs.co.kr",
+     "source": "news.sbs.co.kr",
+     "date": "Mon, 14 Dec 2026 04:47:39 GMT"
+    },
+    {
+     "titre": "Crude oil prices rise amid Saudi energy attack reports - BusinessLine",
+     "source": "BusinessLine",
+     "date": "Mon, 14 Dec 2026 04:14:50 GMT"
+    },
     {
      "titre": "US denies Iranian claims of 5 oil tankers hitting mines in Hormuz Strait - chinadailyhk",
      "source": "chinadailyhk",
@@ -22,16 +32,6 @@
      "titre": "UKMTO Reports Projectile Strike on Oil Tanker off Oman - WANA News Agency",
      "source": "WANA News Agency",
      "date": "Mon, 14 Dec 2026 03:30:26 GMT"
-    },
-    {
-     "titre": "Oil rebounds from four-month low on Houthi attack fears - NST Online",
-     "source": "NST Online",
-     "date": "Mon, 14 Dec 2026 02:53:42 GMT"
-    },
-    {
-     "titre": "Oil rebounds from four-month lows on fear of more Houthi attacks - The Straits Times",
-     "source": "The Straits Times",
-     "date": "Mon, 14 Dec 2026 02:45:00 GMT"
     }
    ],
    "source": "Google News"
@@ -39,15 +39,20 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.19,
+   "pic_couverture": 1.3,
    "reference": "7 j",
-   "titres_6h": 10,
-   "titres_24h": 53,
+   "titres_6h": 11,
+   "titres_24h": 52,
    "escalade": 13,
    "apaisement": 5,
-   "ton": 0.35,
+   "ton": 0.36,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Westinghouse moves to bid for Saudi nuclear plant as KEPCO weighs role - Chosunbiz",
+     "source": "Chosunbiz",
+     "date": "Mon, 14 Dec 2026 04:45:00 GMT"
+    },
     {
      "titre": "Titan Company In Focus With Zero-Duty Access To Canada's $21.67 Billion Jewellery Market - Sahi",
      "source": "Sahi",
@@ -62,11 +67,6 @@
      "titre": "Iran Will Not Yield to US Pressure via Sanctions Says Abbas Araghchi - Asianet Newsable",
      "source": "Asianet Newsable",
      "date": "Mon, 14 Dec 2026 03:00:06 GMT"
-    },
-    {
-     "titre": "Oil prices rebound from four-month lows on fear of more Houthi attack - Business Standard",
-     "source": "Business Standard",
-     "date": "Mon, 14 Dec 2026 02:38:36 GMT"
     }
    ],
    "source": "Google News"
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.0,
+   "pic_couverture": 0.97,
    "reference": "7 j",
-   "titres_6h": 30,
-   "titres_24h": 82,
+   "titres_6h": 29,
+   "titres_24h": 81,
    "escalade": 28,
-   "apaisement": 4,
-   "ton": 0.48,
+   "apaisement": 5,
+   "ton": 0.46,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Ukraine hits back on battlefield while suffering under Russian strikes - Reuters",
-     "source": "Reuters",
-     "date": "Mon, 14 Dec 2026 04:13:24 GMT"
+     "titre": "Russia’s War In Ukraine Looms Over Miami G20 As Moscow Tests Diplomatic Waters - Radio Free Europe/Radio Liberty",
+     "source": "Radio Free Europe/Radio Liberty",
+     "date": "Mon, 14 Dec 2026 05:00:54 GMT"
     },
     {
-     "titre": "Really, Marco? - The Flash Today Erath County",
-     "source": "The Flash Today Erath County",
-     "date": "Mon, 14 Dec 2026 04:12:29 GMT"
+     "titre": "Xi Jinping, Friedrich Merz discuss Russia-Ukraine war - Report.az",
+     "source": "Report.az",
+     "date": "Mon, 14 Dec 2026 04:54:04 GMT"
     },
     {
-     "titre": "Russia’s war against Ukraine: EU foreign ministers set to adopt new sanctions against Moscow - Table.Briefings",
-     "source": "Table.Briefings",
-     "date": "Mon, 14 Dec 2026 04:02:43 GMT"
+     "titre": "Zelenskyy warns partners against welcoming Russia back as Trump presses him to 'make a deal' - Santa Fe New Mexican",
+     "source": "Santa Fe New Mexican",
+     "date": "Mon, 14 Dec 2026 04:30:00 GMT"
     },
     {
-     "titre": "Burnham to confront Putin if he joins G20 via video - Ticker News",
-     "source": "Ticker News",
-     "date": "Mon, 14 Dec 2026 03:55:22 GMT"
+     "titre": "Ukraine war briefing: Putin to join G20 via video call, Trump says, as Zelenskyy slams Kyiv’s absence - The Guardian",
+     "source": "The Guardian",
+     "date": "Mon, 14 Dec 2026 04:19:00 GMT"
     }
    ],
    "source": "Google News"
@@ -109,34 +109,34 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.91,
+   "pic_couverture": 1.01,
    "reference": "7 j",
-   "titres_6h": 9,
+   "titres_6h": 10,
    "titres_24h": 56,
    "escalade": 8,
    "apaisement": 2,
-   "ton": 0.27,
+   "ton": 0.29,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "The Church Needs to Step up Amid Sudan’s “Silent War” - Mission Network News",
+     "source": "Mission Network News",
+     "date": "Mon, 14 Dec 2026 05:06:35 GMT"
+    },
     {
      "titre": "Russia Accused Poland Of Manufacturing Their Crisis As A Domestic Political Distraction - Howl.Link",
      "source": "Howl.Link",
      "date": "Mon, 14 Dec 2026 04:00:38 GMT"
     },
     {
+     "titre": "Radiograph of eight years of 'Sanchist' economy - Demócrata",
+     "source": "Demócrata",
+     "date": "Mon, 14 Dec 2026 04:00:00 GMT"
+    },
+    {
      "titre": "Bangladesh’s energy crisis is deepening its fiscal burden - The Business Standard",
      "source": "The Business Standard",
      "date": "Mon, 14 Dec 2026 02:39:37 GMT"
-    },
-    {
-     "titre": "Europe Is Falling Back on Gas, and New York and California Are Edging the Same Way - Energy News Beat",
-     "source": "Energy News Beat",
-     "date": "Mon, 14 Dec 2026 02:35:07 GMT"
-    },
-    {
-     "titre": "Wars fuel a global fertiliser crisis, but 2 million farmers in Andhra Pradesh surprise the world - India Today",
-     "source": "India Today",
-     "date": "Mon, 14 Dec 2026 01:00:00 GMT"
     }
    ],
    "source": "Google News"
@@ -147,9 +147,9 @@
    "pic_couverture": 0.73,
    "reference": "7 j",
    "titres_6h": 13,
-   "titres_24h": 96,
-   "escalade": 2,
-   "apaisement": 1,
+   "titres_24h": 97,
+   "escalade": 1,
+   "apaisement": 0,
    "ton": 0.03,
    "sens_probable": 0,
    "titres": [
@@ -179,13 +179,13 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 1.6,
+   "pic_couverture": 1.45,
    "reference": "7 j",
-   "titres_6h": 11,
-   "titres_24h": 37,
+   "titres_6h": 10,
+   "titres_24h": 36,
    "escalade": 8,
    "apaisement": 4,
-   "ton": 0.21,
+   "ton": 0.22,
    "sens_probable": 0,
    "titres": [
     {
@@ -625,6 +625,10 @@
    {
     "t": 1797222374990,
     "c6": 16
+   },
+   {
+    "t": 1797225068086,
+    "c6": 16
    }
   ],
   "XAUUSD": [
@@ -1039,6 +1043,10 @@
    {
     "t": 1797222374990,
     "c6": 10
+   },
+   {
+    "t": 1797225068086,
+    "c6": 11
    }
   ],
   "EURUSD": [
@@ -1453,6 +1461,10 @@
    {
     "t": 1797222374990,
     "c6": 30
+   },
+   {
+    "t": 1797225068086,
+    "c6": 29
    }
   ],
   "GER40": [
@@ -1867,6 +1879,10 @@
    {
     "t": 1797222374990,
     "c6": 9
+   },
+   {
+    "t": 1797225068086,
+    "c6": 10
    }
   ],
   "BTCUSD": [
@@ -2280,6 +2296,10 @@
    },
    {
     "t": 1797222374990,
+    "c6": 13
+   },
+   {
+    "t": 1797225068086,
     "c6": 13
    }
   ],
@@ -2695,6 +2715,10 @@
    {
     "t": 1797222374990,
     "c6": 11
+   },
+   {
+    "t": 1797225068086,
+    "c6": 10
    }
   ]
  }
