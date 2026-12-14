@@ -1,18 +1,28 @@
 {
- "le": 1797281176492,
+ "le": 1797283880735,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 1.01,
+   "pic_couverture": 1.0,
    "reference": "7 j",
    "titres_6h": 13,
    "titres_24h": 70,
-   "escalade": 21,
+   "escalade": 20,
    "apaisement": 1,
-   "ton": 0.48,
+   "ton": 0.49,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Houthi threat, Hormuz attacks weigh on Saudi Arabia as oil output falls in November - شبكة تواصل الإخبارية",
+     "source": "شبكة تواصل الإخبارية",
+     "date": "Mon, 14 Dec 2026 21:17:34 GMT"
+    },
+    {
+     "titre": "UKMTO: Oil Tanker Hit by Projectile in Strait of Hormuz - Yemen Online",
+     "source": "Yemen Online",
+     "date": "Mon, 14 Dec 2026 20:21:14 GMT"
+    },
     {
      "titre": "US demanded Cuba sell off oil, land in failed 'extortion' talks | Exclusive - USA Today",
      "source": "USA Today",
@@ -22,16 +32,6 @@
      "titre": "Middle East latest: Iran claims four tankers ablaze in Strait of Hormuz after hitting mines - The National",
      "source": "The National",
      "date": "Mon, 14 Dec 2026 19:03:43 GMT"
-    },
-    {
-     "titre": "Oil edges higher from 4-month lows on worries about Middle East supply - Reuters",
-     "source": "Reuters",
-     "date": "Mon, 14 Dec 2026 18:22:52 GMT"
-    },
-    {
-     "titre": "Oil Price Forecast — WTI ($78.33, +1.5%) $81.90, Brent ($86.00, +1.5%) $90.20 Upside Targets on Hormuz Mines - TradingNEWS",
-     "source": "TradingNEWS",
-     "date": "Mon, 14 Dec 2026 17:51:32 GMT"
     }
    ],
    "source": "Google News"
@@ -39,34 +39,34 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.89,
+   "pic_couverture": 0.77,
    "reference": "7 j",
-   "titres_6h": 8,
-   "titres_24h": 43,
-   "escalade": 18,
-   "apaisement": 0,
-   "ton": 0.6,
+   "titres_6h": 7,
+   "titres_24h": 42,
+   "escalade": 17,
+   "apaisement": 1,
+   "ton": 0.57,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Gold, golf and a grilling for Putin: Takeaways from Trump's G20 summit in Florida - Reuters",
-     "source": "Reuters",
-     "date": "Mon, 14 Dec 2026 20:30:20 GMT"
+     "titre": "Trump Signs ‘Gold Standard’ Trade Deal With Vietnam, Hanoi To Scrap Tariffs On Almost All US Exports - News18",
+     "source": "News18",
+     "date": "Mon, 14 Dec 2026 21:00:40 GMT"
+    },
+    {
+     "titre": "Gold, golf and a grilling for Putin: Takeaways from Trump's G20 summit in Florida - Yahoo News UK",
+     "source": "Yahoo News UK",
+     "date": "Mon, 14 Dec 2026 20:29:55 GMT"
+    },
+    {
+     "titre": "Romania reminded Russia of the 91 metric tons of gold it had appropriated - UA.NEWS",
+     "source": "UA.NEWS",
+     "date": "Mon, 14 Dec 2026 19:17:54 GMT"
     },
     {
      "titre": "Lula warns G20 against weaponizing trade through tariffs — Anadolu - UA.NEWS",
      "source": "UA.NEWS",
      "date": "Mon, 14 Dec 2026 18:05:03 GMT"
-    },
-    {
-     "titre": "Trump Touts Tariffs, Xi Jinping Pushes Back on the Spot: Protectionism Cannot Nurture New Industries - BigGo Finance",
-     "source": "BigGo Finance",
-     "date": "Mon, 14 Dec 2026 17:55:00 GMT"
-    },
-    {
-     "titre": "Putin States Russia China And US Agreed Nuclear War Should Not Be Fought - Sahi",
-     "source": "Sahi",
-     "date": "Mon, 14 Dec 2026 17:49:25 GMT"
     }
    ],
    "source": "Google News"
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "élevé",
-   "pic_couverture": 2.19,
+   "pic_couverture": 2.27,
    "reference": "7 j",
-   "titres_6h": 70,
-   "titres_24h": 88,
-   "escalade": 55,
-   "apaisement": 25,
-   "ton": 0.35,
+   "titres_6h": 73,
+   "titres_24h": 85,
+   "escalade": 56,
+   "apaisement": 26,
+   "ton": 0.36,
    "sens_probable": -1,
    "titres": [
     {
-     "titre": "European leaders challenge Putin on Ukraine during G20 summit at Trump Doral - CBS News",
-     "source": "CBS News",
-     "date": "Mon, 14 Dec 2026 20:43:59 GMT"
+     "titre": "Trump announces Christmas Ukraine ceasefire and prisoner swap at G20 plenary session, slams Fed and offers oil as leaders clash over war - Florida’s Voice",
+     "source": "Florida’s Voice",
+     "date": "Mon, 14 Dec 2026 21:25:00 GMT"
     },
     {
-     "titre": "Russia’s nuclear giant Rosatom still escapes EU sanctions, Kyiv’s envoy says - Euromaidan Press",
-     "source": "Euromaidan Press",
-     "date": "Mon, 14 Dec 2026 20:43:55 GMT"
+     "titre": "Russia-Ukraine war dominates discussions at G20 summit - Al Jazeera",
+     "source": "Al Jazeera",
+     "date": "Mon, 14 Dec 2026 21:21:04 GMT"
     },
     {
-     "titre": "‘It needs to end now’: Albanese joins chorus of G20 leaders demanding Putin stop Ukraine war - The Guardian",
-     "source": "The Guardian",
-     "date": "Mon, 14 Dec 2026 20:39:00 GMT"
+     "titre": "Apple’s messy compliance with Russia sanctions hits developers who left country - Ars Technica",
+     "source": "Ars Technica",
+     "date": "Mon, 14 Dec 2026 21:18:21 GMT"
     },
     {
-     "titre": "Putin hits out at western sanctions and denies Russia invaded Ukraine - Euronews.com",
-     "source": "Euronews.com",
-     "date": "Mon, 14 Dec 2026 20:27:14 GMT"
+     "titre": "An increase in civilian deaths in Ukraine; a new museum in Abu Dhabi - NPR",
+     "source": "NPR",
+     "date": "Mon, 14 Dec 2026 21:13:30 GMT"
     }
    ],
    "source": "Google News"
@@ -109,62 +109,104 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 1.13,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 12,
+   "titres_24h": 36,
+   "escalade": 12,
+   "apaisement": 2,
+   "ton": 0.42,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Merz confronts Lavrov over human cost of war - Breakingthenews.net",
+     "source": "Breakingthenews.net",
+     "date": "Mon, 14 Dec 2026 20:01:00 GMT"
+    },
+    {
+     "titre": "Carney calls out Putin over Ukraine war; warns of AI cyberattack ‘crisis’ in remarks at G20 summit - Global News",
+     "source": "Global News",
+     "date": "Mon, 14 Dec 2026 19:25:41 GMT"
+    },
+    {
+     "titre": "UNICEF Chief Briefs UN Security Council on Ukraine Crisis - Mirage News",
+     "source": "Mirage News",
+     "date": "Mon, 14 Dec 2026 18:52:00 GMT"
+    },
+    {
+     "titre": "Carney calls for ‘fiscal discipline,’ AI guardrails at G20 summit in Miami - Lethbridge News Now",
+     "source": "Lethbridge News Now",
+     "date": "Mon, 14 Dec 2026 18:31:20 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 1.57,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 28,
+   "titres_24h": 98,
+   "escalade": 18,
+   "apaisement": 5,
+   "ton": 0.18,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Mica and crypto:“Europe has written the rules that reward people for leaving” - Cryptonews.net",
+     "source": "Cryptonews.net",
+     "date": "Mon, 14 Dec 2026 20:37:28 GMT"
+    },
+    {
+     "titre": "OCC opens stablecoin license window ahead of GENIUS Act, setting up holiday crunch for issuers - The Block",
+     "source": "The Block",
+     "date": "Mon, 14 Dec 2026 20:32:00 GMT"
+    },
+    {
+     "titre": "Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks - Cryptonews.net",
+     "source": "Cryptonews.net",
+     "date": "Mon, 14 Dec 2026 20:13:17 GMT"
+    },
+    {
+     "titre": "European Banks Back Keeping MiCA Stablecoin Interest Ban as Crypto Industry Pushes for Change - BigGo Finance",
+     "source": "BigGo Finance",
+     "date": "Mon, 14 Dec 2026 20:05:00 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "AUDUSD": {
    "nom": "AUD/USD",
-   "niveau": "normal",
-   "pic_couverture": 1.74,
+   "niveau": "élevé",
+   "pic_couverture": 1.84,
    "reference": "7 j",
-   "titres_6h": 14,
-   "titres_24h": 50,
-   "escalade": 25,
-   "apaisement": 9,
-   "ton": 0.5,
-   "sens_probable": 0,
+   "titres_6h": 15,
+   "titres_24h": 52,
+   "escalade": 27,
+   "apaisement": 7,
+   "ton": 0.65,
+   "sens_probable": -1,
    "titres": [
     {
-     "titre": "EU reaches political agreement on 22nd sanctions package against Russia: Kallas - Xinhua",
-     "source": "Xinhua",
-     "date": "Mon, 14 Dec 2026 20:00:15 GMT"
+     "titre": "\"Tariffs Bring Boom\" vs. \"No to Protectionism\": US and China Clash on Day One - SBS 뉴스",
+     "source": "SBS 뉴스",
+     "date": "Mon, 14 Dec 2026 21:16:05 GMT"
     },
     {
-     "titre": "Brazil joins China in rejecting US overcapacity agenda at G20, Mexico avoids row - South China Morning Post",
+     "titre": "Sanctions: Company from Germany’s Allgäu region removed from blacklist - Table.Briefings",
+     "source": "Table.Briefings",
+     "date": "Mon, 14 Dec 2026 21:15:50 GMT"
+    },
+    {
+     "titre": "Tariffs vs open trade: Trump, Xi set out competing hopes before Tuesday meeting - South China Morning Post",
      "source": "South China Morning Post",
-     "date": "Mon, 14 Dec 2026 19:56:58 GMT"
+     "date": "Mon, 14 Dec 2026 20:52:05 GMT"
     },
     {
-     "titre": "China’s Xi knocks tariffs while sitting next to Trump - Modern Ghana",
-     "source": "Modern Ghana",
-     "date": "Mon, 14 Dec 2026 19:10:00 GMT"
-    },
-    {
-     "titre": "Xi, Trump split on tariffs ahead of trade talks at G20 summit - The Korea Times",
-     "source": "The Korea Times",
-     "date": "Mon, 14 Dec 2026 19:05:03 GMT"
+     "titre": "From tariffs to AI risks: Key statements from G20 leaders in Miami - Qazinform",
+     "source": "Qazinform",
+     "date": "Mon, 14 Dec 2026 20:49:48 GMT"
     }
    ],
    "source": "Google News"
@@ -675,6 +717,10 @@
    {
     "t": 1797281176492,
     "c6": 13
+   },
+   {
+    "t": 1797283880735,
+    "c6": 13
    }
   ],
   "XAUUSD": [
@@ -1181,6 +1227,10 @@
    {
     "t": 1797281176492,
     "c6": 8
+   },
+   {
+    "t": 1797283880735,
+    "c6": 7
    }
   ],
   "EURUSD": [
@@ -1687,6 +1737,10 @@
    {
     "t": 1797281176492,
     "c6": 70
+   },
+   {
+    "t": 1797283880735,
+    "c6": 73
    }
   ],
   "GER40": [
@@ -2193,6 +2247,10 @@
    {
     "t": 1797281176492,
     "c6": 0
+   },
+   {
+    "t": 1797283880735,
+    "c6": 12
    }
   ],
   "BTCUSD": [
@@ -2699,6 +2757,10 @@
    {
     "t": 1797281176492,
     "c6": 0
+   },
+   {
+    "t": 1797283880735,
+    "c6": 28
    }
   ],
   "AUDUSD": [
@@ -3205,6 +3267,10 @@
    {
     "t": 1797281176492,
     "c6": 14
+   },
+   {
+    "t": 1797283880735,
+    "c6": 15
    }
   ]
  }
