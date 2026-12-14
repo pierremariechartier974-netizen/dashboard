@@ -1,37 +1,37 @@
 {
- "le": 1797227508055,
+ "le": 1797230181550,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 1.47,
+   "pic_couverture": 1.65,
    "reference": "7 j",
-   "titres_6h": 18,
-   "titres_24h": 61,
+   "titres_6h": 20,
+   "titres_24h": 64,
    "escalade": 8,
-   "apaisement": 0,
-   "ton": 0.38,
+   "apaisement": 1,
+   "ton": 0.29,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Three oil tankers catch fire after hitting naval mines in Strait of Hormuz: Iran Navy - PressTV",
+     "source": "PressTV",
+     "date": "Mon, 14 Dec 2026 06:09:19 GMT"
+    },
+    {
+     "titre": "Iran says 3 oil tankers caught fire after striking mines in Strait of Hormuz - Anadolu Ajansı",
+     "source": "Anadolu Ajansı",
+     "date": "Mon, 14 Dec 2026 05:59:14 GMT"
+    },
     {
      "titre": "US disputes Iran’s claim that five tankers hit mines in Strait of Hormuz - Antigua News",
      "source": "Antigua News",
      "date": "Mon, 14 Dec 2026 05:17:31 GMT"
     },
     {
-     "titre": "Oil Trades Near August Low as Glut Concerns Outweigh Hormuz - Bloomberg.com",
-     "source": "Bloomberg.com",
-     "date": "Mon, 14 Dec 2026 05:07:00 GMT"
-    },
-    {
      "titre": "Global Oil Prices Stabilize After Plunge as Overproduction Fears Overshadow Hormuz Tensions - news.sbs.co.kr",
      "source": "news.sbs.co.kr",
      "date": "Mon, 14 Dec 2026 04:47:39 GMT"
-    },
-    {
-     "titre": "Crude oil prices rise as reports of attacks on Saudi energy targets emerge - BusinessLine",
-     "source": "BusinessLine",
-     "date": "Mon, 14 Dec 2026 04:14:50 GMT"
     }
    ],
    "source": "Google News"
@@ -39,15 +39,20 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.3,
+   "pic_couverture": 1.06,
    "reference": "7 j",
-   "titres_6h": 11,
-   "titres_24h": 51,
-   "escalade": 13,
-   "apaisement": 4,
-   "ton": 0.39,
+   "titres_6h": 9,
+   "titres_24h": 50,
+   "escalade": 8,
+   "apaisement": 3,
+   "ton": 0.28,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Change or Continuity in Iran’s Nuclear Doctrine? - Centre for Strategic and Contemporary Research",
+     "source": "Centre for Strategic and Contemporary Research",
+     "date": "Mon, 14 Dec 2026 06:09:24 GMT"
+    },
     {
      "titre": "NYC Diamond District jeweler raided after father-son trio smuggle $120M of gold into US: feds - New York Post",
      "source": "New York Post",
@@ -62,11 +67,6 @@
      "titre": "Westinghouse moves to bid for Saudi nuclear plant as KEPCO weighs role - Chosunbiz",
      "source": "Chosunbiz",
      "date": "Mon, 14 Dec 2026 04:45:00 GMT"
-    },
-    {
-     "titre": "Titan Company In Focus With Zero-Duty Access To Canada's $21.67 Billion Jewellery Market - Sahi",
-     "source": "Sahi",
-     "date": "Mon, 14 Dec 2026 03:59:16 GMT"
     }
    ],
    "source": "Google News"
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.93,
+   "pic_couverture": 0.87,
    "reference": "7 j",
-   "titres_6h": 28,
-   "titres_24h": 85,
-   "escalade": 30,
-   "apaisement": 5,
-   "ton": 0.48,
+   "titres_6h": 26,
+   "titres_24h": 89,
+   "escalade": 33,
+   "apaisement": 6,
+   "ton": 0.5,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Burnham vows to confront Putin over Ukraine at G20 summit - Free Press Kashmir",
-     "source": "Free Press Kashmir",
-     "date": "Mon, 14 Dec 2026 05:27:57 GMT"
+     "titre": "At a recruitment session for the Russian military, Filipino security guard Juan was promised a good salary and safety in exchange for \"general work\" digging trenches, repairing bunkers and possibly taking care of a cat. | via ANC 24/7\n\nWeeks later, he was at a training camp in occupied Ukraine and was told he would soon be deployed to the front line.\n\nLink to the full story in the comments section. - Facebook",
+     "source": "Facebook",
+     "date": "Mon, 14 Dec 2026 06:33:06 GMT"
     },
     {
-     "titre": "Large fire reported in Russia's Taganrog amid Ukrainian drone attack - The Kyiv Independent",
-     "source": "The Kyiv Independent",
-     "date": "Mon, 14 Dec 2026 05:16:22 GMT"
+     "titre": "Small States, New Strategic Roles: How Drone War in Ukraine Is Redefining the Baltic States’ Role in NATO - Small Wars Journal",
+     "source": "Small Wars Journal",
+     "date": "Mon, 14 Dec 2026 06:20:46 GMT"
     },
     {
-     "titre": "Putin to join G20 economic session by video link, Kremlin says - A News",
-     "source": "A News",
-     "date": "Mon, 14 Dec 2026 05:10:39 GMT"
+     "titre": "Trump confirmed that the war in Ukraine will be the main topic of the G20 summit, and suddenly compared Iran to Cuba - Українські Національні Новини (УНН)",
+     "source": "Українські Національні Новини (УНН)",
+     "date": "Mon, 14 Dec 2026 05:59:50 GMT"
     },
     {
-     "titre": "Russia’s War In Ukraine Looms Over Miami G20 As Moscow Tests Diplomatic Waters - Radio Free Europe/Radio Liberty",
-     "source": "Radio Free Europe/Radio Liberty",
-     "date": "Mon, 14 Dec 2026 05:00:54 GMT"
+     "titre": "China Lifts Sanctions on German Company in ASML Supply Chain - Bloomberg.com",
+     "source": "Bloomberg.com",
+     "date": "Mon, 14 Dec 2026 05:35:00 GMT"
     }
    ],
    "source": "Google News"
@@ -109,34 +109,34 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 1.31,
+   "pic_couverture": 1.21,
    "reference": "7 j",
-   "titres_6h": 13,
-   "titres_24h": 57,
-   "escalade": 8,
+   "titres_6h": 12,
+   "titres_24h": 55,
+   "escalade": 7,
    "apaisement": 2,
-   "ton": 0.26,
+   "ton": 0.22,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Europe’s Energy Crunch Drives Return to Coal and Gas - NewzTodays",
-     "source": "NewzTodays",
-     "date": "Mon, 14 Dec 2026 05:39:16 GMT"
+     "titre": "Meloni in Miami for the G20, amid the Ukraine crisis and relations with Trump - Il Sole 24 ORE",
+     "source": "Il Sole 24 ORE",
+     "date": "Mon, 14 Dec 2026 06:12:57 GMT"
+    },
+    {
+     "titre": "Race for next UN Secretary-General and battle for its future - Punch Newspapers",
+     "source": "Punch Newspapers",
+     "date": "Mon, 14 Dec 2026 05:56:38 GMT"
     },
     {
      "titre": "G20 Miami summit: Who’s attending, who’s not and what’s on the agenda? - Al Jazeera",
      "source": "Al Jazeera",
-     "date": "Mon, 14 Dec 2026 05:37:30 GMT"
+     "date": "Mon, 14 Dec 2026 05:40:45 GMT"
     },
     {
-     "titre": "The Church Needs to Step up Amid Sudan’s “Silent War” - Mission Network News",
-     "source": "Mission Network News",
-     "date": "Mon, 14 Dec 2026 05:06:35 GMT"
-    },
-    {
-     "titre": "Russia Accused Poland Of Manufacturing Their Crisis As A Domestic Political Distraction - Howl.Link",
-     "source": "Howl.Link",
-     "date": "Mon, 14 Dec 2026 04:00:38 GMT"
+     "titre": "Europe’s Energy Crunch Drives Return to Coal and Gas - NewzTodays",
+     "source": "NewzTodays",
+     "date": "Mon, 14 Dec 2026 05:39:16 GMT"
     }
    ],
    "source": "Google News"
@@ -147,12 +147,17 @@
    "pic_couverture": 0.62,
    "reference": "7 j",
    "titres_6h": 11,
-   "titres_24h": 95,
+   "titres_24h": 96,
    "escalade": 1,
    "apaisement": 0,
-   "ton": 0.04,
+   "ton": 0.03,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Bitcoin Open Interest on Binance Returns to Levels Last Seen in 2024 - TradingView",
+     "source": "TradingView",
+     "date": "Mon, 14 Dec 2026 05:53:00 GMT"
+    },
     {
      "titre": "Quantum computers could hack your crypto wallet and BNB Chain is testing a fix - India Today",
      "source": "India Today",
@@ -167,11 +172,6 @@
      "titre": "U.S. Spot-Bitcoin ETFs End Six-Week Outflow Streak With $571 Million Net Inflow - bloomingbit",
      "source": "bloomingbit",
      "date": "Mon, 14 Dec 2026 04:11:09 GMT"
-    },
-    {
-     "titre": "Bitcoin Crash Pauses as 9-Week Losing Streak Ends - Gotrade",
-     "source": "Gotrade",
-     "date": "Mon, 14 Dec 2026 03:15:00 GMT"
     }
    ],
    "source": "Google News"
@@ -179,34 +179,34 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 1.45,
+   "pic_couverture": 1.31,
    "reference": "7 j",
-   "titres_6h": 10,
-   "titres_24h": 38,
-   "escalade": 8,
+   "titres_6h": 9,
+   "titres_24h": 39,
+   "escalade": 6,
    "apaisement": 4,
-   "ton": 0.22,
+   "ton": 0.11,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "China lifts export controls on ASML supplier after summit with Germany - Chosunbiz",
+     "source": "Chosunbiz",
+     "date": "Mon, 14 Dec 2026 05:50:00 GMT"
+    },
+    {
+     "titre": "China Lifts Sanctions on German Company in ASML Supply Chain - Bloomberg.com",
+     "source": "Bloomberg.com",
+     "date": "Mon, 14 Dec 2026 05:35:00 GMT"
+    },
     {
      "titre": "Xi Jinping says China is 'not the source' of issues facing Europe - The New Indian Express",
      "source": "The New Indian Express",
      "date": "Mon, 14 Dec 2026 05:26:16 GMT"
     },
     {
-     "titre": "Vietnam to cut tariffs on US industrial goods to zero, US trade chief says, Asia News - AsiaOne",
-     "source": "AsiaOne",
-     "date": "Mon, 14 Dec 2026 04:25:00 GMT"
-    },
-    {
      "titre": "Globe at a glance: From G-20 Summit at Trump’s home turf to US-China tensions - Firstpost",
      "source": "Firstpost",
      "date": "Mon, 14 Dec 2026 02:28:34 GMT"
-    },
-    {
-     "titre": "14 killed, several trapped as 5.8-magnitude earthquake hits northwestern China - TRT World",
-     "source": "TRT World",
-     "date": "Mon, 14 Dec 2026 02:25:36 GMT"
     }
    ],
    "source": "Google News"
@@ -633,6 +633,10 @@
    {
     "t": 1797227508055,
     "c6": 18
+   },
+   {
+    "t": 1797230181550,
+    "c6": 20
    }
   ],
   "XAUUSD": [
@@ -1055,6 +1059,10 @@
    {
     "t": 1797227508055,
     "c6": 11
+   },
+   {
+    "t": 1797230181550,
+    "c6": 9
    }
   ],
   "EURUSD": [
@@ -1477,6 +1485,10 @@
    {
     "t": 1797227508055,
     "c6": 28
+   },
+   {
+    "t": 1797230181550,
+    "c6": 26
    }
   ],
   "GER40": [
@@ -1899,6 +1911,10 @@
    {
     "t": 1797227508055,
     "c6": 13
+   },
+   {
+    "t": 1797230181550,
+    "c6": 12
    }
   ],
   "BTCUSD": [
@@ -2320,6 +2336,10 @@
    },
    {
     "t": 1797227508055,
+    "c6": 11
+   },
+   {
+    "t": 1797230181550,
     "c6": 11
    }
   ],
@@ -2743,6 +2763,10 @@
    {
     "t": 1797227508055,
     "c6": 10
+   },
+   {
+    "t": 1797230181550,
+    "c6": 9
    }
   ]
  }
