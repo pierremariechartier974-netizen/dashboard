@@ -1,13 +1,13 @@
 {
- "le": 1797275781815,
+ "le": 1797278483312,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 1.16,
+   "pic_couverture": 1.25,
    "reference": "7 j",
-   "titres_6h": 15,
-   "titres_24h": 62,
+   "titres_6h": 16,
+   "titres_24h": 64,
    "escalade": 20,
    "apaisement": 1,
    "ton": 0.45,
@@ -24,14 +24,14 @@
      "date": "Mon, 14 Dec 2026 17:51:32 GMT"
     },
     {
+     "titre": "How Saudi Arabia’s Red Sea pipeline kept oil flowing through the Hormuz crisis - アラブニュース",
+     "source": "アラブニュース",
+     "date": "Mon, 14 Dec 2026 17:50:27 GMT"
+    },
+    {
      "titre": "Oil Prices Rebound Amid Tanker Fires And Shipping Threats In Strait Of Hormuz: 7 outlets compared - NewsCord",
      "source": "NewsCord",
      "date": "Mon, 14 Dec 2026 17:29:08 GMT"
-    },
-    {
-     "titre": "Iran claims fifth oil tanker struck sea mine in Hormuz - Roya News English",
-     "source": "Roya News English",
-     "date": "Mon, 14 Dec 2026 16:19:56 GMT"
     }
    ],
    "source": "Google News"
@@ -39,85 +39,48 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.01,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 9,
-   "titres_24h": 44,
-   "escalade": 22,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
    "apaisement": 0,
-   "ton": 0.63,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Brazil's Lula Warns Against Weaponizing Trade Through Discriminatory Tariffs - U.S. News & World Report",
-     "source": "U.S. News & World Report",
-     "date": "Mon, 14 Dec 2026 18:16:04 GMT"
-    },
-    {
-     "titre": "Putin States Russia China And US Agreed Nuclear War Should Not Be Fought - Sahi",
-     "source": "Sahi",
-     "date": "Mon, 14 Dec 2026 17:49:33 GMT"
-    },
-    {
-     "titre": "Brazil's Lula warns G20 against 'weaponizing trade' through tariffs - A News",
-     "source": "A News",
-     "date": "Mon, 14 Dec 2026 17:25:55 GMT"
-    },
-    {
-     "titre": "Gold vs oil vs Dollar in 2026: How Iran war upended forecasts and reshaped global markets for investors worldwide - Livemint",
-     "source": "Livemint",
-     "date": "Mon, 14 Dec 2026 16:11:15 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "EURUSD": {
    "nom": "EUR/USD",
-   "niveau": "élevé",
-   "pic_couverture": 2.27,
+   "niveau": "normal",
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 71,
-   "titres_24h": 90,
-   "escalade": 55,
-   "apaisement": 24,
-   "ton": 0.36,
-   "sens_probable": -1,
-   "titres": [
-    {
-     "titre": "G20 summit puts Putin on defensive over Ukraine war - AFP.com",
-     "source": "AFP.com",
-     "date": "Mon, 14 Dec 2026 19:03:25 GMT"
-    },
-    {
-     "titre": "Russia confirms dates of holiday ceasefire - AzerNews",
-     "source": "AzerNews",
-     "date": "Mon, 14 Dec 2026 19:02:00 GMT"
-    },
-    {
-     "titre": "Tensions over Ukraine war dominate opening of Trump's G20 summit - Reuters",
-     "source": "Reuters",
-     "date": "Mon, 14 Dec 2026 18:58:31 GMT"
-    },
-    {
-     "titre": "Russia announces 3 holiday ceasefires in Ukraine, warning it will respond if Kyiv fights on - AP News",
-     "source": "AP News",
-     "date": "Mon, 14 Dec 2026 18:55:00 GMT"
-    }
-   ],
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
+   "sens_probable": 0,
+   "titres": [],
    "source": "Google News"
   },
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 1.34,
+   "pic_couverture": 1.52,
    "reference": "7 j",
-   "titres_6h": 14,
+   "titres_6h": 16,
    "titres_24h": 37,
-   "escalade": 13,
-   "apaisement": 3,
-   "ton": 0.4,
+   "escalade": 11,
+   "apaisement": 2,
+   "ton": 0.35,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Carney calls out Putin over Ukraine war; warns of AI cyberattack ‘crisis’ in remarks at G20 summit - Global News",
+     "source": "Global News",
+     "date": "Mon, 14 Dec 2026 19:25:41 GMT"
+    },
     {
      "titre": "UNICEF Chief Briefs UN Security Council on Ukraine Crisis - Mirage News",
      "source": "Mirage News",
@@ -132,11 +95,6 @@
      "titre": "Putin denies Russia invaded Ukraine and blames Western sanctions for cost of living crisis - in speech to G20 - LBC",
      "source": "LBC",
      "date": "Mon, 14 Dec 2026 17:44:46 GMT"
-    },
-    {
-     "titre": "The crisis Britain is preparing for is already here - The i Paper",
-     "source": "The i Paper",
-     "date": "Mon, 14 Dec 2026 17:42:24 GMT"
     }
    ],
    "source": "Google News"
@@ -144,13 +102,13 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "élevé",
-   "pic_couverture": 2.12,
+   "pic_couverture": 2.02,
    "reference": "7 j",
-   "titres_6h": 38,
-   "titres_24h": 99,
-   "escalade": 17,
+   "titres_6h": 36,
+   "titres_24h": 96,
+   "escalade": 16,
    "apaisement": 6,
-   "ton": 0.15,
+   "ton": 0.13,
    "sens_probable": 0,
    "titres": [
     {
@@ -179,36 +137,15 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 1.63,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 13,
-   "titres_24h": 51,
-   "escalade": 27,
-   "apaisement": 9,
-   "ton": 0.5,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Tensions over Ukraine war dominate opening of Trump's G20 summit - Reuters",
-     "source": "Reuters",
-     "date": "Mon, 14 Dec 2026 18:58:31 GMT"
-    },
-    {
-     "titre": "As Xi and Trump prepare to meet again, China’s exports to the world are up 30%. Here’s why - The Conversation",
-     "source": "The Conversation",
-     "date": "Mon, 14 Dec 2026 18:49:11 GMT"
-    },
-    {
-     "titre": "China’s Xi knocks tariffs while sitting next to Trump - CNN",
-     "source": "CNN",
-     "date": "Mon, 14 Dec 2026 18:40:00 GMT"
-    },
-    {
-     "titre": "Animal welfare group urges US tariffs on Aussie lamb - The Weekly Times",
-     "source": "The Weekly Times",
-     "date": "Mon, 14 Dec 2026 18:08:23 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   }
  },
@@ -709,6 +646,10 @@
    {
     "t": 1797275781815,
     "c6": 15
+   },
+   {
+    "t": 1797278483312,
+    "c6": 16
    }
   ],
   "XAUUSD": [
@@ -1207,6 +1148,10 @@
    {
     "t": 1797275781815,
     "c6": 9
+   },
+   {
+    "t": 1797278483312,
+    "c6": 0
    }
   ],
   "EURUSD": [
@@ -1705,6 +1650,10 @@
    {
     "t": 1797275781815,
     "c6": 71
+   },
+   {
+    "t": 1797278483312,
+    "c6": 0
    }
   ],
   "GER40": [
@@ -2203,6 +2152,10 @@
    {
     "t": 1797275781815,
     "c6": 14
+   },
+   {
+    "t": 1797278483312,
+    "c6": 16
    }
   ],
   "BTCUSD": [
@@ -2701,6 +2654,10 @@
    {
     "t": 1797275781815,
     "c6": 38
+   },
+   {
+    "t": 1797278483312,
+    "c6": 36
    }
   ],
   "AUDUSD": [
@@ -3199,6 +3156,10 @@
    {
     "t": 1797275781815,
     "c6": 13
+   },
+   {
+    "t": 1797278483312,
+    "c6": 0
    }
   ]
  }
