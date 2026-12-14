@@ -1,0 +1,36 @@
+name: Transcription privée des vidéos d'un canal (pour Claude)
+on:
+  workflow_dispatch:
+    inputs:
+      canal: { description: "morceau du nom du canal", default: "olinvest privé" }
+      nombre: { description: "nombre de vidéos", default: "2" }
+      mode: { description: "nouvelles | toutes", default: "nouvelles" }
+  schedule:
+    - cron: "23 6 * * 1"   # lundi matin : vidéos du week-end
+permissions: { contents: write }
+concurrency: { group: transcription, cancel-in-progress: false }
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: sudo apt-get install -y -q ffmpeg >/dev/null && pip install -q telethon faster-whisper cryptography
+      - env:
+          TG_API_ID: ${{ secrets.TG_API_ID }}
+          TG_API_HASH: ${{ secrets.TG_API_HASH }}
+          TG_SESSION: ${{ secrets.TG_SESSION }}
+          CANAL: ${{ inputs.canal || 'olinvest privé' }}
+          NOMBRE: ${{ inputs.nombre || '4' }}
+          MODE: ${{ inputs.mode || 'nouvelles' }}
+        run: python verif/transcrire_tg.py "$CANAL" "$NOMBRE" "$MODE"
+      - name: Dépôt chiffré sur une branche à part + mémoire des vidéos déjà lues
+        run: |
+          git config user.name scanner-sdo && git config user.email scanner-sdo@users.noreply.github.com
+          cp /tmp/canal.enc /tmp/garde.enc && cp signals/videos_lues.json /tmp/vl.json
+          git add signals/videos_lues.json && git commit -qm "vidéos lues" || true
+          for i in 1 2 3; do git pull -q --rebase -X theirs && git push -q && break; sleep 5; done
+          git checkout -q --orphan lecture-privee && git rm -rq --cached . && cp /tmp/garde.enc canal.enc
+          git add canal.enc && git commit -qm "lecture chiffrée" && git push -qf origin lecture-privee
