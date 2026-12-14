@@ -158,7 +158,7 @@ function choch(B, from, k = 2) {
   const r0 = Math.abs(S.entree - S.stop), ideal = S.zone && S.fvg ? [Math.min(S.zone[0], S.fvg[0]), Math.max(S.zone[1], S.fvg[1])] : S.zone || S.fvg || (dir < 0 ? [S.entree, S.entree + 0.35 * r0] : [S.entree - 0.35 * r0, S.entree]), src = S.zone ? 'zone complète' : S.fvg ? 'FVG M5' : S.type === 'OR' ? 'autour du 50 % de l\'OPR' : 'zone du signal', risk0 = Math.abs(S.entree - S.stop), nm = NAME[S.symbole] || S.symbole;
   console.error('[veille]', nm, S.sens, 'zone', ideal, src);
   let inZone = -1, said = false, last = 0, k = 0, parti = false, POOLWAIT = null, attFvg = false;
-  let GESTION = 'stop_au_dela', MARGE = 0.3, QUALITE = true, CONTRE_ACTIF = true; try { const RJ = JSON.parse(fs.readFileSync(path.join('signals', 'rules.json'), 'utf8')); GESTION = RJ.gestion_liquidite || GESTION; MARGE = RJ.marge_liquidite_atr || MARGE; QUALITE = RJ.mode_qualite !== false; CONTRE_ACTIF = RJ.contre_tendance !== false; } catch (e) { }
+  let GESTION = 'stop_au_dela', MARGE = 0.3, QUALITE = true, CONTRE_ACTIF = true, FIBSTOP = 0; try { const RJ = JSON.parse(fs.readFileSync(path.join('signals', 'rules.json'), 'utf8')); GESTION = RJ.gestion_liquidite || GESTION; MARGE = RJ.marge_liquidite_atr || MARGE; QUALITE = RJ.mode_qualite !== false; CONTRE_ACTIF = RJ.contre_tendance !== false; } catch (e) { }
   const NOMLIQ = { AH: 'haut asiatique', AL: 'bas asiatique', PDH: 'plus haut d\'hier', PDL: 'plus bas d\'hier', PWH: 'plus haut de la semaine dernière', PWL: 'plus bas de la semaine dernière', EQH: 'equal highs', EQL: 'equal lows' };
   while (Date.now() - T0 < DUREE) {
     const all = await m1(); if (!all) { await sleep(60e3); continue; }
@@ -188,6 +188,11 @@ function choch(B, from, k = 2) {
           if (pool && GESTION === 'attendre_sweep') { POOLWAIT = pool; console.error('[veille] liquidité collée au stop, attente du sweep', pool); continue; }
           if (pool && GESTION === 'stop_au_dela') { sl = pool.p - dir * MARGE * S.atr; noteLiq = `Stop placé au-delà de la liquidité ${NOMLIQ[pool.name] || pool.name} (${fmt(pool.p)}) pour éviter la mèche qui chasse les stops`; }
         }
+        /* stop juste AVANT le 0,786 de Fibonacci (moins de 0,3 ATR H1 au-delà) : la mèche va souvent chercher ce niveau.
+           Le stop passe de l'autre côté du 0,786 (0,1 ATR de marge) ; la taille s'adapte pour garder le même risque */
+        if (S.fib && S.fib.f786 && S.atr) { const f = S.fib.f786, ecart = dir > 0 ? sl - f : f - sl;
+          if (ecart > 0 && ecart <= 0.3 * S.atr && Math.abs(e - (f - dir * 0.1 * S.atr)) <= 2.5 * Math.abs(e - sl)) {
+            sl = f - dir * 0.1 * S.atr; noteLiq = (noteLiq ? noteLiq + ' · ' : '') + `Stop placé au-delà du 0,786 de Fibonacci ${S.fib.tf} (${fmt(f)}) : il était juste avant, là où la mèche va souvent chercher`; FIBSTOP = 1; } }
         if (POOLWAIT) noteLiq = `Entrée après le sweep de la liquidité ${NOMLIQ[POOLWAIT.name] || POOLWAIT.name} (${fmt(POOLWAIT.p)})`;
         /* risque réduit (0,5 %) si contre-tendance ou liquidité collée au stop */
         const V0 = S.variables || {}, RF = { facteur: 1, raisons: [] };
@@ -262,7 +267,7 @@ function choch(B, from, k = 2) {
           ...(S.confirmations || []).map(c => '• ' + c),
           SOURCE === 'OANDA' || SOURCE === 'Swissquote' || SOURCE === 'Capital.com' ? `Prix ${SOURCE} en temps réel : vérifie l\'écart avec ta plateforme avant d\'entrer.` : 'Prix Yahoo en différé : vérifie sur ta plateforme avant d\'entrer.'].join('\n'));
         /* enregistre le signal confirmé : le scanner le suit (TP, break-even, stop) et l'apprentissage l'utilise */
-        const rec = { ...S, gestion: SUIVI ? 'suivi' : 'partiels', be_r: BE_R, tp1_r: SUIVI && TP1_PART ? TP1_R : undefined, tp1_part: SUIVI && TP1_PART ? TP1_PART : undefined, cibles: SUIVI ? CIB : undefined, risque_facteur: RF.facteur, frais: FR && DEC ? { spread: FR.spread, prime: +FR.prime.toPrecision(4), r: +DEC.cR.toFixed(3) } : undefined, contre_trade: CONTRE ? (CONTRE.sens || 'tendance H4') : undefined, t: B[c1.i].t + 6e4, t_potentiel: S.t, entree: pr(e), stop: pr(sl), tp1: pr(tp1), tp2: SUIVI ? CIB[0].p : pr(tp2), tp3: SUIVI ? CIB[CIB.length - 1].p : pr(tp3 || tp2), lots: lots ? +lots.toFixed(lots < 1 ? 3 : 2) : S.lots, confirme: { m1: true, m3: !!c3, m5: !!c5 }, statut: 'ouvert', etapes: 0 };
+        const rec = { ...S, gestion: SUIVI ? 'suivi' : 'partiels', be_r: BE_R, tp1_r: SUIVI && TP1_PART ? TP1_R : undefined, tp1_part: SUIVI && TP1_PART ? TP1_PART : undefined, cibles: SUIVI ? CIB : undefined, risque_facteur: RF.facteur, stop_fib: FIBSTOP || undefined, frais: FR && DEC ? { spread: FR.spread, prime: +FR.prime.toPrecision(4), r: +DEC.cR.toFixed(3) } : undefined, contre_trade: CONTRE ? (CONTRE.sens || 'tendance H4') : undefined, t: B[c1.i].t + 6e4, t_potentiel: S.t, entree: pr(e), stop: pr(sl), tp1: pr(tp1), tp2: SUIVI ? CIB[0].p : pr(tp2), tp3: SUIVI ? CIB[CIB.length - 1].p : pr(tp3 || tp2), lots: lots ? +lots.toFixed(lots < 1 ? 3 : 2) : S.lots, confirme: { m1: true, m3: !!c3, m5: !!c5 }, statut: 'ouvert', etapes: 0 };
         delete rec.annonces;
         try { fs.mkdirSync(path.join('signals', 'confirmes'), { recursive: true }); fs.writeFileSync(path.join('signals', 'confirmes', String(S.cle).replace(/[^A-Za-z0-9._-]+/g, '_') + '_' + rec.t + '.json'), JSON.stringify(rec, null, 1)); } catch (err) { console.error(err.message); }
         try {

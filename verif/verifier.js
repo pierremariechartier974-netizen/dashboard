@@ -63,6 +63,8 @@ check('canaux Telegram : lecture chiffrée (dépôt public), confluences dans le
   check('alertes TradingView : verdict + veille si pertinente, texte jamais injecté dans le shell', /if \(TV\) return modeTV\(\)/.test(SC) && /TVR\.push/.test(SC) && /MESSAGE: \$\{\{ github\.event\.client_payload\.message/.test(W) && !/run:[^\n]*client_payload/.test(W) && fs.existsSync(path.join(RACINE, 'relais-tradingview', 'worker.js')) && fs.existsSync(path.join(RACINE, 'alerte_tv.js'))); }
 check('positions manuelles cTrader : surveillées (SDO, risque, paliers, annonces, limite du jour, canaux) + stop de secours après 10 min', /async function surveillerManuelles/.test(SC) && /surveillerManuelles\(msgs\)/.test(SC) && /10 \* 6e4 && !S\.f\.sl_place/.test(SC) && /0\.01 \* p\.solde/.test(SC) && /positionsManuelles/.test(lire('ctrader_comptes.js')) && /startsWith\('SDO'\)\)/.test(lire('ctrader_comptes.js')));
 check('apprentissage : bilan hebdo envoyé même sans changement, rattrapage si le cron du samedi ne passe pas', /aucune règle modifiée, la méthode actuelle/.test(lire('regles_notif.js')) && /gh workflow run backtest\.yml/.test(lire('scan_boucle.sh')));
+check('2e entrée : zone réarmée une fois après un stop si elle n\'est pas cassée', /h\.issue === 'stop'/.test(SC) && /dejaRearme/.test(SC) && /\bre\|\$\{sym\}/.test(SC));
+check('stop au-delà du 0,786 Fibonacci quand il était juste avant', /fib: FB\.hit \?/.test(SC) && /S\.fib\.f786/.test(V) && /ecart <= 0\.3 \* S\.atr/.test(V));
 check('scan : pas de journée Fed bloquée', !/nyDay\(e\.t\) === nyDay\(now\)/.test(SC));
 check('veille : 60 min avant / 30 min après', /a - 60 \* 6e4 && Date\.now\(\) <= a \+ 30 \* 6e4/.test(V));
 check('démo : 60 min avant / 30 min après', /a - 60 \* 6e4 && now <= a \+ 30 \* 6e4/.test(EX));

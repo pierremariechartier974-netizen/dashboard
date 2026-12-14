@@ -309,6 +309,12 @@ function zoneAlerts(msgs, status) {
       const lo = +p[3], hi = +p[4], dem = p[2] === 'demand';
       if (dem ? P > hi + 0.5 * a : P < lo - 0.5 * a) ETAT[k].sortie = now, ETAT[k].issue = 'réaction';
       else if (dem ? P < lo - 0.1 * a : P > hi + 0.1 * a) ETAT[k].sortie = now, ETAT[k].issue = 'cassée';
+      /* trade de cette zone stoppé alors que la zone n'est pas cassée : on la réarme UNE fois pour une 2e entrée (nouvelle veille M1) */
+      if (!ETAT[k] || ETAT[k].sortie) continue;
+      const stoppe = hist.find(h => h.symbole === sym && h.statut === 'clos' && h.issue === 'stop' && (h.clos_le || 0) > ETAT[k].entree && h.zone && h.zone[0] <= hi + 0.1 * a && h.zone[1] >= lo - 0.1 * a);
+      const dejaRearme = Object.keys(ETAT).some(r => { const q = r.split('|'); return q[0] === 're' && q[1] === sym && q[2] === p[2] && +q[3] <= hi + 0.1 * a && +q[4] >= lo - 0.1 * a; });
+      if (stoppe && !dejaRearme) { ETAT[`re|${sym}|${p[2]}|${p[3]}|${p[4]}`] = { t: now }; delete ETAT[k];
+        msgs.push(`↩️ ${C.name} : le trade de la ${p[2]} ${fmt(lo, d)}–${fmt(hi, d)} a été stoppé, mais la zone n'est pas cassée. Je la resurveille pour une 2e entrée (une seule), avec une nouvelle confirmation M1.`); }
     }
     const actif = (type, lo, hi) => Object.keys(ETAT).some(k => { const p = k.split('|'); if (p[0] !== 'ep' || p[1] !== sym || p[2] !== type) return false;
       const E = ETAT[k]; if (E.sortie && now - E.sortie > 3 * 36e5) return false; return lo <= +p[4] + 0.1 * a && hi >= +p[3] - 0.1 * a; });
@@ -355,7 +361,7 @@ function zoneAlerts(msgs, status) {
         ...cibles.filter(c => Math.abs(c - P) >= 2 * risk).slice(0, 2).map((c, i) => `TP${i + 2} ${fmt(c, d)} (${(Math.abs(c - P) / risk).toFixed(1).replace('.', ',')}R)`),
         `Taille ${BASE.nom} (1 %) : ${(lots).toFixed(lots < 1 ? 3 : 2)} lot · le BUY/SELL NOW donnera un stop plus serré, donc une taille plus grosse.`].filter((l, i, arr) => l !== '' || (arr[i - 1] !== '' && i > 0)).join('\n'));
       const rec = { cle: `${sym}|${dirZ}|${z.lo.toFixed(d)}`, t: now, symbole: sym, sens, entree: +P.toFixed(d), stop: +stop.toFixed(d), tp1: +tp1.toFixed(d), tp2: +tp2.toFixed(d), tp3: +tp3.toFixed(d), cible3: 'liquidité',
-        lots: +lots.toFixed(lots < 1 ? 3 : 2), zone: [+z.lo.toFixed(d), +z.hi.toFixed(d)], fvg: null, decalage: A.decalage || 0, confirmations: [`${z.flip ? 'Zone flip' : sup ? 'Supply' : 'Demand'} ${z.tf} ${fmt(z.lo, d)} – ${fmt(z.hi, d)} (${ETz.n}/5)`, ...ETz.raisons, ...(E ? E.conf : [])],
+        lots: +lots.toFixed(lots < 1 ? 3 : 2), zone: [+z.lo.toFixed(d), +z.hi.toFixed(d)], fib: FB.hit ? (L => { const R = L.hi - L.lo, lv = r => +(dirZ > 0 ? L.hi - r * R : L.lo + r * R).toFixed(d); return { tf: L.tf, f618: lv(0.618), f786: lv(0.786), f886: lv(0.886) }; })(FB.hit) : null, fvg: null, decalage: A.decalage || 0, confirmations: [`${z.flip ? 'Zone flip' : sup ? 'Supply' : 'Demand'} ${z.tf} ${fmt(z.lo, d)} – ${fmt(z.hi, d)} (${ETz.n}/5)`, ...ETz.raisons, ...(E ? E.conf : [])],
         indicateurs: IMz.lignes, v: ENGINE.FEATVER, variables: E ? E.f : FZ, etoiles: ETz.n, fenetre: IN.fenetre, compte: C.acct, usd, fin_veille: fin, type: 'ZONE', source: A.source || 'Yahoo', epic: A.epic || null, liq: sd.liq.map(q => ({ name: q.name, p: q.p })), atr: a,
         obstacles: [...sd.zones.filter(o => o.type === (sup ? 'demand' : 'supply') && (sup ? o.hi < P : o.lo > P)).map(o => ({ p: sup ? o.hi : o.lo, n: `${o.type} ${o.tf}`, zone: 1, majeur: ENGINE.obstacleMajeur(o) })),
           ...sd.liq.filter(q => sup ? q.p < P : q.p > P).map(q => ({ p: q.p, n: q.name })),
