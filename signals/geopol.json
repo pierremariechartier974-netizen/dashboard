@@ -1,18 +1,23 @@
 {
- "le": 1797230181550,
+ "le": 1797230659639,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 1.65,
+   "pic_couverture": 1.75,
    "reference": "7 j",
-   "titres_6h": 20,
-   "titres_24h": 64,
+   "titres_6h": 21,
+   "titres_24h": 65,
    "escalade": 8,
    "apaisement": 1,
-   "ton": 0.29,
+   "ton": 0.28,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Naval mine explosions set three oil tankers ablaze at Hormuz - Daily Observer",
+     "source": "Daily Observer",
+     "date": "Mon, 14 Dec 2026 06:22:56 GMT"
+    },
     {
      "titre": "Three oil tankers catch fire after hitting naval mines in Strait of Hormuz: Iran Navy - PressTV",
      "source": "PressTV",
@@ -27,11 +32,6 @@
      "titre": "US disputes Iran’s claim that five tankers hit mines in Strait of Hormuz - Antigua News",
      "source": "Antigua News",
      "date": "Mon, 14 Dec 2026 05:17:31 GMT"
-    },
-    {
-     "titre": "Global Oil Prices Stabilize After Plunge as Overproduction Fears Overshadow Hormuz Tensions - news.sbs.co.kr",
-     "source": "news.sbs.co.kr",
-     "date": "Mon, 14 Dec 2026 04:47:39 GMT"
     }
    ],
    "source": "Google News"
@@ -42,7 +42,7 @@
    "pic_couverture": 1.06,
    "reference": "7 j",
    "titres_6h": 9,
-   "titres_24h": 50,
+   "titres_24h": 49,
    "escalade": 8,
    "apaisement": 3,
    "ton": 0.28,
@@ -74,11 +74,11 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.87,
+   "pic_couverture": 0.88,
    "reference": "7 j",
    "titres_6h": 26,
-   "titres_24h": 89,
-   "escalade": 33,
+   "titres_24h": 87,
+   "escalade": 34,
    "apaisement": 6,
    "ton": 0.5,
    "sens_probable": 0,
@@ -94,14 +94,14 @@
      "date": "Mon, 14 Dec 2026 06:20:46 GMT"
     },
     {
+     "titre": "Russia's war casualty toll in Ukraine up by 2,711 over past day - Ukrinform",
+     "source": "Ukrinform",
+     "date": "Mon, 14 Dec 2026 06:07:00 GMT"
+    },
+    {
      "titre": "Trump confirmed that the war in Ukraine will be the main topic of the G20 summit, and suddenly compared Iran to Cuba - Українські Національні Новини (УНН)",
      "source": "Українські Національні Новини (УНН)",
      "date": "Mon, 14 Dec 2026 05:59:50 GMT"
-    },
-    {
-     "titre": "China Lifts Sanctions on German Company in ASML Supply Chain - Bloomberg.com",
-     "source": "Bloomberg.com",
-     "date": "Mon, 14 Dec 2026 05:35:00 GMT"
     }
    ],
    "source": "Google News"
@@ -109,13 +109,13 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 1.21,
+   "pic_couverture": 1.11,
    "reference": "7 j",
-   "titres_6h": 12,
+   "titres_6h": 11,
    "titres_24h": 55,
    "escalade": 7,
    "apaisement": 2,
-   "ton": 0.22,
+   "ton": 0.23,
    "sens_probable": 0,
    "titres": [
     {
@@ -144,13 +144,13 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.62,
+   "pic_couverture": 0.56,
    "reference": "7 j",
-   "titres_6h": 11,
+   "titres_6h": 10,
    "titres_24h": 96,
    "escalade": 1,
    "apaisement": 0,
-   "ton": 0.03,
+   "ton": 0.04,
    "sens_probable": 0,
    "titres": [
     {
@@ -166,7 +166,7 @@
     {
      "titre": "Bitcoin’s AI Security Gap: Cathie Wood Backs MIT Researcher’s Concerns– Coinbase’s Armstrong Backs Upgrades - TradingView",
      "source": "TradingView",
-     "date": "Mon, 14 Dec 2026 04:20:00 GMT"
+     "date": "Mon, 14 Dec 2026 04:20:05 GMT"
     },
     {
      "titre": "U.S. Spot-Bitcoin ETFs End Six-Week Outflow Streak With $571 Million Net Inflow - bloomingbit",
@@ -179,13 +179,13 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 1.31,
+   "pic_couverture": 1.45,
    "reference": "7 j",
-   "titres_6h": 9,
-   "titres_24h": 39,
-   "escalade": 6,
-   "apaisement": 4,
-   "ton": 0.11,
+   "titres_6h": 10,
+   "titres_24h": 40,
+   "escalade": 5,
+   "apaisement": 5,
+   "ton": 0.0,
    "sens_probable": 0,
    "titres": [
     {
@@ -204,9 +204,9 @@
      "date": "Mon, 14 Dec 2026 05:26:16 GMT"
     },
     {
-     "titre": "Globe at a glance: From G-20 Summit at Trump’s home turf to US-China tensions - Firstpost",
-     "source": "Firstpost",
-     "date": "Mon, 14 Dec 2026 02:28:34 GMT"
+     "titre": "US-China Trade Truce Deadline Looms as G20 Summit Offers Last Negotiation Window - News and Statistics - IndexBox",
+     "source": "IndexBox",
+     "date": "Mon, 14 Dec 2026 04:41:05 GMT"
     }
    ],
    "source": "Google News"
@@ -637,6 +637,10 @@
    {
     "t": 1797230181550,
     "c6": 20
+   },
+   {
+    "t": 1797230659639,
+    "c6": 21
    }
   ],
   "XAUUSD": [
@@ -1062,6 +1066,10 @@
    },
    {
     "t": 1797230181550,
+    "c6": 9
+   },
+   {
+    "t": 1797230659639,
     "c6": 9
    }
   ],
@@ -1489,6 +1497,10 @@
    {
     "t": 1797230181550,
     "c6": 26
+   },
+   {
+    "t": 1797230659639,
+    "c6": 26
    }
   ],
   "GER40": [
@@ -1915,6 +1927,10 @@
    {
     "t": 1797230181550,
     "c6": 12
+   },
+   {
+    "t": 1797230659639,
+    "c6": 11
    }
   ],
   "BTCUSD": [
@@ -2341,6 +2357,10 @@
    {
     "t": 1797230181550,
     "c6": 11
+   },
+   {
+    "t": 1797230659639,
+    "c6": 10
    }
   ],
   "AUDUSD": [
@@ -2767,6 +2787,10 @@
    {
     "t": 1797230181550,
     "c6": 9
+   },
+   {
+    "t": 1797230659639,
+    "c6": 10
    }
   ]
  }
