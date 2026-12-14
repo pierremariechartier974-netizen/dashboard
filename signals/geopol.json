@@ -1,39 +1,55 @@
 {
- "le": 1797267720028,
+ "le": 1797270374867,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 1.28,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
+   "titres_6h": 16,
+   "titres_24h": 58,
+   "escalade": 20,
    "apaisement": 0,
-   "ton": 0.0,
+   "ton": 0.49,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Energy briefs, Iran’s latest attack, Europe faces tough gas decision - Oklahoma Energy Today",
+     "source": "Oklahoma Energy Today",
+     "date": "Mon, 14 Dec 2026 17:27:19 GMT"
+    },
+    {
+     "titre": "Iran claims fifth oil tanker struck sea mine in Hormuz - Roya News English",
+     "source": "Roya News English",
+     "date": "Mon, 14 Dec 2026 16:19:54 GMT"
+    },
+    {
+     "titre": "Saudi oil production sharply drops in November as Hormuz attacks continue - The Arab Weekly",
+     "source": "The Arab Weekly",
+     "date": "Mon, 14 Dec 2026 16:18:23 GMT"
+    },
+    {
+     "titre": "Houthis report new attack on Yemen’s Ras Isa oil port - Anadolu Ajansı",
+     "source": "Anadolu Ajansı",
+     "date": "Mon, 14 Dec 2026 16:18:22 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "XAUUSD": {
    "nom": "Or",
-   "niveau": "élevé",
-   "pic_couverture": 2.07,
+   "niveau": "normal",
+   "pic_couverture": 1.59,
    "reference": "7 j",
-   "titres_6h": 18,
-   "titres_24h": 45,
-   "escalade": 21,
+   "titres_6h": 14,
+   "titres_24h": 42,
+   "escalade": 19,
    "apaisement": 0,
-   "ton": 0.58,
-   "sens_probable": 1,
+   "ton": 0.59,
+   "sens_probable": 0,
    "titres": [
     {
-     "titre": "Ukraine charges Moscow-linked Orthodox clerics with smuggling ancient gold treasures to Spain - Dagens.com",
-     "source": "Dagens.com",
-     "date": "Mon, 14 Dec 2026 16:34:00 GMT"
-    },
-    {
-     "titre": "Oil, gold vs dollar in 2026: How the Iran war upended forecasts and reshaped global markets for investors worldwide - Livemint",
+     "titre": "Gold vs oil vs Dollar in 2026: How Iran war upended forecasts and reshaped global markets for investors worldwide - Livemint",
      "source": "Livemint",
      "date": "Mon, 14 Dec 2026 16:11:15 GMT"
     },
@@ -46,6 +62,11 @@
      "titre": "EU Sanctions Head of Rwanda Mines Board for Illicit Congo Trade - Bloomberg",
      "source": "Bloomberg",
      "date": "Mon, 14 Dec 2026 15:19:47 GMT"
+    },
+    {
+     "titre": "Gold’s 2027 Tug-of-War: Fed Pressure Against Central Bank Demand - NAI500",
+     "source": "NAI500",
+     "date": "Mon, 14 Dec 2026 13:46:22 GMT"
     }
    ],
    "source": "Google News"
@@ -67,13 +88,13 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 1.07,
+   "pic_couverture": 0.77,
    "reference": "7 j",
-   "titres_6h": 11,
-   "titres_24h": 36,
-   "escalade": 10,
-   "apaisement": 5,
-   "ton": 0.19,
+   "titres_6h": 8,
+   "titres_24h": 35,
+   "escalade": 8,
+   "apaisement": 4,
+   "ton": 0.17,
    "sens_probable": 0,
    "titres": [
     {
@@ -102,34 +123,34 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "élevé",
-   "pic_couverture": 2.53,
+   "pic_couverture": 2.57,
    "reference": "7 j",
-   "titres_6h": 44,
+   "titres_6h": 45,
    "titres_24h": 99,
-   "escalade": 14,
-   "apaisement": 2,
-   "ton": 0.16,
+   "escalade": 15,
+   "apaisement": 5,
+   "ton": 0.13,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "SEC proposes broker-dealer financial responsibility framework for tokenized securities and crypto assets - JD Supra",
-     "source": "JD Supra",
-     "date": "Mon, 14 Dec 2026 16:53:37 GMT"
+     "titre": "Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks - TradingView",
+     "source": "TradingView",
+     "date": "Mon, 14 Dec 2026 17:27:42 GMT"
     },
     {
-     "titre": "G20 Summit 2026: Five Things Bitcoin and Stock Market Investors Should Watch - Coinpaper",
-     "source": "Coinpaper",
-     "date": "Mon, 14 Dec 2026 16:46:15 GMT"
+     "titre": "Form 8K Hashdex Nasdaq CME Crypto Index ETF For: 14 December - Investing.com India",
+     "source": "Investing.com India",
+     "date": "Mon, 14 Dec 2026 17:22:54 GMT"
     },
     {
-     "titre": "Hyperliquid ETFs Attract Inflows as XRP, ETH and SOL Funds Lose $68 Million - Coinpaper",
-     "source": "Coinpaper",
-     "date": "Mon, 14 Dec 2026 16:40:41 GMT"
+     "titre": "EU Ministers Reach Political Deal on Russia Bank and Crypto Sanctions - Securities.io",
+     "source": "Securities.io",
+     "date": "Mon, 14 Dec 2026 17:20:08 GMT"
     },
     {
-     "titre": "EU states agree on new sanctions against Russia, target Moscow's answer to Starlink - The Straits Times",
-     "source": "The Straits Times",
-     "date": "Mon, 14 Dec 2026 16:11:00 GMT"
+     "titre": "Hashdex Nasdaq CME Crypto Index ETF enters staking agreement with Figment - Investing.com",
+     "source": "Investing.com",
+     "date": "Mon, 14 Dec 2026 17:15:58 GMT"
     }
    ],
    "source": "Google News"
@@ -137,34 +158,34 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 1.32,
+   "pic_couverture": 1.68,
    "reference": "7 j",
-   "titres_6h": 10,
-   "titres_24h": 48,
+   "titres_6h": 13,
+   "titres_24h": 49,
    "escalade": 25,
-   "apaisement": 12,
-   "ton": 0.36,
+   "apaisement": 11,
+   "ton": 0.38,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "G20 summit: Xi takes swipe at Trump's tariffs, calls for US-China cooperation; top developments - The Times of India",
+     "source": "The Times of India",
+     "date": "Mon, 14 Dec 2026 17:20:00 GMT"
+    },
+    {
+     "titre": "Trump opens G20 Florida summit with trade push, tensions over Ukraine - Reuters",
+     "source": "Reuters",
+     "date": "Mon, 14 Dec 2026 16:53:09 GMT"
+    },
+    {
+     "titre": "EU adopts sanctions against Iran over French supermarket cyber attack - Pakistan Today",
+     "source": "Pakistan Today",
+     "date": "Mon, 14 Dec 2026 16:15:06 GMT"
+    },
     {
      "titre": "CFR's Rebecca Patterson on G20: If tariffs go up, China will retaliate - CNBC",
      "source": "CNBC",
      "date": "Mon, 14 Dec 2026 15:22:20 GMT"
-    },
-    {
-     "titre": "G20 Miami: The Trade War Is the Cold War - Live Trading News",
-     "source": "Live Trading News",
-     "date": "Mon, 14 Dec 2026 15:11:32 GMT"
-    },
-    {
-     "titre": "Trump sees trade, war and peace on agenda at G20 summit in Florida - Reuters",
-     "source": "Reuters",
-     "date": "Mon, 14 Dec 2026 15:01:17 GMT"
-    },
-    {
-     "titre": "EU sanctions head of Rwanda Mines board for illicit Congo trade - Mining.com",
-     "source": "Mining.com",
-     "date": "Mon, 14 Dec 2026 14:36:18 GMT"
     }
    ],
    "source": "Google News"
@@ -655,6 +676,10 @@
    {
     "t": 1797267720028,
     "c6": 0
+   },
+   {
+    "t": 1797270374867,
+    "c6": 16
    }
   ],
   "XAUUSD": [
@@ -1141,6 +1166,10 @@
    {
     "t": 1797267720028,
     "c6": 18
+   },
+   {
+    "t": 1797270374867,
+    "c6": 14
    }
   ],
   "EURUSD": [
@@ -1626,6 +1655,10 @@
    },
    {
     "t": 1797267720028,
+    "c6": 0
+   },
+   {
+    "t": 1797270374867,
     "c6": 0
    }
   ],
@@ -2113,6 +2146,10 @@
    {
     "t": 1797267720028,
     "c6": 11
+   },
+   {
+    "t": 1797270374867,
+    "c6": 8
    }
   ],
   "BTCUSD": [
@@ -2599,6 +2636,10 @@
    {
     "t": 1797267720028,
     "c6": 44
+   },
+   {
+    "t": 1797270374867,
+    "c6": 45
    }
   ],
   "AUDUSD": [
@@ -3085,6 +3126,10 @@
    {
     "t": 1797267720028,
     "c6": 10
+   },
+   {
+    "t": 1797270374867,
+    "c6": 13
    }
   ]
  }
