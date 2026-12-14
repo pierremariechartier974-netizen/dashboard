@@ -1,43 +1,8 @@
 {
- "le": 1797264972060,
+ "le": 1797267720028,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
-   "niveau": "élevé",
-   "pic_couverture": 1.86,
-   "reference": "7 j",
-   "titres_6h": 23,
-   "titres_24h": 59,
-   "escalade": 17,
-   "apaisement": 0,
-   "ton": 0.41,
-   "sens_probable": 1,
-   "titres": [
-    {
-     "titre": "Oil Trades Near August Low as Glut Concerns Outweigh Hormuz - Bloomberg",
-     "source": "Bloomberg",
-     "date": "Mon, 14 Dec 2026 15:47:57 GMT"
-    },
-    {
-     "titre": "UKMTO: Oil Tanker Hit by Projectile in Strait of Hormuz - Yemen Online",
-     "source": "Yemen Online",
-     "date": "Mon, 14 Dec 2026 15:22:30 GMT"
-    },
-    {
-     "titre": "Oil rebounds from four-month low amid Hormuz, Kuwait attacks - Al-Monitor",
-     "source": "Al-Monitor",
-     "date": "Mon, 14 Dec 2026 15:00:01 GMT"
-    },
-    {
-     "titre": "Iran dares Trump as oil exports dry up and domestic economy buckles - The Economic Times",
-     "source": "The Economic Times",
-     "date": "Mon, 14 Dec 2026 14:34:17 GMT"
-    }
-   ],
-   "source": "Google News"
-  },
-  "XAUUSD": {
-   "nom": "Or",
    "niveau": "normal",
    "pic_couverture": 0.0,
    "reference": "7 j",
@@ -50,53 +15,72 @@
    "titres": [],
    "source": "Google News"
   },
-  "EURUSD": {
-   "nom": "EUR/USD",
+  "XAUUSD": {
+   "nom": "Or",
    "niveau": "élevé",
-   "pic_couverture": 2.26,
+   "pic_couverture": 2.07,
    "reference": "7 j",
-   "titres_6h": 67,
-   "titres_24h": 85,
-   "escalade": 51,
-   "apaisement": 18,
-   "ton": 0.42,
-   "sens_probable": -1,
+   "titres_6h": 18,
+   "titres_24h": 45,
+   "escalade": 21,
+   "apaisement": 0,
+   "ton": 0.58,
+   "sens_probable": 1,
    "titres": [
     {
-     "titre": "From Election Interference to Video Games—EU Targets Russia’s War Propaganda Network - UNITED24 Media",
-     "source": "UNITED24 Media",
-     "date": "Mon, 14 Dec 2026 16:02:04 GMT"
+     "titre": "Ukraine charges Moscow-linked Orthodox clerics with smuggling ancient gold treasures to Spain - Dagens.com",
+     "source": "Dagens.com",
+     "date": "Mon, 14 Dec 2026 16:34:00 GMT"
     },
     {
-     "titre": "EU targets Russian sports teams and tightens visa rules with sweeping new sanctions package - Audacy",
-     "source": "Audacy",
-     "date": "Mon, 14 Dec 2026 16:02:00 GMT"
+     "titre": "Oil, gold vs dollar in 2026: How the Iran war upended forecasts and reshaped global markets for investors worldwide - Livemint",
+     "source": "Livemint",
+     "date": "Mon, 14 Dec 2026 16:11:15 GMT"
     },
     {
-     "titre": "UK accuses Russia of cyberattack on energy sector - Taipei Times",
-     "source": "Taipei Times",
-     "date": "Mon, 14 Dec 2026 16:00:00 GMT"
+     "titre": "Kazakh Central Bank to Slow Gold Sales Pace as Rebound Forecast - Bloomberg",
+     "source": "Bloomberg",
+     "date": "Mon, 14 Dec 2026 15:20:58 GMT"
     },
     {
-     "titre": "More than 1 in 5 Finnish firms report attempts to circumvent Russia sanctions: Survey - Anadolu Ajansı",
-     "source": "Anadolu Ajansı",
-     "date": "Mon, 14 Dec 2026 15:59:11 GMT"
+     "titre": "EU Sanctions Head of Rwanda Mines Board for Illicit Congo Trade - Bloomberg",
+     "source": "Bloomberg",
+     "date": "Mon, 14 Dec 2026 15:19:47 GMT"
     }
    ],
+   "source": "Google News"
+  },
+  "EURUSD": {
+   "nom": "EUR/USD",
+   "niveau": "normal",
+   "pic_couverture": 0.0,
+   "reference": "7 j",
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
+   "sens_probable": 0,
+   "titres": [],
    "source": "Google News"
   },
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 1.77,
+   "pic_couverture": 1.07,
    "reference": "7 j",
-   "titres_6h": 18,
-   "titres_24h": 38,
-   "escalade": 7,
+   "titres_6h": 11,
+   "titres_24h": 36,
+   "escalade": 10,
    "apaisement": 5,
-   "ton": 0.07,
+   "ton": 0.19,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Trump hails Ukraine ceasefire, hopes war will end - Breakingthenews.net",
+     "source": "Breakingthenews.net",
+     "date": "Mon, 14 Dec 2026 16:29:00 GMT"
+    },
     {
      "titre": "Kyiv strikes Russian rubber plant linked to Iskander missile production - Daily Beirut",
      "source": "Daily Beirut",
@@ -111,11 +95,6 @@
      "titre": "Russia Announces Christmas Ceasefire with Ukraine from Dec 24 to 26 - The Diplomatic Insight",
      "source": "The Diplomatic Insight",
      "date": "Mon, 14 Dec 2026 14:39:31 GMT"
-    },
-    {
-     "titre": "EU sanctions on Russian athletes deepen crisis in international sport - Reuters",
-     "source": "Reuters",
-     "date": "Mon, 14 Dec 2026 14:11:32 GMT"
     }
    ],
    "source": "Google News"
@@ -123,34 +102,34 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "élevé",
-   "pic_couverture": 2.48,
+   "pic_couverture": 2.53,
    "reference": "7 j",
-   "titres_6h": 43,
-   "titres_24h": 95,
-   "escalade": 13,
-   "apaisement": 1,
-   "ton": 0.17,
+   "titres_6h": 44,
+   "titres_24h": 99,
+   "escalade": 14,
+   "apaisement": 2,
+   "ton": 0.16,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "SEC proposes broker-dealer financial responsibility framework for tokenized securities and crypto assets - JD Supra",
+     "source": "JD Supra",
+     "date": "Mon, 14 Dec 2026 16:53:37 GMT"
+    },
+    {
+     "titre": "G20 Summit 2026: Five Things Bitcoin and Stock Market Investors Should Watch - Coinpaper",
+     "source": "Coinpaper",
+     "date": "Mon, 14 Dec 2026 16:46:15 GMT"
+    },
+    {
+     "titre": "Hyperliquid ETFs Attract Inflows as XRP, ETH and SOL Funds Lose $68 Million - Coinpaper",
+     "source": "Coinpaper",
+     "date": "Mon, 14 Dec 2026 16:40:41 GMT"
+    },
     {
      "titre": "EU states agree on new sanctions against Russia, target Moscow's answer to Starlink - The Straits Times",
      "source": "The Straits Times",
      "date": "Mon, 14 Dec 2026 16:11:00 GMT"
-    },
-    {
-     "titre": "U.S. spot bitcoin ETFs drew $571 million last w... - Pluang",
-     "source": "Pluang",
-     "date": "Mon, 14 Dec 2026 15:59:14 GMT"
-    },
-    {
-     "titre": "$571 Million Flows Into Bitcoin ETFs After $7.8 Billion Exodus - Bitcoin News",
-     "source": "Bitcoin News",
-     "date": "Mon, 14 Dec 2026 15:47:16 GMT"
-    },
-    {
-     "titre": "Wall Street’s Grand Bitcoin Experiment Is Showing Its Cracks - Bloomberg",
-     "source": "Bloomberg",
-     "date": "Mon, 14 Dec 2026 15:29:59 GMT"
     }
    ],
    "source": "Google News"
@@ -158,15 +137,36 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 1.32,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 10,
+   "titres_24h": 48,
+   "escalade": 25,
+   "apaisement": 12,
+   "ton": 0.36,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "CFR's Rebecca Patterson on G20: If tariffs go up, China will retaliate - CNBC",
+     "source": "CNBC",
+     "date": "Mon, 14 Dec 2026 15:22:20 GMT"
+    },
+    {
+     "titre": "G20 Miami: The Trade War Is the Cold War - Live Trading News",
+     "source": "Live Trading News",
+     "date": "Mon, 14 Dec 2026 15:11:32 GMT"
+    },
+    {
+     "titre": "Trump sees trade, war and peace on agenda at G20 summit in Florida - Reuters",
+     "source": "Reuters",
+     "date": "Mon, 14 Dec 2026 15:01:17 GMT"
+    },
+    {
+     "titre": "EU sanctions head of Rwanda Mines board for illicit Congo trade - Mining.com",
+     "source": "Mining.com",
+     "date": "Mon, 14 Dec 2026 14:36:18 GMT"
+    }
+   ],
    "source": "Google News"
   }
  },
@@ -651,6 +651,10 @@
    {
     "t": 1797264972060,
     "c6": 23
+   },
+   {
+    "t": 1797267720028,
+    "c6": 0
    }
   ],
   "XAUUSD": [
@@ -1133,6 +1137,10 @@
    {
     "t": 1797264972060,
     "c6": 0
+   },
+   {
+    "t": 1797267720028,
+    "c6": 18
    }
   ],
   "EURUSD": [
@@ -1615,6 +1623,10 @@
    {
     "t": 1797264972060,
     "c6": 67
+   },
+   {
+    "t": 1797267720028,
+    "c6": 0
    }
   ],
   "GER40": [
@@ -2097,6 +2109,10 @@
    {
     "t": 1797264972060,
     "c6": 18
+   },
+   {
+    "t": 1797267720028,
+    "c6": 11
    }
   ],
   "BTCUSD": [
@@ -2579,6 +2595,10 @@
    {
     "t": 1797264972060,
     "c6": 43
+   },
+   {
+    "t": 1797267720028,
+    "c6": 44
    }
   ],
   "AUDUSD": [
@@ -3061,6 +3081,10 @@
    {
     "t": 1797264972060,
     "c6": 0
+   },
+   {
+    "t": 1797267720028,
+    "c6": 10
    }
   ]
  }
