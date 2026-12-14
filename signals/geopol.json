@@ -1,18 +1,23 @@
 {
- "le": 1797251525971,
+ "le": 1797254176568,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "élevé",
-   "pic_couverture": 2.26,
+   "pic_couverture": 2.06,
    "reference": "7 j",
-   "titres_6h": 27,
-   "titres_24h": 66,
+   "titres_6h": 25,
+   "titres_24h": 67,
    "escalade": 20,
    "apaisement": 0,
-   "ton": 0.42,
+   "ton": 0.41,
    "sens_probable": 1,
    "titres": [
+    {
+     "titre": "FSSAI finds pesticide residues in Jayshree mustard oil, orders recall - The Economic Times",
+     "source": "The Economic Times",
+     "date": "Mon, 14 Dec 2026 13:03:56 GMT"
+    },
     {
      "titre": "Kuwait says drones downed as Iran widens Hormuz attacks - Quantum Commodity Intelligence",
      "source": "Quantum Commodity Intelligence",
@@ -24,79 +29,100 @@
      "date": "Mon, 14 Dec 2026 12:24:10 GMT"
     },
     {
-     "titre": "How Saudi Arabia’s Red Sea pipeline kept oil flowing through the Hormuz crisis - Arab News",
-     "source": "Arab News",
-     "date": "Mon, 14 Dec 2026 12:05:27 GMT"
-    },
-    {
-     "titre": "FSSAI Sanctions Jayshree Industries for Unsafe Mustard Oil - Rediff MoneyWiz",
-     "source": "Rediff MoneyWiz",
-     "date": "Mon, 14 Dec 2026 12:00:00 GMT"
+     "titre": "Oil Prices Rise on Strait of Hormuz and Saudi Supply Concerns - News and Statistics - IndexBox",
+     "source": "IndexBox",
+     "date": "Mon, 14 Dec 2026 12:10:52 GMT"
     }
    ],
    "source": "Google News"
   },
   "XAUUSD": {
    "nom": "Or",
-   "niveau": "normal",
-   "pic_couverture": 0.0,
+   "niveau": "élevé",
+   "pic_couverture": 2.58,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
-   "sens_probable": 0,
-   "titres": [],
+   "titres_6h": 22,
+   "titres_24h": 52,
+   "escalade": 18,
+   "apaisement": 2,
+   "ton": 0.5,
+   "sens_probable": 1,
+   "titres": [
+    {
+     "titre": "Zelensky asks G20 allies to push US for faster missile deliveries - Business Recorder",
+     "source": "Business Recorder",
+     "date": "Mon, 14 Dec 2026 13:07:51 GMT"
+    },
+    {
+     "titre": "Ukraine Exposes Scythian Gold Smuggling Scheme Allegedly Involving Two Moscow-Linked Orthodox Clerics - UNITED24 Media",
+     "source": "UNITED24 Media",
+     "date": "Mon, 14 Dec 2026 12:32:08 GMT"
+    },
+    {
+     "titre": "Beijing's nuclear arsenal gap derails Trump's ambitious US-Russia-China arms control push - MorungExpress",
+     "source": "MorungExpress",
+     "date": "Mon, 14 Dec 2026 12:28:42 GMT"
+    },
+    {
+     "titre": "Iraq’s air defence ambitions face geopolitical constraints - The Arab Weekly",
+     "source": "The Arab Weekly",
+     "date": "Mon, 14 Dec 2026 12:14:24 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "élevé",
-   "pic_couverture": 2.36,
+   "pic_couverture": 2.43,
    "reference": "7 j",
-   "titres_6h": 70,
-   "titres_24h": 92,
-   "escalade": 60,
-   "apaisement": 11,
-   "ton": 0.59,
+   "titres_6h": 72,
+   "titres_24h": 91,
+   "escalade": 62,
+   "apaisement": 10,
+   "ton": 0.62,
    "sens_probable": -1,
    "titres": [
     {
-     "titre": "EU sanctions Putin's deputy chief of staff in latest Russian hybrid operations crackdown - The Kyiv Independent",
-     "source": "The Kyiv Independent",
-     "date": "Mon, 14 Dec 2026 12:22:03 GMT"
+     "titre": "Olympics-EU sanctions on Russian athletes deepens crisis in international sport - WKZO",
+     "source": "WKZO",
+     "date": "Mon, 14 Dec 2026 13:11:11 GMT"
     },
     {
-     "titre": "‘Highly likely’ Russia will intensify pressure on Ukraine and increase hybrid attacks on NATO allies, UK intelligence says - CNN",
-     "source": "CNN",
-     "date": "Mon, 14 Dec 2026 12:17:14 GMT"
+     "titre": "Russia weighs proposal for Christmas ceasefire - AzerNews",
+     "source": "AzerNews",
+     "date": "Mon, 14 Dec 2026 13:04:00 GMT"
     },
     {
-     "titre": "‘Coward’: Trump condemned over response to Zelensky’s Ukraine invitation - Indy100",
-     "source": "Indy100",
-     "date": "Mon, 14 Dec 2026 12:16:45 GMT"
+     "titre": "Symposium on Propaganda for War: War Propaganda and Freedom of Expression at the Intersection of International Humanitarian Law and International Human Rights Law - Opinio Juris",
+     "source": "Opinio Juris",
+     "date": "Mon, 14 Dec 2026 13:03:26 GMT"
     },
     {
-     "titre": "Ukraine Hits Russia’s Battlefield Arsenal in Wave of Strikes Near Kupiansk - UNITED24 Media",
-     "source": "UNITED24 Media",
-     "date": "Mon, 14 Dec 2026 12:14:18 GMT"
+     "titre": "Putin envoy Dmitriev proposes joint U.S.-Russia fund ‘to rebuild Ukraine’ in Miami - The New Voice of Ukraine",
+     "source": "The New Voice of Ukraine",
+     "date": "Mon, 14 Dec 2026 12:56:00 GMT"
     }
    ],
    "source": "Google News"
   },
   "GER40": {
    "nom": "DAX",
-   "niveau": "élevé",
-   "pic_couverture": 1.82,
+   "niveau": "normal",
+   "pic_couverture": 1.72,
    "reference": "7 j",
-   "titres_6h": 18,
-   "titres_24h": 57,
-   "escalade": 6,
-   "apaisement": 2,
-   "ton": 0.12,
+   "titres_6h": 17,
+   "titres_24h": 47,
+   "escalade": 8,
+   "apaisement": 1,
+   "ton": 0.26,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Olympics-EU sanctions on Russian athletes deepens crisis in international sport - KELO-AM",
+     "source": "KELO-AM",
+     "date": "Mon, 14 Dec 2026 13:10:38 GMT"
+    },
     {
      "titre": "Germany Cuts 2026 Growth Forecast to 1.2 Percent on Energy Crisis - MENAFN.com",
      "source": "MENAFN.com",
@@ -111,11 +137,6 @@
      "titre": "Living standards to fall for first time since 2022 as Iran war continues to drive up inflation - LBC",
      "source": "LBC",
      "date": "Mon, 14 Dec 2026 11:07:48 GMT"
-    },
-    {
-     "titre": "Kremlin says Putin to address G20 by videolink but will not discuss Ukraine - DD India",
-     "source": "DD India",
-     "date": "Mon, 14 Dec 2026 11:02:28 GMT"
     }
    ],
    "source": "Google News"
@@ -123,50 +144,71 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "élevé",
-   "pic_couverture": 2.0,
+   "pic_couverture": 2.13,
    "reference": "7 j",
-   "titres_6h": 35,
-   "titres_24h": 94,
+   "titres_6h": 37,
+   "titres_24h": 95,
    "escalade": 9,
-   "apaisement": 1,
-   "ton": 0.17,
+   "apaisement": 2,
+   "ton": 0.14,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Bitcoin ETFs attracted $571 million in weekly n... - Pluang",
-     "source": "Pluang",
-     "date": "Mon, 14 Dec 2026 12:05:52 GMT"
+     "titre": "CBN Inaugurates Nigeria Virtual Asset Office to Strengthen Crypto Regulation - TechAfrica News",
+     "source": "TechAfrica News",
+     "date": "Mon, 14 Dec 2026 13:03:31 GMT"
     },
     {
-     "titre": "Bitwise Crypto ETPs Italy Launch on Borsa Italiana ETFplus - The Cryptonomist",
+     "titre": "Crypto ‘crisis’ prompts reappraisal of ETF products and strategies among some investors - Pensions & Investments",
+     "source": "Pensions & Investments",
+     "date": "Mon, 14 Dec 2026 13:00:00 GMT"
+    },
+    {
+     "titre": "South Korea Crypto OTC Services Get First Provider Approval - The Cryptonomist",
      "source": "The Cryptonomist",
-     "date": "Mon, 14 Dec 2026 12:05:29 GMT"
+     "date": "Mon, 14 Dec 2026 12:36:12 GMT"
     },
     {
-     "titre": "Goldman Sachs Bitcoin ETF Withdrawal After NEOS Acquisition - The Cryptonomist",
-     "source": "The Cryptonomist",
-     "date": "Mon, 14 Dec 2026 12:04:51 GMT"
-    },
-    {
-     "titre": "A7’s $10B USDT operation puts Tether’s sanctions controls in focus – Report - AMBCrypto",
-     "source": "AMBCrypto",
-     "date": "Mon, 14 Dec 2026 12:00:24 GMT"
+     "titre": "Weekly News Recap:Bitcoin Sell-Off, Crypto Quantum Risks, Ethereum Warning, SEC Rules - StealthEX",
+     "source": "StealthEX",
+     "date": "Mon, 14 Dec 2026 12:34:27 GMT"
     }
    ],
    "source": "Google News"
   },
   "AUDUSD": {
    "nom": "AUD/USD",
-   "niveau": "normal",
-   "pic_couverture": 0.0,
+   "niveau": "élevé",
+   "pic_couverture": 3.36,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
-   "sens_probable": 0,
-   "titres": [],
+   "titres_6h": 24,
+   "titres_24h": 46,
+   "escalade": 19,
+   "apaisement": 11,
+   "ton": 0.23,
+   "sens_probable": -1,
+   "titres": [
+    {
+     "titre": "UK weighs higher Chinese EV tariffs – report - Yahoo Finance",
+     "source": "Yahoo Finance",
+     "date": "Mon, 14 Dec 2026 12:44:47 GMT"
+    },
+    {
+     "titre": "Will Singapore’s Lawrence Wong get time with Trump at G20 to talk tariffs? - South China Morning Post",
+     "source": "South China Morning Post",
+     "date": "Mon, 14 Dec 2026 12:26:52 GMT"
+    },
+    {
+     "titre": "UK likely to set new guardrails around automotive policy - electrive.com",
+     "source": "electrive.com",
+     "date": "Mon, 14 Dec 2026 11:30:00 GMT"
+    },
+    {
+     "titre": "What Most People Miss About Europe's Second China Shock - ИФЗ РАН",
+     "source": "ИФЗ РАН",
+     "date": "Mon, 14 Dec 2026 11:07:53 GMT"
+    }
+   ],
    "source": "Google News"
   }
  },
@@ -631,6 +673,10 @@
    {
     "t": 1797251525971,
     "c6": 27
+   },
+   {
+    "t": 1797254176568,
+    "c6": 25
    }
   ],
   "XAUUSD": [
@@ -1093,6 +1139,10 @@
    {
     "t": 1797251525971,
     "c6": 0
+   },
+   {
+    "t": 1797254176568,
+    "c6": 22
    }
   ],
   "EURUSD": [
@@ -1555,6 +1605,10 @@
    {
     "t": 1797251525971,
     "c6": 70
+   },
+   {
+    "t": 1797254176568,
+    "c6": 72
    }
   ],
   "GER40": [
@@ -2017,6 +2071,10 @@
    {
     "t": 1797251525971,
     "c6": 18
+   },
+   {
+    "t": 1797254176568,
+    "c6": 17
    }
   ],
   "BTCUSD": [
@@ -2479,6 +2537,10 @@
    {
     "t": 1797251525971,
     "c6": 35
+   },
+   {
+    "t": 1797254176568,
+    "c6": 37
    }
   ],
   "AUDUSD": [
@@ -2941,6 +3003,10 @@
    {
     "t": 1797251525971,
     "c6": 0
+   },
+   {
+    "t": 1797254176568,
+    "c6": 24
    }
   ]
  }
