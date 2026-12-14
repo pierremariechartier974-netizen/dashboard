@@ -40,7 +40,7 @@ async function zones(now) {
   for (const [tf, [min, res, k]] of Object.entries(HTF)) {
     if (cacheZ[tf] && now - cacheZ[tf].le < Math.min(5, min) * 6e4) continue;
     const B = (await bougies(res, 1000)).filter(b => b.t + min * 6e4 <= now); /* bougies closes seulement */
-    cacheZ[tf] = { le: now, Z: zonesTF(B, min, k), B };
+    cacheZ[tf] = { le: now, Z: zonesTF(B, min, k), B }; if (!cacheZ[tf].vu) { cacheZ[tf].vu = 1; console.log(`[intraday] ${tf} : ${B.length} bougies, ${cacheZ[tf].Z.length} zones, dernière ${new Date(B[B.length - 1].t).toISOString()}`); }
   }
   return cacheZ;
 }
