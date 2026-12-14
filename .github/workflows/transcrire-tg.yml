@@ -5,6 +5,7 @@ on:
       canal: { description: "morceau du nom du canal", default: "olinvest privé" }
       nombre: { description: "nombre de vidéos", default: "2" }
       mode: { description: "nouvelles | toutes", default: "nouvelles" }
+      jour: { description: "date AAAA-MM-JJ (optionnel : toutes les vidéos et messages de ce jour)", default: "" }
   schedule:
     - cron: "23 6 * * 1"   # lundi matin : vidéos du week-end
 permissions: { contents: write }
@@ -25,7 +26,8 @@ jobs:
           CANAL: ${{ inputs.canal || 'olinvest privé' }}
           NOMBRE: ${{ inputs.nombre || '4' }}
           MODE: ${{ inputs.mode || 'nouvelles' }}
-        run: python verif/transcrire_tg.py "$CANAL" "$NOMBRE" "$MODE"
+          JOUR: ${{ inputs.jour || '' }}
+        run: python verif/transcrire_tg.py "$CANAL" "$NOMBRE" "$MODE" "$JOUR"
       - name: Dépôt chiffré sur une branche à part + mémoire des vidéos déjà lues
         run: |
           git config user.name scanner-sdo && git config user.email scanner-sdo@users.noreply.github.com
