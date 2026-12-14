@@ -1,18 +1,28 @@
 {
- "le": 1797219667842,
+ "le": 1797222374990,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.81,
+   "pic_couverture": 1.3,
    "reference": "7 j",
-   "titres_6h": 10,
-   "titres_24h": 52,
-   "escalade": 4,
+   "titres_6h": 16,
+   "titres_24h": 58,
+   "escalade": 7,
    "apaisement": 0,
-   "ton": 0.22,
+   "ton": 0.35,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "US denies Iranian claims of 5 oil tankers hitting mines in Hormuz Strait - chinadailyhk",
+     "source": "chinadailyhk",
+     "date": "Mon, 14 Dec 2026 03:44:21 GMT"
+    },
+    {
+     "titre": "UKMTO Reports Projectile Strike on Oil Tanker off Oman - WANA News Agency",
+     "source": "WANA News Agency",
+     "date": "Mon, 14 Dec 2026 03:30:26 GMT"
+    },
     {
      "titre": "Oil rebounds from four-month low on Houthi attack fears - NST Online",
      "source": "NST Online",
@@ -22,16 +32,6 @@
      "titre": "Oil rebounds from four-month lows on fear of more Houthi attacks - The Straits Times",
      "source": "The Straits Times",
      "date": "Mon, 14 Dec 2026 02:45:00 GMT"
-    },
-    {
-     "titre": "Oil Price Today (December 14): Brent crude rises above $85 after 4-month lows as traders weigh attack worr - The Economic Times",
-     "source": "The Economic Times",
-     "date": "Mon, 14 Dec 2026 02:16:17 GMT"
-    },
-    {
-     "titre": "Oil Slips on Oversupply Fears Despite Hormuz Tensions; Brent Near $85 - bloomingbit",
-     "source": "bloomingbit",
-     "date": "Mon, 14 Dec 2026 01:31:30 GMT"
     }
    ],
    "source": "Google News"
@@ -39,34 +39,34 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.2,
+   "pic_couverture": 1.19,
    "reference": "7 j",
    "titres_6h": 10,
-   "titres_24h": 52,
-   "escalade": 14,
+   "titres_24h": 53,
+   "escalade": 13,
    "apaisement": 5,
-   "ton": 0.36,
+   "ton": 0.35,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Titan Company In Focus With Zero-Duty Access To Canada's $21.67 Billion Jewellery Market - Sahi",
+     "source": "Sahi",
+     "date": "Mon, 14 Dec 2026 03:59:16 GMT"
+    },
     {
      "titre": "Goldman Says Oil Won't Run Out of Tankers. 2028 Could Bring Too Many - BeInCrypto",
      "source": "BeInCrypto",
      "date": "Mon, 14 Dec 2026 03:25:00 GMT"
     },
     {
+     "titre": "Iran Will Not Yield to US Pressure via Sanctions Says Abbas Araghchi - Asianet Newsable",
+     "source": "Asianet Newsable",
+     "date": "Mon, 14 Dec 2026 03:00:06 GMT"
+    },
+    {
      "titre": "Oil prices rebound from four-month lows on fear of more Houthi attack - Business Standard",
      "source": "Business Standard",
      "date": "Mon, 14 Dec 2026 02:38:36 GMT"
-    },
-    {
-     "titre": "Azan, Hasan give Sialkot edge in QAT Gold final - Dawn",
-     "source": "Dawn",
-     "date": "Mon, 14 Dec 2026 01:45:54 GMT"
-    },
-    {
-     "titre": "Beyond Tariffs: The India–EU Trade Agreement and a New Era of Economic Partnership - Khalsa Vox",
-     "source": "Khalsa Vox",
-     "date": "Mon, 14 Dec 2026 00:31:00 GMT"
     }
    ],
    "source": "Google News"
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.96,
+   "pic_couverture": 1.0,
    "reference": "7 j",
-   "titres_6h": 29,
+   "titres_6h": 30,
    "titres_24h": 82,
-   "escalade": 27,
+   "escalade": 28,
    "apaisement": 4,
-   "ton": 0.47,
+   "ton": 0.48,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Misleading jobs lure Southeast Asians to Russia's front lines - France 24",
-     "source": "France 24",
-     "date": "Mon, 14 Dec 2026 02:51:25 GMT"
+     "titre": "Ukraine hits back on battlefield while suffering under Russian strikes - Reuters",
+     "source": "Reuters",
+     "date": "Mon, 14 Dec 2026 04:13:24 GMT"
     },
     {
-     "titre": "Trump Urges Respect for Putin as UK Vows to ‘Call Out’ Russia at G20 - Kyiv Post",
-     "source": "Kyiv Post",
-     "date": "Mon, 14 Dec 2026 02:45:49 GMT"
+     "titre": "Really, Marco? - The Flash Today Erath County",
+     "source": "The Flash Today Erath County",
+     "date": "Mon, 14 Dec 2026 04:12:29 GMT"
     },
     {
-     "titre": "CEO of Russia's sanctioned sovereign wealth fund positive on Ukraine talks and Trump plan - The National",
-     "source": "The National",
-     "date": "Mon, 14 Dec 2026 02:37:30 GMT"
+     "titre": "Russia’s war against Ukraine: EU foreign ministers set to adopt new sanctions against Moscow - Table.Briefings",
+     "source": "Table.Briefings",
+     "date": "Mon, 14 Dec 2026 04:02:43 GMT"
     },
     {
-     "titre": "UK PM plans to take on Putin at G20, Trump hopes for 'respectful' exchange between leaders - The Times of India",
-     "source": "The Times of India",
-     "date": "Mon, 14 Dec 2026 02:17:00 GMT"
+     "titre": "Burnham to confront Putin if he joins G20 via video - Ticker News",
+     "source": "Ticker News",
+     "date": "Mon, 14 Dec 2026 03:55:22 GMT"
     }
    ],
    "source": "Google News"
@@ -109,34 +109,34 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.81,
+   "pic_couverture": 0.91,
    "reference": "7 j",
-   "titres_6h": 8,
-   "titres_24h": 58,
-   "escalade": 9,
+   "titres_6h": 9,
+   "titres_24h": 56,
+   "escalade": 8,
    "apaisement": 2,
-   "ton": 0.32,
+   "ton": 0.27,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Russia Accused Poland Of Manufacturing Their Crisis As A Domestic Political Distraction - Howl.Link",
+     "source": "Howl.Link",
+     "date": "Mon, 14 Dec 2026 04:00:38 GMT"
+    },
     {
      "titre": "Bangladesh’s energy crisis is deepening its fiscal burden - The Business Standard",
      "source": "The Business Standard",
      "date": "Mon, 14 Dec 2026 02:39:37 GMT"
     },
     {
+     "titre": "Europe Is Falling Back on Gas, and New York and California Are Edging the Same Way - Energy News Beat",
+     "source": "Energy News Beat",
+     "date": "Mon, 14 Dec 2026 02:35:07 GMT"
+    },
+    {
      "titre": "Wars fuel a global fertiliser crisis, but 2 million farmers in Andhra Pradesh surprise the world - India Today",
      "source": "India Today",
      "date": "Mon, 14 Dec 2026 01:00:00 GMT"
-    },
-    {
-     "titre": "Russia And Ukraine To Observe Holiday Ceasefire, Undertake Prisoner Exchange – OpEd - Eurasia Review",
-     "source": "Eurasia Review",
-     "date": "Mon, 14 Dec 2026 00:17:48 GMT"
-    },
-    {
-     "titre": "Russia expects to spend 50% more on prosthetics and other rehab equipment for returning Ukraine war veterans as casualties hit staggering levels - Yahoo Finance",
-     "source": "Yahoo Finance",
-     "date": "Mon, 14 Dec 2026 00:12:00 GMT"
     }
    ],
    "source": "Google News"
@@ -144,15 +144,25 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.78,
+   "pic_couverture": 0.73,
    "reference": "7 j",
-   "titres_6h": 14,
-   "titres_24h": 97,
-   "escalade": 3,
+   "titres_6h": 13,
+   "titres_24h": 96,
+   "escalade": 2,
    "apaisement": 1,
-   "ton": 0.06,
+   "ton": 0.03,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "U.S. Spot-Bitcoin ETFs End Six-Week Outflow Streak With $571 Million Net Inflow - bloomingbit",
+     "source": "bloomingbit",
+     "date": "Mon, 14 Dec 2026 04:11:09 GMT"
+    },
+    {
+     "titre": "Bitcoin Crash Pauses as 9-Week Losing Streak Ends - Gotrade",
+     "source": "Gotrade",
+     "date": "Mon, 14 Dec 2026 03:15:00 GMT"
+    },
     {
      "titre": "US Spot Bitcoin ETFs Record $570.9M Inflows, Ending Six-Week Outflow Streak - Cryptopolitan",
      "source": "Cryptopolitan",
@@ -162,16 +172,6 @@
      "titre": "DIREXION DAILY BITCOIN BULL 2X ETF (BTCU) ETF Price and Holdings - Business Insider",
      "source": "Business Insider",
      "date": "Mon, 14 Dec 2026 02:16:01 GMT"
-    },
-    {
-     "titre": "Bitcoin’s market value fell $843 billion over t... - Pluang",
-     "source": "Pluang",
-     "date": "Mon, 14 Dec 2026 01:59:50 GMT"
-    },
-    {
-     "titre": "Maya Highlights Role of Everyday Digital Payments in Expanding Philippine Savings and Credit - BitPinas",
-     "source": "BitPinas",
-     "date": "Mon, 14 Dec 2026 01:12:37 GMT"
     }
    ],
    "source": "Google News"
@@ -179,7 +179,7 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 1.59,
+   "pic_couverture": 1.6,
    "reference": "7 j",
    "titres_6h": 11,
    "titres_24h": 37,
@@ -189,14 +189,14 @@
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Xi Jinping Says China and EU Share More Common Ground Than Differences - Wisevoter",
-     "source": "Wisevoter",
-     "date": "Mon, 14 Dec 2026 03:31:00 GMT"
-    },
-    {
      "titre": "Globe at a glance: From G-20 Summit at Trump’s home turf to US-China tensions - Firstpost",
      "source": "Firstpost",
      "date": "Mon, 14 Dec 2026 02:28:34 GMT"
+    },
+    {
+     "titre": "14 killed, several trapped as 5.8-magnitude earthquake hits northwestern China - TRT World",
+     "source": "TRT World",
+     "date": "Mon, 14 Dec 2026 02:25:36 GMT"
     },
     {
      "titre": "Xi says China is ‘not the source’ of issues facing Europe: State media - The Straits Times",
@@ -621,6 +621,10 @@
    {
     "t": 1797219667842,
     "c6": 10
+   },
+   {
+    "t": 1797222374990,
+    "c6": 16
    }
   ],
   "XAUUSD": [
@@ -1030,6 +1034,10 @@
    },
    {
     "t": 1797219667842,
+    "c6": 10
+   },
+   {
+    "t": 1797222374990,
     "c6": 10
    }
   ],
@@ -1441,6 +1449,10 @@
    {
     "t": 1797219667842,
     "c6": 29
+   },
+   {
+    "t": 1797222374990,
+    "c6": 30
    }
   ],
   "GER40": [
@@ -1851,6 +1863,10 @@
    {
     "t": 1797219667842,
     "c6": 8
+   },
+   {
+    "t": 1797222374990,
+    "c6": 9
    }
   ],
   "BTCUSD": [
@@ -2261,6 +2277,10 @@
    {
     "t": 1797219667842,
     "c6": 14
+   },
+   {
+    "t": 1797222374990,
+    "c6": 13
    }
   ],
   "AUDUSD": [
@@ -2670,6 +2690,10 @@
    },
    {
     "t": 1797219667842,
+    "c6": 11
+   },
+   {
+    "t": 1797222374990,
     "c6": 11
    }
   ]
