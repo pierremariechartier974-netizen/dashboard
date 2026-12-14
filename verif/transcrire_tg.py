@@ -19,7 +19,10 @@ async def main(nom, n, deja):
                 if not doc or not (doc.mime_type or "").startswith(("video", "audio")) or f"{d.id}:{m.id}" in deja:
                     continue
                 f = await m.download_media(file=f"/tmp/v{m.id}")
-                seg, info = W.transcribe(f, language="fr", vad_filter=True)
+                import subprocess, numpy as np
+                pcm = subprocess.run(["ffmpeg", "-v", "error", "-i", f, "-ac", "1", "-ar", "16000", "-f", "s16le", "-"], capture_output=True).stdout
+                audio = np.frombuffer(pcm, np.int16).astype(np.float32) / 32768
+                seg, info = W.transcribe(audio, language="fr", vad_filter=True)
                 texte = " ".join(s.text.strip() for s in seg)
                 out.append({"cle": f"{d.id}:{m.id}", "canal": d.name, "date": m.date.isoformat(), "legende": m.message or "", "duree_s": round(info.duration), "texte": texte})
                 print(f"[transcription] {m.date:%d/%m} {round(info.duration/60)} min -> {len(texte)} caractères", file=sys.stderr)
