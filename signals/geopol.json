@@ -1,27 +1,27 @@
 {
- "le": 1797233181726,
+ "le": 1797235876412,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 1.68,
+   "pic_couverture": 1.6,
    "reference": "7 j",
-   "titres_6h": 20,
-   "titres_24h": 62,
-   "escalade": 11,
+   "titres_6h": 19,
+   "titres_24h": 61,
+   "escalade": 12,
    "apaisement": 1,
    "ton": 0.37,
    "sens_probable": 0,
    "titres": [
     {
+     "titre": "Oil Prices Rebound from 4-Month Lows on Houthi Attack Fears - Global Banking & Finance Review",
+     "source": "Global Banking & Finance Review",
+     "date": "Mon, 14 Dec 2026 07:37:34 GMT"
+    },
+    {
      "titre": "COMMENTARY: Gulf oil exports stall as Iran expands tanker strike range - Reuters",
      "source": "Reuters",
      "date": "Mon, 14 Dec 2026 07:06:05 GMT"
-    },
-    {
-     "titre": "3 violating oil tankers catch fire in Hormuz after mines hit - Mehr News Agency",
-     "source": "Mehr News Agency",
-     "date": "Mon, 14 Dec 2026 07:03:00 GMT"
     },
     {
      "titre": "A projectile strikes an oil tanker as it departs the Strait of Hormuz - صوت الإمارات",
@@ -29,9 +29,9 @@
      "date": "Mon, 14 Dec 2026 06:47:35 GMT"
     },
     {
-     "titre": "Naval mine explosions set three oil tankers ablaze at Hormuz - Daily Observer",
-     "source": "Daily Observer",
-     "date": "Mon, 14 Dec 2026 06:22:56 GMT"
+     "titre": "US denies Iranian claims of five oil tankers hitting mines in Strait of Hormuz - Munsif News 24x7",
+     "source": "Munsif News 24x7",
+     "date": "Mon, 14 Dec 2026 06:30:06 GMT"
     }
    ],
    "source": "Google News"
@@ -39,104 +39,83 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.42,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 12,
-   "titres_24h": 50,
-   "escalade": 10,
-   "apaisement": 3,
-   "ton": 0.33,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "NVIDIA: Sorry is not a strategy - Businessamlive",
-     "source": "Businessamlive",
-     "date": "Mon, 14 Dec 2026 06:54:34 GMT"
-    },
-    {
-     "titre": "EU sanctions head of Rwanda mines board for illicit Congo trade - Mining Weekly",
-     "source": "Mining Weekly",
-     "date": "Mon, 14 Dec 2026 06:47:00 GMT"
-    },
-    {
-     "titre": "AI Cyberattacks, War, and Unhedgeable Risk: Mapping 2027 Infrastructure Defenses Before Liquidity Vanishes + Video - Howl.Link",
-     "source": "Howl.Link",
-     "date": "Mon, 14 Dec 2026 06:43:25 GMT"
-    },
-    {
-     "titre": "Change or Continuity in Iran’s Nuclear Doctrine? - Centre for Strategic and Contemporary Research",
-     "source": "Centre for Strategic and Contemporary Research",
-     "date": "Mon, 14 Dec 2026 06:09:24 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.08,
+   "pic_couverture": 1.31,
    "reference": "7 j",
-   "titres_6h": 32,
-   "titres_24h": 91,
-   "escalade": 40,
-   "apaisement": 7,
-   "ton": 0.52,
+   "titres_6h": 39,
+   "titres_24h": 92,
+   "escalade": 42,
+   "apaisement": 8,
+   "ton": 0.5,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "General Staff: Russia has lost 1,686,822 troops in Ukraine since Feb. 24, 2022 - The Kyiv Independent",
-     "source": "The Kyiv Independent",
-     "date": "Mon, 14 Dec 2026 07:21:55 GMT"
+     "titre": "EU to postpone lifting sanctions on Venezuela's Rodriguez at Spain's request, Kallas says - Reuters",
+     "source": "Reuters",
+     "date": "Mon, 14 Dec 2026 07:56:55 GMT"
     },
     {
      "titre": "Ukraine War, Day 1,754: Zelensky to G20 — Stand Up to Putin - EA WorldView",
      "source": "EA WorldView",
-     "date": "Mon, 14 Dec 2026 07:17:13 GMT"
+     "date": "Mon, 14 Dec 2026 07:52:30 GMT"
     },
     {
-     "titre": "Kallas: FMs set to approve 22nd Russia sanctions package - Breakingthenews.net",
-     "source": "Breakingthenews.net",
-     "date": "Mon, 14 Dec 2026 07:13:00 GMT"
+     "titre": "Daily Update: Russia Loses 2,722 Troops, 46 Armored Vehicles and 35 Artillery Systems in One Day - UNITED24 Media",
+     "source": "UNITED24 Media",
+     "date": "Mon, 14 Dec 2026 07:43:27 GMT"
     },
     {
-     "titre": "UK accuses Russia of launching major cyber-attack on energy sector - The Guardian",
-     "source": "The Guardian",
-     "date": "Mon, 14 Dec 2026 07:00:00 GMT"
+     "titre": "Trump expects \"respect\" from leaders at the G20 summit amid Putin's participation - Українські Національні Новини (УНН)",
+     "source": "Українські Національні Новини (УНН)",
+     "date": "Mon, 14 Dec 2026 07:39:42 GMT"
     }
    ],
    "source": "Google News"
   },
   "GER40": {
    "nom": "DAX",
-   "niveau": "normal",
-   "pic_couverture": 1.61,
+   "niveau": "élevé",
+   "pic_couverture": 1.82,
    "reference": "7 j",
-   "titres_6h": 16,
+   "titres_6h": 18,
    "titres_24h": 57,
-   "escalade": 10,
+   "escalade": 9,
    "apaisement": 3,
-   "ton": 0.26,
-   "sens_probable": 0,
+   "ton": 0.22,
+   "sens_probable": -1,
    "titres": [
     {
-     "titre": "Miami hosts G20 summit as Trump puts energy, growth, tech at center - Anadolu Ajansı",
-     "source": "Anadolu Ajansı",
-     "date": "Mon, 14 Dec 2026 07:14:03 GMT"
+     "titre": "Pak’s winter energy crisis deepens as fuel prices rise, gas supplies remain limited - ANI News",
+     "source": "ANI News",
+     "date": "Mon, 14 Dec 2026 08:05:00 GMT"
     },
     {
-     "titre": "Kallas: FMs set to approve 22nd Russia sanctions package - Breakingthenews.net",
+     "titre": "Burnham: Russia likely behind energy cyberattack in June - Breakingthenews.net",
      "source": "Breakingthenews.net",
-     "date": "Mon, 14 Dec 2026 07:13:00 GMT"
+     "date": "Mon, 14 Dec 2026 07:49:00 GMT"
     },
     {
-     "titre": "Analysis: Trump heads to G20 in search of win - PressReader",
-     "source": "PressReader",
-     "date": "Mon, 14 Dec 2026 07:02:10 GMT"
+     "titre": "No one with coeliac disease should be forgotten in a humanitarian crisis - Mynewsdesk",
+     "source": "Mynewsdesk",
+     "date": "Mon, 14 Dec 2026 07:45:00 GMT"
     },
     {
-     "titre": "Living standards to fall for first time in five years - AOL.com",
-     "source": "AOL.com",
-     "date": "Mon, 14 Dec 2026 06:30:00 GMT"
+     "titre": "Andhra Pradesh's farming revolution gives hope to a world hit by fertiliser crisis - India Today",
+     "source": "India Today",
+     "date": "Mon, 14 Dec 2026 07:37:51 GMT"
     }
    ],
    "source": "Google News"
@@ -144,69 +123,69 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.56,
+   "pic_couverture": 0.73,
    "reference": "7 j",
-   "titres_6h": 10,
+   "titres_6h": 13,
    "titres_24h": 96,
-   "escalade": 2,
+   "escalade": 3,
    "apaisement": 0,
-   "ton": 0.08,
+   "ton": 0.1,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "VanEck CEO Got His $60K Bitcoin Call Wrong But Says Michael Saylor, Coinbase And BlackRock Could Save BTC From Quantum Threat - TradingView",
+     "source": "TradingView",
+     "date": "Mon, 14 Dec 2026 07:32:00 GMT"
+    },
+    {
+     "titre": "Bitcoin (BTC) Price: First Weekly Gain in 10 Weeks Arrives With $571 Million ETF Inflows - CoinCentral - Howl.Link",
+     "source": "Howl.Link",
+     "date": "Mon, 14 Dec 2026 07:23:36 GMT"
+    },
     {
      "titre": "Bitcoin Price Forecast: BTC stalls as ETF inflows clash with Iran risk - FXStreet",
      "source": "FXStreet",
      "date": "Mon, 14 Dec 2026 07:03:37 GMT"
     },
     {
-     "titre": "INSIGHTS | Why This Leading Global Asset Manager Abandoned its Planned Bitcoin Premium Income ETF - BitKE",
-     "source": "BitKE",
-     "date": "Mon, 14 Dec 2026 06:43:12 GMT"
-    },
-    {
-     "titre": "Bitcoin Open Interest on Binance Returns to Levels Last Seen in 2024 - TradingView",
-     "source": "TradingView",
-     "date": "Mon, 14 Dec 2026 05:53:00 GMT"
-    },
-    {
-     "titre": "Quantum computers could hack your crypto wallet and BNB Chain is testing a fix - India Today",
-     "source": "India Today",
-     "date": "Mon, 14 Dec 2026 05:37:44 GMT"
+     "titre": "Bitcoin’s forced selling is over, 10x Research says, as ETF inflows return - PrimeXBT",
+     "source": "PrimeXBT",
+     "date": "Mon, 14 Dec 2026 07:01:53 GMT"
     }
    ],
    "source": "Google News"
   },
   "AUDUSD": {
    "nom": "AUD/USD",
-   "niveau": "normal",
-   "pic_couverture": 1.45,
+   "niveau": "élevé",
+   "pic_couverture": 2.16,
    "reference": "7 j",
-   "titres_6h": 10,
-   "titres_24h": 42,
-   "escalade": 7,
-   "apaisement": 7,
-   "ton": 0.0,
+   "titres_6h": 15,
+   "titres_24h": 44,
+   "escalade": 10,
+   "apaisement": 8,
+   "ton": 0.07,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "China Lifts Sanctions on ASML Holding's German Supplier - marketscreener.com",
-     "source": "marketscreener.com",
-     "date": "Mon, 14 Dec 2026 07:21:14 GMT"
+     "titre": "Factbox-India’s trade push: major deals sealed under Modi - WKZO",
+     "source": "WKZO",
+     "date": "Mon, 14 Dec 2026 08:05:29 GMT"
     },
     {
-     "titre": "Trump faces another trade challenge? After India-Canada deal, now South Africa looks to China and Europe - Livemint",
-     "source": "Livemint",
-     "date": "Mon, 14 Dec 2026 06:54:01 GMT"
+     "titre": "US, Vietnam to sign trade deal; zero tariffs on US industrial goods: USTR - TNGlobal",
+     "source": "TNGlobal",
+     "date": "Mon, 14 Dec 2026 07:53:09 GMT"
     },
     {
-     "titre": "China lifts sanctions on ASML supplier Sindlhauser as rare earths surge - MLQ.ai",
-     "source": "MLQ.ai",
-     "date": "Mon, 14 Dec 2026 06:47:38 GMT"
+     "titre": "UK government considers major new tariffs on Chinese cars as imports continue to surge - Car Dealer Magazine",
+     "source": "Car Dealer Magazine",
+     "date": "Mon, 14 Dec 2026 07:35:00 GMT"
     },
     {
-     "titre": "China's 2027 Policy Blueprint: Rate Cuts and Trade-In Subsidies, But No Big Stimulus Figure - BigGo Finance",
-     "source": "BigGo Finance",
-     "date": "Mon, 14 Dec 2026 06:35:00 GMT"
+     "titre": "Why Brazil And China Are Challenging Trump’s Trade Agenda At G20 - Outlook India",
+     "source": "Outlook India",
+     "date": "Mon, 14 Dec 2026 07:26:05 GMT"
     }
    ],
    "source": "Google News"
@@ -645,6 +624,10 @@
    {
     "t": 1797233181726,
     "c6": 20
+   },
+   {
+    "t": 1797235876412,
+    "c6": 19
    }
   ],
   "XAUUSD": [
@@ -1079,6 +1062,10 @@
    {
     "t": 1797233181726,
     "c6": 12
+   },
+   {
+    "t": 1797235876412,
+    "c6": 0
    }
   ],
   "EURUSD": [
@@ -1513,6 +1500,10 @@
    {
     "t": 1797233181726,
     "c6": 32
+   },
+   {
+    "t": 1797235876412,
+    "c6": 39
    }
   ],
   "GER40": [
@@ -1947,6 +1938,10 @@
    {
     "t": 1797233181726,
     "c6": 16
+   },
+   {
+    "t": 1797235876412,
+    "c6": 18
    }
   ],
   "BTCUSD": [
@@ -2381,6 +2376,10 @@
    {
     "t": 1797233181726,
     "c6": 10
+   },
+   {
+    "t": 1797235876412,
+    "c6": 13
    }
   ],
   "AUDUSD": [
@@ -2815,6 +2814,10 @@
    {
     "t": 1797233181726,
     "c6": 10
+   },
+   {
+    "t": 1797235876412,
+    "c6": 15
    }
   ]
  }
