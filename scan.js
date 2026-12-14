@@ -145,10 +145,13 @@ const CANAUX_BRUT = (() => { try { return JSON.parse(fs.readFileSync('/tmp/canau
 /* niveaux incohérents avec le prix (faute de frappe du canal, ex. 66200 au lieu de 46200 sur le BTC) : le message est écarté et signalé */
 let CANAUX = CANAUX_BRUT;
 function canauxCoherents(prixDe) {
-  CANAUX = CANAUX_BRUT.filter(m => { const P = m.actif && prixDe(m.actif); if (!P) return true; const niv = [m.stop, m.entree, ...(m.tps || [])].filter(x => x > 0);
+  CANAUX = CANAUX_BRUT.filter(m => { const P = m.actif && prixDe(m.actif); if (!P) return true;
+    if (m.fut_ref && !m.converti && Math.abs(m.fut_ref - P) / P < 0.05) { /* niveaux donnés sur un future (MGC…) : ramenés au prix CFD */
+      const d = m.fut_ref - P, cv = x => x == null ? x : +(x - d).toFixed(2); m.stop = cv(m.stop); m.entree = cv(m.entree); m.tps = (m.tps || []).map(cv); if (m.zone) m.zone = m.zone.map(cv); m.converti = `niveaux ${m.contrat || 'future'} décalés de ${d >= 0 ? '−' : '+'}${Math.abs(d).toFixed(1)}`; }
+    const niv = [m.stop, m.entree, ...(m.tps || [])].filter(x => x > 0);
     const ok = niv.every(x => Math.abs(x - P) / P < 0.12); if (!ok) m.incoherent = true; return ok; });
 }
-const canalTxt = m => `${m.canal} : ${m.type === 'signal' ? `signal ${m.sens}` : `analyse${m.sens ? ' ' + (m.sens === 'ACHAT' ? 'haussière' : 'baissière') : ''}`}${m.entree ? ` @ ${m.entree}` : ''}${m.zone ? ` (zone ${m.zone[0]}–${m.zone[1]})` : ''}${m.stop ? ` · SL ${m.stop}` : m.stop_pips ? ` · SL ≈ ${m.stop_pips} pips` : ''}${m.tps && m.tps.length ? ` · TP ${m.tps.join(' / ')}` : ''}`;
+const canalTxt = m => `${m.canal} : ${m.type === 'signal' ? `signal ${m.sens}` : `analyse${m.sens ? ' ' + (m.sens === 'ACHAT' ? 'haussière' : 'baissière') : ''}`}${m.entree ? ` @ ${m.entree}` : ''}${m.zone ? ` (zone ${m.zone[0]}–${m.zone[1]})` : ''}${m.stop ? ` · SL ${m.stop}` : m.stop_pips ? ` · SL ≈ ${m.stop_pips} pips` : ''}${m.tps && m.tps.length ? ` · TP ${m.tps.join(' / ')}` : ''}${m.converti ? ` (${m.converti})` : ''}`;
 /* lignes de confluence pour une zone : ce que les canaux disent du même actif depuis 12 h */
 function canauxZone(sym, sens) {
   const M = CANAUX.filter(m => m.actif === sym && m.sens && now - m.t < 12 * 36e5).slice(-3);

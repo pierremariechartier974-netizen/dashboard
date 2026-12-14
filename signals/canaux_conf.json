@@ -4,5 +4,11 @@
   "kasper",
   "quantis"
  ],
- "_note": "morceaux du nom des canaux Telegram à lire (majuscules indifférentes) ; OLINVEST PRIVÉ seulement (les autres Olinvest sont de la promotion)"
+ "_note": "morceaux du nom des canaux Telegram à lire (majuscules indifférentes) ; OLINVEST PRIVÉ seulement (les autres Olinvest sont de la promotion)",
+ "contrats": {
+  "quantis": {
+   "XAUUSD": "GC=F"
+  }
+ },
+ "_note_contrats": "canal qui donne ses niveaux sur un FUTURE (Quantis : or en MGC, micro-future COMEX) : niveaux décalés de l'écart future − CFD avant comparaison avec le prix du bot. Ticker Yahoo du future équivalent (MGC = même prix que GC)."
 }

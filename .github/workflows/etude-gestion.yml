@@ -14,4 +14,5 @@ jobs:
       - run: |
           python backtest_fetch.py /tmp/bt.json
           python verif/vwap_fetch.py /tmp/v.json
-          node verif/gestion_stats.js /tmp/bt.json /tmp/v.json
+          python verif/iv_fetch.py /tmp/iv.json
+          node verif/gestion_stats.js /tmp/bt.json /tmp/v.json /tmp/iv.json

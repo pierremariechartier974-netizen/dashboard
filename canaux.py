@@ -144,6 +144,20 @@ async def lire():
         for k in ("actif", "actif_herite", "sens", "type", "entree", "stop", "stop_stop", "stop_pips", "tps", "zone"):
             x.pop(k, None)
         x.update(p or {"type": "autre"})
+    # canaux qui cotent sur des futures (Quantis : or en MGC) : prix du future au moment de la lecture, pour convertir leurs niveaux en prix CFD
+    fut = {}
+    for canal, M in (conf.get("contrats") or {}).items():
+        for actif, tk in M.items():
+            if tk not in fut:
+                try:
+                    import yfinance as yf
+                    fut[tk] = float(yf.Ticker(tk).fast_info["last_price"])
+                except Exception as e:
+                    print(f"[canaux] prix {tk} indisponible : {type(e).__name__}", file=sys.stderr)
+                    fut[tk] = None
+            for x in etat["messages"]:
+                if canal in (x.get("canal") or "").lower() and x.get("actif") == actif and fut.get(tk):
+                    x["fut_ref"], x["contrat"] = fut[tk], tk
     etat["le"] = int(time.time() * 1000)
     sauver(etat)
     print(f"[canaux] {len(cibles)} canal(aux) lus, {nouveaux} nouveau(x) message(s)", file=sys.stderr)

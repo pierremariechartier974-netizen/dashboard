@@ -57,7 +57,7 @@ for (const sym of Object.keys(IN).filter(k => !k.startsWith('_'))) {
       for (let j = 0; j < 24 && j < fut.length; j++) { if (c.dir > 0 ? fut[j].l <= e2 : fut[j].h >= e2) { fill = j; break; } }
       const aff = {}; if (fill >= 0) { const f2 = fut.slice(fill); for (const [nm, md] of Object.entries(MODES)) { /* bougie de remplissage : si elle touche aussi le stop, on compte la perte */
           aff[nm] = (c.dir > 0 ? f2[0].l <= c.sl : f2[0].h >= c.sl) ? -1 : gerer(f2.slice(1), c.dir, e2, c.sl, C, md, 864 - fill); } }
-      S.push({ sym, t, hr: hourR(t), dir: c.dir, f: c.f, n: ENGINE.etoiles(c.f).n, larg, o, aff: fill >= 0 ? aff : null, vr: volRel(sym, t) });
+      S.push({ sym, t, hr: hourR(t), dir: c.dir, f: c.f, e: c.e, sl: c.sl, c1: C[0], n: ENGINE.etoiles(c.f).n, larg, o, aff: fill >= 0 ? aff : null, vr: volRel(sym, t) });
     }
   }
   console.error(`${sym} : ${S.filter(s => s.sym === sym).length} setups retenus`);
@@ -95,3 +95,27 @@ for (const [nom, P] of Object.entries(POP)) {
 }
 console.log('\nPar actif (qualité) : SUIVI / F3 / affinage>1,5ATR');
 for (const sym of new Set(S.map(s => s.sym))) { const P = POP['qualité'].filter(s => s.sym === sym); console.log(`  ${sym.padEnd(7)} SUIVI ${fmt(P.map(s => s.o.SUIVI))} | F3 ${fmt(P.map(s => s.o.F3))}`); }
+
+/* ---------- volatilité implicite (méthode Quantis : IV ÷ 19 = mouvement attendu du jour, en %) ---------- */
+const IVF = process.argv[4]; if (IVF && fs.existsSync(IVF)) {
+  const IV = JSON.parse(fs.readFileSync(IVF, 'utf8'));
+  const ivAvant = (sym, t) => { const L = IV[sym]; if (!L || !L.length) return null; let r = null; for (const [ti, v] of L) { if (ti + 864e5 <= t) r = { v, ti }; else break; } if (!r) return null;
+    const hist = L.filter(([ti]) => ti < r.ti && ti > r.ti - 90 * 864e5).map(x => x[1]).sort((a, b) => a - b); return { iv: r.v, med: hist.length > 20 ? hist[hist.length >> 1] : null }; };
+  const Q = S.filter(s => s.n >= 4 && IV[s.sym]).map(s => { const x = ivAvant(s.sym, s.t); if (!x) return null; const em = x.iv / 19 / 100 * s.e, R = Math.abs(s.e - s.sl);
+    return { s, em, deuxR: 2 * R / em, stop: R / em, c1: s.c1 != null ? Math.abs(s.c1 - s.e) / em : null, regime: x.med ? x.iv / x.med : null }; }).filter(Boolean);
+  const qual = x => !risky(x.s.f) && x.s.f.fvg_m5;
+  console.log(`\n=================== Volatilité implicite (4-5 étoiles, ${Q.length} setups sur ${[...new Set(Q.map(x => x.s.sym))].join(', ')}) ===================`);
+  for (const [lab, fn] of [['tous 4-5★', () => true], ['qualité', qual]]) {
+    const A = Q.filter(fn); console.log(`\n${lab} : ${A.length}`);
+    console.log(' Distance de l\'objectif 2R en part du mouvement attendu du jour (IV ÷ 19) :');
+    for (const [a, b] of [[0, 0.25], [0.25, 0.5], [0.5, 0.75], [0.75, 1], [1, 9]]) { const B = A.filter(x => x.deuxR >= a && x.deuxR < b); console.log(`  2R = ${a}–${b} × mouvement attendu   SUIVI ${fmt(B.map(x => x.s.o.SUIVI))} | F3 ${fmt(B.map(x => x.s.o.F3))}`); }
+    console.log(' Taille du stop en part du mouvement attendu :');
+    for (const [a, b] of [[0, 0.1], [0.1, 0.2], [0.2, 0.35], [0.35, 9]]) { const B = A.filter(x => x.stop >= a && x.stop < b); console.log(`  stop = ${a}–${b} × mouvement attendu   SUIVI ${fmt(B.map(x => x.s.o.SUIVI))}`); }
+    console.log(' Régime d\'IV (IV du jour / médiane 90 j) :');
+    for (const [a, b, n] of [[0, 0.85, 'IV basse'], [0.85, 1.15, 'IV normale'], [1.15, 9, 'IV haute']]) { const B = A.filter(x => x.regime != null && x.regime >= a && x.regime < b); console.log(`  ${n.padEnd(11)} SUIVI ${fmt(B.map(x => x.s.o.SUIVI))} | F3 ${fmt(B.map(x => x.s.o.F3))}`); }
+    for (const sym of [...new Set(A.map(x => x.s.sym))]) { const B = A.filter(x => x.s.sym === sym); console.log(`  ${sym} · 2R ≤ 0,5 × attendu ${fmt(B.filter(x => x.deuxR <= 0.5).map(x => x.s.o.SUIVI))} | 2R > 0,5 ${fmt(B.filter(x => x.deuxR > 0.5).map(x => x.s.o.SUIVI))}`); }
+  }
+  const tri = Q.filter(qual).sort((a, b) => a.s.t - b.s.t), cut = tri.length >> 1;
+  console.log('\nStabilité qualité (1re / 2e moitié) :');
+  for (const [lab, f] of [['2R ≤ 0,5 × attendu', x => x.deuxR <= 0.5], ['2R > 0,5 × attendu', x => x.deuxR > 0.5], ['IV haute', x => x.regime >= 1.15], ['IV basse/normale', x => x.regime != null && x.regime < 1.15]]) console.log(`  ${lab.padEnd(22)} ${fmt(tri.slice(0, cut).filter(f).map(x => x.s.o.SUIVI))} | ${fmt(tri.slice(cut).filter(f).map(x => x.s.o.SUIVI))}`);
+}
