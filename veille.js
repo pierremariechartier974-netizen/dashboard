@@ -235,9 +235,9 @@ function choch(B, from, k = 2) {
         let FR = null, DEC = null;
         try { const FRA = require('./frais.js'); let spNow = null;
           if (CAP_OK && S.epic) { try { spNow = (await require('./capital_exec.js').marche(S.epic)).spread; } catch (err) { } }
-          FR = FRA.cout(S.epic, e, spNow); DEC = FRA.decision({ R: risk, spread: FR.spread, prime: FR.prime, etoiles: S.etoiles || 0, cibleRR: CIB.length ? CIB[CIB.length - 1].rr : 2 });
+          FR = FRA.cout(S.epic, e, spNow); DEC = FRA.decision({ R: risk, spread: FR.spread, anormal: FR.anormal, prime: FR.prime, etoiles: S.etoiles || 0, cibleRR: CIB.length ? CIB[CIB.length - 1].rr : 2 });
         } catch (err) { console.error('[frais]', err.message); }
-        const txtFrais = () => `spread ${fmt(FR.spread)}${FR.anormal ? ` (anormal : habituellement ${fmt(FR.typique)})` : ''} + prime du stop garanti ≈ ${fmt(FR.prime)} = ${DEC.cR.toFixed(2).replace('.', ',')}R`;
+        const txtFrais = () => `${FR.anormal ? `spread anormal ${fmt(FR.spread)} (habituellement ${fmt(FR.typique)}) + ` : ''}prime du stop garanti ≈ ${fmt(FR.prime)} = ${DEC.cR.toFixed(2).replace('.', ',')}R`;
         if (DEC && !DEC.ok) { await tg(`Pas de signal · ${nm} ${S.sens} : confirmé en M1, mais frais trop lourds : ${txtFrais()} pour un stop de ${fmt(risk)}. ${DEC.raison[0].toUpperCase() + DEC.raison.slice(1)}. Trade écarté.` + planManuel(e, sl, dir)); return; }
         if (DEC && DEC.facteur < 1) { RF.facteur = Math.min(RF.facteur, DEC.facteur); RF.raisons.push('frais élevés'); }
         /* limite de perte du jour (base Alpine 5 000 $ : 3 %) : pertes clôturées du jour + risque des trades encore ouverts + ce trade */
@@ -246,7 +246,7 @@ function choch(B, from, k = 2) {
         if (ann) { await tg(`Pas de signal · ${nm} ${S.sens} : confirmé en M1, mais annonce forte à ${new Date(ann).toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit', timeZone: 'Indian/Reunion' })} (moins d'1 h). Trade écarté.` + planManuel(e, sl, dir)); return; }
         const LJ = limiteJour(RF.facteur);
         if (LJ.bloque) { await tg(`⛔ ${nm} ${S.sens} confirmé en M1, mais PAS DE SIGNAL : limite de perte du jour.\nBilan du jour ${LJ.perte.toFixed(1).replace('.', ',')} %, risque encore ouvert ${String(LJ.ouvert).replace('.', ',')} % : ce trade pourrait faire dépasser −2,5 %. Plus de trade aujourd'hui, compteur remis à zéro à minuit.`); return; }
-        const lotBase = lots && S.usd ? lots * (5000 / 100) / S.usd * RF.facteur * (FR ? risk / (risk + FR.spread) : 1) : null; /* ton compte : spread compris (pas de prime de stop garanti) */
+        const lotBase = lots && S.usd ? lots * (5000 / 100) / S.usd * RF.facteur : null; /* spread non déduit (pris en compte seulement au break-even) (pas de prime de stop garanti) */
         await tg([`${dir > 0 ? '🟢🟢 BUY NOW' : '🔴🔴 SELL NOW'} · ${S.symbole} · ${lotBase ? lotBase.toFixed(lotBase < 1 ? 3 : 2) + ' lot' : ''}${CONTRE ? ' · ⚠️ CONTRE-TENDANCE' : ''}`,
           `${nm} : ${dir > 0 ? 'ACHÈTE' : 'VENDS'} MAINTENANT à ≈ ${fmt(e)} · stop ${fmt(sl)}${lotBase ? ` (taille pour Alpine 5 000 $, ${String(RF.facteur).replace('.', ',')} % de risque)` : ''}`, 'Confirmé en M1', '',
           `Entrée ≈ ${fmt(e)}`, `Stop ${fmt(sl)} (écart ${fmt(risk)})`,

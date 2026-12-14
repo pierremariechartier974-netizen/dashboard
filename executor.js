@@ -73,7 +73,6 @@ async function executeCapital(sig, plan, now) {
     fx = T0.devise === acc.devise ? 1 : T0.devise === 'EUR' && acc.devise === 'USD' ? eurusd : T0.devise === 'USD' && acc.devise === 'EUR' ? 1 / eurusd : 1;
     px = dir > 0 ? +T0.offer || plan.e : +T0.bid || plan.e; spr = T0.offer && T0.bid ? Math.abs(T0.offer - T0.bid) : 0;
     if (dir > 0 ? px <= stop : px >= stop) return { ok: false, msg: 'le prix a déjà dépassé le stop' };
-    if (essai === 1 && spr) stop = stop - dir * spr; /* le stop se déclenche sur le prix de sortie : un spread de marge pour ne pas sortir sur un simple écartement */
     R = Math.abs(px - stop);
     let prime = 0; try { prime = require('./frais.js').cout(sig.epic, px, spr).prime; } catch (e) { }
     T = await CAPX.taille(sig.epic, risque, R + prime, fx); /* perte au stop, prime du stop garanti comprise = risque prévu */
@@ -85,7 +84,7 @@ async function executeCapital(sig, plan, now) {
     /* TP1 partiel (ex. 25 % à 2R) : position « TP1 » + position « reste » qui suit les cibles */
     const part = sig.tp1_part && sig.tp1_r ? sig.tp1_part : 0, t1 = part ? Math.floor(T.taille * part / T.step + 1e-9) * T.step : 0, avecTP1 = t1 >= T.min && T.taille - t1 >= T.min;
     try { c = await CAPX.ouvrir(sig.epic, sig.sens, +(avecTP1 ? T.taille - t1 : T.taille).toFixed(6), +stop.toFixed(d), tp);
-      if (avecTP1) { try { c.tp1 = await CAPX.ouvrir(sig.epic, sig.sens, +t1.toFixed(6), +stop.toFixed(d), +(plan.e + dir * sig.tp1_r * Math.abs(plan.e - plan.sl) - dir * spr).toFixed(d)); /* même niveau que le suivi (prix du signal), moins un spread pour être sûr d'être servi */ c.tp1.taille = +t1.toFixed(6); } catch (e2) { notes.push('position TP1 non ouverte (' + e2.message + '), tout suit les cibles'); } }
+      if (avecTP1) { try { c.tp1 = await CAPX.ouvrir(sig.epic, sig.sens, +t1.toFixed(6), +stop.toFixed(d), +(plan.e + dir * sig.tp1_r * Math.abs(plan.e - plan.sl)).toFixed(d)); /* même niveau que le suivi (prix du signal) */ c.tp1.taille = +t1.toFixed(6); } catch (e2) { notes.push('position TP1 non ouverte (' + e2.message + '), tout suit les cibles'); } }
       break; }
     catch (e) {
       const m = /stoploss\.(max|min)value:\s*([\d.]+)/.exec(e.message), mt = /(takeprofit|profit)\.(max|min)value:\s*([\d.]+)/.exec(e.message);

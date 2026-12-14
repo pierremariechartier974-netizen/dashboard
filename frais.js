@@ -49,10 +49,11 @@ function cout(epic, prix, spreadNow) {
   return { spread, prime: pct / 100 * prix, prime_pct: pct, prime_mesuree: (E.prime_pct || {})[epic] != null, typique: typ, typique_heure: typHeure, anormal: typ != null && spread > 2.5 * typ };
 }
 
-function decision({ R, spread, prime, etoiles, cibleRR }) {
-  const cR = (spread + prime) / R, net = (cibleRR || 2) - cR;
-  if (cR <= 0.35) return { ok: true, facteur: 1, cR, taille: R / (R + spread + prime) };
-  if (cR <= 0.6 && etoiles >= 5 && net >= 2) return { ok: true, facteur: 0.5, cR, taille: R / (R + spread + prime), note: '5 étoiles et au moins 2R nets de frais : pris à 0,5 %' };
+function decision({ R, spread, prime, etoiles, cibleRR, anormal }) {
+  /* le spread n'entre en compte QUE s'il est anormal (heures creuses, > 2,5× l'habituel) ; sinon il ne sert qu'au break-even */
+  const sp = anormal ? spread : 0, cR = (sp + prime) / R, net = (cibleRR || 2) - cR;
+  if (cR <= 0.35) return { ok: true, facteur: 1, cR, taille: R / (R + prime) };
+  if (cR <= 0.6 && etoiles >= 5 && net >= 2) return { ok: true, facteur: 0.5, cR, taille: R / (R + prime), note: '5 étoiles et au moins 2R nets de frais : pris à 0,5 %' };
   return { ok: false, cR, raison: cR > 0.6 ? 'le spread et la prime du stop garanti mangeraient la position' : etoiles < 5 ? 'frais élevés : réservé aux setups 5 étoiles' : `frais élevés : il resterait ${net.toFixed(1).replace('.', ',')}R au mieux, moins de 2R nets` };
 }
 
