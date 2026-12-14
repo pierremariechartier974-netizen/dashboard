@@ -1,0 +1,22 @@
+name: Transcription privée d'une vidéo (pour Claude)
+on:
+  workflow_dispatch:
+    inputs:
+      video: { description: "identifiant YouTube (ex. qc669kYlcz4)" }
+permissions: { contents: write }
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: sudo apt-get install -y -q ffmpeg >/dev/null && pip install -q youtube-transcript-api yt-dlp faster-whisper cryptography
+      - env: { VIDEO: "${{ inputs.video }}" }
+        run: python verif/transcrire.py "$VIDEO"
+      - name: Dépôt chiffré sur une branche à part
+        run: |
+          git config user.name scanner-sdo && git config user.email scanner-sdo@users.noreply.github.com
+          git checkout -q --orphan lecture-privee && git rm -rq --cached . && cp /tmp/canal.enc canal.enc
+          git add canal.enc && git commit -qm "lecture chiffrée" && git push -qf origin lecture-privee
