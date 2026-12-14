@@ -1,37 +1,37 @@
 {
- "le": 1797278483312,
+ "le": 1797281176492,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 1.25,
+   "pic_couverture": 1.01,
    "reference": "7 j",
-   "titres_6h": 16,
-   "titres_24h": 64,
-   "escalade": 20,
+   "titres_6h": 13,
+   "titres_24h": 70,
+   "escalade": 21,
    "apaisement": 1,
-   "ton": 0.45,
+   "ton": 0.48,
    "sens_probable": 0,
    "titres": [
     {
      "titre": "US demanded Cuba sell off oil, land in failed 'extortion' talks | Exclusive - USA Today",
      "source": "USA Today",
-     "date": "Mon, 14 Dec 2026 19:01:00 GMT"
+     "date": "Mon, 14 Dec 2026 19:57:00 GMT"
+    },
+    {
+     "titre": "Middle East latest: Iran claims four tankers ablaze in Strait of Hormuz after hitting mines - The National",
+     "source": "The National",
+     "date": "Mon, 14 Dec 2026 19:03:43 GMT"
+    },
+    {
+     "titre": "Oil edges higher from 4-month lows on worries about Middle East supply - Reuters",
+     "source": "Reuters",
+     "date": "Mon, 14 Dec 2026 18:22:52 GMT"
     },
     {
      "titre": "Oil Price Forecast — WTI ($78.33, +1.5%) $81.90, Brent ($86.00, +1.5%) $90.20 Upside Targets on Hormuz Mines - TradingNEWS",
      "source": "TradingNEWS",
      "date": "Mon, 14 Dec 2026 17:51:32 GMT"
-    },
-    {
-     "titre": "How Saudi Arabia’s Red Sea pipeline kept oil flowing through the Hormuz crisis - アラブニュース",
-     "source": "アラブニュース",
-     "date": "Mon, 14 Dec 2026 17:50:27 GMT"
-    },
-    {
-     "titre": "Oil Prices Rebound Amid Tanker Fires And Shipping Threats In Strait Of Hormuz: 7 outlets compared - NewsCord",
-     "source": "NewsCord",
-     "date": "Mon, 14 Dec 2026 17:29:08 GMT"
     }
    ],
    "source": "Google News"
@@ -39,103 +39,89 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 0.89,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
+   "titres_6h": 8,
+   "titres_24h": 43,
+   "escalade": 18,
    "apaisement": 0,
-   "ton": 0.0,
+   "ton": 0.6,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Gold, golf and a grilling for Putin: Takeaways from Trump's G20 summit in Florida - Reuters",
+     "source": "Reuters",
+     "date": "Mon, 14 Dec 2026 20:30:20 GMT"
+    },
+    {
+     "titre": "Lula warns G20 against weaponizing trade through tariffs — Anadolu - UA.NEWS",
+     "source": "UA.NEWS",
+     "date": "Mon, 14 Dec 2026 18:05:03 GMT"
+    },
+    {
+     "titre": "Trump Touts Tariffs, Xi Jinping Pushes Back on the Spot: Protectionism Cannot Nurture New Industries - BigGo Finance",
+     "source": "BigGo Finance",
+     "date": "Mon, 14 Dec 2026 17:55:00 GMT"
+    },
+    {
+     "titre": "Putin States Russia China And US Agreed Nuclear War Should Not Be Fought - Sahi",
+     "source": "Sahi",
+     "date": "Mon, 14 Dec 2026 17:49:25 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "EURUSD": {
    "nom": "EUR/USD",
-   "niveau": "normal",
-   "pic_couverture": 0.0,
+   "niveau": "élevé",
+   "pic_couverture": 2.19,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
-   "sens_probable": 0,
-   "titres": [],
+   "titres_6h": 70,
+   "titres_24h": 88,
+   "escalade": 55,
+   "apaisement": 25,
+   "ton": 0.35,
+   "sens_probable": -1,
+   "titres": [
+    {
+     "titre": "European leaders challenge Putin on Ukraine during G20 summit at Trump Doral - CBS News",
+     "source": "CBS News",
+     "date": "Mon, 14 Dec 2026 20:43:59 GMT"
+    },
+    {
+     "titre": "Russia’s nuclear giant Rosatom still escapes EU sanctions, Kyiv’s envoy says - Euromaidan Press",
+     "source": "Euromaidan Press",
+     "date": "Mon, 14 Dec 2026 20:43:55 GMT"
+    },
+    {
+     "titre": "‘It needs to end now’: Albanese joins chorus of G20 leaders demanding Putin stop Ukraine war - The Guardian",
+     "source": "The Guardian",
+     "date": "Mon, 14 Dec 2026 20:39:00 GMT"
+    },
+    {
+     "titre": "Putin hits out at western sanctions and denies Russia invaded Ukraine - Euronews.com",
+     "source": "Euronews.com",
+     "date": "Mon, 14 Dec 2026 20:27:14 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 1.52,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 16,
-   "titres_24h": 37,
-   "escalade": 11,
-   "apaisement": 2,
-   "ton": 0.35,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Carney calls out Putin over Ukraine war; warns of AI cyberattack ‘crisis’ in remarks at G20 summit - Global News",
-     "source": "Global News",
-     "date": "Mon, 14 Dec 2026 19:25:41 GMT"
-    },
-    {
-     "titre": "UNICEF Chief Briefs UN Security Council on Ukraine Crisis - Mirage News",
-     "source": "Mirage News",
-     "date": "Mon, 14 Dec 2026 18:52:00 GMT"
-    },
-    {
-     "titre": "Nigeria is world's second-deadliest conflict nation after Ukraine - report - BBC",
-     "source": "BBC",
-     "date": "Mon, 14 Dec 2026 18:06:30 GMT"
-    },
-    {
-     "titre": "Putin denies Russia invaded Ukraine and blames Western sanctions for cost of living crisis - in speech to G20 - LBC",
-     "source": "LBC",
-     "date": "Mon, 14 Dec 2026 17:44:46 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "BTCUSD": {
    "nom": "BTC",
-   "niveau": "élevé",
-   "pic_couverture": 2.02,
-   "reference": "7 j",
-   "titres_6h": 36,
-   "titres_24h": 96,
-   "escalade": 16,
-   "apaisement": 6,
-   "ton": 0.13,
-   "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Bitcoin shorts have tripled, but two catalysts could turn the tables on the bears - CryptoSlate",
-     "source": "CryptoSlate",
-     "date": "Mon, 14 Dec 2026 19:10:08 GMT"
-    },
-    {
-     "titre": "EU banks push to retain MiCA’s stablecoin interest ban - Crypto News",
-     "source": "Crypto News",
-     "date": "Mon, 14 Dec 2026 19:07:33 GMT"
-    },
-    {
-     "titre": "Circle Applies for Brazilian Crypto Licence, Opens São Paulo Office - Finance Magnates",
-     "source": "Finance Magnates",
-     "date": "Mon, 14 Dec 2026 18:51:00 GMT"
-    },
-    {
-     "titre": "Crypto Hacks Jump 210% to Reach Record $9 Billion - PYMNTS.com",
-     "source": "PYMNTS.com",
-     "date": "Mon, 14 Dec 2026 18:32:37 GMT"
-    }
-   ],
-   "source": "Google News"
-  },
-  "AUDUSD": {
-   "nom": "AUD/USD",
    "niveau": "normal",
    "pic_couverture": 0.0,
    "reference": "7 j",
@@ -146,6 +132,41 @@
    "ton": 0.0,
    "sens_probable": 0,
    "titres": [],
+   "source": "Google News"
+  },
+  "AUDUSD": {
+   "nom": "AUD/USD",
+   "niveau": "normal",
+   "pic_couverture": 1.74,
+   "reference": "7 j",
+   "titres_6h": 14,
+   "titres_24h": 50,
+   "escalade": 25,
+   "apaisement": 9,
+   "ton": 0.5,
+   "sens_probable": 0,
+   "titres": [
+    {
+     "titre": "EU reaches political agreement on 22nd sanctions package against Russia: Kallas - Xinhua",
+     "source": "Xinhua",
+     "date": "Mon, 14 Dec 2026 20:00:15 GMT"
+    },
+    {
+     "titre": "Brazil joins China in rejecting US overcapacity agenda at G20, Mexico avoids row - South China Morning Post",
+     "source": "South China Morning Post",
+     "date": "Mon, 14 Dec 2026 19:56:58 GMT"
+    },
+    {
+     "titre": "China’s Xi knocks tariffs while sitting next to Trump - Modern Ghana",
+     "source": "Modern Ghana",
+     "date": "Mon, 14 Dec 2026 19:10:00 GMT"
+    },
+    {
+     "titre": "Xi, Trump split on tariffs ahead of trade talks at G20 summit - The Korea Times",
+     "source": "The Korea Times",
+     "date": "Mon, 14 Dec 2026 19:05:03 GMT"
+    }
+   ],
    "source": "Google News"
   }
  },
@@ -650,6 +671,10 @@
    {
     "t": 1797278483312,
     "c6": 16
+   },
+   {
+    "t": 1797281176492,
+    "c6": 13
    }
   ],
   "XAUUSD": [
@@ -1152,6 +1177,10 @@
    {
     "t": 1797278483312,
     "c6": 0
+   },
+   {
+    "t": 1797281176492,
+    "c6": 8
    }
   ],
   "EURUSD": [
@@ -1654,6 +1683,10 @@
    {
     "t": 1797278483312,
     "c6": 0
+   },
+   {
+    "t": 1797281176492,
+    "c6": 70
    }
   ],
   "GER40": [
@@ -2156,6 +2189,10 @@
    {
     "t": 1797278483312,
     "c6": 16
+   },
+   {
+    "t": 1797281176492,
+    "c6": 0
    }
   ],
   "BTCUSD": [
@@ -2658,6 +2695,10 @@
    {
     "t": 1797278483312,
     "c6": 36
+   },
+   {
+    "t": 1797281176492,
+    "c6": 0
    }
   ],
   "AUDUSD": [
@@ -3160,6 +3201,10 @@
    {
     "t": 1797278483312,
     "c6": 0
+   },
+   {
+    "t": 1797281176492,
+    "c6": 14
    }
   ]
  }
