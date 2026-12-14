@@ -1,72 +1,51 @@
 {
- "le": 1797254176568,
+ "le": 1797256876063,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
-   "niveau": "élevé",
-   "pic_couverture": 2.06,
+   "niveau": "normal",
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 25,
-   "titres_24h": 67,
-   "escalade": 20,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
    "apaisement": 0,
-   "ton": 0.41,
-   "sens_probable": 1,
-   "titres": [
-    {
-     "titre": "FSSAI finds pesticide residues in Jayshree mustard oil, orders recall - The Economic Times",
-     "source": "The Economic Times",
-     "date": "Mon, 14 Dec 2026 13:03:56 GMT"
-    },
-    {
-     "titre": "Kuwait says drones downed as Iran widens Hormuz attacks - Quantum Commodity Intelligence",
-     "source": "Quantum Commodity Intelligence",
-     "date": "Mon, 14 Dec 2026 12:24:15 GMT"
-    },
-    {
-     "titre": "FSSAI sanctions prosecution against Jayshree Industries, finds mustard oil unsafe - Rediff.com",
-     "source": "Rediff.com",
-     "date": "Mon, 14 Dec 2026 12:24:10 GMT"
-    },
-    {
-     "titre": "Oil Prices Rise on Strait of Hormuz and Saudi Supply Concerns - News and Statistics - IndexBox",
-     "source": "IndexBox",
-     "date": "Mon, 14 Dec 2026 12:10:52 GMT"
-    }
-   ],
+   "ton": 0.0,
+   "sens_probable": 0,
+   "titres": [],
    "source": "Google News"
   },
   "XAUUSD": {
    "nom": "Or",
    "niveau": "élevé",
-   "pic_couverture": 2.58,
+   "pic_couverture": 2.57,
    "reference": "7 j",
    "titres_6h": 22,
    "titres_24h": 52,
    "escalade": 18,
    "apaisement": 2,
-   "ton": 0.5,
+   "ton": 0.48,
    "sens_probable": 1,
    "titres": [
     {
-     "titre": "Zelensky asks G20 allies to push US for faster missile deliveries - Business Recorder",
-     "source": "Business Recorder",
-     "date": "Mon, 14 Dec 2026 13:07:51 GMT"
+     "titre": "Gold’s 2027 Tug-of-War: Fed Pressure Against Central Bank Demand - NAI500",
+     "source": "NAI500",
+     "date": "Mon, 14 Dec 2026 13:47:32 GMT"
     },
     {
-     "titre": "Ukraine Exposes Scythian Gold Smuggling Scheme Allegedly Involving Two Moscow-Linked Orthodox Clerics - UNITED24 Media",
-     "source": "UNITED24 Media",
-     "date": "Mon, 14 Dec 2026 12:32:08 GMT"
+     "titre": "Beijing’s nuclear arsenal gap derails Trump’s ambitious US-Russia-China arms control push - The Shillong Times",
+     "source": "The Shillong Times",
+     "date": "Mon, 14 Dec 2026 13:22:46 GMT"
     },
     {
-     "titre": "Beijing's nuclear arsenal gap derails Trump's ambitious US-Russia-China arms control push - MorungExpress",
-     "source": "MorungExpress",
-     "date": "Mon, 14 Dec 2026 12:28:42 GMT"
+     "titre": "Other Sports: Olympics-EU sanctions on Russian athletes deepens crisis in international sport - The Star",
+     "source": "The Star",
+     "date": "Mon, 14 Dec 2026 13:15:00 GMT"
     },
     {
-     "titre": "Iraq’s air defence ambitions face geopolitical constraints - The Arab Weekly",
-     "source": "The Arab Weekly",
-     "date": "Mon, 14 Dec 2026 12:14:24 GMT"
+     "titre": "Dangerous Escalation in Settler Attacks on Palestinian Vehicles in the West Bank - جريدة القدس",
+     "source": "جريدة القدس",
+     "date": "Mon, 14 Dec 2026 12:55:45 GMT"
     }
    ],
    "source": "Google News"
@@ -77,138 +56,96 @@
    "pic_couverture": 2.43,
    "reference": "7 j",
    "titres_6h": 72,
-   "titres_24h": 91,
-   "escalade": 62,
-   "apaisement": 10,
-   "ton": 0.62,
+   "titres_24h": 89,
+   "escalade": 58,
+   "apaisement": 15,
+   "ton": 0.51,
    "sens_probable": -1,
    "titres": [
     {
-     "titre": "Olympics-EU sanctions on Russian athletes deepens crisis in international sport - WKZO",
-     "source": "WKZO",
-     "date": "Mon, 14 Dec 2026 13:11:11 GMT"
+     "titre": "Russia confirms ceasefire for Christmas, New Year holidays - The Kyiv Independent",
+     "source": "The Kyiv Independent",
+     "date": "Mon, 14 Dec 2026 13:54:55 GMT"
     },
     {
-     "titre": "Russia weighs proposal for Christmas ceasefire - AzerNews",
-     "source": "AzerNews",
-     "date": "Mon, 14 Dec 2026 13:04:00 GMT"
+     "titre": "Russia Expands Holiday Ceasefire in Ukraine to Cover Dec. 25 Christmas - The Moscow Times",
+     "source": "The Moscow Times",
+     "date": "Mon, 14 Dec 2026 13:52:12 GMT"
     },
     {
-     "titre": "Symposium on Propaganda for War: War Propaganda and Freedom of Expression at the Intersection of International Humanitarian Law and International Human Rights Law - Opinio Juris",
-     "source": "Opinio Juris",
-     "date": "Mon, 14 Dec 2026 13:03:26 GMT"
+     "titre": "Chasing a Deal on the Russia-Ukraine War - Just Security",
+     "source": "Just Security",
+     "date": "Mon, 14 Dec 2026 13:52:02 GMT"
     },
     {
-     "titre": "Putin envoy Dmitriev proposes joint U.S.-Russia fund ‘to rebuild Ukraine’ in Miami - The New Voice of Ukraine",
-     "source": "The New Voice of Ukraine",
-     "date": "Mon, 14 Dec 2026 12:56:00 GMT"
+     "titre": "Russia says it will observe Ukraine ceasefire for Western Christmas on December 24-25 - Reuters",
+     "source": "Reuters",
+     "date": "Mon, 14 Dec 2026 13:51:42 GMT"
     }
    ],
    "source": "Google News"
   },
   "GER40": {
    "nom": "DAX",
-   "niveau": "normal",
-   "pic_couverture": 1.72,
+   "niveau": "élevé",
+   "pic_couverture": 2.01,
    "reference": "7 j",
-   "titres_6h": 17,
-   "titres_24h": 47,
+   "titres_6h": 20,
+   "titres_24h": 46,
    "escalade": 8,
-   "apaisement": 1,
-   "ton": 0.26,
+   "apaisement": 3,
+   "ton": 0.18,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Olympics-EU sanctions on Russian athletes deepens crisis in international sport - KELO-AM",
-     "source": "KELO-AM",
-     "date": "Mon, 14 Dec 2026 13:10:38 GMT"
+     "titre": "Russia confirms dates of holiday ceasefire - Breakingthenews.net",
+     "source": "Breakingthenews.net",
+     "date": "Mon, 14 Dec 2026 13:18:00 GMT"
+    },
+    {
+     "titre": "Wheat Extends Drop on Argentina Outlook, Ukraine ‘Holiday’ Truce - Bloomberg",
+     "source": "Bloomberg",
+     "date": "Mon, 14 Dec 2026 13:16:11 GMT"
+    },
+    {
+     "titre": "EU sanctions on Russian athletes deepens crisis in international sport - Reuters",
+     "source": "Reuters",
+     "date": "Mon, 14 Dec 2026 13:02:32 GMT"
     },
     {
      "titre": "Germany Cuts 2026 Growth Forecast to 1.2 Percent on Energy Crisis - MENAFN.com",
      "source": "MENAFN.com",
      "date": "Mon, 14 Dec 2026 12:11:04 GMT"
-    },
-    {
-     "titre": "UK Living Standards to Fall for First Time in Five Years - Tasnim",
-     "source": "Tasnim",
-     "date": "Mon, 14 Dec 2026 11:15:45 GMT"
-    },
-    {
-     "titre": "Living standards to fall for first time since 2022 as Iran war continues to drive up inflation - LBC",
-     "source": "LBC",
-     "date": "Mon, 14 Dec 2026 11:07:48 GMT"
     }
    ],
    "source": "Google News"
   },
   "BTCUSD": {
    "nom": "BTC",
-   "niveau": "élevé",
-   "pic_couverture": 2.13,
+   "niveau": "normal",
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 37,
-   "titres_24h": 95,
-   "escalade": 9,
-   "apaisement": 2,
-   "ton": 0.14,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "CBN Inaugurates Nigeria Virtual Asset Office to Strengthen Crypto Regulation - TechAfrica News",
-     "source": "TechAfrica News",
-     "date": "Mon, 14 Dec 2026 13:03:31 GMT"
-    },
-    {
-     "titre": "Crypto ‘crisis’ prompts reappraisal of ETF products and strategies among some investors - Pensions & Investments",
-     "source": "Pensions & Investments",
-     "date": "Mon, 14 Dec 2026 13:00:00 GMT"
-    },
-    {
-     "titre": "South Korea Crypto OTC Services Get First Provider Approval - The Cryptonomist",
-     "source": "The Cryptonomist",
-     "date": "Mon, 14 Dec 2026 12:36:12 GMT"
-    },
-    {
-     "titre": "Weekly News Recap:Bitcoin Sell-Off, Crypto Quantum Risks, Ethereum Warning, SEC Rules - StealthEX",
-     "source": "StealthEX",
-     "date": "Mon, 14 Dec 2026 12:34:27 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "AUDUSD": {
    "nom": "AUD/USD",
-   "niveau": "élevé",
-   "pic_couverture": 3.36,
+   "niveau": "normal",
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 24,
-   "titres_24h": 46,
-   "escalade": 19,
-   "apaisement": 11,
-   "ton": 0.23,
-   "sens_probable": -1,
-   "titres": [
-    {
-     "titre": "UK weighs higher Chinese EV tariffs – report - Yahoo Finance",
-     "source": "Yahoo Finance",
-     "date": "Mon, 14 Dec 2026 12:44:47 GMT"
-    },
-    {
-     "titre": "Will Singapore’s Lawrence Wong get time with Trump at G20 to talk tariffs? - South China Morning Post",
-     "source": "South China Morning Post",
-     "date": "Mon, 14 Dec 2026 12:26:52 GMT"
-    },
-    {
-     "titre": "UK likely to set new guardrails around automotive policy - electrive.com",
-     "source": "electrive.com",
-     "date": "Mon, 14 Dec 2026 11:30:00 GMT"
-    },
-    {
-     "titre": "What Most People Miss About Europe's Second China Shock - ИФЗ РАН",
-     "source": "ИФЗ РАН",
-     "date": "Mon, 14 Dec 2026 11:07:53 GMT"
-    }
-   ],
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
+   "sens_probable": 0,
+   "titres": [],
    "source": "Google News"
   }
  },
@@ -677,6 +614,10 @@
    {
     "t": 1797254176568,
     "c6": 25
+   },
+   {
+    "t": 1797256876063,
+    "c6": 0
    }
   ],
   "XAUUSD": [
@@ -1142,6 +1083,10 @@
    },
    {
     "t": 1797254176568,
+    "c6": 22
+   },
+   {
+    "t": 1797256876063,
     "c6": 22
    }
   ],
@@ -1609,6 +1554,10 @@
    {
     "t": 1797254176568,
     "c6": 72
+   },
+   {
+    "t": 1797256876063,
+    "c6": 72
    }
   ],
   "GER40": [
@@ -2075,6 +2024,10 @@
    {
     "t": 1797254176568,
     "c6": 17
+   },
+   {
+    "t": 1797256876063,
+    "c6": 20
    }
   ],
   "BTCUSD": [
@@ -2541,6 +2494,10 @@
    {
     "t": 1797254176568,
     "c6": 37
+   },
+   {
+    "t": 1797256876063,
+    "c6": 0
    }
   ],
   "AUDUSD": [
@@ -3007,6 +2964,10 @@
    {
     "t": 1797254176568,
     "c6": 24
+   },
+   {
+    "t": 1797256876063,
+    "c6": 0
    }
   ]
  }
