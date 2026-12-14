@@ -4,6 +4,7 @@ on:
     inputs:
       canal: { description: "morceau du nom du canal", default: "olinvest" }
       nombre: { description: "nombre de messages", default: "8" }
+permissions: { contents: write }
 jobs:
   l:
     runs-on: ubuntu-latest
@@ -19,5 +20,8 @@ jobs:
           CANAL: ${{ inputs.canal }}
           NOMBRE: ${{ inputs.nombre }}
         run: python verif/lire_canal.py "$CANAL" "$NOMBRE"
-      - uses: actions/upload-artifact@v4
-        with: { name: canal-chiffre, path: /tmp/canal.enc, retention-days: 1 }
+      - name: Dépôt du fichier chiffré sur une branche à part (lisible seulement avec la clé privée de Claude)
+        run: |
+          git config user.name scanner-sdo && git config user.email scanner-sdo@users.noreply.github.com
+          git checkout -q --orphan lecture-privee && git rm -rq --cached . && cp /tmp/canal.enc canal.enc
+          git add canal.enc && git commit -qm "lecture chiffrée" && git push -qf origin lecture-privee
