@@ -1,37 +1,37 @@
 {
- "le": 1797270374867,
+ "le": 1797273081418,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 1.28,
+   "pic_couverture": 1.1,
    "reference": "7 j",
-   "titres_6h": 16,
+   "titres_6h": 14,
    "titres_24h": 58,
-   "escalade": 20,
+   "escalade": 21,
    "apaisement": 0,
-   "ton": 0.49,
+   "ton": 0.53,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Energy briefs, Iran’s latest attack, Europe faces tough gas decision - Oklahoma Energy Today",
-     "source": "Oklahoma Energy Today",
-     "date": "Mon, 14 Dec 2026 17:27:19 GMT"
+     "titre": "How Saudi Arabia’s Red Sea pipeline kept oil flowing through the Hormuz crisis - アラブニュース",
+     "source": "アラブニュース",
+     "date": "Mon, 14 Dec 2026 17:50:27 GMT"
+    },
+    {
+     "titre": "Oil Prices Rebound Amid Tanker Fires And Shipping Threats In Strait Of Hormuz: 7 outlets compared - NewsCord",
+     "source": "NewsCord",
+     "date": "Mon, 14 Dec 2026 17:29:08 GMT"
     },
     {
      "titre": "Iran claims fifth oil tanker struck sea mine in Hormuz - Roya News English",
      "source": "Roya News English",
-     "date": "Mon, 14 Dec 2026 16:19:54 GMT"
+     "date": "Mon, 14 Dec 2026 16:19:56 GMT"
     },
     {
      "titre": "Saudi oil production sharply drops in November as Hormuz attacks continue - The Arab Weekly",
      "source": "The Arab Weekly",
      "date": "Mon, 14 Dec 2026 16:18:23 GMT"
-    },
-    {
-     "titre": "Houthis report new attack on Yemen’s Ras Isa oil port - Anadolu Ajansı",
-     "source": "Anadolu Ajansı",
-     "date": "Mon, 14 Dec 2026 16:18:22 GMT"
     }
    ],
    "source": "Google News"
@@ -39,15 +39,25 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.59,
+   "pic_couverture": 1.35,
    "reference": "7 j",
-   "titres_6h": 14,
-   "titres_24h": 42,
-   "escalade": 19,
+   "titres_6h": 12,
+   "titres_24h": 44,
+   "escalade": 21,
    "apaisement": 0,
-   "ton": 0.59,
+   "ton": 0.62,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Brazil's Lula warns against weaponizing trade through discriminatory tariffs - Yahoo News Singapore",
+     "source": "Yahoo News Singapore",
+     "date": "Mon, 14 Dec 2026 18:04:00 GMT"
+    },
+    {
+     "titre": "Putin States Russia China And US Agreed Nuclear War Should Not Be Fought - Sahi",
+     "source": "Sahi",
+     "date": "Mon, 14 Dec 2026 17:49:33 GMT"
+    },
     {
      "titre": "Gold vs oil vs Dollar in 2026: How Iran war upended forecasts and reshaped global markets for investors worldwide - Livemint",
      "source": "Livemint",
@@ -57,16 +67,6 @@
      "titre": "Kazakh Central Bank to Slow Gold Sales Pace as Rebound Forecast - Bloomberg",
      "source": "Bloomberg",
      "date": "Mon, 14 Dec 2026 15:20:58 GMT"
-    },
-    {
-     "titre": "EU Sanctions Head of Rwanda Mines Board for Illicit Congo Trade - Bloomberg",
-     "source": "Bloomberg",
-     "date": "Mon, 14 Dec 2026 15:19:47 GMT"
-    },
-    {
-     "titre": "Gold’s 2027 Tug-of-War: Fed Pressure Against Central Bank Demand - NAI500",
-     "source": "NAI500",
-     "date": "Mon, 14 Dec 2026 13:46:22 GMT"
     }
    ],
    "source": "Google News"
@@ -88,104 +88,83 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.77,
+   "pic_couverture": 0.97,
    "reference": "7 j",
-   "titres_6h": 8,
-   "titres_24h": 35,
-   "escalade": 8,
+   "titres_6h": 10,
+   "titres_24h": 37,
+   "escalade": 10,
    "apaisement": 4,
-   "ton": 0.17,
+   "ton": 0.24,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Putin denies Russia invaded Ukraine and blames Western sanctions for cost of living crisis - in speech to G20 - LBC",
+     "source": "LBC",
+     "date": "Mon, 14 Dec 2026 17:44:46 GMT"
+    },
+    {
+     "titre": "The crisis Britain is preparing for is already here - The i Paper",
+     "source": "The i Paper",
+     "date": "Mon, 14 Dec 2026 17:42:24 GMT"
+    },
+    {
+     "titre": "You are never alone abroad: the EU strengthens consular protection - EEAS",
+     "source": "EEAS",
+     "date": "Mon, 14 Dec 2026 17:28:16 GMT"
+    },
     {
      "titre": "Trump hails Ukraine ceasefire, hopes war will end - Breakingthenews.net",
      "source": "Breakingthenews.net",
      "date": "Mon, 14 Dec 2026 16:29:00 GMT"
-    },
-    {
-     "titre": "Kyiv strikes Russian rubber plant linked to Iskander missile production - Daily Beirut",
-     "source": "Daily Beirut",
-     "date": "Mon, 14 Dec 2026 15:52:32 GMT"
-    },
-    {
-     "titre": "New EU sanctions against Russian athletes agreed ahead of LA Olympics - The Independent",
-     "source": "The Independent",
-     "date": "Mon, 14 Dec 2026 14:52:00 GMT"
-    },
-    {
-     "titre": "Russia Announces Christmas Ceasefire with Ukraine from Dec 24 to 26 - The Diplomatic Insight",
-     "source": "The Diplomatic Insight",
-     "date": "Mon, 14 Dec 2026 14:39:31 GMT"
     }
    ],
    "source": "Google News"
   },
   "BTCUSD": {
    "nom": "BTC",
-   "niveau": "élevé",
-   "pic_couverture": 2.57,
+   "niveau": "normal",
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 45,
-   "titres_24h": 99,
-   "escalade": 15,
-   "apaisement": 5,
-   "ton": 0.13,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks - TradingView",
-     "source": "TradingView",
-     "date": "Mon, 14 Dec 2026 17:27:42 GMT"
-    },
-    {
-     "titre": "Form 8K Hashdex Nasdaq CME Crypto Index ETF For: 14 December - Investing.com India",
-     "source": "Investing.com India",
-     "date": "Mon, 14 Dec 2026 17:22:54 GMT"
-    },
-    {
-     "titre": "EU Ministers Reach Political Deal on Russia Bank and Crypto Sanctions - Securities.io",
-     "source": "Securities.io",
-     "date": "Mon, 14 Dec 2026 17:20:08 GMT"
-    },
-    {
-     "titre": "Hashdex Nasdaq CME Crypto Index ETF enters staking agreement with Figment - Investing.com",
-     "source": "Investing.com",
-     "date": "Mon, 14 Dec 2026 17:15:58 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 1.68,
+   "pic_couverture": 1.77,
    "reference": "7 j",
-   "titres_6h": 13,
-   "titres_24h": 49,
-   "escalade": 25,
+   "titres_6h": 14,
+   "titres_24h": 50,
+   "escalade": 27,
    "apaisement": 11,
-   "ton": 0.38,
+   "ton": 0.41,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Animal welfare group urges US tariffs on Aussie lamb - The Weekly Times",
+     "source": "The Weekly Times",
+     "date": "Mon, 14 Dec 2026 18:08:23 GMT"
+    },
+    {
+     "titre": "Trump Touts Tariffs, Xi Jinping Pushes Back on the Spot: Protectionism Cannot Nurture New Industries - BigGo Finance",
+     "source": "BigGo Finance",
+     "date": "Mon, 14 Dec 2026 17:55:00 GMT"
+    },
     {
      "titre": "G20 summit: Xi takes swipe at Trump's tariffs, calls for US-China cooperation; top developments - The Times of India",
      "source": "The Times of India",
      "date": "Mon, 14 Dec 2026 17:20:00 GMT"
     },
     {
-     "titre": "Trump opens G20 Florida summit with trade push, tensions over Ukraine - Reuters",
-     "source": "Reuters",
-     "date": "Mon, 14 Dec 2026 16:53:09 GMT"
-    },
-    {
-     "titre": "EU adopts sanctions against Iran over French supermarket cyber attack - Pakistan Today",
-     "source": "Pakistan Today",
-     "date": "Mon, 14 Dec 2026 16:15:06 GMT"
-    },
-    {
-     "titre": "CFR's Rebecca Patterson on G20: If tariffs go up, China will retaliate - CNBC",
-     "source": "CNBC",
-     "date": "Mon, 14 Dec 2026 15:22:20 GMT"
+     "titre": "U.S. Says Thaw in Trade Relations With China to Continue - Advanced Manufacturing",
+     "source": "Advanced Manufacturing",
+     "date": "Mon, 14 Dec 2026 17:18:00 GMT"
     }
    ],
    "source": "Google News"
@@ -680,6 +659,10 @@
    {
     "t": 1797270374867,
     "c6": 16
+   },
+   {
+    "t": 1797273081418,
+    "c6": 14
    }
   ],
   "XAUUSD": [
@@ -1170,6 +1153,10 @@
    {
     "t": 1797270374867,
     "c6": 14
+   },
+   {
+    "t": 1797273081418,
+    "c6": 12
    }
   ],
   "EURUSD": [
@@ -1659,6 +1646,10 @@
    },
    {
     "t": 1797270374867,
+    "c6": 0
+   },
+   {
+    "t": 1797273081418,
     "c6": 0
    }
   ],
@@ -2150,6 +2141,10 @@
    {
     "t": 1797270374867,
     "c6": 8
+   },
+   {
+    "t": 1797273081418,
+    "c6": 10
    }
   ],
   "BTCUSD": [
@@ -2640,6 +2635,10 @@
    {
     "t": 1797270374867,
     "c6": 45
+   },
+   {
+    "t": 1797273081418,
+    "c6": 0
    }
   ],
   "AUDUSD": [
@@ -3130,6 +3129,10 @@
    {
     "t": 1797270374867,
     "c6": 13
+   },
+   {
+    "t": 1797273081418,
+    "c6": 14
    }
   ]
  }
