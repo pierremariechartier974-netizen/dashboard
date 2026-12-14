@@ -141,7 +141,13 @@ function geoOuverts(msgs, moves) {
 }
 
 /* ---------- canaux Telegram suivis (Olinvest, Kasper, Quantis) : confluences, jamais exécutés ---------- */
-const CANAUX = (() => { try { return JSON.parse(fs.readFileSync('/tmp/canaux.json', 'utf8')); } catch (e) { return []; } })();
+const CANAUX_BRUT = (() => { try { return JSON.parse(fs.readFileSync('/tmp/canaux.json', 'utf8')); } catch (e) { return []; } })();
+/* niveaux incohérents avec le prix (faute de frappe du canal, ex. 66200 au lieu de 46200 sur le BTC) : le message est écarté et signalé */
+let CANAUX = CANAUX_BRUT;
+function canauxCoherents(prixDe) {
+  CANAUX = CANAUX_BRUT.filter(m => { const P = m.actif && prixDe(m.actif); if (!P) return true; const niv = [m.stop, m.entree, ...(m.tps || [])].filter(x => x > 0);
+    const ok = niv.every(x => Math.abs(x - P) / P < 0.12); if (!ok) m.incoherent = true; return ok; });
+}
 const canalTxt = m => `${m.canal} : ${m.type === 'signal' ? `signal ${m.sens}` : `analyse${m.sens ? ' ' + (m.sens === 'ACHAT' ? 'haussière' : 'baissière') : ''}`}${m.entree ? ` @ ${m.entree}` : ''}${m.zone ? ` (zone ${m.zone[0]}–${m.zone[1]})` : ''}${m.stop ? ` · SL ${m.stop}` : m.stop_pips ? ` · SL ≈ ${m.stop_pips} pips` : ''}${m.tps && m.tps.length ? ` · TP ${m.tps.join(' / ')}` : ''}`;
 /* lignes de confluence pour une zone : ce que les canaux disent du même actif depuis 12 h */
 function canauxZone(sym, sens) {
@@ -434,6 +440,7 @@ async function modeTV() {
 }
 
 (async () => {
+  try { canauxCoherents(sym => { const A = IN.actifs && IN.actifs[sym], m = A && (A.m5 || A.bars); const x = m && m[m.length - 1]; return x ? (Array.isArray(x) ? x[4] : x.c) : null; }); } catch (e) { console.error('[canaux]', e.message); }
   if (TV) return modeTV();
   const status = { le: now, fenetre: IN.fenetre, setups: IN.setups !== false, actifs: {}, sources: Object.fromEntries(Object.entries(IN.actifs || {}).map(([k, v]) => [k, v.source || 'Yahoo'])) }, msgs = [];
   /* signaux confirmés par la veille (fichiers écrits par veille.js) */

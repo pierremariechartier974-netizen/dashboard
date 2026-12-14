@@ -69,11 +69,15 @@ def niveau(txt, mots):
     return float(m.group(m.lastindex).replace(",", ".")) if m else None
 
 
-def analyser(txt):
-    """Signal (actif + sens + stop) ou analyse (actif + biais), sinon None."""
+def analyser(txt, actif_defaut=None):
+    """Signal (actif + sens + stop) ou analyse (actif + biais), sinon None.
+    actif_defaut : dernier actif cité par le même canal (format Quantis : « Tp 46200 / SL 47200 » sans nom d'actif)."""
     txt = re.sub(r"(\d)[\s\u202f\u00a0](?=\d{3}\b)", r"\1", txt)  # 25 800 → 25800
     T = txt.upper()
     actif = next((s for s, p in ACTIFS if re.search(p, T)), None)
+    herite = False
+    if not actif and actif_defaut and re.search(r"\bTP\b", T) and re.search(r"\bSL\b|STOP", T):
+        actif, herite = actif_defaut, True
     if not actif:
         return None
     a, v = len(re.findall(ACHAT, T, re.I)), len(re.findall(VENTE, T, re.I))
@@ -89,7 +93,9 @@ def analyser(txt):
     zone = re.search(r"%s\s*[-–/à]\s*%s" % (NUM, NUM), txt)
     zone = re.search(r"%s\s*[-–/à]\s*%s" % (NUM, NUM), txt)
     prevision = bool(re.search(r"PR[ÉE]VISION|SETUP|SIGNAL|ENTR[ÉE]E", T))
-    return {"actif": actif, "sens": sens, "type": "signal" if sens and (sl or sl_pips or (prevision and zone)) else "analyse",
+    if not sens and sl and tps:  # sens déduit : objectif sous le stop = vente
+        sens = "VENTE" if tps[0] < sl else "ACHAT"
+    return {"actif": actif, "actif_herite": herite, "sens": sens, "type": "signal" if sens and (sl or sl_pips or (prevision and zone)) else "analyse",
             "entree": entree, "stop": sl, "stop_pips": sl_pips, "tps": tps[:5],
             "zone": sorted([float(zone.group(1).replace(",", ".")), float(zone.group(2).replace(",", "."))]) if zone else None}
 
@@ -101,6 +107,14 @@ def tg_bot(texte):
     if tok and chat:
         requests.post(f"https://api.telegram.org/bot{tok}/sendMessage", json={"chat_id": chat, "text": texte}, timeout=20)
     return tok, chat
+
+
+def dernier_actif(messages, canal, t):
+    """Dernier actif nommé par ce canal dans les 12 h précédentes."""
+    for x in sorted(messages, key=lambda y: -y["t"]):
+        if x.get("canal") == canal and x["t"] < t and t - x["t"] < 12 * 3600e3 and x.get("actif") and not x.get("actif_herite"):
+            return x["actif"]
+    return None
 
 
 async def lire():
@@ -117,16 +131,17 @@ async def lire():
             async for m in c.iter_messages(d, limit=40, min_id=dernier):
                 if not m.message or time.time() - m.date.timestamp() > 2 * 86400:
                     continue
-                p = analyser(m.message)
+                p = analyser(m.message, dernier_actif(etat["messages"], d.name, m.date.timestamp() * 1000))
                 etat["messages"].append({"canal": d.name, "id": m.id, "t": int(m.date.timestamp() * 1000),
                                          "texte": m.message[:1500], **(p or {"type": "autre"})})
                 etat["vus"][str(d.id)] = max(etat["vus"].get(str(d.id), 0), m.id)
                 nouveaux += 1
         etat["canaux_trouves"] = [d.name for d in cibles]
     etat["messages"] = [x for x in etat["messages"] if time.time() * 1000 - x["t"] < GARDE * 1000][-600:]
+    etat["messages"].sort(key=lambda x: x["t"])
     for x in etat["messages"]:  # nouvelle lecture appliquée aussi aux messages déjà enregistrés
-        p = analyser(x.get("texte") or "")
-        for k in ("actif", "sens", "type", "entree", "stop", "stop_stop", "stop_pips", "tps", "zone"):
+        p = analyser(x.get("texte") or "", dernier_actif(etat["messages"], x["canal"], x["t"]))
+        for k in ("actif", "actif_herite", "sens", "type", "entree", "stop", "stop_stop", "stop_pips", "tps", "zone"):
             x.pop(k, None)
         x.update(p or {"type": "autre"})
     etat["le"] = int(time.time() * 1000)
