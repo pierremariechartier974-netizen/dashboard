@@ -36,3 +36,13 @@ console.log(`\nRetracements suivis d'une reprise ayant atteint 0,70 : ${P70.leng
 for (const L of [0.764, 0.786, 0.82, 0.886, 1.0]) { const n = P70.filter(x => x.prof <= L).length; console.log(`  arrêtés avant ${L} : ${(n / P70.length * 100).toFixed(1)} % → un stop juste au-delà de ${L} aurait tenu ${n}/${P70.length}`); }
 console.log('\nPar actif (arrêts entre 0,74 et 0,79) :');
 for (const s of [...new Set(R.map(x => x.sym))]) { const r = R.filter(x => x.sym === s), n1 = r.filter(x => x.prof > 0.74 && x.prof <= 0.775).length, n2 = r.filter(x => x.prof > 0.775 && x.prof <= 0.81).length; console.log(`  ${s} : ${r.length} reprises · autour de 0,764 : ${n1} · autour de 0,786 : ${n2}`); }
+/* simulation : entrée au 0,705 (cœur de l'OTE), cible = retour à l'extrême de la jambe (0), stop juste au-delà d'un niveau (+0,02) */
+console.log('\nSimulation entrée 0,705 → cible extrême de la jambe ; stop au-delà de… (+0,02)');
+const sim = (L, arr) => { const E = 0.705, stop = L + 0.02, rr = E / (stop - E); let tot = 0, n = 0, g = 0;
+  for (const x of arr.filter(x => x.prof >= E)) { n++; if (x.prof >= stop) tot -= 1; else if (x.reprise) { tot += rr; g++; } }
+  return { n, rr: +rr.toFixed(1), reussite: +(g / n * 100).toFixed(0), r_moyen: +(tot / n).toFixed(2), taille: +(1 / (stop - E)).toFixed(1) }; };
+for (const s of ['TOUS', ...new Set(tous.map(x => x.sym))]) {
+  const arr = s === 'TOUS' ? tous : tous.filter(x => x.sym === s);
+  console.log(`  ${s.padEnd(6)} ` + [0.764, 0.786, 0.886].map(L => { const r = sim(L, arr); return `${L} : ${r.r_moyen >= 0 ? '+' : ''}${r.r_moyen}R/trade (gain ${r.rr}R, réussite ${r.reussite} %, n ${r.n})`; }).join(' | '));
+}
+console.log('  (taille relative du lot : stop 0,764 → 1 ; 0,786 → ' + ((0.784 - 0.705) / (0.806 - 0.705)).toFixed(2) + ' ; 0,886 → ' + ((0.784 - 0.705) / (0.906 - 0.705)).toFixed(2) + ')');
