@@ -1,37 +1,37 @@
 {
- "le": 1797208870043,
+ "le": 1797211567847,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.16,
+   "pic_couverture": 0.32,
    "reference": "7 j",
-   "titres_6h": 2,
-   "titres_24h": 49,
-   "escalade": 1,
+   "titres_6h": 4,
+   "titres_24h": 51,
+   "escalade": 2,
    "apaisement": 0,
-   "ton": 0.07,
+   "ton": 0.12,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Oil Steadies Near August Low as Glut Concerns Outweigh Hormuz - Bloomberg.com",
+     "source": "Bloomberg.com",
+     "date": "Mon, 14 Dec 2026 01:04:00 GMT"
+    },
     {
      "titre": "Iran’s IRGC says three ‘violating’ oil tankers explode after hitting mines in Strait of Hormuz - Social News XYZ",
      "source": "Social News XYZ",
      "date": "Mon, 14 Dec 2026 00:06:48 GMT"
     },
     {
+     "titre": "Iran reports explosions and fires involving oil tankers in Strait of Hormuz - News On AIR",
+     "source": "News On AIR",
+     "date": "Sun, 13 Dec 2026 23:07:07 GMT"
+    },
+    {
      "titre": "Iran claims five tankers hit Hormuz mines, US denies it: two stories for oil traders - investingLive",
      "source": "investingLive",
      "date": "Sun, 13 Dec 2026 22:51:06 GMT"
-    },
-    {
-     "titre": "IRGC Says Three Oil Tankers Exploded After Striking Naval Mines In Strait Of Hormuz: 22 outlets compared - NewsCord",
-     "source": "NewsCord",
-     "date": "Sun, 13 Dec 2026 17:13:10 GMT"
-    },
-    {
-     "titre": "IRGC says five oil tankers exploded after hitting Hormuz naval mines today - Middle East Eye",
-     "source": "Middle East Eye",
-     "date": "Sun, 13 Dec 2026 16:54:00 GMT"
     }
    ],
    "source": "Google News"
@@ -39,13 +39,13 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.98,
+   "pic_couverture": 0.83,
    "reference": "7 j",
-   "titres_6h": 8,
+   "titres_6h": 7,
    "titres_24h": 52,
-   "escalade": 16,
+   "escalade": 15,
    "apaisement": 5,
-   "ton": 0.35,
+   "ton": 0.34,
    "sens_probable": 0,
    "titres": [
     {
@@ -54,19 +54,19 @@
      "date": "Mon, 14 Dec 2026 00:31:00 GMT"
     },
     {
-     "titre": "Iraq says not planning to quit OPEC - Business Recorder",
+     "titre": "Deterrence and strategic stability: Five key principles highlighted - Business Recorder",
      "source": "Business Recorder",
      "date": "Mon, 14 Dec 2026 00:13:31 GMT"
     },
     {
-     "titre": "Gold Star family demands answers on Iranian attack that hit strategic U.S. position - CBS News",
-     "source": "CBS News",
-     "date": "Sun, 13 Dec 2026 23:52:49 GMT"
+     "titre": "Pavan Kapoor to be next Foreign Secretary, brings experience of handling India’s Russia engagement during Ukraine war - Bureaucrats India",
+     "source": "Bureaucrats India",
+     "date": "Mon, 14 Dec 2026 00:06:11 GMT"
     },
     {
-     "titre": "Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war - Ada Derana",
-     "source": "Ada Derana",
-     "date": "Sun, 13 Dec 2026 23:47:20 GMT"
+     "titre": "The US Dollar vs. China’s Yuan: Is the Global Monetary Order Changing? - Modern Diplomacy",
+     "source": "Modern Diplomacy",
+     "date": "Sun, 13 Dec 2026 23:00:05 GMT"
     }
    ],
    "source": "Google News"
@@ -74,15 +74,36 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 1.08,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 33,
+   "titres_24h": 83,
+   "escalade": 32,
+   "apaisement": 4,
+   "ton": 0.53,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "\"You are dragging us into war\" – Italy's former prime minister called for an end to arms supplies to Ukraine - Українські Національні Новини (УНН)",
+     "source": "Українські Національні Новини (УНН)",
+     "date": "Mon, 14 Dec 2026 01:15:21 GMT"
+    },
+    {
+     "titre": "Ukraine hits back on battlefield while suffering under Russian strikes - Reuters",
+     "source": "Reuters",
+     "date": "Mon, 14 Dec 2026 01:12:37 GMT"
+    },
+    {
+     "titre": "Will Russia attack Europe? What intelligence agencies say about the risk, and when - Nacionale",
+     "source": "Nacionale",
+     "date": "Mon, 14 Dec 2026 00:54:00 GMT"
+    },
+    {
+     "titre": "Trump urges respect for Putin as UK vows to 'call out' Russia at G20 - TRT World",
+     "source": "TRT World",
+     "date": "Mon, 14 Dec 2026 00:50:35 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "GER40": {
@@ -91,12 +112,17 @@
    "pic_couverture": 1.01,
    "reference": "7 j",
    "titres_6h": 10,
-   "titres_24h": 58,
+   "titres_24h": 59,
    "escalade": 7,
    "apaisement": 2,
-   "ton": 0.2,
+   "ton": 0.21,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Wars fuel a global fertiliser crisis, but 2 million farmers in Andhra Pradesh surprise the world - India Today",
+     "source": "India Today",
+     "date": "Mon, 14 Dec 2026 01:00:00 GMT"
+    },
     {
      "titre": "Russia And Ukraine To Observe Holiday Ceasefire, Undertake Prisoner Exchange – OpEd - Eurasia Review",
      "source": "Eurasia Review",
@@ -111,11 +137,6 @@
      "titre": "The Vigilant // SITREP Index 41 Guarded · De-escalating - Buttondown",
      "source": "Buttondown",
      "date": "Sun, 13 Dec 2026 22:57:34 GMT"
-    },
-    {
-     "titre": "Europe Is On the Brink of War. Nobody Wants To Admit It. - WSJ",
-     "source": "WSJ",
-     "date": "Sun, 13 Dec 2026 22:26:02 GMT"
     }
    ],
    "source": "Google News"
@@ -123,15 +144,25 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.02,
+   "pic_couverture": 0.9,
    "reference": "7 j",
-   "titres_6h": 18,
-   "titres_24h": 96,
+   "titres_6h": 16,
+   "titres_24h": 97,
    "escalade": 4,
    "apaisement": 1,
-   "ton": 0.06,
+   "ton": 0.08,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Goldman Sachs withdraws planned Bitcoin income ETF - grafa.com",
+     "source": "grafa.com",
+     "date": "Mon, 14 Dec 2026 01:05:54 GMT"
+    },
+    {
+     "titre": "Bitcoin Ends 9-Week Losing Streak, but Expert Says It's Too Early to Call a Bottom - bloomingbit",
+     "source": "bloomingbit",
+     "date": "Mon, 14 Dec 2026 00:39:27 GMT"
+    },
     {
      "titre": "Bitcoin's 66% Drawdown May Signal Deeper Bear Market, AMBCrypto Reports - KuCoin",
      "source": "KuCoin",
@@ -141,16 +172,6 @@
      "titre": "Bitcoin Struggles to Reclaim $48,000 as Quantum Fears and Fed Rate Hike Weigh on Sentiment - Businesskorea",
      "source": "Businesskorea",
      "date": "Mon, 14 Dec 2026 00:04:58 GMT"
-    },
-    {
-     "titre": "Microsoft President Brad Smith Urges Congress to Tighten AI Rules Before Major Incident - bloomingbit",
-     "source": "bloomingbit",
-     "date": "Sun, 13 Dec 2026 23:27:58 GMT"
-    },
-    {
-     "titre": "What Could Chainlink, Avalanche and Hedera Be Worth if Bitcoin Hits $70,000? - 24/7 Wall St.",
-     "source": "24/7 Wall St.",
-     "date": "Sun, 13 Dec 2026 23:17:00 GMT"
     }
    ],
    "source": "Google News"
@@ -158,34 +179,34 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 1.14,
+   "pic_couverture": 1.3,
    "reference": "7 j",
-   "titres_6h": 8,
-   "titres_24h": 34,
+   "titres_6h": 9,
+   "titres_24h": 33,
    "escalade": 6,
-   "apaisement": 4,
-   "ton": 0.17,
+   "apaisement": 3,
+   "ton": 0.21,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "USTR accuses Korea of laundering Chinese components to justify tariffs - Hankyoreh : English Edition",
+     "source": "Hankyoreh : English Edition",
+     "date": "Mon, 14 Dec 2026 01:15:00 GMT"
+    },
     {
      "titre": "As USA lifts sanctions off Syria, China reaps the benefits quietly - Howl.Link",
      "source": "Howl.Link",
      "date": "Mon, 14 Dec 2026 00:11:00 GMT"
     },
     {
+     "titre": "U.S. and Chinese Leaders Meet Again as Trade Truce Nears Expiration - 조선일보",
+     "source": "조선일보",
+     "date": "Mon, 14 Dec 2026 00:01:23 GMT"
+    },
+    {
      "titre": "China's $2.69T-$5T State Support Rivals Trump Tariffs, CSIS Report Finds - News and Statistics - IndexBox",
      "source": "IndexBox",
      "date": "Sun, 13 Dec 2026 23:30:59 GMT"
-    },
-    {
-     "titre": "US-China trade breakthrough ‘unlikely’ at G20, Xi-Trump meeting, companies say - South China Morning Post",
-     "source": "South China Morning Post",
-     "date": "Sun, 13 Dec 2026 21:48:20 GMT"
-    },
-    {
-     "titre": "DW News. . What if cars on European roads could be controlled remotely from China or the US? Brussels has unveiled new proposals to reduce Europe's dependence on foreign products and give it more trade leverage. #dwbusiness - Facebook",
-     "source": "Facebook",
-     "date": "Sun, 13 Dec 2026 21:15:56 GMT"
     }
    ],
    "source": "Google News"
@@ -584,6 +605,10 @@
    {
     "t": 1797208870043,
     "c6": 2
+   },
+   {
+    "t": 1797211567847,
+    "c6": 4
    }
   ],
   "XAUUSD": [
@@ -978,6 +1003,10 @@
    {
     "t": 1797208870043,
     "c6": 8
+   },
+   {
+    "t": 1797211567847,
+    "c6": 7
    }
   ],
   "EURUSD": [
@@ -1372,6 +1401,10 @@
    {
     "t": 1797208870043,
     "c6": 0
+   },
+   {
+    "t": 1797211567847,
+    "c6": 33
    }
   ],
   "GER40": [
@@ -1765,6 +1798,10 @@
    },
    {
     "t": 1797208870043,
+    "c6": 10
+   },
+   {
+    "t": 1797211567847,
     "c6": 10
    }
   ],
@@ -2160,6 +2197,10 @@
    {
     "t": 1797208870043,
     "c6": 18
+   },
+   {
+    "t": 1797211567847,
+    "c6": 16
    }
   ],
   "AUDUSD": [
@@ -2554,6 +2595,10 @@
    {
     "t": 1797208870043,
     "c6": 8
+   },
+   {
+    "t": 1797211567847,
+    "c6": 9
    }
   ]
  }
