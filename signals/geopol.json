@@ -1,32 +1,32 @@
 {
- "le": 1797206178860,
+ "le": 1797208870043,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.24,
+   "pic_couverture": 0.16,
    "reference": "7 j",
-   "titres_6h": 3,
-   "titres_24h": 50,
-   "escalade": 4,
+   "titres_6h": 2,
+   "titres_24h": 49,
+   "escalade": 1,
    "apaisement": 0,
-   "ton": 0.19,
+   "ton": 0.07,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Iran’s IRGC says three ‘violating’ oil tankers explode after hitting mines in Strait of Hormuz - Social News XYZ",
+     "source": "Social News XYZ",
+     "date": "Mon, 14 Dec 2026 00:06:48 GMT"
+    },
     {
      "titre": "Iran claims five tankers hit Hormuz mines, US denies it: two stories for oil traders - investingLive",
      "source": "investingLive",
      "date": "Sun, 13 Dec 2026 22:51:06 GMT"
     },
     {
-     "titre": "Two more oil tankers on fire after striking mines in Strait of Hormuz: IRGC - نورنیوز",
-     "source": "نورنیوز",
-     "date": "Sun, 13 Dec 2026 18:37:51 GMT"
-    },
-    {
-     "titre": "Iran’s IRGC says three ‘violating’ oil tankers explode after hitting mines in Strait of Hormuz - Social News XYZ",
-     "source": "Social News XYZ",
-     "date": "Sun, 13 Dec 2026 18:06:48 GMT"
+     "titre": "IRGC Says Three Oil Tankers Exploded After Striking Naval Mines In Strait Of Hormuz: 22 outlets compared - NewsCord",
+     "source": "NewsCord",
+     "date": "Sun, 13 Dec 2026 17:13:10 GMT"
     },
     {
      "titre": "IRGC says five oil tankers exploded after hitting Hormuz naval mines today - Middle East Eye",
@@ -39,34 +39,34 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.25,
+   "pic_couverture": 0.98,
    "reference": "7 j",
-   "titres_6h": 10,
+   "titres_6h": 8,
    "titres_24h": 52,
-   "escalade": 15,
-   "apaisement": 4,
-   "ton": 0.34,
+   "escalade": 16,
+   "apaisement": 5,
+   "ton": 0.35,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "The US Dollar vs. China’s Yuan: Is the Global Monetary Order Changing? - Modern Diplomacy",
-     "source": "Modern Diplomacy",
-     "date": "Sun, 13 Dec 2026 23:00:05 GMT"
+     "titre": "Beyond Tariffs: The India–EU Trade Agreement and a New Era of Economic Partnership - Khalsa Vox",
+     "source": "Khalsa Vox",
+     "date": "Mon, 14 Dec 2026 00:31:00 GMT"
     },
     {
-     "titre": "War, trade, and the AI threat: What to expect from this week's G20 summit - explainer - The Jerusalem Post",
-     "source": "The Jerusalem Post",
-     "date": "Sun, 13 Dec 2026 22:09:46 GMT"
+     "titre": "Iraq says not planning to quit OPEC - Business Recorder",
+     "source": "Business Recorder",
+     "date": "Mon, 14 Dec 2026 00:13:31 GMT"
     },
     {
-     "titre": "Germany set to approve record €7 billion arms deal with Israel’s Elbit despite domestic opposition - Ynetnews",
-     "source": "Ynetnews",
-     "date": "Sun, 13 Dec 2026 21:55:03 GMT"
+     "titre": "Gold Star family demands answers on Iranian attack that hit strategic U.S. position - CBS News",
+     "source": "CBS News",
+     "date": "Sun, 13 Dec 2026 23:52:49 GMT"
     },
     {
-     "titre": "Burnham Will Confront Putin at G20 and Risk Showdown With Trump - Livemint",
-     "source": "Livemint",
-     "date": "Sun, 13 Dec 2026 20:27:28 GMT"
+     "titre": "Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war - Ada Derana",
+     "source": "Ada Derana",
+     "date": "Sun, 13 Dec 2026 23:47:20 GMT"
     }
    ],
    "source": "Google News"
@@ -74,69 +74,48 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.78,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 24,
-   "titres_24h": 82,
-   "escalade": 25,
-   "apaisement": 4,
-   "ton": 0.47,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Is Russia at war with Europe? No, but Putin now says Russia is 'ready' if Europe attacks - Nacionale",
-     "source": "Nacionale",
-     "date": "Sun, 13 Dec 2026 23:25:23 GMT"
-    },
-    {
-     "titre": "Ukraine News Today: Breaking Updates & Live Coverage - December 14, 2026 from Kyiv Post - Kyiv Post",
-     "source": "Kyiv Post",
-     "date": "Sun, 13 Dec 2026 23:23:34 GMT"
-    },
-    {
-     "titre": "Trump and Zelensky Clash Again as Ukraine Funding Nears $200 Billion - The South Shore Press",
-     "source": "The South Shore Press",
-     "date": "Sun, 13 Dec 2026 22:55:19 GMT"
-    },
-    {
-     "titre": "Southeast Asians recruited for civilian jobs sent to Russia's front lines - upi",
-     "source": "upi",
-     "date": "Sun, 13 Dec 2026 22:47:24 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 1.02,
+   "pic_couverture": 1.01,
    "reference": "7 j",
    "titres_6h": 10,
-   "titres_24h": 56,
+   "titres_24h": 58,
    "escalade": 7,
-   "apaisement": 1,
-   "ton": 0.25,
+   "apaisement": 2,
+   "ton": 0.2,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Russia And Ukraine To Observe Holiday Ceasefire, Undertake Prisoner Exchange – OpEd - Eurasia Review",
+     "source": "Eurasia Review",
+     "date": "Mon, 14 Dec 2026 00:17:48 GMT"
+    },
+    {
+     "titre": "Europe's Energy Crisis Forces a Return to Fossil Fuels - Crude Oil Prices Today | OilPrice.com",
+     "source": "Crude Oil Prices Today | OilPrice.com",
+     "date": "Mon, 14 Dec 2026 00:00:00 GMT"
+    },
     {
      "titre": "The Vigilant // SITREP Index 41 Guarded · De-escalating - Buttondown",
      "source": "Buttondown",
      "date": "Sun, 13 Dec 2026 22:57:34 GMT"
     },
     {
-     "titre": "Ten reasons why the new year will be both fearful and cheerful – weekly briefing - Counterfire",
-     "source": "Counterfire",
-     "date": "Sun, 13 Dec 2026 21:55:40 GMT"
-    },
-    {
      "titre": "Europe Is On the Brink of War. Nobody Wants To Admit It. - WSJ",
      "source": "WSJ",
-     "date": "Sun, 13 Dec 2026 21:46:09 GMT"
-    },
-    {
-     "titre": "Milwaukee mosque attack result of 'normalization of bigotry': Mamdani - Anadolu Ajansı",
-     "source": "Anadolu Ajansı",
-     "date": "Sun, 13 Dec 2026 20:56:49 GMT"
+     "date": "Sun, 13 Dec 2026 22:26:02 GMT"
     }
    ],
    "source": "Google News"
@@ -144,34 +123,34 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.79,
+   "pic_couverture": 1.02,
    "reference": "7 j",
-   "titres_6h": 14,
+   "titres_6h": 18,
    "titres_24h": 96,
    "escalade": 4,
    "apaisement": 1,
-   "ton": 0.07,
+   "ton": 0.06,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Bitcoin's 66% Drawdown May Signal Deeper Bear Market, AMBCrypto Reports - KuCoin",
+     "source": "KuCoin",
+     "date": "Mon, 14 Dec 2026 00:32:42 GMT"
+    },
+    {
+     "titre": "Bitcoin Struggles to Reclaim $48,000 as Quantum Fears and Fed Rate Hike Weigh on Sentiment - Businesskorea",
+     "source": "Businesskorea",
+     "date": "Mon, 14 Dec 2026 00:04:58 GMT"
+    },
+    {
+     "titre": "Microsoft President Brad Smith Urges Congress to Tighten AI Rules Before Major Incident - bloomingbit",
+     "source": "bloomingbit",
+     "date": "Sun, 13 Dec 2026 23:27:58 GMT"
+    },
     {
      "titre": "What Could Chainlink, Avalanche and Hedera Be Worth if Bitcoin Hits $70,000? - 24/7 Wall St.",
      "source": "24/7 Wall St.",
      "date": "Sun, 13 Dec 2026 23:17:00 GMT"
-    },
-    {
-     "titre": "Crypto Market Today, Dec. 13: Bitcoin Hovers Near $48,000 as Historic 10-Week Losing Streak Looms - The Globe and Mail",
-     "source": "The Globe and Mail",
-     "date": "Sun, 13 Dec 2026 22:53:25 GMT"
-    },
-    {
-     "titre": "Bitcoin Clings to $48,000 as ETF Buying Returns, Whales Unload $2 Billion - BigGo Finance",
-     "source": "BigGo Finance",
-     "date": "Sun, 13 Dec 2026 22:05:00 GMT"
-    },
-    {
-     "titre": "Direxion Semiconductor Bear 3X ETF Tokenized bStocks Price (SOXSB/USD) Today | Live Price, Market Cap & Chart - Binance",
-     "source": "Binance",
-     "date": "Sun, 13 Dec 2026 22:00:08 GMT"
     }
    ],
    "source": "Google News"
@@ -179,15 +158,25 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.99,
+   "pic_couverture": 1.14,
    "reference": "7 j",
-   "titres_6h": 7,
-   "titres_24h": 32,
-   "escalade": 5,
+   "titres_6h": 8,
+   "titres_24h": 34,
+   "escalade": 6,
    "apaisement": 4,
-   "ton": 0.08,
+   "ton": 0.17,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "As USA lifts sanctions off Syria, China reaps the benefits quietly - Howl.Link",
+     "source": "Howl.Link",
+     "date": "Mon, 14 Dec 2026 00:11:00 GMT"
+    },
+    {
+     "titre": "China's $2.69T-$5T State Support Rivals Trump Tariffs, CSIS Report Finds - News and Statistics - IndexBox",
+     "source": "IndexBox",
+     "date": "Sun, 13 Dec 2026 23:30:59 GMT"
+    },
     {
      "titre": "US-China trade breakthrough ‘unlikely’ at G20, Xi-Trump meeting, companies say - South China Morning Post",
      "source": "South China Morning Post",
@@ -197,16 +186,6 @@
      "titre": "DW News. . What if cars on European roads could be controlled remotely from China or the US? Brussels has unveiled new proposals to reduce Europe's dependence on foreign products and give it more trade leverage. #dwbusiness - Facebook",
      "source": "Facebook",
      "date": "Sun, 13 Dec 2026 21:15:56 GMT"
-    },
-    {
-     "titre": "Economist exposes hidden cost of Trump’s stock play and China deal - AlterNet",
-     "source": "AlterNet",
-     "date": "Sun, 13 Dec 2026 21:06:00 GMT"
-    },
-    {
-     "titre": "U.S. LNG Orders, Warship Cooperation Offer South Korean Shipbuilders Two Q1 2027 Tailwinds - 파이낸셜뉴스",
-     "source": "파이낸셜뉴스",
-     "date": "Sun, 13 Dec 2026 20:29:00 GMT"
     }
    ],
    "source": "Google News"
@@ -601,6 +580,10 @@
    {
     "t": 1797206178860,
     "c6": 3
+   },
+   {
+    "t": 1797208870043,
+    "c6": 2
    }
   ],
   "XAUUSD": [
@@ -991,6 +974,10 @@
    {
     "t": 1797206178860,
     "c6": 10
+   },
+   {
+    "t": 1797208870043,
+    "c6": 8
    }
   ],
   "EURUSD": [
@@ -1381,6 +1368,10 @@
    {
     "t": 1797206178860,
     "c6": 24
+   },
+   {
+    "t": 1797208870043,
+    "c6": 0
    }
   ],
   "GER40": [
@@ -1770,6 +1761,10 @@
    },
    {
     "t": 1797206178860,
+    "c6": 10
+   },
+   {
+    "t": 1797208870043,
     "c6": 10
    }
   ],
@@ -2161,6 +2156,10 @@
    {
     "t": 1797206178860,
     "c6": 14
+   },
+   {
+    "t": 1797208870043,
+    "c6": 18
    }
   ],
   "AUDUSD": [
@@ -2551,6 +2550,10 @@
    {
     "t": 1797206178860,
     "c6": 7
+   },
+   {
+    "t": 1797208870043,
+    "c6": 8
    }
   ]
  }
