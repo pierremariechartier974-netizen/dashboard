@@ -17,8 +17,12 @@ async def main(nom, n):
         for d in await c.get_dialogs(limit=300):
             if (d.is_channel or d.is_group) and nom.lower() in (d.name or "").lower():
                 async for m in c.iter_messages(d, limit=n):
+                    img = None
+                    if m.photo and os.environ.get("PHOTOS") == "1":
+                        import base64
+                        img = base64.b64encode(await m.download_media(file=bytes)).decode()
                     out.append({"canal": d.name, "id": m.id, "date": m.date.isoformat(), "texte": m.message or "", "media": type(m.media).__name__ if m.media else None,
-                                "lecture_bot": C.analyser(m.message) if m.message else None})
+                                "lecture_bot": C.analyser(m.message) if m.message else None, "image": img})
     return out
 
 

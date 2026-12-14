@@ -4,6 +4,7 @@ on:
     inputs:
       canal: { description: "morceau du nom du canal", default: "olinvest" }
       nombre: { description: "nombre de messages", default: "8" }
+      photos: { description: "inclure les images (1 = oui)", default: "0" }
 permissions: { contents: write }
 jobs:
   l:
@@ -19,6 +20,7 @@ jobs:
           TG_SESSION: ${{ secrets.TG_SESSION }}
           CANAL: ${{ inputs.canal }}
           NOMBRE: ${{ inputs.nombre }}
+          PHOTOS: ${{ inputs.photos }}
         run: python verif/lire_canal.py "$CANAL" "$NOMBRE"
       - name: Dépôt du fichier chiffré sur une branche à part (lisible seulement avec la clé privée de Claude)
         run: |
