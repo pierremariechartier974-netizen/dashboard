@@ -314,7 +314,7 @@ function zoneAlerts(msgs, status) {
       const stoppe = hist.find(h => h.symbole === sym && h.statut === 'clos' && h.issue === 'stop' && (h.clos_le || 0) > ETAT[k].entree && h.zone && h.zone[0] <= hi + 0.1 * a && h.zone[1] >= lo - 0.1 * a);
       const dejaRearme = Object.keys(ETAT).some(r => { const q = r.split('|'); return q[0] === 're' && q[1] === sym && q[2] === p[2] && +q[3] <= hi + 0.1 * a && +q[4] >= lo - 0.1 * a; });
       if (stoppe && !dejaRearme) { ETAT[`re|${sym}|${p[2]}|${p[3]}|${p[4]}`] = { t: now }; delete ETAT[k];
-        msgs.push(`↩️ ${C.name} : le trade de la ${p[2]} ${fmt(lo, d)}–${fmt(hi, d)} a été stoppé, mais la zone n'est pas cassée. Je la resurveille pour une 2e entrée (une seule), avec une nouvelle confirmation M1.`); }
+        msgs.push(`↩️ ${C.name} : le trade de la ${p[2]} ${fmt(lo, d)}–${fmt(hi, d)} a été stoppé, mais la zone n'est pas cassée. Zone désormais mitigée : 2e entrée (une seule) UNIQUEMENT si tout est aligné (5/5, sens H4, intermarché, EMA200), avec une nouvelle confirmation M1.`); }
     }
     const actif = (type, lo, hi) => Object.keys(ETAT).some(k => { const p = k.split('|'); if (p[0] !== 'ep' || p[1] !== sym || p[2] !== type) return false;
       const E = ETAT[k]; if (E.sortie && now - E.sortie > 3 * 36e5) return false; return lo <= +p[4] + 0.1 * a && hi >= +p[3] - 0.1 * a; });
@@ -336,6 +336,9 @@ function zoneAlerts(msgs, status) {
       const ETz = ENGINE.etoiles(FZ);
       if (ETz.n < MIN_ETOILES) { if (TV) TVR.push(`${nomZ} : note ${ETz.n}/5 seulement (minimum ${MIN_ETOILES}/5)${ETz.raisons.length ? ' : ' + ETz.raisons.join(', ') : ''}.`); continue; }
       /* contre la structure H4 : zone signalée en CONTRE-TENDANCE (gestion rapide à 0,5 %) tant que l'apprentissage ne l'a pas coupée */
+      /* zone déjà jouée et stoppée (mitigée) : 2e entrée seulement si TOUT est aligné — 5 étoiles, sens H4, intermarché non contre */
+      const mitigee = Object.keys(ETAT).some(r => { const q = r.split('|'); return q[0] === 're' && q[1] === sym && q[2] === z.type && +q[3] <= z.hi + 0.1 * a && +q[4] >= z.lo - 0.1 * a; });
+      if (mitigee && (ETz.n < 5 || FZ.htf_contre || FZ.inter_contre || FZ.ema200_h1_aligne === 0)) { if (TV) TVR.push(`${nomZ} : zone déjà jouée (stoppée) ; 2e entrée seulement si tout est aligné (5/5, sens H4, intermarché, EMA200) : ${ETz.n}/5.`); continue; }
       if (FZ.htf_contre && !CONTRE_ACTIF) { if (TV) TVR.push(`${nomZ} : contre la structure H4 (contre-tendance coupée par l'apprentissage).`); continue; }
       if (TV) TV.ok = true;
       ETAT[`ep|${sym}|${z.type}|${z.lo.toFixed(d)}|${z.hi.toFixed(d)}`] = { entree: now };
