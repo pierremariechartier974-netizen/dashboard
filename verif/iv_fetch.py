@@ -26,4 +26,5 @@ except Exception as e:
     print("DVOL erreur", e, file=sys.stderr)
 for k, v in out.items():
     print(k, len(v), "dernière IV :", v[-1][1] if v else None, file=sys.stderr)
+out["_le"] = int(time.time() * 1000)
 json.dump(out, open(sys.argv[1], "w"))

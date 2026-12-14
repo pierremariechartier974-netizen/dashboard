@@ -20,6 +20,8 @@ if (A.marge_liquidite_atr !== B.marge_liquidite_atr && B.gestion_liquidite === '
 const S = (REP.sorties || {}).qualite || {}, rS = k => S[k] && S[k].r_moyen;
 if (A.gestion_sortie !== B.gestion_sortie) lignes.push(`🎯 Gestion de sortie : « ${SORT[A.gestion_sortie] || A.gestion_sortie} » → « ${SORT[B.gestion_sortie] || B.gestion_sortie} »\n   Trades qualité (${S.n || '?'}) : suivi BE 1,5R ${R(rS('suivi_be15'))}, TP 2R fixe ${R(rS('fixe2'))}, 1re cible ${R(rS('c1'))}.`);
 if (A.be_r !== B.be_r) lignes.push(`🛡️ Break-even : à ${A.be_r ?? '—'}R → à ${B.be_r}R\n   Trades qualité : BE 1R ${R(rS('suivi_be1'))}, BE 1,5R ${R(rS('suivi_be15'))}, BE 2R ${R(rS('suivi_be2'))}.`);
+if ((A.iv_haute_3r !== false) !== (B.iv_haute_3r !== false)) { const I = REP.iv_haute || {};
+  lignes.push(`🌪️ Règle IV haute (sortie complète à 3R) : ${B.iv_haute_3r === false ? 'COUPÉE' : 'RÉACTIVÉE'}\n   ${I.n ?? '?'} setups 4-5★ en IV haute : sortie à 3R ${R(I.sortie_3r)} contre ${R(I.longue)} en gestion longue.`); }
 if ((A.contre_tendance !== false) !== (B.contre_tendance !== false)) { const C = REP.contre_tendance || {};
   lignes.push(`↩️ Trades contre-tendance : ${B.contre_tendance === false ? 'COUPÉS' : 'RÉACTIVÉS'}\n   ${(C.reels || {}).n ?? '?'} trades réels, moyenne ${R((C.reels || {}).r_moyen)} ; backtest gestion rapide ${R((C.backtest || {}).gestion_rapide)} (${(C.backtest || {}).n ?? '?'} trades).`); }
 for (const k of ['tp1_r', 'tp1_part', 'mode_qualite']) if (A[k] !== B[k]) lignes.push(`⚙️ ${k} : ${A[k]} → ${B[k]}`);
@@ -41,6 +43,7 @@ const bilan = (() => {
   const A = REP.par_actif || {}, act = Object.entries(A).filter(([, v]) => v.direct && v.direct.n).sort((x, y) => y[1].direct.r_moyen - x[1].direct.r_moyen);
   if (act.length) L.push('📊 Par actif (setups retenus) : ' + act.map(([k, v]) => `${k} ${R(v.direct.r_moyen)} (${v.direct.n})`).join(' · '));
   const V = (REP.liquidite || {}).variantes || {}; if (Object.keys(V).length) L.push(`💧 Liquidité collée au stop : attendre le sweep ${R(V.attendre_sweep)} · stop au-delà ${R(V.stop_au_dela)} · rien ${R(V.rien)} → règle : « ${LIQ[B.gestion_liquidite] || B.gestion_liquidite} ».`);
+  const IVr = REP.iv_haute; if (IVr) L.push(`🌪️ IV haute : ${IVr.n} setup(s) 4-5★ · sortie à 3R ${R(IVr.sortie_3r)} contre ${R(IVr.longue)} en gestion longue → ${IVr.active ? 'règle gardée' : 'règle coupée'}${IVr.n < 20 ? ' (décision à 20 setups)' : ''}.`);
   const C = REP.contre_tendance; if (C) L.push(`↩️ Contre-tendance : ${C.reels.n} trade(s) réel(s) ${R(C.reels.r_moyen)} · backtest gestion rapide ${R(C.backtest.gestion_rapide)} contre ${R(C.backtest.gestion_longue)} en gestion longue (${C.backtest.n}) → ${C.actif ? 'gardée' : 'coupée'}${C.reels.n < 30 ? ` (décision à 30 trades réels)` : ''}.`);
   try { const H = JSON.parse(fs.readFileSync(path.join('signals', 'history.json'), 'utf8')).filter(x => x.statut === 'clos' && isFinite(x.r) && (x.clos_le || x.t) > Date.now() - 7 * 864e5);
     if (H.length) { const tot = H.reduce((s, x) => s + x.r, 0), g = H.filter(x => x.r > 0).length; L.push(`🗓️ Semaine écoulée (signaux du bot) : ${H.length} trade(s) clôturé(s), ${g} gagnant(s), total ${R(tot)} — ${H.map(x => `${x.symbole} ${x.sens.toLowerCase()} ${R(x.r)}`).join(', ')}.`); }

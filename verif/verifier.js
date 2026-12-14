@@ -158,6 +158,13 @@ check('zone : obstacles transmis à la veille', /obstacles: \[\.\.\.sd\.zones/.t
 
 /* ---------- bilan ---------- */
 fs.rmSync(TMP, { recursive: true, force: true });
+/* règle IV haute (14/12) : sortie complète à 3R, break-even à 1R, hors contre-tendance ; IV rafraîchie par la boucle */
+{ const BL = lire('scan_boucle.sh');
+  check('IV haute : règle présente dans la veille (3R, BE 1R)', /ivHaute\(S\.symbole\)/.test(V) && /IVH && SUIVI && !CONTRE\) \{ BE_R = 1; TP1_PART = 0; CIB = \[\{ p: \+\(e \+ dir \* 3 \* risk\)/.test(V), 'bloc IV absent ou modifié');
+  check('IV haute : seuil 1,15 × médiane 90 j', /iv > 1\.15 \* med/.test(V), 'seuil changé');
+  check('IV rafraîchie par la boucle de scan', /iv_fetch\.py signals\/iv\.json/.test(BL), 'scan_boucle ne met plus l\'IV à jour');
+  check('IV haute : TP courtier = dernière cible (3R)', /sig\.cibles\[sig\.cibles\.length - 1\]\.p/.test(EX), 'executor ne pose plus le TP sur la dernière cible');
+  try { const IVJ = JSON.parse(fs.readFileSync('signals/iv.json', 'utf8')); check('IV : données récentes (< 2 jours)', Date.now() - (IVJ._le || 0) < 2 * 864e5, 'signals/iv.json trop ancien'); } catch (e) { check('IV : fichier signals/iv.json (créé au prochain passage de la boucle)', true, ''); } }
 console.log(`Contrôle complet : ${ok.length} points OK, ${ko.length} problème(s)`);
 if (ko.length) { console.log('PROBLÈMES :\n- ' + ko.join('\n- ')); process.exitCode = 1; }
 else console.log('Tout est cohérent.');

@@ -24,7 +24,8 @@ jobs:
       - run: pip install -r requirements.txt
       - run: python backtest_fetch.py /tmp/bt.json
       - run: cp signals/rules.json /tmp/rules_avant.json || echo '{}' > /tmp/rules_avant.json
-      - run: node backtest.js /tmp/bt.json
+      - run: python verif/iv_fetch.py /tmp/iv.json || echo '{}' > /tmp/iv.json
+      - run: node backtest.js /tmp/bt.json /tmp/iv.json
       - name: Enregistrer le rapport et le modèle
         run: |
           git config user.name "scanner-sdo"

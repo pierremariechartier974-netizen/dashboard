@@ -27,6 +27,9 @@ while [ $(( $(date +%s) - DEBUT )) -lt $DUREE ]; do
   if [ $(( $(date +%s) - GEO_T )) -ge 2400 ] && [ $(( $(date +%s) - ${DERNIER_GEO:-0} )) -ge 1500 ]; then
     gh workflow run geopol.yml --ref main -R "$GITHUB_REPOSITORY" >/dev/null 2>&1 && DERNIER_GEO=$(date +%s)
   fi
+  # volatilité implicite (GVZ, OVX, DVOL) : rafraîchie toutes les heures, sert à la règle « IV haute → sortie complète à 3R »
+  IV_T=$(python -c "import json;print(int(json.load(open('signals/iv.json')).get('_le',0)/1000))" 2>/dev/null || echo 0)
+  if [ $(( $(date +%s) - IV_T )) -ge 3600 ]; then python verif/iv_fetch.py signals/iv.json 2>/dev/null && git add signals/iv.json && git commit -q -m "IV : mise à jour" && { git pull -q --rebase -X theirs && git push -q; } || true; fi
   # apprentissage du samedi : relancé si le cron GitHub ne l'a pas fait (samedi après 19 h 45 UTC ou dimanche, dernier backtest de plus de 6 jours)
   BT_T=$(python -c "import json,datetime;print(int(datetime.datetime.fromisoformat(json.load(open('signals/backtest.json'))['genere_le'].replace('Z','+00:00')).timestamp()))" 2>/dev/null || echo 0)
   J=$(date -u +%u); HM=$(date -u +%H%M)

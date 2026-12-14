@@ -137,7 +137,17 @@ let CONTRE_ACTIF = (rd('rules.json', {}) || {}).contre_tendance !== false;
   const C = { reels: { n: reels.length, r_moyen: moy(reels.map(h => h.r)) }, backtest: { n: bt.length, gestion_rapide: moy(bt.map(s => s.sx.contre)), gestion_longue: moy(bt.map(s => s.sx.suivi_be15)) } };
   if (reels.length >= 30) CONTRE_ACTIF = C.reels.r_moyen >= 0;
   C.actif = CONTRE_ACTIF; report.contre_tendance = C; }
-fs.writeFileSync(path.join(OUT, 'rules.json'), JSON.stringify({ ...(rd('rules.json', {}) || {}), contre_tendance: CONTRE_ACTIF, conditions: finalRules, mis_a_jour_le: new Date().toISOString(), version_variables: V, gestion_liquidite: GESTION_LIQ || 'stop_au_dela', gestion_sortie: SORTIE, be_r: BE_R, mode_qualite: (rd('rules.json', {}) || {}).mode_qualite !== false, marge_liquidite_atr: MARGE_LIQ, versions: versions.slice(-30) }, null, 1));
+/* règle IV haute (validée le 14/12) : sortie complète à 3R quand l'IV dépasse 1,15 × sa médiane 90 j (or, BTC, pétrole).
+   Réévaluée chaque semaine : coupée si, sur au moins 20 setups 4-5★ en IV haute, la sortie à 3R fait moins bien que la gestion longue. */
+let IV_3R = (rd('rules.json', {}) || {}).iv_haute_3r !== false;
+{ let IVD = null; try { IVD = JSON.parse(fs.readFileSync(process.argv[3] || '/tmp/iv.json', 'utf8')); } catch (e) { }
+  if (IVD) { const haute = (sym, t) => { const L = IVD[sym]; if (!L || !Array.isArray(L)) return null; let k = -1; for (let j = 0; j < L.length && L[j][0] + 864e5 <= t; j++) k = j; if (k < 20) return null;
+      const H = L.slice(0, k).filter(x => x[0] > L[k][0] - 90 * 864e5).map(x => x[1]).sort((a, b) => a - b); return H.length >= 20 ? L[k][1] > 1.15 * H[H.length >> 1] : null; };
+    const A = S.filter(s => s.sx && s.sx.fixe3 != null && s.base && ENGINE.etoiles(s.f).n >= 4 && haute(s.actif, s.t) === true), moy = k => A.length ? +(A.reduce((x, s) => x + s.sx[k], 0) / A.length).toFixed(3) : null;
+    const I = { n: A.length, longue: moy('suivi_be15'), sortie_3r: moy('fixe3') };
+    if (A.length >= 20) { const avant = IV_3R; IV_3R = I.sortie_3r > I.longue; if (avant !== IV_3R) I.changement = IV_3R ? 'réactivée' : 'coupée : la gestion longue fait mieux en IV haute'; }
+    I.active = IV_3R; report.iv_haute = I; } }
+fs.writeFileSync(path.join(OUT, 'rules.json'), JSON.stringify({ ...(rd('rules.json', {}) || {}), iv_haute_3r: IV_3R, contre_tendance: CONTRE_ACTIF, conditions: finalRules, mis_a_jour_le: new Date().toISOString(), version_variables: V, gestion_liquidite: GESTION_LIQ || 'stop_au_dela', gestion_sortie: SORTIE, be_r: BE_R, mode_qualite: (rd('rules.json', {}) || {}).mode_qualite !== false, marge_liquidite_atr: MARGE_LIQ, versions: versions.slice(-30) }, null, 1));
 report.regles = { en_place: finalRules.map(c => c.libelle), adoptees_cette_semaine: adopt, proposees: learned.map(c => c.libelle),
   comparaison_test: { sans_filtre: evBase.test, regles_precedentes: evCur.test, regles_proposees: evNew.test },
   scanner_en_direct: stat(S.filter(s => ok(s, finalRules) && inHours(s.hr))), toutes_heures: stat(S.filter(s => ok(s, finalRules))), tous_les_setups: stat(S),

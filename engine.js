@@ -336,7 +336,7 @@ var ENGINE = (function () {
         if (dir > 0 ? b.h >= tp : b.l <= tp) return Math.abs(tp - e) / R;
         if (dir > 0 ? b.h >= e + R : b.l <= e - R) sl = e; }
       return n ? (B[n - 1].c - e) * dir / R : 0; };
-    var out = { fixe2: un(e + dir * 2 * R) };
+    var out = { fixe2: un(e + dir * 2 * R), fixe3: un(e + dir * 3 * R) }; /* fixe3 : BE à 1R puis sortie complète à 3R (règle IV haute) */
     out.c1 = C[0] != null ? un(C[0]) : out.fixe2; out.c2 = C[1] != null ? un(C[1]) : out.c1; out.c3 = C[2] != null ? un(C[2]) : out.c2;
     out.mix = (out.c1 + out.c2) / 2;
     var suivi = function (be) { var sl = s.sl, k = 0, i, fin = null;
