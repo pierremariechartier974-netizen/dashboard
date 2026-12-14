@@ -1,0 +1,42 @@
+name: Historique Olinvest + données Alpine (chiffré, pour Claude)
+on:
+  workflow_dispatch:
+    inputs:
+      canal: { default: "olinvest privé" }
+      depuis: { description: "date de début AAAA-MM-JJ", default: "2026-09-01" }
+      jours: { description: "jours d'historique M1 Alpine", default: "110" }
+      actifs: { description: "actifs (séparés par des virgules)", default: "XAUUSD" }
+permissions: { contents: write }
+jobs:
+  d:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q telethon cryptography
+      - env:
+          TG_API_ID: ${{ secrets.TG_API_ID }}
+          TG_API_HASH: ${{ secrets.TG_API_HASH }}
+          TG_SESSION: ${{ secrets.TG_SESSION }}
+          CANAL: ${{ inputs.canal }}
+          DEPUIS: ${{ inputs.depuis }}
+        run: python verif/olinvest_historique.py "$CANAL" "$DEPUIS"
+      - env:
+          CTRADER_CLIENT_ID: ${{ secrets.CTRADER_CLIENT_ID }}
+          CTRADER_CLIENT_SECRET: ${{ secrets.CTRADER_CLIENT_SECRET }}
+          CTRADER_ACCESS_TOKEN: ${{ secrets.CTRADER_ACCESS_TOKEN }}
+          CTRADER_REFRESH_TOKEN: ${{ secrets.CTRADER_REFRESH_TOKEN }}
+          JOURS: ${{ inputs.jours }}
+          ACTIFS: ${{ inputs.actifs }}
+          SANS_SPREAD: "1"
+        run: node verif/ct_donnees.js "" /tmp/ct.json
+      - run: python verif/chiffrer.py signaux=/tmp/sig.json alpine=/tmp/ct.json
+      - name: Dépôt chiffré sur une branche à part
+        run: |
+          git config user.name scanner-sdo && git config user.email scanner-sdo@users.noreply.github.com
+          git checkout -q --orphan lecture-privee && git rm -rq --cached . && cp /tmp/canal.enc canal.enc
+          git add canal.enc && git commit -qm "lecture chiffrée" && git push -qf origin lecture-privee

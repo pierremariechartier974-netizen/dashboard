@@ -10,7 +10,8 @@ const pause = ms => new Promise(r => setTimeout(r, ms));
 (async () => {
   const c = await CT.session(compte, false), R = { compte, symboles: {} };
   try {
-    for (const k of A.actifs) {
+    const LISTE = (process.env.ACTIFS || '').split(',').filter(Boolean);
+    for (const k of A.actifs) { if (LISTE.length && !LISTE.includes(k)) continue;
       const noms = (A.symboles && A.symboles[k]) || CONF.symboles[k] || [k], s = await CT.findSymbol(c, compte, noms);
       if (!s) { console.error(k, 'introuvable'); continue; }
       const info = { nom: s.symbolName, id: s.symbolId, lot: +s.lotSize / 100, digits: s.digits, pipPosition: s.pipPosition, commission: s.commission, commissionType: s.commissionType, preciseTradingCommissionRate: s.preciseTradingCommissionRate, minCommission: s.minCommission, swapLong: s.swapLong, swapShort: s.swapShort };
@@ -22,7 +23,7 @@ const pause = ms => new Promise(r => setTimeout(r, ms));
       const vu = new Set(), B = bars.filter(b => !vu.has(b.t) && vu.add(b.t)).sort((a, b) => a.t - b.t);
       /* spread par heure UTC */
       const sp = {}; let jours = 0;
-      for (let d = 1; d <= 6 && jours < 3; d++) {
+      for (let d = 1; d <= 6 && jours < (process.env.SANS_SPREAD ? 0 : 3); d++) {
         const j0 = Math.floor(fin / 864e5) * 864e5 - d * 864e5, wd = new Date(j0).getUTCDay(); if (wd === 0 || wd === 6) continue; jours++;
         for (let h = 0; h < 24; h++) {
           const a = j0 + h * 36e5 + 15 * 6e4, b = a + 12e4;
