@@ -113,7 +113,7 @@ if (z) {
 global.fetch=async(u,o)=>{const R=(s,j)=>({ok:s<300,status:s,headers:{get:()=>'t'},json:async()=>j});
  if(u.includes('/session'))return R(200,{});
  if(u.includes('/prices/')){const arr=[],T0m=Math.floor(${S.t}/6e4)*6e4-5*6e4,W=${(hi - lo)},D=${dS};const EX=${dS > 0 ? lo - Math.min(0.05 * (hi - lo), 0.5 * (lo - S.stop)) : hi + Math.min(0.05 * (hi - lo), 0.5 * (S.stop - hi))},H=${mid}+D*0.1*W;const P=j=>j<0?${mid}+D*0.2*W:j<=5?${mid}+D*(0.2*W-j*0.06*W):j<=8?${mid}-D*0.1*W+D*(j-5)*0.0667*W:j<=14?H+(EX-H)*(j-8)/6:EX+D*(j-14)*0.12*W;for(let i=200;i>=0;i--){const t=Math.floor((fake-i*6e4)/6e4)*6e4;const jj=Math.round((t-T0m)/6e4),p=P(jj),SW=jj===14;const HI=SW&&D<0?${Math.max(hi, S.stop) + 0.8 * a}:p+${a * 0.03},LO=SW&&D>0?${Math.min(lo, S.stop) - 0.8 * a}:p-${a * 0.03};arr.push({snapshotTimeUTC:new Date(t).toISOString().slice(0,19),openPrice:{bid:p-.05,ask:p+.05},highPrice:{bid:HI,ask:HI},lowPrice:{bid:LO,ask:LO},closePrice:{bid:p,ask:p+.05}})}return R(200,{prices:arr})}
- if(u.endsWith('/accounts'))return R(200,{accounts:[{accountId:'X',preferred:true,currency:'USD',balance:{balance:5000,available:5000}}]});
+ if(u.endsWith('/accounts'))return R(200,{accounts:[{accountId:'334380963688952094',preferred:false,currency:'USD',balance:{balance:5000,available:5000}},{accountId:'334673768789389598',preferred:true,currency:'USD',balance:{balance:50000,available:50000}}]});
  if(u.includes('/markets/'))return R(200,{dealingRules:{minDealSize:{value:0.01},minSizeIncrement:{value:0.01}},instrument:{currency:'USD',marginFactor:5},snapshot:{bid:${mid},offer:${mid + 0.1}}});
  if(u.endsWith('/positions')&&o&&o.method==='POST'){require('fs').appendFileSync('ordres.txt',o.body+'\\n');return R(200,{dealReference:'ref'})}
  if(u.includes('/confirms/'))return R(200,{dealStatus:'ACCEPTED',level:${mid},affectedDeals:[{dealId:'D'+Math.random()}]});
@@ -165,6 +165,14 @@ fs.rmSync(TMP, { recursive: true, force: true });
   check('IV rafraîchie par la boucle de scan', /iv_fetch\.py signals\/iv\.json/.test(BL), 'scan_boucle ne met plus l\'IV à jour');
   check('IV haute : TP courtier = dernière cible (3R)', /sig\.cibles\[sig\.cibles\.length - 1\]\.p/.test(EX), 'executor ne pose plus le TP sur la dernière cible');
   try { const IVJ = JSON.parse(fs.readFileSync('signals/iv.json', 'utf8')); check('IV : données récentes (< 2 jours)', Date.now() - (IVJ._le || 0) < 2 * 864e5, 'signals/iv.json trop ancien'); } catch (e) { check('IV : fichier signals/iv.json (créé au prochain passage de la boucle)', true, ''); } }
+/* comptes Capital.com séparés (14/12) : le bot principal reste sur « Account », le module intraday sur « Test Olinvest » */
+{ const EXC = JSON.parse(lire('execution.json')), CE = lire('capital_exec.js'), IL = fs.existsSync('intraday/olinvest_live.js') ? lire('intraday/olinvest_live.js') : '';
+  check('Capital : compte du bot principal imposé (plus le compte « préféré »)', !!EXC.capital_compte_id && /compteCible\(\)/.test(CE) && /PUT/.test(CE), 'capital_exec ne bascule plus sur le compte imposé');
+  check('Module intraday : compte Test Olinvest distinct du bot principal', EXC.intraday_olinvest && EXC.intraday_olinvest.capital_compte_id && EXC.intraday_olinvest.capital_compte_id !== EXC.capital_compte_id, 'mêmes comptes');
+  check('Module intraday : impose son compte avant tout appel Capital', /process\.env\.CAPITAL_ACCOUNT_ID = C\.capital_compte_id;[\s\S]*require\('\.\.\/capital_exec\.js'\)/.test(IL), 'CAPITAL_ACCOUNT_ID non fixé avant le chargement');
+  check('Module intraday : refuse tout ordre hors démo / hors Test Olinvest', /!CAP\.estDemo\(\) \|\| String\(acc\.id\) !== String\(C\.capital_compte_id\)/.test(IL), 'garde-fou absent');
+  check('Module intraday : stop 5 $, 20 % à 1R, 50 % à 5R', EXC.intraday_olinvest && EXC.intraday_olinvest.stop_dollars === 5 && EXC.intraday_olinvest.gestion.p1 === 0.2 && EXC.intraday_olinvest.gestion.p2 === 0.5 && EXC.intraday_olinvest.gestion.r2 === 5, 'réglages changés');
+  check('Module intraday : BE avec spread', /1\.1 \* mk\.spread/.test(IL), 'BE sans spread'); }
 console.log(`Contrôle complet : ${ok.length} points OK, ${ko.length} problème(s)`);
 if (ko.length) { console.log('PROBLÈMES :\n- ' + ko.join('\n- ')); process.exitCode = 1; }
 else console.log('Tout est cohérent.');

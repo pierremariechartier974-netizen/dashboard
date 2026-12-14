@@ -10,6 +10,18 @@ async function login() {
     body: JSON.stringify({ identifier: process.env.CAPITAL_IDENTIFIER.trim(), password: process.env.CAPITAL_API_PASSWORD.trim(), encryptedPassword: false }) });
   if (!r.ok) throw new Error(`connexion Capital.com refusée (${r.status})`);
   S = { cst: r.headers.get('cst'), xst: r.headers.get('x-security-token') };
+  /* compte imposé : le bot principal reste sur « Account », le module intraday sur « Test Olinvest » (CAPITAL_ACCOUNT_ID) ; le compte « préféré » de Capital.com ne décide plus */
+  const j = await r.json().catch(() => ({})), cible = compteCible();
+  if (cible && String(j.currentAccountId) !== cible) {
+    const s = await fetch(`${BASE}/api/v1/session`, { method: 'PUT', headers: { CST: S.cst, 'X-SECURITY-TOKEN': S.xst, 'content-type': 'application/json' }, body: JSON.stringify({ accountId: cible }) });
+    if (!s.ok && s.status !== 400) throw new Error(`changement de compte Capital.com refusé (${s.status})`);
+    if (s.headers.get('cst')) S.cst = s.headers.get('cst'); if (s.headers.get('x-security-token')) S.xst = s.headers.get('x-security-token');
+  }
+  S.compte = cible || String(j.currentAccountId || '');
+}
+function compteCible() {
+  if (process.env.CAPITAL_ACCOUNT_ID) return String(process.env.CAPITAL_ACCOUNT_ID).trim();
+  try { const c = JSON.parse(require('fs').readFileSync(require('path').join(__dirname, 'execution.json'), 'utf8')); return c.capital_compte_id ? String(c.capital_compte_id) : null; } catch (e) { return null; }
 }
 async function api(method, p, body) {
   if (!S) await login();
@@ -24,7 +36,8 @@ async function api(method, p, body) {
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 
 async function compte() {
-  const j = await api('GET', '/api/v1/accounts'), a = (j.accounts || []).find(x => x.preferred) || (j.accounts || [])[0];
+  const j = await api('GET', '/api/v1/accounts'), cible = compteCible(), a = cible ? (j.accounts || []).find(x => String(x.accountId) === cible) : ((j.accounts || []).find(x => x.preferred) || (j.accounts || [])[0]);
+  if (cible && !a) throw new Error(`compte Capital.com ${cible} introuvable`);
   if (!a) throw new Error('aucun compte Capital.com');
   return { id: a.accountId, devise: a.currency, solde: +(a.balance && (a.balance.balance ?? a.balance.available)), dispo: +(a.balance && (a.balance.available ?? a.balance.balance)) };
 }
@@ -63,4 +76,4 @@ async function marche(epic) {
   return { bid, offer, spread: offer - bid, prime, prime_brute: P, nuit: { achat: +O.longRate || 0, vente: +O.shortRate || 0, t0: +O.swapChargeTimestamp || null, pas: (+O.swapChargeInterval || 1440) * 6e4 } };
 }
 async function fermer(dealId) { return api('DELETE', `/api/v1/positions/${dealId}`); }
-module.exports = { ready, estDemo, login, compte, ouvrir, taille, positions, stopAuPrix, fermer, marche, api };
+module.exports = { compteCible, ready, estDemo, login, compte, ouvrir, taille, positions, stopAuPrix, fermer, marche, api };

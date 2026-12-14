@@ -1,91 +1,116 @@
 {
-  "actif": true,
-  "compte_id": null,
-  "compte_reel": false,
-  "demo_seulement": true,
-  "risque_pct": 1,
-  "max_trades_jour": 10,
-  "perte_max_jour_pct": 2.5,
-  "repartition": [
-    1
+ "actif": true,
+ "compte_id": null,
+ "capital_compte_id": "334380963688952094",
+ "_capital_comptes": "Capital.com démo : « Account » 334380963688952094 = bot principal ; « Test Olinvest » 334673768789389598 = module intraday Olinvest (voir intraday_olinvest)",
+ "compte_reel": false,
+ "demo_seulement": true,
+ "risque_pct": 1,
+ "max_trades_jour": 10,
+ "perte_max_jour_pct": 2.5,
+ "repartition": [
+  1
+ ],
+ "actifs_autorises": [
+  "XAUUSD",
+  "EURUSD",
+  "GER40",
+  "BTCUSD",
+  "USOIL",
+  "AUDUSD"
+ ],
+ "symboles": {
+  "XAUUSD": [
+   "XAUUSD",
+   "GOLD",
+   "XAUUSD.cash"
   ],
-  "actifs_autorises": [
+  "EURUSD": [
+   "EURUSD"
+  ],
+  "GER40": [
+   "GER40",
+   "GER40.cash",
+   "DE40",
+   "DAX40",
+   "GER30",
+   "DE30",
+   "DAXEUR"
+  ],
+  "BTCUSD": [
+   "BTCUSD",
+   "BTCUSDT",
+   "BITCOIN"
+  ],
+  "USOIL": [
+   "USOIL",
+   "XTIUSD",
+   "WTI",
+   "OIL_CRUDE",
+   "WTIUSD"
+  ],
+  "AUDUSD": [
+   "AUDUSD"
+  ]
+ },
+ "broker": "capital",
+ "tp_r": 2,
+ "break_even_a_1r": true,
+ "comptes_ctrader": [
+  {
+   "nom": "Alpine Standard 5k",
+   "compte": 49822512,
+   "actif": true,
+   "depart": 5000,
+   "risque_pct": 1,
+   "max_risque_trade_pct": 1,
+   "perte_max_jour_pct": 3,
+   "perte_max_pct": 6,
+   "perte_max_type": "suiveuse",
+   "fermer_avant_annonce_min": 10,
+   "inverse_autorise": true,
+   "actifs": [
     "XAUUSD",
     "EURUSD",
     "GER40",
     "BTCUSD",
     "USOIL",
     "AUDUSD"
-  ],
-  "symboles": {
-    "XAUUSD": [
-      "XAUUSD",
-      "GOLD",
-      "XAUUSD.cash"
-    ],
-    "EURUSD": [
-      "EURUSD"
-    ],
+   ],
+   "symboles": {
     "GER40": [
-      "GER40",
-      "GER40.cash",
-      "DE40",
-      "DAX40",
-      "GER30",
-      "DE30",
-      "DAXEUR"
-    ],
-    "BTCUSD": [
-      "BTCUSD",
-      "BTCUSDT",
-      "BITCOIN"
+     "DAXEUR"
     ],
     "USOIL": [
-      "USOIL",
-      "XTIUSD",
-      "WTI",
-      "OIL_CRUDE",
-      "WTIUSD"
-    ],
-    "AUDUSD": [
-      "AUDUSD"
+     "WTIUSD",
+     "WTI"
     ]
+   },
+   "_regles": "Alpine Standard : blocage et clôture à -3 % sur la journée (alerte), tolérance jusqu'à 6 % puis 9 % ; bot : 3 %/jour, plancher à 6 % ; cool-down jusqu'au 14/12 à 14 h 57 UTC (18 h 57 La Réunion) ; annonces : positions fermées 10 min avant (règle des ±5 min) ; sens inverse en gestion contre-tendance",
+   "pause_jusqu_au": "2026-12-14T14:57:00Z"
+  }
+ ],
+ "intraday_olinvest": {
+  "actif": true,
+  "capital_compte_id": "334673768789389598",
+  "symbole": "XAUUSD",
+  "epic": "GOLD",
+  "risque_pct": 1,
+  "stop_dollars": 5,
+  "gestion": {
+   "p1": 0.2,
+   "r1": 1,
+   "p2": 0.5,
+   "r2": 5,
+   "reste": "mur ou 8 h"
   },
-  "broker": "capital",
-  "tp_r": 2,
-  "break_even_a_1r": true,
-  "comptes_ctrader": [
-    {
-      "nom": "Alpine Standard 5k",
-      "compte": 49822512,
-      "actif": true,
-      "depart": 5000,
-      "risque_pct": 1,
-      "max_risque_trade_pct": 1,
-      "perte_max_jour_pct": 3,
-      "perte_max_pct": 6,
-      "perte_max_type": "suiveuse",
-      "fermer_avant_annonce_min": 10,
-      "inverse_autorise": true,
-      "actifs": [
-        "XAUUSD",
-        "EURUSD",
-        "GER40",
-        "BTCUSD",
-        "USOIL",
-        "AUDUSD"
-      ],
-      "symboles": {
-        "GER40": [
-          "DAXEUR"
-        ],
-        "USOIL": [
-          "WTIUSD",
-          "WTI"
-        ]
-      },
-      "_regles": "Alpine Standard : blocage et clôture à -3 % sur la journée (alerte), tolérance jusqu'à 6 % puis 9 % ; bot : 3 %/jour, plancher à 6 % ; cool-down jusqu'au 14/12 à 14 h 57 UTC (18 h 57 La Réunion) ; annonces : positions fermées 10 min avant (règle des ±5 min) ; sens inverse en gestion contre-tendance",
-      "pause_jusqu_au": "2026-12-14T14:57:00Z"
-    }
-  ]
+  "confluence_min": 3,
+  "heures_utc": [
+   6,
+   17
+  ],
+  "max_trades_jour": 6,
+  "perte_max_jour_pct": 3,
+  "_regles": "Module à part (validé par Pierre le 14/12) : zone M15/M30 touchée pour la 1re fois + zones de 3 UT alignées, retournement M1, stop 5 $, 20 % à 1R + BE, 50 % à 5R, reste jusqu'au prochain mur (zone H1/M30 opposée ou plus haut/bas de la veille) ou 8 h ; compte démo Test Olinvest uniquement"
+ }
 }
