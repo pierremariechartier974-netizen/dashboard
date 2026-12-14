@@ -1,6 +1,6 @@
 /* Client minimal de la cTrader Open API (JSON sur WebSocket, port 5036).
    Secrets : CTRADER_CLIENT_ID, CTRADER_CLIENT_SECRET, CTRADER_ACCESS_TOKEN (+ CTRADER_REFRESH_TOKEN pour le renouveler). Node 22 (WebSocket natif). */
-const PT = { APP_AUTH: 2100, ACC_AUTH: 2102, NEW_ORDER: 2106, AMEND_SLTP: 2110, CLOSE_POS: 2111, SYMBOLS: 2114, SYMBOL_BY_ID: 2116, TRADER: 2121, RECONCILE: 2124, EXEC: 2126, ORDER_ERR: 2132, OA_ERR: 2142, ACCOUNTS: 2149, ERR: 50, HEARTBEAT: 51 };
+const PT = { APP_AUTH: 2100, ACC_AUTH: 2102, NEW_ORDER: 2106, AMEND_SLTP: 2110, CLOSE_POS: 2111, SYMBOLS: 2114, SYMBOL_BY_ID: 2116, TRADER: 2121, RECONCILE: 2124, EXEC: 2126, ORDER_ERR: 2132, OA_ERR: 2142, ACCOUNTS: 2149, TRENDBARS: 2137, TICKS: 2145, ERR: 50, HEARTBEAT: 51 };
 const SIDE = { ACHAT: 1, VENTE: 2 }, MARKET = 1;
 
 function connect(live) {
@@ -84,4 +84,13 @@ async function amendSL(c, acc, positionId, stopLoss, takeProfit) {
 }
 async function closePosition(c, acc, positionId, volume) { return c.send(PT.CLOSE_POS, { ctidTraderAccountId: +acc, positionId: +positionId, volume: Math.round(volume) }, [PT.EXEC], 20000); }
 
-module.exports = { PT, connect, session, accounts, findSymbol, trader, positions, marketOrder, amendSL, closePosition };
+/* historique de prix du courtier (lecture seule) : bougies (période 1 = M1, 5 = M5, 9 = H1) et ticks (1 = bid, 2 = ask) ; prix en 1/100 000 */
+async function trendbars(c, acc, symbolId, period, from, to) {
+  const r = await c.send(PT.TRENDBARS, { ctidTraderAccountId: +acc, symbolId: +symbolId, period, fromTimestamp: Math.round(from), toTimestamp: Math.round(to) }, [PT.TRENDBARS + 1], 30000);
+  return (r.trendbar || []).map(b => { const lo = +b.low; return { t: +b.utcTimestampInMinutes * 60000, o: (lo + +(b.deltaOpen || 0)) / 1e5, h: (lo + +(b.deltaHigh || 0)) / 1e5, l: lo / 1e5, c: (lo + +(b.deltaClose || 0)) / 1e5, v: +(b.volume || 0) }; }).sort((a, b) => a.t - b.t);
+}
+async function ticks(c, acc, symbolId, type, from, to) {
+  const r = await c.send(PT.TICKS, { ctidTraderAccountId: +acc, symbolId: +symbolId, type, fromTimestamp: Math.round(from), toTimestamp: Math.round(to) }, [PT.TICKS + 1], 30000);
+  let t = 0, p = 0; return (r.tickData || []).map((x, i) => { t = i ? t + +x.timestamp : +x.timestamp; p = i ? p + +x.tick : +x.tick; return { t, p: p / 1e5 }; }).sort((a, b) => a.t - b.t);
+}
+module.exports = { PT, connect, session, accounts, findSymbol, trader, positions, marketOrder, amendSL, closePosition, trendbars, ticks };

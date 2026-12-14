@@ -1,0 +1,42 @@
+/* Données du compte Alpine (cTrader, lecture seule) pour le backtest du modèle intraday Olinvest :
+   - bougies M1 avec volume (ticks) sur 60 jours, par tranches de 3 jours ;
+   - spread réel par heure (UTC), mesuré sur des fenêtres de 2 min des 3 derniers jours ouvrés (ticks bid/ask appariés) ;
+   - caractéristiques des symboles (taille de contrat, commission si l'API la donne).
+   Usage : node verif/ct_donnees.js <compte> /tmp/ct.json */
+const fs = require('fs'), CT = require('../ctrader.js');
+const CONF = JSON.parse(fs.readFileSync('execution.json', 'utf8')), A = (CONF.comptes_ctrader || [])[0];
+const compte = process.argv[2] || A.compte, out = process.argv[3] || '/tmp/ct.json', JOURS = +(process.env.JOURS || 60);
+const pause = ms => new Promise(r => setTimeout(r, ms));
+(async () => {
+  const c = await CT.session(compte, false), R = { compte, symboles: {} };
+  try {
+    for (const k of A.actifs) {
+      const noms = (A.symboles && A.symboles[k]) || CONF.symboles[k] || [k], s = await CT.findSymbol(c, compte, noms);
+      if (!s) { console.error(k, 'introuvable'); continue; }
+      const info = { nom: s.symbolName, id: s.symbolId, lot: +s.lotSize / 100, digits: s.digits, pipPosition: s.pipPosition, commission: s.commission, commissionType: s.commissionType, preciseTradingCommissionRate: s.preciseTradingCommissionRate, minCommission: s.minCommission, swapLong: s.swapLong, swapShort: s.swapShort };
+      const fin = Date.now(), bars = [];
+      for (let f = fin - JOURS * 864e5; f < fin; f += 3 * 864e5) {
+        for (let essai = 0; essai < 3; essai++) { try { bars.push(...await CT.trendbars(c, compte, s.symbolId, 1, f, Math.min(fin, f + 3 * 864e5))); break; } catch (e) { console.error(k, 'bougies', e.message); await pause(2000); } }
+        await pause(260);
+      }
+      const vu = new Set(), B = bars.filter(b => !vu.has(b.t) && vu.add(b.t)).sort((a, b) => a.t - b.t);
+      /* spread par heure UTC */
+      const sp = {}; let jours = 0;
+      for (let d = 1; d <= 6 && jours < 3; d++) {
+        const j0 = Math.floor(fin / 864e5) * 864e5 - d * 864e5, wd = new Date(j0).getUTCDay(); if (wd === 0 || wd === 6) continue; jours++;
+        for (let h = 0; h < 24; h++) {
+          const a = j0 + h * 36e5 + 15 * 6e4, b = a + 12e4;
+          try { const bid = await CT.ticks(c, compte, s.symbolId, 1, a, b); await pause(260); const ask = await CT.ticks(c, compte, s.symbolId, 2, a, b); await pause(260);
+            if (!bid.length || !ask.length) continue; let i = 0; const L = [];
+            for (const x of ask) { while (i + 1 < bid.length && bid[i + 1].t <= x.t) i++; if (Math.abs(bid[i].t - x.t) < 5000) L.push(x.p - bid[i].p); }
+            if (L.length) { L.sort((u, v) => u - v); (sp[h] = sp[h] || []).push(L[L.length >> 1]); }
+          } catch (e) { console.error(k, 'ticks', h, e.message); await pause(1500); }
+        }
+      }
+      const spread = {}; for (const h in sp) { const L = sp[h].sort((u, v) => u - v); spread[h] = +L[L.length >> 1].toFixed(5); }
+      R.symboles[k] = { info, m1: B.map(b => [b.t, b.o, b.h, b.l, b.c, b.v]), spread };
+      console.error(`${k} (${s.symbolName}) : ${B.length} bougies M1 · spread médian par heure UTC ${JSON.stringify(spread)} · commission ${JSON.stringify({ c: s.commission, type: s.commissionType, rate: s.preciseTradingCommissionRate, min: s.minCommission })}`);
+    }
+  } finally { c.close(); }
+  fs.writeFileSync(out, JSON.stringify(R)); setTimeout(() => process.exit(), 500);
+})().catch(e => { console.error('échec', e.message); process.exit(1); });

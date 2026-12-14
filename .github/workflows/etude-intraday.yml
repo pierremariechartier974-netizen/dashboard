@@ -1,0 +1,27 @@
+name: Étude intraday Olinvest (données Alpine)
+on:
+  workflow_dispatch:
+    inputs:
+      jours: { description: "jours d'historique M1", default: "60" }
+permissions: { contents: read }
+jobs:
+  e:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -r requirements.txt
+      - name: Données Alpine (lecture seule)
+        env:
+          CTRADER_CLIENT_ID: ${{ secrets.CTRADER_CLIENT_ID }}
+          CTRADER_CLIENT_SECRET: ${{ secrets.CTRADER_CLIENT_SECRET }}
+          CTRADER_ACCESS_TOKEN: ${{ secrets.CTRADER_ACCESS_TOKEN }}
+          CTRADER_REFRESH_TOKEN: ${{ secrets.CTRADER_REFRESH_TOKEN }}
+          JOURS: ${{ inputs.jours }}
+        run: node verif/ct_donnees.js "" /tmp/ct.json
+      - run: python verif/iv_fetch.py /tmp/iv.json || echo '{}' > /tmp/iv.json
+      - run: node verif/intraday_olinvest.js /tmp/ct.json /tmp/iv.json
