@@ -1,0 +1,23 @@
+name: Lecture privée d'un canal (pour Claude)
+on:
+  workflow_dispatch:
+    inputs:
+      canal: { description: "morceau du nom du canal", default: "olinvest" }
+      nombre: { description: "nombre de messages", default: "8" }
+jobs:
+  l:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install telethon cryptography requests
+      - env:
+          TG_API_ID: ${{ secrets.TG_API_ID }}
+          TG_API_HASH: ${{ secrets.TG_API_HASH }}
+          TG_SESSION: ${{ secrets.TG_SESSION }}
+          CANAL: ${{ inputs.canal }}
+          NOMBRE: ${{ inputs.nombre }}
+        run: python verif/lire_canal.py "$CANAL" "$NOMBRE"
+      - uses: actions/upload-artifact@v4
+        with: { name: canal-chiffre, path: /tmp/canal.enc, retention-days: 1 }
