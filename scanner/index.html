@@ -77,6 +77,10 @@ button{cursor:pointer}button.pri{background:var(--g);color:#fff;border-color:var
   <ul class="st" id="autoSt"></ul>
   <div class="stats" id="autoStats"></div>
   <ul class="sig" id="autoList"></ul>
+  <h3 style="margin-top:22px">Comptes et modules de test</h3>
+  <p class="note">Chaque compte a ses propres règles et sa propre limite de perte : Alpine (stratégie principale, protégée contre le plancher de 6 %), démo « Account » (stratégie principale), « Test Olinvest » (module intraday or) et « Test ordre limit » (entrée au 1er contact avec la zone).</p>
+  <div class="stats" id="cptStats"></div>
+  <ul class="sig" id="cptList"></ul>
 </div></section>
 
 <style>
@@ -300,6 +304,20 @@ async function loadAuto(){try{const[hs,st]=await Promise.all([fetch(RAW+'history
   $('autoList').innerHTML=hs.slice(-15).reverse().map(x=>{const d=AS.find(a=>a[0]===x.symbole)||[0,0,0,0,0,2];return`<li><div class="h"><b>${esc(x.symbole)} ${esc(x.sens)}</b><span class="note" style="margin:0">${esc(hm(x.t))}</span><span class="r" style="color:${x.statut==='ouvert'?'var(--mute)':x.r>0?'var(--pos)':x.r<0?'var(--neg)':'var(--mute)'}">${x.statut==='ouvert'?'ouvert'+(x.etapes?' · TP'+x.etapes+' atteint':''):esc(x.issue)+' '+(x.r>0?'+':'')+fx(x.r,2)+' R'}</span></div><div class="num" style="font-size:14px">Entrée ${fx(x.entree,d[5])} · SL ${fx(x.stop,d[5])} · TP ${fx(x.tp1,d[5])} / ${fx(x.tp2,d[5])} / ${fx(x.tp3,d[5])} · ${fx(x.lots,x.lots<1?3:2)} lot</div><div class="note" style="margin:4px 0 0">${(x.confirmations||[]).map(esc).join(' · ')}${x.indicateurs&&x.indicateurs.length?'<br>'+x.indicateurs.map(esc).join(' · '):''}</div></li>`}).join('')||'<li>Aucun signal pour l\'instant. Les signaux sont volontairement rares : il faut une zone SDO, un CHoCH M5 et au moins deux confirmations de plus.</li>'}
   catch(e){$('autoNote').textContent='Historique des signaux indisponible pour le moment.'}}
 loadAuto();setInterval(loadAuto,120000);
+/* ---------- comptes et modules de test ---------- */
+async function loadComptes(){try{const g=f=>fetch(RAW+f+'?'+Date.now()).then(r=>r.ok?r.json():null).catch(()=>null);
+  const[ce,it,ie,lt,le]=await Promise.all([g('comptes_etat.json'),g('intraday_trades.json'),g('intraday_etat.json'),g('limite_trades.json'),g('limite_etat.json')]);
+  const A=ce&&ce['49822512'],plancher=A?A.max*0.94:null,sR=L=>(L||[]).reduce((a,x)=>a+(+x.r||0),0),sg=x=>(x>=0?'+':'')+fx(x,2)+' R';
+  const cartes=[['Alpine 5k : solde',A?fx(A.solde,0)+' $':'—'],['Alpine : plancher',plancher?fx(plancher,0)+' $':'—'],['Alpine : marge',A?fx(A.solde-plancher,0)+' $':'—'],
+    ['Test Olinvest',(it||[]).length+' trade(s) · '+sg(sR(it))],['Test ordre limit',(lt||[]).length+' trade(s) · '+sg(sR(lt))]];
+  $('cptStats').innerHTML=cartes.map(([a,b])=>`<div><b>${esc(a)}</b><span class="num">${esc(b)}</span></div>`).join('');
+  const hm=t=>new Date(t).toLocaleString('fr-FR',{weekday:'short',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit',timeZone:'Indian/Reunion'});
+  const ouv=[...((ie&&ie.ouverts)||[]).map(x=>({...x,mod:'Test Olinvest',symbole:'XAUUSD'})),...((le&&le.ouverts)||[]).map(x=>({...x,mod:'Test ordre limit'}))];
+  const clos=[...(it||[]).map(x=>({...x,mod:'Test Olinvest',symbole:'XAUUSD'})),...(lt||[]).map(x=>({...x,mod:'Test ordre limit'}))].sort((a,b)=>b.clos-a.clos).slice(0,10);
+  $('cptList').innerHTML=[...ouv.map(x=>`<li><div class="h"><b>${esc(x.mod)} · ${esc(x.symbole)} ${esc(x.sens)}</b><span class="note" style="margin:0">${esc(hm(x.t))}</span><span class="r" style="color:var(--mute)">ouvert</span></div><div class="num" style="font-size:14px">Entrée ${fx(x.e,2)} · stop ${fx(x.stop??x.sl,2)}</div></li>`),
+    ...clos.map(x=>`<li><div class="h"><b>${esc(x.mod)} · ${esc(x.symbole)} ${esc(x.sens)}</b><span class="note" style="margin:0">${esc(hm(x.clos))}</span><span class="r" style="color:${x.r>0?'var(--pos)':x.r<0?'var(--neg)':'var(--mute)'}">${sg(+x.r)}</span></div></li>`)].join('')||'<li class="note">Aucun trade des modules de test pour l\'instant.</li>';
+}catch(e){$('cptStats').textContent='Comptes indisponibles pour le moment.'}}
+loadComptes();setInterval(loadComptes,120000);
 /* ---------- backtest ---------- */
 async function loadBT(){try{const[r,q]=await Promise.all([fetch(RAW+'backtest.json?'+Date.now()),fetch(RAW+'rules.json?'+Date.now())]);if(!r.ok)throw 0;const B=await r.json(),RU=q.ok?await q.json():null;
   const pc=v=>v==null?'—':Math.round(v*100)+' %',rr=v=>v==null?'—':`<span class="${v>0?'pos':v<0?'neg':''}">${v>0?'+':''}${fx(v,2)} R</span>`;
