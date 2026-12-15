@@ -1,37 +1,37 @@
 {
- "le": 1797351374657,
+ "le": 1797354077096,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 1.41,
+   "pic_couverture": 1.62,
    "reference": "7 j",
-   "titres_6h": 19,
-   "titres_24h": 96,
-   "escalade": 26,
+   "titres_6h": 22,
+   "titres_24h": 95,
+   "escalade": 28,
    "apaisement": 5,
-   "ton": 0.41,
+   "ton": 0.42,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Iran defies US blockade, says oil exports continue - Daijiworld",
+     "source": "Daijiworld",
+     "date": "Tue, 15 Dec 2026 16:53:08 GMT"
+    },
+    {
+     "titre": "Drone attack strikes tanker near Iraq's Basra oil port, sources say - Reuters",
+     "source": "Reuters",
+     "date": "Tue, 15 Dec 2026 16:18:43 GMT"
+    },
+    {
+     "titre": "Oil Falls Further as Global Surplus Prospects Outweigh Hormuz Risks - WSJ",
+     "source": "WSJ",
+     "date": "Tue, 15 Dec 2026 16:06:00 GMT"
+    },
     {
      "titre": "Tankers returning to Hormuz oil transfer hubs despite attack risks - Bloomberg - TradingView",
      "source": "TradingView",
      "date": "Tue, 15 Dec 2026 15:40:40 GMT"
-    },
-    {
-     "titre": "Defense forces strike \"Nikolskoye\" oil hub in Tambov Oblast and P-18 radar station in Crimea - General Staff - Ukranews",
-     "source": "Ukranews",
-     "date": "Tue, 15 Dec 2026 15:29:03 GMT"
-    },
-    {
-     "titre": "Oil Slips Even As Strait Of Hormuz Risks Build - Finimize",
-     "source": "Finimize",
-     "date": "Tue, 15 Dec 2026 15:19:26 GMT"
-    },
-    {
-     "titre": "Crude Oil Prices Rise on Saudi Output Cut, 15 Dec 2026 - CMB News",
-     "source": "CMB News",
-     "date": "Tue, 15 Dec 2026 15:12:05 GMT"
     }
    ],
    "source": "Google News"
@@ -39,120 +39,62 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.15,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 10,
-   "titres_24h": 45,
-   "escalade": 9,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
    "apaisement": 0,
-   "ton": 0.43,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Wars between states reach 80-year high as 200,000 die in conflict - The National",
-     "source": "The National",
-     "date": "Tue, 15 Dec 2026 16:07:30 GMT"
-    },
-    {
-     "titre": "Moscow’s $5 Billion Gold-for-Oil Pitch to Accra: Sovereignty, Sanctions, and the Case for Domestic Refining - Modern Ghana",
-     "source": "Modern Ghana",
-     "date": "Tue, 15 Dec 2026 15:57:00 GMT"
-    },
-    {
-     "titre": "TUI Shares Surge on Higher Earnings Outlook Despite Rising Fuel Costs - WSJ",
-     "source": "WSJ",
-     "date": "Tue, 15 Dec 2026 13:53:20 GMT"
-    },
-    {
-     "titre": "Is gold still a safe haven? - The Globe and Mail",
-     "source": "The Globe and Mail",
-     "date": "Tue, 15 Dec 2026 13:49:16 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.36,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 45,
-   "titres_24h": 95,
-   "escalade": 45,
-   "apaisement": 7,
-   "ton": 0.55,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "The biggest prisoner swap of the Russia-Ukraine war is expected to take place in Belarus - Arab News",
-     "source": "Arab News",
-     "date": "Tue, 15 Dec 2026 16:13:07 GMT"
-    },
-    {
-     "titre": "G20 Leaders Clash Over Tariffs, Ukraine War, and AI Regulation in Live Broadcast - 조선일보",
-     "source": "조선일보",
-     "date": "Tue, 15 Dec 2026 16:02:53 GMT"
-    },
-    {
-     "titre": "Trump chides world leaders at G20 dinner as U.S. officials enjoy warm drink with Putin’s top diplomat - NBC News",
-     "source": "NBC News",
-     "date": "Tue, 15 Dec 2026 16:00:48 GMT"
-    },
-    {
-     "titre": "Trump hails Russia-Ukraine holiday ceasefire, says ‘tremendous hatred’ between Putin and Zelensky stands in way of peace deal | Hindustan Times - Hindustan Times",
-     "source": "Hindustan Times",
-     "date": "Tue, 15 Dec 2026 15:54:29 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 1.48,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 15,
-   "titres_24h": 56,
-   "escalade": 14,
-   "apaisement": 2,
-   "ton": 0.4,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Europe's Crisis: Fractured Sovereignty, Geopolitical Submission, and the Devastating Impact on the Population - Mexico Solidarity Media",
-     "source": "Mexico Solidarity Media",
-     "date": "Tue, 15 Dec 2026 16:00:00 GMT"
-    },
-    {
-     "titre": "UK rejects Trump's claim Ukraine shares blame for war - Breakingthenews.net",
-     "source": "Breakingthenews.net",
-     "date": "Tue, 15 Dec 2026 15:42:00 GMT"
-    },
-    {
-     "titre": "IEA Warns: Skilled Labor Shortage Raises Energy Costs - Daily Beirut",
-     "source": "Daily Beirut",
-     "date": "Tue, 15 Dec 2026 15:26:18 GMT"
-    },
-    {
-     "titre": "Sweden weighs plan to shield homes from power price shocks - montelnews",
-     "source": "montelnews",
-     "date": "Tue, 15 Dec 2026 14:53:33 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.78,
+   "pic_couverture": 1.51,
    "reference": "7 j",
-   "titres_6h": 33,
+   "titres_6h": 28,
    "titres_24h": 97,
-   "escalade": 12,
+   "escalade": 15,
    "apaisement": 0,
-   "ton": 0.2,
+   "ton": 0.25,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Crypto hack losses hit $9.6B as Binance hacker dumps another $38M in ETH - Crypto News",
+     "source": "Crypto News",
+     "date": "Tue, 15 Dec 2026 16:30:00 GMT"
+    },
     {
      "titre": "SEC Proposes Broker-Dealer Crypto Custody Rules: 20% and 2% Haircuts - Cryptonews",
      "source": "Cryptonews",
@@ -167,11 +109,6 @@
      "titre": "Crypto Briefing launches a News API: crypto and stock news AI agents can read - Crypto Briefing",
      "source": "Crypto Briefing",
      "date": "Tue, 15 Dec 2026 15:51:05 GMT"
-    },
-    {
-     "titre": "WisdomTree receives SEC staff no-action letter for proposed tokenized ETF - Crypto Briefing",
-     "source": "Crypto Briefing",
-     "date": "Tue, 15 Dec 2026 15:50:24 GMT"
     }
    ],
    "source": "Google News"
@@ -800,6 +737,10 @@
    {
     "t": 1797351374657,
     "c6": 19
+   },
+   {
+    "t": 1797354077096,
+    "c6": 22
    }
   ],
   "XAUUSD": [
@@ -1410,6 +1351,10 @@
    {
     "t": 1797351374657,
     "c6": 10
+   },
+   {
+    "t": 1797354077096,
+    "c6": 0
    }
   ],
   "EURUSD": [
@@ -2020,6 +1965,10 @@
    {
     "t": 1797351374657,
     "c6": 45
+   },
+   {
+    "t": 1797354077096,
+    "c6": 0
    }
   ],
   "GER40": [
@@ -2630,6 +2579,10 @@
    {
     "t": 1797351374657,
     "c6": 15
+   },
+   {
+    "t": 1797354077096,
+    "c6": 0
    }
   ],
   "BTCUSD": [
@@ -3240,6 +3193,10 @@
    {
     "t": 1797351374657,
     "c6": 33
+   },
+   {
+    "t": 1797354077096,
+    "c6": 28
    }
   ],
   "AUDUSD": [
@@ -3849,6 +3806,10 @@
    },
    {
     "t": 1797351374657,
+    "c6": 0
+   },
+   {
+    "t": 1797354077096,
     "c6": 0
    }
   ]
