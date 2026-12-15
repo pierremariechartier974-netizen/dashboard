@@ -151,7 +151,7 @@ async function gerer(now, M1) {
         else rj = tr.mur && tr.maxFav >= Math.abs(tr.mur - tr.e) / R ? Math.abs(tr.mur - tr.e) / R : j.ferme >= tr.fin ? tr.dir * (j.prix_sortie - tr.e) / R : tr.be ? 0 : -1;
         r += j.part * rj; }
       const fin = { ...tr, clos: now, r: +r.toFixed(2) }; JOURNAL.push(fin); ETAT.ouverts = ETAT.ouverts.filter(x => x !== tr);
-      const tot = JOURNAL.reduce((a, x) => a + x.r, 0); let solde = ''; try { solde = ` · solde du compte ${fmt((await CAP.compte()).solde)} $`; } catch (e) { }
+      const CORR = lire(path.join('signals', 'intraday_corrections.json'), {}), tot = JOURNAL.reduce((a, x) => a + (CORR[x.id] ? CORR[x.id].r : x.r), 0); let solde = ''; try { solde = ` · solde du compte ${fmt((await CAP.compte()).solde)} $`; } catch (e) { }
       await tg(`🏁 OR ${tr.sens} ${fmt(tr.e)} clôturé : ${r >= 0 ? '+' : ''}${r.toFixed(2)}R (estimation ; plus haut atteint ${tr.maxFav.toFixed(1)}R)\nModule : ${JOURNAL.length} trade(s), total ${tot >= 0 ? '+' : ''}${tot.toFixed(1)}R${solde}`);
       sauver(`clôture ${r.toFixed(2)}R`);
     }
