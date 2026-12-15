@@ -1,0 +1,26 @@
+name: Entrées — backtest 2 ans (M1 Alpine, un job par actif et par décalage)
+on: workflow_dispatch
+permissions: { contents: read }
+jobs:
+  e:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    strategy:
+      fail-fast: false
+      matrix: { actif: [XAUUSD, EURUSD, GER40, BTCUSD, USOIL], dec: [0, 1, 2] }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - env:
+          CTRADER_CLIENT_ID: ${{ secrets.CTRADER_CLIENT_ID }}
+          CTRADER_CLIENT_SECRET: ${{ secrets.CTRADER_CLIENT_SECRET }}
+          CTRADER_ACCESS_TOKEN: ${{ secrets.CTRADER_ACCESS_TOKEN }}
+          CTRADER_REFRESH_TOKEN: ${{ secrets.CTRADER_REFRESH_TOKEN }}
+          JOURS: "730"
+          ACTIFS: ${{ matrix.actif }}
+        run: sleep $(( (${{ strategy.job-index }}) * 25 )); node verif/ct_donnees.js "" /tmp/ct.json
+      - env: { NOUVELLES: "3", DEC: "${{ matrix.dec }}" }
+        run: node --max-old-space-size=6500 verif/entrees_bt.js /tmp/ct.json > /tmp/rapport.txt && gzip -c /tmp/entrees.json > /tmp/e.json.gz
+      - uses: actions/upload-artifact@v4
+        with: { name: "e-${{ matrix.actif }}-${{ matrix.dec }}", path: /tmp/e.json.gz, retention-days: 7 }
