@@ -1,5 +1,5 @@
 {
- "le": 1797315975894,
+ "le": 1797318675115,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
@@ -7,10 +7,10 @@
    "pic_couverture": 1.0,
    "reference": "7 j",
    "titres_6h": 13,
-   "titres_24h": 82,
+   "titres_24h": 77,
    "escalade": 11,
-   "apaisement": 4,
-   "ton": 0.22,
+   "apaisement": 5,
+   "ton": 0.19,
    "sens_probable": 0,
    "titres": [
     {
@@ -39,15 +39,20 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.45,
+   "pic_couverture": 0.67,
    "reference": "7 j",
-   "titres_6h": 4,
+   "titres_6h": 6,
    "titres_24h": 44,
-   "escalade": 7,
+   "escalade": 8,
    "apaisement": 4,
-   "ton": 0.25,
+   "ton": 0.29,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "In rare move, Australia's central bank pares gold reserves as others buy - Aaj English TV",
+     "source": "Aaj English TV",
+     "date": "Tue, 15 Dec 2026 05:30:59 GMT"
+    },
     {
      "titre": "Viewpoint: Turning ‘gold standard science’ into lead: Trump’s war on science enters a dangerous new phase - Genetic Literacy Project",
      "source": "Genetic Literacy Project",
@@ -59,14 +64,9 @@
      "date": "Tue, 15 Dec 2026 04:00:00 GMT"
     },
     {
-     "titre": "Antilles Gets US Approval to Negotiate Cuba Gold Mine Stake Sale - Bloomberg",
-     "source": "Bloomberg",
-     "date": "Tue, 15 Dec 2026 02:47:00 GMT"
-    },
-    {
-     "titre": "Gold, golf and a grilling for Putin: Takeaways from Trump's G20 summit in Florida - Reuters",
-     "source": "Reuters",
-     "date": "Tue, 15 Dec 2026 02:01:04 GMT"
+     "titre": "Is gold still a safe haven? - The Globe and Mail",
+     "source": "The Globe and Mail",
+     "date": "Tue, 15 Dec 2026 02:48:01 GMT"
     }
    ],
    "source": "Google News"
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.6,
+   "pic_couverture": 0.63,
    "reference": "7 j",
-   "titres_6h": 20,
-   "titres_24h": 97,
-   "escalade": 41,
-   "apaisement": 17,
-   "ton": 0.35,
+   "titres_6h": 21,
+   "titres_24h": 96,
+   "escalade": 33,
+   "apaisement": 13,
+   "ton": 0.33,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "G20 summit opens with leaders divided on Ukraine war, international trade - Al Jazeera",
+     "titre": "Full speech: Putin tells G20 Ukraine war was not an ‘invasion’ - Al Jazeera",
      "source": "Al Jazeera",
-     "date": "Tue, 15 Dec 2026 06:06:34 GMT"
+     "date": "Tue, 15 Dec 2026 07:06:33 GMT"
     },
     {
      "titre": "Opinion | Ukraine’s ‘killing machine’ continues. Russia’s casualty count keeps rising. - The Washington Post",
      "source": "The Washington Post",
-     "date": "Tue, 15 Dec 2026 05:46:57 GMT"
+     "date": "Tue, 15 Dec 2026 06:58:08 GMT"
     },
     {
-     "titre": "Putin’s defense of Ukraine war gets heavy pushback at G20 - The Japan Times",
-     "source": "The Japan Times",
-     "date": "Tue, 15 Dec 2026 05:29:00 GMT"
+     "titre": "Ukraine War, Day 1,755: G20 Leaders Challenge Putin Over His Invasion of Ukraine - EA WorldView",
+     "source": "EA WorldView",
+     "date": "Tue, 15 Dec 2026 06:47:58 GMT"
     },
     {
-     "titre": "Trump Says Zelensky Also Must Help End Russia’s War in Ukraine: 6 outlets compared - NewsCord",
-     "source": "NewsCord",
-     "date": "Tue, 15 Dec 2026 05:22:31 GMT"
+     "titre": "Increased Pressure on Russian Energy Exports and Shadow Fleet - High North News",
+     "source": "High North News",
+     "date": "Tue, 15 Dec 2026 06:37:34 GMT"
     }
    ],
    "source": "Google News"
@@ -109,19 +109,24 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.37,
+   "pic_couverture": 0.47,
    "reference": "7 j",
-   "titres_6h": 4,
+   "titres_6h": 5,
    "titres_24h": 40,
    "escalade": 4,
    "apaisement": 0,
-   "ton": 0.29,
+   "ton": 0.31,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Miami summit highlights alignment between Azerbaijan and the US - Latest news from Azerbaijan",
-     "source": "Latest news from Azerbaijan",
-     "date": "Tue, 15 Dec 2026 05:38:23 GMT"
+     "titre": "Ukraine’s grain export crisis deepens - Splash247",
+     "source": "Splash247",
+     "date": "Tue, 15 Dec 2026 07:09:57 GMT"
+    },
+    {
+     "titre": "Wars are now easier to start and harder to end, and aid is disappearing. If this isn’t a global crisis, what is? - The Guardian",
+     "source": "The Guardian",
+     "date": "Tue, 15 Dec 2026 05:00:00 GMT"
     },
     {
      "titre": "G20 summit dominated by war and economic crisis - World Socialist Web Site",
@@ -132,11 +137,6 @@
      "titre": "Japan wants to turn empty oil storage facilities into an energy reserve for Asian countries - Українські Національні Новини (УНН)",
      "source": "Українські Національні Новини (УНН)",
      "date": "Tue, 15 Dec 2026 02:37:05 GMT"
-    },
-    {
-     "titre": "Carney calls for ‘fiscal discipline,’ AI guardrails at G20 summit in Miami - Lethbridge News Now",
-     "source": "Lethbridge News Now",
-     "date": "Tue, 15 Dec 2026 02:26:31 GMT"
     }
    ],
    "source": "Google News"
@@ -144,34 +144,34 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.69,
+   "pic_couverture": 0.8,
    "reference": "7 j",
-   "titres_6h": 13,
+   "titres_6h": 15,
    "titres_24h": 98,
-   "escalade": 8,
+   "escalade": 6,
    "apaisement": 0,
-   "ton": 0.21,
+   "ton": 0.17,
    "sens_probable": 0,
    "titres": [
     {
+     "titre": "Why Is Bitcoin So Low Right Now? - Coinpedia",
+     "source": "Coinpedia",
+     "date": "Tue, 15 Dec 2026 06:58:15 GMT"
+    },
+    {
+     "titre": "REGULATION | Nigeria Opens Virtual Asset Office to Coordinate Crypto Regulation - BitKE",
+     "source": "BitKE",
+     "date": "Tue, 15 Dec 2026 06:00:16 GMT"
+    },
+    {
      "titre": "Massachusetts Supreme Court upholds Kalshi sports betting ban - grafa.com",
      "source": "grafa.com",
-     "date": "Tue, 15 Dec 2026 04:30:26 GMT"
+     "date": "Tue, 15 Dec 2026 04:29:47 GMT"
     },
     {
      "titre": "Congress clears supersonic flight bill, targets $18 billion aviation market - Cryptopolitan",
      "source": "Cryptopolitan",
      "date": "Tue, 15 Dec 2026 04:08:36 GMT"
-    },
-    {
-     "titre": "Apple suspends developers who left Russia over EU crypto sanctions - news.lavx.hu",
-     "source": "news.lavx.hu",
-     "date": "Tue, 15 Dec 2026 04:00:49 GMT"
-    },
-    {
-     "titre": "Cryptocurrency ETFs Decline as Bitcoin Falls Below $46,000 This Morning, Nearly Halving in Value Year-to-Date - 富途牛牛",
-     "source": "富途牛牛",
-     "date": "Tue, 15 Dec 2026 03:49:17 GMT"
     }
    ],
    "source": "Google News"
@@ -179,24 +179,24 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 1.42,
+   "pic_couverture": 1.17,
    "reference": "7 j",
-   "titres_6h": 12,
-   "titres_24h": 66,
-   "escalade": 21,
-   "apaisement": 5,
-   "ton": 0.53,
+   "titres_6h": 10,
+   "titres_24h": 64,
+   "escalade": 19,
+   "apaisement": 4,
+   "ton": 0.56,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Why Are China’s Exports Booming Despite Trump’s Tariffs? What Is Beijing Selling To The World? | Explainers News - News18",
+     "source": "News18",
+     "date": "Tue, 15 Dec 2026 05:52:00 GMT"
+    },
     {
      "titre": "China's Xi rebukes protectionism after Trump praises tariffs - Transport Topics",
      "source": "Transport Topics",
      "date": "Tue, 15 Dec 2026 05:45:01 GMT"
-    },
-    {
-     "titre": "Xi Jinping Challenges Trump at G20, Positions China as Champion of Free Trade - Dainik Jagran MP CG",
-     "source": "Dainik Jagran MP CG",
-     "date": "Tue, 15 Dec 2026 04:55:43 GMT"
     },
     {
      "titre": "Housing cost savings risk going out the window under proposed tariffs - Property Council Australia",
@@ -769,6 +769,10 @@
    {
     "t": 1797315975894,
     "c6": 13
+   },
+   {
+    "t": 1797318675115,
+    "c6": 13
    }
   ],
   "XAUUSD": [
@@ -1327,6 +1331,10 @@
    {
     "t": 1797315975894,
     "c6": 4
+   },
+   {
+    "t": 1797318675115,
+    "c6": 6
    }
   ],
   "EURUSD": [
@@ -1885,6 +1893,10 @@
    {
     "t": 1797315975894,
     "c6": 20
+   },
+   {
+    "t": 1797318675115,
+    "c6": 21
    }
   ],
   "GER40": [
@@ -2443,6 +2455,10 @@
    {
     "t": 1797315975894,
     "c6": 4
+   },
+   {
+    "t": 1797318675115,
+    "c6": 5
    }
   ],
   "BTCUSD": [
@@ -3001,6 +3017,10 @@
    {
     "t": 1797315975894,
     "c6": 13
+   },
+   {
+    "t": 1797318675115,
+    "c6": 15
    }
   ],
   "AUDUSD": [
@@ -3559,6 +3579,10 @@
    {
     "t": 1797315975894,
     "c6": 12
+   },
+   {
+    "t": 1797318675115,
+    "c6": 10
    }
   ]
  }
