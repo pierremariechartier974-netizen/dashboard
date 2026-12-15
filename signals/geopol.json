@@ -1,18 +1,28 @@
 {
- "le": 1797332175613,
+ "le": 1797335176099,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
-   "niveau": "élevé",
-   "pic_couverture": 2.28,
+   "niveau": "normal",
+   "pic_couverture": 1.74,
    "reference": "7 j",
-   "titres_6h": 30,
-   "titres_24h": 94,
-   "escalade": 16,
-   "apaisement": 5,
-   "ton": 0.25,
-   "sens_probable": 1,
+   "titres_6h": 23,
+   "titres_24h": 93,
+   "escalade": 19,
+   "apaisement": 4,
+   "ton": 0.36,
+   "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Acting oil minister says country still selling oil despite US blockade - L'Orient Today",
+     "source": "L'Orient Today",
+     "date": "Tue, 15 Dec 2026 11:19:25 GMT"
+    },
+    {
+     "titre": "Iran’s Acting Oil Minister Says Country Still Selling Oil Despite US Blockade - ASHARQ AL-AWSAT English",
+     "source": "ASHARQ AL-AWSAT English",
+     "date": "Tue, 15 Dec 2026 11:02:22 GMT"
+    },
     {
      "titre": "Iran says 2 more oil tankers struck mines east of Hormuz - Muslim Network TV",
      "source": "Muslim Network TV",
@@ -22,16 +32,6 @@
      "titre": "Oil Tankers Resume Hormuz Transfers Despite Rising Security Risks - www.tokenpost.com",
      "source": "www.tokenpost.com",
      "date": "Tue, 15 Dec 2026 10:06:40 GMT"
-    },
-    {
-     "titre": "[MARKET ANALYSIS] Crude gives back overnight gains despite further Hormuz incidents; TTF underpinned after LNG tanker strike; gold back above USD 3,700/oz - Newsquawk",
-     "source": "Newsquawk",
-     "date": "Tue, 15 Dec 2026 10:03:00 GMT"
-    },
-    {
-     "titre": "Oil Tankers Return to Hormuz Transfer Hubs Despite Mounting Risks - Yahoo Finance",
-     "source": "Yahoo Finance",
-     "date": "Tue, 15 Dec 2026 09:45:00 GMT"
     }
    ],
    "source": "Google News"
@@ -39,71 +39,29 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.24,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 11,
-   "titres_24h": 47,
-   "escalade": 9,
-   "apaisement": 2,
-   "ton": 0.37,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Bitcoin bleeds below $44,000 as Gold holds $3,700 and G20 shakes markets - FXStreet",
-     "source": "FXStreet",
-     "date": "Tue, 15 Dec 2026 10:09:10 GMT"
-    },
-    {
-     "titre": "Romania renews demand for Russia to return its gold reserves - AzerNews",
-     "source": "AzerNews",
-     "date": "Tue, 15 Dec 2026 08:29:00 GMT"
-    },
-    {
-     "titre": "Gold Regains Its Shine With ₹1,098 Jump, Firm Demand Pushes MCX Futures To ₹1.26 Lakh - Free Press Journal",
-     "source": "Free Press Journal",
-     "date": "Tue, 15 Dec 2026 08:13:20 GMT"
-    },
-    {
-     "titre": "Historic Trilateral Summit: Xi, Trump, and Putin to Meet in Shenzhen Amidst Nuclear and Geopolitical Tensions - Vocal",
-     "source": "Vocal",
-     "date": "Tue, 15 Dec 2026 08:02:06 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.18,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 40,
-   "titres_24h": 98,
-   "escalade": 37,
-   "apaisement": 5,
-   "ton": 0.56,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Russian delegation arrives in Belarus for POW exchange with Ukraine - WCVB",
-     "source": "WCVB",
-     "date": "Tue, 15 Dec 2026 10:52:00 GMT"
-    },
-    {
-     "titre": "Ukraine catalogs Chinese Dsservo servos in two different Russian attack drones, yet none of the sanctions lists EP checked names the maker - Euromaidan Press",
-     "source": "Euromaidan Press",
-     "date": "Tue, 15 Dec 2026 10:43:03 GMT"
-    },
-    {
-     "titre": "G20 summit enters second day amid tensions over Russia's war in Ukraine - WCNC",
-     "source": "WCNC",
-     "date": "Tue, 15 Dec 2026 10:42:00 GMT"
-    },
-    {
-     "titre": "Ukraine’s Third Army Corps Downs 5,067 Russian Aerial Targets in November, Including First Upyr-K - UNITED24 Media",
-     "source": "UNITED24 Media",
-     "date": "Tue, 15 Dec 2026 10:41:51 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "GER40": {
@@ -113,9 +71,9 @@
    "reference": "7 j",
    "titres_6h": 9,
    "titres_24h": 43,
-   "escalade": 8,
+   "escalade": 7,
    "apaisement": 1,
-   "ton": 0.44,
+   "ton": 0.4,
    "sens_probable": 0,
    "titres": [
     {
@@ -143,35 +101,35 @@
   },
   "BTCUSD": {
    "nom": "BTC",
-   "niveau": "normal",
-   "pic_couverture": 1.66,
+   "niveau": "élevé",
+   "pic_couverture": 1.88,
    "reference": "7 j",
-   "titres_6h": 31,
+   "titres_6h": 35,
    "titres_24h": 97,
-   "escalade": 11,
+   "escalade": 12,
    "apaisement": 0,
-   "ton": 0.23,
-   "sens_probable": 0,
+   "ton": 0.26,
+   "sens_probable": -1,
    "titres": [
     {
-     "titre": "XRP near $0.74 puts spot ETF holdings and redemptions in focus - Crypto News",
-     "source": "Crypto News",
-     "date": "Tue, 15 Dec 2026 10:53:37 GMT"
+     "titre": "Crypto Hack Losses Hit Record $9.6 Billion in 2026, Up 149% From Year Earlier - bloomingbit",
+     "source": "bloomingbit",
+     "date": "Tue, 15 Dec 2026 11:12:34 GMT"
     },
     {
-     "titre": "Crypto Hack Losses Hit Record $9 Billion in 2026, North Korea Linked to 83% - CCN.com",
-     "source": "CCN.com",
-     "date": "Tue, 15 Dec 2026 10:47:16 GMT"
+     "titre": "Cathie Wood of Ark Invest Is Buying Anthropic and Selling Crypto ETFs. Here's What Crypto Investors Need to Know. - Nasdaq",
+     "source": "Nasdaq",
+     "date": "Tue, 15 Dec 2026 11:11:00 GMT"
     },
     {
-     "titre": "South Bristol votes to ban data centers, AI facilities and large crypto mining operations - Fingerlakes1.com",
-     "source": "Fingerlakes1.com",
-     "date": "Tue, 15 Dec 2026 10:30:38 GMT"
+     "titre": "Cynthia Lummis: Government 'Probably' Up to No Good on Bitcoin - CoinMarketCap",
+     "source": "CoinMarketCap",
+     "date": "Tue, 15 Dec 2026 11:00:00 GMT"
     },
     {
-     "titre": "Largest Crypto Exchange Hacks: 5 Thefts that Changed the Market - Incrypted",
-     "source": "Incrypted",
-     "date": "Tue, 15 Dec 2026 10:30:15 GMT"
+     "titre": "EU regulator urges crypto users to avoid unauthorized providers - TradingView",
+     "source": "TradingView",
+     "date": "Tue, 15 Dec 2026 10:57:55 GMT"
     }
    ],
    "source": "Google News"
@@ -179,34 +137,34 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 1.59,
+   "pic_couverture": 1.58,
    "reference": "7 j",
    "titres_6h": 14,
-   "titres_24h": 62,
-   "escalade": 16,
-   "apaisement": 7,
-   "ton": 0.33,
+   "titres_24h": 65,
+   "escalade": 17,
+   "apaisement": 8,
+   "ton": 0.3,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Could Trump’s India, Vietnam trade deals put pressure on China? - South China Morning Post",
+     "source": "South China Morning Post",
+     "date": "Tue, 15 Dec 2026 11:30:09 GMT"
+    },
+    {
+     "titre": "The big unknowns in Vietnam’s US trade deal: rates and rules - South China Morning Post",
+     "source": "South China Morning Post",
+     "date": "Tue, 15 Dec 2026 11:08:52 GMT"
+    },
+    {
+     "titre": "Textiles, apparel, gems and jewellery eye gains from US trade deal - Livemint",
+     "source": "Livemint",
+     "date": "Tue, 15 Dec 2026 10:15:21 GMT"
+    },
     {
      "titre": "G20 Leaders Focus on Ukraine and US Tariffs as China Concerns Take a Back Seat - JAPAN Forward",
      "source": "JAPAN Forward",
      "date": "Tue, 15 Dec 2026 10:01:16 GMT"
-    },
-    {
-     "titre": "Trump Announces Trade Deals With India and Vietnam, Easing Tariff Threats - The New York Times",
-     "source": "The New York Times",
-     "date": "Tue, 15 Dec 2026 09:21:45 GMT"
-    },
-    {
-     "titre": "China’s economy in 2027: Why stimulus alone won’t be enough - ThinkChina",
-     "source": "ThinkChina",
-     "date": "Tue, 15 Dec 2026 09:20:10 GMT"
-    },
-    {
-     "titre": "Morning Brief: Oracle's Q2 Earnings Beat Estimates; China Signals Bigger Fiscal Stimulus in 2027 as Domestic Activity Loses Momentum; Focus on G20 - www.christophe-barraud.com",
-     "source": "www.christophe-barraud.com",
-     "date": "Tue, 15 Dec 2026 09:01:14 GMT"
     }
    ],
    "source": "Google News"
@@ -793,6 +751,10 @@
    {
     "t": 1797332175613,
     "c6": 30
+   },
+   {
+    "t": 1797335176099,
+    "c6": 23
    }
   ],
   "XAUUSD": [
@@ -1375,6 +1337,10 @@
    {
     "t": 1797332175613,
     "c6": 11
+   },
+   {
+    "t": 1797335176099,
+    "c6": 0
    }
   ],
   "EURUSD": [
@@ -1957,6 +1923,10 @@
    {
     "t": 1797332175613,
     "c6": 40
+   },
+   {
+    "t": 1797335176099,
+    "c6": 0
    }
   ],
   "GER40": [
@@ -2538,6 +2508,10 @@
    },
    {
     "t": 1797332175613,
+    "c6": 9
+   },
+   {
+    "t": 1797335176099,
     "c6": 9
    }
   ],
@@ -3121,6 +3095,10 @@
    {
     "t": 1797332175613,
     "c6": 31
+   },
+   {
+    "t": 1797335176099,
+    "c6": 35
    }
   ],
   "AUDUSD": [
@@ -3702,6 +3680,10 @@
    },
    {
     "t": 1797332175613,
+    "c6": 14
+   },
+   {
+    "t": 1797335176099,
     "c6": 14
    }
   ]
