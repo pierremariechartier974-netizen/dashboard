@@ -1,0 +1,19 @@
+name: Rassembler les artefacts d'un run sur une branche
+on:
+  workflow_dispatch:
+    inputs:
+      run_id: { required: true }
+      branche: { required: true }
+permissions: { contents: write, actions: read }
+jobs:
+  r:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { run-id: "${{ inputs.run_id }}", github-token: "${{ github.token }}", path: /tmp/art }
+      - run: |
+          git config user.name scanner-sdo && git config user.email scanner-sdo@users.noreply.github.com
+          tar -C /tmp/art -cf /tmp/art.tar .
+          git checkout -q --orphan "${{ inputs.branche }}" && git rm -rq --cached . && cp /tmp/art.tar art.tar
+          git add art.tar && git commit -qm "artefacts du run ${{ inputs.run_id }}" && git push -qf origin "${{ inputs.branche }}"
