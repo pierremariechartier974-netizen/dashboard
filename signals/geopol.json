@@ -1,37 +1,37 @@
 {
- "le": 1797354077096,
+ "le": 1797356778524,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
-   "niveau": "normal",
-   "pic_couverture": 1.62,
+   "niveau": "élevé",
+   "pic_couverture": 1.84,
    "reference": "7 j",
-   "titres_6h": 22,
+   "titres_6h": 25,
    "titres_24h": 95,
-   "escalade": 28,
-   "apaisement": 5,
-   "ton": 0.42,
-   "sens_probable": 0,
+   "escalade": 31,
+   "apaisement": 4,
+   "ton": 0.5,
+   "sens_probable": 1,
    "titres": [
     {
-     "titre": "Iran defies US blockade, says oil exports continue - Daijiworld",
-     "source": "Daijiworld",
-     "date": "Tue, 15 Dec 2026 16:53:08 GMT"
+     "titre": "Trump's US-Cuba talks collapsed over 'extortion' demands | Exclusive - USA Today",
+     "source": "USA Today",
+     "date": "Tue, 15 Dec 2026 17:29:00 GMT"
     },
     {
-     "titre": "Drone attack strikes tanker near Iraq's Basra oil port, sources say - Reuters",
-     "source": "Reuters",
-     "date": "Tue, 15 Dec 2026 16:18:43 GMT"
+     "titre": "The New York Times. . Hunger is rising across Cuba under U.S. sanctions and a nearly year-long fuel blockade. Under pressure, the Cuban government has allowed pricey food markets to displace state-run food banks. Now a divide is emerging between ordinary Cubans and a new class of wealthy entrepreneurs. - Facebook",
+     "source": "Facebook",
+     "date": "Tue, 15 Dec 2026 17:10:04 GMT"
     },
     {
-     "titre": "Oil Falls Further as Global Surplus Prospects Outweigh Hormuz Risks - WSJ",
-     "source": "WSJ",
-     "date": "Tue, 15 Dec 2026 16:06:00 GMT"
+     "titre": "UK Hits Russia With New Sanctions Over Energy Cyberattack - Crude Oil Prices Today | OilPrice.com",
+     "source": "Crude Oil Prices Today | OilPrice.com",
+     "date": "Tue, 15 Dec 2026 17:00:00 GMT"
     },
     {
-     "titre": "Tankers returning to Hormuz oil transfer hubs despite attack risks - Bloomberg - TradingView",
-     "source": "TradingView",
-     "date": "Tue, 15 Dec 2026 15:40:40 GMT"
+     "titre": "‘Foreign’ oil tanker comes under drone attack in Iraq’s Basra port - US Muslims",
+     "source": "US Muslims",
+     "date": "Tue, 15 Dec 2026 16:52:32 GMT"
     }
    ],
    "source": "Google News"
@@ -53,62 +53,104 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 1.79,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 59,
+   "titres_24h": 94,
+   "escalade": 53,
+   "apaisement": 10,
+   "ton": 0.52,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "What Do Putin’s Controversial G20 Address—And Europe’s Rebukes—Mean For Russia-Ukraine War? - Forbes",
+     "source": "Forbes",
+     "date": "Tue, 15 Dec 2026 17:43:29 GMT"
+    },
+    {
+     "titre": "Von Der Leyen Challenges Putin: “Why Not Today?” On Ending Ukraine War: how 21 outlets framed it - NewsCord",
+     "source": "NewsCord",
+     "date": "Tue, 15 Dec 2026 17:22:45 GMT"
+    },
+    {
+     "titre": "With Each Pro-Russia Move by Trump, Ukrainians’ Faith in Talks Evaporates - The New York Times",
+     "source": "The New York Times",
+     "date": "Tue, 15 Dec 2026 17:12:43 GMT"
+    },
+    {
+     "titre": "Disrupting a deceptive recruitment operation - Anthropic",
+     "source": "Anthropic",
+     "date": "Tue, 15 Dec 2026 17:12:04 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 1.29,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 13,
+   "titres_24h": 57,
+   "escalade": 12,
+   "apaisement": 2,
+   "ton": 0.34,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Europe's Crisis: Fractured Sovereignty, Geopolitical Submission, and the Devastating Impact on the Population - Mexico Solidarity Media",
+     "source": "Mexico Solidarity Media",
+     "date": "Tue, 15 Dec 2026 16:00:00 GMT"
+    },
+    {
+     "titre": "IEA Warns: Skilled Labor Shortage Raises Energy Costs - Daily Beirut",
+     "source": "Daily Beirut",
+     "date": "Tue, 15 Dec 2026 15:26:18 GMT"
+    },
+    {
+     "titre": "Sweden weighs plan to shield homes from power price shocks - montelnews",
+     "source": "montelnews",
+     "date": "Tue, 15 Dec 2026 14:53:33 GMT"
+    },
+    {
+     "titre": "Electricity Is National Security: Government and Political World Must Decide on Nuclear Expansion - 조선일보",
+     "source": "조선일보",
+     "date": "Tue, 15 Dec 2026 14:36:17 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.51,
+   "pic_couverture": 1.71,
    "reference": "7 j",
-   "titres_6h": 28,
-   "titres_24h": 97,
-   "escalade": 15,
-   "apaisement": 0,
-   "ton": 0.25,
+   "titres_6h": 32,
+   "titres_24h": 98,
+   "escalade": 17,
+   "apaisement": 1,
+   "ton": 0.24,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Crypto hack losses hit $9.6B as Binance hacker dumps another $38M in ETH - Crypto News",
-     "source": "Crypto News",
-     "date": "Tue, 15 Dec 2026 16:30:00 GMT"
+     "titre": "SEC grants WisdomTree relief for ETF tokenization, opening door to $16T market - CoinDesk",
+     "source": "CoinDesk",
+     "date": "Tue, 15 Dec 2026 17:43:48 GMT"
     },
     {
-     "titre": "SEC Proposes Broker-Dealer Crypto Custody Rules: 20% and 2% Haircuts - Cryptonews",
-     "source": "Cryptonews",
-     "date": "Tue, 15 Dec 2026 16:07:14 GMT"
+     "titre": "FDIC Finalizes GENIUS Act Rule While SEC Proposes Crypto Updates to Broker-Dealer Rules, Outlines Plans for Tokenized Securities and Issues No-Action Letter - JD Supra",
+     "source": "JD Supra",
+     "date": "Tue, 15 Dec 2026 17:38:00 GMT"
     },
     {
-     "titre": "Hong Kong passes crypto tax exemptions for funds - Cryptonews",
-     "source": "Cryptonews",
-     "date": "Tue, 15 Dec 2026 16:06:59 GMT"
+     "titre": "SEC no-action letter opens the door for WisdomTree's tokenized 500-company ETF - The Block",
+     "source": "The Block",
+     "date": "Tue, 15 Dec 2026 17:38:00 GMT"
     },
     {
-     "titre": "Crypto Briefing launches a News API: crypto and stock news AI agents can read - Crypto Briefing",
-     "source": "Crypto Briefing",
-     "date": "Tue, 15 Dec 2026 15:51:05 GMT"
+     "titre": "Crypto News Today: Crypto Hacks Hit Record $9.6B, Bitcoin Falls Below $45K - CoinMarketCap",
+     "source": "CoinMarketCap",
+     "date": "Tue, 15 Dec 2026 17:29:26 GMT"
     }
    ],
    "source": "Google News"
@@ -116,15 +158,36 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 0.89,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 8,
+   "titres_24h": 65,
+   "escalade": 14,
+   "apaisement": 6,
+   "ton": 0.32,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "The New York Times. . Hunger is rising across Cuba under U.S. sanctions and a nearly year-long fuel blockade. Under pressure, the Cuban government has allowed pricey food markets to displace state-run food banks. Now a divide is emerging between ordinary Cubans and a new class of wealthy entrepreneurs. - Facebook",
+     "source": "Facebook",
+     "date": "Tue, 15 Dec 2026 17:10:04 GMT"
+    },
+    {
+     "titre": "Trump, Xi talks put US-China trade truce at centre of G20 summit - www.thecitizen.co.tz",
+     "source": "www.thecitizen.co.tz",
+     "date": "Tue, 15 Dec 2026 16:30:45 GMT"
+    },
+    {
+     "titre": "84% of leaders across the global south say Trump’s tariffs made the U.S. a worse economic partner - Fortune",
+     "source": "Fortune",
+     "date": "Tue, 15 Dec 2026 16:16:00 GMT"
+    },
+    {
+     "titre": "Australia plans to regulate container terminals - Inspenet",
+     "source": "Inspenet",
+     "date": "Tue, 15 Dec 2026 15:22:43 GMT"
+    }
+   ],
    "source": "Google News"
   }
  },
@@ -741,6 +804,10 @@
    {
     "t": 1797354077096,
     "c6": 22
+   },
+   {
+    "t": 1797356778524,
+    "c6": 25
    }
   ],
   "XAUUSD": [
@@ -1354,6 +1421,10 @@
    },
    {
     "t": 1797354077096,
+    "c6": 0
+   },
+   {
+    "t": 1797356778524,
     "c6": 0
    }
   ],
@@ -1969,6 +2040,10 @@
    {
     "t": 1797354077096,
     "c6": 0
+   },
+   {
+    "t": 1797356778524,
+    "c6": 59
    }
   ],
   "GER40": [
@@ -2583,6 +2658,10 @@
    {
     "t": 1797354077096,
     "c6": 0
+   },
+   {
+    "t": 1797356778524,
+    "c6": 13
    }
   ],
   "BTCUSD": [
@@ -3197,6 +3276,10 @@
    {
     "t": 1797354077096,
     "c6": 28
+   },
+   {
+    "t": 1797356778524,
+    "c6": 32
    }
   ],
   "AUDUSD": [
@@ -3811,6 +3894,10 @@
    {
     "t": 1797354077096,
     "c6": 0
+   },
+   {
+    "t": 1797356778524,
+    "c6": 8
    }
   ]
  }
