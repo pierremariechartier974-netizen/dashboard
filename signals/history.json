@@ -2519,5 +2519,179 @@
   "tp1_pris": false,
   "tp2_pris": false,
   "stop_courant": 25266.1
+ },
+ {
+  "cle": "BTCUSD|-1|45519",
+  "t": 1797360300000,
+  "symbole": "BTCUSD",
+  "sens": "VENTE",
+  "entree": 45231,
+  "stop": 46459,
+  "tp1": 44003,
+  "tp2": 41547,
+  "tp3": 41547,
+  "cible3": "liquidité",
+  "lots": 0.04,
+  "zone": [
+   45519,
+   46403
+  ],
+  "fib": {
+   "tf": "H1",
+   "f618": 45531,
+   "f764": 45753,
+   "f786": 45787,
+   "f886": 45939
+  },
+  "fvg": null,
+  "decalage": 0,
+  "confirmations": [
+   "Zone flip H1 45 519 – 46 403 (4/5)",
+   "Fibonacci",
+   "tendance alignée",
+   "biais macro"
+  ],
+  "indicateurs": [
+   "Nasdaq 100 +0,10 % sur 1 h, corrélation 0,49 : neutre",
+   "S&P 500 +0,12 % sur 1 h, corrélation 0,49 : neutre",
+   "DXY -0,07 % sur 1 h, corrélation -0,02 : lien faible en ce moment"
+  ],
+  "v": 10,
+  "variables": {
+   "vpin_eleve": 0,
+   "flux_aligne": 0,
+   "flux_contre": 1,
+   "zone_h4": 0,
+   "zone_h1_h4": 0,
+   "zone_fraiche": 0,
+   "zone_fvg": 0,
+   "zone_fib": 1,
+   "htf_aligne": 1,
+   "htf_contre": 0,
+   "ema50_h1_aligne": 1,
+   "ema200_h1_aligne": 1,
+   "inter_aligne": 0,
+   "inter_contre": 0,
+   "biais_macro_aligne": 1,
+   "gamma_confluence": 0,
+   "achat": 0,
+   "zone_flip": 1
+  },
+  "etoiles": 4,
+  "fenetre": "session de New York",
+  "compte": "Alpine 5 000 $",
+  "usd": 50,
+  "fin_veille": 1797372000000,
+  "type": "ZONE",
+  "source": "Capital.com",
+  "epic": "BTCUSD",
+  "liq": [
+   {
+    "name": "PDH",
+    "p": 47995
+   },
+   {
+    "name": "PDL",
+    "p": 45029
+   },
+   {
+    "name": "PWH",
+    "p": 51063
+   },
+   {
+    "name": "PWL",
+    "p": 45629
+   },
+   {
+    "name": "AH",
+    "p": 45861
+   },
+   {
+    "name": "AL",
+    "p": 43635
+   },
+   {
+    "name": "EQH",
+    "p": 47271
+   }
+  ],
+  "atr": 559.5206801111797,
+  "obstacles": [
+   {
+    "p": 44427,
+    "n": "demand H4",
+    "zone": 1,
+    "majeur": true
+   },
+   {
+    "p": 45029,
+    "n": "PDL"
+   },
+   {
+    "p": 43635,
+    "n": "AL"
+   },
+   {
+    "p": 45000,
+    "n": "mur gamma S1"
+   },
+   {
+    "p": 44000,
+    "n": "mur gamma S2"
+   },
+   {
+    "p": 40000,
+    "n": "mur gamma S3"
+   },
+   {
+    "p": 45166,
+    "n": "demand M15",
+    "zone": 1,
+    "majeur": false
+   },
+   {
+    "p": 44092,
+    "n": "demand M15",
+    "zone": 1,
+    "majeur": false
+   }
+  ],
+  "eurusd": 1.07712,
+  "gestion": "suivi",
+  "be_r": 1,
+  "cibles": [
+   {
+    "p": 41547,
+    "n": "sortie complète (IV haute)",
+    "rr": 3
+   }
+  ],
+  "risque_facteur": 0.5,
+  "frais": {
+   "spread": 50,
+   "prime": 113.2,
+   "r": 0.092
+  },
+  "obstacle_test": {
+   "n": "demand H4",
+   "p": 44427,
+   "rr": 0.65
+  },
+  "iv_haute": {
+   "iv": 70.33,
+   "mediane": 39.3
+  },
+  "t_potentiel": 1797358524741,
+  "confirme": {
+   "m1": true,
+   "m3": true,
+   "m5": true
+  },
+  "statut": "ouvert",
+  "etapes": 0,
+  "stop_initial": 46459,
+  "tp1_pris": false,
+  "tp2_pris": false,
+  "stop_courant": 46459
  }
 ]
