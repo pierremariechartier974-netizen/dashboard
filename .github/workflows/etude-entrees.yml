@@ -1,0 +1,29 @@
+name: Étude des manières d'entrer (12 mois, M1 Alpine)
+on:
+  workflow_dispatch:
+    inputs:
+      jours: { default: "365" }
+permissions: { contents: write }
+jobs:
+  e:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - env:
+          CTRADER_CLIENT_ID: ${{ secrets.CTRADER_CLIENT_ID }}
+          CTRADER_CLIENT_SECRET: ${{ secrets.CTRADER_CLIENT_SECRET }}
+          CTRADER_ACCESS_TOKEN: ${{ secrets.CTRADER_ACCESS_TOKEN }}
+          CTRADER_REFRESH_TOKEN: ${{ secrets.CTRADER_REFRESH_TOKEN }}
+          JOURS: ${{ inputs.jours }}
+          ACTIFS: XAUUSD,EURUSD,GER40,BTCUSD,USOIL
+        run: node verif/ct_donnees.js "" /tmp/ct.json
+      - run: node --max-old-space-size=6500 verif/entrees_bt.js /tmp/ct.json
+      - name: Résultats bruts sur une branche à part (données de marché)
+        run: |
+          git config user.name scanner-sdo && git config user.email scanner-sdo@users.noreply.github.com
+          gzip -c /tmp/entrees.json > /tmp/entrees.json.gz
+          git checkout -q --orphan etude-entrees && git rm -rq --cached . && cp /tmp/entrees.json.gz entrees.json.gz
+          git add entrees.json.gz && git commit -qm "étude des entrées" && git push -qf origin etude-entrees
