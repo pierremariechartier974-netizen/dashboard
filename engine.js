@@ -44,6 +44,13 @@ var ENGINE = (function () {
     AUDUSD: [['DXY', -1], ['SPX', 1], ['US10Y', 0]]
   };
   var NOMS = { DXY: 'DXY', US10Y: 'Taux 10 ans US', SPX: 'S&P 500', NDX: 'Nasdaq 100', VIX: 'VIX' };
+  /* kill zones à l'heure locale des places (heure d'hiver / d'été gérée) : Londres 8 h – 11 h (Europe/London), New York 7 h – 10 h (America/New_York).
+     En hiver : 12 h – 15 h et 16 h – 19 h à La Réunion ; en été : 11 h – 14 h et 15 h – 18 h. */
+  var KZDEF = [{ cle: 'londres', nom: 'Londres', tz: 'Europe/London', h: 8, fin: 11 }, { cle: 'us', nom: 'New York', tz: 'America/New_York', h: 7, fin: 10 }];
+  function heureLocale(t, tz) { var p = new Intl.DateTimeFormat('en-GB', { timeZone: tz, hour: '2-digit', minute: '2-digit', hour12: false }).formatToParts(new Date(t)), g = function (k) { return +p.find(function (x) { return x.type === k; }).value; }; return (g('hour') % 24) * 60 + g('minute'); }
+  function killzones(t) { var o = { londres: false, us: false, avant: null };
+    KZDEF.forEach(function (k) { var m = heureLocale(t, k.tz); if (m >= k.h * 60 && m < k.fin * 60) o[k.cle] = true; if (m >= k.h * 60 - 15 && m < k.h * 60) o.avant = { nom: k.nom, dans: k.h * 60 - m }; });
+    var wd = new Date(t).getUTCDay(); if (wd === 0 || wd === 6) { o.londres = o.us = false; o.avant = null; } return o; }
   function idxAt(B, t) { var lo = 0, hi = B.length - 1, r = -1; while (lo <= hi) { var m = (lo + hi) >> 1; if (B[m].t <= t) { r = m; lo = m + 1; } else hi = m - 1; } return r; }
   function rets(B, a, b) { var o = {}; for (var i = Math.max(1, a); i <= b; i++) o[B[i].t] = Math.log(B[i].c / B[i - 1].c); return o; }
   function corr(A, Bm) { var xs = [], ys = []; for (var k in A) if (k in Bm) { xs.push(A[k]); ys.push(Bm[k]); } var n = xs.length; if (n < 60) return null; var mx = 0, my = 0, i; for (i = 0; i < n; i++) { mx += xs[i]; my += ys[i]; } mx /= n; my /= n; var sxy = 0, sxx = 0, syy = 0; for (i = 0; i < n; i++) { sxy += (xs[i] - mx) * (ys[i] - my); sxx += (xs[i] - mx) * (xs[i] - mx); syy += (ys[i] - my) * (ys[i] - my); } return sxx && syy ? sxy / Math.sqrt(sxx * syy) : null; }
@@ -185,7 +192,7 @@ var ENGINE = (function () {
   function findSetups(m5, sd, ctx) {
     var why = [], cands = [], n = m5.length, W = 24, aH1 = sd.atr, aD = sd.atrD, P = m5[n - 1].c, minRR = ctx.minRR || 2;
     var walls = ctx.walls || [], mb = ctx.mb || 0, hbias = ctx.bias4 || ctx.bias1 || 0;
-    var hr = ctx.hourReunion;
+    var hr = ctx.hourReunion, KZ = killzones(m5.length ? m5[m5.length - 1].t + 3e5 : Date.now());
     /* après la session asiatique (Londres, New York), le haut et le bas asiatiques deviennent des zones de réaction */
     var asie = {}, zones = sd.zones.slice();
     sd.liq.forEach(function (q) { if (q.name === 'AH' || q.name === 'AL') asie[q.name] = q.p; });
@@ -273,7 +280,7 @@ var ENGINE = (function () {
         achat: dir > 0 ? 1 : 0, zone_h4: zone.tf === 'H4' ? 1 : 0, zone_fraiche: zone.fresh ? 1 : 0, zone_fvg: zone.fvg ? 1 : 0, zone_h1_h4: zone.multi ? 1 : 0, zone_qualite: zone.q || 0,
         sweep: liq ? 1 : 0, sweep_asie: /^A[HL]$/.test(lt) ? 1 : 0, sweep_jour: /^PD[HL]$/.test(lt) ? 1 : 0, sweep_semaine: /^PW[HL]$/.test(lt) ? 1 : 0, sweep_eq: /^EQ[HL]$/.test(lt) ? 1 : 0,
         fvg_m5: fvg ? 1 : 0, htf_aligne: hbias === dir ? 1 : 0, htf_contre: hbias === -dir ? 1 : 0, biais_macro_aligne: mb * dir >= 0.35 ? 1 : 0, gamma_confluence: gw ? 1 : 0,
-        kz_londres: hr >= 11 && hr < 14 ? 1 : 0, kz_us: hr >= 16 && hr < 19 ? 1 : 0, stop_atr: risk / aH1, vol_jour_pct: aD / P * 100,
+        kz_londres: KZ.londres ? 1 : 0, kz_us: KZ.us ? 1 : 0, stop_atr: risk / aH1, vol_jour_pct: aD / P * 100,
         penetration: dir > 0 ? (zone.hi - exP) / Math.max(1e-9, zone.hi - zone.lo) : (exP - zone.lo) / Math.max(1e-9, zone.hi - zone.lo), nb_confirmations: extra.length,
         session_asie: hr >= 4 && hr < 11 ? 1 : 0, rsi_m5_extreme: rExt ? 1 : 0, rsi_divergence: rDiv ? 1 : 0, rsi_h1_pullback: iH.pull ? 1 : 0, ema50_h1_aligne: iH.e50 ? 1 : 0,
         ema200_h1_aligne: iH.e200 ? 1 : 0, ema20_50_aligne: iH.x ? 1 : 0, ema50_h4_pente: iH.slope ? 1 : 0, ema_dans_zone: iH.inz ? 1 : 0,
@@ -392,6 +399,6 @@ var ENGINE = (function () {
   function featureVector(f) { return FEATS.map(function (k) { return +f[k] || 0; }); }
   function predict(model, f) { if (!model || !model.poids) return null; var vars = model.variables || FEATS, z = model.biais; for (var i = 0; i < vars.length; i++) z += model.poids[i] * (((+f[vars[i]] || 0) - model.moyenne[i]) / (model.ecart[i] || 1)); return isFinite(z) ? 1 / (1 + Math.exp(-z)) : null; }
 
-  return { htf: htf, passes: passes, DEFAULT_RULES: DEFAULT_RULES, FEATVER: FEATVER, rsiSeries: rsiSeries, lastBOS: lastBOS, findSetups: findSetups, simulate: simulate, FEATS: FEATS, featureVector: featureVector, predict: predict, intermarket: intermarket, etoiles: etoiles, facteurRisque: facteurRisque, fibCheck: fibCheck, fvgZoneHTF: fvgZoneHTF, bucket: bucket, analyze15: analyze15, vpin: vpin, sorties: sorties, liqProche: liqProche, obstacleMajeur: obstacleMajeur, variantesLiquidite: variantesLiquidite, DRIVERS: DRIVERS, NOMS: NOMS, idxAt: idxAt, zmove: zmove };
+  return { htf: htf, passes: passes, DEFAULT_RULES: DEFAULT_RULES, FEATVER: FEATVER, rsiSeries: rsiSeries, lastBOS: lastBOS, findSetups: findSetups, simulate: simulate, FEATS: FEATS, featureVector: featureVector, predict: predict, intermarket: intermarket, etoiles: etoiles, facteurRisque: facteurRisque, fibCheck: fibCheck, fvgZoneHTF: fvgZoneHTF, bucket: bucket, analyze15: analyze15, vpin: vpin, sorties: sorties, liqProche: liqProche, obstacleMajeur: obstacleMajeur, variantesLiquidite: variantesLiquidite, DRIVERS: DRIVERS, NOMS: NOMS, idxAt: idxAt, zmove: zmove, killzones: killzones };
 })();
 if (typeof module !== 'undefined') module.exports = ENGINE;
