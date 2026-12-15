@@ -1,37 +1,37 @@
 {
- "le": 1797340729379,
+ "le": 1797343270257,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
-   "niveau": "élevé",
-   "pic_couverture": 2.05,
+   "niveau": "normal",
+   "pic_couverture": 1.74,
    "reference": "7 j",
-   "titres_6h": 27,
-   "titres_24h": 94,
+   "titres_6h": 23,
+   "titres_24h": 96,
    "escalade": 23,
-   "apaisement": 4,
+   "apaisement": 3,
    "ton": 0.43,
-   "sens_probable": 1,
+   "sens_probable": 0,
    "titres": [
+    {
+     "titre": "'We Have Oil and We Sell It': Iran Pushes Back Against Scott Bessent's Zero-Revenue Claim, Moves to Break - Benzinga",
+     "source": "Benzinga",
+     "date": "Tue, 15 Dec 2026 13:34:49 GMT"
+    },
+    {
+     "titre": "Iran’s Acting Oil Minister Says Country Still Selling Oil despite US Blockade - EnergyNow.com",
+     "source": "EnergyNow.com",
+     "date": "Tue, 15 Dec 2026 13:25:04 GMT"
+    },
     {
      "titre": "Iran insists it is still selling oil as U.S. officials say Tehran has \"no oil on the water\" - International Business Times",
      "source": "International Business Times",
      "date": "Tue, 15 Dec 2026 13:08:48 GMT"
     },
     {
-     "titre": "Iran says oil sales continue despite US blockade - Egyptian Gazette",
-     "source": "Egyptian Gazette",
-     "date": "Tue, 15 Dec 2026 12:24:38 GMT"
-    },
-    {
-     "titre": "Iran Says It Still Sells Oil Despite Blockade - Garowe Online",
-     "source": "Garowe Online",
-     "date": "Tue, 15 Dec 2026 12:23:23 GMT"
-    },
-    {
-     "titre": "Ukrainian Defense Forces strike oil pumping station in Russia’s Tambov region and radar in Crimea - Ukrinform",
-     "source": "Ukrinform",
-     "date": "Tue, 15 Dec 2026 12:10:00 GMT"
+     "titre": "Oil prices extend decline as Hormuz flows remain resilient - Transport Topics",
+     "source": "Transport Topics",
+     "date": "Tue, 15 Dec 2026 13:03:38 GMT"
     }
    ],
    "source": "Google News"
@@ -39,139 +39,76 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.15,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 10,
-   "titres_24h": 45,
-   "escalade": 11,
-   "apaisement": 2,
-   "ton": 0.43,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "India weighs copper producers’ requests for import tariffs, source and documents say - Mining.com",
-     "source": "Mining.com",
-     "date": "Tue, 15 Dec 2026 12:38:54 GMT"
-    },
-    {
-     "titre": "Middle East’s second-largest Arab economy rolls out $13 million in aid to six nations amid accusations of fuelling a civil war in a gold-rich African country - Business Insider Africa",
-     "source": "Business Insider Africa",
-     "date": "Tue, 15 Dec 2026 11:27:24 GMT"
-    },
-    {
-     "titre": "🎥Gold, golf and grilling Putin: Day 1 of Trump's G20 Summit - Hays Post",
-     "source": "Hays Post",
-     "date": "Tue, 15 Dec 2026 11:03:49 GMT"
-    },
-    {
-     "titre": "Beijing’s nuclear arsenal gap derails Trump’s ambitious US-Russia-China arms control push - Social News XYZ",
-     "source": "Social News XYZ",
-     "date": "Tue, 15 Dec 2026 10:40:40 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.2,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 40,
-   "titres_24h": 95,
-   "escalade": 34,
-   "apaisement": 5,
-   "ton": 0.56,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Largest prisoner exchange of Ukraine war begins - Yahoo",
-     "source": "Yahoo",
-     "date": "Tue, 15 Dec 2026 13:03:50 GMT"
-    },
-    {
-     "titre": "EU Targets Russia’s Starlink Rival That Could Enable Remote Drone Control Over Ukraine - UNITED24 Media",
-     "source": "UNITED24 Media",
-     "date": "Tue, 15 Dec 2026 12:54:31 GMT"
-    },
-    {
-     "titre": "Trump chides world leaders at G20 dinner as U.S. officials enjoy warm drink with Putin’s top diplomat - NBC News",
-     "source": "NBC News",
-     "date": "Tue, 15 Dec 2026 12:35:23 GMT"
-    },
-    {
-     "titre": "Ukraine and Russia to execute largest prisoner swap of the war in U.S.-brokered deal - NBC News",
-     "source": "NBC News",
-     "date": "Tue, 15 Dec 2026 12:32:21 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.98,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 10,
-   "titres_24h": 52,
-   "escalade": 8,
-   "apaisement": 2,
-   "ton": 0.27,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Russia is open to peace with Ukraine, Putin tells G20 leaders - Global News",
-     "source": "Global News",
-     "date": "Tue, 15 Dec 2026 12:33:02 GMT"
-    },
-    {
-     "titre": "Mark Carney set to wrap up G20 summit with AI discussion - Global News",
-     "source": "Global News",
-     "date": "Tue, 15 Dec 2026 12:22:08 GMT"
-    },
-    {
-     "titre": "Poland–Germany industrial output gap widens - CEO Magazyn",
-     "source": "CEO Magazyn",
-     "date": "Tue, 15 Dec 2026 11:44:41 GMT"
-    },
-    {
-     "titre": "Xi Jinping discusses Russia-Ukraine war with French and UK leaders at G20 summit - RBC-Ukraine",
-     "source": "RBC-Ukraine",
-     "date": "Tue, 15 Dec 2026 11:30:48 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "BTCUSD": {
    "nom": "BTC",
-   "niveau": "normal",
-   "pic_couverture": 1.67,
+   "niveau": "élevé",
+   "pic_couverture": 2.21,
    "reference": "7 j",
-   "titres_6h": 31,
+   "titres_6h": 41,
    "titres_24h": 97,
-   "escalade": 14,
-   "apaisement": 0,
-   "ton": 0.29,
-   "sens_probable": 0,
+   "escalade": 13,
+   "apaisement": 1,
+   "ton": 0.21,
+   "sens_probable": -1,
    "titres": [
     {
-     "titre": "Bitcoin Holders Move $39 Billion Out of Addresses Vulnerable… - Longbridge",
-     "source": "Longbridge",
-     "date": "Tue, 15 Dec 2026 12:48:00 GMT"
+     "titre": "21shares Announces Name and Ticker Change for Its Flagship U.S. Spot Bitcoin ETF to 21shares Bitcoin ETF (TBIT) - The Manila Times",
+     "source": "The Manila Times",
+     "date": "Tue, 15 Dec 2026 13:47:30 GMT"
     },
     {
-     "titre": "Current price of Bitcoin for Dec. 15, 2026 - Fortune",
-     "source": "Fortune",
-     "date": "Tue, 15 Dec 2026 12:00:00 GMT"
+     "titre": "OKX Halts Tokenized ETF Perpetuals Trading and Liquidations for Dividend Adjustments - CCN.com",
+     "source": "CCN.com",
+     "date": "Tue, 15 Dec 2026 13:47:17 GMT"
     },
     {
-     "titre": "Crypto's Weakest Link in 2026 Was People. What Will Stop the Next Big Hack? - BeInCrypto",
-     "source": "BeInCrypto",
-     "date": "Tue, 15 Dec 2026 11:44:32 GMT"
+     "titre": "Bitcoin Could Bottom Near $39,000 Before Staging 2027 Recovery, Bitfinex Says - Bitcoin News",
+     "source": "Bitcoin News",
+     "date": "Tue, 15 Dec 2026 13:36:01 GMT"
     },
     {
-     "titre": "Crypto: 24 US States Sue the CFTC Over Predictive Markets - Cointribune",
-     "source": "Cointribune",
-     "date": "Tue, 15 Dec 2026 11:35:00 GMT"
+     "titre": "Chainlink brings real-time NYSE stock and ETF data to 70+ blockchains - The Block",
+     "source": "The Block",
+     "date": "Tue, 15 Dec 2026 13:31:00 GMT"
     }
    ],
    "source": "Google News"
@@ -179,13 +116,13 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 1.46,
+   "pic_couverture": 1.36,
    "reference": "7 j",
-   "titres_6h": 13,
-   "titres_24h": 64,
+   "titres_6h": 12,
+   "titres_24h": 65,
    "escalade": 15,
-   "apaisement": 7,
-   "ton": 0.32,
+   "apaisement": 6,
+   "ton": 0.36,
    "sens_probable": 0,
    "titres": [
     {
@@ -194,14 +131,14 @@
      "date": "Tue, 15 Dec 2026 12:38:54 GMT"
     },
     {
-     "titre": "US lawmakers to impose sanctions on China over arbitrary detention of American citizens - Dailyhunt",
-     "source": "Dailyhunt",
-     "date": "Tue, 15 Dec 2026 11:54:40 GMT"
-    },
-    {
      "titre": "‘Bonkers’: China criticises the US’ tariffs and restrictive trade - News24",
      "source": "News24",
      "date": "Tue, 15 Dec 2026 11:54:37 GMT"
+    },
+    {
+     "titre": "US lawmakers to impose sanctions on China over arbitrary detention of American citizens - ANI News",
+     "source": "ANI News",
+     "date": "Tue, 15 Dec 2026 11:44:00 GMT"
     },
     {
      "titre": "Could Trump’s India, Vietnam trade deals put pressure on China? - South China Morning Post",
@@ -805,6 +742,10 @@
    {
     "t": 1797340729379,
     "c6": 27
+   },
+   {
+    "t": 1797343270257,
+    "c6": 23
    }
   ],
   "XAUUSD": [
@@ -1399,6 +1340,10 @@
    {
     "t": 1797340729379,
     "c6": 10
+   },
+   {
+    "t": 1797343270257,
+    "c6": 0
    }
   ],
   "EURUSD": [
@@ -1993,6 +1938,10 @@
    {
     "t": 1797340729379,
     "c6": 40
+   },
+   {
+    "t": 1797343270257,
+    "c6": 0
    }
   ],
   "GER40": [
@@ -2587,6 +2536,10 @@
    {
     "t": 1797340729379,
     "c6": 10
+   },
+   {
+    "t": 1797343270257,
+    "c6": 0
    }
   ],
   "BTCUSD": [
@@ -3181,6 +3134,10 @@
    {
     "t": 1797340729379,
     "c6": 31
+   },
+   {
+    "t": 1797343270257,
+    "c6": 41
    }
   ],
   "AUDUSD": [
@@ -3775,6 +3732,10 @@
    {
     "t": 1797340729379,
     "c6": 13
+   },
+   {
+    "t": 1797343270257,
+    "c6": 12
    }
   ]
  }
