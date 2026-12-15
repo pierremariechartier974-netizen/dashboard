@@ -92,25 +92,33 @@ async function entrer(s, now) {
   /* garde-fous : compte démo Test Olinvest uniquement */
   const acc = await CAP.compte();
   if (!CAP.estDemo() || String(acc.id) !== String(C.capital_compte_id)) { await tg(`⛔ Refus : le compte actif n'est pas Test Olinvest (${acc.id}). Aucun ordre passé.`); return null; }
-  const mk = await CAP.marche(epic), px = s.dir > 0 ? mk.offer : mk.bid, risque = acc.solde * (C.risque_pct || 1) / 100;
-  const T = await CAP.taille(epic, risque, DIST + (mk.prime || 0), 1); if (!(T.taille >= T.min)) return refus(`taille trop petite (${T.taille})`);
+  let D = DIST, mk, px, risque, T, t1, t2, t3, sl, r1, r5, mur, jambes = [];
+  for (let essai = 0; essai < 2; essai++) { let reessai = false;
+  mk = await CAP.marche(epic); px = s.dir > 0 ? mk.offer : mk.bid; risque = acc.solde * (C.risque_pct || 1) / 100;
+  T = await CAP.taille(epic, risque, D + (mk.prime || 0), 1); if (!(T.taille >= T.min)) return refus(`taille trop petite (${T.taille})`);
   const pas = T.step || T.min, arr = x => +(Math.floor(x / pas + 1e-9) * pas).toFixed(6);
-  let t1 = arr(T.taille * C.gestion.p1), t2 = arr(T.taille * C.gestion.p2), t3 = +(T.taille - t1 - t2).toFixed(6);
+  t1 = arr(T.taille * C.gestion.p1); t2 = arr(T.taille * C.gestion.p2); t3 = +(T.taille - t1 - t2).toFixed(6);
   if (t1 < T.min || t3 < T.min) { t1 = 0; t2 = arr(T.taille * 0.6); t3 = +(T.taille - t2).toFixed(6); } /* trop petit pour 3 morceaux : 60 % / 40 % */
-  const sl = +(px - s.dir * DIST).toFixed(2), r1 = +(px + s.dir * DIST).toFixed(2), r5 = +(px + s.dir * C.gestion.r2 * DIST).toFixed(2);
-  const mur = s.murs.find(m => Math.abs(m - px) >= C.gestion.r2 * DIST);
-  const jambes = [];
+  sl = +(px - s.dir * D).toFixed(2), r1 = +(px + s.dir * D).toFixed(2), r5 = +(px + s.dir * C.gestion.r2 * D).toFixed(2);
+  mur = s.murs.find(m => Math.abs(m - px) >= C.gestion.r2 * D);
+  jambes = [];
   for (const [part, taille, tp, nom] of [[C.gestion.p1, t1, r1, '1R'], [C.gestion.p2, t2, r5, '5R'], [1 - C.gestion.p1 - C.gestion.p2, t3, mur ? +mur.toFixed(2) : undefined, mur ? 'mur' : 'libre']]) {
     if (!(taille > 0)) continue;
     try { const c = await CAP.ouvrir(epic, sens, taille, sl, tp); const id = c.affectedDeals && c.affectedDeals[0] ? c.affectedDeals[0].dealId : c.dealId;
       if (c.dealStatus !== 'ACCEPTED' || !id) { await tg(`⚠️ Ordre ${nom} refusé : ${c.reason || c.dealStatus}`); continue; }
       jambes.push({ nom, part, taille, tp: tp ?? null, dealId: id, niveau: +c.level || px, garanti: !!c.garanti });
-    } catch (e) { await tg(`⚠️ Ordre ${nom} en échec : ${e.message}`); }
+    } catch (e) { const mm = /stoploss\.(minvalue|maxvalue): ([\d.]+)/.exec(e.message);
+      /* distance minimale du stop imposée par Capital.com (stop garanti) : on élargit juste ce qu'il faut et on recalcule la taille (même risque en $) */
+      if (mm && !jambes.length && essai === 0) { const D2 = +(Math.abs(+mm[2] - px) + 0.2).toFixed(2);
+        if (D2 <= 1.6 * DIST) { console.error(`[intraday] stop minimum Capital.com ${mm[2]} : stop élargi à ${D2} $`); D = D2; reessai = true; break; }
+        await tg(`⚠️ Ordre refusé : Capital.com impose un stop d'au moins ${fmt(D2)} $ (plus de 1,6 × ${DIST} $). Trade abandonné.`); return null; }
+      await tg(`⚠️ Ordre ${nom} en échec : ${e.message}`); }
   }
+    if (!reessai) break; }
   if (!jambes.length) return null;
-  const e = jambes[0].niveau, tr = { id: `${s.t}|${sens}`, t: now, sens, dir: s.dir, e, sl, r1, r5, mur: mur ?? null, fin: now + 8 * 36e5, jambes, be: false, tp5: false, maxFav: 0, zone: s.zone, nconf: s.nconf, risque: +risque.toFixed(2), taille: T.taille, spread: mk.spread };
+  const e = jambes[0].niveau, tr = { id: `${s.t}|${sens}`, t: now, sens, dir: s.dir, e, sl, r1, r5, mur: mur ?? null, fin: now + 8 * 36e5, jambes, be: false, tp5: false, maxFav: 0, zone: s.zone, nconf: s.nconf, risque: +risque.toFixed(2), taille: T.taille, spread: mk.spread, R: D };
   ETAT.ouverts.push(tr); ETAT.zones_prises[cleZ] = now; ETAT.derniere_entree = now;
-  await tg(`${s.dir < 0 ? '🔴 VENTE' : '🔵 ACHAT'} OR à ${fmt(e)} (${heureR(now)})\nZone ${s.zone.tf} ${s.zone.type === 'supply' ? 'd\'offre' : 'de demande'} ${fmt(s.zone.lo)}–${fmt(s.zone.hi)} touchée pour la 1re fois · ${s.nconf} unités de temps alignées\n⛔ Stop ${fmt(sl)} (${DIST} $) · risque ${fmt(risque)} $ (${C.risque_pct} %) · ${T.taille} unités\n✅ ${Math.round(C.gestion.p1 * 100)} % à 1R : ${fmt(r1)} puis stop au BE\n✅ ${Math.round(C.gestion.p2 * 100)} % à 5R : ${fmt(r5)}\n🏃 reste : ${mur ? `jusqu'au mur ${fmt(mur)} (${(Math.abs(mur - e) / DIST).toFixed(1)}R)` : 'sans mur au-delà de 5R → fermeture au bout de 8 h'}`);
+  await tg(`${s.dir < 0 ? '🔴 VENTE' : '🔵 ACHAT'} OR à ${fmt(e)} (${heureR(now)})\nZone ${s.zone.tf} ${s.zone.type === 'supply' ? 'd\'offre' : 'de demande'} ${fmt(s.zone.lo)}–${fmt(s.zone.hi)} touchée pour la 1re fois · ${s.nconf} unités de temps alignées\n⛔ Stop ${fmt(sl)} (${fmt(D)} $${D > DIST ? ', minimum Capital.com' : ''}) · risque ${fmt(risque)} $ (${C.risque_pct} %) · ${T.taille} unités\n✅ ${Math.round(C.gestion.p1 * 100)} % à 1R : ${fmt(r1)} puis stop au BE\n✅ ${Math.round(C.gestion.p2 * 100)} % à 5R : ${fmt(r5)}\n🏃 reste : ${mur ? `jusqu'au mur ${fmt(mur)} (${(Math.abs(mur - e) / DIST).toFixed(1)}R)` : 'sans mur au-delà de 5R → fermeture au bout de 8 h'}`);
   sauver(`entrée ${sens} ${fmt(e)}`);
   return tr;
 }
@@ -119,15 +127,19 @@ async function gerer(now, M1) {
   if (!ETAT.ouverts.length) return;
   const P = await CAP.positions(), vivants = new Set(P.map(p => p.position && p.position.dealId)), mk = await CAP.marche(epic);
   for (const tr of [...ETAT.ouverts]) {
-    const R = DIST, prix = tr.dir > 0 ? mk.bid : mk.offer, depuis = M1.filter(b => b.t >= tr.t - 6e4);
+    const R = tr.R || DIST, prix = tr.dir > 0 ? mk.bid : mk.offer, depuis = M1.filter(b => b.t >= tr.t - 6e4);
     const fav = Math.max(tr.dir * (prix - tr.e) / R, ...depuis.map(b => tr.dir > 0 ? (b.h - tr.e) / R : (tr.e - b.l) / R));
     tr.maxFav = Math.max(tr.maxFav, fav);
     for (const j of tr.jambes) if (!j.ferme && !vivants.has(j.dealId)) { j.ferme = now; j.prix_sortie = prix; }
     const ouvertes = tr.jambes.filter(j => !j.ferme);
     if (!tr.be && (tr.maxFav >= 1 || tr.jambes.some(j => j.nom === '1R' && j.ferme))) {
       const be = +(tr.e + tr.dir * 1.1 * mk.spread).toFixed(2); /* le spread ne compte qu'au BE (consigne du 14/12) */
-      for (const j of ouvertes) { try { await CAP.stopAuPrix(j.dealId, be, j.tp ?? undefined, j.garanti); } catch (e) { console.error('[BE]', e.message); } }
-      tr.be = be; await tg(`✅ OR ${tr.sens} ${fmt(tr.e)} : 1R atteint, ${Math.round(C.gestion.p1 * 100)} % encaissés, stop au BE ${fmt(be)}`); sauver('BE');
+      /* si Capital.com refuse un stop aussi proche du prix (distance minimale du stop garanti), on le met à la limite autorisée et on réessaie le BE à la boucle suivante */
+      let place = be;
+      for (const j of ouvertes) { try { await CAP.stopAuPrix(j.dealId, be, j.tp ?? undefined, j.garanti); j.stop = be; } catch (e) { const mm = /stoploss\.(minvalue|maxvalue): ([\d.]+)/.exec(e.message); console.error('[BE]', e.message);
+        if (mm) { const lim = +(+mm[2] + tr.dir * -0.05).toFixed(2); if (tr.dir * (lim - (j.stop ?? tr.sl)) > 0) { try { await CAP.stopAuPrix(j.dealId, lim, j.tp ?? undefined, j.garanti); j.stop = lim; place = lim; } catch (e2) { console.error('[BE limite]', e2.message); } } } } }
+      if (ouvertes.every(j => j.stop === be)) { tr.be = be; await tg(`✅ OR ${tr.sens} ${fmt(tr.e)} : 1R atteint, ${Math.round(C.gestion.p1 * 100)} % encaissés, stop au BE ${fmt(be)}`); sauver('BE'); }
+      else if (!tr.be_partiel) { tr.be_partiel = true; await tg(`✅ OR ${tr.sens} ${fmt(tr.e)} : 1R atteint, ${Math.round(C.gestion.p1 * 100)} % encaissés. Capital.com refuse un stop si proche : stop avancé à ${fmt(place)}, BE à ${fmt(be)} dès que le prix s'éloigne`); sauver('BE partiel'); }
     }
     if (!tr.tp5 && tr.maxFav >= C.gestion.r2) { tr.tp5 = true; await tg(`🔥 OR ${tr.sens} ${fmt(tr.e)} : 5R atteint, ${Math.round(C.gestion.p2 * 100)} % encaissés${tr.mur ? `, le reste vise le mur ${fmt(tr.mur)}` : ', le reste court (8 h maxi)'}`); sauver('5R'); }
     if (now >= tr.fin && ouvertes.length) { for (const j of ouvertes) { try { await CAP.fermer(j.dealId); j.ferme = now; j.prix_sortie = prix; } catch (e) { } } await tg(`⏱️ OR ${tr.sens} ${fmt(tr.e)} : 8 h écoulées, le reste est fermé à ${fmt(prix)}`); }
