@@ -1,20 +1,11 @@
 {
- "le": 1797371725028,
- "fenetre": "session de New York",
- "setups": true,
- "actifs": {
-  "XAUUSD": "demand H1 touchée, CHoCH M5 pas encore validé ; aucune supply touchée",
-  "EURUSD": "aucune demand touchée ; aucune supply touchée",
-  "GER40": "aucune demand touchée ; aucune supply touchée",
-  "BTCUSD": "aucune demand touchée ; zone flip H1 touchée mais hors retracement Fibonacci",
-  "USOIL": "aucune demand touchée ; aucune supply touchée"
- },
+ "le": 1797372024631,
+ "fenetre": null,
+ "setups": false,
+ "actifs": {},
  "sources": {
   "BTCUSD": "Capital.com",
-  "EURUSD": "Capital.com",
-  "GER40": "Capital.com",
-  "USOIL": "Capital.com",
-  "XAUUSD": "Capital.com"
+  "GER40": "Capital.com"
  },
  "stats": {
   "signaux": 22,
