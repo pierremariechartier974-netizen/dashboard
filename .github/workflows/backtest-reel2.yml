@@ -39,5 +39,5 @@ jobs:
       - run: |
           git config user.name scanner-sdo && git config user.email scanner-sdo@users.noreply.github.com
           tar -C /tmp/art -cf /tmp/art.tar .
-          git checkout -q --orphan backtest-reel && git rm -rq --cached . && cp /tmp/art.tar art.tar
-          git add art.tar && git commit -qm "backtest conditions réelles" && git push -qf origin backtest-reel
+          git checkout -q --orphan backtest-reel2 && git rm -rq --cached . && cp /tmp/art.tar art.tar
+          git add art.tar && git commit -qm "backtest conditions réelles" && git push -qf origin backtest-reel2
