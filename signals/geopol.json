@@ -1,5 +1,5 @@
 {
- "le": 1797302777376,
+ "le": 1797305337237,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
@@ -9,10 +9,15 @@
    "titres_6h": 17,
    "titres_24h": 77,
    "escalade": 13,
-   "apaisement": 5,
-   "ton": 0.23,
+   "apaisement": 4,
+   "ton": 0.27,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Oil nears a 4-month low despite new attacks on tankers in the Strait of Hormuz - Українські Національні Новини (УНН)",
+     "source": "Українські Національні Новини (УНН)",
+     "date": "Tue, 15 Dec 2026 02:55:15 GMT"
+    },
     {
      "titre": "Iran says 2 more oil tankers struck mines east of Hormuz, bringing total to 8 - Anadolu Ajansı",
      "source": "Anadolu Ajansı",
@@ -27,11 +32,6 @@
      "titre": "Iran Claims Six Oil Tankers Hit Mines, Ablaze in Strait of Hormuz - Ratopati",
      "source": "Ratopati",
      "date": "Tue, 15 Dec 2026 02:02:25 GMT"
-    },
-    {
-     "titre": "Natural Gas, WTI Oil, Brent Oil Forecasts – Oil Rebounds As Tankers Hit Mines In Hormuz - FXEmpire",
-     "source": "FXEmpire",
-     "date": "Tue, 15 Dec 2026 01:43:10 GMT"
     }
    ],
    "source": "Google News"
@@ -39,13 +39,13 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.99,
+   "pic_couverture": 0.44,
    "reference": "7 j",
-   "titres_6h": 9,
-   "titres_24h": 44,
+   "titres_6h": 4,
+   "titres_24h": 41,
    "escalade": 9,
    "apaisement": 3,
-   "ton": 0.38,
+   "ton": 0.46,
    "sens_probable": 0,
    "titres": [
     {
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.4,
+   "pic_couverture": 0.97,
    "reference": "7 j",
-   "titres_6h": 45,
-   "titres_24h": 95,
-   "escalade": 56,
-   "apaisement": 23,
-   "ton": 0.38,
+   "titres_6h": 31,
+   "titres_24h": 94,
+   "escalade": 55,
+   "apaisement": 21,
+   "ton": 0.4,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "UK insists Ukraine war policy remains unchanged after Johnson accuses Burnham of U-turn - Anadolu Ajansı",
+     "source": "Anadolu Ajansı",
+     "date": "Tue, 15 Dec 2026 03:24:48 GMT"
+    },
+    {
+     "titre": "Opinion | Ukraine’s ‘killing machine’ continues. Russia’s casualty count keeps rising. - The Washington Post",
+     "source": "The Washington Post",
+     "date": "Tue, 15 Dec 2026 02:46:51 GMT"
+    },
     {
      "titre": "President Trump Says \"It Takes Two to Tango\" to end Russia-Ukraine War - C-SPAN",
      "source": "C-SPAN",
      "date": "Tue, 15 Dec 2026 02:35:21 GMT"
     },
     {
-     "titre": "Opinion | Ukraine’s ‘killing machine’ continues. Russia’s casualty count keeps rising. - The Washington Post",
-     "source": "The Washington Post",
-     "date": "Tue, 15 Dec 2026 02:28:08 GMT"
-    },
-    {
      "titre": "Ukraine’s Zelenskyy confirms 3 holiday ceasefires with Russia - Anadolu Ajansı",
      "source": "Anadolu Ajansı",
      "date": "Tue, 15 Dec 2026 02:25:38 GMT"
-    },
-    {
-     "titre": "G20 summit: Germany's Merz calls out Russia over Ukraine war - DW.com",
-     "source": "DW.com",
-     "date": "Tue, 15 Dec 2026 02:20:37 GMT"
     }
    ],
    "source": "Google News"
@@ -109,15 +109,20 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.28,
+   "pic_couverture": 0.37,
    "reference": "7 j",
-   "titres_6h": 3,
+   "titres_6h": 4,
    "titres_24h": 37,
-   "escalade": 7,
+   "escalade": 6,
    "apaisement": 1,
-   "ton": 0.38,
+   "ton": 0.36,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Japan wants to turn empty oil storage facilities into an energy reserve for Asian countries - Українські Національні Новини (УНН)",
+     "source": "Українські Національні Новини (УНН)",
+     "date": "Tue, 15 Dec 2026 02:37:05 GMT"
+    },
     {
      "titre": "Op-Ed: Aluminum market has sleepwalked into current LME crisis - Mining.com",
      "source": "Mining.com",
@@ -132,11 +137,6 @@
      "titre": "Why This Holiday Truce Between Russia And Ukraine Won't End The War - ИФЗ РАН",
      "source": "ИФЗ РАН",
      "date": "Mon, 14 Dec 2026 22:18:38 GMT"
-    },
-    {
-     "titre": "Carney calls for ‘fiscal discipline,’ AI guardrails at G20 summit in Miami - CHAT News Today",
-     "source": "CHAT News Today",
-     "date": "Mon, 14 Dec 2026 19:46:53 GMT"
     }
    ],
    "source": "Google News"
@@ -144,15 +144,20 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.86,
+   "pic_couverture": 0.49,
    "reference": "7 j",
-   "titres_6h": 16,
+   "titres_6h": 9,
    "titres_24h": 96,
-   "escalade": 12,
-   "apaisement": 3,
-   "ton": 0.19,
+   "escalade": 10,
+   "apaisement": 4,
+   "ton": 0.16,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Why Is Hyperliquid (HYPE) Price Flat While ETF Money Returns? - BeInCrypto",
+     "source": "BeInCrypto",
+     "date": "Tue, 15 Dec 2026 02:30:00 GMT"
+    },
     {
      "titre": "Bitcoin Fear Hits Historic Record as Spot ETFs Attract $571 Million - Kriptofoni",
      "source": "Kriptofoni",
@@ -167,11 +172,6 @@
      "titre": "BTC NTA 14-12-2026 $1.85285 - BusinessDesk",
      "source": "BusinessDesk",
      "date": "Mon, 14 Dec 2026 23:43:22 GMT"
-    },
-    {
-     "titre": "Global Crypto Hack Losses Near $9 Billion This Year, 83% Attributed to North Korea - bloomingbit",
-     "source": "bloomingbit",
-     "date": "Mon, 14 Dec 2026 23:23:03 GMT"
     }
    ],
    "source": "Google News"
@@ -179,15 +179,20 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "élevé",
-   "pic_couverture": 2.2,
+   "pic_couverture": 1.83,
    "reference": "7 j",
-   "titres_6h": 18,
+   "titres_6h": 15,
    "titres_24h": 64,
-   "escalade": 26,
-   "apaisement": 5,
-   "ton": 0.62,
+   "escalade": 25,
+   "apaisement": 6,
+   "ton": 0.58,
    "sens_probable": -1,
    "titres": [
+    {
+     "titre": "India-US deal: Over 1,850 product categories to get tariff relief, gain edge over China - IANS LIVE",
+     "source": "IANS LIVE",
+     "date": "Tue, 15 Dec 2026 01:54:00 GMT"
+    },
     {
      "titre": "Xi and Trump at odds over tariffs ahead of Dec 15 G20 talks - Nation Thailand",
      "source": "Nation Thailand",
@@ -202,11 +207,6 @@
      "titre": "Xi and Trump clash over tariffs at G20 as Trump offers US oil for refining in China - 联合早报",
      "source": "联合早报",
      "date": "Tue, 15 Dec 2026 00:56:36 GMT"
-    },
-    {
-     "titre": "Why Made In Vietnam Is Not A Free Pass From Tariffs - ИФЗ РАН",
-     "source": "ИФЗ РАН",
-     "date": "Tue, 15 Dec 2026 00:38:12 GMT"
     }
    ],
    "source": "Google News"
@@ -749,6 +749,10 @@
    {
     "t": 1797302777376,
     "c6": 17
+   },
+   {
+    "t": 1797305337237,
+    "c6": 17
    }
   ],
   "XAUUSD": [
@@ -1287,6 +1291,10 @@
    {
     "t": 1797302777376,
     "c6": 9
+   },
+   {
+    "t": 1797305337237,
+    "c6": 4
    }
   ],
   "EURUSD": [
@@ -1825,6 +1833,10 @@
    {
     "t": 1797302777376,
     "c6": 45
+   },
+   {
+    "t": 1797305337237,
+    "c6": 31
    }
   ],
   "GER40": [
@@ -2363,6 +2375,10 @@
    {
     "t": 1797302777376,
     "c6": 3
+   },
+   {
+    "t": 1797305337237,
+    "c6": 4
    }
   ],
   "BTCUSD": [
@@ -2901,6 +2917,10 @@
    {
     "t": 1797302777376,
     "c6": 16
+   },
+   {
+    "t": 1797305337237,
+    "c6": 9
    }
   ],
   "AUDUSD": [
@@ -3439,6 +3459,10 @@
    {
     "t": 1797302777376,
     "c6": 18
+   },
+   {
+    "t": 1797305337237,
+    "c6": 15
    }
   ]
  }
