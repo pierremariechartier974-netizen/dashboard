@@ -1,76 +1,10 @@
 {
- "ouverts": [
-  {
-   "id": "1797343500000|ACHAT",
-   "t": 1797343567694,
-   "sens": "ACHAT",
-   "dir": 1,
-   "e": 3676.24,
-   "sl": 3670.99,
-   "r1": 3681.61,
-   "r5": 3702.85,
-   "mur": 3703.37,
-   "fin": 1797372367694,
-   "jambes": [
-    {
-     "nom": "1R",
-     "part": 0.2,
-     "taille": 18.59,
-     "tp": 3681.61,
-     "dealId": "00000000-7b16-cad6-04a5-00050055311e",
-     "niveau": 3676.24,
-     "garanti": true,
-     "ferme": 1797343781053,
-     "prix_sortie": 3681.19
-    },
-    {
-     "nom": "5R",
-     "part": 0.5,
-     "taille": 46.48,
-     "tp": 3702.85,
-     "dealId": "00000000-7b16-cae6-04a5-00050055311e",
-     "niveau": 3676.28,
-     "garanti": true,
-     "stop": 3676.79
-    },
-    {
-     "nom": "mur",
-     "part": 0.30000000000000004,
-     "taille": 27.9,
-     "tp": 3703.37,
-     "dealId": "00000000-7b16-caf5-04a5-00050055311e",
-     "niveau": 3676.12,
-     "garanti": true,
-     "stop": 3676.79
-    }
-   ],
-   "be": 3676.79,
-   "tp5": false,
-   "maxFav": 1.3050847457627668,
-   "zone": {
-    "type": "demand",
-    "tf": "M15",
-    "lo": 3668.065,
-    "hi": 3677.485,
-    "ne": 1797302700000,
-    "bos": 953,
-    "touch": 1797342300000,
-    "casse": null,
-    "maxAge": 1797561900000
-   },
-   "nconf": 3,
-   "risque": 493.7,
-   "taille": 92.97,
-   "spread": 0.5,
-   "R": 5.31,
-   "be_partiel": true
-  }
- ],
+ "ouverts": [],
  "zones_prises": {
   "M15|3698.27|3705.94": 1797336005900,
   "M15|3668.07|3677.49": 1797343567694
  },
  "derniere_entree": 1797343567694,
- "derniere_bougie": 1797343680000,
+ "derniere_bougie": 1797343980000,
  "annonce_demarrage": 1797270835903
 }
