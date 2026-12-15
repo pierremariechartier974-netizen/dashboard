@@ -16,8 +16,7 @@
   "EURUSD",
   "GER40",
   "BTCUSD",
-  "USOIL",
-  "AUDUSD"
+  "USOIL"
  ],
  "symboles": {
   "XAUUSD": [
@@ -74,8 +73,7 @@
     "EURUSD",
     "GER40",
     "BTCUSD",
-    "USOIL",
-    "AUDUSD"
+    "USOIL"
    ],
    "symboles": {
     "GER40": [
@@ -112,5 +110,6 @@
   "max_trades_jour": 6,
   "perte_max_jour_pct": 3,
   "_regles": "Module à part (validé par Pierre le 14/12) : zone M15/M30 touchée pour la 1re fois + zones de 3 UT alignées, retournement M1, stop 5 $, 20 % à 1R + BE, 50 % à 5R, reste jusqu'au prochain mur (zone H1/M30 opposée ou plus haut/bas de la veille) ou 8 h ; compte démo Test Olinvest uniquement"
- }
+ },
+ "_audusd": "AUDUSD retiré le 15/12 à la demande de Pierre (actif qu'il ne trade pas ; −0,22R par trade sur le backtest 6 mois)"
 }
