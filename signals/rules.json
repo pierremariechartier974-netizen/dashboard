@@ -469,5 +469,7 @@
   ],
   "asie_autorisee_depuis": "2026-12-15",
   "note_asie": "15/12 : session asiatique rouverte pour l'or et l'EUR/USD (backtest 2 ans conditions réelles : Asie +0,31R/trade, or +0,21R, EUR/USD +1,47R sur peu de trades ; DAX négatif, BTC négatif en 2026). Garde-fou : refermer si les trades d'Asie font moins de 0R après 15 trades."
- }
+ },
+ "obstacle_test_demo": true,
+ "_obstacle_test_demo": "15/12 (demande de Pierre) : trades avec obstacle majeur avant 2R pris sur la démo « Account » seulement (jamais Alpine) pour mesurer l'impact ; bilan chaque samedi"
 }

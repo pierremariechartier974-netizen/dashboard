@@ -49,6 +49,10 @@ const bilan = (() => {
   try { const H = JSON.parse(fs.readFileSync(path.join('signals', 'history.json'), 'utf8')).filter(x => x.statut === 'clos' && isFinite(x.r) && (x.clos_le || x.t) > Date.now() - 7 * 864e5);
     if (H.length) { const tot = H.reduce((s, x) => s + x.r, 0), g = H.filter(x => x.r > 0).length; L.push(`🗓️ Semaine écoulée (signaux du bot) : ${H.length} trade(s) clôturé(s), ${g} gagnant(s), total ${R(tot)} — ${H.map(x => `${x.symbole} ${x.sens.toLowerCase()} ${R(x.r)}`).join(', ')}.`); }
     else L.push('🗓️ Semaine écoulée : aucun trade du bot clôturé.'); } catch (e) { }
+  /* test des trades avec obstacle avant 2R sur la démo (15/12) */
+  try { const H = JSON.parse(fs.readFileSync(path.join('signals', 'history.json'), 'utf8')).filter(x => x.statut === 'clos' && isFinite(x.r) && x.t >= Date.parse('2026-12-15'));
+    if (B.obstacle_test_demo) { const O = H.filter(x => x.obstacle_test), N = H.filter(x => !x.obstacle_test), m = a => a.length ? a.reduce((s, x) => s + x.r, 0) / a.length : null;
+      L.push(`🧪 Test obstacle avant 2R (démo seulement) : ${O.length} trade(s) ${R(m(O))} par trade, contre ${N.length} trade(s) ${R(m(N))} sans obstacle${O.length >= 15 && m(O) < m(N) ? ' → moins bons : je propose d\'arrêter le test' : O.length < 15 ? ' (bilan à 15 trades)' : ''}.`); } } catch (e) { }
   /* garde-fou session asiatique (or et EUR/USD rouverts le 15/12) : refermer si moins de 0R après 15 trades */
   try { const EA = B.entree || {}, depuis = Date.parse(EA.asie_autorisee_depuis || '2100-01-01'), SA = EA.sans_asie_utc || [0, 7];
     const H = JSON.parse(fs.readFileSync(path.join('signals', 'history.json'), 'utf8')).filter(x => x.statut === 'clos' && isFinite(x.r) && x.t >= depuis && (EA.asie_autorisee || []).includes(x.symbole) && new Date(x.t).getUTCHours() >= SA[0] && new Date(x.t).getUTCHours() < SA[1]);
