@@ -49,6 +49,11 @@ const bilan = (() => {
   try { const H = JSON.parse(fs.readFileSync(path.join('signals', 'history.json'), 'utf8')).filter(x => x.statut === 'clos' && isFinite(x.r) && (x.clos_le || x.t) > Date.now() - 7 * 864e5);
     if (H.length) { const tot = H.reduce((s, x) => s + x.r, 0), g = H.filter(x => x.r > 0).length; L.push(`🗓️ Semaine écoulée (signaux du bot) : ${H.length} trade(s) clôturé(s), ${g} gagnant(s), total ${R(tot)} — ${H.map(x => `${x.symbole} ${x.sens.toLowerCase()} ${R(x.r)}`).join(', ')}.`); }
     else L.push('🗓️ Semaine écoulée : aucun trade du bot clôturé.'); } catch (e) { }
+  /* garde-fou session asiatique (or et EUR/USD rouverts le 15/12) : refermer si moins de 0R après 15 trades */
+  try { const EA = B.entree || {}, depuis = Date.parse(EA.asie_autorisee_depuis || '2100-01-01'), SA = EA.sans_asie_utc || [0, 7];
+    const H = JSON.parse(fs.readFileSync(path.join('signals', 'history.json'), 'utf8')).filter(x => x.statut === 'clos' && isFinite(x.r) && x.t >= depuis && (EA.asie_autorisee || []).includes(x.symbole) && new Date(x.t).getUTCHours() >= SA[0] && new Date(x.t).getUTCHours() < SA[1]);
+    if (EA.asie_autorisee && EA.asie_autorisee.length) { const tot = H.reduce((s, x) => s + x.r, 0), m = H.length ? tot / H.length : null;
+      L.push(`🌏 Session asiatique (${EA.asie_autorisee.join(', ')}) : ${H.length} trade(s) depuis la réouverture, ${R(m)} par trade${H.length >= 15 && m < 0 ? ' → ⚠️ sous 0R après 15 trades : je propose de refermer l\'Asie (dis-moi oui)' : H.length < 15 ? ` (bilan à 15 trades)` : ' → on garde'}.`); } } catch (e) { }
   const T = (REP.regles || {}).comparaison_test; if (!lignes.length && T && T.regles_proposees) L.push(`🔬 Nouvelles conditions testées : ${R(T.regles_proposees.r_moyen)} (${T.regles_proposees.n}) contre ${R(T.regles_precedentes.r_moyen)} (${T.regles_precedentes.n}) avec les règles actuelles → règles actuelles conservées.`);
   return L.join('\n');
 })();

@@ -178,6 +178,7 @@ process.argv[2]=require('fs').readFileSync('veille_sig.json','utf8');require('./
     check('entrée rejet M15 confirmé : signal envoyé, marqué « Confirmé en M15 »', /Confirmé en M15/.test(buy3), (MSG3.split('\n')[0] || 'aucun message').slice(0, 160));
     const ORD3 = fs.existsSync(path.join(TMP, 'ordres.txt')) ? fs.readFileSync(path.join(TMP, 'ordres.txt'), 'utf8').trim().split('\n').filter(Boolean).map(l => JSON.parse(l)) : [];
     check('entrée rejet M15 confirmé : ordres passés avec le stop de zone', ORD3.length >= 2 && ORD3.every(o => Math.abs(o.stopLevel - S.stop) < Math.abs(S.stop) * 2e-4 + 0.02), JSON.stringify(ORD3.map(o => o.stopLevel)) + ' / stop ' + S.stop);
+    check('session asiatique : or et EUR/USD autorisés, autres actifs bloqués, garde-fou du samedi', JSON.stringify((RULES.entree || {}).asie_autorisee) === '["XAUUSD","EURUSD"]' && /!\(ENTREE\.asie_autorisee \|\| \[\]\)\.includes\(S\.symbole\)/.test(V) && /asie_autorisee_depuis/.test(lire('regles_notif.js')), JSON.stringify((RULES.entree || {}).asie_autorisee));
     check('session asiatique : pas d\'entrée entre 4 h et 11 h (La Réunion)', /sans_asie_utc/.test(V) && /getUTCHours\(\)/.test(V) && /session asiatique/.test(V));
   }
 }

@@ -462,6 +462,12 @@
   ],
   "pullback": 0.5,
   "validite_min": 60,
-  "note": "15/12 : rejet M15 confirmé au marché, stop zone, pas d entrée 4h-11h Réunion (étude 12 mois x 3 échantillons)"
+  "note": "15/12 : rejet M15 confirmé au marché, stop zone, pas d entrée 4h-11h Réunion (étude 12 mois x 3 échantillons)",
+  "asie_autorisee": [
+   "XAUUSD",
+   "EURUSD"
+  ],
+  "asie_autorisee_depuis": "2026-12-15",
+  "note_asie": "15/12 : session asiatique rouverte pour l'or et l'EUR/USD (backtest 2 ans conditions réelles : Asie +0,31R/trade, or +0,21R, EUR/USD +1,47R sur peu de trades ; DAX négatif, BTC négatif en 2026). Garde-fou : refermer si les trades d'Asie font moins de 0R après 15 trades."
  }
 }
