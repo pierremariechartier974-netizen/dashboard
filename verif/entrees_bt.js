@@ -62,19 +62,39 @@ for (const [sym, X] of Object.entries(D.symboles)) {
     }
     /* FVG M5 dans le sens du trade après le CHoCH M1 (mode qualité actuel) */
     if (trig['CHoCH M1']) { const B5 = tfB.M5; let ok = null; for (let q = 2; q < B5.length; q++) { const fa = B5[q].t + 3e5 - 6e4; if (fa < trig['CHoCH M1'].tk || fa > tFin) continue; if (dir > 0 ? B5[q - 2].h < B5[q].l : B5[q - 2].l > B5[q].h) { ok = { tk: Math.max(fa, trig['CHoCH M1'].tk), ext: trig['CHoCH M1'].ext }; break; } } if (ok) trig['actuel (CHoCH M1 + FVG M5)'] = ok; }
+    /* NOUVELLES entrées (demande du 15/12 après-midi) : rejet M15 « fort », englobante M15, rejet M15 confirmé par la bougie suivante,
+       et ordre limite posé au bord de la zone dès le premier contact (stop zone) */
+    const NOUV = process.env.NOUVELLES === '1';
+    if (NOUV) {
+      const B = tfB.M15, ms = 9e5; let ext = dir > 0 ? Infinity : -Infinity, touche = false, prev = null, rj = null;
+      for (let q = 1; q < B.length; q++) { const b = B[q], fa = b.t + ms - 6e4; if (b.t + ms <= tDeb) { prev = b; continue; } if (fa > tFin) break;
+        if (dansZone(b)) { touche = true; ext = dir > 0 ? Math.min(ext, b.l) : Math.max(ext, b.h); }
+        if (!touche) { prev = b; continue; }
+        const rng = (b.h - b.l) || 1e-9, corps = Math.abs(b.c - b.o), meche = dir > 0 ? Math.min(b.o, b.c) - b.l : b.h - Math.max(b.o, b.c);
+        if (rj && !trig['rejet M15 confirmé'] && b.t > rj.b.t && (dir > 0 ? b.c > rj.b.h : b.c < rj.b.l)) trig['rejet M15 confirmé'] = { tk: fa, ext: rj.ext };
+        if (dansZone(b) && (dir > 0 ? b.c > z.hi && b.c > b.o : b.c < z.lo && b.c < b.o)) {
+          if (!trig['rejet M15 fort'] && (meche >= 0.4 * rng || corps >= 0.6 * rng) && (dir > 0 ? b.c >= b.l + 0.66 * rng : b.c <= b.h - 0.66 * rng)) trig['rejet M15 fort'] = { tk: fa, ext };
+          if (!trig['englobante M15'] && prev && (dir > 0 ? b.c > Math.max(prev.o, prev.c) && b.o <= Math.min(prev.o, prev.c) : b.c < Math.min(prev.o, prev.c) && b.o >= Math.max(prev.o, prev.c))) trig['englobante M15'] = { tk: fa, ext };
+          if (!rj) rj = { b, ext };
+        }
+        prev = b; }
+      trig['contact (limite bord de zone)'] = { tk: W[debut].t, ext: dir > 0 ? z.hi : z.lo, contact: true };
+    }
     const apres = (a, b, nom) => { if (trig[a] && trig[b]) trig[nom] = { tk: Math.max(trig[a].tk, trig[b].tk), ext: dir > 0 ? Math.min(trig[a].ext, trig[b].ext) : Math.max(trig[a].ext, trig[b].ext) }; };
     apres('CHoCH M5', 'CHoCH M1', 'CHoCH M1 + CHoCH M5'); apres('rejet M15', 'CHoCH M1', 'rejet M15 + CHoCH M1'); apres('rejet M5', 'CHoCH M1', 'rejet M5 + CHoCH M1'); apres('rejet M15', 'CHoCH M3', 'rejet M15 + CHoCH M3'); apres('rejet M5', 'CHoCH M3', 'rejet M5 + CHoCH M3');
     /* exécution + gestion */
-    const AFF = process.env.AFFINAGE === '1', rngM1 = (() => { const L = m1.slice(Math.max(0, i1(tDeb) - 30), i1(tDeb)).map(x => x.h - x.l).sort((a, b) => a - b); return L[L.length >> 1] || 0; })();
+    const AFF = process.env.AFFINAGE === '1' || process.env.NOUVELLES === '1', rngM1 = (() => { const L = m1.slice(Math.max(0, i1(tDeb) - 30), i1(tDeb)).map(x => x.h - x.l).sort((a, b) => a - b); return L[L.length >> 1] || 0; })();
     for (const [nom, tr] of Object.entries(trig)) {
-      if (AFF && !['rejet M15', 'CHoCH M1', 'actuel (CHoCH M1 + FVG M5)'].includes(nom)) continue;
+      if (AFF && !NOUV && !['rejet M15', 'CHoCH M1', 'actuel (CHoCH M1 + FVG M5)'].includes(nom)) continue;
+      if (NOUV && !['rejet M15', 'rejet M15 fort', 'englobante M15', 'rejet M15 confirmé', 'contact (limite bord de zone)'].includes(nom)) continue;
       const k = i1(tr.tk); if (!m1[k]) continue;
       const MODES = AFF ? ['marché', 'pullback 50'] : ['marché', 'pullback'];
-      for (const mode0 of MODES) for (const stopM of (AFF ? ['zone', 'affiné'] : ['zone'])) {
-        const mode = AFF ? `${mode0} · stop ${stopM}` : mode0, pct = mode0 === 'marché' ? null : mode0 === 'pullback' ? 0.5 : +mode0.split(' ')[1] / 100;
+      for (const mode0 of (tr.contact ? ['limite'] : MODES)) for (const stopM of (tr.contact ? ['zone'] : AFF ? ['zone', 'affiné'] : ['zone'])) {
+        const mode = AFF ? `${mode0} · stop ${stopM}` : mode0, pct = mode0 === 'marché' || mode0 === 'limite' ? null : mode0 === 'pullback' ? 0.5 : +mode0.split(' ')[1] / 100;
         /* stop affiné : au-delà de l'extrême atteint dans la zone (+ demi-range M1, comme la veille actuelle), jamais au-delà du stop de zone */
-        let slX = sl0; if (stopM === 'affiné') { slX = tr.ext - dir * Math.max(rngM1 * 0.5, Math.abs(m1[k].c - sl0) * 0.05); if (dir > 0 ? slX < sl0 : slX > sl0) slX = sl0; }
-        let e = m1[k].c, ke = k;
+        let slX = sl0; if (tr.contact) slX = (dir > 0 ? z.lo : z.hi) - dir * Math.max(0.1 * (z.hi - z.lo), rngM1); /* ordre au bord : stop au-delà de toute la zone */
+        if (stopM === 'affiné') { slX = tr.ext - dir * Math.max(rngM1 * 0.5, Math.abs(m1[k].c - sl0) * 0.05); if (dir > 0 ? slX < sl0 : slX > sl0) slX = sl0; }
+        let e = tr.contact ? (m1[k - 1] ? (dir > 0 ? Math.min(tr.ext, m1[k - 1].c) : Math.max(tr.ext, m1[k - 1].c)) : tr.ext) : m1[k].c, ke = k;
         if (pct != null) { const lim = tr.ext + (e - tr.ext) * pct; ke = -1; for (let q = k + 1; q < Math.min(m1.length, k + 61); q++) { if (dir > 0 ? m1[q].c < slX : m1[q].c > slX) break; if (dir > 0 ? m1[q].l <= lim : m1[q].h >= lim) { ke = q; break; } } if (ke < 0) continue; e = lim; }
         const sl0b = sl0; { const sl0 = slX;
         const R = Math.abs(e - sl0); if (!(R > 0) || (dir > 0 ? e <= sl0 : e >= sl0)) continue;
@@ -82,7 +102,7 @@ for (const [sym, X] of Object.entries(D.symboles)) {
         const fut = agr(m1.slice(ke + 1, ke + 1 + 72 * 60), 3e5);
         const sx = ENGINE.sorties(fut, { ...c, e, sl: sl0, risk: R, cibles: C }, 864); if (!sx) continue;
         const r = (sx.excursion_max >= 2 ? 0.5 + 0.75 * sx.suivi_be15 : sx.suivi_be15) - ((spH[new Date(m1[ke].t).getUTCHours()] ?? spMed) + comm) / R;
-        T.push({ sym, t: m1[ke].t, nom, mode, r, R, Rzone: Math.abs(e - sl0b), delai: (m1[ke].t - tDeb) / 6e4 });
+        T.push({ sym, t: m1[ke].t, id: t, nom, mode, r, R, Rzone: Math.abs(e - sl0b), delai: (m1[ke].t - tDeb) / 6e4 });
       } }
     }
   }

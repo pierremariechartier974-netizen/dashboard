@@ -18,10 +18,10 @@ jobs:
           JOURS: "365"
           ACTIFS: XAUUSD,EURUSD,GER40,BTCUSD,USOIL
         run: sleep $(( ${{ matrix.dec }} * 40 )); node verif/ct_donnees.js "" /tmp/ct.json
-      - env: { AFFINAGE: "1", DEC: "${{ matrix.dec }}" }
+      - env: { NOUVELLES: "1", DEC: "${{ matrix.dec }}" }
         run: node --max-old-space-size=6500 verif/entrees_bt.js /tmp/ct.json
       - run: |
           git config user.name scanner-sdo && git config user.email scanner-sdo@users.noreply.github.com
           gzip -c /tmp/entrees.json > /tmp/e.gz
-          git checkout -q --orphan etude-entrees-${{ matrix.dec }} && git rm -rq --cached . && cp /tmp/e.gz entrees.json.gz
-          git add entrees.json.gz && git commit -qm "étude des entrées ${{ matrix.dec }}" && git push -qf origin etude-entrees-${{ matrix.dec }}
+          git checkout -q --orphan etude-nouv-${{ matrix.dec }} && git rm -rq --cached . && cp /tmp/e.gz entrees.json.gz
+          git add entrees.json.gz && git commit -qm "étude des entrées ${{ matrix.dec }}" && git push -qf origin etude-nouv-${{ matrix.dec }}
