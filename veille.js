@@ -6,8 +6,8 @@ const fs = require('fs'), path = require('path');
 const S = JSON.parse(process.argv[2] || process.env.SIGNAL || '{}');
 const TK = { XAUUSD: ['GC=F', 2], EURUSD: ['EURUSD=X', 5], GER40: ['^GDAXI', 1], BTCUSD: ['BTC-USD', 0], USOIL: ['CL=F', 2], AUDUSD: ['AUDUSD=X', 5] }, NAME = { XAUUSD: 'Or', EURUSD: 'EUR/USD', GER40: 'DAX', BTCUSD: 'BTC', USOIL: 'Pétrole WTI', AUDUSD: 'AUD/USD' };
 const [ticker, d] = TK[S.symbole] || [null, 2], dir = S.sens === 'ACHAT' ? 1 : -1, T0 = Date.now();
-/* la veille dure jusqu'à la fin de la session en cours (au moins 60 min, au plus 5 h 15) */
-const DUREE = Math.min(315 * 6e4, Math.max(60 * 6e4, (S.fin_veille || 0) - T0));
+/* la veille dure toute la session (au moins 60 min, au plus 5 h 40 : limite d'un job GitHub) */
+const DUREE = Math.min(340 * 6e4, Math.max(60 * 6e4, (S.fin_veille || 0) - T0));
 const fmt = v => v == null ? '—' : (+v).toLocaleString('fr-FR', { minimumFractionDigits: d, maximumFractionDigits: d });
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 

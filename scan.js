@@ -271,7 +271,10 @@ function recoupe(prefix, sym, type, lo, hi, tol, maxAge) {
 const POTS = [], ENG = {};
 /* session en cours : la veille dure jusqu'à sa fin ; un même setup n'est proposé qu'une fois par session */
 const SESS = (IN.sessions || []).find(s => now >= s.debut && now < s.fin) || null;
-const FIN_VEILLE = SESS ? SESS.fin : now + 60 * 6e4, hFin = new Date(FIN_VEILLE).toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit', timeZone: 'Indian/Reunion' }).replace(':', 'h'); /* setups potentiels à confirmer par la veille M5/M3/M1 */
+/* veille sur toute la session (consigne de Pierre) : jusqu'à la fin de la session en cours ; si elle se termine dans moins de 2 h,
+   on enchaîne jusqu'à la fin de la session suivante (ex. 11 h 50 en fin d'Asie → toute la kill zone de Londres) */
+const SESS_SUIV = SESS ? (IN.sessions || []).find(s => s.debut >= SESS.fin && s.setups) : null;
+const FIN_VEILLE = SESS ? (SESS.fin - now < 2 * 36e5 && SESS_SUIV ? SESS_SUIV.fin : SESS.fin) : now + 60 * 6e4, hFin = new Date(FIN_VEILLE).toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit', timeZone: 'Indian/Reunion' }).replace(':', 'h'); /* setups potentiels à confirmer par la veille M5/M3/M1 */
 function openings(msgs) {
   const wd = new Date(now).getUTCDay(); if (wd === 0 || wd === 6) return;
   for (const o of OPENING.OPENS) {
@@ -297,7 +300,7 @@ function openings(msgs) {
         const usd = C.cap * RISK_PCT / 100, eurusd = IN.contexte && IN.contexte.actifs && IN.contexte.actifs.EURUSD ? IN.contexte.actifs.EURUSD.prix_reference : 1.08, lots = usd / (C.eur ? eurusd : 1) / (P_.risk * C.cs);
         const rec = { cle: key, type: 'OR', t: B[st.idxEntree].t + 5 * 6e4, symbole: sym, sens: P_.dir > 0 ? 'ACHAT' : 'VENTE', entree: +P_.e.toFixed(d), stop: +P_.sl.toFixed(d), tp1: +P_.tp1.toFixed(d), tp2: +P_.tp2.toFixed(d), tp3: +P_.tp3.p.toFixed(d), cible3: P_.tp3.n,
           lots: +lots.toFixed(lots < 1 ? 3 : 2), zone: P_.dir > 0 ? [+(st.mid - 0.2 * st.range).toFixed(d), +(st.mid + 0.05 * st.range).toFixed(d)] : [+(st.mid - 0.05 * st.range).toFixed(d), +(st.mid + 0.2 * st.range).toFixed(d)], fvg: null, decalage: IN.actifs[sym].decalage || 0, confirmations: [`OPR (${o.nom}) : impulsion ${sens}`, `Retour au 50 % (${fmt(st.mid, d)})`], fenetre: o.nom, statut: 'ouvert', etapes: 0, v: ENGINE.FEATVER };
-        rec.t = now; rec.compte = C.acct; rec.usd = usd; rec.fin_veille = Math.min(FIN_VEILLE, now + 2 * 36e5); Object.assign(rec, extrasVeille(sym, P_.dir)); POTS.push(rec);
+        rec.t = now; rec.compte = C.acct; rec.usd = usd; rec.fin_veille = FIN_VEILLE; Object.assign(rec, extrasVeille(sym, P_.dir)); POTS.push(rec);
         msgs.push([`SETUP POTENTIEL · ${C.name} ${rec.sens} (OPR ${o.nom})`, '', `Retour au 50 % de l'OR touché (${fmt(st.mid, d)}), impulsion ${sens}.`,
           obst.length ? `Attention : zone opposée à ${fmt(obst[0], d)} avant le TP2` : 'Pas de zone opposée avant le TP2', '',
           `Je surveille en M5, M3 et M1 jusqu'à ${new Date(rec.fin_veille).toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit', timeZone: 'Indian/Reunion' }).replace(':', 'h')}. Signal ${rec.sens} complet seulement si un CHoCH M1 confirme la reprise ${sens} depuis ${fmt(rec.zone[0], d)} – ${fmt(rec.zone[1], d)}.`,
@@ -360,7 +363,7 @@ function zoneAlerts(msgs, status) {
       const tp1 = P + dirZ * risk, tp2 = cibles[0] != null ? cibles[0] : P + dirZ * 2 * risk, tp3 = cibles[1] != null ? cibles[1] : P + dirZ * 3 * risk;
       const usd = C.cap * RISK_PCT / 100, eurusd = ctx && IN.contexte.actifs.EURUSD ? IN.contexte.actifs.EURUSD.prix_reference : 1.08, lots = usd / (C.eur ? eurusd : 1) / (risk * C.cs);
       const E = ENG[sym] && (ENG[sym].s.dir === dirZ) && ENG[sym].s.zone.lo <= z.hi && ENG[sym].s.zone.hi >= z.lo ? ENG[sym].s : null;
-      const sens = sup ? 'VENTE' : 'ACHAT', fin = SESS ? SESS.fin : now + 3 * 36e5;
+      const sens = sup ? 'VENTE' : 'ACHAT', fin = SESS ? FIN_VEILLE : now + 3 * 36e5;
       const plus = [z.fresh ? 'zone fraîche' : `retestée ${z.touches}×`, z.fvg ? 'FVG' : null, z.multi ? 'vue en H1 et H4' : null,
         FB.hit ? (FB.ote ? 'OTE Fibonacci 61,8–78,6 %' : 'retracement Fibonacci 50–88,6 %') : null,
         [asie.AH, asie.AL].some(p => p && p >= z.lo - 0.25 * a && p <= z.hi + 0.25 * a) ? 'alignée sur le haut/bas asiatique' : null, gz ? 'confluence gamma' : null].filter(Boolean);
