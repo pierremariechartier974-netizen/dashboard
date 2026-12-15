@@ -69,7 +69,7 @@ async function executerCompte(A, sig, plan, now) {
     if (A.tampon_pertes) { const marge = solde - ouvert - plancher, maxi = marge / A.tampon_pertes;
       if (risque > maxi) { risque = Math.max(0, maxi); risquePct = risque / solde * 100; } }
     if (solde - ouvert - risque < plancher + (A.marge_securite || 0)) return { ok: false, msg: `trop près de la perte maximale du compte (plancher ${plancher.toFixed(0)} $)` };
-    const V = volume(sym, risque, dist, conv), min = +sym.minVolume || +sym.stepVolume || 100;
+    const V = Math.min(volume(sym, risque, dist, conv), +sym.maxVolume || Infinity), min = +sym.minVolume || +sym.stepVolume || 100; /* volume maxi du courtier (DAX Alpine : 0,2 lot) : on plafonne, le risque est alors plus petit */
     if (V < min) return { ok: false, msg: `risque de ${risque.toFixed(0)} $ trop faible pour le volume minimum` };
     /* deux positions comme sur la démo : part TP1 (au niveau du signal) + reste jusqu'à la dernière cible */
     const dir = sig.sens === 'ACHAT' ? 1 : -1, part = sig.tp1_part && sig.tp1_r ? sig.tp1_part : 0, step = +sym.stepVolume || 100;
