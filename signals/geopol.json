@@ -1,5 +1,5 @@
 {
- "le": 1797364879601,
+ "le": 1797367576637,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
@@ -7,21 +7,21 @@
    "pic_couverture": 1.88,
    "reference": "7 j",
    "titres_6h": 26,
-   "titres_24h": 98,
-   "escalade": 33,
-   "apaisement": 1,
-   "ton": 0.63,
+   "titres_24h": 97,
+   "escalade": 28,
+   "apaisement": 0,
+   "ton": 0.56,
    "sens_probable": 1,
    "titres": [
     {
-     "titre": "Defense forces strike \"Nikolskoye\" oil hub in Tambov Oblast and P-18 radar station in Crimea - General Staff - Ukranews",
-     "source": "Ukranews",
-     "date": "Tue, 15 Dec 2026 19:50:32 GMT"
+     "titre": "Inside Saudi Arabia's Plan to Make the Strait of Hormuz Obsolete - Crude Oil Prices Today | OilPrice.com",
+     "source": "Crude Oil Prices Today | OilPrice.com",
+     "date": "Tue, 15 Dec 2026 20:00:00 GMT"
     },
     {
      "titre": "WaFd Bank's Brent Beardall: Have to think about a cyber attack as a 'when' and not an 'if' - CNBC",
      "source": "CNBC",
-     "date": "Tue, 15 Dec 2026 19:42:46 GMT"
+     "date": "Tue, 15 Dec 2026 19:43:11 GMT"
     },
     {
      "titre": "Drones Strike Oil Tanker off Iraq's Southern Coast, Causing Minor Damage - Kurdistan24",
@@ -39,76 +39,139 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 0.93,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 8,
+   "titres_24h": 43,
+   "escalade": 11,
+   "apaisement": 1,
+   "ton": 0.56,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "How Russia and Iran Keep Their Oil Moving Past Sanctions - Geopolitical Monitor",
+     "source": "Geopolitical Monitor",
+     "date": "Tue, 15 Dec 2026 18:07:55 GMT"
+    },
+    {
+     "titre": "Diamond District jewelers rerouted gold to avoid soaring tariffs, prosecutors say - Crain's New York Business",
+     "source": "Crain's New York Business",
+     "date": "Tue, 15 Dec 2026 18:02:00 GMT"
+    },
+    {
+     "titre": "Putin Plays the Nuclear Card as World Leaders Gather in Miami - The Dark Side Of The Boom",
+     "source": "The Dark Side Of The Boom",
+     "date": "Tue, 15 Dec 2026 18:00:57 GMT"
+    },
+    {
+     "titre": "G20 Miami Summit 2026: Global Trade, Energy & AI Governance - Spherical Insights",
+     "source": "Spherical Insights",
+     "date": "Tue, 15 Dec 2026 17:51:34 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "EURUSD": {
    "nom": "EUR/USD",
-   "niveau": "normal",
-   "pic_couverture": 0.0,
+   "niveau": "élevé",
+   "pic_couverture": 1.85,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
-   "sens_probable": 0,
-   "titres": [],
+   "titres_6h": 61,
+   "titres_24h": 93,
+   "escalade": 54,
+   "apaisement": 11,
+   "ton": 0.52,
+   "sens_probable": -1,
+   "titres": [
+    {
+     "titre": "Volodymyr Zelensky says he is ready to step down once Russia stops the war - The Jerusalem Post",
+     "source": "The Jerusalem Post",
+     "date": "Tue, 15 Dec 2026 20:42:41 GMT"
+    },
+    {
+     "titre": "EXCLUSIVE: Zelenskiy says he is ready to step aside if Russia stops the war - Reuters",
+     "source": "Reuters",
+     "date": "Tue, 15 Dec 2026 20:37:39 GMT"
+    },
+    {
+     "titre": "Why Modern Wars Last So Long - The New York Times",
+     "source": "The New York Times",
+     "date": "Tue, 15 Dec 2026 20:28:34 GMT"
+    },
+    {
+     "titre": "Russia remains reliable energy supplier, top diplomat says - Anadolu Ajansı",
+     "source": "Anadolu Ajansı",
+     "date": "Tue, 15 Dec 2026 20:19:56 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 1.4,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 14,
+   "titres_24h": 59,
+   "escalade": 13,
+   "apaisement": 3,
+   "ton": 0.29,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "\"Will send video materials on what Zelenskyy's Nazi regime is like\": Lavrov hits back at Merz's remark at G20 - The Economic Times",
+     "source": "The Economic Times",
+     "date": "Tue, 15 Dec 2026 20:36:59 GMT"
+    },
+    {
+     "titre": "The new geography of energy insecurity - Opinion - Al-Ahram Weekly - Ahram Online",
+     "source": "Ahram Online",
+     "date": "Tue, 15 Dec 2026 19:31:06 GMT"
+    },
+    {
+     "titre": "Carney rules out a bad trade deal with Trump and warns of an AI crisis at G20 summit - Bangor Daily News",
+     "source": "Bangor Daily News",
+     "date": "Tue, 15 Dec 2026 18:32:37 GMT"
+    },
+    {
+     "titre": "Iran war at G20: Where Trump and world leaders stand - Gulf News",
+     "source": "Gulf News",
+     "date": "Tue, 15 Dec 2026 18:24:56 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "élevé",
-   "pic_couverture": 2.46,
+   "pic_couverture": 2.37,
    "reference": "7 j",
-   "titres_6h": 47,
+   "titres_6h": 45,
    "titres_24h": 98,
-   "escalade": 20,
-   "apaisement": 1,
-   "ton": 0.22,
+   "escalade": 21,
+   "apaisement": 2,
+   "ton": 0.25,
    "sens_probable": -1,
    "titres": [
     {
-     "titre": "US Sanctions Laos Mobile in Myanmar Crypto Scam Case - The Defiant",
-     "source": "The Defiant",
-     "date": "Tue, 15 Dec 2026 19:54:22 GMT"
-    },
-    {
-     "titre": "CertiK Counts Record $9.6B in 2026 Crypto Hack Losses, Two-Thirds From Binance Theft - CryptoPotato",
-     "source": "CryptoPotato",
-     "date": "Tue, 15 Dec 2026 19:50:00 GMT"
-    },
-    {
      "titre": "Bitcoin Price $45,800: BTC Rebounds From $43,655 Low - FinanceFeeds",
      "source": "FinanceFeeds",
-     "date": "Tue, 15 Dec 2026 19:44:11 GMT"
+     "date": "Tue, 15 Dec 2026 20:35:00 GMT"
     },
     {
-     "titre": "Shofner bill would ban cryptocurrency kiosks in Texas - KLTV.com",
-     "source": "KLTV.com",
-     "date": "Tue, 15 Dec 2026 19:03:00 GMT"
+     "titre": "Senators press OCC over World Liberty Financial bank charter after WLFI token fall - The Block",
+     "source": "The Block",
+     "date": "Tue, 15 Dec 2026 20:21:00 GMT"
+    },
+    {
+     "titre": "Bitcoin sell-off deepens, wiping out half the value of Texas’ $10 million investment - The American Bazaar",
+     "source": "The American Bazaar",
+     "date": "Tue, 15 Dec 2026 20:11:19 GMT"
+    },
+    {
+     "titre": "US Sanctions Laos Mobile in Myanmar Crypto Scam Case - The Defiant",
+     "source": "The Defiant",
+     "date": "Tue, 15 Dec 2026 20:06:55 GMT"
     }
    ],
    "source": "Google News"
@@ -116,24 +179,24 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 1.11,
+   "pic_couverture": 1.0,
    "reference": "7 j",
-   "titres_6h": 10,
-   "titres_24h": 62,
-   "escalade": 15,
-   "apaisement": 8,
-   "ton": 0.28,
+   "titres_6h": 9,
+   "titres_24h": 61,
+   "escalade": 14,
+   "apaisement": 6,
+   "ton": 0.35,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Fact Check Team: US-China trade truce, who has leverage and who's paying the price? - WCYB",
-     "source": "WCYB",
-     "date": "Tue, 15 Dec 2026 19:59:53 GMT"
+     "titre": "Fact Check Team: US-China trade truce, who has leverage and who's paying the price? - The National Desk",
+     "source": "The National Desk",
+     "date": "Tue, 15 Dec 2026 19:58:05 GMT"
     },
     {
      "titre": "China Looks Beyond Trade War With Latest Venture Global LNG Deal - Natural Gas Intelligence",
      "source": "Natural Gas Intelligence",
-     "date": "Tue, 15 Dec 2026 19:11:34 GMT"
+     "date": "Tue, 15 Dec 2026 19:11:00 GMT"
     },
     {
      "titre": "No Additional Section 301 Tariffs on Mexico Yet - Sandler, Travis & Rosenberg, P.A.",
@@ -778,6 +841,10 @@
    {
     "t": 1797364879601,
     "c6": 26
+   },
+   {
+    "t": 1797367576637,
+    "c6": 26
    }
   ],
   "XAUUSD": [
@@ -1408,6 +1475,10 @@
    {
     "t": 1797364879601,
     "c6": 0
+   },
+   {
+    "t": 1797367576637,
+    "c6": 8
    }
   ],
   "EURUSD": [
@@ -2038,6 +2109,10 @@
    {
     "t": 1797364879601,
     "c6": 0
+   },
+   {
+    "t": 1797367576637,
+    "c6": 61
    }
   ],
   "GER40": [
@@ -2668,6 +2743,10 @@
    {
     "t": 1797364879601,
     "c6": 0
+   },
+   {
+    "t": 1797367576637,
+    "c6": 14
    }
   ],
   "BTCUSD": [
@@ -3298,6 +3377,10 @@
    {
     "t": 1797364879601,
     "c6": 47
+   },
+   {
+    "t": 1797367576637,
+    "c6": 45
    }
   ],
   "AUDUSD": [
@@ -3928,6 +4011,10 @@
    {
     "t": 1797364879601,
     "c6": 10
+   },
+   {
+    "t": 1797367576637,
+    "c6": 9
    }
   ]
  }
