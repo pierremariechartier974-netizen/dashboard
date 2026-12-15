@@ -44,9 +44,9 @@ var ENGINE = (function () {
     AUDUSD: [['DXY', -1], ['SPX', 1], ['US10Y', 0]]
   };
   var NOMS = { DXY: 'DXY', US10Y: 'Taux 10 ans US', SPX: 'S&P 500', NDX: 'Nasdaq 100', VIX: 'VIX' };
-  /* kill zones à l'heure locale des places (heure d'hiver / d'été gérée) : Londres 8 h – 11 h (Europe/London), New York 7 h – 10 h (America/New_York).
-     En hiver : 12 h – 15 h et 16 h – 19 h à La Réunion ; en été : 11 h – 14 h et 15 h – 18 h. */
-  var KZDEF = [{ cle: 'londres', nom: 'Londres', tz: 'Europe/London', h: 8, fin: 11 }, { cle: 'us', nom: 'New York', tz: 'America/New_York', h: 7, fin: 10 }];
+  /* kill zones à l'heure locale des places (heure d'hiver / d'été gérée) : Londres 8 h – 11 h (Europe/London), New York 9 h 30 – 12 h 30 (America/New_York).
+     En hiver : 12 h – 15 h et 18 h 30 – 21 h 30 à La Réunion ; en été : 11 h – 14 h et 17 h 30 – 20 h 30. */
+  var KZDEF = [{ cle: 'londres', nom: 'Londres', tz: 'Europe/London', h: 8, fin: 11 }, { cle: 'us', nom: 'New York', tz: 'America/New_York', h: 9.5, fin: 12.5 }]; /* New York : ouverture 9 h 30 (règle du 15/12) */
   function heureLocale(t, tz) { var p = new Intl.DateTimeFormat('en-GB', { timeZone: tz, hour: '2-digit', minute: '2-digit', hour12: false }).formatToParts(new Date(t)), g = function (k) { return +p.find(function (x) { return x.type === k; }).value; }; return (g('hour') % 24) * 60 + g('minute'); }
   function killzones(t) { var o = { londres: false, us: false, avant: null };
     KZDEF.forEach(function (k) { var m = heureLocale(t, k.tz); if (m >= k.h * 60 && m < k.fin * 60) o[k.cle] = true; if (m >= k.h * 60 - 15 && m < k.h * 60) o.avant = { nom: k.nom, dans: k.h * 60 - m }; });
