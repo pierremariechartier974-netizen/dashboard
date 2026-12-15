@@ -52,5 +52,107 @@
   "annonces": [],
   "fin_veille": 1797372000000,
   "eurusd": 1.07469
+ },
+ {
+  "cle": "XAUUSD|-1|3690.55",
+  "t": 1797354325521,
+  "symbole": "XAUUSD",
+  "sens": "VENTE",
+  "zone": [
+   3690.55,
+   3718.27
+  ],
+  "stop": 3719.91,
+  "epic": "GOLD",
+  "etoiles": 4,
+  "variables": {
+   "vpin_eleve": 0,
+   "flux_aligne": 0,
+   "flux_contre": 0,
+   "zone_h4": 0,
+   "zone_h1_h4": 0,
+   "zone_fraiche": 0,
+   "zone_fvg": 1,
+   "zone_fib": 1,
+   "htf_aligne": 1,
+   "htf_contre": 0,
+   "ema50_h1_aligne": 0,
+   "ema200_h1_aligne": 1,
+   "inter_aligne": 0,
+   "inter_contre": 0,
+   "biais_macro_aligne": 1,
+   "gamma_confluence": 1,
+   "achat": 0,
+   "zone_flip": 0
+  },
+  "obstacles": [
+   {
+    "p": 3690.5,
+    "n": "demand H4",
+    "zone": 1,
+    "majeur": true
+   },
+   {
+    "p": 3617.89,
+    "n": "demand H1",
+    "zone": 1,
+    "majeur": false
+   },
+   {
+    "p": 3603.6,
+    "n": "demand H4",
+    "zone": 1,
+    "majeur": true
+   },
+   {
+    "p": 3652.59,
+    "n": "PDL"
+   },
+   {
+    "p": 3641.43,
+    "n": "PWL"
+   },
+   {
+    "p": 3656.72,
+    "n": "AL"
+   },
+   {
+    "p": 3652.59,
+    "n": "EQL"
+   },
+   {
+    "p": 3659.39,
+    "n": "mur gamma S1"
+   },
+   {
+    "p": 3607.92,
+    "n": "mur gamma S2"
+   },
+   {
+    "p": 3493.38,
+    "n": "mur gamma S3"
+   },
+   {
+    "p": 3684.08,
+    "n": "demand M15",
+    "zone": 1,
+    "majeur": false
+   },
+   {
+    "p": 3677.49,
+    "n": "demand M15",
+    "zone": 1,
+    "majeur": false
+   },
+   {
+    "p": 3667.04,
+    "n": "demand M15",
+    "zone": 1,
+    "majeur": false
+   }
+  ],
+  "annonces": [],
+  "fin_veille": 1797372000000,
+  "eurusd": 1.07619
  }
 ]
