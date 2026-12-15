@@ -22,7 +22,8 @@ function olv(B, c, tp2, p1 = 0.2, p2 = 0.5) { const dir = c.dir, e = c.e, R = c.
   return n ? acq + reste * (B[n - 1].c - e) * dir / R : 0; }
 const S = [];
 for (const [sym, X] of Object.entries(D.symboles)) {
-  const m1 = X.m1.map(x => ({ t: x[0], o: x[1], h: x[2], l: x[3], c: x[4] })), m5 = agr(m1, 3e5), h1all = agr(m1, 36e5);
+  const m1 = X.m1 ? X.m1.map(x => ({ t: x[0], o: x[1], h: x[2], l: x[3], c: x[4] })) : null, toB = a => a.map(x => ({ t: x[0], o: x[1], h: x[2], l: x[3], c: x[4] }));
+  const m5 = X.m5 ? toB(X.m5) : agr(m1, 3e5), h1all = X.h1 ? toB(X.h1) : agr(m1, 36e5);
   const spH = X.spread || {}, spV = Object.values(spH).sort((a, b) => a - b), spMed = spV.length ? spV[spV.length >> 1] : 0, info = X.info || {};
   const comm = info.preciseTradingCommissionRate ? 2 * info.preciseTradingCommissionRate / 1e8 / (info.lot || 1) : 0; /* aller-retour, en prix par unité */
   let hIdx = 0, sd = null, b4 = 0, b1 = 0, ind = null; const lastKey = {};
@@ -43,7 +44,7 @@ for (const [sym, X] of Object.entries(D.symboles)) {
       S.push({ dec: DEC, sym, t, dir: c.dir, f: c.f, sx, cout, R: Math.abs(c.e - c.sl), iv: ivHaute(sym, t) });
     }
   } }
-  console.error(`${sym} : ${m1.length} M1 (${new Date(m1[0].t).toISOString().slice(0, 10)} → ${new Date(m1[m1.length - 1].t).toISOString().slice(0, 10)}) · ${S.filter(s => s.sym === sym).length} setups 4-5★ · spread médian ${spMed} · commission A/R ${comm.toFixed(5)}`);
+  console.error(`${sym} : ${m5.length} M5 (${new Date(m5[0].t).toISOString().slice(0, 10)} → ${new Date(m5[m5.length - 1].t).toISOString().slice(0, 10)}) · ${S.filter(s => s.sym === sym).length} setups 4-5★ · spread médian ${spMed} · commission A/R ${comm.toFixed(5)}`);
 }
 fs.writeFileSync('/tmp/bt6.json', JSON.stringify(S));
 /* sélection et gestion comme en direct */
