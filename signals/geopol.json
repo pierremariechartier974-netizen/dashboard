@@ -1,5 +1,5 @@
 {
- "le": 1797337880390,
+ "le": 1797340729379,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
@@ -7,12 +7,17 @@
    "pic_couverture": 2.05,
    "reference": "7 j",
    "titres_6h": 27,
-   "titres_24h": 92,
-   "escalade": 21,
-   "apaisement": 5,
-   "ton": 0.36,
+   "titres_24h": 94,
+   "escalade": 23,
+   "apaisement": 4,
+   "ton": 0.43,
    "sens_probable": 1,
    "titres": [
+    {
+     "titre": "Iran insists it is still selling oil as U.S. officials say Tehran has \"no oil on the water\" - International Business Times",
+     "source": "International Business Times",
+     "date": "Tue, 15 Dec 2026 13:08:48 GMT"
+    },
     {
      "titre": "Iran says oil sales continue despite US blockade - Egyptian Gazette",
      "source": "Egyptian Gazette",
@@ -24,14 +29,9 @@
      "date": "Tue, 15 Dec 2026 12:23:23 GMT"
     },
     {
-     "titre": "Iran says it continues to sell oil despite US naval blockade - Al Arabiya English",
-     "source": "Al Arabiya English",
-     "date": "Tue, 15 Dec 2026 12:06:00 GMT"
-    },
-    {
-     "titre": "Oil and gas job surge to follow Hormuz disruption, says IEA - Upstream Online",
-     "source": "Upstream Online",
-     "date": "Tue, 15 Dec 2026 12:04:12 GMT"
+     "titre": "Ukrainian Defense Forces strike oil pumping station in Russia’s Tambov region and radar in Crimea - Ukrinform",
+     "source": "Ukrinform",
+     "date": "Tue, 15 Dec 2026 12:10:00 GMT"
     }
    ],
    "source": "Google News"
@@ -39,15 +39,20 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.03,
+   "pic_couverture": 1.15,
    "reference": "7 j",
-   "titres_6h": 9,
-   "titres_24h": 46,
-   "escalade": 8,
+   "titres_6h": 10,
+   "titres_24h": 45,
+   "escalade": 11,
    "apaisement": 2,
-   "ton": 0.33,
+   "ton": 0.43,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "India weighs copper producers’ requests for import tariffs, source and documents say - Mining.com",
+     "source": "Mining.com",
+     "date": "Tue, 15 Dec 2026 12:38:54 GMT"
+    },
     {
      "titre": "Middle East’s second-largest Arab economy rolls out $13 million in aid to six nations amid accusations of fuelling a civil war in a gold-rich African country - Business Insider Africa",
      "source": "Business Insider Africa",
@@ -59,14 +64,9 @@
      "date": "Tue, 15 Dec 2026 11:03:49 GMT"
     },
     {
-     "titre": "Bitcoin bleeds below $44,000 as Gold holds $3,700 and G20 shakes markets - FXStreet",
-     "source": "FXStreet",
-     "date": "Tue, 15 Dec 2026 10:09:10 GMT"
-    },
-    {
-     "titre": "Romania renews demand for Russia to return its gold reserves - AzerNews",
-     "source": "AzerNews",
-     "date": "Tue, 15 Dec 2026 08:29:00 GMT"
+     "titre": "Beijing’s nuclear arsenal gap derails Trump’s ambitious US-Russia-China arms control push - Social News XYZ",
+     "source": "Social News XYZ",
+     "date": "Tue, 15 Dec 2026 10:40:40 GMT"
     }
    ],
    "source": "Google News"
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.19,
+   "pic_couverture": 1.2,
    "reference": "7 j",
    "titres_6h": 40,
-   "titres_24h": 97,
-   "escalade": 37,
+   "titres_24h": 95,
+   "escalade": 34,
    "apaisement": 5,
-   "ton": 0.59,
+   "ton": 0.56,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Syrian seafarers are being killed in Black Sea drone attacks off the coast of Ukraine’s neighbors - The Washington Post",
-     "source": "The Washington Post",
-     "date": "Tue, 15 Dec 2026 12:12:54 GMT"
+     "titre": "Largest prisoner exchange of Ukraine war begins - Yahoo",
+     "source": "Yahoo",
+     "date": "Tue, 15 Dec 2026 13:03:50 GMT"
     },
     {
-     "titre": "Polish FM Sikorski warns Russia-Ukraine war could last 10 years - UkrMedia News",
-     "source": "UkrMedia News",
-     "date": "Tue, 15 Dec 2026 12:09:09 GMT"
+     "titre": "EU Targets Russia’s Starlink Rival That Could Enable Remote Drone Control Over Ukraine - UNITED24 Media",
+     "source": "UNITED24 Media",
+     "date": "Tue, 15 Dec 2026 12:54:31 GMT"
     },
     {
-     "titre": "Russia, Ukraine launch largest-ever prisoner exchange involving 1,702 servicemen from each side - Anadolu Ajansı",
-     "source": "Anadolu Ajansı",
-     "date": "Tue, 15 Dec 2026 12:06:30 GMT"
+     "titre": "Trump chides world leaders at G20 dinner as U.S. officials enjoy warm drink with Putin’s top diplomat - NBC News",
+     "source": "NBC News",
+     "date": "Tue, 15 Dec 2026 12:35:23 GMT"
     },
     {
-     "titre": "The biggest prisoner swap of the Russia-Ukraine war is expected to take place in Belarus - Idaho State Journal",
-     "source": "Idaho State Journal",
-     "date": "Tue, 15 Dec 2026 11:54:05 GMT"
+     "titre": "Ukraine and Russia to execute largest prisoner swap of the war in U.S.-brokered deal - NBC News",
+     "source": "NBC News",
+     "date": "Tue, 15 Dec 2026 12:32:21 GMT"
     }
    ],
    "source": "Google News"
@@ -109,48 +109,69 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 0.98,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 10,
+   "titres_24h": 52,
+   "escalade": 8,
+   "apaisement": 2,
+   "ton": 0.27,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Russia is open to peace with Ukraine, Putin tells G20 leaders - Global News",
+     "source": "Global News",
+     "date": "Tue, 15 Dec 2026 12:33:02 GMT"
+    },
+    {
+     "titre": "Mark Carney set to wrap up G20 summit with AI discussion - Global News",
+     "source": "Global News",
+     "date": "Tue, 15 Dec 2026 12:22:08 GMT"
+    },
+    {
+     "titre": "Poland–Germany industrial output gap widens - CEO Magazyn",
+     "source": "CEO Magazyn",
+     "date": "Tue, 15 Dec 2026 11:44:41 GMT"
+    },
+    {
+     "titre": "Xi Jinping discusses Russia-Ukraine war with French and UK leaders at G20 summit - RBC-Ukraine",
+     "source": "RBC-Ukraine",
+     "date": "Tue, 15 Dec 2026 11:30:48 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "BTCUSD": {
    "nom": "BTC",
-   "niveau": "élevé",
-   "pic_couverture": 2.21,
+   "niveau": "normal",
+   "pic_couverture": 1.67,
    "reference": "7 j",
-   "titres_6h": 41,
+   "titres_6h": 31,
    "titres_24h": 97,
-   "escalade": 13,
-   "apaisement": 1,
-   "ton": 0.23,
-   "sens_probable": -1,
+   "escalade": 14,
+   "apaisement": 0,
+   "ton": 0.29,
+   "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Bitcoin Holders Move $39 Billion Out of Addresses Vulnerable… - Longbridge",
+     "source": "Longbridge",
+     "date": "Tue, 15 Dec 2026 12:48:00 GMT"
+    },
+    {
+     "titre": "Current price of Bitcoin for Dec. 15, 2026 - Fortune",
+     "source": "Fortune",
+     "date": "Tue, 15 Dec 2026 12:00:00 GMT"
+    },
+    {
+     "titre": "Crypto's Weakest Link in 2026 Was People. What Will Stop the Next Big Hack? - BeInCrypto",
+     "source": "BeInCrypto",
+     "date": "Tue, 15 Dec 2026 11:44:32 GMT"
+    },
     {
      "titre": "Crypto: 24 US States Sue the CFTC Over Predictive Markets - Cointribune",
      "source": "Cointribune",
      "date": "Tue, 15 Dec 2026 11:35:00 GMT"
-    },
-    {
-     "titre": "Crypto Hack Losses Hit Record $9.6 Billion in 2026, Up 149% From Year Earlier - bloomingbit",
-     "source": "bloomingbit",
-     "date": "Tue, 15 Dec 2026 11:12:34 GMT"
-    },
-    {
-     "titre": "Cathie Wood of Ark Invest Is Buying Anthropic and Selling Crypto ETFs. Here's What Crypto Investors Need to Know. - Nasdaq",
-     "source": "Nasdaq",
-     "date": "Tue, 15 Dec 2026 11:11:00 GMT"
-    },
-    {
-     "titre": "Cynthia Lummis: Government 'Probably' Up to No Good on Bitcoin - CoinMarketCap",
-     "source": "CoinMarketCap",
-     "date": "Tue, 15 Dec 2026 11:00:00 GMT"
     }
    ],
    "source": "Google News"
@@ -158,15 +179,36 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 1.46,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 13,
+   "titres_24h": 64,
+   "escalade": 15,
+   "apaisement": 7,
+   "ton": 0.32,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "India weighs copper producers’ requests for import tariffs, source and documents say - Mining.com",
+     "source": "Mining.com",
+     "date": "Tue, 15 Dec 2026 12:38:54 GMT"
+    },
+    {
+     "titre": "US lawmakers to impose sanctions on China over arbitrary detention of American citizens - Dailyhunt",
+     "source": "Dailyhunt",
+     "date": "Tue, 15 Dec 2026 11:54:40 GMT"
+    },
+    {
+     "titre": "‘Bonkers’: China criticises the US’ tariffs and restrictive trade - News24",
+     "source": "News24",
+     "date": "Tue, 15 Dec 2026 11:54:37 GMT"
+    },
+    {
+     "titre": "Could Trump’s India, Vietnam trade deals put pressure on China? - South China Morning Post",
+     "source": "South China Morning Post",
+     "date": "Tue, 15 Dec 2026 11:30:09 GMT"
+    }
+   ],
    "source": "Google News"
   }
  },
@@ -759,6 +801,10 @@
    {
     "t": 1797337880390,
     "c6": 27
+   },
+   {
+    "t": 1797340729379,
+    "c6": 27
    }
   ],
   "XAUUSD": [
@@ -1349,6 +1395,10 @@
    {
     "t": 1797337880390,
     "c6": 9
+   },
+   {
+    "t": 1797340729379,
+    "c6": 10
    }
   ],
   "EURUSD": [
@@ -1938,6 +1988,10 @@
    },
    {
     "t": 1797337880390,
+    "c6": 40
+   },
+   {
+    "t": 1797340729379,
     "c6": 40
    }
   ],
@@ -2529,6 +2583,10 @@
    {
     "t": 1797337880390,
     "c6": 0
+   },
+   {
+    "t": 1797340729379,
+    "c6": 10
    }
   ],
   "BTCUSD": [
@@ -3119,6 +3177,10 @@
    {
     "t": 1797337880390,
     "c6": 41
+   },
+   {
+    "t": 1797340729379,
+    "c6": 31
    }
   ],
   "AUDUSD": [
@@ -3709,6 +3771,10 @@
    {
     "t": 1797337880390,
     "c6": 0
+   },
+   {
+    "t": 1797340729379,
+    "c6": 13
    }
   ]
  }
