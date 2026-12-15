@@ -422,6 +422,10 @@ async function lancerVeilles() {
   for (const s of POTS) {
     if (!process.env.GITHUB_TOKEN || !process.env.GITHUB_REPOSITORY) { console.error('[veille] pas de jeton GitHub'); continue; }
     const sig = { ...s, type: s.type || 'SDO', annonces: (IN.annonces || []).filter(e => e.imp === 'High' && CFG[s.symbole].curs.includes(e.cur) && e.t > now - 30 * 6e4 && e.t < Math.max(now + 3 * 36e5, s.fin_veille || 0) + 36e5).map(e => e.t), eurusd: IN.contexte && IN.contexte.actifs && IN.contexte.actifs.EURUSD ? IN.contexte.actifs.EURUSD.prix_reference : 1.08 };
+    /* zones transmises au module de test « ordre limite au bord de la zone » (démo « Test ordre limit », 15/12) */
+    if (sig.type === 'ZONE' && sig.zone) { try { const F = path.join('signals', 'zones_limite.json'); let L = []; try { L = JSON.parse(fs.readFileSync(F, 'utf8')); } catch (e) { }
+      L = L.filter(z => now - z.t < 2 * 864e5 && !(z.cle === sig.cle && z.t === sig.t)); L.push({ cle: sig.cle, t: sig.t, symbole: sig.symbole, sens: sig.sens, zone: sig.zone, stop: sig.stop, epic: sig.epic, etoiles: sig.etoiles, variables: sig.variables, obstacles: sig.obstacles, annonces: sig.annonces, fin_veille: sig.fin_veille, eurusd: sig.eurusd });
+      fs.writeFileSync(F, JSON.stringify(L.slice(-60), null, 1)); } catch (e) { console.error('[limite] zones', e.message); } }
     try { const r = await fetch(`https://api.github.com/repos/${process.env.GITHUB_REPOSITORY}/actions/workflows/veille.yml/dispatches`, { method: 'POST', headers: { authorization: 'Bearer ' + process.env.GITHUB_TOKEN, accept: 'application/vnd.github+json', 'content-type': 'application/json' }, body: JSON.stringify({ ref: 'main', inputs: { signal: JSON.stringify(sig) } }) }); console.error('[veille]', s.symbole, r.status); } catch (e) { console.error('[veille]', e.message); }
   }
 }

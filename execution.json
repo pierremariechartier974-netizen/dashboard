@@ -2,7 +2,7 @@
  "actif": true,
  "compte_id": null,
  "capital_compte_id": "334380963688952094",
- "_capital_comptes": "Capital.com démo : « Account » 334380963688952094 = bot principal ; « Test Olinvest » 334673768789389598 = module intraday Olinvest (voir intraday_olinvest)",
+ "_capital_comptes": "Capital.com démo : « Account » 334380963688952094 = bot principal ; « Test Olinvest » 334673768789389598 = module intraday Olinvest (voir intraday_olinvest) ; « Test ordre limit » 334713845129228574 = module ordre limite au bord de la zone (voir limite_bord)",
  "compte_reel": false,
  "demo_seulement": true,
  "risque_pct": 1,
@@ -113,5 +113,20 @@
   "perte_max_jour_pct": 3,
   "_regles": "Module à part (validé par Pierre le 14/12) : zone M15/M30 touchée pour la 1re fois + zones de 3 UT alignées, retournement M1, stop 5 $, 20 % à 1R + BE, 50 % à 5R, reste jusqu'au prochain mur (zone H1/M30 opposée ou plus haut/bas de la veille) ou 8 h ; compte démo Test Olinvest uniquement"
  },
- "_audusd": "AUDUSD retiré le 15/12 à la demande de Pierre (actif qu'il ne trade pas ; −0,22R par trade sur le backtest 6 mois)"
+ "_audusd": "AUDUSD retiré le 15/12 à la demande de Pierre (actif qu'il ne trade pas ; −0,22R par trade sur le backtest 6 mois)",
+ "limite_bord": {
+  "actif": true,
+  "capital_compte_id": "334713845129228574",
+  "risque_pct": 1,
+  "perte_max_jour_pct": 2.5,
+  "max_ouverts": 6,
+  "actifs": [
+   "XAUUSD",
+   "EURUSD",
+   "GER40",
+   "BTCUSD",
+   "USOIL"
+  ],
+  "_note": "15/12 : test de l'entrée « ordre limite au bord de la zone » sur la démo Capital.com « Test ordre limit » uniquement (module limite/limite_live.js) ; aucun lien avec Alpine ni le compte « Account »"
+ }
 }
