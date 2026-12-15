@@ -50,6 +50,15 @@ const T = [], REFUS = {};
 const refus = m => { REFUS[m] = (REFUS[m] || 0) + 1; };
 for (const [sym, X] of Object.entries(D.symboles)) {
   const m1 = X.m1.map(x => ({ t: x[0], o: x[1], h: x[2], l: x[3], c: x[4] })), m5 = agr(m1, 3e5), h1all = agr(m1, 36e5);
+  /* Fibonacci 0,786 par unité de temps (demande du 15/12) : dernière impulsion (pivot 3/3) avant le contact avec la zone */
+  const FTF = { M5: m5, M15: agr(m1, 9e5), M30: agr(m1, 18e5), H1: h1all }, FIBR = +(process.env.FIB_RATIO || 0.786);
+  const avant = (B, t) => { let lo = 0, hi = B.length; while (lo < hi) { const m = (lo + hi) >> 1; if (B[m].t < t) lo = m + 1; else hi = m; } return lo; };
+  const fib786 = (B, tFin, dir, ms) => { const j = avant(B, tFin - ms + 1); /* bougies closes avant tFin */ const a = Math.max(3, j - 300); let ph = -1, pl = -1;
+    for (let q = j - 4; q >= a && (ph < 0 || pl < 0); q--) { const w = B.slice(q - 3, q + 4); if (w.length < 7) continue;
+      if (ph < 0 && B[q].h === Math.max(...w.map(x => x.h))) ph = q; if (pl < 0 && B[q].l === Math.min(...w.map(x => x.l))) pl = q; }
+    if (ph < 0 || pl < 0) return null; const hi = B[ph].h, lo = B[pl].l;
+    if (dir > 0 ? pl > ph : ph > pl) return null; /* achat : creux puis sommet (impulsion haussière) ; vente : sommet puis creux */
+    return dir > 0 ? hi - FIBR * (hi - lo) : lo + FIBR * (hi - lo); };
   const spH = X.spread || {}, spV = Object.values(spH).sort((a, b) => a - b), spMed = spV.length ? spV[spV.length >> 1] : 0, info = X.info || {};
   const comm = info.preciseTradingCommissionRate ? 2 * info.preciseTradingCommissionRate / 1e8 / (info.lot || 1) : 0;
   const i1 = t => { let lo = 0, hi = m1.length - 1; while (lo < hi) { const m = (lo + hi) >> 1; if (m1[m].t < t) lo = m + 1; else hi = m; } return lo; };
@@ -88,19 +97,22 @@ for (const [sym, X] of Object.entries(D.symboles)) {
         if (dir > 0 ? m.l <= z.hi && m.c > z.hi && m.c > m.o : m.h >= z.lo && m.c < z.lo && m.c < m.o) return m.k; }
       return -1; };
     const ENTREES = (process.env.ENTREES || 'confirme').split(',');
+    const tol = 0.15 * (z.hi - z.lo), FIBS = {}; for (const [nomTF, B] of Object.entries(FTF)) { const ms = { M5: 3e5, M15: 9e5, M30: 18e5, H1: 36e5 }[nomTF], lv = fib786(B, W[debut].t, dir, ms); if (lv != null && lv >= z.lo - tol && lv <= z.hi + tol) FIBS[nomTF] = lv; }
+    const FL = Object.values(FIBS), fibLv = FL.length ? Math.min(Math.max(FL.reduce((a, b) => a + b, 0) / FL.length, z.lo), z.hi) : null;
     for (const EN of ENTREES) {
     const declenche = EN === 'rejet' ? rejet : confirme, rf = m => refus(ENTREES.length > 1 ? `${EN} : ${m}` : m);
-    let kE = EN === 'contact' ? debut : declenche(debut); if (kE < 0) { rf('pas de déclenchement'); continue; }
-    let sl = EN === 'contact' ? (dir > 0 ? z.lo : z.hi) - dir * 0.1 * (z.hi - z.lo) : c.sl, note = [];
+    if (EN === 'fib' && fibLv == null) { rf('pas de 0,786 dans la zone'); continue; }
+    let kE = EN === 'contact' ? debut : EN === 'fib' ? W.findIndex((b, k) => k >= debut && k < fin && (dir > 0 ? b.l <= fibLv : b.h >= fibLv)) : declenche(debut); if (kE < 0) { rf('pas de déclenchement'); continue; }
+    let sl = EN === 'contact' || EN === 'fib' ? (dir > 0 ? z.lo : z.hi) - dir * 0.1 * (z.hi - z.lo) : c.sl, note = [];
     /* liquidité non prise collée au stop (mode « attendre le sweep ») */
     const atr = sd.atr || 0, recent = W.slice(Math.max(0, kE - 120), kE + 1);
     const pool = atr ? (sd.liq || []).filter(q => { const dd = dir > 0 ? sl - q.p : q.p - sl; return dd >= -0.3 * atr && dd <= 0.5 * atr && !recent.some(b => dir > 0 ? b.l < q.p : b.h > q.p); }).sort((a, b) => Math.abs(a.p - sl) - Math.abs(b.p - sl))[0] : null;
-    if (pool && RULES.gestion_liquidite === 'attendre_sweep' && EN !== 'contact') {
+    if (pool && RULES.gestion_liquidite === 'attendre_sweep' && EN !== 'contact' && EN !== 'fib') {
       const ks = W.findIndex((b, k) => k > kE && k < fin && (dir > 0 ? b.l < pool.p : b.h > pool.p));
       if (ks < 0) { rf('liquidité collée au stop jamais balayée'); continue; }
       kE = declenche(ks); if (kE < 0) { rf('pas de nouvelle confirmation après le sweep'); continue; } note.push('après sweep');
     }
-    const prox = dir > 0 ? z.hi : z.lo, e = EN === 'contact' ? (W[kE - 1] ? (dir > 0 ? Math.min(prox, W[kE - 1].c) : Math.max(prox, W[kE - 1].c)) : prox) : W[kE].c, tE = EN === 'contact' ? W[kE].t : W[kE].t + 6e4;
+    const prox = dir > 0 ? z.hi : z.lo, e = EN === 'fib' ? (dir > 0 ? Math.min(fibLv, W[kE].o) : Math.max(fibLv, W[kE].o)) : EN === 'contact' ? (W[kE - 1] ? (dir > 0 ? Math.min(prox, W[kE - 1].c) : Math.max(prox, W[kE - 1].c)) : prox) : W[kE].c, tE = EN === 'contact' || EN === 'fib' ? W[kE].t : W[kE].t + 6e4;
     /* stop au-delà du Fibonacci */
     const FB = ENGINE.fibCheck(z, dir, sd);
     if (FB.hit && atr) { const L = FB.hit, Rf = L.hi - L.lo, ratio = sym === 'XAUUSD' ? 0.764 : 0.886, f = dir > 0 ? L.hi - ratio * Rf : L.lo + ratio * Rf;
@@ -123,7 +135,7 @@ for (const [sym, X] of Object.entries(D.symboles)) {
     for (const mode of ['olv3', 'olv5', '1R50', '1R25', '1R20']) for (const [suf, cp] of [['', -1], ['_alp', coupe]]) { const g = gerer(fut, e, sl, R, dir, C, mode, cp); if (g) G[mode + suf] = { r: +(g.r - cout).toFixed(3), fin: fut[g.i].t + 3e5, sortie: g.sortie }; }
     for (const [suf, cp] of [['', -1], ['_alp', coupe]]) { const g = gerer(fut, e, sl, R, dir, C, base, cp, 1440); if (g) G['normale120' + suf] = { r: +(g.r - cout).toFixed(3), fin: fut[g.i].t + 3e5, sortie: g.sortie }; }
     if (!G.normale) continue;
-    T.push({ sym, dec: DEC, en: EN, obst: !!c.f.obst_majeur_2r, t: tE, dir, e, sl, R, risque: raisons.length ? 0.5 : 1, raisons, contre, iv, note, cout: +cout.toFixed(3), delai: (tE - W[debut].t) / 6e4, G });
+    T.push({ sym, dec: DEC, en: EN, obst: !!c.f.obst_majeur_2r, fib: Object.keys(FIBS), t: tE, dir, e, sl, R, risque: raisons.length ? 0.5 : 1, raisons, contre, iv, note, cout: +cout.toFixed(3), delai: (tE - W[debut].t) / 6e4, G });
     }
   }
   console.error(`${sym} : ${setups.length} setups 4-5★ · ${T.filter(x => x.sym === sym).length} trades`);
