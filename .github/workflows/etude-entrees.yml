@@ -3,6 +3,7 @@ on:
   workflow_dispatch:
     inputs:
       jours: { default: "365" }
+      affinage: { description: "1 = variantes d'affinage (niveau du pullback, stop affiné)", default: "" }
 permissions: { contents: write }
 jobs:
   e:
@@ -20,7 +21,8 @@ jobs:
           JOURS: ${{ inputs.jours }}
           ACTIFS: XAUUSD,EURUSD,GER40,BTCUSD,USOIL
         run: node verif/ct_donnees.js "" /tmp/ct.json
-      - run: node --max-old-space-size=6500 verif/entrees_bt.js /tmp/ct.json
+      - env: { AFFINAGE: "${{ inputs.affinage }}" }
+        run: node --max-old-space-size=6500 verif/entrees_bt.js /tmp/ct.json
       - name: Résultats bruts sur une branche à part (données de marché)
         run: |
           git config user.name scanner-sdo && git config user.email scanner-sdo@users.noreply.github.com

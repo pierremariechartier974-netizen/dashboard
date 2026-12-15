@@ -64,18 +64,25 @@ for (const [sym, X] of Object.entries(D.symboles)) {
     const apres = (a, b, nom) => { if (trig[a] && trig[b]) trig[nom] = { tk: Math.max(trig[a].tk, trig[b].tk), ext: dir > 0 ? Math.min(trig[a].ext, trig[b].ext) : Math.max(trig[a].ext, trig[b].ext) }; };
     apres('CHoCH M5', 'CHoCH M1', 'CHoCH M1 + CHoCH M5'); apres('rejet M15', 'CHoCH M1', 'rejet M15 + CHoCH M1'); apres('rejet M5', 'CHoCH M1', 'rejet M5 + CHoCH M1'); apres('rejet M15', 'CHoCH M3', 'rejet M15 + CHoCH M3'); apres('rejet M5', 'CHoCH M3', 'rejet M5 + CHoCH M3');
     /* exécution + gestion */
+    const AFF = process.env.AFFINAGE === '1', rngM1 = (() => { const L = m1.slice(Math.max(0, i1(tDeb) - 30), i1(tDeb)).map(x => x.h - x.l).sort((a, b) => a - b); return L[L.length >> 1] || 0; })();
     for (const [nom, tr] of Object.entries(trig)) {
+      if (AFF && !['rejet M15', 'CHoCH M1', 'rejet M15 + CHoCH M1'].includes(nom)) continue;
       const k = i1(tr.tk); if (!m1[k]) continue;
-      for (const mode of ['marché', 'pullback']) {
+      const MODES = AFF ? ['marché', 'pullback 38', 'pullback 50', 'pullback 62'] : ['marché', 'pullback'];
+      for (const mode0 of MODES) for (const stopM of (AFF ? ['zone', 'affiné'] : ['zone'])) {
+        const mode = AFF ? `${mode0} · stop ${stopM}` : mode0, pct = mode0 === 'marché' ? null : mode0 === 'pullback' ? 0.5 : +mode0.split(' ')[1] / 100;
+        /* stop affiné : au-delà de l'extrême atteint dans la zone (+ demi-range M1, comme la veille actuelle), jamais au-delà du stop de zone */
+        let slX = sl0; if (stopM === 'affiné') { slX = tr.ext - dir * Math.max(rngM1 * 0.5, Math.abs(m1[k].c - sl0) * 0.05); if (dir > 0 ? slX < sl0 : slX > sl0) slX = sl0; }
         let e = m1[k].c, ke = k;
-        if (mode === 'pullback') { const lim = tr.ext + (e - tr.ext) * 0.5; ke = -1; for (let q = k + 1; q < Math.min(m1.length, k + 61); q++) { if (dir > 0 ? m1[q].c < sl0 : m1[q].c > sl0) break; if (dir > 0 ? m1[q].l <= lim : m1[q].h >= lim) { ke = q; break; } } if (ke < 0) continue; e = lim; }
+        if (pct != null) { const lim = tr.ext + (e - tr.ext) * pct; ke = -1; for (let q = k + 1; q < Math.min(m1.length, k + 61); q++) { if (dir > 0 ? m1[q].c < slX : m1[q].c > slX) break; if (dir > 0 ? m1[q].l <= lim : m1[q].h >= lim) { ke = q; break; } } if (ke < 0) continue; e = lim; }
+        const sl0b = sl0; { const sl0 = slX;
         const R = Math.abs(e - sl0); if (!(R > 0) || (dir > 0 ? e <= sl0 : e >= sl0)) continue;
         const C = (c.cibles || []).filter(x => (x.p - e) * dir >= 2 * R); if (!C.length) continue; /* cible ≥ 2R exigée, comme le bot */
         const fut = agr(m1.slice(ke + 1, ke + 1 + 72 * 60), 3e5);
         const sx = ENGINE.sorties(fut, { ...c, e, sl: sl0, risk: R, cibles: C }, 864); if (!sx) continue;
         const r = (sx.excursion_max >= 2 ? 0.5 + 0.75 * sx.suivi_be15 : sx.suivi_be15) - ((spH[new Date(m1[ke].t).getUTCHours()] ?? spMed) + comm) / R;
-        T.push({ sym, t: m1[ke].t, nom, mode, r, R, delai: (m1[ke].t - tDeb) / 6e4 });
-      }
+        T.push({ sym, t: m1[ke].t, nom, mode, r, R, Rzone: Math.abs(e - sl0b), delai: (m1[ke].t - tDeb) / 6e4 });
+      } }
     }
   }
   console.error(`${sym} : ${m1.length} M1 · ${setups.length} zones 4-5★ touchées`);
