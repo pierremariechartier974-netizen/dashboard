@@ -22,7 +22,8 @@ for (const [sym, X] of Object.entries(D.symboles)) {
   const i1 = t => { let lo = 0, hi = m1.length - 1; while (lo < hi) { const m = (lo + hi) >> 1; if (m1[m].t < t) lo = m + 1; else hi = m; } return lo; };
   /* 1) setups du moteur (comme le bot) */
   let hIdx = 0, sd = null, b4 = 0, b1 = 0, ind = null; const lastKey = {}, setups = [];
-  for (let i = 60; i < m5.length - 12; i += 3) {
+  const DEC = +(process.env.DEC || 0); /* décalage de la grille de passage (0, 1 ou 2) pour mesurer la dispersion */
+  for (let i = 60 + DEC; i < m5.length - 12; i += 3) {
     const t = m5[i].t + 3e5; if (m5[i].t - m5[i - 24].t > 3 * 36e5) continue;
     let k = hIdx; while (k < h1all.length && h1all[k].t + 36e5 <= t) k++;
     if (k !== hIdx || !sd) { hIdx = k; if (hIdx < 300) continue; const h1 = h1all.slice(Math.max(0, hIdx - 1000), hIdx), h4 = SDO.resample(h1, 4);
@@ -66,9 +67,9 @@ for (const [sym, X] of Object.entries(D.symboles)) {
     /* exécution + gestion */
     const AFF = process.env.AFFINAGE === '1', rngM1 = (() => { const L = m1.slice(Math.max(0, i1(tDeb) - 30), i1(tDeb)).map(x => x.h - x.l).sort((a, b) => a - b); return L[L.length >> 1] || 0; })();
     for (const [nom, tr] of Object.entries(trig)) {
-      if (AFF && !['rejet M15', 'CHoCH M1', 'rejet M15 + CHoCH M1'].includes(nom)) continue;
+      if (AFF && !['rejet M15', 'CHoCH M1', 'actuel (CHoCH M1 + FVG M5)'].includes(nom)) continue;
       const k = i1(tr.tk); if (!m1[k]) continue;
-      const MODES = AFF ? ['marché', 'pullback 38', 'pullback 50', 'pullback 62'] : ['marché', 'pullback'];
+      const MODES = AFF ? ['marché', 'pullback 50'] : ['marché', 'pullback'];
       for (const mode0 of MODES) for (const stopM of (AFF ? ['zone', 'affiné'] : ['zone'])) {
         const mode = AFF ? `${mode0} · stop ${stopM}` : mode0, pct = mode0 === 'marché' ? null : mode0 === 'pullback' ? 0.5 : +mode0.split(' ')[1] / 100;
         /* stop affiné : au-delà de l'extrême atteint dans la zone (+ demi-range M1, comme la veille actuelle), jamais au-delà du stop de zone */
@@ -98,4 +99,4 @@ res.sort((a, b) => Math.min(b.h1, b.h2) * Math.sqrt(b.n) - Math.min(a.h1, a.h2) 
 console.log(`\n================ MANIÈRES D'ENTRER — ${new Date(t0).toISOString().slice(0, 10)} → ${new Date(t1).toISOString().slice(0, 10)} (${sem.toFixed(0)} semaines) ================`);
 console.log('classées par solidité (pire des deux semestres × racine du nombre de trades)\n');
 for (const x of res) console.log(`${x.m.padEnd(42)} ${String(x.n).padStart(4)} trades (${(x.n / sem).toFixed(1)}/sem) · gagnants ${(x.win * 100).toFixed(0)} % · moyen ${(x.moy >= 0 ? '+' : '') + x.moy.toFixed(3)}R · total ${(x.tot >= 0 ? '+' : '') + x.tot.toFixed(0)}R = ${(x.usd >= 0 ? '+' : '') + (x.usd / 1000).toFixed(1)}k$ sur 50k · semestres ${x.h1.toFixed(2)} / ${x.h2.toFixed(2)} · creux ${x.dd.toFixed(0)}R · série ${x.pire} · délai ${x.delai.toFixed(0)} min · ${JSON.stringify(x.parA)}`);
-fs.writeFileSync('/tmp/entrees.json', JSON.stringify(T));
+fs.writeFileSync('/tmp/entrees.json', JSON.stringify(T.map(x => ({ ...x, dec: +(process.env.DEC || 0) }))));
