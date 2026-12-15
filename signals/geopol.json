@@ -1,37 +1,37 @@
 {
- "le": 1797321379283,
+ "le": 1797324077198,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 1.38,
+   "pic_couverture": 1.53,
    "reference": "7 j",
-   "titres_6h": 18,
-   "titres_24h": 95,
-   "escalade": 19,
-   "apaisement": 6,
-   "ton": 0.27,
+   "titres_6h": 20,
+   "titres_24h": 91,
+   "escalade": 16,
+   "apaisement": 4,
+   "ton": 0.32,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Al Kharsaah LNG Ship Hit in Hormuz - Oil & Gas Middle East",
-     "source": "Oil & Gas Middle East",
-     "date": "Tue, 15 Dec 2026 07:28:23 GMT"
+     "titre": "Middle East latest: Houthi ballistic missile intercepted heading towards Riyadh - The National",
+     "source": "The National",
+     "date": "Tue, 15 Dec 2026 08:23:38 GMT"
     },
     {
      "titre": "Embargo by Philip Delves Broughton – what can we learn from the 70s oil shock? - The Guardian",
      "source": "The Guardian",
-     "date": "Tue, 15 Dec 2026 07:00:00 GMT"
+     "date": "Tue, 15 Dec 2026 08:11:00 GMT"
     },
     {
-     "titre": "Oil Prices Fall Despite Saudi Output Cut of More Than 10%... - Jordan News",
-     "source": "Jordan News",
-     "date": "Tue, 15 Dec 2026 06:11:22 GMT"
+     "titre": "Oil and gas job surge to follow Hormuz disruption, says IEA - Upstream Online",
+     "source": "Upstream Online",
+     "date": "Tue, 15 Dec 2026 08:09:53 GMT"
     },
     {
-     "titre": "Iran announces oil tanker struck mine in the Strait of Hormuz. - Vietnam.vn",
-     "source": "Vietnam.vn",
-     "date": "Tue, 15 Dec 2026 05:31:36 GMT"
+     "titre": "Supertanker rates topped $1 million a day in 2026. Shipping's war-driven chaos isn't over yet - Fortune",
+     "source": "Fortune",
+     "date": "Tue, 15 Dec 2026 08:01:00 GMT"
     }
    ],
    "source": "Google News"
@@ -39,15 +39,20 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.78,
+   "pic_couverture": 0.79,
    "reference": "7 j",
    "titres_6h": 7,
    "titres_24h": 43,
-   "escalade": 8,
-   "apaisement": 4,
+   "escalade": 7,
+   "apaisement": 3,
    "ton": 0.29,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Pakistan Gold and Silver rates: latest market update - Bol News",
+     "source": "Bol News",
+     "date": "Tue, 15 Dec 2026 07:17:10 GMT"
+    },
     {
      "titre": "In rare move, Australia's central bank pares gold reserves as others buy - Aaj English TV",
      "source": "Aaj English TV",
@@ -62,11 +67,6 @@
      "titre": "South Asia: The Cold War Label That Erased Bharat - HinduPost",
      "source": "HinduPost",
      "date": "Tue, 15 Dec 2026 04:00:00 GMT"
-    },
-    {
-     "titre": "How new EU sanctions could move major sport abroad - The Australian",
-     "source": "The Australian",
-     "date": "Tue, 15 Dec 2026 03:08:36 GMT"
     }
    ],
    "source": "Google News"
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.59,
+   "pic_couverture": 0.53,
    "reference": "7 j",
-   "titres_6h": 20,
-   "titres_24h": 95,
-   "escalade": 32,
-   "apaisement": 11,
-   "ton": 0.38,
+   "titres_6h": 18,
+   "titres_24h": 96,
+   "escalade": 33,
+   "apaisement": 10,
+   "ton": 0.44,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "EU Plans Three-Year Extension of Economic Sanctions Against Russia - Hungarian Conservative",
+     "source": "Hungarian Conservative",
+     "date": "Tue, 15 Dec 2026 08:23:05 GMT"
+    },
     {
      "titre": "Western Leaders Press Putin To End Ukraine War At Trump-hosted G20 - i24NEWS",
      "source": "i24NEWS",
      "date": "Tue, 15 Dec 2026 07:30:00 GMT"
     },
     {
+     "titre": "Opinion | Ukraine’s ‘killing machine’ continues. Russia’s casualty count keeps rising. - The Washington Post",
+     "source": "The Washington Post",
+     "date": "Tue, 15 Dec 2026 07:25:37 GMT"
+    },
+    {
      "titre": "Russia Slashes Army Recruitment Bonuses by Up to 79% as 6 Regions Cut Payments to 800,000 Rubles - Kyiv Post",
      "source": "Kyiv Post",
      "date": "Tue, 15 Dec 2026 07:23:00 GMT"
-    },
-    {
-     "titre": "1756 Days of russia-Ukraine War – russian Casualties in Ukraine - Defense Express",
-     "source": "Defense Express",
-     "date": "Tue, 15 Dec 2026 07:21:41 GMT"
-    },
-    {
-     "titre": "'How many more soldiers?': Merz confronts Lavrov over Ukraine war at G20 summit - Yahoo News Singapore",
-     "source": "Yahoo News Singapore",
-     "date": "Tue, 15 Dec 2026 07:14:00 GMT"
     }
    ],
    "source": "Google News"
@@ -109,15 +109,20 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.66,
+   "pic_couverture": 0.57,
    "reference": "7 j",
-   "titres_6h": 7,
+   "titres_6h": 6,
    "titres_24h": 40,
-   "escalade": 4,
+   "escalade": 5,
    "apaisement": 1,
-   "ton": 0.23,
+   "ton": 0.31,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "At the G20 summit, Xi Jinping discussed Russia’s war against Ukraine with Macron and the British prime minister - UA.NEWS",
+     "source": "UA.NEWS",
+     "date": "Tue, 15 Dec 2026 08:19:50 GMT"
+    },
     {
      "titre": "Ukraine’s grain export crisis deepens - Splash247",
      "source": "Splash247",
@@ -129,14 +134,9 @@
      "date": "Tue, 15 Dec 2026 07:09:00 GMT"
     },
     {
-     "titre": "EU sanctions on Russian athletes creates crisis for sports federations - The Japan Times",
-     "source": "The Japan Times",
-     "date": "Tue, 15 Dec 2026 05:43:00 GMT"
-    },
-    {
-     "titre": "Main - Odessa Journal",
-     "source": "Odessa Journal",
-     "date": "Tue, 15 Dec 2026 05:31:41 GMT"
+     "titre": "Op-Ed: Aluminum market has sleepwalked into current LME crisis - Mining.com",
+     "source": "Mining.com",
+     "date": "Tue, 15 Dec 2026 05:50:46 GMT"
     }
    ],
    "source": "Google News"
@@ -144,34 +144,34 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.74,
+   "pic_couverture": 0.96,
    "reference": "7 j",
-   "titres_6h": 14,
+   "titres_6h": 18,
    "titres_24h": 98,
    "escalade": 9,
    "apaisement": 0,
-   "ton": 0.3,
+   "ton": 0.24,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Crypto hack losses hit record $9 billion in 2026 as North Korea accounts for 83%: TRM Labs - Crypto News",
-     "source": "Crypto News",
-     "date": "Tue, 15 Dec 2026 07:34:00 GMT"
+     "titre": "Bitcoin hovers near recent lows as crypto selloff deepens (BTC-USD) - Seeking Alpha",
+     "source": "Seeking Alpha",
+     "date": "Tue, 15 Dec 2026 08:36:35 GMT"
     },
     {
-     "titre": "Bitcoin sinks 8% as a dangerous combination of bearish signals emerges - Invezz",
-     "source": "Invezz",
-     "date": "Tue, 15 Dec 2026 07:12:24 GMT"
+     "titre": "Bitcoin Slips to $45,000 Range as AI Regulation Talk, Anthropic Stock Jitters Weigh on Prices - BigGo Finance",
+     "source": "BigGo Finance",
+     "date": "Tue, 15 Dec 2026 08:26:00 GMT"
     },
     {
-     "titre": "Why Is Bitcoin So Low Right Now? - Coinpedia",
-     "source": "Coinpedia",
-     "date": "Tue, 15 Dec 2026 06:58:15 GMT"
+     "titre": "Massachusetts high court upholds injunction on Kalshi sports - Cryptonews",
+     "source": "Cryptonews",
+     "date": "Tue, 15 Dec 2026 08:08:32 GMT"
     },
     {
-     "titre": "REGULATION | Nigeria Opens Virtual Asset Office to Coordinate Crypto Regulation - BitKE",
-     "source": "BitKE",
-     "date": "Tue, 15 Dec 2026 06:00:16 GMT"
+     "titre": "DOJ filings: Akira ransomware is Conti with new names - Cryptonews",
+     "source": "Cryptonews",
+     "date": "Tue, 15 Dec 2026 08:07:40 GMT"
     }
    ],
    "source": "Google News"
@@ -179,15 +179,36 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 1.39,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 12,
+   "titres_24h": 65,
+   "escalade": 23,
+   "apaisement": 5,
+   "ton": 0.56,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "LIVE : Can Trump and Xi Jinping prevent a new US-China trade war? - Latest news from Azerbaijan",
+     "source": "Latest news from Azerbaijan",
+     "date": "Tue, 15 Dec 2026 07:28:37 GMT"
+    },
+    {
+     "titre": "G20: As Trump dines with Albanese and world leaders, what is Australia chasing? - SBS",
+     "source": "SBS",
+     "date": "Tue, 15 Dec 2026 06:27:14 GMT"
+    },
+    {
+     "titre": "Why Are China’s Exports Booming Despite Trump’s Tariffs? What Is Beijing Selling To The World? | Explainers News - News18",
+     "source": "News18",
+     "date": "Tue, 15 Dec 2026 05:52:00 GMT"
+    },
+    {
+     "titre": "Western leaders denounce Putin over Ukraine at Trump's G20 - Reuters",
+     "source": "Reuters",
+     "date": "Tue, 15 Dec 2026 05:48:34 GMT"
+    }
+   ],
    "source": "Google News"
   }
  },
@@ -756,6 +777,10 @@
    {
     "t": 1797321379283,
     "c6": 18
+   },
+   {
+    "t": 1797324077198,
+    "c6": 20
    }
   ],
   "XAUUSD": [
@@ -1321,6 +1346,10 @@
    },
    {
     "t": 1797321379283,
+    "c6": 7
+   },
+   {
+    "t": 1797324077198,
     "c6": 7
    }
   ],
@@ -1888,6 +1917,10 @@
    {
     "t": 1797321379283,
     "c6": 20
+   },
+   {
+    "t": 1797324077198,
+    "c6": 18
    }
   ],
   "GER40": [
@@ -2454,6 +2487,10 @@
    {
     "t": 1797321379283,
     "c6": 7
+   },
+   {
+    "t": 1797324077198,
+    "c6": 6
    }
   ],
   "BTCUSD": [
@@ -3020,6 +3057,10 @@
    {
     "t": 1797321379283,
     "c6": 14
+   },
+   {
+    "t": 1797324077198,
+    "c6": 18
    }
   ],
   "AUDUSD": [
@@ -3586,6 +3627,10 @@
    {
     "t": 1797321379283,
     "c6": 0
+   },
+   {
+    "t": 1797324077198,
+    "c6": 12
    }
   ]
  }
