@@ -121,7 +121,7 @@ for (const [sym, X] of Object.entries(D.symboles)) {
     const R = Math.abs(e - sl); if (!(R > 0) || (dir > 0 ? e <= sl : e >= sl)) { rf('stop incohérent'); continue; }
     /* filtres au moment de l'entrée */
     const h = new Date(tE).getUTCHours(), SA = ENT.sans_asie_utc;
-    if (Array.isArray(SA) && h >= SA[0] && h < SA[1]) { rf('session asiatique'); continue; }
+    if (!process.env.AVEC_ASIE && Array.isArray(SA) && h >= SA[0] && h < SA[1]) { rf('session asiatique'); continue; }
     if (ENGINE.killzones(tE).avant) { rf('15 min avant une kill zone'); continue; }
     if (ANN.some(a => tE >= a.t - 60 * 6e4 && tE <= a.t + 30 * 6e4 && devises(sym).includes(a.devise))) { rf('annonce forte'); continue; }
     const contre = !!c.f.htf_contre; if (contre && RULES.contre_tendance === false) { rf('contre-tendance coupée'); continue; }
@@ -135,7 +135,7 @@ for (const [sym, X] of Object.entries(D.symboles)) {
     for (const mode of ['olv3', 'olv5', '1R50', '1R25', '1R20']) for (const [suf, cp] of [['', -1], ['_alp', coupe]]) { const g = gerer(fut, e, sl, R, dir, C, mode, cp); if (g) G[mode + suf] = { r: +(g.r - cout).toFixed(3), fin: fut[g.i].t + 3e5, sortie: g.sortie }; }
     for (const [suf, cp] of [['', -1], ['_alp', coupe]]) { const g = gerer(fut, e, sl, R, dir, C, base, cp, 1440); if (g) G['normale120' + suf] = { r: +(g.r - cout).toFixed(3), fin: fut[g.i].t + 3e5, sortie: g.sortie }; }
     if (!G.normale) continue;
-    T.push({ sym, dec: DEC, en: EN, obst: !!c.f.obst_majeur_2r, fib: Object.keys(FIBS), t: tE, dir, e, sl, R, risque: raisons.length ? 0.5 : 1, raisons, contre, iv, note, cout: +cout.toFixed(3), delai: (tE - W[debut].t) / 6e4, G });
+    T.push({ sym, dec: DEC, en: EN, asie: Array.isArray(SA) && h >= SA[0] && h < SA[1], obst: !!c.f.obst_majeur_2r, fib: Object.keys(FIBS), t: tE, dir, e, sl, R, risque: raisons.length ? 0.5 : 1, raisons, contre, iv, note, cout: +cout.toFixed(3), delai: (tE - W[debut].t) / 6e4, G });
     }
   }
   console.error(`${sym} : ${setups.length} setups 4-5★ · ${T.filter(x => x.sym === sym).length} trades`);

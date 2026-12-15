@@ -24,7 +24,7 @@ jobs:
           ACTIFS: ${{ matrix.actif }}
         run: sleep $(( (${{ strategy.job-index }}) * 25 )); node verif/ct_donnees.js "" /tmp/ct.json
       - run: python verif/iv_fetch.py /tmp/iv.json || echo '{}' > /tmp/iv.json
-      - env: { DEC: "${{ matrix.dec }}" }
+      - env: { DEC: "${{ matrix.dec }}", AVEC_ASIE: "1" }
         run: node --max-old-space-size=6500 verif/backtest_reel.js /tmp/ct.json /tmp/iv.json && gzip -c /tmp/reel.json > /tmp/r.json.gz
       - uses: actions/upload-artifact@v4
         with: { name: "r-${{ matrix.actif }}-${{ matrix.dec }}", path: /tmp/r.json.gz, retention-days: 7 }
