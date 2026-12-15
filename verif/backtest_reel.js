@@ -19,9 +19,20 @@ const ivHaute = (sym, t) => { const L = IV[sym]; if (!Array.isArray(L)) return f
 const devises = sym => ({ EURUSD: ['USD', 'EUR'], GER40: ['EUR', 'USD'] })[sym] || ['USD'];
 
 /* gestion d'un trade sur M5 ; coupe = index de bougie où l'on ferme au marché (annonce), ou -1 */
-function gerer(B, e, sl, R, dir, C, mode, coupe) {
-  const n = Math.min(B.length, 864); let reste = 1, acq = 0, tp1 = false, k = 0;
-  const P = mode === 'petrole' ? { be: 1, r1: 1, p1: 0.5 } : mode === 'iv' ? { be: 1, r1: 0, p1: 0, fin: 3 } : mode === 'contre' ? { be: 1, r1: 1, p1: 0.5, cible: C[0] != null ? C[0] : e + dir * 2 * R } : { be: RULES.be_r || 1.5, r1: RULES.tp1_r || 2, p1: RULES.tp1_part ?? 0.25 };
+function gerer(B, e, sl, R, dir, C, mode, coupe, nMax = 864) {
+  const n = Math.min(B.length, nMax); let reste = 1, acq = 0, tp1 = false, k = 0, et2 = false, k2 = 0;
+  /* variantes demandées le 15/12 : « olvX » = 20 % à 1R + BE, 50 % à XR (stop à X−1 R), le reste suit les cibles au-delà ; « 1R50 » / « 1R25 » / « 1R20 » = TP1 à 1R + BE puis le reste suit */
+  const OLV = /^olv(\d)$/.exec(mode), V1 = /^1R(\d\d)$/.exec(mode);
+  if (OLV) { const tp2 = +OLV[1], Co = C.filter(p => (p - e) * dir > tp2 * R);
+    for (let i = 0; i < n; i++) { const b = B[i];
+      if (i === coupe) return { r: acq + reste * (b.o - e) * dir / R, i, sortie: 'annonce' };
+      if (dir > 0 ? b.l <= sl : b.h >= sl) return { r: acq + reste * (sl - e) * dir / R, i, sortie: 'stop' };
+      const fav = dir > 0 ? (b.h - e) / R : (e - b.l) / R;
+      if (!tp1 && fav >= 1) { acq += 0.2; reste -= 0.2; sl = e; tp1 = true; }
+      if (tp1 && !et2 && fav >= tp2) { acq += 0.5 * tp2; reste -= 0.5; et2 = true; const nv = e + dir * (tp2 - 1) * R; if ((nv - sl) * dir > 0) sl = nv; }
+      if (et2) while (k2 < Co.length && (dir > 0 ? b.h >= Co[k2] : b.l <= Co[k2])) { const nv = k2 === 0 ? e + dir * tp2 * R : Co[k2 - 1]; if ((nv - sl) * dir > 0) sl = nv; k2++; } }
+    return n ? { r: acq + reste * (B[n - 1].c - e) * dir / R, i: n - 1, sortie: 'fin' } : null; }
+  const P = V1 ? { be: 1, r1: 1, p1: +V1[1] / 100 } : mode === 'petrole' ? { be: 1, r1: 1, p1: 0.5 } : mode === 'iv' ? { be: 1, r1: 0, p1: 0, fin: 3 } : mode === 'contre' ? { be: 1, r1: 1, p1: 0.5, cible: C[0] != null ? C[0] : e + dir * 2 * R } : { be: RULES.be_r || 1.5, r1: RULES.tp1_r || 2, p1: RULES.tp1_part ?? 0.25 };
   for (let i = 0; i < n; i++) { const b = B[i];
     if (i === coupe) return { r: acq + reste * (b.o - e) * dir / R, i, sortie: 'annonce' };
     if (dir > 0 ? b.l <= sl : b.h >= sl) return { r: acq + reste * (sl - e) * dir / R, i, sortie: 'stop' };
@@ -95,11 +106,13 @@ for (const [sym, X] of Object.entries(D.symboles)) {
     const contre = !!c.f.htf_contre; if (contre && RULES.contre_tendance === false) { refus('contre-tendance coupée'); continue; }
     const raisons = []; if (contre) raisons.push('contre H4'); if (c.f.ema200_h1_aligne === 0) raisons.push('contre EMA200 H1'); if (c.f.flux_contre) raisons.push('flux contre');
     let C = (c.cibles || []).map(x => x.p).filter(p => (p - e) * dir >= 2 * R).sort((a, b) => dir * (a - b)); if (!C.length) C = [3, 5].map(k => e + dir * k * R);
-    const ke = i1(tE), fut = agr(m1.slice(ke, ke + 72 * 60), 3e5);
-    const proch = ANN.filter(a => a.t > tE && a.t < tE + 72 * 36e5 && devises(sym).includes(a.devise))[0], coupe = proch ? fut.findIndex(b => b.t + 3e5 > proch.t - 10 * 6e4) : -1;
+    const ke = i1(tE), fut = agr(m1.slice(ke, ke + 120 * 60), 3e5);
+    const proch = ANN.filter(a => a.t > tE && a.t < tE + 120 * 36e5 && devises(sym).includes(a.devise))[0], coupe = proch ? fut.findIndex(b => b.t + 3e5 > proch.t - 10 * 6e4) : -1;
     const cout = ((spH[new Date(tE).getUTCHours()] ?? spMed) + comm) / R, iv = ['XAUUSD', 'BTCUSD', 'USOIL'].includes(sym) && ivHaute(sym, tE);
     const base = sym === 'USOIL' ? 'petrole' : 'normale', G = {};
     for (const mode of [base, 'iv', 'contre']) for (const [suf, cp] of [['', -1], ['_alp', coupe]]) { const g = gerer(fut, e, sl, R, dir, C, mode, cp); if (g) G[(mode === base ? 'normale' : mode) + suf] = { r: +(g.r - cout).toFixed(3), fin: fut[g.i].t + 3e5, sortie: g.sortie }; }
+    for (const mode of ['olv3', 'olv5', '1R50', '1R25', '1R20']) for (const [suf, cp] of [['', -1], ['_alp', coupe]]) { const g = gerer(fut, e, sl, R, dir, C, mode, cp); if (g) G[mode + suf] = { r: +(g.r - cout).toFixed(3), fin: fut[g.i].t + 3e5, sortie: g.sortie }; }
+    for (const [suf, cp] of [['', -1], ['_alp', coupe]]) { const g = gerer(fut, e, sl, R, dir, C, base, cp, 1440); if (g) G['normale120' + suf] = { r: +(g.r - cout).toFixed(3), fin: fut[g.i].t + 3e5, sortie: g.sortie }; }
     if (!G.normale) continue;
     T.push({ sym, dec: DEC, t: tE, dir, e, sl, R, risque: raisons.length ? 0.5 : 1, raisons, contre, iv, note, cout: +cout.toFixed(3), delai: (tE - W[debut].t) / 6e4, G });
   }
