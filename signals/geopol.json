@@ -1,37 +1,37 @@
 {
- "le": 1797318675115,
+ "le": 1797321379283,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 1.0,
+   "pic_couverture": 1.38,
    "reference": "7 j",
-   "titres_6h": 13,
-   "titres_24h": 77,
-   "escalade": 11,
-   "apaisement": 5,
-   "ton": 0.19,
+   "titres_6h": 18,
+   "titres_24h": 95,
+   "escalade": 19,
+   "apaisement": 6,
+   "ton": 0.27,
    "sens_probable": 0,
    "titres": [
     {
+     "titre": "Al Kharsaah LNG Ship Hit in Hormuz - Oil & Gas Middle East",
+     "source": "Oil & Gas Middle East",
+     "date": "Tue, 15 Dec 2026 07:28:23 GMT"
+    },
+    {
+     "titre": "Embargo by Philip Delves Broughton – what can we learn from the 70s oil shock? - The Guardian",
+     "source": "The Guardian",
+     "date": "Tue, 15 Dec 2026 07:00:00 GMT"
+    },
+    {
      "titre": "Oil Prices Fall Despite Saudi Output Cut of More Than 10%... - Jordan News",
      "source": "Jordan News",
-     "date": "Tue, 15 Dec 2026 06:10:55 GMT"
+     "date": "Tue, 15 Dec 2026 06:11:22 GMT"
     },
     {
      "titre": "Iran announces oil tanker struck mine in the Strait of Hormuz. - Vietnam.vn",
      "source": "Vietnam.vn",
      "date": "Tue, 15 Dec 2026 05:31:36 GMT"
-    },
-    {
-     "titre": "Despite the US blockade 'strangling' Iran's oil revenue, Tehran still has a way. - Vietnam.vn",
-     "source": "Vietnam.vn",
-     "date": "Tue, 15 Dec 2026 05:18:56 GMT"
-    },
-    {
-     "titre": "Oil Trades Near Four-Month Low as Glut Outweighs Hormuz Risks - Bloomberg",
-     "source": "Bloomberg",
-     "date": "Tue, 15 Dec 2026 05:18:00 GMT"
     }
    ],
    "source": "Google News"
@@ -39,10 +39,10 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.67,
+   "pic_couverture": 0.78,
    "reference": "7 j",
-   "titres_6h": 6,
-   "titres_24h": 44,
+   "titres_6h": 7,
+   "titres_24h": 43,
    "escalade": 8,
    "apaisement": 4,
    "ton": 0.29,
@@ -64,9 +64,9 @@
      "date": "Tue, 15 Dec 2026 04:00:00 GMT"
     },
     {
-     "titre": "Is gold still a safe haven? - The Globe and Mail",
-     "source": "The Globe and Mail",
-     "date": "Tue, 15 Dec 2026 02:48:01 GMT"
+     "titre": "How new EU sanctions could move major sport abroad - The Australian",
+     "source": "The Australian",
+     "date": "Tue, 15 Dec 2026 03:08:36 GMT"
     }
    ],
    "source": "Google News"
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.63,
+   "pic_couverture": 0.59,
    "reference": "7 j",
-   "titres_6h": 21,
-   "titres_24h": 96,
-   "escalade": 33,
-   "apaisement": 13,
-   "ton": 0.33,
+   "titres_6h": 20,
+   "titres_24h": 95,
+   "escalade": 32,
+   "apaisement": 11,
+   "ton": 0.38,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Full speech: Putin tells G20 Ukraine war was not an ‘invasion’ - Al Jazeera",
-     "source": "Al Jazeera",
-     "date": "Tue, 15 Dec 2026 07:06:33 GMT"
+     "titre": "Western Leaders Press Putin To End Ukraine War At Trump-hosted G20 - i24NEWS",
+     "source": "i24NEWS",
+     "date": "Tue, 15 Dec 2026 07:30:00 GMT"
     },
     {
-     "titre": "Opinion | Ukraine’s ‘killing machine’ continues. Russia’s casualty count keeps rising. - The Washington Post",
-     "source": "The Washington Post",
-     "date": "Tue, 15 Dec 2026 06:58:08 GMT"
+     "titre": "Russia Slashes Army Recruitment Bonuses by Up to 79% as 6 Regions Cut Payments to 800,000 Rubles - Kyiv Post",
+     "source": "Kyiv Post",
+     "date": "Tue, 15 Dec 2026 07:23:00 GMT"
     },
     {
-     "titre": "Ukraine War, Day 1,755: G20 Leaders Challenge Putin Over His Invasion of Ukraine - EA WorldView",
-     "source": "EA WorldView",
-     "date": "Tue, 15 Dec 2026 06:47:58 GMT"
+     "titre": "1756 Days of russia-Ukraine War – russian Casualties in Ukraine - Defense Express",
+     "source": "Defense Express",
+     "date": "Tue, 15 Dec 2026 07:21:41 GMT"
     },
     {
-     "titre": "Increased Pressure on Russian Energy Exports and Shadow Fleet - High North News",
-     "source": "High North News",
-     "date": "Tue, 15 Dec 2026 06:37:34 GMT"
+     "titre": "'How many more soldiers?': Merz confronts Lavrov over Ukraine war at G20 summit - Yahoo News Singapore",
+     "source": "Yahoo News Singapore",
+     "date": "Tue, 15 Dec 2026 07:14:00 GMT"
     }
    ],
    "source": "Google News"
@@ -109,34 +109,34 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.47,
+   "pic_couverture": 0.66,
    "reference": "7 j",
-   "titres_6h": 5,
+   "titres_6h": 7,
    "titres_24h": 40,
    "escalade": 4,
-   "apaisement": 0,
-   "ton": 0.31,
+   "apaisement": 1,
+   "ton": 0.23,
    "sens_probable": 0,
    "titres": [
     {
      "titre": "Ukraine’s grain export crisis deepens - Splash247",
      "source": "Splash247",
-     "date": "Tue, 15 Dec 2026 07:09:57 GMT"
+     "date": "Tue, 15 Dec 2026 07:09:44 GMT"
     },
     {
-     "titre": "Wars are now easier to start and harder to end, and aid is disappearing. If this isn’t a global crisis, what is? - The Guardian",
-     "source": "The Guardian",
-     "date": "Tue, 15 Dec 2026 05:00:00 GMT"
+     "titre": "China urges restraint, talks as UN reviews Ukraine crisis - 巴士的報",
+     "source": "巴士的報",
+     "date": "Tue, 15 Dec 2026 07:09:00 GMT"
     },
     {
-     "titre": "G20 summit dominated by war and economic crisis - World Socialist Web Site",
-     "source": "World Socialist Web Site",
-     "date": "Tue, 15 Dec 2026 04:25:42 GMT"
+     "titre": "EU sanctions on Russian athletes creates crisis for sports federations - The Japan Times",
+     "source": "The Japan Times",
+     "date": "Tue, 15 Dec 2026 05:43:00 GMT"
     },
     {
-     "titre": "Japan wants to turn empty oil storage facilities into an energy reserve for Asian countries - Українські Національні Новини (УНН)",
-     "source": "Українські Національні Новини (УНН)",
-     "date": "Tue, 15 Dec 2026 02:37:05 GMT"
+     "titre": "Main - Odessa Journal",
+     "source": "Odessa Journal",
+     "date": "Tue, 15 Dec 2026 05:31:41 GMT"
     }
    ],
    "source": "Google News"
@@ -144,15 +144,25 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.8,
+   "pic_couverture": 0.74,
    "reference": "7 j",
-   "titres_6h": 15,
+   "titres_6h": 14,
    "titres_24h": 98,
-   "escalade": 6,
+   "escalade": 9,
    "apaisement": 0,
-   "ton": 0.17,
+   "ton": 0.3,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Crypto hack losses hit record $9 billion in 2026 as North Korea accounts for 83%: TRM Labs - Crypto News",
+     "source": "Crypto News",
+     "date": "Tue, 15 Dec 2026 07:34:00 GMT"
+    },
+    {
+     "titre": "Bitcoin sinks 8% as a dangerous combination of bearish signals emerges - Invezz",
+     "source": "Invezz",
+     "date": "Tue, 15 Dec 2026 07:12:24 GMT"
+    },
     {
      "titre": "Why Is Bitcoin So Low Right Now? - Coinpedia",
      "source": "Coinpedia",
@@ -162,16 +172,6 @@
      "titre": "REGULATION | Nigeria Opens Virtual Asset Office to Coordinate Crypto Regulation - BitKE",
      "source": "BitKE",
      "date": "Tue, 15 Dec 2026 06:00:16 GMT"
-    },
-    {
-     "titre": "Massachusetts Supreme Court upholds Kalshi sports betting ban - grafa.com",
-     "source": "grafa.com",
-     "date": "Tue, 15 Dec 2026 04:29:47 GMT"
-    },
-    {
-     "titre": "Congress clears supersonic flight bill, targets $18 billion aviation market - Cryptopolitan",
-     "source": "Cryptopolitan",
-     "date": "Tue, 15 Dec 2026 04:08:36 GMT"
     }
    ],
    "source": "Google News"
@@ -179,36 +179,15 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 1.17,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 10,
-   "titres_24h": 64,
-   "escalade": 19,
-   "apaisement": 4,
-   "ton": 0.56,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Why Are China’s Exports Booming Despite Trump’s Tariffs? What Is Beijing Selling To The World? | Explainers News - News18",
-     "source": "News18",
-     "date": "Tue, 15 Dec 2026 05:52:00 GMT"
-    },
-    {
-     "titre": "China's Xi rebukes protectionism after Trump praises tariffs - Transport Topics",
-     "source": "Transport Topics",
-     "date": "Tue, 15 Dec 2026 05:45:01 GMT"
-    },
-    {
-     "titre": "Housing cost savings risk going out the window under proposed tariffs - Property Council Australia",
-     "source": "Property Council Australia",
-     "date": "Tue, 15 Dec 2026 04:29:43 GMT"
-    },
-    {
-     "titre": "India, Bangladesh, Vietnam: How US tariffs compare across Asian economies - Business Standard",
-     "source": "Business Standard",
-     "date": "Tue, 15 Dec 2026 04:27:59 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   }
  },
@@ -773,6 +752,10 @@
    {
     "t": 1797318675115,
     "c6": 13
+   },
+   {
+    "t": 1797321379283,
+    "c6": 18
    }
   ],
   "XAUUSD": [
@@ -1335,6 +1318,10 @@
    {
     "t": 1797318675115,
     "c6": 6
+   },
+   {
+    "t": 1797321379283,
+    "c6": 7
    }
   ],
   "EURUSD": [
@@ -1897,6 +1884,10 @@
    {
     "t": 1797318675115,
     "c6": 21
+   },
+   {
+    "t": 1797321379283,
+    "c6": 20
    }
   ],
   "GER40": [
@@ -2459,6 +2450,10 @@
    {
     "t": 1797318675115,
     "c6": 5
+   },
+   {
+    "t": 1797321379283,
+    "c6": 7
    }
   ],
   "BTCUSD": [
@@ -3021,6 +3016,10 @@
    {
     "t": 1797318675115,
     "c6": 15
+   },
+   {
+    "t": 1797321379283,
+    "c6": 14
    }
   ],
   "AUDUSD": [
@@ -3583,6 +3582,10 @@
    {
     "t": 1797318675115,
     "c6": 10
+   },
+   {
+    "t": 1797321379283,
+    "c6": 0
    }
   ]
  }
