@@ -1,0 +1,24 @@
+name: Prix Capital.com (bougies, lecture seule)
+on:
+  workflow_dispatch:
+    inputs:
+      epic: { required: true }
+      resolution: { default: MINUTE_15 }
+      max: { default: "12" }
+permissions: { contents: read }
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - env:
+          CAPITAL_API_KEY: ${{ secrets.CAPITAL_API_KEY }}
+          CAPITAL_IDENTIFIER: ${{ secrets.CAPITAL_IDENTIFIER }}
+          CAPITAL_API_PASSWORD: ${{ secrets.CAPITAL_API_PASSWORD }}
+          EPIC: ${{ inputs.epic }}
+          RES: ${{ inputs.resolution }}
+          MAX: ${{ inputs.max }}
+        run: |
+          node -e "const C=require('./capital_exec.js');(async()=>{const j=await C.api('GET','/api/v1/prices/'+process.env.EPIC+'?resolution='+process.env.RES+'&max='+process.env.MAX);for(const p of j.prices)console.log('BOUGIE',p.snapshotTimeUTC,'o',p.openPrice.bid,'h',p.highPrice.bid,'l',p.lowPrice.bid,'c',p.closePrice.bid)})()"
