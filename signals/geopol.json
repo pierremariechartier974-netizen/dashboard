@@ -1,18 +1,28 @@
 {
- "le": 1797343270257,
+ "le": 1797345978565,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 1.74,
+   "pic_couverture": 1.66,
    "reference": "7 j",
-   "titres_6h": 23,
+   "titres_6h": 22,
    "titres_24h": 96,
-   "escalade": 23,
+   "escalade": 26,
    "apaisement": 3,
-   "ton": 0.43,
+   "ton": 0.5,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Iran insists oil exports continue despite US naval blockade - Middle East Online",
+     "source": "Middle East Online",
+     "date": "Tue, 15 Dec 2026 14:42:56 GMT"
+    },
+    {
+     "titre": "Shafaq News..Iran continues selling oil despite US naval blockade, says official - شفق نيوز",
+     "source": "شفق نيوز",
+     "date": "Tue, 15 Dec 2026 14:22:45 GMT"
+    },
     {
      "titre": "'We Have Oil and We Sell It': Iran Pushes Back Against Scott Bessent's Zero-Revenue Claim, Moves to Break - Benzinga",
      "source": "Benzinga",
@@ -22,16 +32,6 @@
      "titre": "Iran’s Acting Oil Minister Says Country Still Selling Oil despite US Blockade - EnergyNow.com",
      "source": "EnergyNow.com",
      "date": "Tue, 15 Dec 2026 13:25:04 GMT"
-    },
-    {
-     "titre": "Iran insists it is still selling oil as U.S. officials say Tehran has \"no oil on the water\" - International Business Times",
-     "source": "International Business Times",
-     "date": "Tue, 15 Dec 2026 13:08:48 GMT"
-    },
-    {
-     "titre": "Oil prices extend decline as Hormuz flows remain resilient - Transport Topics",
-     "source": "Transport Topics",
-     "date": "Tue, 15 Dec 2026 13:03:38 GMT"
     }
    ],
    "source": "Google News"
@@ -39,15 +39,36 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 1.03,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 9,
+   "titres_24h": 45,
+   "escalade": 9,
+   "apaisement": 1,
+   "ton": 0.38,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "TUI Shares Surge on Higher Earnings Outlook Despite Rising Fuel Costs - WSJ",
+     "source": "WSJ",
+     "date": "Tue, 15 Dec 2026 13:53:20 GMT"
+    },
+    {
+     "titre": "Wars between states reach 80-year high as 200,000 die in conflict - www.thenationalnews.com",
+     "source": "www.thenationalnews.com",
+     "date": "Tue, 15 Dec 2026 13:40:45 GMT"
+    },
+    {
+     "titre": "India weighs copper producers’ requests for import tariffs, source and documents say - Mining.com",
+     "source": "Mining.com",
+     "date": "Tue, 15 Dec 2026 12:38:54 GMT"
+    },
+    {
+     "titre": "Gold prices rise in local and global markets - Aaj English TV",
+     "source": "Aaj English TV",
+     "date": "Tue, 15 Dec 2026 12:04:08 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "EURUSD": {
@@ -67,6 +88,41 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
+   "pic_couverture": 1.18,
+   "reference": "7 j",
+   "titres_6h": 12,
+   "titres_24h": 55,
+   "escalade": 13,
+   "apaisement": 2,
+   "ton": 0.41,
+   "sens_probable": 0,
+   "titres": [
+    {
+     "titre": "Electricity Is National Security: Government and Political World Must Decide on Nuclear Expansion - 조선일보",
+     "source": "조선일보",
+     "date": "Tue, 15 Dec 2026 14:36:17 GMT"
+    },
+    {
+     "titre": "Russia Bans LPG Exports as Fuel Crisis Deepens - Crude Oil Prices Today | OilPrice.com",
+     "source": "Crude Oil Prices Today | OilPrice.com",
+     "date": "Tue, 15 Dec 2026 13:30:00 GMT"
+    },
+    {
+     "titre": "Saudi Energy Minister Urges OPEC+ To Delay Setting Oil Quotas - Forbes Middle East",
+     "source": "Forbes Middle East",
+     "date": "Tue, 15 Dec 2026 13:26:31 GMT"
+    },
+    {
+     "titre": "European Union Sanctions on Russian Athletes Deepen Crisis Ahead of Two Thousand Twenty-Eight Summer Olympics - Fanatik",
+     "source": "Fanatik",
+     "date": "Tue, 15 Dec 2026 13:25:14 GMT"
+    }
+   ],
+   "source": "Google News"
+  },
+  "BTCUSD": {
+   "nom": "BTC",
+   "niveau": "normal",
    "pic_couverture": 0.0,
    "reference": "7 j",
    "titres_6h": 0,
@@ -78,51 +134,16 @@
    "titres": [],
    "source": "Google News"
   },
-  "BTCUSD": {
-   "nom": "BTC",
-   "niveau": "élevé",
-   "pic_couverture": 2.21,
-   "reference": "7 j",
-   "titres_6h": 41,
-   "titres_24h": 97,
-   "escalade": 13,
-   "apaisement": 1,
-   "ton": 0.21,
-   "sens_probable": -1,
-   "titres": [
-    {
-     "titre": "21shares Announces Name and Ticker Change for Its Flagship U.S. Spot Bitcoin ETF to 21shares Bitcoin ETF (TBIT) - The Manila Times",
-     "source": "The Manila Times",
-     "date": "Tue, 15 Dec 2026 13:47:30 GMT"
-    },
-    {
-     "titre": "OKX Halts Tokenized ETF Perpetuals Trading and Liquidations for Dividend Adjustments - CCN.com",
-     "source": "CCN.com",
-     "date": "Tue, 15 Dec 2026 13:47:17 GMT"
-    },
-    {
-     "titre": "Bitcoin Could Bottom Near $39,000 Before Staging 2027 Recovery, Bitfinex Says - Bitcoin News",
-     "source": "Bitcoin News",
-     "date": "Tue, 15 Dec 2026 13:36:01 GMT"
-    },
-    {
-     "titre": "Chainlink brings real-time NYSE stock and ETF data to 70+ blockchains - The Block",
-     "source": "The Block",
-     "date": "Tue, 15 Dec 2026 13:31:00 GMT"
-    }
-   ],
-   "source": "Google News"
-  },
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 1.36,
+   "pic_couverture": 1.13,
    "reference": "7 j",
-   "titres_6h": 12,
-   "titres_24h": 65,
-   "escalade": 15,
+   "titres_6h": 10,
+   "titres_24h": 62,
+   "escalade": 13,
    "apaisement": 6,
-   "ton": 0.36,
+   "ton": 0.3,
    "sens_probable": 0,
    "titres": [
     {
@@ -131,14 +152,14 @@
      "date": "Tue, 15 Dec 2026 12:38:54 GMT"
     },
     {
+     "titre": "US lawmakers to impose sanctions on China over arbitrary detention of American citizens - NewsroomPost",
+     "source": "NewsroomPost",
+     "date": "Tue, 15 Dec 2026 11:58:12 GMT"
+    },
+    {
      "titre": "‘Bonkers’: China criticises the US’ tariffs and restrictive trade - News24",
      "source": "News24",
      "date": "Tue, 15 Dec 2026 11:54:37 GMT"
-    },
-    {
-     "titre": "US lawmakers to impose sanctions on China over arbitrary detention of American citizens - ANI News",
-     "source": "ANI News",
-     "date": "Tue, 15 Dec 2026 11:44:00 GMT"
     },
     {
      "titre": "Could Trump’s India, Vietnam trade deals put pressure on China? - South China Morning Post",
@@ -746,6 +767,10 @@
    {
     "t": 1797343270257,
     "c6": 23
+   },
+   {
+    "t": 1797345978565,
+    "c6": 22
    }
   ],
   "XAUUSD": [
@@ -1344,6 +1369,10 @@
    {
     "t": 1797343270257,
     "c6": 0
+   },
+   {
+    "t": 1797345978565,
+    "c6": 9
    }
   ],
   "EURUSD": [
@@ -1941,6 +1970,10 @@
    },
    {
     "t": 1797343270257,
+    "c6": 0
+   },
+   {
+    "t": 1797345978565,
     "c6": 0
    }
   ],
@@ -2540,6 +2573,10 @@
    {
     "t": 1797343270257,
     "c6": 0
+   },
+   {
+    "t": 1797345978565,
+    "c6": 12
    }
   ],
   "BTCUSD": [
@@ -3138,6 +3175,10 @@
    {
     "t": 1797343270257,
     "c6": 41
+   },
+   {
+    "t": 1797345978565,
+    "c6": 0
    }
   ],
   "AUDUSD": [
@@ -3736,6 +3777,10 @@
    {
     "t": 1797343270257,
     "c6": 12
+   },
+   {
+    "t": 1797345978565,
+    "c6": 10
    }
   ]
  }
