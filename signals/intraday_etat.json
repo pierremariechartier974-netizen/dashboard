@@ -19,7 +19,9 @@
      "tp": 3696.88,
      "dealId": "00000000-7b18-6456-04a5-00050055311e",
      "niveau": 3702.22,
-     "garanti": true
+     "garanti": true,
+     "ferme": 1797356299106,
+     "prix_sortie": 3707.83
     },
     {
      "nom": "5R",
@@ -28,7 +30,9 @@
      "tp": 3675.52,
      "dealId": "00000000-7b18-647d-04a5-00050055311e",
      "niveau": 3702.16,
-     "garanti": true
+     "garanti": true,
+     "ferme": 1797356299106,
+     "prix_sortie": 3707.83
     },
     {
      "nom": "mur",
@@ -37,12 +41,14 @@
      "tp": 3666.43,
      "dealId": "00000000-7b18-6492-04a5-00050055311e",
      "niveau": 3702.26,
-     "garanti": true
+     "garanti": true,
+     "ferme": 1797356299106,
+     "prix_sortie": 3707.83
     }
    ],
-   "be": false,
+   "be": 3701.67,
    "tp5": false,
-   "maxFav": 0,
+   "maxFav": 0.23220973782767448,
    "zone": {
     "type": "supply",
     "tf": "M15",
@@ -67,6 +73,6 @@
   "M15|3705.58|3710.66": 1797354492047
  },
  "derniere_entree": 1797354492047,
- "derniere_bougie": 1797354420000,
+ "derniere_bougie": 1797356220000,
  "annonce_demarrage": 1797270835903
 }
