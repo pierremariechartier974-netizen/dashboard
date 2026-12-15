@@ -64,7 +64,7 @@ for (const [sym, X] of Object.entries(D.symboles)) {
     for (const c of r.cands) {
       const key = c.dir + '|' + c.zone.lo.toFixed(5); if (lastKey[key] && t - lastKey[key] < 6 * 36e5) continue; lastKey[key] = t;
       if (!c.base || ENGINE.etoiles(c.f).n < 4) continue;
-      if (c.f.obst_majeur_2r) { refus('obstacle majeur avant 2R'); continue; }
+      if (c.f.obst_majeur_2r && !process.env.AVEC_OBSTACLE) { refus('obstacle majeur avant 2R'); continue; }
       setups.push({ t, c, sd });
     }
   }
@@ -81,29 +81,38 @@ for (const [sym, X] of Object.entries(D.symboles)) {
         if (rj && m.t > rj.t && (dir > 0 ? m.c > rj.h : m.c < rj.l)) return m.k;
         if (!rj && (dir > 0 ? m.l <= z.hi && m.c > z.hi && m.c > m.o : m.h >= z.lo && m.c < z.lo && m.c < m.o)) rj = m; }
       return -1; };
-    let kE = confirme(debut); if (kE < 0) { refus('pas de rejet M15 confirmé'); continue; }
-    let sl = c.sl, note = [];
+    /* rejet M15 simple (sans attendre la bougie suivante) : clôture de la bougie de rejet */
+    const rejet = depuis => { const M = []; for (let k = Math.max(0, depuis - 15); k < fin; k++) { const b = W[k], q = Math.floor(b.t / 9e5) * 9e5, Z = M[M.length - 1];
+        if (Z && Z.t === q) { Z.h = Math.max(Z.h, b.h); Z.l = Math.min(Z.l, b.l); Z.c = b.c; Z.k = k; } else M.push({ t: q, o: b.o, h: b.h, l: b.l, c: b.c, k }); }
+      for (const m of M) { if (m.k < depuis || m.t + 9e5 - 6e4 > W[m.k].t) continue;
+        if (dir > 0 ? m.l <= z.hi && m.c > z.hi && m.c > m.o : m.h >= z.lo && m.c < z.lo && m.c < m.o) return m.k; }
+      return -1; };
+    const ENTREES = (process.env.ENTREES || 'confirme').split(',');
+    for (const EN of ENTREES) {
+    const declenche = EN === 'rejet' ? rejet : confirme, rf = m => refus(ENTREES.length > 1 ? `${EN} : ${m}` : m);
+    let kE = EN === 'contact' ? debut : declenche(debut); if (kE < 0) { rf('pas de déclenchement'); continue; }
+    let sl = EN === 'contact' ? (dir > 0 ? z.lo : z.hi) - dir * 0.1 * (z.hi - z.lo) : c.sl, note = [];
     /* liquidité non prise collée au stop (mode « attendre le sweep ») */
     const atr = sd.atr || 0, recent = W.slice(Math.max(0, kE - 120), kE + 1);
     const pool = atr ? (sd.liq || []).filter(q => { const dd = dir > 0 ? sl - q.p : q.p - sl; return dd >= -0.3 * atr && dd <= 0.5 * atr && !recent.some(b => dir > 0 ? b.l < q.p : b.h > q.p); }).sort((a, b) => Math.abs(a.p - sl) - Math.abs(b.p - sl))[0] : null;
-    if (pool && RULES.gestion_liquidite === 'attendre_sweep') {
+    if (pool && RULES.gestion_liquidite === 'attendre_sweep' && EN !== 'contact') {
       const ks = W.findIndex((b, k) => k > kE && k < fin && (dir > 0 ? b.l < pool.p : b.h > pool.p));
-      if (ks < 0) { refus('liquidité collée au stop jamais balayée'); continue; }
-      kE = confirme(ks); if (kE < 0) { refus('pas de nouvelle confirmation après le sweep'); continue; } note.push('après sweep');
+      if (ks < 0) { rf('liquidité collée au stop jamais balayée'); continue; }
+      kE = declenche(ks); if (kE < 0) { rf('pas de nouvelle confirmation après le sweep'); continue; } note.push('après sweep');
     }
-    const e = W[kE].c, tE = W[kE].t + 6e4;
+    const prox = dir > 0 ? z.hi : z.lo, e = EN === 'contact' ? (W[kE - 1] ? (dir > 0 ? Math.min(prox, W[kE - 1].c) : Math.max(prox, W[kE - 1].c)) : prox) : W[kE].c, tE = EN === 'contact' ? W[kE].t : W[kE].t + 6e4;
     /* stop au-delà du Fibonacci */
     const FB = ENGINE.fibCheck(z, dir, sd);
     if (FB.hit && atr) { const L = FB.hit, Rf = L.hi - L.lo, ratio = sym === 'XAUUSD' ? 0.764 : 0.886, f = dir > 0 ? L.hi - ratio * Rf : L.lo + ratio * Rf;
       if ((dir > 0 ? sl > f - 0.1 * atr : sl < f + 0.1 * atr) && (dir > 0 ? f < e : f > e)) { const nsl = f - dir * 0.1 * atr, nr = Math.abs(e - nsl), loin = Math.max(0, ...(c.cibles || []).map(x => (x.p - e) * dir));
         if (loin >= 2 * nr) { sl = nsl; note.push('stop Fibonacci'); } } }
-    const R = Math.abs(e - sl); if (!(R > 0) || (dir > 0 ? e <= sl : e >= sl)) { refus('stop incohérent'); continue; }
+    const R = Math.abs(e - sl); if (!(R > 0) || (dir > 0 ? e <= sl : e >= sl)) { rf('stop incohérent'); continue; }
     /* filtres au moment de l'entrée */
     const h = new Date(tE).getUTCHours(), SA = ENT.sans_asie_utc;
-    if (Array.isArray(SA) && h >= SA[0] && h < SA[1]) { refus('session asiatique'); continue; }
-    if (ENGINE.killzones(tE).avant) { refus('15 min avant une kill zone'); continue; }
-    if (ANN.some(a => tE >= a.t - 60 * 6e4 && tE <= a.t + 30 * 6e4 && devises(sym).includes(a.devise))) { refus('annonce forte'); continue; }
-    const contre = !!c.f.htf_contre; if (contre && RULES.contre_tendance === false) { refus('contre-tendance coupée'); continue; }
+    if (Array.isArray(SA) && h >= SA[0] && h < SA[1]) { rf('session asiatique'); continue; }
+    if (ENGINE.killzones(tE).avant) { rf('15 min avant une kill zone'); continue; }
+    if (ANN.some(a => tE >= a.t - 60 * 6e4 && tE <= a.t + 30 * 6e4 && devises(sym).includes(a.devise))) { rf('annonce forte'); continue; }
+    const contre = !!c.f.htf_contre; if (contre && RULES.contre_tendance === false) { rf('contre-tendance coupée'); continue; }
     const raisons = []; if (contre) raisons.push('contre H4'); if (c.f.ema200_h1_aligne === 0) raisons.push('contre EMA200 H1'); if (c.f.flux_contre) raisons.push('flux contre');
     let C = (c.cibles || []).map(x => x.p).filter(p => (p - e) * dir >= 2 * R).sort((a, b) => dir * (a - b)); if (!C.length) C = [3, 5].map(k => e + dir * k * R);
     const ke = i1(tE), fut = agr(m1.slice(ke, ke + 120 * 60), 3e5);
@@ -114,7 +123,8 @@ for (const [sym, X] of Object.entries(D.symboles)) {
     for (const mode of ['olv3', 'olv5', '1R50', '1R25', '1R20']) for (const [suf, cp] of [['', -1], ['_alp', coupe]]) { const g = gerer(fut, e, sl, R, dir, C, mode, cp); if (g) G[mode + suf] = { r: +(g.r - cout).toFixed(3), fin: fut[g.i].t + 3e5, sortie: g.sortie }; }
     for (const [suf, cp] of [['', -1], ['_alp', coupe]]) { const g = gerer(fut, e, sl, R, dir, C, base, cp, 1440); if (g) G['normale120' + suf] = { r: +(g.r - cout).toFixed(3), fin: fut[g.i].t + 3e5, sortie: g.sortie }; }
     if (!G.normale) continue;
-    T.push({ sym, dec: DEC, t: tE, dir, e, sl, R, risque: raisons.length ? 0.5 : 1, raisons, contre, iv, note, cout: +cout.toFixed(3), delai: (tE - W[debut].t) / 6e4, G });
+    T.push({ sym, dec: DEC, en: EN, obst: !!c.f.obst_majeur_2r, t: tE, dir, e, sl, R, risque: raisons.length ? 0.5 : 1, raisons, contre, iv, note, cout: +cout.toFixed(3), delai: (tE - W[debut].t) / 6e4, G });
+    }
   }
   console.error(`${sym} : ${setups.length} setups 4-5★ · ${T.filter(x => x.sym === sym).length} trades`);
 }

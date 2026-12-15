@@ -11,8 +11,10 @@ const pause = ms => new Promise(r => setTimeout(r, ms));
   const c = await CT.session(compte, false), R = { compte, symboles: {} };
   try {
     const LISTE = (process.env.ACTIFS || '').split(',').filter(Boolean);
-    for (const k of A.actifs) { if (LISTE.length && !LISTE.includes(k)) continue;
-      const noms = (A.symboles && A.symboles[k]) || CONF.symboles[k] || [k], s = await CT.findSymbol(c, compte, noms);
+    /* actifs hors liste Alpine du bot (backtest uniquement) : noms possibles côté cTrader */
+    const EXTRA = { NAS100: ['NAS100', 'US100', 'USTEC', 'NDX100', 'USTECH'], US30: ['US30', 'DJ30', 'WS30', 'DOW30'], GBPUSD: ['GBPUSD'], USDJPY: ['USDJPY'], XAGUSD: ['XAGUSD', 'SILVER'], ETHUSD: ['ETHUSD', 'ETH/USD'], SPX500: ['US500', 'SPX500', 'SP500'], AUDUSD: ['AUDUSD'] };
+    for (const k of (LISTE.length ? LISTE : A.actifs)) {
+      const noms = (A.symboles && A.symboles[k]) || CONF.symboles[k] || EXTRA[k] || [k], s = await CT.findSymbol(c, compte, noms);
       if (!s) { console.error(k, 'introuvable'); continue; }
       const info = { nom: s.symbolName, id: s.symbolId, lot: +s.lotSize / 100, digits: s.digits, pipPosition: s.pipPosition, commission: s.commission, commissionType: s.commissionType, preciseTradingCommissionRate: s.preciseTradingCommissionRate, minCommission: s.minCommission, swapLong: s.swapLong, swapShort: s.swapShort };
       const fin = Date.now();
