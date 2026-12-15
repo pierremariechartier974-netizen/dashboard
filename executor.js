@@ -83,7 +83,10 @@ async function executeCapital(sig, plan, now) {
     tp = +(sig.gestion === 'suivi' && sig.cibles && sig.cibles.length ? (dir > 0 ? Math.max(sig.cibles[sig.cibles.length - 1].p, px + 2 * R) : Math.min(sig.cibles[sig.cibles.length - 1].p, px - 2 * R)) : px + dir * (CONF.tp_r || 2) * R).toFixed(d);
     /* TP1 partiel (ex. 25 % à 2R) : position « TP1 » + position « reste » qui suit les cibles */
     const part = sig.tp1_part && sig.tp1_r ? sig.tp1_part : 0, t1 = part ? Math.floor(T.taille * part / T.step + 1e-9) * T.step : 0, avecTP1 = t1 >= T.min && T.taille - t1 >= T.min;
-    try { c = await CAPX.ouvrir(sig.epic, sig.sens, +(avecTP1 ? T.taille - t1 : T.taille).toFixed(6), +stop.toFixed(d), tp);
+    /* gestion Olinvest : 3e position « TP2 » (50 % à 5R) */
+    const part2 = sig.tp2_part && sig.tp2_r ? sig.tp2_part : 0, t2 = part2 ? Math.floor(T.taille * part2 / T.step + 1e-9) * T.step : 0, avecTP2 = t2 >= T.min && T.taille - t1 - t2 >= T.min;
+    try { c = await CAPX.ouvrir(sig.epic, sig.sens, +(T.taille - (avecTP1 ? t1 : 0) - (avecTP2 ? t2 : 0)).toFixed(6), +stop.toFixed(d), tp);
+      if (avecTP2) { try { c.tp2 = await CAPX.ouvrir(sig.epic, sig.sens, +t2.toFixed(6), +stop.toFixed(d), +(plan.e + dir * sig.tp2_r * Math.abs(plan.e - plan.sl)).toFixed(d)); c.tp2.taille = +t2.toFixed(6); } catch (e3) { notes.push('position TP2 non ouverte (' + e3.message + ')'); } }
       if (avecTP1) { try { c.tp1 = await CAPX.ouvrir(sig.epic, sig.sens, +t1.toFixed(6), +stop.toFixed(d), +(plan.e + dir * sig.tp1_r * Math.abs(plan.e - plan.sl)).toFixed(d)); /* même niveau que le suivi (prix du signal) */ c.tp1.taille = +t1.toFixed(6); } catch (e2) { notes.push('position TP1 non ouverte (' + e2.message + '), tout suit les cibles'); } }
       break; }
     catch (e) {
@@ -98,10 +101,10 @@ async function executeCapital(sig, plan, now) {
   const deal = (c.affectedDeals || [])[0] || {};
   if (c.dealStatus !== 'ACCEPTED') return { ok: false, msg: `ordre refusé par Capital.com (${c.dealStatus || '?'} ${c.reason || c.status || ''}) : souvent marge insuffisante ou marché fermé` };
   const rec = { cle: sig.cle, signal_t: sig.t, t: now, symbole: sig.symbole, sens: sig.sens, broker: 'capital', compte: acc.id, epic: sig.epic, entree_prevue: plan.e, prix: c.level || px, stop: +stop.toFixed(d), stop_signal: plan.sl, tp, taille: T.taille,
-    dealId: deal.dealId || c.dealId, dealReference: c.dealReference, garanti: !!c.garanti, dealIdTP1: c.tp1 && c.tp1.dealStatus === 'ACCEPTED' ? ((c.tp1.affectedDeals || [])[0] || {}).dealId || c.tp1.dealId : null, tailleTP1: c.tp1 ? c.tp1.taille : 0, risque: +(T.taille * R * fx).toFixed(2), devise: acc.devise, solde: acc.solde, notes };
+    dealId: deal.dealId || c.dealId, dealReference: c.dealReference, garanti: !!c.garanti, dealIdTP1: c.tp1 && c.tp1.dealStatus === 'ACCEPTED' ? ((c.tp1.affectedDeals || [])[0] || {}).dealId || c.tp1.dealId : null, tailleTP1: c.tp1 ? c.tp1.taille : 0, dealIdTP2: c.tp2 && c.tp2.dealStatus === 'ACCEPTED' ? ((c.tp2.affectedDeals || [])[0] || {}).dealId || c.tp2.dealId : null, tailleTP2: c.tp2 ? c.tp2.taille : 0, risque: +(T.taille * R * fx).toFixed(2), devise: acc.devise, solde: acc.solde, notes };
   const ex = readJ(LOG, []); ex.push(rec); fs.writeFileSync(LOG, JSON.stringify(ex.slice(-300), null, 1));
   const lotTxt = sig.symbole === 'EURUSD' || sig.symbole === 'AUDUSD' ? ` (${(T.taille / 100000).toFixed(2)} lot)` : sig.symbole === 'XAUUSD' ? ` (${(T.taille / 100).toFixed(3)} lot de 100 oz)` : sig.symbole === 'USOIL' ? ` (${(T.taille / 100).toFixed(2)} lot de 100 barils)` : '';
-  return { ok: true, rec, msg: `${sig.sens} ${T.taille}${lotTxt}${rec.dealIdTP1 ? ` (dont ${rec.tailleTP1} avec TP1 à ${String(sig.tp1_r).replace('.', ',')}R)` : ''} ${sig.epic} à ${rec.prix}, stop ${rec.stop}, TP ${tp} (${sig.gestion === 'suivi' ? 'dernière cible, stop suiveur sur les cibles' : (CONF.tp_r || 2) + 'R'}), risque ≈ ${rec.risque} ${acc.devise} (${CONF.risque_pct * (sig.risque_facteur || 1)} % de ${acc.solde.toFixed(0)} ${acc.devise})${c.garanti ? ', stop garanti (imposé par le compte)' : ''}${notes.length ? '. ' + notes.join(' ; ') : ''}` };
+  return { ok: true, rec, msg: `${sig.sens} ${T.taille}${lotTxt}${rec.dealIdTP1 ? ` (dont ${rec.tailleTP1} avec TP1 à ${String(sig.tp1_r).replace('.', ',')}R${rec.dealIdTP2 ? ` et ${rec.tailleTP2} avec TP2 à ${sig.tp2_r}R` : ''})` : ''} ${sig.epic} à ${rec.prix}, stop ${rec.stop}, TP ${tp} (${sig.gestion === 'suivi' ? 'dernière cible, stop suiveur sur les cibles' : (CONF.tp_r || 2) + 'R'}), risque ≈ ${rec.risque} ${acc.devise} (${CONF.risque_pct * (sig.risque_facteur || 1)} % de ${acc.solde.toFixed(0)} ${acc.devise})${c.garanti ? ', stop garanti (imposé par le compte)' : ''}${notes.length ? '. ' + notes.join(' ; ') : ''}` };
 }
 
 /* après le TP1 : stop au point d'entrée sur les positions restantes */
@@ -148,7 +151,7 @@ async function niveauBE(rec, niveauSuivi) {
   } catch (e) { return { lvl: rec.prix, spread: null, prime: 0 }; }
 }
 
-async function deplacerStop(cle, niveau, be, tp1Pris) {
+async function deplacerStop(cle, niveau, be, tp1Pris, tp2Pris) {
   if (!ready() || !CAPITAL) return null;
   const ex = readJ(LOG, []), rec = ex.find(e => e.cle === cle && !e.ferme); if (!rec) return null;
   const toutes = await CAPX.positions(), pTP1 = rec.dealIdTP1 ? toutes.find(x => x.position && x.position.dealId === rec.dealIdTP1) : null;
@@ -157,6 +160,9 @@ async function deplacerStop(cle, niveau, be, tp1Pris) {
      plutôt que de lui mettre un stop serré (qui coûterait la prime du stop garanti pour un gain minime) */
   if (pTP1 && tp1Pris) { try { await CAPX.fermer(rec.dealIdTP1); rec.tp1_marche = Date.now(); } catch (e) { console.error('[démo] TP1 au marché', e.message); } }
   else if (pTP1) { try { await CAPX.stopAuPrix(rec.dealIdTP1, niveau, pTP1.position.profitLevel, rec.garanti); } catch (e) { } }
+  const pTP2 = rec.dealIdTP2 ? toutes.find(x => x.position && x.position.dealId === rec.dealIdTP2) : null;
+  if (pTP2 && tp2Pris) { try { await CAPX.fermer(rec.dealIdTP2); rec.tp2_marche = Date.now(); } catch (e) { console.error('[démo] TP2 au marché', e.message); } }
+  else if (pTP2) { try { await CAPX.stopAuPrix(rec.dealIdTP2, niveau, pTP2.position.profitLevel, rec.garanti); } catch (e) { } }
   const p = toutes.find(x => x.position && x.position.dealId === rec.dealId);
   if (!p) { rec.ferme = true; fs.writeFileSync(LOG, JSON.stringify(ex, null, 1)); return null; }
   const dir = rec.sens === 'ACHAT' ? 1 : -1; let lvl = niveau;
@@ -172,7 +178,7 @@ async function fermerPosition(cle, depuis) {
   if (!ready() || !CAPITAL) return null;
   const ex = readJ(LOG, []), rec = ex.find(e => e.cle === cle && !e.ferme && (!depuis || !e.signal_t || e.signal_t === depuis)); if (!rec) return null;
   const toutes = await CAPX.positions(); let n = 0;
-  for (const id of [rec.dealIdTP1, rec.dealId].filter(Boolean)) if (toutes.some(x => x.position && x.position.dealId === id)) { try { await CAPX.fermer(id); n++; } catch (e) { console.error('[démo] fermeture', id, e.message); } }
+  for (const id of [rec.dealIdTP1, rec.dealIdTP2, rec.dealId].filter(Boolean)) if (toutes.some(x => x.position && x.position.dealId === id)) { try { await CAPX.fermer(id); n++; } catch (e) { console.error('[démo] fermeture', id, e.message); } }
   rec.ferme = true; fs.writeFileSync(LOG, JSON.stringify(ex, null, 1)); return n;
 }
 

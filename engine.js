@@ -368,6 +368,15 @@ var ENGINE = (function () {
         if (t1 && (dir > 0 ? b.h >= tg : b.l <= tg)) return 0.5 + 0.5 * Math.abs(tg - e) / R; }
       var fin = n ? (B[n - 1].c - e) * dir / R : 0; return t1 ? 0.5 + 0.5 * fin : fin; };
     out.contre = contre();
+    /* gestion Olinvest (stratégie principale depuis le 15/12) : 20 % à 1R + BE, 50 % à 5R (stop à +4R), le reste suit les cibles au-delà de 5R */
+    var olv = function (tp2) { var sl = s.sl, reste = 1, acq = 0, et = 0, k = 0, i, Co = C.filter(function (p) { return (p - e) * dir > tp2 * R; });
+      for (i = 0; i < n; i++) { var b = B[i], fav = dir > 0 ? (b.h - e) / R : (e - b.l) / R;
+        if (dir > 0 ? b.l <= sl : b.h >= sl) return acq + reste * (sl - e) * dir / R;
+        if (et === 0 && fav >= 1) { acq += 0.2; reste -= 0.2; sl = e; et = 1; }
+        if (et === 1 && fav >= tp2) { acq += 0.5 * tp2; reste -= 0.5; et = 2; var nv0 = e + dir * (tp2 - 1) * R; if ((nv0 - sl) * dir > 0) sl = nv0; }
+        if (et === 2) while (k < Co.length && (dir > 0 ? b.h >= Co[k] : b.l <= Co[k])) { var nv = k === 0 ? e + dir * tp2 * R : Co[k - 1]; if ((nv - sl) * dir > 0) sl = nv; k++; } }
+      return n ? acq + reste * (B[n - 1].c - e) * dir / R : 0; };
+    out.olv5 = olv(5);
     var sl = s.sl, k = 0, i, fin = null, mx = 0;
     for (i = 0; i < n && fin == null; i++) { var b = B[i];
       if (dir > 0 ? b.l <= sl : b.h >= sl) { fin = (sl - e) * dir / R; break; }

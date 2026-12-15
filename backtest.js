@@ -86,7 +86,7 @@ report.par_session = { session_asiatique: stat(S.filter(s => s.hr >= 4 && s.hr <
   const groupes = { qualite: S.filter(s => s.sx && s.base && ENGINE.etoiles(s.f).n >= 4 && !risky(s.f) && s.f.fvg_m5), etoiles_4_5: S.filter(s => s.sx && s.base && ENGINE.etoiles(s.f).n >= 4) };
   report.sorties = {};
   for (const [g, arr] of Object.entries(groupes)) { const o = { n: arr.length };
-    for (const k of ['fixe2', 'c1', 'c2', 'c3', 'mix', 'suivi', 'suivi_be1', 'suivi_be15', 'suivi_be2', 'retour_sortie', 'retour_secu']) { const v = arr.map(s => s.sx[k]).filter(x => x != null && isFinite(x)); o[k] = v.length ? { r_moyen: +(v.reduce((a, b) => a + b, 0) / v.length).toFixed(3), total: +v.reduce((a, b) => a + b, 0).toFixed(1), max: Math.max(...v), plus_de_5R: v.filter(x => x >= 5).length } : null; }
+    for (const k of ['fixe2', 'c1', 'c2', 'c3', 'mix', 'suivi', 'suivi_be1', 'suivi_be15', 'suivi_be2', 'retour_sortie', 'retour_secu', 'olv5']) { const v = arr.map(s => s.sx[k]).filter(x => x != null && isFinite(x)); o[k] = v.length ? { r_moyen: +(v.reduce((a, b) => a + b, 0) / v.length).toFixed(3), total: +v.reduce((a, b) => a + b, 0).toFixed(1), max: Math.max(...v), plus_de_5R: v.filter(x => x >= 5).length } : null; }
     o.excursion_mediane = arr.length ? arr.map(s => s.sx.excursion_max).sort((a, b) => a - b)[Math.floor(arr.length / 2)] : null;
     report.sorties[g] = o; }
   const q = report.sorties.qualite, cands = ['fixe2', 'c1', 'c2', 'c3', 'mix', 'suivi_be1', 'suivi_be15', 'suivi_be2'].filter(k => q[k]);
@@ -96,6 +96,10 @@ report.par_session = { session_asiatique: stat(S.filter(s => s.hr >= 4 && s.hr <
   report.sorties.choix = best; SORTIE = best.startsWith('suivi') ? 'suivi' : best;
   const bes = [['suivi_be1', 1], ['suivi_be15', 1.5], ['suivi_be2', 2]].filter(([k]) => q[k]).sort((a, b) => q[b[0]].r_moyen - q[a[0]].r_moyen);
   BE_R = best.startsWith('suivi_be') ? { suivi_be1: 1, suivi_be15: 1.5, suivi_be2: 2 }[best] : (q.n >= 15 && bes.length ? bes[0][1] : 1.5); report.sorties.be_retenu = BE_R;
+  /* gestion Olinvest choisie par Pierre (15/12) : on la garde, et on publie la comparaison avec la gestion longue (suivi BE 1,5R) */
+  if ((rd('rules.json', {}) || {}).gestion_olinvest) { SORTIE = 'suivi'; BE_R = 1; report.sorties.choix = 'olinvest'; report.sorties.be_retenu = 1;
+    const v = k => { const a = groupes.etoiles_4_5.map(s => s.sx[k]).filter(x => x != null && isFinite(x)); return a.length ? +(a.reduce((x, y) => x + y, 0) / a.length).toFixed(3) : null; };
+    report.sorties.olinvest = { n: groupes.etoiles_4_5.length, olinvest_5R: v('olv5'), longue_be15: v('suivi_be15'), fixe3: v('fixe3') }; }
   /* obstacles avant 2R : tous les setups 4-5 étoiles (sortie « suivi ») */
   const g45 = S.filter(s => s.sx && s.base && ENGINE.etoiles(s.f).n >= 4), mo = a => a.length ? +(a.reduce((x, s) => x + s.sx.suivi, 0) / a.length).toFixed(3) : null;
   report.sorties.obstacles = { aucun: { n: g45.filter(s => !s.f.obst_majeur_2r && !s.f.obst_mineur_2r).length, r: mo(g45.filter(s => !s.f.obst_majeur_2r && !s.f.obst_mineur_2r)) },
@@ -143,8 +147,8 @@ let IV_3R = (rd('rules.json', {}) || {}).iv_haute_3r !== false;
 { let IVD = null; try { IVD = JSON.parse(fs.readFileSync(process.argv[3] || '/tmp/iv.json', 'utf8')); } catch (e) { }
   if (IVD) { const haute = (sym, t) => { const L = IVD[sym]; if (!L || !Array.isArray(L)) return null; let k = -1; for (let j = 0; j < L.length && L[j][0] + 864e5 <= t; j++) k = j; if (k < 20) return null;
       const H = L.slice(0, k).filter(x => x[0] > L[k][0] - 90 * 864e5).map(x => x[1]).sort((a, b) => a - b); return H.length >= 20 ? L[k][1] > 1.15 * H[H.length >> 1] : null; };
-    const A = S.filter(s => s.sx && s.sx.fixe3 != null && s.base && ENGINE.etoiles(s.f).n >= 4 && haute(s.actif, s.t) === true), moy = k => A.length ? +(A.reduce((x, s) => x + s.sx[k], 0) / A.length).toFixed(3) : null;
-    const I = { n: A.length, longue: moy('suivi_be15'), sortie_3r: moy('fixe3') };
+    const A = S.filter(s => s.sx && s.sx.fixe3 != null && s.base && ENGINE.etoiles(s.f).n >= 4 && haute(s.actif, s.t) === true), moy = k => A.length ? +(A.reduce((x, s) => x + (s.sx[k] ?? 0), 0) / A.length).toFixed(3) : null;
+    const OLV = !!(rd('rules.json', {}) || {}).gestion_olinvest, I = { n: A.length, longue: moy(OLV ? 'olv5' : 'suivi_be15'), sortie_3r: moy('fixe3'), reference: OLV ? 'gestion Olinvest' : 'gestion longue' };
     if (A.length >= 20) { const avant = IV_3R; IV_3R = I.sortie_3r > I.longue; if (avant !== IV_3R) I.changement = IV_3R ? 'réactivée' : 'coupée : la gestion longue fait mieux en IV haute'; }
     I.active = IV_3R; report.iv_haute = I; } }
 fs.writeFileSync(path.join(OUT, 'rules.json'), JSON.stringify({ ...(rd('rules.json', {}) || {}), iv_haute_3r: IV_3R, contre_tendance: CONTRE_ACTIF, conditions: finalRules, mis_a_jour_le: new Date().toISOString(), version_variables: V, gestion_liquidite: GESTION_LIQ || 'stop_au_dela', gestion_sortie: SORTIE, be_r: BE_R, mode_qualite: (rd('rules.json', {}) || {}).mode_qualite !== false, marge_liquidite_atr: MARGE_LIQ, versions: versions.slice(-30) }, null, 1));

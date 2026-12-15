@@ -53,7 +53,7 @@ async function executerCompte(A, sig, plan, now) {
     /* position du bot en sens inverse déjà ouverte sur ce compte : gestion contre-tendance obligatoire, même si le signal ne l'a pas prévue
        (risque 0,5 % au plus, 50 % fermés à 1R + break-even, reste à la 1re cible) */
     const inverse = pos.some(p => p.tradeData.label && p.tradeData.label.startsWith('SDO') && p._sym === sig.symbole && SIDE[p.tradeData.tradeSide] !== sig.sens);
-    if (inverse && !sig.contre_trade) sig = { ...sig, contre_trade: 'position inverse sur ' + A.nom, risque_facteur: Math.min(sig.risque_facteur || 1, 0.5), tp1_r: 1, tp1_part: 0.5, cibles: (sig.cibles || []).slice(0, 1) };
+    if (inverse && !sig.contre_trade) sig = { ...sig, contre_trade: 'position inverse sur ' + A.nom, risque_facteur: Math.min(sig.risque_facteur || 1, 0.5), tp1_r: 1, tp1_part: 0.5, tp2_r: undefined, tp2_part: undefined, cibles: sig.tp2_part ? [{ p: plan.e + (sig.sens === 'ACHAT' ? 1 : -1) * 2 * Math.abs(plan.e - plan.sl), n: '2R', rr: 2 }] : (sig.cibles || []).slice(0, 1) };
     const conv = /EUR$/.test(sym.symbolName) || sig.symbole === 'GER40' ? (sig.eurusd || 1.08) : 1;
     const dist = Math.abs(plan.e - plan.sl), risquePct = Math.min(A.risque_pct * (sig.risque_facteur || 1), A.max_risque_trade_pct || 99), risque = solde * risquePct / 100;
     /* limites de perte : perte du jour + risque déjà ouvert + ce trade ; perte maximale (fixe ou suiveuse) */
@@ -67,15 +67,19 @@ async function executerCompte(A, sig, plan, now) {
     /* deux positions comme sur la démo : part TP1 (au niveau du signal) + reste jusqu'à la dernière cible */
     const dir = sig.sens === 'ACHAT' ? 1 : -1, part = sig.tp1_part && sig.tp1_r ? sig.tp1_part : 0, step = +sym.stepVolume || 100;
     const v1 = part ? Math.floor(V * part / step) * step : 0, avec1 = v1 >= min && V - v1 >= min;
+    const part2 = sig.tp2_part && sig.tp2_r ? sig.tp2_part : 0, v2 = part2 ? Math.floor(V * part2 / step) * step : 0, avec2 = avec1 && v2 >= min && V - v1 - v2 >= min; /* gestion Olinvest : TP2 à 5R */
     const fin = sig.cibles && sig.cibles.length ? sig.cibles[sig.cibles.length - 1].p : plan.e + dir * 2 * dist;
     const label = 'SDO-' + sig.t, legs = [], sl = rel(sym, dist);
-    const r = await CT.marketOrder(c, A.compte, sym.symbolId, sig.sens, avec1 ? V - v1 : V, sl, rel(sym, Math.abs(fin - plan.e)), label);
-    legs.push({ positionId: (r.position || {}).positionId, volume: avec1 ? V - v1 : V, role: 'reste', prix: (r.position || {}).price });
+    const vReste = V - (avec1 ? v1 : 0) - (avec2 ? v2 : 0);
+    const r = await CT.marketOrder(c, A.compte, sym.symbolId, sig.sens, vReste, sl, rel(sym, Math.abs(fin - plan.e)), label);
+    legs.push({ positionId: (r.position || {}).positionId, volume: vReste, role: 'reste', prix: (r.position || {}).price });
+    if (avec2) { try { const r2 = await CT.marketOrder(c, A.compte, sym.symbolId, sig.sens, v2, sl, rel(sym, sig.tp2_r * dist), label);
+      legs.push({ positionId: (r2.position || {}).positionId, volume: v2, role: 'tp2', prix: (r2.position || {}).price }); } catch (err) { } }
     if (avec1) { try { const r1 = await CT.marketOrder(c, A.compte, sym.symbolId, sig.sens, v1, sl, rel(sym, sig.tp1_r * dist), label);
       legs.push({ positionId: (r1.position || {}).positionId, volume: v1, role: 'tp1', prix: (r1.position || {}).price }); } catch (err) { } }
     const rec = { compte: A.compte, nom: A.nom, contre: sig.contre_trade || undefined, cle: sig.cle, signal_t: sig.t, t: now, symbole: sig.symbole, sens: sig.sens, symbole_ct: sym.symbolName, symbolId: sym.symbolId, entree: plan.e, stop: plan.sl, label, legs, risque_usd: +risque.toFixed(2), risque_pct: +risquePct.toFixed(2), solde };
     const L = rd(LOG, []); L.push(rec); wr(LOG, L.slice(-400));
-    return { ok: true, rec, msg: `${sig.contre_trade ? '⚠️ contre-tendance · ' : ''}${sym.symbolName} ${sig.sens} ${(V / 100).toLocaleString('fr-FR')} unités${avec1 ? ` (dont ${(v1 / 100).toLocaleString('fr-FR')} avec TP1)` : ''}, risque ${risque.toFixed(0)} $ (${String(+risquePct.toFixed(2)).replace('.', ',')} %)` };
+    return { ok: true, rec, msg: `${sig.contre_trade ? '⚠️ contre-tendance · ' : ''}${sym.symbolName} ${sig.sens} ${(V / 100).toLocaleString('fr-FR')} unités${avec1 ? ` (dont ${(v1 / 100).toLocaleString('fr-FR')} avec TP1${avec2 ? ` et ${(v2 / 100).toLocaleString('fr-FR')} avec TP2 à ${sig.tp2_r}R` : ''})` : ''}, risque ${risque.toFixed(0)} $ (${String(+risquePct.toFixed(2)).replace('.', ',')} %)` };
   } finally { c.close(); }
 }
 
@@ -88,7 +92,7 @@ async function executer(sig, plan, now = Date.now()) {
 }
 
 /* gestion : stop déplacé (jamais en arrière) ; si le suivi a compté le TP1 et que la position TP1 est encore ouverte, encaissée au marché */
-async function deplacer(cle, signalT, niveau, tp1Pris) {
+async function deplacer(cle, signalT, niveau, tp1Pris, tp2Pris) {
   if (!pret()) return [];
   const L = rd(LOG, []), out = [];
   for (const rec of L.filter(r => r.cle === cle && (!signalT || r.signal_t === signalT) && !r.ferme)) {
@@ -100,6 +104,7 @@ async function deplacer(cle, signalT, niveau, tp1Pris) {
       for (const p of pos) {
         const leg = rec.legs.find(l => String(l.positionId) === String(p.positionId));
         if (leg && leg.role === 'tp1' && tp1Pris) { await CT.closePosition(c, rec.compte, p.positionId, p.tradeData.volume); out.push(`${A.nom} : TP1 encaissé au marché`); continue; }
+        if (leg && leg.role === 'tp2' && tp2Pris) { await CT.closePosition(c, rec.compte, p.positionId, p.tradeData.volume); out.push(`${A.nom} : TP2 encaissé au marché`); continue; }
         if (p.stopLoss != null && (dir > 0 ? niveau <= p.stopLoss : niveau >= p.stopLoss)) continue;
         try { await CT.amendSL(c, rec.compte, p.positionId, niveau, p.takeProfit); } catch (e) { console.error('[cTrader] stop', A.nom, e.message); }
       }

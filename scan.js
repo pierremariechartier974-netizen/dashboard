@@ -99,7 +99,7 @@ function trackSuivi(s) {
   const C = s.cibles, hit = (b, p) => dir > 0 ? b.h >= p : b.l <= p, touche = (b, p) => dir > 0 ? b.l <= p : b.h >= p;
   /* on rejoue TOUJOURS depuis l'entrée avec le stop initial : sinon une mèche antérieure au déplacement du stop
      (prix passé sous l'entrée avant d'atteindre 1,5R) serait comparée au nouveau stop et fermerait le trade à tort */
-  const avant = s.etapes || 0, tp1Avant = !!s.tp1_pris; s.tp1_pris = false;
+  const avant = s.etapes || 0, tp1Avant = !!s.tp1_pris, tp2Avant = !!s.tp2_pris; s.tp1_pris = false; s.tp2_pris = false;
   let st = 0, sl = s.stop_initial, ev = null, r = null, msg = null;
   const BE = s.be_r || 1;
   const niveau = k => k === 0 ? s.stop_initial : k === 1 ? s.entree : k === 2 ? s.entree + dir * R : C[k - 3].p;
@@ -108,15 +108,18 @@ function trackSuivi(s) {
     if (touche(b, sl)) { r = (sl - s.entree) * dir / R; ev = st === 0 ? 'stop' : st === 1 ? 'break-even' : `stop suiveur après la cible ${st - 1}`; break; }
     if (st < 1 && hit(b, s.entree + dir * BE * R)) { st = 1; sl = niveau(1); msg = `${String(BE).replace('.', ',')}R atteint : stop au break-even`; }
     if (s.tp1_part && !s.tp1_pris && hit(b, s.entree + dir * s.tp1_r * R)) { s.tp1_pris = true; msg = `TP1 ${String(s.tp1_r).replace('.', ',')}R atteint : ${Math.round(s.tp1_part * 100)} % encaissés, le reste suit les cibles`; }
+    /* gestion Olinvest : TP2 (5R) → 50 % encaissés, stop remonté à TP2 − 1R */
+    if (s.tp2_part && !s.tp2_pris && hit(b, s.entree + dir * s.tp2_r * R)) { s.tp2_pris = true; const nv = s.entree + dir * (s.tp2_r - 1) * R; if ((nv - sl) * dir > 0) sl = nv; if (st < 1) st = 1; msg = `TP2 ${s.tp2_r}R atteint : ${Math.round(s.tp2_part * 100)} % encaissés, stop remonté à ${s.tp2_r - 1}R, le reste court`; }
     while (st >= 1 && st - 1 < C.length && hit(b, C[st - 1].p)) {
       st++; if (st - 1 === C.length) { r = C[C.length - 1].rr; ev = `dernière cible atteinte (${C[C.length - 1].n})`; break; }
-      sl = niveau(st); msg = `cible ${st - 1} (${C[st - 2].n}, ${String(C[st - 2].rr).replace('.', ',')}R) franchie : stop remonté à ${fmt(sl, IN.actifs[s.symbole].decimales || 2)}`;
+      { const nv = niveau(st); if (!s.tp2_part || (nv - sl) * dir > 0) sl = nv; } msg = `cible ${st - 1} (${C[st - 2].n}, ${String(C[st - 2].rr).replace('.', ',')}R) franchie : stop remonté à ${fmt(sl, IN.actifs[s.symbole].decimales || 2)}`;
     }
     if (ev) break;
   }
   if (tp1Avant && !s.tp1_pris) s.tp1_pris = true; /* un TP1 déjà encaissé reste encaissé */
-  const changed = st > avant || (s.tp1_pris && !s.tp1_annonce); if (s.tp1_pris) s.tp1_annonce = true; s.etapes = st; s.stop_courant = sl;
-  const mix = x => s.tp1_pris ? s.tp1_part * s.tp1_r + (1 - s.tp1_part) * x : x;
+  if (tp2Avant && !s.tp2_pris) s.tp2_pris = true;
+  const changed = st > avant || (s.tp1_pris && !s.tp1_annonce) || (s.tp2_pris && !s.tp2_annonce); if (s.tp1_pris) s.tp1_annonce = true; if (s.tp2_pris) s.tp2_annonce = true; s.etapes = st; s.stop_courant = sl;
+  const mix = x => { const p1 = s.tp1_pris ? s.tp1_part : 0, p2 = s.tp2_pris ? s.tp2_part : 0; return p1 * (s.tp1_r || 0) + p2 * (s.tp2_r || 0) + (1 - p1 - p2) * x; };
   if (ev) { s.statut = 'clos'; s.issue = ev; s.r = +mix(r).toFixed(2); s.clos_le = now; return { msg: ev === 'stop' ? 'Stop touché' : ev, s }; }
   if (now - s.t > 72 * 36e5) { const last = B[B.length - 1]; s.statut = 'clos'; s.issue = 'clôturé après 72 h'; s.r = +mix(last ? (last.c - s.entree) * dir / R : 0).toFixed(2); s.clos_le = now; return { msg: 'clôturé après 72 h', s }; }
   if (changed) { s.nouveau_stop = sl; return { msg, s }; }
@@ -472,14 +475,14 @@ async function modeTV() {
   fs.writeFileSync(ETAT_F, JSON.stringify(ETAT));
   if (process.env.TELEGRAM_TOKEN && !process.env.TELEGRAM_CHAT_ID && !fs.existsSync(CHAT)) await tg(null);
   if (process.env.TELEGRAM_TEST === 'true') msgs.push('Test du scanner SDO : la liaison GitHub → Telegram fonctionne.');
-  try { const EX = require('./executor.js'); if (EX.ready()) for (const s of moves) { const ok = await EX.deplacerStop(s.cle, s.stop_courant, s.etapes === 1, !!s.tp1_pris); if (ok) { const dd = IN.actifs[s.symbole] ? IN.actifs[s.symbole].decimales : 2, b = ok.be; msgs.push(`${CFG[s.symbole].name} ${s.sens} : stop déplacé à ${fmt(ok.niveau, dd)} sur le compte démo${b && b.spread != null ? ` (break-even + frais : spread ${fmt(b.spread, dd)}${b.prime ? `, prime du stop garanti ${fmt(b.prime, dd)}` : ''}${b.nuits ? `, ${b.nuits} nuit(s) de financement ${fmt(b.frais_nuit, dd)}` : ''})` : ''}.`); } } } catch (e) { msgs.push('Déplacement du stop impossible : ' + e.message); }
+  try { const EX = require('./executor.js'); if (EX.ready()) for (const s of moves) { const ok = await EX.deplacerStop(s.cle, s.stop_courant, s.etapes === 1 && !s.tp2_pris, !!s.tp1_pris, !!s.tp2_pris); if (ok) { const dd = IN.actifs[s.symbole] ? IN.actifs[s.symbole].decimales : 2, b = ok.be; msgs.push(`${CFG[s.symbole].name} ${s.sens} : stop déplacé à ${fmt(ok.niveau, dd)} sur le compte démo${b && b.spread != null ? ` (break-even + frais : spread ${fmt(b.spread, dd)}${b.prime ? `, prime du stop garanti ${fmt(b.prime, dd)}` : ''}${b.nuits ? `, ${b.nuits} nuit(s) de financement ${fmt(b.frais_nuit, dd)}` : ''})` : ''}.`); } } } catch (e) { msgs.push('Déplacement du stop impossible : ' + e.message); }
   /* frais (prime du stop garanti, spread par heure) : réappris toutes les heures sur le compte démo */
   try { const EX = require('./executor.js'); if (EX.ready() && (!ETAT.frais || now - ETAT.frais.t > 36e5)) { ETAT.frais = { t: now }; await require('./frais.js').apprendre(require('./capital_exec.js'), [...new Set(Object.values(EX.CONF.epics || {}).concat(['GOLD', 'EURUSD', 'DE40', 'BTCUSD', 'OIL_CRUDE', 'AUDUSD']))]); } } catch (e) { console.error('[frais]', e.message); }
   /* trades « suivi » clôturés par le suivi : fermeture de ce qui resterait ouvert sur le compte démo */
   try { const EX = require('./executor.js'); if (EX.ready()) for (const s of hist.filter(x => x.gestion === 'suivi' && x.statut === 'clos' && x.clos_le > now - 864e5)) { const n = await EX.fermerPosition(s.cle, s.t); if (n) msgs.push(`${CFG[s.symbole] ? CFG[s.symbole].name : s.symbole} ${s.sens} : ${n} position(s) fermée(s) sur le compte démo (${s.issue}, ${s.r > 0 ? '+' : ''}${String(s.r).replace('.', ',')}R au suivi).`); } } catch (e) { console.error('[démo] fermeture', e.message); }
   /* comptes cTrader des prop firms (PTB, Alpine) : même gestion que la démo + contrôles propres à chaque compte */
   try { const CTX = require('./ctrader_comptes.js'); if (CTX.pret()) {
-    for (const s of moves) for (const l of await CTX.deplacer(s.cle, s.t, s.stop_courant, !!s.tp1_pris)) msgs.push(`${CFG[s.symbole].name} ${s.sens} · ${l}`);
+    for (const s of moves) for (const l of await CTX.deplacer(s.cle, s.t, s.stop_courant, !!s.tp1_pris, !!s.tp2_pris)) msgs.push(`${CFG[s.symbole].name} ${s.sens} · ${l}`);
     for (const s of hist.filter(x => x.gestion === 'suivi' && x.statut === 'clos' && x.clos_le > now - 864e5)) for (const l of await CTX.fermer(s.cle, s.t)) msgs.push(`${CFG[s.symbole] ? CFG[s.symbole].name : s.symbole} ${s.sens} clôturé au suivi (${s.issue}) · ${l}`);
     const CURS = Object.fromEntries(Object.entries(CFG).map(([k, v]) => [k, v.curs]));
     try { await surveillerManuelles(msgs); } catch (e) { console.error('[positions manuelles]', e.message); }

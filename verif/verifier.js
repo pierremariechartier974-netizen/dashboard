@@ -26,7 +26,7 @@ const RULES = JSON.parse(lire('signals/rules.json')), EXEC = JSON.parse(lire('ex
 for (const k of ['gestion_sortie', 'be_r', 'tp1_r', 'tp1_part', 'mode_qualite', 'gestion_liquidite', 'marge_liquidite_atr'])
   check(`rules.json contient ${k}`, RULES[k] !== undefined);
 check('gestion de sortie = suivi', RULES.gestion_sortie === 'suivi', RULES.gestion_sortie);
-check('TP1 à 2R minimum', RULES.tp1_r >= 2, String(RULES.tp1_r));
+check(RULES.gestion_olinvest ? 'gestion Olinvest : 20 % à 1R, 50 % à 5R, BE à 1R' : 'TP1 à 2R minimum', RULES.gestion_olinvest ? RULES.tp1_r === 1 && RULES.tp1_part === 0.2 && RULES.tp2_r === 5 && RULES.tp2_part === 0.5 && RULES.be_r === 1 : RULES.tp1_r >= 2, JSON.stringify({ tp1: RULES.tp1_r, p1: RULES.tp1_part, tp2: RULES.tp2_r, p2: RULES.tp2_part, be: RULES.be_r }));
 check('exécution : compte démo seulement', EXEC.demo_seulement !== false && !EXEC.compte_reel);
 check('exécution : risque 1 %', EXEC.risque_pct === 1, String(EXEC.risque_pct));
 check('règle des 2 stops retirée', EXEC.stop_apres_sl_consecutifs === undefined);
@@ -47,7 +47,7 @@ check('démo : break-even = prix d\'exécution + spread + frais', /M\.spread \* 
 check('trade en sens inverse : trade initial conservé (mode couverture), 0,5 %, TP1 1R 50 % + BE, 1re cible', /BE_R = 1; TP1_R = 1; TP1_PART = 0\.5; CIB = CIB\.slice\(0, 1\); RF\.facteur = Math\.min\(RF\.facteur, 0\.5\)/.test(V) && /hedgingMode: true/.test(EX) && !/if \(OP\)/.test(V));
 check('contre-tendance H4 : signalée et gérée vite tant que l\'apprentissage ne la coupe pas', /FZ\.htf_contre && !CONTRE_ACTIF/.test(SC) && /V0\.htf_contre && !CONTRE_ACTIF/.test(V) && /V0\.htf_contre \? \{ tendance: true \}/.test(V) && /contre_tendance: CONTRE_ACTIF/.test(lire('backtest.js')));
 check('géopolitique : veille 30 min, briefing, risque réduit, trades ouverts sécurisés', fs.existsSync(path.join(RACINE, 'geopol.py')) && /cron: "7,37/.test(lire('.github/workflows/geopol.yml')) && /data\["geopolitique"\]/.test(lire('scan_fetch.py')) && /geoOuverts\(msgs, moves\)/.test(SC) && /s\.geo_be_t && b\.t >= s\.geo_be_t/.test(SC) && /risque géopolitique \$\{GEO\.niveau\}/.test(V));
-check('démo alignée sur le suivi : TP1 au prix du signal, TP1 encaissé au marché, BE jamais plus serré que le suivi', /plan\.e \+ dir \* sig\.tp1_r \* Math\.abs\(plan\.e - plan\.sl\)\)\.toFixed\(d\)/.test(EX) && /pTP1 && tp1Pris/.test(EX) && /lvlSuivi = niveauSuivi - dir \* M\.spread \/ 2/.test(EX) && /s\.etapes === 1, !!s\.tp1_pris\)/.test(SC));
+check('démo alignée sur le suivi : TP1 au prix du signal, TP1 encaissé au marché, BE jamais plus serré que le suivi', /plan\.e \+ dir \* sig\.tp1_r \* Math\.abs\(plan\.e - plan\.sl\)\)\.toFixed\(d\)/.test(EX) && /pTP1 && tp1Pris/.test(EX) && /lvlSuivi = niveauSuivi - dir \* M\.spread \/ 2/.test(EX) && /s\.etapes === 1 && !s\.tp2_pris, !!s\.tp1_pris, !!s\.tp2_pris\)/.test(SC) && /pTP2 && tp2Pris/.test(EX));
 { const FRA = require(path.join(RACINE, 'frais.js'));
   const d1 = FRA.decision({ R: 367, spread: 50, prime: 117, etoiles: 4, cibleRR: 3, anormal: true }), d2 = FRA.decision({ R: 367, spread: 50, prime: 117, etoiles: 5, cibleRR: 3, anormal: true }), d3 = FRA.decision({ R: 100, spread: 50, prime: 30, etoiles: 5, cibleRR: 6, anormal: true }), d4 = FRA.decision({ R: 400, spread: 5, prime: 1, etoiles: 4, cibleRR: 2 }), d5 = FRA.decision({ R: 100, spread: 40, prime: 1, etoiles: 4, cibleRR: 3 });
   check('frais : spread anormal 0,45R refusé en 4★, pris à 0,5 % en 5★, refusé au-delà de 0,6R ; spread normal jamais compté (seulement au break-even)', !d1.ok && d2.ok && d2.facteur === 0.5 && !d3.ok && d4.ok && d4.facteur === 1 && d5.ok && d5.facteur === 1 && d5.taille > 0.98, JSON.stringify([d1.ok, d2.facteur, d3.ok, d4.facteur, d5.ok]));
@@ -130,9 +130,9 @@ process.argv[2]=require('fs').readFileSync('veille_sig.json','utf8');require('./
     check('veille : signal BUY/SELL NOW envoyé', !!buy, MSG.split('\n')[0] || 'aucun message');
     if (buy) {
       check('message : actif et lot en 1re ligne', /NOW · XAUUSD · [\d.]+ lot/.test(buy.split('\n')[0]), buy.split('\n')[0]);
-      check('message : TP1 à 2R', /TP1 .*\(2R\)/.test(buy));
-      check('message : break-even à 1,5R', new RegExp(`à ${String(RULES.be_r).replace('.', ',')}R`).test(buy));
-      check('message : cibles listées', /Cibles :/.test(buy));
+      check('message : TP1 au bon niveau', RULES.gestion_olinvest ? /TP1 .*\(1R\) : fermer 20 %/.test(buy) && /TP2 .*\(5R\) : fermer 50 %/.test(buy) : /TP1 .*\(2R\)/.test(buy));
+      check('message : break-even annoncé', RULES.gestion_olinvest ? /stop au break-even/.test(buy) : new RegExp(`à ${String(RULES.be_r).replace('.', ',')}R`).test(buy));
+      check('message : cibles listées', /Cibles/.test(buy));
       check('message : pas d\'ancien plan (TP1 à 1R)', !/: 1R, 25 %/.test(buy));
       check('message : source Capital.com', /Prix Capital\.com/.test(buy));
     }
@@ -147,7 +147,8 @@ process.argv[2]=require('fs').readFileSync('veille_sig.json','utf8');require('./
     const ORD = fs.existsSync(path.join(TMP, 'ordres.txt')) ? fs.readFileSync(path.join(TMP, 'ordres.txt'), 'utf8').trim().split('\n').map(l => JSON.parse(l)) : [];
     const auto = MSG.split('---').map(m => m.trim()).find(m => m.startsWith('🤖')) || '';
     check('démo : ordre automatique passé', /ordre passé/.test(auto), auto.split('\n')[0]);
-    check('démo : deux positions (TP1 + reste)', ORD.filter(o => o.guaranteedStop === false).length >= 2 || ORD.length >= 2, `${ORD.length} ordre(s)`);
+    check(RULES.gestion_olinvest ? 'démo : trois positions (TP1 20 % + TP2 50 % + reste)' : 'démo : deux positions (TP1 + reste)', ORD.length >= (RULES.gestion_olinvest ? 3 : 2), `${ORD.length} ordre(s)`);
+    if (RULES.gestion_olinvest && ORD.length >= 3) { const tot = ORD.reduce((a, o) => a + o.size, 0), tps = ORD.map(o => o.profitLevel).filter(x => x != null); check('démo : TP2 à 5R et répartition 20/50/30', tps.length === 3 && Math.abs(Math.min(...ORD.map(o => o.size)) / tot - 0.2) < 0.05, JSON.stringify(ORD.map(o => [o.size, o.profitLevel]))); }
     check('démo : même stop sur les deux positions', new Set(ORD.map(o => o.stopLevel)).size === 1);
   }
 }

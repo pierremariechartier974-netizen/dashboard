@@ -20,7 +20,7 @@
  "version_variables": 10,
  "gestion_liquidite": "attendre_sweep",
  "gestion_sortie": "suivi",
- "be_r": 1.5,
+ "be_r": 1,
  "mode_qualite": true,
  "marge_liquidite_atr": 0.3,
  "versions": [
@@ -440,7 +440,12 @@
    "motif": "refusées : pas assez meilleures sur la période de test"
   }
  ],
- "tp1_r": 2,
- "tp1_part": 0.25,
- "contre_tendance": true
+ "tp1_r": 1,
+ "tp1_part": 0.2,
+ "contre_tendance": true,
+ "gestion_olinvest": true,
+ "tp2_r": 5,
+ "tp2_part": 0.5,
+ "_gestion_olinvest": "Gestion validée par Pierre le 15/12 (backtest 6 mois Alpine) : 20 % à 1R + BE, 50 % à 5R (stop à +4R), le reste suit les cibles au-delà de 5R (extensions 7R / 10R s'il n'y en a pas) ; contre-tendance inchangée ; la règle IV haute ne s'applique plus avec cette gestion",
+ "iv_haute_3r": false
 }
