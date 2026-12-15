@@ -34,6 +34,7 @@ for (const [sym, X] of Object.entries(D.symboles)) {
   }
   console.error(`${sym} : ${m1.length} M1 (${new Date(m1[0].t).toISOString().slice(0, 10)} → ${new Date(m1[m1.length - 1].t).toISOString().slice(0, 10)}) · ${S.filter(s => s.sym === sym).length} setups 4-5★ · spread médian ${spMed} · commission A/R ${comm.toFixed(5)}`);
 }
+fs.writeFileSync('/tmp/bt6.json', JSON.stringify(S));
 /* sélection et gestion comme en direct */
 const trades = [];
 for (const s of S.sort((a, b) => a.t - b.t)) {

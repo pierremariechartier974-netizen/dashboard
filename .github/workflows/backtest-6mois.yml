@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
     inputs:
       jours: { default: "200" }
-permissions: { contents: read }
+permissions: { contents: write }
 jobs:
   b:
     runs-on: ubuntu-latest
@@ -24,3 +24,9 @@ jobs:
         run: node verif/ct_donnees.js "" /tmp/ct.json
       - run: python verif/iv_fetch.py /tmp/iv.json || echo '{}' > /tmp/iv.json
       - run: node --max-old-space-size=6000 verif/backtest_6mois.js /tmp/ct.json /tmp/iv.json
+      - name: Setups du backtest sur une branche à part (données de marché, rien de privé)
+        run: |
+          git config user.name scanner-sdo && git config user.email scanner-sdo@users.noreply.github.com
+          gzip -c /tmp/bt6.json > /tmp/bt6.json.gz
+          git checkout -q --orphan backtest-donnees && git rm -rq --cached . && cp /tmp/bt6.json.gz bt6.json.gz
+          git add bt6.json.gz && git commit -qm "setups backtest 6 mois" && git push -qf origin backtest-donnees
