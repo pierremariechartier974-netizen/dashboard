@@ -54,13 +54,20 @@ async function executerCompte(A, sig, plan, now) {
        (risque 0,5 % au plus, 50 % fermés à 1R + break-even, reste à la 1re cible) */
     const inverse = pos.some(p => p.tradeData.label && p.tradeData.label.startsWith('SDO') && p._sym === sig.symbole && SIDE[p.tradeData.tradeSide] !== sig.sens);
     if (inverse && !sig.contre_trade) sig = { ...sig, contre_trade: 'position inverse sur ' + A.nom, risque_facteur: Math.min(sig.risque_facteur || 1, 0.5), tp1_r: 1, tp1_part: 0.5, tp2_r: undefined, tp2_part: undefined, cibles: sig.tp2_part ? [{ p: plan.e + (sig.sens === 'ACHAT' ? 1 : -1) * 2 * Math.abs(plan.e - plan.sl), n: '2R', rr: 2 }] : (sig.cibles || []).slice(0, 1) };
+    /* gestion propre au compte (15/12, Alpine) : 20 % à 1R + break-even, 50 % à 3R puis stop à +2R, le reste suit les cibles ;
+       pas pour la contre-tendance ni la volatilité implicite haute, qui gardent leur gestion */
+    if (A.gestion === 'olv3' && !sig.contre_trade && !sig.iv_haute) sig = { ...sig, tp1_r: 1, tp1_part: 0.2, tp2_r: 3, tp2_part: 0.5, gestion_compte: 'olv3' };
     const conv = /EUR$/.test(sym.symbolName) || sig.symbole === 'GER40' ? (sig.eurusd || 1.08) : 1;
-    const dist = Math.abs(plan.e - plan.sl), risquePct = Math.min(A.risque_pct * (sig.risque_facteur || 1), A.max_risque_trade_pct || 99), risque = solde * risquePct / 100;
+    const dist = Math.abs(plan.e - plan.sl); let risquePct = Math.min(A.risque_pct * (sig.risque_facteur || 1), A.max_risque_trade_pct || 99), risque = solde * risquePct / 100;
     /* limites de perte : perte du jour + risque déjà ouvert + ce trade ; perte maximale (fixe ou suiveuse) */
     const ouvert = risqueOuvert(A, pos);
     const perteJour = (e.debut - solde) + ouvert + risque, limJour = (e.debut || solde) * A.perte_max_jour_pct / 100;
     if (perteJour > limJour) return { ok: false, msg: `limite du jour du compte (${A.perte_max_jour_pct} %) : ${(e.debut - solde).toFixed(0)} $ perdus, ${ouvert.toFixed(0)} $ en risque` };
     const plancher = A.perte_max_type === 'suiveuse' ? e.max * (1 - A.perte_max_pct / 100) : A.depart * (1 - A.perte_max_pct / 100);
+    /* coussin anti-plancher (15/12) : le risque d'un trade ne dépasse jamais 1/N de la marge restante au-dessus du plancher
+       (trades ouverts déduits) ; après des pertes, la taille baisse d'elle-même et N pertes de suite ne suffisent pas à toucher le plancher */
+    if (A.tampon_pertes) { const marge = solde - ouvert - plancher, maxi = marge / A.tampon_pertes;
+      if (risque > maxi) { risque = Math.max(0, maxi); risquePct = risque / solde * 100; } }
     if (solde - ouvert - risque < plancher + (A.marge_securite || 0)) return { ok: false, msg: `trop près de la perte maximale du compte (plancher ${plancher.toFixed(0)} $)` };
     const V = volume(sym, risque, dist, conv), min = +sym.minVolume || +sym.stepVolume || 100;
     if (V < min) return { ok: false, msg: `risque de ${risque.toFixed(0)} $ trop faible pour le volume minimum` };
@@ -77,7 +84,7 @@ async function executerCompte(A, sig, plan, now) {
       legs.push({ positionId: (r2.position || {}).positionId, volume: v2, role: 'tp2', prix: (r2.position || {}).price }); } catch (err) { } }
     if (avec1) { try { const r1 = await CT.marketOrder(c, A.compte, sym.symbolId, sig.sens, v1, sl, rel(sym, sig.tp1_r * dist), label);
       legs.push({ positionId: (r1.position || {}).positionId, volume: v1, role: 'tp1', prix: (r1.position || {}).price }); } catch (err) { } }
-    const rec = { compte: A.compte, nom: A.nom, contre: sig.contre_trade || undefined, cle: sig.cle, signal_t: sig.t, t: now, symbole: sig.symbole, sens: sig.sens, symbole_ct: sym.symbolName, symbolId: sym.symbolId, entree: plan.e, stop: plan.sl, label, legs, risque_usd: +risque.toFixed(2), risque_pct: +risquePct.toFixed(2), solde };
+    const rec = { compte: A.compte, nom: A.nom, gestion_compte: sig.gestion_compte || undefined, contre: sig.contre_trade || undefined, cle: sig.cle, signal_t: sig.t, t: now, symbole: sig.symbole, sens: sig.sens, symbole_ct: sym.symbolName, symbolId: sym.symbolId, entree: plan.e, stop: plan.sl, label, legs, risque_usd: +risque.toFixed(2), risque_pct: +risquePct.toFixed(2), solde };
     const L = rd(LOG, []); L.push(rec); wr(LOG, L.slice(-400));
     return { ok: true, rec, msg: `${sig.contre_trade ? '⚠️ contre-tendance · ' : ''}${sym.symbolName} ${sig.sens} ${(V / 100).toLocaleString('fr-FR')} unités${avec1 ? ` (dont ${(v1 / 100).toLocaleString('fr-FR')} avec TP1${avec2 ? ` et ${(v2 / 100).toLocaleString('fr-FR')} avec TP2 à ${sig.tp2_r}R` : ''})` : ''}, risque ${risque.toFixed(0)} $ (${String(+risquePct.toFixed(2)).replace('.', ',')} %)` };
   } finally { c.close(); }
@@ -136,6 +143,17 @@ async function controles(annonces, CURS, now = Date.now()) {
     const s = soir(A, now), proche = (annonces || []).filter(a => A.fermer_avant_annonce_min && a.t > now && a.t - now <= A.fermer_avant_annonce_min * 6e4);
     let c; try {
       c = await CT.session(A.compte, false); const tr = await CT.trader(c, A.compte); suivreSolde(A, tr.balance, now);
+      /* gestion « olv3 » du compte : la position TP1 (1R) fermée par son TP → stop au break-even ; la position TP2 (3R) fermée → stop à +2R */
+      const mesRecs = L.filter(r => String(r.compte) === String(A.compte) && !r.ferme && r.gestion_compte === 'olv3');
+      if (mesRecs.length) { const P = await CT.positions(c, A.compte);
+        for (const rec of mesRecs) { const vivantes = P.filter(p => p.tradeData.label === rec.label); if (!vivantes.length) { rec.ferme = true; continue; }
+          const ids = new Set(vivantes.map(p => String(p.positionId))), dir = rec.sens === 'ACHAT' ? 1 : -1, R = Math.abs(rec.entree - rec.stop);
+          const parti = role => rec.legs.some(l => l.role === role && l.positionId && !ids.has(String(l.positionId)));
+          const niveau = parti('tp2') ? rec.entree + dir * 2 * R : parti('tp1') ? rec.entree : null;
+          if (niveau == null || (rec.stop_compte != null && dir * (niveau - rec.stop_compte) <= 0)) continue;
+          for (const p of vivantes) if (p.stopLoss == null || dir * (niveau - p.stopLoss) > 0) { try { await CT.amendSL(c, A.compte, p.positionId, +niveau.toFixed(5), p.takeProfit); } catch (e) { console.error('[cTrader] gestion olv3', e.message); } }
+          rec.stop_compte = niveau; rec.stop_actuel = rec.stop_actuel ?? niveau;
+          out.push(`${A.nom} : ${rec.symbole} ${parti('tp2') ? '3R atteint, stop à +2R' : '1R atteint, stop au break-even'} (${+niveau.toFixed(5)})`); } }
       if (s !== 'fermer' && !proche.length) continue;
       /* le soir : tout ; avant une annonce : seulement les actifs concernés par la devise de l'annonce */
       const recs = L.filter(r => String(r.compte) === String(A.compte) && !r.ferme), visé = r => s === 'fermer' || proche.some(a => ((CURS || {})[r.symbole] || []).includes(a.cur));
