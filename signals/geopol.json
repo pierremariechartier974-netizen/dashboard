@@ -1,18 +1,28 @@
 {
- "le": 1797291972448,
+ "le": 1797294676709,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 1.01,
+   "pic_couverture": 1.16,
    "reference": "7 j",
-   "titres_6h": 13,
-   "titres_24h": 72,
+   "titres_6h": 15,
+   "titres_24h": 77,
    "escalade": 16,
-   "apaisement": 3,
-   "ton": 0.41,
+   "apaisement": 4,
+   "ton": 0.36,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Fresh Hormuz Attacks Shrugged Off As Glut-Wary Traders Keep Oil Near 4-Month Lows - Ship & Bunker",
+     "source": "Ship & Bunker",
+     "date": "Tue, 15 Dec 2026 00:07:03 GMT"
+    },
+    {
+     "titre": "Oil Trades Near Four-Month Low as Glut Outweighs Hormuz Risks - Bloomberg.com",
+     "source": "Bloomberg.com",
+     "date": "Mon, 14 Dec 2026 23:02:31 GMT"
+    },
     {
      "titre": "Oil holds near August lows as Hormuz claims clash and Saudi output falls - PrimeXBT",
      "source": "PrimeXBT",
@@ -22,16 +32,6 @@
      "titre": "How Saudi Arabia’s Red Sea pipeline kept oil flowing through the Hormuz crisis - アラブニュース",
      "source": "アラブニュース",
      "date": "Mon, 14 Dec 2026 22:37:09 GMT"
-    },
-    {
-     "titre": "FSSAI sanctions prosecution against Jayshree Industries, finds mustard oil sample unsafe - Daily Excelsior",
-     "source": "Daily Excelsior",
-     "date": "Mon, 14 Dec 2026 22:31:58 GMT"
-    },
-    {
-     "titre": "Shafaq News..Three oil tankers hit naval mines in Hormuz, says Iran - شفق نيوز",
-     "source": "شفق نيوز",
-     "date": "Mon, 14 Dec 2026 21:54:14 GMT"
     }
    ],
    "source": "Google News"
@@ -39,34 +39,34 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.88,
+   "pic_couverture": 1.1,
    "reference": "7 j",
-   "titres_6h": 8,
-   "titres_24h": 42,
+   "titres_6h": 10,
+   "titres_24h": 45,
    "escalade": 14,
    "apaisement": 2,
    "ton": 0.55,
    "sens_probable": 0,
    "titres": [
     {
+     "titre": "Australia’s central bank sold about 36 tons of gold, just under half of holdings - Mining.com",
+     "source": "Mining.com",
+     "date": "Tue, 15 Dec 2026 00:06:31 GMT"
+    },
+    {
+     "titre": "Why Is Gold Falling Right Now While Treasury Yields Fall? - TalkMarkets - Howl.Link",
+     "source": "Howl.Link",
+     "date": "Mon, 14 Dec 2026 23:08:00 GMT"
+    },
+    {
+     "titre": "How new EU sanctions could move major sport abroad - The Australian",
+     "source": "The Australian",
+     "date": "Mon, 14 Dec 2026 22:10:20 GMT"
+    },
+    {
      "titre": "Romania will demand that Russia return more than 91 tonnes of gold transferred to Moscow 110 years ago - Українські Національні Новини (УНН)",
      "source": "Українські Національні Новини (УНН)",
      "date": "Mon, 14 Dec 2026 21:36:15 GMT"
-    },
-    {
-     "titre": "Gold, golf and criticism of Putin: Key moments from the first day of the G20 summit in Florida - vijesti.me",
-     "source": "vijesti.me",
-     "date": "Mon, 14 Dec 2026 21:21:06 GMT"
-    },
-    {
-     "titre": "U.S., Vietnam Sign Trade Deal With Boeing Planes, End Nearly All Tariffs On U.S. Goods - HuffPost",
-     "source": "HuffPost",
-     "date": "Mon, 14 Dec 2026 21:02:55 GMT"
-    },
-    {
-     "titre": "Trump Signs ‘Gold Standard’ Trade Deal With Vietnam, Hanoi To Scrap Tariffs On Almost All US Exports - News18",
-     "source": "News18",
-     "date": "Mon, 14 Dec 2026 21:00:40 GMT"
     }
    ],
    "source": "Google News"
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "élevé",
-   "pic_couverture": 2.08,
+   "pic_couverture": 1.91,
    "reference": "7 j",
-   "titres_6h": 67,
-   "titres_24h": 94,
-   "escalade": 59,
-   "apaisement": 29,
-   "ton": 0.33,
+   "titres_6h": 61,
+   "titres_24h": 90,
+   "escalade": 54,
+   "apaisement": 25,
+   "ton": 0.34,
    "sens_probable": -1,
    "titres": [
     {
-     "titre": "UN sounds alarm over rising civilian deaths in Ukraine - NPR",
-     "source": "NPR",
-     "date": "Mon, 14 Dec 2026 23:24:06 GMT"
+     "titre": "European leaders at G20 summit confront Vladimir Putin over Ukraine - The Guardian",
+     "source": "The Guardian",
+     "date": "Tue, 15 Dec 2026 00:09:00 GMT"
     },
     {
-     "titre": "Merz Asks Lavrov How Many Russian Soldiers He Will Sacrifice In Ukraine War: how 9 outlets framed it - NewsCord",
-     "source": "NewsCord",
-     "date": "Mon, 14 Dec 2026 23:20:05 GMT"
+     "titre": "G20 Exposes Competing Approaches To Ending Russia’s War In Ukraine - Radio Free Europe/Radio Liberty",
+     "source": "Radio Free Europe/Radio Liberty",
+     "date": "Mon, 14 Dec 2026 23:55:48 GMT"
     },
     {
-     "titre": "Ukraine war, trade and AI take center stage at G20 summit in Florida - KHOU",
-     "source": "KHOU",
-     "date": "Mon, 14 Dec 2026 23:16:27 GMT"
+     "titre": "The Latest: World leaders tackle Russia-Ukraine war and the global economy at G20 summit - The Washington Post",
+     "source": "The Washington Post",
+     "date": "Mon, 14 Dec 2026 23:49:10 GMT"
     },
     {
-     "titre": "Russia Ukraine War - TelegraphHerald.com",
-     "source": "TelegraphHerald.com",
-     "date": "Mon, 14 Dec 2026 23:10:27 GMT"
+     "titre": "The New York Times. . European leaders at the G20 Summit called on President Vladimir Putin of Russia to end the war on Ukraine. See more updates: https://nytimes.visitlink.me/B4V7XD - Facebook",
+     "source": "Facebook",
+     "date": "Mon, 14 Dec 2026 23:47:03 GMT"
     }
    ],
    "source": "Google News"
@@ -109,34 +109,34 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.56,
+   "pic_couverture": 0.65,
    "reference": "7 j",
-   "titres_6h": 6,
-   "titres_24h": 35,
-   "escalade": 10,
-   "apaisement": 0,
-   "ton": 0.56,
+   "titres_6h": 7,
+   "titres_24h": 37,
+   "escalade": 9,
+   "apaisement": 1,
+   "ton": 0.5,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Markets shouldn’t ignore Ukraine war risks in 2027 - The Business Times",
-     "source": "The Business Times",
-     "date": "Mon, 14 Dec 2026 23:00:00 GMT"
+     "titre": "Op-Ed: Aluminum market has sleepwalked into current LME crisis - Mining.com",
+     "source": "Mining.com",
+     "date": "Mon, 14 Dec 2026 23:57:58 GMT"
+    },
+    {
+     "titre": "Why This Holiday Truce Between Russia And Ukraine Won't End The War - ИФЗ РАН",
+     "source": "ИФЗ РАН",
+     "date": "Mon, 14 Dec 2026 22:18:38 GMT"
+    },
+    {
+     "titre": "Carney calls for ‘fiscal discipline,’ AI guardrails at G20 summit in Miami - CHAT News Today",
+     "source": "CHAT News Today",
+     "date": "Mon, 14 Dec 2026 19:46:53 GMT"
     },
     {
      "titre": "Carney calls out Putin over Ukraine war; warns of AI cyberattack ‘crisis’ in remarks at G20 summit - Global News",
      "source": "Global News",
      "date": "Mon, 14 Dec 2026 19:25:41 GMT"
-    },
-    {
-     "titre": "EU Will Reassess Ukraine Funding, French Economist Says - Военное дело",
-     "source": "Военное дело",
-     "date": "Mon, 14 Dec 2026 19:21:02 GMT"
-    },
-    {
-     "titre": "UNICEF Chief Briefs UN Security Council on Ukraine Crisis - Mirage News",
-     "source": "Mirage News",
-     "date": "Mon, 14 Dec 2026 18:52:00 GMT"
     }
    ],
    "source": "Google News"
@@ -144,15 +144,20 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.35,
+   "pic_couverture": 1.24,
    "reference": "7 j",
-   "titres_6h": 25,
+   "titres_6h": 23,
    "titres_24h": 97,
-   "escalade": 18,
-   "apaisement": 5,
-   "ton": 0.19,
+   "escalade": 15,
+   "apaisement": 4,
+   "ton": 0.18,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "21Shares Bitcoin ETF Updates Name and Trading Ticker - TipRanks",
+     "source": "TipRanks",
+     "date": "Tue, 15 Dec 2026 00:24:25 GMT"
+    },
     {
      "titre": "Global Crypto Hack Losses Near $9 Billion This Year, 83% Attributed to North Korea - bloomingbit",
      "source": "bloomingbit",
@@ -167,11 +172,6 @@
      "titre": "Crypto Market Today, Dec. 14: Crypto Slides as Risk-Off Mood Prevails - Nasdaq",
      "source": "Nasdaq",
      "date": "Mon, 14 Dec 2026 22:42:00 GMT"
-    },
-    {
-     "titre": "Massachusetts top court upholds ban on Kalshi sports contracts - Crypto Briefing",
-     "source": "Crypto Briefing",
-     "date": "Mon, 14 Dec 2026 22:39:29 GMT"
     }
    ],
    "source": "Google News"
@@ -179,34 +179,34 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "élevé",
-   "pic_couverture": 2.22,
+   "pic_couverture": 2.34,
    "reference": "7 j",
-   "titres_6h": 18,
-   "titres_24h": 58,
+   "titres_6h": 19,
+   "titres_24h": 59,
    "escalade": 23,
    "apaisement": 4,
-   "ton": 0.66,
+   "ton": 0.59,
    "sens_probable": -1,
    "titres": [
+    {
+     "titre": "Where China stands on North Korean denuclearization - The Korea Times",
+     "source": "The Korea Times",
+     "date": "Mon, 14 Dec 2026 23:50:00 GMT"
+    },
+    {
+     "titre": "Xi turns tables on Trump at G20, pitches China as champion of free trade - Firstpost",
+     "source": "Firstpost",
+     "date": "Mon, 14 Dec 2026 23:48:49 GMT"
+    },
     {
      "titre": "G20 Summit in Miami: Trump proposes oil initiative with China and Putin attacks Western sanctions - جريدة القدس",
      "source": "جريدة القدس",
      "date": "Mon, 14 Dec 2026 23:15:04 GMT"
     },
     {
-     "titre": "How “Made in Vietnam” became the new “Made in China” - Vox",
-     "source": "Vox",
-     "date": "Mon, 14 Dec 2026 22:35:34 GMT"
-    },
-    {
-     "titre": "NBC 6. . Trump credits tariffs and tax cuts for historic U.S. economic boom\n\nPresident Donald Trump says his administration's tariffs, tax cuts and deregulation policies have fueled what he calls a historic economic boom. Trump claimed his administration has eliminated 129 old regulations for every new one and emphasized that companies manufacturing products in the United States avoid tariffs on those goods.\n\n#USA #Tariffs #economy #G20 #Trump - Facebook",
-     "source": "Facebook",
-     "date": "Mon, 14 Dec 2026 22:23:55 GMT"
-    },
-    {
-     "titre": "Western leaders denounce Putin over Ukraine at Trump's G20 - Reuters",
-     "source": "Reuters",
-     "date": "Mon, 14 Dec 2026 22:04:09 GMT"
+     "titre": "Xi’s veiled tariff rebuke sets up Trump dinner - The Australian",
+     "source": "The Australian",
+     "date": "Mon, 14 Dec 2026 23:07:27 GMT"
     }
    ],
    "source": "Google News"
@@ -733,6 +733,10 @@
    {
     "t": 1797291972448,
     "c6": 13
+   },
+   {
+    "t": 1797294676709,
+    "c6": 15
    }
   ],
   "XAUUSD": [
@@ -1255,6 +1259,10 @@
    {
     "t": 1797291972448,
     "c6": 8
+   },
+   {
+    "t": 1797294676709,
+    "c6": 10
    }
   ],
   "EURUSD": [
@@ -1777,6 +1785,10 @@
    {
     "t": 1797291972448,
     "c6": 67
+   },
+   {
+    "t": 1797294676709,
+    "c6": 61
    }
   ],
   "GER40": [
@@ -2299,6 +2311,10 @@
    {
     "t": 1797291972448,
     "c6": 6
+   },
+   {
+    "t": 1797294676709,
+    "c6": 7
    }
   ],
   "BTCUSD": [
@@ -2821,6 +2837,10 @@
    {
     "t": 1797291972448,
     "c6": 25
+   },
+   {
+    "t": 1797294676709,
+    "c6": 23
    }
   ],
   "AUDUSD": [
@@ -3343,6 +3363,10 @@
    {
     "t": 1797291972448,
     "c6": 18
+   },
+   {
+    "t": 1797294676709,
+    "c6": 19
    }
   ]
  }
