@@ -86,6 +86,7 @@ async function entrer(s, now) {
   const auj = JOURNAL.filter(x => jourUTC(x.t) === jourUTC(now)), rJour = auj.reduce((a, x) => a + (x.r || 0), 0);
   if (auj.length + ETAT.ouverts.filter(x => jourUTC(x.t) === jourUTC(now)).length >= (C.max_trades_jour || 6)) return refus('nombre de trades du jour atteint');
   if (rJour * (C.risque_pct || 1) <= -(C.perte_max_jour_pct || 3)) return refus('perte maximale du jour atteinte');
+  { const hm = (new Date(now).getUTCHours() + 4) % 24 * 60 + new Date(now).getUTCMinutes(); if ([11, 16].some(hh => hm >= hh * 60 - 15 && hm < hh * 60)) return refus('moins de 15 min avant une kill zone (règle du 15/12)'); }
   const ann = await annonceProche(now); if (ann) return refus(`annonce forte : ${ann.annonce} à ${heureR(Date.parse(ann.heure_utc))}`);
   if (process.env.SIMULATION) { await tg(`(simulation, aucun ordre) ${sens} OR à ${fmt(s.e)} · zone ${s.zone.tf} ${fmt(s.zone.lo)}–${fmt(s.zone.hi)} · ${s.nconf} UT`); ETAT.zones_prises[cleZ] = now; ETAT.derniere_entree = now; return null; }
   /* garde-fous : compte démo Test Olinvest uniquement */

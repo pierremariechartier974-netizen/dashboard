@@ -123,7 +123,7 @@ process.argv[2]=require('fs').readFileSync('veille_sig.json','utf8');require('./
     fs.writeFileSync(path.join(TMP, 'veille_hook.js'), vhook);
     /* la veille affiche seulement la 1re ligne d'un message : on remplace pour tout capter */
     fs.writeFileSync(path.join(TMP, 'veille.js'), fs.readFileSync(path.join(TMP, 'veille.js'), 'utf8').replace("console.error('[message]', text.split('\\n')[0])", "console.error('[message]', text)"));
-    try { execFileSync(process.execPath, ['veille_hook.js'], { cwd: TMP, env: { ...process.env, TELEGRAM_TOKEN: '', CAPITAL_API_KEY: 'a', CAPITAL_IDENTIFIER: 'b', CAPITAL_API_PASSWORD: 'c' }, stdio: 'pipe', timeout: 60000 }); }
+    try { execFileSync(process.execPath, ['veille_hook.js'], { cwd: TMP, env: { ...process.env, TELEGRAM_TOKEN: '', CAPITAL_API_KEY: 'a', CAPITAL_IDENTIFIER: 'b', CAPITAL_API_PASSWORD: 'c', VERIF_SANS_KZ: '1' }, stdio: 'pipe', timeout: 60000 }); }
     catch (e) { check('veille sans erreur', false, String(e.stderr || e.message).slice(0, 200)); }
     const MSG = fs.existsSync(path.join(TMP, 'messages.txt')) ? fs.readFileSync(path.join(TMP, 'messages.txt'), 'utf8') : '';
     const buy = MSG.split('---').find(m => /BUY NOW|SELL NOW/.test(m)) || '';
@@ -179,6 +179,7 @@ fs.rmSync(TMP, { recursive: true, force: true });
   check('Alpine : seul compte cTrader du bot principal', (EXC.comptes_ctrader || []).length === 1 && String(EXC.comptes_ctrader[0].compte) === '49822512', 'comptes cTrader modifiés'); }
 check('pétrole : 50 % à 1R + BE puis suivi des cibles (règle du 15/12)', RULES.gestion_par_actif && RULES.gestion_par_actif.USOIL && RULES.gestion_par_actif.USOIL.tp1_r === 1 && RULES.gestion_par_actif.USOIL.be_r === 1 && /gestion_par_actif \|\| \{\}\)\[S\.symbole\]/.test(V), JSON.stringify(RULES.gestion_par_actif));
 check('stratégie principale : ancienne gestion rétablie (BE 1,5R, 25 % à 2R)', !RULES.gestion_olinvest && RULES.be_r === 1.5 && RULES.tp1_r === 2 && RULES.tp1_part === 0.25, JSON.stringify({ be: RULES.be_r, tp1: RULES.tp1_r, p: RULES.tp1_part }));
+check('pas d\'entrée moins de 15 min avant une kill zone (bot principal + intraday)', /hm >= hh \* 60 - 15 && hm < hh \* 60/.test(V) && /\[11, 16\]\.some\(hh => hm >= hh \* 60 - 15/.test(lire('intraday/olinvest_live.js')), 'règle kill zone absente');
 console.log(`Contrôle complet : ${ok.length} points OK, ${ko.length} problème(s)`);
 if (ko.length) { console.log('PROBLÈMES :\n- ' + ko.join('\n- ')); process.exitCode = 1; }
 else console.log('Tout est cohérent.');
