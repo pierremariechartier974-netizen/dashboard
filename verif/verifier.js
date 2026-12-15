@@ -177,6 +177,8 @@ fs.rmSync(TMP, { recursive: true, force: true });
   check('Module intraday : ne touche jamais Alpine ni cTrader', !/ctrader/i.test(IL), 'le module intraday charge cTrader');
   check('Bot principal : n\'utilise pas le module intraday', !['veille.js', 'scan.js', 'executor.js', 'ctrader_comptes.js'].some(f => /intraday/.test(lire(f))), 'mélange des deux stratégies');
   check('Alpine : seul compte cTrader du bot principal', (EXC.comptes_ctrader || []).length === 1 && String(EXC.comptes_ctrader[0].compte) === '49822512', 'comptes cTrader modifiés'); }
+check('pétrole : 50 % à 1R + BE puis suivi des cibles (règle du 15/12)', RULES.gestion_par_actif && RULES.gestion_par_actif.USOIL && RULES.gestion_par_actif.USOIL.tp1_r === 1 && RULES.gestion_par_actif.USOIL.be_r === 1 && /gestion_par_actif \|\| \{\}\)\[S\.symbole\]/.test(V), JSON.stringify(RULES.gestion_par_actif));
+check('stratégie principale : ancienne gestion rétablie (BE 1,5R, 25 % à 2R)', !RULES.gestion_olinvest && RULES.be_r === 1.5 && RULES.tp1_r === 2 && RULES.tp1_part === 0.25, JSON.stringify({ be: RULES.be_r, tp1: RULES.tp1_r, p: RULES.tp1_part }));
 console.log(`Contrôle complet : ${ok.length} points OK, ${ko.length} problème(s)`);
 if (ko.length) { console.log('PROBLÈMES :\n- ' + ko.join('\n- ')); process.exitCode = 1; }
 else console.log('Tout est cohérent.');
