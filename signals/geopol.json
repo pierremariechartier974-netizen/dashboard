@@ -1,16 +1,16 @@
 {
- "le": 1797297378037,
+ "le": 1797300087714,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 1.47,
+   "pic_couverture": 1.46,
    "reference": "7 j",
    "titres_6h": 19,
-   "titres_24h": 82,
-   "escalade": 17,
+   "titres_24h": 80,
+   "escalade": 15,
    "apaisement": 5,
-   "ton": 0.32,
+   "ton": 0.29,
    "sens_probable": 0,
    "titres": [
     {
@@ -39,69 +39,48 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.2,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 11,
-   "titres_24h": 46,
-   "escalade": 13,
-   "apaisement": 3,
-   "ton": 0.53,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Trump and To Lam sign \"gold standard\" US-Vietnam trade deal, vowing tariff cuts and major purchases - ANI News",
-     "source": "ANI News",
-     "date": "Tue, 15 Dec 2026 00:52:00 GMT"
-    },
-    {
-     "titre": "Gold, golf and a grilling for Putin: Takeaways from Trump's G20 summit in Florida - Reuters",
-     "source": "Reuters",
-     "date": "Tue, 15 Dec 2026 00:13:52 GMT"
-    },
-    {
-     "titre": "Australia’s central bank sold about 36 tons of gold, just under half of holdings - Mining.com",
-     "source": "Mining.com",
-     "date": "Tue, 15 Dec 2026 00:06:31 GMT"
-    },
-    {
-     "titre": "Why Is Gold Falling Right Now While Treasury Yields Fall? - TalkMarkets - Howl.Link",
-     "source": "Howl.Link",
-     "date": "Mon, 14 Dec 2026 23:08:00 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.61,
+   "pic_couverture": 1.45,
    "reference": "7 j",
-   "titres_6h": 51,
-   "titres_24h": 95,
-   "escalade": 56,
-   "apaisement": 26,
-   "ton": 0.33,
+   "titres_6h": 46,
+   "titres_24h": 96,
+   "escalade": 62,
+   "apaisement": 23,
+   "ton": 0.43,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Burnham and Trump Diverge Over Who Must End Russia’s War - Kyiv Post",
+     "source": "Kyiv Post",
+     "date": "Tue, 15 Dec 2026 01:57:52 GMT"
+    },
     {
      "titre": "Ukraine war briefing: Fresh EU sanctions take aim at Russia’s version of Starlink - The Guardian",
      "source": "The Guardian",
      "date": "Tue, 15 Dec 2026 01:09:00 GMT"
     },
     {
+     "titre": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now' - BBC",
+     "source": "BBC",
+     "date": "Tue, 15 Dec 2026 00:57:29 GMT"
+    },
+    {
      "titre": "Russia announces ceasefire in Ukraine for Catholic and Orthodox Christmas, the New Year - EWTN News",
      "source": "EWTN News",
      "date": "Tue, 15 Dec 2026 00:39:00 GMT"
-    },
-    {
-     "titre": "G20 Exposes Competing Approaches To Ending Russia’s War In Ukraine - Radio Free Europe/Radio Liberty",
-     "source": "Radio Free Europe/Radio Liberty",
-     "date": "Mon, 14 Dec 2026 23:55:48 GMT"
-    },
-    {
-     "titre": "UK's Burnham unloads on Putin at G20, drawing tyrant's ire by slamming 'illegal' Ukraine war and noting massive Russian deaths - New York Post",
-     "source": "New York Post",
-     "date": "Mon, 14 Dec 2026 23:51:00 GMT"
     }
    ],
    "source": "Google News"
@@ -109,48 +88,27 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.56,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 6,
-   "titres_24h": 39,
-   "escalade": 10,
-   "apaisement": 1,
-   "ton": 0.5,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Op-Ed: Aluminum market has sleepwalked into current LME crisis - Mining.com",
-     "source": "Mining.com",
-     "date": "Mon, 14 Dec 2026 23:57:58 GMT"
-    },
-    {
-     "titre": "Markets shouldn’t ignore Ukraine war risks in 2027 - The Business Times",
-     "source": "The Business Times",
-     "date": "Mon, 14 Dec 2026 23:00:00 GMT"
-    },
-    {
-     "titre": "Why This Holiday Truce Between Russia And Ukraine Won't End The War - ИФЗ РАН",
-     "source": "ИФЗ РАН",
-     "date": "Mon, 14 Dec 2026 22:18:38 GMT"
-    },
-    {
-     "titre": "Carney calls for ‘fiscal discipline,’ AI guardrails at G20 summit in Miami - CHAT News Today",
-     "source": "CHAT News Today",
-     "date": "Mon, 14 Dec 2026 19:46:53 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.09,
+   "pic_couverture": 1.02,
    "reference": "7 j",
-   "titres_6h": 20,
+   "titres_6h": 19,
    "titres_24h": 97,
-   "escalade": 14,
+   "escalade": 12,
    "apaisement": 4,
-   "ton": 0.18,
+   "ton": 0.16,
    "sens_probable": 0,
    "titres": [
     {
@@ -179,15 +137,20 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "élevé",
-   "pic_couverture": 2.33,
+   "pic_couverture": 2.09,
    "reference": "7 j",
-   "titres_6h": 19,
-   "titres_24h": 62,
-   "escalade": 25,
-   "apaisement": 4,
-   "ton": 0.64,
+   "titres_6h": 17,
+   "titres_24h": 63,
+   "escalade": 26,
+   "apaisement": 5,
+   "ton": 0.62,
    "sens_probable": -1,
    "titres": [
+    {
+     "titre": "Xi and Trump at odds over tariffs ahead of Dec 15 G20 talks - Nation Thailand",
+     "source": "Nation Thailand",
+     "date": "Tue, 15 Dec 2026 01:12:00 GMT"
+    },
     {
      "titre": "Western leaders denounce Putin over Ukraine at Trump's G20 - Reuters",
      "source": "Reuters",
@@ -201,12 +164,7 @@
     {
      "titre": "Where China stands on North Korean denuclearization - The Korea Times",
      "source": "The Korea Times",
-     "date": "Mon, 14 Dec 2026 23:50:00 GMT"
-    },
-    {
-     "titre": "Xi turns tables on Trump at G20, pitches China as champion of free trade - Firstpost",
-     "source": "Firstpost",
-     "date": "Mon, 14 Dec 2026 23:48:49 GMT"
+     "date": "Mon, 14 Dec 2026 23:50:02 GMT"
     }
    ],
    "source": "Google News"
@@ -741,6 +699,10 @@
    {
     "t": 1797297378037,
     "c6": 19
+   },
+   {
+    "t": 1797300087714,
+    "c6": 19
    }
   ],
   "XAUUSD": [
@@ -1271,6 +1233,10 @@
    {
     "t": 1797297378037,
     "c6": 11
+   },
+   {
+    "t": 1797300087714,
+    "c6": 0
    }
   ],
   "EURUSD": [
@@ -1801,6 +1767,10 @@
    {
     "t": 1797297378037,
     "c6": 51
+   },
+   {
+    "t": 1797300087714,
+    "c6": 46
    }
   ],
   "GER40": [
@@ -2331,6 +2301,10 @@
    {
     "t": 1797297378037,
     "c6": 6
+   },
+   {
+    "t": 1797300087714,
+    "c6": 0
    }
   ],
   "BTCUSD": [
@@ -2861,6 +2835,10 @@
    {
     "t": 1797297378037,
     "c6": 20
+   },
+   {
+    "t": 1797300087714,
+    "c6": 19
    }
   ],
   "AUDUSD": [
@@ -3391,6 +3369,10 @@
    {
     "t": 1797297378037,
     "c6": 19
+   },
+   {
+    "t": 1797300087714,
+    "c6": 17
    }
   ]
  }
