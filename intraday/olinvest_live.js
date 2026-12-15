@@ -132,7 +132,7 @@ async function gerer(now, M1) {
     tr.maxFav = Math.max(tr.maxFav, fav);
     for (const j of tr.jambes) if (!j.ferme && !vivants.has(j.dealId)) { j.ferme = now; j.prix_sortie = prix; }
     const ouvertes = tr.jambes.filter(j => !j.ferme);
-    if (!tr.be && (tr.maxFav >= 1 || tr.jambes.some(j => j.nom === '1R' && j.ferme))) {
+    if (!tr.be && ouvertes.length && (tr.maxFav >= 1 || (tr.maxFav >= 0.9 && tr.jambes.some(j => j.nom === '1R' && j.ferme)))) { /* jambe 1R fermée seulement si le prix est vraiment allé à 1R (sinon c'est le stop : bug du 15/12) */
       const be = +(tr.e + tr.dir * 1.1 * mk.spread).toFixed(2); /* le spread ne compte qu'au BE (consigne du 14/12) */
       /* si Capital.com refuse un stop aussi proche du prix (distance minimale du stop garanti), on le met à la limite autorisée et on réessaie le BE à la boucle suivante */
       let place = be;
@@ -151,8 +151,8 @@ async function gerer(now, M1) {
         else rj = tr.mur && tr.maxFav >= Math.abs(tr.mur - tr.e) / R ? Math.abs(tr.mur - tr.e) / R : j.ferme >= tr.fin ? tr.dir * (j.prix_sortie - tr.e) / R : tr.be ? 0 : -1;
         r += j.part * rj; }
       const fin = { ...tr, clos: now, r: +r.toFixed(2) }; JOURNAL.push(fin); ETAT.ouverts = ETAT.ouverts.filter(x => x !== tr);
-      const tot = JOURNAL.reduce((a, x) => a + x.r, 0);
-      await tg(`🏁 OR ${tr.sens} ${fmt(tr.e)} clôturé : ${r >= 0 ? '+' : ''}${r.toFixed(2)}R (plus haut atteint ${tr.maxFav.toFixed(1)}R)\nModule : ${JOURNAL.length} trade(s), total ${tot >= 0 ? '+' : ''}${tot.toFixed(1)}R`);
+      const tot = JOURNAL.reduce((a, x) => a + x.r, 0); let solde = ''; try { solde = ` · solde du compte ${fmt((await CAP.compte()).solde)} $`; } catch (e) { }
+      await tg(`🏁 OR ${tr.sens} ${fmt(tr.e)} clôturé : ${r >= 0 ? '+' : ''}${r.toFixed(2)}R (estimation ; plus haut atteint ${tr.maxFav.toFixed(1)}R)\nModule : ${JOURNAL.length} trade(s), total ${tot >= 0 ? '+' : ''}${tot.toFixed(1)}R${solde}`);
       sauver(`clôture ${r.toFixed(2)}R`);
     }
   }
