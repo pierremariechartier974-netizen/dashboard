@@ -1,8 +1,43 @@
 {
- "le": 1797359477689,
+ "le": 1797362178845,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
+   "niveau": "normal",
+   "pic_couverture": 1.75,
+   "reference": "7 j",
+   "titres_6h": 24,
+   "titres_24h": 96,
+   "escalade": 31,
+   "apaisement": 2,
+   "ton": 0.55,
+   "sens_probable": 0,
+   "titres": [
+    {
+     "titre": "Iran says oil sales continue despite U.S. blockade - Oil & Gas 360",
+     "source": "Oil & Gas 360",
+     "date": "Tue, 15 Dec 2026 18:44:19 GMT"
+    },
+    {
+     "titre": "Iraq’s hefty oil discounts revive export flows via Hormuz - IraqiNews",
+     "source": "IraqiNews",
+     "date": "Tue, 15 Dec 2026 18:22:13 GMT"
+    },
+    {
+     "titre": "How Russia and Iran Keep Their Oil Moving Past Sanctions - Geopolitical Monitor",
+     "source": "Geopolitical Monitor",
+     "date": "Tue, 15 Dec 2026 18:07:55 GMT"
+    },
+    {
+     "titre": "Energy briefs–an oil tanker attack, surging oil exports and an oil windfall tax - Oklahoma Energy Today",
+     "source": "Oklahoma Energy Today",
+     "date": "Tue, 15 Dec 2026 18:03:39 GMT"
+    }
+   ],
+   "source": "Google News"
+  },
+  "XAUUSD": {
+   "nom": "Or",
    "niveau": "normal",
    "pic_couverture": 0.0,
    "reference": "7 j",
@@ -15,72 +50,37 @@
    "titres": [],
    "source": "Google News"
   },
-  "XAUUSD": {
-   "nom": "Or",
-   "niveau": "normal",
-   "pic_couverture": 1.16,
-   "reference": "7 j",
-   "titres_6h": 10,
-   "titres_24h": 44,
-   "escalade": 11,
-   "apaisement": 1,
-   "ton": 0.43,
-   "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "How Russia and Iran Keep Their Oil Moving Past Sanctions - Geopolitical Monitor",
-     "source": "Geopolitical Monitor",
-     "date": "Tue, 15 Dec 2026 18:07:55 GMT"
-    },
-    {
-     "titre": "Diamond District jewelers rerouted gold to avoid soaring tariffs, prosecutors say - Crain's New York Business",
-     "source": "Crain's New York Business",
-     "date": "Tue, 15 Dec 2026 18:02:00 GMT"
-    },
-    {
-     "titre": "G20 Miami Summit 2026: Global Trade, Energy & AI Governance - Spherical Insights",
-     "source": "Spherical Insights",
-     "date": "Tue, 15 Dec 2026 17:51:34 GMT"
-    },
-    {
-     "titre": "Trump-sanctioned ICC pleads for banking lifeline - POLITICO.eu",
-     "source": "POLITICO.eu",
-     "date": "Tue, 15 Dec 2026 16:12:00 GMT"
-    }
-   ],
-   "source": "Google News"
-  },
   "EURUSD": {
    "nom": "EUR/USD",
-   "niveau": "normal",
-   "pic_couverture": 1.76,
+   "niveau": "élevé",
+   "pic_couverture": 1.84,
    "reference": "7 j",
-   "titres_6h": 58,
-   "titres_24h": 93,
-   "escalade": 54,
-   "apaisement": 8,
-   "ton": 0.56,
-   "sens_probable": 0,
+   "titres_6h": 61,
+   "titres_24h": 91,
+   "escalade": 52,
+   "apaisement": 11,
+   "ton": 0.52,
+   "sens_probable": -1,
    "titres": [
     {
-     "titre": "Kushner and Witkoff repeatedly decline to say whether Russia illegally invaded Ukraine - CBS News",
-     "source": "CBS News",
-     "date": "Tue, 15 Dec 2026 18:30:00 GMT"
+     "titre": "Indoctrination of Ukrainian Children: Why the UN Says Russia Committed a War Crime - Diplomacy and Law",
+     "source": "Diplomacy and Law",
+     "date": "Tue, 15 Dec 2026 19:12:15 GMT"
     },
     {
-     "titre": "Merz to Lavrov: “How many more soldiers do you plan to sacrifice in this war?” | Video: DW News - Small Wars Journal",
-     "source": "Small Wars Journal",
-     "date": "Tue, 15 Dec 2026 17:58:38 GMT"
+     "titre": "Putin Pours Record Sums Into War as Russia’s Economy Sputters, Testing Trump’s Peace Push - The Cipher Brief",
+     "source": "The Cipher Brief",
+     "date": "Tue, 15 Dec 2026 19:08:16 GMT"
     },
     {
-     "titre": "Exclusive: Kushner, Witkoff refuse to say whether Russia illegally invaded Ukraine - CNN",
-     "source": "CNN",
-     "date": "Tue, 15 Dec 2026 17:53:34 GMT"
+     "titre": "Washington arms both Greece and Türkiye as Eastern Mediterranean edges toward war - World Socialist Web Site",
+     "source": "World Socialist Web Site",
+     "date": "Tue, 15 Dec 2026 19:03:38 GMT"
     },
     {
-     "titre": "What Do Putin’s Controversial G20 Address—And Europe’s Rebukes—Mean For Russia-Ukraine War? - Forbes",
-     "source": "Forbes",
-     "date": "Tue, 15 Dec 2026 17:43:29 GMT"
+     "titre": "Trump says Zelenskyy and Putin should meet for talks on ending Ukraine war - Euronews.com",
+     "source": "Euronews.com",
+     "date": "Tue, 15 Dec 2026 18:57:08 GMT"
     }
    ],
    "source": "Google News"
@@ -88,48 +88,69 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 1.59,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 16,
+   "titres_24h": 56,
+   "escalade": 13,
+   "apaisement": 3,
+   "ton": 0.33,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Iran war at G20: Where Trump and world leaders stand - Gulf News",
+     "source": "Gulf News",
+     "date": "Tue, 15 Dec 2026 18:24:56 GMT"
+    },
+    {
+     "titre": "Watch List 1/ 2027: Global Wars and Conflict Portends - Security Risks Asia",
+     "source": "Security Risks Asia",
+     "date": "Tue, 15 Dec 2026 16:58:17 GMT"
+    },
+    {
+     "titre": "Energy bills could rise to pay off poorest households’ £1bn debt - The Telegraph",
+     "source": "The Telegraph",
+     "date": "Tue, 15 Dec 2026 16:51:00 GMT"
+    },
+    {
+     "titre": "Russia looks to Eisenkot's government to maintain Israel's policy on Ukraine - The Jerusalem Post",
+     "source": "The Jerusalem Post",
+     "date": "Tue, 15 Dec 2026 16:44:20 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "élevé",
-   "pic_couverture": 2.35,
+   "pic_couverture": 1.91,
    "reference": "7 j",
-   "titres_6h": 44,
+   "titres_6h": 36,
    "titres_24h": 99,
-   "escalade": 17,
-   "apaisement": 2,
-   "ton": 0.19,
-   "sens_probable": 0,
+   "escalade": 18,
+   "apaisement": 1,
+   "ton": 0.24,
+   "sens_probable": -1,
    "titres": [
     {
-     "titre": "WisdomTree gets SEC relief that could open $16 trillion ETF market for tokenization - CoinDesk",
-     "source": "CoinDesk",
-     "date": "Tue, 15 Dec 2026 17:43:48 GMT"
+     "titre": "CFTC and SEC hold exam summit with FINRA and NFA, agree to coordinate examinations - Crypto Briefing",
+     "source": "Crypto Briefing",
+     "date": "Tue, 15 Dec 2026 19:00:08 GMT"
     },
     {
      "titre": "FDIC Finalizes GENIUS Act Rule While SEC Proposes Crypto Updates to Broker-Dealer Rules, Outlines Plans for Tokenized Securities and Issues No-Action Letter - JD Supra",
      "source": "JD Supra",
-     "date": "Tue, 15 Dec 2026 17:38:00 GMT"
+     "date": "Tue, 15 Dec 2026 18:53:08 GMT"
     },
     {
-     "titre": "SEC no-action letter opens the door for WisdomTree's tokenized 500-company ETF - The Block",
-     "source": "The Block",
-     "date": "Tue, 15 Dec 2026 17:38:00 GMT"
+     "titre": "Own a Bitcoin ETF instead of actual Bitcoin? Why the crypto tax loophole doesn't cover you, and the costly - The Economic Times",
+     "source": "The Economic Times",
+     "date": "Tue, 15 Dec 2026 18:32:30 GMT"
     },
     {
-     "titre": "Research shows one Bitcoin group down 41% and still buying - TheStreet",
-     "source": "TheStreet",
-     "date": "Tue, 15 Dec 2026 17:30:00 GMT"
+     "titre": "WisdomTree secures SEC relief for tokenized equity ETF - Crypto News",
+     "source": "Crypto News",
+     "date": "Tue, 15 Dec 2026 18:32:06 GMT"
     }
    ],
    "source": "Google News"
@@ -137,15 +158,25 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.89,
+   "pic_couverture": 1.01,
    "reference": "7 j",
-   "titres_6h": 8,
+   "titres_6h": 9,
    "titres_24h": 63,
    "escalade": 15,
    "apaisement": 7,
-   "ton": 0.31,
+   "ton": 0.33,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "China Looks Beyond Trade War With Latest Venture Global LNG Deal - Natural Gas Intelligence",
+     "source": "Natural Gas Intelligence",
+     "date": "Tue, 15 Dec 2026 19:11:34 GMT"
+    },
+    {
+     "titre": "No Additional Section 301 Tariffs on Mexico Yet - Sandler, Travis & Rosenberg, P.A.",
+     "source": "Sandler, Travis & Rosenberg, P.A.",
+     "date": "Tue, 15 Dec 2026 18:34:48 GMT"
+    },
     {
      "titre": "Fixing U.S.-China Economics After Trump - Democracy Journal",
      "source": "Democracy Journal",
@@ -155,16 +186,6 @@
      "titre": "The New York Times. . Hunger is rising across Cuba under U.S. sanctions and a nearly year-long fuel blockade. Under pressure, the Cuban government has allowed pricey food markets to displace state-run food banks. Now a divide is emerging between ordinary Cubans and a new class of wealthy entrepreneurs. - Facebook",
      "source": "Facebook",
      "date": "Tue, 15 Dec 2026 17:10:04 GMT"
-    },
-    {
-     "titre": "What Trump’s post-tariff playbook should look like with China - CNN",
-     "source": "CNN",
-     "date": "Tue, 15 Dec 2026 17:00:20 GMT"
-    },
-    {
-     "titre": "Trump, Xi talks put US-China trade truce at centre of G20 summit - The Citizen",
-     "source": "The Citizen",
-     "date": "Tue, 15 Dec 2026 16:30:45 GMT"
     }
    ],
    "source": "Google News"
@@ -791,6 +812,10 @@
    {
     "t": 1797359477689,
     "c6": 0
+   },
+   {
+    "t": 1797362178845,
+    "c6": 24
    }
   ],
   "XAUUSD": [
@@ -1413,6 +1438,10 @@
    {
     "t": 1797359477689,
     "c6": 10
+   },
+   {
+    "t": 1797362178845,
+    "c6": 0
    }
   ],
   "EURUSD": [
@@ -2035,6 +2064,10 @@
    {
     "t": 1797359477689,
     "c6": 58
+   },
+   {
+    "t": 1797362178845,
+    "c6": 61
    }
   ],
   "GER40": [
@@ -2657,6 +2690,10 @@
    {
     "t": 1797359477689,
     "c6": 0
+   },
+   {
+    "t": 1797362178845,
+    "c6": 16
    }
   ],
   "BTCUSD": [
@@ -3279,6 +3316,10 @@
    {
     "t": 1797359477689,
     "c6": 44
+   },
+   {
+    "t": 1797362178845,
+    "c6": 36
    }
   ],
   "AUDUSD": [
@@ -3901,6 +3942,10 @@
    {
     "t": 1797359477689,
     "c6": 8
+   },
+   {
+    "t": 1797362178845,
+    "c6": 9
    }
   ]
  }
