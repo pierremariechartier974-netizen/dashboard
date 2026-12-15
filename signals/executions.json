@@ -269,5 +269,32 @@
   "devise": "USD",
   "solde": 49510.28,
   "notes": []
+ },
+ {
+  "cle": "BTCUSD|-1|45519",
+  "signal_t": 1797360300000,
+  "t": 1797360340400,
+  "symbole": "BTCUSD",
+  "sens": "VENTE",
+  "broker": "capital",
+  "compte": "334380963688952094",
+  "epic": "BTCUSD",
+  "entree_prevue": 45231,
+  "prix": 45252.3,
+  "stop": 46459,
+  "stop_signal": 46459,
+  "tp": 41547,
+  "taille": 0.1881,
+  "dealId": "00000000-7af5-7669-04a3-f5b70055311e",
+  "dealReference": "o_e26c97d0-a748-4c83-a672-62f70c105446",
+  "garanti": true,
+  "dealIdTP1": null,
+  "tailleTP1": 0,
+  "dealIdTP2": null,
+  "tailleTP2": 0,
+  "risque": 227.04,
+  "devise": "USD",
+  "solde": 49682.45,
+  "notes": []
  }
 ]
