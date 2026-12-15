@@ -1,107 +1,86 @@
 {
- "le": 1797367576637,
+ "le": 1797370276636,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
-   "niveau": "élevé",
-   "pic_couverture": 1.88,
+   "niveau": "normal",
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 26,
-   "titres_24h": 97,
-   "escalade": 28,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
    "apaisement": 0,
-   "ton": 0.56,
-   "sens_probable": 1,
-   "titres": [
-    {
-     "titre": "Inside Saudi Arabia's Plan to Make the Strait of Hormuz Obsolete - Crude Oil Prices Today | OilPrice.com",
-     "source": "Crude Oil Prices Today | OilPrice.com",
-     "date": "Tue, 15 Dec 2026 20:00:00 GMT"
-    },
-    {
-     "titre": "WaFd Bank's Brent Beardall: Have to think about a cyber attack as a 'when' and not an 'if' - CNBC",
-     "source": "CNBC",
-     "date": "Tue, 15 Dec 2026 19:43:11 GMT"
-    },
-    {
-     "titre": "Drones Strike Oil Tanker off Iraq's Southern Coast, Causing Minor Damage - Kurdistan24",
-     "source": "Kurdistan24",
-     "date": "Tue, 15 Dec 2026 19:33:00 GMT"
-    },
-    {
-     "titre": "Dozens of Cuban farmers said a U.S. oil blockade is starving the country of fuel and electricity, causing Cuba’s food supply chain to collapse. Many more Cubans are going hungry as a consequence, food security experts say. - Facebook",
-     "source": "Facebook",
-     "date": "Tue, 15 Dec 2026 19:25:02 GMT"
-    }
-   ],
+   "ton": 0.0,
+   "sens_probable": 0,
+   "titres": [],
    "source": "Google News"
   },
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.93,
+   "pic_couverture": 1.16,
    "reference": "7 j",
-   "titres_6h": 8,
-   "titres_24h": 43,
-   "escalade": 11,
-   "apaisement": 1,
-   "ton": 0.56,
+   "titres_6h": 10,
+   "titres_24h": 47,
+   "escalade": 15,
+   "apaisement": 3,
+   "ton": 0.55,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Military Escalation in Taiz: Fierce Battles Redraw the Map of Field Control South of the Governorate - جريدة القدس",
+     "source": "جريدة القدس",
+     "date": "Tue, 15 Dec 2026 19:00:05 GMT"
+    },
+    {
+     "titre": "Fitch flags uncertainty over timing of US-Iran de-escalation - scanx.trade",
+     "source": "scanx.trade",
+     "date": "Tue, 15 Dec 2026 18:56:11 GMT"
+    },
+    {
+     "titre": "International Criminal Court calls on the European Union for practical measures to protect it from US sanctions - جريدة القدس",
+     "source": "جريدة القدس",
+     "date": "Tue, 15 Dec 2026 18:17:20 GMT"
+    },
     {
      "titre": "How Russia and Iran Keep Their Oil Moving Past Sanctions - Geopolitical Monitor",
      "source": "Geopolitical Monitor",
      "date": "Tue, 15 Dec 2026 18:07:55 GMT"
-    },
-    {
-     "titre": "Diamond District jewelers rerouted gold to avoid soaring tariffs, prosecutors say - Crain's New York Business",
-     "source": "Crain's New York Business",
-     "date": "Tue, 15 Dec 2026 18:02:00 GMT"
-    },
-    {
-     "titre": "Putin Plays the Nuclear Card as World Leaders Gather in Miami - The Dark Side Of The Boom",
-     "source": "The Dark Side Of The Boom",
-     "date": "Tue, 15 Dec 2026 18:00:57 GMT"
-    },
-    {
-     "titre": "G20 Miami Summit 2026: Global Trade, Energy & AI Governance - Spherical Insights",
-     "source": "Spherical Insights",
-     "date": "Tue, 15 Dec 2026 17:51:34 GMT"
     }
    ],
    "source": "Google News"
   },
   "EURUSD": {
    "nom": "EUR/USD",
-   "niveau": "élevé",
-   "pic_couverture": 1.85,
+   "niveau": "normal",
+   "pic_couverture": 1.79,
    "reference": "7 j",
-   "titres_6h": 61,
-   "titres_24h": 93,
-   "escalade": 54,
-   "apaisement": 11,
-   "ton": 0.52,
-   "sens_probable": -1,
+   "titres_6h": 58,
+   "titres_24h": 87,
+   "escalade": 51,
+   "apaisement": 9,
+   "ton": 0.55,
+   "sens_probable": 0,
    "titres": [
     {
-     "titre": "Volodymyr Zelensky says he is ready to step down once Russia stops the war - The Jerusalem Post",
-     "source": "The Jerusalem Post",
-     "date": "Tue, 15 Dec 2026 20:42:41 GMT"
+     "titre": "Zelensky says he is ready to step down if Russia ends the war - France 24",
+     "source": "France 24",
+     "date": "Tue, 15 Dec 2026 21:25:25 GMT"
     },
     {
-     "titre": "EXCLUSIVE: Zelenskiy says he is ready to step aside if Russia stops the war - Reuters",
-     "source": "Reuters",
-     "date": "Tue, 15 Dec 2026 20:37:39 GMT"
+     "titre": "Russia Ukraine War - The Herald Journal",
+     "source": "The Herald Journal",
+     "date": "Tue, 15 Dec 2026 21:06:00 GMT"
     },
     {
-     "titre": "Why Modern Wars Last So Long - The New York Times",
-     "source": "The New York Times",
-     "date": "Tue, 15 Dec 2026 20:28:34 GMT"
+     "titre": "Ukraine's Zelenskiy ready to step aside if Russia stops the war - The Detroit News",
+     "source": "The Detroit News",
+     "date": "Tue, 15 Dec 2026 21:02:23 GMT"
     },
     {
-     "titre": "Russia remains reliable energy supplier, top diplomat says - Anadolu Ajansı",
-     "source": "Anadolu Ajansı",
-     "date": "Tue, 15 Dec 2026 20:19:56 GMT"
+     "titre": "G20 summit text drops climate change, Ukraine war in historic shift | Daily Sabah - Daily Sabah",
+     "source": "Daily Sabah",
+     "date": "Tue, 15 Dec 2026 21:02:00 GMT"
     }
    ],
    "source": "Google News"
@@ -109,83 +88,62 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 1.4,
+   "pic_couverture": 1.5,
    "reference": "7 j",
-   "titres_6h": 14,
-   "titres_24h": 59,
-   "escalade": 13,
-   "apaisement": 3,
-   "ton": 0.29,
+   "titres_6h": 15,
+   "titres_24h": 60,
+   "escalade": 15,
+   "apaisement": 5,
+   "ton": 0.26,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "\"Will send video materials on what Zelenskyy's Nazi regime is like\": Lavrov hits back at Merz's remark at G20 - The Economic Times",
+     "titre": "Lavrov praises Washington's intention to understand the roots of the Ukraine war in Miami - صوت الإمارات",
+     "source": "صوت الإمارات",
+     "date": "Tue, 15 Dec 2026 20:59:58 GMT"
+    },
+    {
+     "titre": "'Will send video materials on what Zelenskyy's Nazi regime is like': Lavrov hits back at Merz's remark at - The Economic Times",
      "source": "The Economic Times",
      "date": "Tue, 15 Dec 2026 20:36:59 GMT"
     },
     {
-     "titre": "The new geography of energy insecurity - Opinion - Al-Ahram Weekly - Ahram Online",
-     "source": "Ahram Online",
-     "date": "Tue, 15 Dec 2026 19:31:06 GMT"
+     "titre": "The Latest: Trump to press for more energy production and meet with Xi on Day 2 of G20 summit - FOX40",
+     "source": "FOX40",
+     "date": "Tue, 15 Dec 2026 20:08:42 GMT"
     },
     {
-     "titre": "Carney rules out a bad trade deal with Trump and warns of an AI crisis at G20 summit - Bangor Daily News",
-     "source": "Bangor Daily News",
-     "date": "Tue, 15 Dec 2026 18:32:37 GMT"
-    },
-    {
-     "titre": "Iran war at G20: Where Trump and world leaders stand - Gulf News",
-     "source": "Gulf News",
-     "date": "Tue, 15 Dec 2026 18:24:56 GMT"
+     "titre": "Lack of Wind and Solar Power Causes Industry Closures in Europe - The Institute for Energy Research",
+     "source": "The Institute for Energy Research",
+     "date": "Tue, 15 Dec 2026 19:36:09 GMT"
     }
    ],
    "source": "Google News"
   },
   "BTCUSD": {
    "nom": "BTC",
-   "niveau": "élevé",
-   "pic_couverture": 2.37,
+   "niveau": "normal",
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 45,
-   "titres_24h": 98,
-   "escalade": 21,
-   "apaisement": 2,
-   "ton": 0.25,
-   "sens_probable": -1,
-   "titres": [
-    {
-     "titre": "Bitcoin Price $45,800: BTC Rebounds From $43,655 Low - FinanceFeeds",
-     "source": "FinanceFeeds",
-     "date": "Tue, 15 Dec 2026 20:35:00 GMT"
-    },
-    {
-     "titre": "Senators press OCC over World Liberty Financial bank charter after WLFI token fall - The Block",
-     "source": "The Block",
-     "date": "Tue, 15 Dec 2026 20:21:00 GMT"
-    },
-    {
-     "titre": "Bitcoin sell-off deepens, wiping out half the value of Texas’ $10 million investment - The American Bazaar",
-     "source": "The American Bazaar",
-     "date": "Tue, 15 Dec 2026 20:11:19 GMT"
-    },
-    {
-     "titre": "US Sanctions Laos Mobile in Myanmar Crypto Scam Case - The Defiant",
-     "source": "The Defiant",
-     "date": "Tue, 15 Dec 2026 20:06:55 GMT"
-    }
-   ],
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
+   "sens_probable": 0,
+   "titres": [],
    "source": "Google News"
   },
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 1.0,
+   "pic_couverture": 0.89,
    "reference": "7 j",
-   "titres_6h": 9,
-   "titres_24h": 61,
-   "escalade": 14,
-   "apaisement": 6,
-   "ton": 0.35,
+   "titres_6h": 8,
+   "titres_24h": 57,
+   "escalade": 11,
+   "apaisement": 4,
+   "ton": 0.41,
    "sens_probable": 0,
    "titres": [
     {
@@ -845,6 +803,10 @@
    {
     "t": 1797367576637,
     "c6": 26
+   },
+   {
+    "t": 1797370276636,
+    "c6": 0
    }
   ],
   "XAUUSD": [
@@ -1479,6 +1441,10 @@
    {
     "t": 1797367576637,
     "c6": 8
+   },
+   {
+    "t": 1797370276636,
+    "c6": 10
    }
   ],
   "EURUSD": [
@@ -2113,6 +2079,10 @@
    {
     "t": 1797367576637,
     "c6": 61
+   },
+   {
+    "t": 1797370276636,
+    "c6": 58
    }
   ],
   "GER40": [
@@ -2747,6 +2717,10 @@
    {
     "t": 1797367576637,
     "c6": 14
+   },
+   {
+    "t": 1797370276636,
+    "c6": 15
    }
   ],
   "BTCUSD": [
@@ -3381,6 +3355,10 @@
    {
     "t": 1797367576637,
     "c6": 45
+   },
+   {
+    "t": 1797370276636,
+    "c6": 0
    }
   ],
   "AUDUSD": [
@@ -4015,6 +3993,10 @@
    {
     "t": 1797367576637,
     "c6": 9
+   },
+   {
+    "t": 1797370276636,
+    "c6": 8
    }
   ]
  }
