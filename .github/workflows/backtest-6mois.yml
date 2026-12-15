@@ -21,12 +21,14 @@ jobs:
           CTRADER_ACCESS_TOKEN: ${{ secrets.CTRADER_ACCESS_TOKEN }}
           CTRADER_REFRESH_TOKEN: ${{ secrets.CTRADER_REFRESH_TOKEN }}
           JOURS: ${{ inputs.jours }}
+          ACTIFS: XAUUSD,EURUSD,GER40,BTCUSD,USOIL
         run: node verif/ct_donnees.js "" /tmp/ct.json
       - run: python verif/iv_fetch.py /tmp/iv.json || echo '{}' > /tmp/iv.json
       - run: node --max-old-space-size=6000 verif/backtest_6mois.js /tmp/ct.json /tmp/iv.json
+      - run: node --max-old-space-size=6000 verif/scalp_ha.js /tmp/ct.json
       - name: Setups du backtest sur une branche à part (données de marché, rien de privé)
         run: |
           git config user.name scanner-sdo && git config user.email scanner-sdo@users.noreply.github.com
-          gzip -c /tmp/bt6.json > /tmp/bt6.json.gz
-          git checkout -q --orphan backtest-donnees && git rm -rq --cached . && cp /tmp/bt6.json.gz bt6.json.gz
-          git add bt6.json.gz && git commit -qm "setups backtest 6 mois" && git push -qf origin backtest-donnees
+          gzip -c /tmp/bt6.json > /tmp/bt6.json.gz; gzip -c /tmp/scalp.json > /tmp/scalp.json.gz
+          git checkout -q --orphan backtest-donnees && git rm -rq --cached . && cp /tmp/bt6.json.gz bt6.json.gz && cp /tmp/scalp.json.gz scalp.json.gz
+          git add bt6.json.gz scalp.json.gz && git commit -qm "setups backtest 6 mois" && git push -qf origin backtest-donnees

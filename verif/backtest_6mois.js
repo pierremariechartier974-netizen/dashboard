@@ -11,6 +11,15 @@ const CAP0 = 50000, JOUR = 864e5, hourR = t => (new Date(t).getUTCHours() + 4) %
 const agr = (B, ms) => { const o = []; for (const b of B) { const k = Math.floor(b.t / ms) * ms, Z = o[o.length - 1]; if (Z && Z.t === k) { Z.h = Math.max(Z.h, b.h); Z.l = Math.min(Z.l, b.l); Z.c = b.c; } else o.push({ t: k, o: b.o, h: b.h, l: b.l, c: b.c }); } return o; };
 const ivHaute = (sym, t) => { const L = IV[sym]; if (!Array.isArray(L)) return false; let k = -1; for (let j = 0; j < L.length && L[j][0] + JOUR <= t; j++) k = j; if (k < 20) return false;
   const H = L.slice(0, k).filter(x => x[0] > L[k][0] - 90 * JOUR).map(x => x[1]).sort((a, b) => a - b); return H.length >= 20 && L[k][1] > 1.15 * H[H.length >> 1]; };
+/* gestion façon Olinvest : 20 % à 1R + BE, 50 % à TP2 (3, 4 ou 5R), le reste suit de cible en cible (stop sur la cible précédente), 72 h maxi */
+function olv(B, c, tp2, p1 = 0.2, p2 = 0.5) { const dir = c.dir, e = c.e, R = c.risk || Math.abs(c.e - c.sl), C = (c.cibles || []).map(x => x.p).filter(p => (p - e) * dir > tp2 * R);
+  let sl = c.sl, reste = 1, acq = 0, et = 0, k = 0; const n = Math.min(B.length, 864);
+  for (let i = 0; i < n; i++) { const b = B[i], fav = dir > 0 ? (b.h - e) / R : (e - b.l) / R;
+    if (dir > 0 ? b.l <= sl : b.h >= sl) return acq + reste * (sl - e) * dir / R;
+    if (et === 0 && fav >= 1) { acq += p1; reste -= p1; sl = e; et = 1; }
+    if (et === 1 && fav >= tp2) { acq += p2 * tp2; reste -= p2; et = 2; const nv = e + dir * (tp2 - 1) * R; if ((nv - sl) * dir > 0) sl = nv; }
+    if (et === 2) while (k < C.length && (dir > 0 ? b.h >= C[k] : b.l <= C[k])) { const nv = k === 0 ? e + dir * tp2 * R : C[k - 1]; if ((nv - sl) * dir > 0) sl = nv; k++; } }
+  return n ? acq + reste * (B[n - 1].c - e) * dir / R : 0; }
 const S = [];
 for (const [sym, X] of Object.entries(D.symboles)) {
   const m1 = X.m1.map(x => ({ t: x[0], o: x[1], h: x[2], l: x[3], c: x[4] })), m5 = agr(m1, 3e5), h1all = agr(m1, 36e5);
@@ -29,6 +38,7 @@ for (const [sym, X] of Object.entries(D.symboles)) {
       const key = c.dir + '|' + c.zone.lo.toFixed(5); if (lastKey[key] && t - lastKey[key] < 4 * 36e5) continue; lastKey[key] = t;
       if (!c.base || ENGINE.etoiles(c.f).n < 4) continue;
       const sx = ENGINE.sorties(m5.slice(i + 1, i + 1 + 864), c, 864); if (!sx) continue;
+      { const F = m5.slice(i + 1, i + 1 + 864); sx.olv3 = olv(F, c, 3); sx.olv4 = olv(F, c, 4); sx.olv5 = olv(F, c, 5); sx.olv5_65 = olv(F, c, 5, 0.2, 0.65); }
       const cout = ((spH[new Date(t).getUTCHours()] ?? spMed) + comm) / Math.abs(c.e - c.sl);
       S.push({ dec: DEC, sym, t, dir: c.dir, f: c.f, sx, cout, R: Math.abs(c.e - c.sl), iv: ivHaute(sym, t) });
     }
