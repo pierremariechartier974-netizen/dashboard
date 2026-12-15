@@ -13,7 +13,7 @@ const D = JSON.parse(fs.readFileSync(process.argv[2], 'utf8'));
 const RULES = (() => { try { return JSON.parse(fs.readFileSync('signals/rules.json', 'utf8')); } catch (e) { return {}; } })(), CUR = RULES.conditions || ENGINE.DEFAULT_RULES;
 const JOUR = 864e5, hourR = t => (new Date(t).getUTCHours() + 4) % 24, CAP0 = 50000;
 const agr = (B, ms) => { const o = []; for (const b of B) { const k = Math.floor(b.t / ms) * ms, Z = o[o.length - 1]; if (Z && Z.t === k) { Z.h = Math.max(Z.h, b.h); Z.l = Math.min(Z.l, b.l); Z.c = b.c; } else o.push({ t: k, o: b.o, h: b.h, l: b.l, c: b.c }); } return o; };
-const TFS = { M1: 1, M3: 3, M5: 5, M15: 15 };
+const TFS = process.env.NOUVELLES === '2' ? { M1: 1, M3: 3, M5: 5, M15: 15, H1: 60 } : { M1: 1, M3: 3, M5: 5, M15: 15 };
 const T = [];
 for (const [sym, X] of Object.entries(D.symboles)) {
   const m1 = X.m1.map(x => ({ t: x[0], o: x[1], h: x[2], l: x[3], c: x[4] })), m5 = agr(m1, 3e5), h1all = agr(m1, 36e5);
@@ -64,7 +64,7 @@ for (const [sym, X] of Object.entries(D.symboles)) {
     if (trig['CHoCH M1']) { const B5 = tfB.M5; let ok = null; for (let q = 2; q < B5.length; q++) { const fa = B5[q].t + 3e5 - 6e4; if (fa < trig['CHoCH M1'].tk || fa > tFin) continue; if (dir > 0 ? B5[q - 2].h < B5[q].l : B5[q - 2].l > B5[q].h) { ok = { tk: Math.max(fa, trig['CHoCH M1'].tk), ext: trig['CHoCH M1'].ext }; break; } } if (ok) trig['actuel (CHoCH M1 + FVG M5)'] = ok; }
     /* NOUVELLES entrées (demande du 15/12 après-midi) : rejet M15 « fort », englobante M15, rejet M15 confirmé par la bougie suivante,
        et ordre limite posé au bord de la zone dès le premier contact (stop zone) */
-    const NOUV = process.env.NOUVELLES === '1';
+    const NOUV = !!process.env.NOUVELLES;
     if (NOUV) {
       const B = tfB.M15, ms = 9e5; let ext = dir > 0 ? Infinity : -Infinity, touche = false, prev = null, rj = null;
       for (let q = 1; q < B.length; q++) { const b = B[q], fa = b.t + ms - 6e4; if (b.t + ms <= tDeb) { prev = b; continue; } if (fa > tFin) break;
@@ -81,12 +81,20 @@ for (const [sym, X] of Object.entries(D.symboles)) {
       trig['contact (limite bord de zone)'] = { tk: W[debut].t, ext: dir > 0 ? z.hi : z.lo, contact: true };
     }
     const apres = (a, b, nom) => { if (trig[a] && trig[b]) trig[nom] = { tk: Math.max(trig[a].tk, trig[b].tk), ext: dir > 0 ? Math.min(trig[a].ext, trig[b].ext) : Math.max(trig[a].ext, trig[b].ext) }; };
+    if (process.env.NOUVELLES === '2') { /* croisements d'unités de temps (demande du 15/12) */
+      apres('rejet M15', 'CHoCH M5', 'rejet M15 + CHoCH M5'); apres('rejet M15', 'CHoCH M3', 'rejet M15 + CHoCH M3');
+      apres('rejet M15 confirmé', 'CHoCH M1', 'confirmé M15 + CHoCH M1'); apres('rejet M15 confirmé', 'CHoCH M5', 'confirmé M15 + CHoCH M5');
+      apres('rejet H1', 'rejet M15 confirmé', 'rejet H1 + confirmé M15');
+      /* confirmé M15 seulement si la dernière bougie H1 close va dans le sens du trade */
+      if (trig['rejet M15 confirmé']) { const tk = trig['rejet M15 confirmé'].tk, H = tfB.H1.filter(b => b.t + 36e5 - 6e4 <= tk), h = H[H.length - 1];
+        if (h && (dir > 0 ? h.c > h.o : h.c < h.o)) trig['confirmé M15 + H1 dans le sens'] = trig['rejet M15 confirmé']; } }
     apres('CHoCH M5', 'CHoCH M1', 'CHoCH M1 + CHoCH M5'); apres('rejet M15', 'CHoCH M1', 'rejet M15 + CHoCH M1'); apres('rejet M5', 'CHoCH M1', 'rejet M5 + CHoCH M1'); apres('rejet M15', 'CHoCH M3', 'rejet M15 + CHoCH M3'); apres('rejet M5', 'CHoCH M3', 'rejet M5 + CHoCH M3');
     /* exécution + gestion */
-    const AFF = process.env.AFFINAGE === '1' || process.env.NOUVELLES === '1', rngM1 = (() => { const L = m1.slice(Math.max(0, i1(tDeb) - 30), i1(tDeb)).map(x => x.h - x.l).sort((a, b) => a - b); return L[L.length >> 1] || 0; })();
+    const AFF = process.env.AFFINAGE === '1' || !!process.env.NOUVELLES, rngM1 = (() => { const L = m1.slice(Math.max(0, i1(tDeb) - 30), i1(tDeb)).map(x => x.h - x.l).sort((a, b) => a - b); return L[L.length >> 1] || 0; })();
     for (const [nom, tr] of Object.entries(trig)) {
       if (AFF && !NOUV && !['rejet M15', 'CHoCH M1', 'actuel (CHoCH M1 + FVG M5)'].includes(nom)) continue;
-      if (NOUV && !['rejet M15', 'rejet M15 fort', 'englobante M15', 'rejet M15 confirmé', 'contact (limite bord de zone)'].includes(nom)) continue;
+      if (NOUV && process.env.NOUVELLES !== '2' && !['rejet M15', 'rejet M15 fort', 'englobante M15', 'rejet M15 confirmé', 'contact (limite bord de zone)'].includes(nom)) continue;
+      if (process.env.NOUVELLES === '2' && !['rejet M15 confirmé', 'rejet M15 + CHoCH M5', 'rejet M15 + CHoCH M3', 'rejet M15 + CHoCH M1', 'confirmé M15 + CHoCH M1', 'confirmé M15 + CHoCH M5', 'rejet H1', 'rejet H1 + confirmé M15', 'confirmé M15 + H1 dans le sens'].includes(nom)) continue;
       const k = i1(tr.tk); if (!m1[k]) continue;
       const MODES = AFF ? ['marché', 'pullback 50'] : ['marché', 'pullback'];
       for (const mode0 of (tr.contact ? ['limite'] : MODES)) for (const stopM of (tr.contact ? ['zone'] : AFF ? ['zone', 'affiné'] : ['zone'])) {
