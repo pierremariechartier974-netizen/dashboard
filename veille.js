@@ -152,12 +152,29 @@ function choch(B, from, k = 2) {
   return null;
 }
 
+/* rejet M15 (règle du 15/12, étude 12 mois) : bougie M15 close qui a touché la zone et clôture de nouveau hors de la zone, dans le sens du trade */
+function rejetM15(B, from, deja) {
+  const Z = S.zone || ideal0(); if (!Z) return null;
+  const last = B[B.length - 1].t, M = resample(B.slice(Math.max(0, from - 15)), 15).filter(c => c.t + 15 * 6e4 <= last + 6e4);
+  let ext = null; for (let i = from; i < B.length; i++) ext = ext == null ? (dir < 0 ? B[i].h : B[i].l) : (dir < 0 ? Math.max(ext, B[i].h) : Math.min(ext, B[i].l));
+  for (const c of M) { if (deja && c.t <= deja) continue; if (c.t + 15 * 6e4 <= B[from].t) continue;
+    const touche = dir < 0 ? c.h >= Z[0] : c.l <= Z[1], rejette = dir < 0 ? c.c < Z[0] && c.c < c.o : c.c > Z[1] && c.c > c.o;
+    if (touche && rejette) { const iC = B.findIndex(b => b.t >= c.t + 14 * 6e4); if (iC < 0) continue;
+      let ex = null; for (let i = from; i <= iC; i++) ex = ex == null ? (dir < 0 ? B[i].h : B[i].l) : (dir < 0 ? Math.max(ex, B[i].h) : Math.min(ex, B[i].l));
+      return { t15: c.t, iC, close: c.c, ext: ex }; } }
+  return null;
+}
+function ideal0() { return null; }
+
 (async () => {
   if (S.test) { const ok = await tg('Test de la veille : les messages BUY NOW / SELL NOW arrivent bien ici ✅'); console.error('[test] résultat', ok); if (!ok) process.exitCode = 1; return; }
   if (!ticker) return console.error('Signal invalide');
   const r0 = Math.abs(S.entree - S.stop), ideal = S.zone && S.fvg ? [Math.min(S.zone[0], S.fvg[0]), Math.max(S.zone[1], S.fvg[1])] : S.zone || S.fvg || (dir < 0 ? [S.entree, S.entree + 0.35 * r0] : [S.entree - 0.35 * r0, S.entree]), src = S.zone ? 'zone complète' : S.fvg ? 'FVG M5' : S.type === 'OR' ? 'autour du 50 % de l\'OPR' : 'zone du signal', risk0 = Math.abs(S.entree - S.stop), nm = NAME[S.symbole] || S.symbole;
   console.error('[veille]', nm, S.sens, 'zone', ideal, src);
-  let inZone = -1, said = false, last = 0, k = 0, parti = false, POOLWAIT = null, attFvg = false;
+  let inZone = -1, said = false, last = 0, k = 0, parti = false, POOLWAIT = null, attFvg = false, PB = null, PBfait = 0;
+  /* mode d'entrée (signals/rules.json → entree) : « rejet_m15 » = rejet M15 + ordre limite (pullback) ; « choch_m1 » = ancien mode CHoCH M1 (+ FVG M5 en mode qualité) */
+  let ENTREE = { mode: 'rejet_m15', pullback: 0.5, stop: 'zone', validite_min: 60 }; try { ENTREE = { ...ENTREE, ...(JSON.parse(fs.readFileSync(path.join('signals', 'rules.json'), 'utf8')).entree || {}) }; } catch (e) { }
+  if (process.env.VERIF_ENTREE) ENTREE.mode = process.env.VERIF_ENTREE; /* contrôle automatique uniquement */
   /* IV : signals/iv.json (verif/iv_fetch.py, rafraîchi par la boucle) ; régime haut si dernière IV > 1,15 × médiane des 90 jours précédents */
   const ivHaute = sym => { try { const L = JSON.parse(fs.readFileSync(path.join('signals', 'iv.json'), 'utf8'))[sym]; if (!L || L.length < 30) return null;
     const [t, iv] = L[L.length - 1]; if (Date.now() - t > 4 * 864e5) return null; const H = L.filter(x => x[0] < t && x[0] > t - 90 * 864e5).map(x => x[1]).sort((a, b) => a - b); if (H.length < 20) return null;
@@ -178,12 +195,25 @@ function choch(B, from, k = 2) {
     if (inZone >= 0) {
       /* gestion de la liquidité collée au stop (choisie par le backtest) : en mode « attendre le sweep », pas de signal tant que la liquidité n'est pas prise */
       const sweepOk = !POOLWAIT || B.slice(inZone).some(b => dir > 0 ? b.l < POOLWAIT.p : b.h > POOLWAIT.p);
-      const c1 = sweepOk ? choch(B, inZone) : null;
+      let c1 = null;
+      if (ENTREE.mode === 'rejet_m15' && S.zone) {
+        if (!PB && sweepOk) { const r = rejetM15(B, inZone, PBfait); if (r) { const lim = r.ext + (r.close - r.ext) * ENTREE.pullback;
+            PB = { ...r, lim, expire: r.t15 + 15 * 6e4 + ENTREE.validite_min * 6e4, alerte: false };
+            console.error(`[veille] rejet M15 (${new Date(r.t15).toISOString().slice(11, 16)} UTC) : ordre limite à ${fmt(lim)}, valable ${ENTREE.validite_min} min`); } }
+        if (PB) {
+          let fill = -1; for (let i = PB.iC + 1; i < B.length; i++) if (dir < 0 ? B[i].h >= PB.lim : B[i].l <= PB.lim) { fill = i; break; }
+          const slRef = ENTREE.stop === 'zone' ? S.stop : PB.ext - dir * Math.abs(PB.ext - PB.lim) * 0.3, R1 = Math.abs(PB.lim - slRef);
+          if (fill >= 0) c1 = { i: fill, extreme: PB.ext, lim: PB.lim, pb: true };
+          else if (!PB.alerte && B.slice(PB.iC + 1).some(b => dir < 0 ? b.l <= PB.lim - R1 : b.h >= PB.lim + R1)) { PB.alerte = true;
+            await tg(`👀 ${nm} ${S.sens} : rejet M15 validé mais le prix est parti sans pullback (déjà 1R au-delà de l'ordre limite ${fmt(PB.lim)}).\nLe bot ne court pas après le prix. Si tu veux le prendre à la main, juge-le toi-même :` + planManuel(B[B.length - 1].c, S.stop, dir)); }
+          if (fill < 0 && B[B.length - 1].t >= PB.expire) { console.error('[veille] ordre limite expiré sans être rempli'); PBfait = PB.t15; PB = null; }
+        }
+      } else c1 = sweepOk ? choch(B, inZone) : null;
       if (c1) {
         const B3 = resample(B.slice(inZone), 3), c3 = choch(B3, 0), B5 = resample(B.slice(inZone), 5), c5 = choch(B5, 0);
         const rng = B.slice(-30).map(b => b.h - b.l).sort((a, b) => a - b)[15] || risk0 * 0.05;
-        let e = B[c1.i].c;
-        let sl = c1.extreme - dir * Math.max(rng * 0.5, risk0 * 0.05); if (dir < 0 ? sl > S.stop : sl < S.stop) sl = S.stop;
+        let e = c1.pb ? c1.lim : B[c1.i].c;
+        let sl = c1.pb && ENTREE.stop === 'zone' ? S.stop : c1.extreme - dir * Math.max(rng * 0.5, risk0 * 0.05); if (dir < 0 ? sl > S.stop : sl < S.stop) sl = S.stop;
         /* liquidité non prise juste au-delà du stop (bas/haut asiatique, PDH/PDL, equal lows/highs…) */
         let noteLiq = '';
         if (S.liq && S.atr && !POOLWAIT) {
@@ -228,7 +258,7 @@ function choch(B, from, k = 2) {
           /* avec la gestion « suivi », seuls les trades contre la structure H4 restent perdants (−0,67 R) : on les écarte ;
              contre l'EMA200, liquidité collée ou flux contraire restent positifs (+0,2 à +0,4 R) : pris à 0,5 % de risque */
           if (V0.htf_contre && !CONTRE_ACTIF) { await tg(`Pas de signal · ${nm} ${S.sens} : confirmé en M1 mais contre la structure H4 (contre-tendance coupée par l'apprentissage : négative sur 30 trades). Trade écarté.` + planManuel(e, sl, dir)); return; }
-          const fvg5 = B5.some((b, i) => i >= 2 && (dir > 0 ? B5[i - 2].h < b.l : B5[i - 2].l > b.h));
+          const fvg5 = c1.pb || B5.some((b, i) => i >= 2 && (dir > 0 ? B5[i - 2].h < b.l : B5[i - 2].l > b.h)); /* rejet M15 + pullback : pas d'exigence de FVG M5 (étude 12 mois) */
           if (!fvg5) { if (!attFvg) { attFvg = true; console.error('[veille] CHoCH M1 sans FVG M5 : attente'); } continue; }
         }
         e = +e.toFixed(d); sl = +sl.toFixed(d);

@@ -123,7 +123,7 @@ process.argv[2]=require('fs').readFileSync('veille_sig.json','utf8');require('./
     fs.writeFileSync(path.join(TMP, 'veille_hook.js'), vhook);
     /* la veille affiche seulement la 1re ligne d'un message : on remplace pour tout capter */
     fs.writeFileSync(path.join(TMP, 'veille.js'), fs.readFileSync(path.join(TMP, 'veille.js'), 'utf8').replace("console.error('[message]', text.split('\\n')[0])", "console.error('[message]', text)"));
-    try { execFileSync(process.execPath, ['veille_hook.js'], { cwd: TMP, env: { ...process.env, TELEGRAM_TOKEN: '', CAPITAL_API_KEY: 'a', CAPITAL_IDENTIFIER: 'b', CAPITAL_API_PASSWORD: 'c', VERIF_SANS_KZ: '1' }, stdio: 'pipe', timeout: 60000 }); }
+    try { execFileSync(process.execPath, ['veille_hook.js'], { cwd: TMP, env: { ...process.env, TELEGRAM_TOKEN: '', CAPITAL_API_KEY: 'a', CAPITAL_IDENTIFIER: 'b', CAPITAL_API_PASSWORD: 'c', VERIF_SANS_KZ: '1', VERIF_ENTREE: 'choch_m1' }, stdio: 'pipe', timeout: 60000 }); }
     catch (e) { check('veille sans erreur', false, String(e.stderr || e.message).slice(0, 200)); }
     const MSG = fs.existsSync(path.join(TMP, 'messages.txt')) ? fs.readFileSync(path.join(TMP, 'messages.txt'), 'utf8') : '';
     const buy = MSG.split('---').find(m => /BUY NOW|SELL NOW/.test(m)) || '';
@@ -150,6 +150,19 @@ process.argv[2]=require('fs').readFileSync('veille_sig.json','utf8');require('./
     check(RULES.gestion_olinvest ? 'démo : trois positions (TP1 20 % + TP2 50 % + reste)' : 'démo : deux positions (TP1 + reste)', ORD.length >= (RULES.gestion_olinvest ? 3 : 2), `${ORD.length} ordre(s)`);
     if (RULES.gestion_olinvest && ORD.length >= 3) { const tot = ORD.reduce((a, o) => a + o.size, 0), tps = ORD.map(o => o.profitLevel).filter(x => x != null); check('démo : TP2 à 5R et répartition 20/50/30', tps.length === 3 && Math.abs(Math.min(...ORD.map(o => o.size)) / tot - 0.2) < 0.05, JSON.stringify(ORD.map(o => [o.size, o.profitLevel]))); }
     check('démo : même stop sur les deux positions', new Set(ORD.map(o => o.stopLevel)).size === 1);
+    /* 2e veille simulée : entrée « rejet M15 + pullback » (règle du 15/12) — le prix touche la zone, une M15 clôture dehors, retour à l'ordre limite, puis départ */
+    for (const f of ['messages.txt', 'ordres.txt']) try { fs.unlinkSync(path.join(TMP, f)); } catch (e) { }
+    try { fs.rmSync(path.join(TMP, 'signals/confirmes'), { recursive: true, force: true }); } catch (e) { }
+    for (const f of ['signals/executions.json', 'signals/executions_ct.json']) try { fs.unlinkSync(path.join(TMP, f)); } catch (e) { }
+    const P2 = `const O=x=>D>0?${hi}+x*W:${lo}-x*W,I=y=>D>0?${hi}-y*W:${lo}+y*W;const P=j=>j<0?O(0.3):j<=10?I(0.5*j/10):j<=20?O(0.6*(j-10)/10):j<=40?O(0.6):j<=45?I(0.3*(j-40)/5):j<=47?I(0.3):O(0.15*(j-47));`;
+    fs.writeFileSync(path.join(TMP, 'veille_hook2.js'), vhook.replace(/const P=j=>[^;]*;/, P2).replace(/SW=jj===14/, 'SW=false'));
+    try { execFileSync(process.execPath, ['veille_hook2.js'], { cwd: TMP, env: { ...process.env, TELEGRAM_TOKEN: '', CAPITAL_API_KEY: 'a', CAPITAL_IDENTIFIER: 'b', CAPITAL_API_PASSWORD: 'c', VERIF_SANS_KZ: '1' }, stdio: 'pipe', timeout: 60000 }); }
+    catch (e) { check('veille rejet M15 sans erreur', false, String(e.stderr || e.message).slice(0, 200)); }
+    const MSG2 = fs.existsSync(path.join(TMP, 'messages.txt')) ? fs.readFileSync(path.join(TMP, 'messages.txt'), 'utf8') : '';
+    const buy2 = MSG2.split('---').find(m => /BUY NOW|SELL NOW/.test(m)) || '';
+    check('entrée rejet M15 + pullback : signal envoyé au retour du prix sur l\'ordre limite', !!buy2 && !/parti sans pullback/.test(MSG2.split('---').find(m => /NOW/.test(m)) || ''), (MSG2.split('\n')[0] || 'aucun message').slice(0, 160));
+    const ORD2 = fs.existsSync(path.join(TMP, 'ordres.txt')) ? fs.readFileSync(path.join(TMP, 'ordres.txt'), 'utf8').trim().split('\n').map(l => JSON.parse(l)) : [];
+    check('entrée rejet M15 + pullback : ordres passés avec le stop de zone', ORD2.length >= 2 && ORD2.every(o => Math.abs(o.stopLevel - S.stop) < Math.abs(S.stop) * 2e-4 + 0.02), JSON.stringify(ORD2.map(o => o.stopLevel)) + ' / stop ' + S.stop);
   }
 }
 

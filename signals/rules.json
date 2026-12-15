@@ -452,5 +452,12 @@
    "tp1_r": 1,
    "tp1_part": 0.5
   }
+ },
+ "entree": {
+  "mode": "rejet_m15",
+  "pullback": 0.5,
+  "stop": "zone",
+  "validite_min": 60,
+  "_regle": "15/12 (étude 12 mois M1 Alpine) : rejet M15 (bougie M15 qui touche la zone puis clôture dehors) + ordre limite à mi-chemin de l'impulsion, valable 60 min ; alerte si le prix part sans pullback"
  }
 }
