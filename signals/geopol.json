@@ -1,18 +1,23 @@
 {
- "le": 1797326778084,
+ "le": 1797329475651,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "élevé",
-   "pic_couverture": 1.9,
+   "pic_couverture": 1.97,
    "reference": "7 j",
-   "titres_6h": 25,
-   "titres_24h": 95,
-   "escalade": 21,
-   "apaisement": 6,
-   "ton": 0.31,
+   "titres_6h": 26,
+   "titres_24h": 94,
+   "escalade": 18,
+   "apaisement": 4,
+   "ton": 0.32,
    "sens_probable": 1,
    "titres": [
+    {
+     "titre": "After 'no ties with tyrannies' vow, Colombia Prez cuts diplomatic relations with Cuba & Nicaragua - The New Indian Express",
+     "source": "The New Indian Express",
+     "date": "Tue, 15 Dec 2026 09:55:02 GMT"
+    },
     {
      "titre": "Iran says 2 oil tankers hit sea mines, catch fire near Strait of Hormuz - Anadolu Ajansı",
      "source": "Anadolu Ajansı",
@@ -27,11 +32,6 @@
      "titre": "Hormuz crisis: How China weathered the biggest oil disruption in history - ThinkChina",
      "source": "ThinkChina",
      "date": "Tue, 15 Dec 2026 09:08:37 GMT"
-    },
-    {
-     "titre": "Shafaq News..Iraq’s oil discounts draw traders despite Hormuz risks - شفق نيوز",
-     "source": "شفق نيوز",
-     "date": "Tue, 15 Dec 2026 09:05:30 GMT"
     }
    ],
    "source": "Google News"
@@ -39,13 +39,13 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.67,
+   "pic_couverture": 1.01,
    "reference": "7 j",
-   "titres_6h": 6,
-   "titres_24h": 43,
-   "escalade": 5,
-   "apaisement": 1,
-   "ton": 0.31,
+   "titres_6h": 9,
+   "titres_24h": 44,
+   "escalade": 9,
+   "apaisement": 2,
+   "ton": 0.41,
    "sens_probable": 0,
    "titres": [
     {
@@ -54,19 +54,19 @@
      "date": "Tue, 15 Dec 2026 08:13:20 GMT"
     },
     {
-     "titre": "Romania Demands Return of 91.5 Tons of Gold From Russia - JFeed",
-     "source": "JFeed",
-     "date": "Tue, 15 Dec 2026 08:11:00 GMT"
+     "titre": "Historic Trilateral Summit: Xi, Trump, and Putin to Meet in Shenzhen Amidst Nuclear and Geopolitical Tensions - Vocal",
+     "source": "Vocal",
+     "date": "Tue, 15 Dec 2026 08:02:06 GMT"
     },
     {
-     "titre": "Pakistan Gold and Silver rates: latest market update - Bol News",
-     "source": "Bol News",
-     "date": "Tue, 15 Dec 2026 07:17:10 GMT"
+     "titre": "Sensex, Nifty fall nearly 2 percent amid US–Iran war - DD News",
+     "source": "DD News",
+     "date": "Tue, 15 Dec 2026 07:37:40 GMT"
     },
     {
-     "titre": "In rare move, Australia's central bank pares gold reserves as others buy - Aaj English TV",
-     "source": "Aaj English TV",
-     "date": "Tue, 15 Dec 2026 05:30:59 GMT"
+     "titre": "Pound-to-Dollar Forecast: GBP Falls as Safe-Haven Demand Builds - CurrencyNews.co.uk",
+     "source": "CurrencyNews.co.uk",
+     "date": "Tue, 15 Dec 2026 07:30:03 GMT"
     }
    ],
    "source": "Google News"
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.8,
+   "pic_couverture": 1.09,
    "reference": "7 j",
-   "titres_6h": 27,
-   "titres_24h": 97,
-   "escalade": 37,
-   "apaisement": 10,
-   "ton": 0.49,
+   "titres_6h": 37,
+   "titres_24h": 98,
+   "escalade": 38,
+   "apaisement": 6,
+   "ton": 0.58,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Double Standards in Sports Sanctions: Russia Punished, Israel Exempted - Politics Today",
-     "source": "Politics Today",
-     "date": "Tue, 15 Dec 2026 09:23:00 GMT"
+     "titre": "G20 Leaders Focus on Ukraine and US Tariffs as China Concerns Take a Back Seat - JAPAN Forward",
+     "source": "JAPAN Forward",
+     "date": "Tue, 15 Dec 2026 10:01:16 GMT"
     },
     {
-     "titre": "Ukraine: war-damaged school in Kyiv oblast renovated with EU support - EU NEIGHBOURS east",
-     "source": "EU NEIGHBOURS east",
-     "date": "Tue, 15 Dec 2026 09:22:16 GMT"
+     "titre": "Russia likely to escalate attacks on Ukraine and avoid war with NATO, UK intelligence says - Bedford Gazette",
+     "source": "Bedford Gazette",
+     "date": "Tue, 15 Dec 2026 10:00:00 GMT"
     },
     {
-     "titre": "Russia and Ukraine prepare for biggest prisoner swap since invasion - The Times",
-     "source": "The Times",
-     "date": "Tue, 15 Dec 2026 09:21:44 GMT"
+     "titre": "Russia and Ukraine to conduct the biggest prisoner swap of the war - CNN",
+     "source": "CNN",
+     "date": "Tue, 15 Dec 2026 09:58:26 GMT"
     },
     {
-     "titre": "European Union stamps 22nd sanctions package banning Russian symbols - Inside The Games",
-     "source": "Inside The Games",
-     "date": "Tue, 15 Dec 2026 09:17:47 GMT"
+     "titre": "Russian delegation arrives in Belarus for POW exchange with Ukraine - Audacy",
+     "source": "Audacy",
+     "date": "Tue, 15 Dec 2026 09:56:00 GMT"
     }
    ],
    "source": "Google News"
@@ -109,15 +109,25 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.57,
+   "pic_couverture": 0.77,
    "reference": "7 j",
-   "titres_6h": 6,
+   "titres_6h": 8,
    "titres_24h": 40,
-   "escalade": 4,
+   "escalade": 7,
    "apaisement": 1,
-   "ton": 0.25,
+   "ton": 0.4,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Xi Jinping and European leaders discussed the war in Ukraine at the G20 - Українські Національні Новини (УНН)",
+     "source": "Українські Національні Новини (УНН)",
+     "date": "Tue, 15 Dec 2026 10:00:07 GMT"
+    },
+    {
+     "titre": "At the G20 summit, Xi Jinping discussed Russia’s war against Ukraine with Macron and the British prime minister - UA.NEWS",
+     "source": "UA.NEWS",
+     "date": "Tue, 15 Dec 2026 08:19:50 GMT"
+    },
     {
      "titre": "Ukraine’s grain export crisis deepens - Splash247",
      "source": "Splash247",
@@ -127,16 +137,6 @@
      "titre": "China urges restraint, talks as UN reviews Ukraine crisis - 巴士的報",
      "source": "巴士的報",
      "date": "Tue, 15 Dec 2026 07:09:00 GMT"
-    },
-    {
-     "titre": "Sergiy Kudryavtsev: «Ferroalloy plants have already used up their safety margin» - GMK Center",
-     "source": "GMK Center",
-     "date": "Tue, 15 Dec 2026 07:00:33 GMT"
-    },
-    {
-     "titre": "Op-Ed: Aluminum market has sleepwalked into current LME crisis - Mining.com",
-     "source": "Mining.com",
-     "date": "Tue, 15 Dec 2026 05:50:46 GMT"
     }
    ],
    "source": "Google News"
@@ -144,34 +144,34 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.96,
+   "pic_couverture": 0.91,
    "reference": "7 j",
-   "titres_6h": 18,
+   "titres_6h": 17,
    "titres_24h": 98,
-   "escalade": 8,
+   "escalade": 7,
    "apaisement": 0,
-   "ton": 0.24,
+   "ton": 0.19,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "North Korea Crypto Theft Hits $7.4 Billion, Outpaces Foreign Trade - Coinpedia",
-     "source": "Coinpedia",
-     "date": "Tue, 15 Dec 2026 08:54:35 GMT"
+     "titre": "Why Is Bitcoin Down? BTC Below $45,000 as ETFs Lose $289M - FinanceFeeds",
+     "source": "FinanceFeeds",
+     "date": "Tue, 15 Dec 2026 10:00:52 GMT"
     },
     {
-     "titre": "XRP price drops 6% as ETF outflows mount, can it recover? - Crypto News",
-     "source": "Crypto News",
-     "date": "Tue, 15 Dec 2026 08:40:16 GMT"
+     "titre": "Bitcoin falls below $45,000 as the dollar climbs and ETF outflows extend - MLQ.ai",
+     "source": "MLQ.ai",
+     "date": "Tue, 15 Dec 2026 09:43:52 GMT"
     },
     {
-     "titre": "Bitcoin slides to $44,000 amid equities selloff and year-end tax-loss harvesting - The Block",
-     "source": "The Block",
-     "date": "Tue, 15 Dec 2026 08:38:00 GMT"
+     "titre": "Bitcoin ETFs Bleed $289 Million as BTC Price Crashes Below $45,000 - Coinpaper",
+     "source": "Coinpaper",
+     "date": "Tue, 15 Dec 2026 09:31:13 GMT"
     },
     {
-     "titre": "Bitcoin hovers near recent lows as crypto selloff deepens (BTC-USD) - Seeking Alpha",
-     "source": "Seeking Alpha",
-     "date": "Tue, 15 Dec 2026 08:36:35 GMT"
+     "titre": "BlackRock and Bitcoin: IBIT Shapes Access, Not the Network - WEEX",
+     "source": "WEEX",
+     "date": "Tue, 15 Dec 2026 08:47:23 GMT"
     }
    ],
    "source": "Google News"
@@ -179,34 +179,34 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "élevé",
-   "pic_couverture": 1.95,
+   "pic_couverture": 1.82,
    "reference": "7 j",
-   "titres_6h": 17,
+   "titres_6h": 16,
    "titres_24h": 68,
    "escalade": 21,
-   "apaisement": 7,
-   "ton": 0.42,
+   "apaisement": 6,
+   "ton": 0.45,
    "sens_probable": -1,
    "titres": [
+    {
+     "titre": "G20 Leaders Focus on Ukraine and US Tariffs as China Concerns Take a Back Seat - JAPAN Forward",
+     "source": "JAPAN Forward",
+     "date": "Tue, 15 Dec 2026 10:01:16 GMT"
+    },
+    {
+     "titre": "Trump Announces Trade Deals With India and Vietnam, Easing Tariff Threats - The New York Times",
+     "source": "The New York Times",
+     "date": "Tue, 15 Dec 2026 09:21:45 GMT"
+    },
     {
      "titre": "China’s economy in 2027: Why stimulus alone won’t be enough - ThinkChina",
      "source": "ThinkChina",
      "date": "Tue, 15 Dec 2026 09:20:10 GMT"
     },
     {
-     "titre": "Trump Announces Trade Deals With India and Vietnam, Easing Tariff Threats - The New York Times",
-     "source": "The New York Times",
-     "date": "Tue, 15 Dec 2026 08:45:00 GMT"
-    },
-    {
-     "titre": "Morning Brief: Oracle's Q2 Earnings Beat Estimates; China Signals Bigger Fiscal Stimulus in 2027 as Domestic Activity Loses Momentum; Focus on G20 - Christophe Barraud - Howl.Link",
-     "source": "Howl.Link",
-     "date": "Tue, 15 Dec 2026 08:44:56 GMT"
-    },
-    {
-     "titre": "Trump, Xi take centre stage at G20 as US-China trade truce nears expiry - The Business Times",
-     "source": "The Business Times",
-     "date": "Tue, 15 Dec 2026 08:28:00 GMT"
+     "titre": "Transparency International: Amid Georgia’s growing rapprochement with Russia, Iran and China, and the persecution of critical media and civil society, the risks of money laundering and sanctions evasion in the country are increasing critically - ინტერპრესნიუსი",
+     "source": "ინტერპრესნიუსი",
+     "date": "Tue, 15 Dec 2026 09:00:00 GMT"
     }
    ],
    "source": "Google News"
@@ -785,6 +785,10 @@
    {
     "t": 1797326778084,
     "c6": 25
+   },
+   {
+    "t": 1797329475651,
+    "c6": 26
    }
   ],
   "XAUUSD": [
@@ -1359,6 +1363,10 @@
    {
     "t": 1797326778084,
     "c6": 6
+   },
+   {
+    "t": 1797329475651,
+    "c6": 9
    }
   ],
   "EURUSD": [
@@ -1933,6 +1941,10 @@
    {
     "t": 1797326778084,
     "c6": 27
+   },
+   {
+    "t": 1797329475651,
+    "c6": 37
    }
   ],
   "GER40": [
@@ -2507,6 +2519,10 @@
    {
     "t": 1797326778084,
     "c6": 6
+   },
+   {
+    "t": 1797329475651,
+    "c6": 8
    }
   ],
   "BTCUSD": [
@@ -3081,6 +3097,10 @@
    {
     "t": 1797326778084,
     "c6": 18
+   },
+   {
+    "t": 1797329475651,
+    "c6": 17
    }
   ],
   "AUDUSD": [
@@ -3655,6 +3675,10 @@
    {
     "t": 1797326778084,
     "c6": 17
+   },
+   {
+    "t": 1797329475651,
+    "c6": 16
    }
   ]
  }
