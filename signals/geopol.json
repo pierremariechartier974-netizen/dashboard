@@ -1,37 +1,37 @@
 {
- "le": 1797362178845,
+ "le": 1797364879601,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
-   "niveau": "normal",
-   "pic_couverture": 1.75,
+   "niveau": "élevé",
+   "pic_couverture": 1.88,
    "reference": "7 j",
-   "titres_6h": 24,
-   "titres_24h": 96,
-   "escalade": 31,
-   "apaisement": 2,
-   "ton": 0.55,
-   "sens_probable": 0,
+   "titres_6h": 26,
+   "titres_24h": 98,
+   "escalade": 33,
+   "apaisement": 1,
+   "ton": 0.63,
+   "sens_probable": 1,
    "titres": [
     {
-     "titre": "Iran says oil sales continue despite U.S. blockade - Oil & Gas 360",
-     "source": "Oil & Gas 360",
-     "date": "Tue, 15 Dec 2026 18:44:19 GMT"
+     "titre": "Defense forces strike \"Nikolskoye\" oil hub in Tambov Oblast and P-18 radar station in Crimea - General Staff - Ukranews",
+     "source": "Ukranews",
+     "date": "Tue, 15 Dec 2026 19:50:32 GMT"
     },
     {
-     "titre": "Iraq’s hefty oil discounts revive export flows via Hormuz - IraqiNews",
-     "source": "IraqiNews",
-     "date": "Tue, 15 Dec 2026 18:22:13 GMT"
+     "titre": "WaFd Bank's Brent Beardall: Have to think about a cyber attack as a 'when' and not an 'if' - CNBC",
+     "source": "CNBC",
+     "date": "Tue, 15 Dec 2026 19:42:46 GMT"
     },
     {
-     "titre": "How Russia and Iran Keep Their Oil Moving Past Sanctions - Geopolitical Monitor",
-     "source": "Geopolitical Monitor",
-     "date": "Tue, 15 Dec 2026 18:07:55 GMT"
+     "titre": "Drones Strike Oil Tanker off Iraq's Southern Coast, Causing Minor Damage - Kurdistan24",
+     "source": "Kurdistan24",
+     "date": "Tue, 15 Dec 2026 19:33:00 GMT"
     },
     {
-     "titre": "Energy briefs–an oil tanker attack, surging oil exports and an oil windfall tax - Oklahoma Energy Today",
-     "source": "Oklahoma Energy Today",
-     "date": "Tue, 15 Dec 2026 18:03:39 GMT"
+     "titre": "Dozens of Cuban farmers said a U.S. oil blockade is starving the country of fuel and electricity, causing Cuba’s food supply chain to collapse. Many more Cubans are going hungry as a consequence, food security experts say. - Facebook",
+     "source": "Facebook",
+     "date": "Tue, 15 Dec 2026 19:25:02 GMT"
     }
    ],
    "source": "Google News"
@@ -52,105 +52,63 @@
   },
   "EURUSD": {
    "nom": "EUR/USD",
-   "niveau": "élevé",
-   "pic_couverture": 1.84,
+   "niveau": "normal",
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 61,
-   "titres_24h": 91,
-   "escalade": 52,
-   "apaisement": 11,
-   "ton": 0.52,
-   "sens_probable": -1,
-   "titres": [
-    {
-     "titre": "Indoctrination of Ukrainian Children: Why the UN Says Russia Committed a War Crime - Diplomacy and Law",
-     "source": "Diplomacy and Law",
-     "date": "Tue, 15 Dec 2026 19:12:15 GMT"
-    },
-    {
-     "titre": "Putin Pours Record Sums Into War as Russia’s Economy Sputters, Testing Trump’s Peace Push - The Cipher Brief",
-     "source": "The Cipher Brief",
-     "date": "Tue, 15 Dec 2026 19:08:16 GMT"
-    },
-    {
-     "titre": "Washington arms both Greece and Türkiye as Eastern Mediterranean edges toward war - World Socialist Web Site",
-     "source": "World Socialist Web Site",
-     "date": "Tue, 15 Dec 2026 19:03:38 GMT"
-    },
-    {
-     "titre": "Trump says Zelenskyy and Putin should meet for talks on ending Ukraine war - Euronews.com",
-     "source": "Euronews.com",
-     "date": "Tue, 15 Dec 2026 18:57:08 GMT"
-    }
-   ],
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
+   "sens_probable": 0,
+   "titres": [],
    "source": "Google News"
   },
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 1.59,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 16,
-   "titres_24h": 56,
-   "escalade": 13,
-   "apaisement": 3,
-   "ton": 0.33,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Iran war at G20: Where Trump and world leaders stand - Gulf News",
-     "source": "Gulf News",
-     "date": "Tue, 15 Dec 2026 18:24:56 GMT"
-    },
-    {
-     "titre": "Watch List 1/ 2027: Global Wars and Conflict Portends - Security Risks Asia",
-     "source": "Security Risks Asia",
-     "date": "Tue, 15 Dec 2026 16:58:17 GMT"
-    },
-    {
-     "titre": "Energy bills could rise to pay off poorest households’ £1bn debt - The Telegraph",
-     "source": "The Telegraph",
-     "date": "Tue, 15 Dec 2026 16:51:00 GMT"
-    },
-    {
-     "titre": "Russia looks to Eisenkot's government to maintain Israel's policy on Ukraine - The Jerusalem Post",
-     "source": "The Jerusalem Post",
-     "date": "Tue, 15 Dec 2026 16:44:20 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "élevé",
-   "pic_couverture": 1.91,
+   "pic_couverture": 2.46,
    "reference": "7 j",
-   "titres_6h": 36,
-   "titres_24h": 99,
-   "escalade": 18,
+   "titres_6h": 47,
+   "titres_24h": 98,
+   "escalade": 20,
    "apaisement": 1,
-   "ton": 0.24,
+   "ton": 0.22,
    "sens_probable": -1,
    "titres": [
     {
-     "titre": "CFTC and SEC hold exam summit with FINRA and NFA, agree to coordinate examinations - Crypto Briefing",
-     "source": "Crypto Briefing",
-     "date": "Tue, 15 Dec 2026 19:00:08 GMT"
+     "titre": "US Sanctions Laos Mobile in Myanmar Crypto Scam Case - The Defiant",
+     "source": "The Defiant",
+     "date": "Tue, 15 Dec 2026 19:54:22 GMT"
     },
     {
-     "titre": "FDIC Finalizes GENIUS Act Rule While SEC Proposes Crypto Updates to Broker-Dealer Rules, Outlines Plans for Tokenized Securities and Issues No-Action Letter - JD Supra",
-     "source": "JD Supra",
-     "date": "Tue, 15 Dec 2026 18:53:08 GMT"
+     "titre": "CertiK Counts Record $9.6B in 2026 Crypto Hack Losses, Two-Thirds From Binance Theft - CryptoPotato",
+     "source": "CryptoPotato",
+     "date": "Tue, 15 Dec 2026 19:50:00 GMT"
     },
     {
-     "titre": "Own a Bitcoin ETF instead of actual Bitcoin? Why the crypto tax loophole doesn't cover you, and the costly - The Economic Times",
-     "source": "The Economic Times",
-     "date": "Tue, 15 Dec 2026 18:32:30 GMT"
+     "titre": "Bitcoin Price $45,800: BTC Rebounds From $43,655 Low - FinanceFeeds",
+     "source": "FinanceFeeds",
+     "date": "Tue, 15 Dec 2026 19:44:11 GMT"
     },
     {
-     "titre": "WisdomTree secures SEC relief for tokenized equity ETF - Crypto News",
-     "source": "Crypto News",
-     "date": "Tue, 15 Dec 2026 18:32:06 GMT"
+     "titre": "Shofner bill would ban cryptocurrency kiosks in Texas - KLTV.com",
+     "source": "KLTV.com",
+     "date": "Tue, 15 Dec 2026 19:03:00 GMT"
     }
    ],
    "source": "Google News"
@@ -158,15 +116,20 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 1.01,
+   "pic_couverture": 1.11,
    "reference": "7 j",
-   "titres_6h": 9,
-   "titres_24h": 63,
+   "titres_6h": 10,
+   "titres_24h": 62,
    "escalade": 15,
-   "apaisement": 7,
-   "ton": 0.33,
+   "apaisement": 8,
+   "ton": 0.28,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Fact Check Team: US-China trade truce, who has leverage and who's paying the price? - WCYB",
+     "source": "WCYB",
+     "date": "Tue, 15 Dec 2026 19:59:53 GMT"
+    },
     {
      "titre": "China Looks Beyond Trade War With Latest Venture Global LNG Deal - Natural Gas Intelligence",
      "source": "Natural Gas Intelligence",
@@ -181,11 +144,6 @@
      "titre": "Fixing U.S.-China Economics After Trump - Democracy Journal",
      "source": "Democracy Journal",
      "date": "Tue, 15 Dec 2026 18:20:48 GMT"
-    },
-    {
-     "titre": "The New York Times. . Hunger is rising across Cuba under U.S. sanctions and a nearly year-long fuel blockade. Under pressure, the Cuban government has allowed pricey food markets to displace state-run food banks. Now a divide is emerging between ordinary Cubans and a new class of wealthy entrepreneurs. - Facebook",
-     "source": "Facebook",
-     "date": "Tue, 15 Dec 2026 17:10:04 GMT"
     }
    ],
    "source": "Google News"
@@ -816,6 +774,10 @@
    {
     "t": 1797362178845,
     "c6": 24
+   },
+   {
+    "t": 1797364879601,
+    "c6": 26
    }
   ],
   "XAUUSD": [
@@ -1441,6 +1403,10 @@
    },
    {
     "t": 1797362178845,
+    "c6": 0
+   },
+   {
+    "t": 1797364879601,
     "c6": 0
    }
   ],
@@ -2068,6 +2034,10 @@
    {
     "t": 1797362178845,
     "c6": 61
+   },
+   {
+    "t": 1797364879601,
+    "c6": 0
    }
   ],
   "GER40": [
@@ -2694,6 +2664,10 @@
    {
     "t": 1797362178845,
     "c6": 16
+   },
+   {
+    "t": 1797364879601,
+    "c6": 0
    }
   ],
   "BTCUSD": [
@@ -3320,6 +3294,10 @@
    {
     "t": 1797362178845,
     "c6": 36
+   },
+   {
+    "t": 1797364879601,
+    "c6": 47
    }
   ],
   "AUDUSD": [
@@ -3946,6 +3924,10 @@
    {
     "t": 1797362178845,
     "c6": 9
+   },
+   {
+    "t": 1797364879601,
+    "c6": 10
    }
   ]
  }
