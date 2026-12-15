@@ -1,0 +1,109 @@
+/* Backtest « conditions réelles » de la stratégie principale (demande de Pierre du 15/12) : rejoue minute par minute ce que fait le bot.
+   Setups : moteur actuel (règles apprises, 4-5★, pas d'obstacle majeur avant 2R).
+   Entrée : rejet M15 confirmé (règle active), au marché, stop zone ; veille 340 min ; liquidité collée au stop → attente du sweep puis
+   nouvelle confirmation ; stop au-delà du Fibonacci 0,764 (or) / 0,886 (autres) quand il s'applique.
+   Filtres : session asiatique, 15 min avant kill zone, annonces fortes (calendrier reconstitué : NFP, CPI, FOMC, BCE), contre-tendance
+   (structure H4 contraire → 0,5 %), EMA200 H1 contre → 0,5 %.
+   Gestion : normale (25 % à 2R, BE 1,5R, reste qui suit les cibles, 72 h), pétrole (50 % à 1R + BE), IV haute or/BTC/pétrole (BE 1R, tout à 3R),
+   contre-tendance (50 % à 1R + BE, reste à la 1re cible). Variante Alpine : fermeture 10 min avant une annonce forte.
+   Sortie : une ligne par trade avec les résultats de chaque gestion ; la simulation du compte (limite du jour, trades inverses) se fait ensuite.
+   Usage : node verif/backtest_reel.js /tmp/ct.json /tmp/iv.json */
+const fs = require('fs'), SDO = require('../sdo.js'), ENGINE = require('../engine.js');
+const D = JSON.parse(fs.readFileSync(process.argv[2], 'utf8')), IV = fs.existsSync(process.argv[3] || '') ? JSON.parse(fs.readFileSync(process.argv[3], 'utf8')) : {};
+const RULES = JSON.parse(fs.readFileSync('signals/rules.json', 'utf8')), CUR = RULES.conditions || ENGINE.DEFAULT_RULES, ENT = RULES.entree || {};
+const ANN = JSON.parse(fs.readFileSync('verif/annonces_hist.json', 'utf8')).annonces;
+const JOUR = 864e5, hourR = t => (new Date(t).getUTCHours() + 4) % 24, DEC = +(process.env.DEC || 0);
+const agr = (B, ms) => { const o = []; for (const b of B) { const k = Math.floor(b.t / ms) * ms, Z = o[o.length - 1]; if (Z && Z.t === k) { Z.h = Math.max(Z.h, b.h); Z.l = Math.min(Z.l, b.l); Z.c = b.c; } else o.push({ t: k, o: b.o, h: b.h, l: b.l, c: b.c }); } return o; };
+const ivHaute = (sym, t) => { const L = IV[sym]; if (!Array.isArray(L)) return false; let k = -1; for (let j = 0; j < L.length && L[j][0] + JOUR <= t; j++) k = j; if (k < 20) return false;
+  const H = L.slice(0, k).filter(x => x[0] > L[k][0] - 90 * JOUR).map(x => x[1]).sort((a, b) => a - b); return H.length >= 20 && L[k][1] > 1.15 * H[H.length >> 1]; };
+const devises = sym => ({ EURUSD: ['USD', 'EUR'], GER40: ['EUR', 'USD'] })[sym] || ['USD'];
+
+/* gestion d'un trade sur M5 ; coupe = index de bougie où l'on ferme au marché (annonce), ou -1 */
+function gerer(B, e, sl, R, dir, C, mode, coupe) {
+  const n = Math.min(B.length, 864); let reste = 1, acq = 0, tp1 = false, k = 0;
+  const P = mode === 'petrole' ? { be: 1, r1: 1, p1: 0.5 } : mode === 'iv' ? { be: 1, r1: 0, p1: 0, fin: 3 } : mode === 'contre' ? { be: 1, r1: 1, p1: 0.5, cible: C[0] != null ? C[0] : e + dir * 2 * R } : { be: RULES.be_r || 1.5, r1: RULES.tp1_r || 2, p1: RULES.tp1_part ?? 0.25 };
+  for (let i = 0; i < n; i++) { const b = B[i];
+    if (i === coupe) return { r: acq + reste * (b.o - e) * dir / R, i, sortie: 'annonce' };
+    if (dir > 0 ? b.l <= sl : b.h >= sl) return { r: acq + reste * (sl - e) * dir / R, i, sortie: 'stop' };
+    const fav = dir > 0 ? (b.h - e) / R : (e - b.l) / R;
+    if (P.fin && fav >= P.fin) return { r: acq + reste * P.fin, i, sortie: '3R' };
+    if (P.cible != null && tp1 && (dir > 0 ? b.h >= P.cible : b.l <= P.cible)) return { r: acq + reste * Math.abs(P.cible - e) / R, i, sortie: 'cible' };
+    if (!tp1 && P.p1 && fav >= P.r1) { acq += P.p1 * P.r1; reste -= P.p1; tp1 = true; }
+    if (fav >= P.be && (sl - e) * dir < 0) sl = e;
+    if (mode !== 'contre' && mode !== 'iv') while (k < C.length && (dir > 0 ? b.h >= C[k] : b.l <= C[k])) { const nv = k === 0 ? e + dir * R : C[k - 1]; if ((nv - sl) * dir > 0) sl = nv; k++; }
+  }
+  return n ? { r: acq + reste * (B[n - 1].c - e) * dir / R, i: n - 1, sortie: '72 h' } : null;
+}
+
+const T = [], REFUS = {};
+const refus = m => { REFUS[m] = (REFUS[m] || 0) + 1; };
+for (const [sym, X] of Object.entries(D.symboles)) {
+  const m1 = X.m1.map(x => ({ t: x[0], o: x[1], h: x[2], l: x[3], c: x[4] })), m5 = agr(m1, 3e5), h1all = agr(m1, 36e5);
+  const spH = X.spread || {}, spV = Object.values(spH).sort((a, b) => a - b), spMed = spV.length ? spV[spV.length >> 1] : 0, info = X.info || {};
+  const comm = info.preciseTradingCommissionRate ? 2 * info.preciseTradingCommissionRate / 1e8 / (info.lot || 1) : 0;
+  const i1 = t => { let lo = 0, hi = m1.length - 1; while (lo < hi) { const m = (lo + hi) >> 1; if (m1[m].t < t) lo = m + 1; else hi = m; } return lo; };
+  let hIdx = 0, sd = null, b4 = 0, b1 = 0, ind = null; const lastKey = {}, setups = [];
+  for (let i = 60 + DEC; i < m5.length - 12; i += 3) {
+    const t = m5[i].t + 3e5; if (m5[i].t - m5[i - 24].t > 3 * 36e5) continue;
+    let k = hIdx; while (k < h1all.length && h1all[k].t + 36e5 <= t) k++;
+    if (k !== hIdx || !sd) { hIdx = k; if (hIdx < 300) continue; const h1 = h1all.slice(Math.max(0, hIdx - 1000), hIdx), h4 = SDO.resample(h1, 4);
+      sd = SDO.analyze(h1, m5[i].c); b4 = ENGINE.lastBOS(h4, 2); b1 = ENGINE.lastBOS(h1, 3); ind = ENGINE.htf(h1, h4); }
+    if (!sd) continue;
+    const r = ENGINE.findSetups(m5.slice(i - 59, i + 1), sd, { bias4: b4, bias1: b1, mb: 0, walls: [], minRR: 2, hourReunion: hourR(t), ind, rules: CUR, garderObstacles: true, sym, corr: {}, flux: null, m5long: m5.slice(Math.max(0, i - 863), i + 1) });
+    for (const c of r.cands) {
+      const key = c.dir + '|' + c.zone.lo.toFixed(5); if (lastKey[key] && t - lastKey[key] < 6 * 36e5) continue; lastKey[key] = t;
+      if (!c.base || ENGINE.etoiles(c.f).n < 4) continue;
+      if (c.f.obst_majeur_2r) { refus('obstacle majeur avant 2R'); continue; }
+      setups.push({ t, c, sd });
+    }
+  }
+  for (const { t, c, sd } of setups) {
+    const dir = c.dir, z = c.zone, j0 = i1(t - 30 * 6e4), j1 = Math.min(m1.length, i1(t) + 340);
+    if (j1 - j0 < 60) continue;
+    const W = m1.slice(j0, j1), dansZone = b => dir > 0 ? b.l <= z.hi : b.h >= z.lo;
+    const debut = W.findIndex(b => b.t >= t - 5 * 6e4 && dansZone(b)); if (debut < 0) { refus('prix pas venu dans la zone'); continue; }
+    let fin = W.length; for (let k = debut; k < W.length; k++) if (dir > 0 ? W[k].c < c.sl : W[k].c > c.sl) { fin = k; break; } /* invalidation : clôture au-delà du stop */
+    /* rejet M15 confirmé à partir de l'index « depuis » ; renvoie l'index M1 de clôture de la bougie de confirmation */
+    const confirme = depuis => { const M = []; for (let k = Math.max(0, depuis - 15); k < fin; k++) { const b = W[k], q = Math.floor(b.t / 9e5) * 9e5, Z = M[M.length - 1];
+        if (Z && Z.t === q) { Z.h = Math.max(Z.h, b.h); Z.l = Math.min(Z.l, b.l); Z.c = b.c; Z.k = k; } else M.push({ t: q, o: b.o, h: b.h, l: b.l, c: b.c, k }); }
+      let rj = null; for (const m of M) { if (m.k < depuis || m.t + 9e5 - 6e4 > W[m.k].t) continue; /* bougie M15 complète et close après « depuis » */
+        if (rj && m.t > rj.t && (dir > 0 ? m.c > rj.h : m.c < rj.l)) return m.k;
+        if (!rj && (dir > 0 ? m.l <= z.hi && m.c > z.hi && m.c > m.o : m.h >= z.lo && m.c < z.lo && m.c < m.o)) rj = m; }
+      return -1; };
+    let kE = confirme(debut); if (kE < 0) { refus('pas de rejet M15 confirmé'); continue; }
+    let sl = c.sl, note = [];
+    /* liquidité non prise collée au stop (mode « attendre le sweep ») */
+    const atr = sd.atr || 0, recent = W.slice(Math.max(0, kE - 120), kE + 1);
+    const pool = atr ? (sd.liq || []).filter(q => { const dd = dir > 0 ? sl - q.p : q.p - sl; return dd >= -0.3 * atr && dd <= 0.5 * atr && !recent.some(b => dir > 0 ? b.l < q.p : b.h > q.p); }).sort((a, b) => Math.abs(a.p - sl) - Math.abs(b.p - sl))[0] : null;
+    if (pool && RULES.gestion_liquidite === 'attendre_sweep') {
+      const ks = W.findIndex((b, k) => k > kE && k < fin && (dir > 0 ? b.l < pool.p : b.h > pool.p));
+      if (ks < 0) { refus('liquidité collée au stop jamais balayée'); continue; }
+      kE = confirme(ks); if (kE < 0) { refus('pas de nouvelle confirmation après le sweep'); continue; } note.push('après sweep');
+    }
+    const e = W[kE].c, tE = W[kE].t + 6e4;
+    /* stop au-delà du Fibonacci */
+    const FB = ENGINE.fibCheck(z, dir, sd);
+    if (FB.hit && atr) { const L = FB.hit, Rf = L.hi - L.lo, ratio = sym === 'XAUUSD' ? 0.764 : 0.886, f = dir > 0 ? L.hi - ratio * Rf : L.lo + ratio * Rf;
+      if ((dir > 0 ? sl > f - 0.1 * atr : sl < f + 0.1 * atr) && (dir > 0 ? f < e : f > e)) { const nsl = f - dir * 0.1 * atr, nr = Math.abs(e - nsl), loin = Math.max(0, ...(c.cibles || []).map(x => (x.p - e) * dir));
+        if (loin >= 2 * nr) { sl = nsl; note.push('stop Fibonacci'); } } }
+    const R = Math.abs(e - sl); if (!(R > 0) || (dir > 0 ? e <= sl : e >= sl)) { refus('stop incohérent'); continue; }
+    /* filtres au moment de l'entrée */
+    const h = new Date(tE).getUTCHours(), SA = ENT.sans_asie_utc;
+    if (Array.isArray(SA) && h >= SA[0] && h < SA[1]) { refus('session asiatique'); continue; }
+    if (ENGINE.killzones(tE).avant) { refus('15 min avant une kill zone'); continue; }
+    if (ANN.some(a => tE >= a.t - 60 * 6e4 && tE <= a.t + 30 * 6e4 && devises(sym).includes(a.devise))) { refus('annonce forte'); continue; }
+    const contre = !!c.f.htf_contre; if (contre && RULES.contre_tendance === false) { refus('contre-tendance coupée'); continue; }
+    const raisons = []; if (contre) raisons.push('contre H4'); if (c.f.ema200_h1_aligne === 0) raisons.push('contre EMA200 H1'); if (c.f.flux_contre) raisons.push('flux contre');
+    let C = (c.cibles || []).map(x => x.p).filter(p => (p - e) * dir >= 2 * R).sort((a, b) => dir * (a - b)); if (!C.length) C = [3, 5].map(k => e + dir * k * R);
+    const ke = i1(tE), fut = agr(m1.slice(ke, ke + 72 * 60), 3e5);
+    const proch = ANN.filter(a => a.t > tE && a.t < tE + 72 * 36e5 && devises(sym).includes(a.devise))[0], coupe = proch ? fut.findIndex(b => b.t + 3e5 > proch.t - 10 * 6e4) : -1;
+    const cout = ((spH[new Date(tE).getUTCHours()] ?? spMed) + comm) / R, iv = ['XAUUSD', 'BTCUSD', 'USOIL'].includes(sym) && ivHaute(sym, tE);
+    const base = sym === 'USOIL' ? 'petrole' : 'normale', G = {};
+    for (const mode of [base, 'iv', 'contre']) for (const [suf, cp] of [['', -1], ['_alp', coupe]]) { const g = gerer(fut, e, sl, R, dir, C, mode, cp); if (g) G[(mode === base ? 'normale' : mode) + suf] = { r: +(g.r - cout).toFixed(3), fin: fut[g.i].t + 3e5, sortie: g.sortie }; }
+    if (!G.normale) continue;
+    T.push({ sym, dec: DEC, t: tE, dir, e, sl, R, risque: raisons.length ? 0.5 : 1, raisons, contre, iv, note, cout: +cout.toFixed(3), delai: (tE - W[debut].t) / 6e4, G });
+  }
+  console.error(`${sym} : ${setups.length} setups 4-5★ · ${T.filter(x => x.sym === sym).length} trades`);
+}
+console.error('Refus :', JSON.stringify(REFUS));
+fs.writeFileSync('/tmp/reel.json', JSON.stringify({ trades: T, refus: REFUS }));
