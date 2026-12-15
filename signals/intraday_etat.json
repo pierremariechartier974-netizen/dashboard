@@ -30,7 +30,8 @@
      "tp": 3702.85,
      "dealId": "00000000-7b16-cae6-04a5-00050055311e",
      "niveau": 3676.28,
-     "garanti": true
+     "garanti": true,
+     "stop": 3676.79
     },
     {
      "nom": "mur",
@@ -40,12 +41,12 @@
      "dealId": "00000000-7b16-caf5-04a5-00050055311e",
      "niveau": 3676.12,
      "garanti": true,
-     "stop": 3676.59
+     "stop": 3676.79
     }
    ],
-   "be": false,
+   "be": 3676.79,
    "tp5": false,
-   "maxFav": 1.0414312617702826,
+   "maxFav": 1.3050847457627668,
    "zone": {
     "type": "demand",
     "tf": "M15",
