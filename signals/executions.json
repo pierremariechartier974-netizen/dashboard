@@ -242,5 +242,32 @@
    "frais_nuit": 0
   },
   "ferme": true
+ },
+ {
+  "cle": "GER40|-1|25111.6",
+  "signal_t": 1797354900000,
+  "t": 1797354940377,
+  "symbole": "GER40",
+  "sens": "VENTE",
+  "broker": "capital",
+  "compte": "334380963688952094",
+  "epic": "DE40",
+  "entree_prevue": 25087.3,
+  "prix": 25082.3,
+  "stop": 25266.1,
+  "stop_signal": 25266.1,
+  "tp": 24193.3,
+  "taille": 2.421,
+  "dealId": "00000000-7af4-abd9-04a3-f5b70055311e",
+  "dealReference": "o_d43a95a9-693f-4a0a-abeb-d847e7b68123",
+  "garanti": true,
+  "dealIdTP1": "00000000-7af4-ac07-04a3-f5b70055311e",
+  "tailleTP1": 0.605,
+  "dealIdTP2": null,
+  "tailleTP2": 0,
+  "risque": 480.82,
+  "devise": "USD",
+  "solde": 49510.28,
+  "notes": []
  }
 ]
