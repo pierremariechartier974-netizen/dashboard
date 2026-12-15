@@ -15,7 +15,10 @@ async def main(nom, n):
     out = []
     async with TelegramClient(StringSession(os.environ["TG_SESSION"]), int(os.environ["TG_API_ID"]), os.environ["TG_API_HASH"]) as c:
         for d in await c.get_dialogs(limit=300):
-            if (d.is_channel or d.is_group) and nom.lower() in (d.name or "").lower():
+            bot = nom.startswith("bot:")  # conversation privée avec le bot de Pierre (ses propres messages d'alerte)
+            cle = nom[4:] if bot else nom
+            ok = (d.is_user and getattr(d.entity, "bot", False)) if bot else (d.is_channel or d.is_group)
+            if ok and cle.lower() in (d.name or "").lower():
                 async for m in c.iter_messages(d, limit=n):
                     img = None
                     if m.photo and os.environ.get("PHOTOS") == "1":
