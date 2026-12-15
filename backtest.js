@@ -97,9 +97,10 @@ report.par_session = { session_asiatique: stat(S.filter(s => s.hr >= 4 && s.hr <
   const bes = [['suivi_be1', 1], ['suivi_be15', 1.5], ['suivi_be2', 2]].filter(([k]) => q[k]).sort((a, b) => q[b[0]].r_moyen - q[a[0]].r_moyen);
   BE_R = best.startsWith('suivi_be') ? { suivi_be1: 1, suivi_be15: 1.5, suivi_be2: 2 }[best] : (q.n >= 15 && bes.length ? bes[0][1] : 1.5); report.sorties.be_retenu = BE_R;
   /* gestion Olinvest choisie par Pierre (15/12) : on la garde, et on publie la comparaison avec la gestion longue (suivi BE 1,5R) */
-  if ((rd('rules.json', {}) || {}).gestion_olinvest) { SORTIE = 'suivi'; BE_R = 1; report.sorties.choix = 'olinvest'; report.sorties.be_retenu = 1;
-    const v = k => { const a = groupes.etoiles_4_5.map(s => s.sx[k]).filter(x => x != null && isFinite(x)); return a.length ? +(a.reduce((x, y) => x + y, 0) / a.length).toFixed(3) : null; };
-    report.sorties.olinvest = { n: groupes.etoiles_4_5.length, olinvest_5R: v('olv5'), longue_be15: v('suivi_be15'), fixe3: v('fixe3') }; }
+  { const v = k => { const a = groupes.etoiles_4_5.map(s => s.sx[k]).filter(x => x != null && isFinite(x)); return a.length ? +(a.reduce((x, y) => x + y, 0) / a.length).toFixed(3) : null; };
+    const vA = k => { const a = groupes.etoiles_4_5.map(s => k === 'actuelle' ? (s.sx.excursion_max >= 2 ? 0.5 + 0.75 * s.sx.suivi_be15 : s.sx.suivi_be15) : s.sx[k]).filter(x => x != null && isFinite(x)); return a.length ? +(a.reduce((x, y) => x + y, 0) / a.length).toFixed(3) : null; };
+    report.sorties.olinvest = { n: groupes.etoiles_4_5.length, olinvest_5R: v('olv5'), actuelle: vA('actuelle'), longue_be15: v('suivi_be15'), fixe3: v('fixe3') }; } /* comparaison hebdomadaire des deux gestions (demande de Pierre, 15/12) */
+  if ((rd('rules.json', {}) || {}).gestion_olinvest) { SORTIE = 'suivi'; BE_R = 1; report.sorties.choix = 'olinvest'; report.sorties.be_retenu = 1; }
   /* obstacles avant 2R : tous les setups 4-5 étoiles (sortie « suivi ») */
   const g45 = S.filter(s => s.sx && s.base && ENGINE.etoiles(s.f).n >= 4), mo = a => a.length ? +(a.reduce((x, s) => x + s.sx.suivi, 0) / a.length).toFixed(3) : null;
   report.sorties.obstacles = { aucun: { n: g45.filter(s => !s.f.obst_majeur_2r && !s.f.obst_mineur_2r).length, r: mo(g45.filter(s => !s.f.obst_majeur_2r && !s.f.obst_mineur_2r)) },
