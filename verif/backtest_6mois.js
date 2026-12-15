@@ -17,7 +17,8 @@ for (const [sym, X] of Object.entries(D.symboles)) {
   const spH = X.spread || {}, spV = Object.values(spH).sort((a, b) => a - b), spMed = spV.length ? spV[spV.length >> 1] : 0, info = X.info || {};
   const comm = info.preciseTradingCommissionRate ? 2 * info.preciseTradingCommissionRate / 1e8 / (info.lot || 1) : 0; /* aller-retour, en prix par unité */
   let hIdx = 0, sd = null, b4 = 0, b1 = 0, ind = null; const lastKey = {};
-  for (let i = 60; i < m5.length - 12; i += 3) {
+  for (const DEC of [0, 1, 2]) { sd = null; hIdx = 0; for (const k in lastKey) delete lastKey[k];
+  for (let i = 60 + DEC; i < m5.length - 12; i += 3) {
     const t = m5[i].t + 3e5; if (m5[i].t - m5[i - 24].t > 3 * 36e5) continue;
     let k = hIdx; while (k < h1all.length && h1all[k].t + 36e5 <= t) k++;
     if (k !== hIdx || !sd) { hIdx = k; if (hIdx < 300) continue; const h1 = h1all.slice(Math.max(0, hIdx - 1000), hIdx), h4 = SDO.resample(h1, 4);
@@ -29,9 +30,9 @@ for (const [sym, X] of Object.entries(D.symboles)) {
       if (!c.base || ENGINE.etoiles(c.f).n < 4) continue;
       const sx = ENGINE.sorties(m5.slice(i + 1, i + 1 + 864), c, 864); if (!sx) continue;
       const cout = ((spH[new Date(t).getUTCHours()] ?? spMed) + comm) / Math.abs(c.e - c.sl);
-      S.push({ sym, t, dir: c.dir, f: c.f, sx, cout, R: Math.abs(c.e - c.sl), iv: ivHaute(sym, t) });
+      S.push({ dec: DEC, sym, t, dir: c.dir, f: c.f, sx, cout, R: Math.abs(c.e - c.sl), iv: ivHaute(sym, t) });
     }
-  }
+  } }
   console.error(`${sym} : ${m1.length} M1 (${new Date(m1[0].t).toISOString().slice(0, 10)} → ${new Date(m1[m1.length - 1].t).toISOString().slice(0, 10)}) · ${S.filter(s => s.sym === sym).length} setups 4-5★ · spread médian ${spMed} · commission A/R ${comm.toFixed(5)}`);
 }
 fs.writeFileSync('/tmp/bt6.json', JSON.stringify(S));
@@ -48,7 +49,7 @@ for (const s of S.sort((a, b) => a.t - b.t)) {
 }
 /* limites journalières */
 let cap = CAP0, pic = CAP0, dd = 0; const jour = {}, pris = [], mois = {};
-for (const tr of trades) { const j = Math.floor((tr.t + 4 * 36e5) / JOUR); const J = jour[j] = jour[j] || { n: 0, pct: 0 };
+for (const tr of trades.filter(x => x.dec === 0)) { const j = Math.floor((tr.t + 4 * 36e5) / JOUR); const J = jour[j] = jour[j] || { n: 0, pct: 0 };
   if (J.n >= 10 || J.pct <= -2.5) continue; J.n++; const pct = tr.r * tr.risque; J.pct += pct; pris.push({ ...tr, pct });
   const gain = CAP0 * pct / 100; cap += gain; pic = Math.max(pic, cap); dd = Math.min(dd, (cap - pic) / pic * 100);
   const m = new Date(tr.t).toISOString().slice(0, 7); const M = mois[m] = mois[m] || { n: 0, r: 0, usd: 0, g: 0 }; M.n++; M.r += tr.r; M.usd += gain; if (tr.r > 0.05) M.g++; }
