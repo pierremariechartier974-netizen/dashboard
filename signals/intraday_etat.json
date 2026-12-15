@@ -19,7 +19,9 @@
      "tp": 3681.61,
      "dealId": "00000000-7b16-cad6-04a5-00050055311e",
      "niveau": 3676.24,
-     "garanti": true
+     "garanti": true,
+     "ferme": 1797343781053,
+     "prix_sortie": 3681.19
     },
     {
      "nom": "5R",
@@ -37,12 +39,13 @@
      "tp": 3703.37,
      "dealId": "00000000-7b16-caf5-04a5-00050055311e",
      "niveau": 3676.12,
-     "garanti": true
+     "garanti": true,
+     "stop": 3676.59
     }
    ],
    "be": false,
    "tp5": false,
-   "maxFav": 0,
+   "maxFav": 1.0414312617702826,
    "zone": {
     "type": "demand",
     "tf": "M15",
@@ -58,7 +61,8 @@
    "risque": 493.7,
    "taille": 92.97,
    "spread": 0.5,
-   "R": 5.31
+   "R": 5.31,
+   "be_partiel": true
   }
  ],
  "zones_prises": {
@@ -66,6 +70,6 @@
   "M15|3668.07|3677.49": 1797343567694
  },
  "derniere_entree": 1797343567694,
- "derniere_bougie": 1797343500000,
+ "derniere_bougie": 1797343680000,
  "annonce_demarrage": 1797270835903
 }
