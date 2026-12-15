@@ -1,18 +1,28 @@
 {
- "le": 1797345978565,
+ "le": 1797348676443,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 1.66,
+   "pic_couverture": 1.65,
    "reference": "7 j",
    "titres_6h": 22,
    "titres_24h": 96,
-   "escalade": 26,
-   "apaisement": 3,
-   "ton": 0.5,
+   "escalade": 24,
+   "apaisement": 5,
+   "ton": 0.4,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Oil Slips Even As Strait Of Hormuz Risks Build - Finimize",
+     "source": "Finimize",
+     "date": "Tue, 15 Dec 2026 15:19:26 GMT"
+    },
+    {
+     "titre": "Crude Oil Prices Rise on Saudi Output Cut, 15 Dec 2026 - CMB News",
+     "source": "CMB News",
+     "date": "Tue, 15 Dec 2026 15:12:05 GMT"
+    },
     {
      "titre": "Iran insists oil exports continue despite US naval blockade - Middle East Online",
      "source": "Middle East Online",
@@ -22,16 +32,6 @@
      "titre": "Shafaq News..Iran continues selling oil despite US naval blockade, says official - شفق نيوز",
      "source": "شفق نيوز",
      "date": "Tue, 15 Dec 2026 14:22:45 GMT"
-    },
-    {
-     "titre": "'We Have Oil and We Sell It': Iran Pushes Back Against Scott Bessent's Zero-Revenue Claim, Moves to Break - Benzinga",
-     "source": "Benzinga",
-     "date": "Tue, 15 Dec 2026 13:34:49 GMT"
-    },
-    {
-     "titre": "Iran’s Acting Oil Minister Says Country Still Selling Oil despite US Blockade - EnergyNow.com",
-     "source": "EnergyNow.com",
-     "date": "Tue, 15 Dec 2026 13:25:04 GMT"
     }
    ],
    "source": "Google News"
@@ -39,19 +39,19 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.03,
+   "pic_couverture": 1.04,
    "reference": "7 j",
    "titres_6h": 9,
-   "titres_24h": 45,
+   "titres_24h": 42,
    "escalade": 9,
-   "apaisement": 1,
-   "ton": 0.38,
+   "apaisement": 0,
+   "ton": 0.45,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "TUI Shares Surge on Higher Earnings Outlook Despite Rising Fuel Costs - WSJ",
-     "source": "WSJ",
-     "date": "Tue, 15 Dec 2026 13:53:20 GMT"
+     "titre": "Is gold still a safe haven? - The Globe and Mail",
+     "source": "The Globe and Mail",
+     "date": "Tue, 15 Dec 2026 13:49:16 GMT"
     },
     {
      "titre": "Wars between states reach 80-year high as 200,000 die in conflict - www.thenationalnews.com",
@@ -88,9 +88,9 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 1.18,
+   "pic_couverture": 1.28,
    "reference": "7 j",
-   "titres_6h": 12,
+   "titres_6h": 13,
    "titres_24h": 55,
    "escalade": 13,
    "apaisement": 2,
@@ -98,24 +98,24 @@
    "sens_probable": 0,
    "titres": [
     {
+     "titre": "Sweden weighs plan to shield homes from power price shocks - montelnews",
+     "source": "montelnews",
+     "date": "Tue, 15 Dec 2026 14:53:33 GMT"
+    },
+    {
      "titre": "Electricity Is National Security: Government and Political World Must Decide on Nuclear Expansion - 조선일보",
      "source": "조선일보",
      "date": "Tue, 15 Dec 2026 14:36:17 GMT"
     },
     {
+     "titre": "Ukraine prisoners en route to Belarus for what could be largest POW exchange of the war - CBC",
+     "source": "CBC",
+     "date": "Tue, 15 Dec 2026 13:45:09 GMT"
+    },
+    {
      "titre": "Russia Bans LPG Exports as Fuel Crisis Deepens - Crude Oil Prices Today | OilPrice.com",
      "source": "Crude Oil Prices Today | OilPrice.com",
      "date": "Tue, 15 Dec 2026 13:30:00 GMT"
-    },
-    {
-     "titre": "Saudi Energy Minister Urges OPEC+ To Delay Setting Oil Quotas - Forbes Middle East",
-     "source": "Forbes Middle East",
-     "date": "Tue, 15 Dec 2026 13:26:31 GMT"
-    },
-    {
-     "titre": "European Union Sanctions on Russian Athletes Deepen Crisis Ahead of Two Thousand Twenty-Eight Summer Olympics - Fanatik",
-     "source": "Fanatik",
-     "date": "Tue, 15 Dec 2026 13:25:14 GMT"
     }
    ],
    "source": "Google News"
@@ -123,29 +123,55 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 1.51,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
+   "titres_6h": 28,
+   "titres_24h": 97,
+   "escalade": 12,
    "apaisement": 0,
-   "ton": 0.0,
+   "ton": 0.23,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Bank of England keeps £40 billion cap in final UK stablecoin framework - The Block",
+     "source": "The Block",
+     "date": "Tue, 15 Dec 2026 15:10:00 GMT"
+    },
+    {
+     "titre": "Bitcoin fell below $44,000 while Nasdaq’s options on BlackRock’s Bitcoin ETF were closed - CryptoSlate",
+     "source": "CryptoSlate",
+     "date": "Tue, 15 Dec 2026 15:00:10 GMT"
+    },
+    {
+     "titre": "U.S. spot bitcoin ETFs saw $293.10 million in o... - Pluang",
+     "source": "Pluang",
+     "date": "Tue, 15 Dec 2026 14:55:57 GMT"
+    },
+    {
+     "titre": "Bitcoin ETFs Lose $293M, Erasing Over Half of Last Week’s Inflows - Bitcoin News",
+     "source": "Bitcoin News",
+     "date": "Tue, 15 Dec 2026 14:41:15 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 1.13,
+   "pic_couverture": 0.79,
    "reference": "7 j",
-   "titres_6h": 10,
-   "titres_24h": 62,
-   "escalade": 13,
+   "titres_6h": 7,
+   "titres_24h": 64,
+   "escalade": 15,
    "apaisement": 6,
-   "ton": 0.3,
+   "ton": 0.36,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Xi and Trump clash over tariffs at G20, but both have reasons to stay closely engaged: Analysts - 联合早报",
+     "source": "联合早报",
+     "date": "Tue, 15 Dec 2026 14:33:21 GMT"
+    },
     {
      "titre": "India weighs copper producers’ requests for import tariffs, source and documents say - Mining.com",
      "source": "Mining.com",
@@ -160,11 +186,6 @@
      "titre": "‘Bonkers’: China criticises the US’ tariffs and restrictive trade - News24",
      "source": "News24",
      "date": "Tue, 15 Dec 2026 11:54:37 GMT"
-    },
-    {
-     "titre": "Could Trump’s India, Vietnam trade deals put pressure on China? - South China Morning Post",
-     "source": "South China Morning Post",
-     "date": "Tue, 15 Dec 2026 11:30:09 GMT"
     }
    ],
    "source": "Google News"
@@ -771,6 +792,10 @@
    {
     "t": 1797345978565,
     "c6": 22
+   },
+   {
+    "t": 1797348676443,
+    "c6": 22
    }
   ],
   "XAUUSD": [
@@ -1372,6 +1397,10 @@
    },
    {
     "t": 1797345978565,
+    "c6": 9
+   },
+   {
+    "t": 1797348676443,
     "c6": 9
    }
   ],
@@ -1975,6 +2004,10 @@
    {
     "t": 1797345978565,
     "c6": 0
+   },
+   {
+    "t": 1797348676443,
+    "c6": 0
    }
   ],
   "GER40": [
@@ -2577,6 +2610,10 @@
    {
     "t": 1797345978565,
     "c6": 12
+   },
+   {
+    "t": 1797348676443,
+    "c6": 13
    }
   ],
   "BTCUSD": [
@@ -3179,6 +3216,10 @@
    {
     "t": 1797345978565,
     "c6": 0
+   },
+   {
+    "t": 1797348676443,
+    "c6": 28
    }
   ],
   "AUDUSD": [
@@ -3781,6 +3822,10 @@
    {
     "t": 1797345978565,
     "c6": 10
+   },
+   {
+    "t": 1797348676443,
+    "c6": 7
    }
   ]
  }
