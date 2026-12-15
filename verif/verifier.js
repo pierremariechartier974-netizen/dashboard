@@ -156,13 +156,27 @@ process.argv[2]=require('fs').readFileSync('veille_sig.json','utf8');require('./
     for (const f of ['signals/executions.json', 'signals/executions_ct.json']) try { fs.unlinkSync(path.join(TMP, f)); } catch (e) { }
     const P2 = `const O=x=>D>0?${hi}+x*W:${lo}-x*W,I=y=>D>0?${hi}-y*W:${lo}+y*W;const P=j=>j<0?O(0.3):j<=10?I(0.5*j/10):j<=20?O(0.6*(j-10)/10):j<=40?O(0.6):j<=45?I(0.3*(j-40)/5):j<=47?I(0.3):O(0.15*(j-47));`;
     fs.writeFileSync(path.join(TMP, 'veille_hook2.js'), vhook.replace(/const P=j=>[^;]*;/, P2).replace(/SW=jj===14/, 'SW=false'));
-    try { execFileSync(process.execPath, ['veille_hook2.js'], { cwd: TMP, env: { ...process.env, TELEGRAM_TOKEN: '', CAPITAL_API_KEY: 'a', CAPITAL_IDENTIFIER: 'b', CAPITAL_API_PASSWORD: 'c', VERIF_SANS_KZ: '1' }, stdio: 'pipe', timeout: 60000 }); }
+    try { execFileSync(process.execPath, ['veille_hook2.js'], { cwd: TMP, env: { ...process.env, TELEGRAM_TOKEN: '', CAPITAL_API_KEY: 'a', CAPITAL_IDENTIFIER: 'b', CAPITAL_API_PASSWORD: 'c', VERIF_SANS_KZ: '1', VERIF_ENTREE: 'rejet_m15' }, stdio: 'pipe', timeout: 60000 }); }
     catch (e) { check('veille rejet M15 sans erreur', false, String(e.stderr || e.message).slice(0, 200)); }
     const MSG2 = fs.existsSync(path.join(TMP, 'messages.txt')) ? fs.readFileSync(path.join(TMP, 'messages.txt'), 'utf8') : '';
     const buy2 = MSG2.split('---').find(m => /BUY NOW|SELL NOW/.test(m)) || '';
     check('entrée rejet M15 + pullback : signal envoyé au retour du prix sur l\'ordre limite', !!buy2 && !/parti sans pullback/.test(MSG2.split('---').find(m => /NOW/.test(m)) || ''), (MSG2.split('\n')[0] || 'aucun message').slice(0, 160));
     const ORD2 = fs.existsSync(path.join(TMP, 'ordres.txt')) ? fs.readFileSync(path.join(TMP, 'ordres.txt'), 'utf8').trim().split('\n').map(l => JSON.parse(l)) : [];
     check('entrée rejet M15 + pullback : ordres passés avec le stop de zone', ORD2.length >= 2 && ORD2.every(o => Math.abs(o.stopLevel - S.stop) < Math.abs(S.stop) * 2e-4 + 0.02), JSON.stringify(ORD2.map(o => o.stopLevel)) + ' / stop ' + S.stop);
+    /* 3e veille simulée : entrée « rejet M15 confirmé » (règle active du 15/12 après-midi) — rejet de la zone en M15, puis M15 suivante au-delà du plus haut du rejet */
+    for (const f of ['messages.txt', 'ordres.txt', 'signals/executions.json', 'signals/executions_ct.json']) try { fs.unlinkSync(path.join(TMP, f)); } catch (e) { }
+    try { fs.rmSync(path.join(TMP, 'signals/confirmes'), { recursive: true, force: true }); } catch (e) { }
+    const P3 = `const O=x=>D>0?${hi}+x*W:${lo}-x*W,I=y=>D>0?${hi}-y*W:${lo}+y*W;const P=j=>j<0?O(0.3):j<=5?I(0.5*j/5):j<=22?I(0.5):j<=26?O(0.6*(j-22)/4):O(0.6+0.05*(j-26));`;
+    fs.writeFileSync(path.join(TMP, 'veille_hook3.js'), vhook.replace(/const P=j=>[^;]*;/, P3).replace(/SW=jj===14/, 'SW=jj===10'));
+    try { execFileSync(process.execPath, ['veille_hook3.js'], { cwd: TMP, env: { ...process.env, TELEGRAM_TOKEN: '', CAPITAL_API_KEY: 'a', CAPITAL_IDENTIFIER: 'b', CAPITAL_API_PASSWORD: 'c', VERIF_SANS_KZ: '1' }, stdio: 'pipe', timeout: 60000 }); }
+    catch (e) { check('veille rejet M15 confirmé sans erreur', false, String(e.stderr || e.message).slice(0, 200)); }
+    const MSG3 = fs.existsSync(path.join(TMP, 'messages.txt')) ? fs.readFileSync(path.join(TMP, 'messages.txt'), 'utf8') : '';
+    const buy3 = MSG3.split('---').find(m => /BUY NOW|SELL NOW/.test(m)) || '';
+    check('règle active : entrée « rejet M15 confirmé »', (RULES.entree || {}).mode === 'rejet_m15_confirme' && JSON.stringify((RULES.entree || {}).sans_asie_utc) === '[0,7]', JSON.stringify(RULES.entree));
+    check('entrée rejet M15 confirmé : signal envoyé, marqué « Confirmé en M15 »', /Confirmé en M15/.test(buy3), (MSG3.split('\n')[0] || 'aucun message').slice(0, 160));
+    const ORD3 = fs.existsSync(path.join(TMP, 'ordres.txt')) ? fs.readFileSync(path.join(TMP, 'ordres.txt'), 'utf8').trim().split('\n').filter(Boolean).map(l => JSON.parse(l)) : [];
+    check('entrée rejet M15 confirmé : ordres passés avec le stop de zone', ORD3.length >= 2 && ORD3.every(o => Math.abs(o.stopLevel - S.stop) < Math.abs(S.stop) * 2e-4 + 0.02), JSON.stringify(ORD3.map(o => o.stopLevel)) + ' / stop ' + S.stop);
+    check('session asiatique : pas d\'entrée entre 4 h et 11 h (La Réunion)', /sans_asie_utc/.test(V) && /getUTCHours\(\)/.test(V) && /session asiatique/.test(V));
   }
 }
 
@@ -171,7 +185,7 @@ check('OPR : source, cibles et liquidité transmises à la veille', /Object\.ass
 check('zone : obstacles transmis à la veille', /obstacles: \[\.\.\.sd\.zones/.test(SC));
 
 /* ---------- bilan ---------- */
-fs.rmSync(TMP, { recursive: true, force: true });
+if (!process.env.GARDER) fs.rmSync(TMP, { recursive: true, force: true });
 /* règle IV haute (14/12) : sortie complète à 3R, break-even à 1R, hors contre-tendance ; IV rafraîchie par la boucle */
 { const BL = lire('scan_boucle.sh');
   check('IV haute : règle présente dans la veille (3R, BE 1R)', /ivHaute\(S\.symbole\)/.test(V) && /IVH && SUIVI && !CONTRE\) \{ BE_R = 1; TP1_PART = 0; CIB = \[\{ p: \+\(e \+ dir \* 3 \* risk\)/.test(V), 'bloc IV absent ou modifié');

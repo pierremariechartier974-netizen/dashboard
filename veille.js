@@ -164,6 +164,21 @@ function rejetM15(B, from, deja) {
       return { t15: c.t, iC, close: c.c, ext: ex }; } }
   return null;
 }
+/* rejet M15 CONFIRMÉ (règle du 15/12 après-midi, étude 12 mois × 3 échantillons : +0,19R/trade hors Asie, positif sur les 3) :
+   1re bougie M15 qui touche la zone et clôture de nouveau hors de la zone dans le sens du trade, puis une bougie M15 suivante
+   qui clôture au-delà de l'extrême de cette bougie de rejet (au-dessus de son plus haut pour un achat). Entrée au marché, stop zone. */
+function confirmeM15(B, from) {
+  const Z = S.zone || ideal0(); if (!Z) return null;
+  const last = B[B.length - 1].t, M = resample(B.slice(Math.max(0, from - 15)), 15).filter(c => c.t + 15 * 6e4 <= last + 6e4);
+  let rj = null;
+  for (const c of M) { if (c.t + 15 * 6e4 <= B[from].t) continue;
+    if (rj && c.t > rj.t && (dir > 0 ? c.c > rj.h : c.c < rj.l)) { const iC = B.findIndex(b => b.t >= c.t + 14 * 6e4); if (iC < 0) return null;
+      let ex = null; for (let i = from; i <= iC; i++) ex = ex == null ? (dir < 0 ? B[i].h : B[i].l) : (dir < 0 ? Math.max(ex, B[i].h) : Math.min(ex, B[i].l));
+      return { t15: c.t, iC, close: c.c, ext: ex, rejet: rj.t }; }
+    const touche = dir < 0 ? c.h >= Z[0] : c.l <= Z[1], rejette = dir < 0 ? c.c < Z[0] && c.c < c.o : c.c > Z[1] && c.c > c.o;
+    if (!rj && touche && rejette) rj = c; }
+  return null;
+}
 function ideal0() { return null; }
 
 (async () => {
@@ -171,7 +186,7 @@ function ideal0() { return null; }
   if (!ticker) return console.error('Signal invalide');
   const r0 = Math.abs(S.entree - S.stop), ideal = S.zone && S.fvg ? [Math.min(S.zone[0], S.fvg[0]), Math.max(S.zone[1], S.fvg[1])] : S.zone || S.fvg || (dir < 0 ? [S.entree, S.entree + 0.35 * r0] : [S.entree - 0.35 * r0, S.entree]), src = S.zone ? 'zone complète' : S.fvg ? 'FVG M5' : S.type === 'OR' ? 'autour du 50 % de l\'OPR' : 'zone du signal', risk0 = Math.abs(S.entree - S.stop), nm = NAME[S.symbole] || S.symbole;
   console.error('[veille]', nm, S.sens, 'zone', ideal, src);
-  let inZone = -1, said = false, last = 0, k = 0, parti = false, POOLWAIT = null, attFvg = false, PB = null, PBfait = 0;
+  let inZone = -1, said = false, last = 0, k = 0, parti = false, POOLWAIT = null, attFvg = false, PB = null, PBfait = 0, CONFfait = 0;
   /* mode d'entrée (signals/rules.json → entree) : « rejet_m15 » = rejet M15 + ordre limite (pullback) ; « choch_m1 » = ancien mode CHoCH M1 (+ FVG M5 en mode qualité) */
   let ENTREE = { mode: 'rejet_m15', pullback: 0.5, stop: 'zone', validite_min: 60 }; try { ENTREE = { ...ENTREE, ...(JSON.parse(fs.readFileSync(path.join('signals', 'rules.json'), 'utf8')).entree || {}) }; } catch (e) { }
   if (process.env.VERIF_ENTREE) ENTREE.mode = process.env.VERIF_ENTREE; /* contrôle automatique uniquement */
@@ -196,7 +211,15 @@ function ideal0() { return null; }
       /* gestion de la liquidité collée au stop (choisie par le backtest) : en mode « attendre le sweep », pas de signal tant que la liquidité n'est pas prise */
       const sweepOk = !POOLWAIT || B.slice(inZone).some(b => dir > 0 ? b.l < POOLWAIT.p : b.h > POOLWAIT.p);
       let c1 = null;
-      if (ENTREE.mode === 'rejet_m15' && S.zone) {
+      if (ENTREE.mode === 'rejet_m15_confirme' && S.zone) {
+        /* liquidité collée au stop en mode « attendre le sweep » : on attend le balayage puis une NOUVELLE confirmation M15 après celui-ci */
+        const debC = POOLWAIT ? Math.max(inZone, B.findIndex(b => dir > 0 ? b.l < POOLWAIT.p : b.h > POOLWAIT.p)) : inZone;
+        if (sweepOk && (!CONFfait || CONFfait <= debC)) { const r = confirmeM15(B, debC); if (r) { CONFfait = debC + 1;
+            const age = (B[B.length - 1].t - B[r.iC].t) / 6e4, ecart = Math.abs(B[B.length - 1].c - r.close), R1 = Math.abs(r.close - S.stop);
+            console.error(`[veille] rejet M15 (${new Date(r.rejet).toISOString().slice(11, 16)} UTC) confirmé par la M15 de ${new Date(r.t15).toISOString().slice(11, 16)} UTC (il y a ${age} min)`);
+            if (age <= 3 || ecart <= 0.3 * R1) c1 = { i: B.length - 1, extreme: r.ext, conf: true };
+            else await tg(`👀 ${nm} ${S.sens} : rejet M15 confirmé à ${new Date(r.t15 + 9e5).toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit', timeZone: 'Indian/Reunion' })} mais le prix est déjà loin de la clôture de confirmation (${fmt(r.close)}). Le bot ne court pas après le prix.` + planManuel(B[B.length - 1].c, S.stop, dir)); } }
+      } else if (ENTREE.mode === 'rejet_m15' && S.zone) {
         if (!PB && sweepOk) { const r = rejetM15(B, inZone, PBfait); if (r) { const lim = r.ext + (r.close - r.ext) * ENTREE.pullback;
             PB = { ...r, lim, expire: r.t15 + 15 * 6e4 + ENTREE.validite_min * 6e4, alerte: false };
             console.error(`[veille] rejet M15 (${new Date(r.t15).toISOString().slice(11, 16)} UTC) : ordre limite à ${fmt(lim)}, valable ${ENTREE.validite_min} min`); } }
@@ -213,7 +236,7 @@ function ideal0() { return null; }
         const B3 = resample(B.slice(inZone), 3), c3 = choch(B3, 0), B5 = resample(B.slice(inZone), 5), c5 = choch(B5, 0);
         const rng = B.slice(-30).map(b => b.h - b.l).sort((a, b) => a - b)[15] || risk0 * 0.05;
         let e = c1.pb ? c1.lim : B[c1.i].c;
-        let sl = c1.pb && ENTREE.stop === 'zone' ? S.stop : c1.extreme - dir * Math.max(rng * 0.5, risk0 * 0.05); if (dir < 0 ? sl > S.stop : sl < S.stop) sl = S.stop;
+        let sl = (c1.pb || c1.conf) && ENTREE.stop === 'zone' ? S.stop : c1.extreme - dir * Math.max(rng * 0.5, risk0 * 0.05); if (dir < 0 ? sl > S.stop : sl < S.stop) sl = S.stop;
         /* liquidité non prise juste au-delà du stop (bas/haut asiatique, PDH/PDL, equal lows/highs…) */
         let noteLiq = '';
         if (S.liq && S.atr && !POOLWAIT) {
@@ -258,7 +281,7 @@ function ideal0() { return null; }
           /* avec la gestion « suivi », seuls les trades contre la structure H4 restent perdants (−0,67 R) : on les écarte ;
              contre l'EMA200, liquidité collée ou flux contraire restent positifs (+0,2 à +0,4 R) : pris à 0,5 % de risque */
           if (V0.htf_contre && !CONTRE_ACTIF) { await tg(`Pas de signal · ${nm} ${S.sens} : confirmé en M1 mais contre la structure H4 (contre-tendance coupée par l'apprentissage : négative sur 30 trades). Trade écarté.` + planManuel(e, sl, dir)); return; }
-          const fvg5 = c1.pb || B5.some((b, i) => i >= 2 && (dir > 0 ? B5[i - 2].h < b.l : B5[i - 2].l > b.h)); /* rejet M15 + pullback : pas d'exigence de FVG M5 (étude 12 mois) */
+          const fvg5 = c1.pb || c1.conf || B5.some((b, i) => i >= 2 && (dir > 0 ? B5[i - 2].h < b.l : B5[i - 2].l > b.h)); /* rejet M15 + pullback : pas d'exigence de FVG M5 (étude 12 mois) */
           if (!fvg5) { if (!attFvg) { attFvg = true; console.error('[veille] CHoCH M1 sans FVG M5 : attente'); } continue; }
         }
         e = +e.toFixed(d); sl = +sl.toFixed(d);
@@ -306,11 +329,14 @@ function ideal0() { return null; }
         /* règle du 15/12 : pas d'entrée dans les 15 min qui précèdent une kill zone (Londres 11 h, New York 16 h, heure de La Réunion) */
         { const kz = process.env.VERIF_SANS_KZ ? null : require('./engine.js').killzones(Date.now()).avant; /* heure d'hiver / d'été gérée (Londres 8 h locale = 12 h La Réunion en hiver) */
           if (kz) { await tg(`Pas de signal · ${nm} ${S.sens} : confirmé en M1, mais la kill zone de ${kz.nom} ouvre dans ${kz.dans} min. Trade écarté.` + planManuel(e, sl, dir)); return; } }
+        /* règle du 15/12 : pas d'entrée pendant la session asiatique (0 h - 7 h UTC = 4 h - 11 h La Réunion) : −0,11R/trade sur 12 mois */
+        { const SA = ENTREE.sans_asie_utc, h = new Date().getUTCHours();
+          if (!process.env.VERIF_SANS_KZ && Array.isArray(SA) && h >= SA[0] && h < SA[1]) { await tg(`Pas de signal · ${nm} ${S.sens} : confirmé, mais en session asiatique (pas d'entrée entre ${(SA[0] + 4) % 24} h et ${(SA[1] + 4) % 24} h, heure de La Réunion). Trade écarté.` + planManuel(e, sl, dir)); return; } }
         const LJ = limiteJour(RF.facteur);
         if (LJ.bloque) { await tg(`⛔ ${nm} ${S.sens} confirmé en M1, mais PAS DE SIGNAL : limite de perte du jour.\nBilan du jour ${LJ.perte.toFixed(1).replace('.', ',')} %, risque encore ouvert ${String(LJ.ouvert).replace('.', ',')} % : ce trade pourrait faire dépasser −2,5 %. Plus de trade aujourd'hui, compteur remis à zéro à minuit.`); return; }
         const lotBase = lots && S.usd ? lots * (5000 / 100) / S.usd * RF.facteur : null; /* spread non déduit (pris en compte seulement au break-even) (pas de prime de stop garanti) */
         await tg([`${dir > 0 ? '🟢🟢 BUY NOW' : '🔴🔴 SELL NOW'} · ${S.symbole} · ${lotBase ? lotBase.toFixed(lotBase < 1 ? 3 : 2) + ' lot' : ''}${CONTRE ? ' · ⚠️ CONTRE-TENDANCE' : ''}`,
-          `${nm} : ${dir > 0 ? 'ACHÈTE' : 'VENDS'} MAINTENANT à ≈ ${fmt(e)} · stop ${fmt(sl)}${lotBase ? ` (taille pour Alpine 5 000 $, ${String(RF.facteur).replace('.', ',')} % de risque)` : ''}`, 'Confirmé en M1', '',
+          `${nm} : ${dir > 0 ? 'ACHÈTE' : 'VENDS'} MAINTENANT à ≈ ${fmt(e)} · stop ${fmt(sl)}${lotBase ? ` (taille pour Alpine 5 000 $, ${String(RF.facteur).replace('.', ',')} % de risque)` : ''}`, c1.conf ? 'Confirmé en M15 (rejet de la zone puis clôture au-delà)' : 'Confirmé en M1', '',
           `Entrée ≈ ${fmt(e)}`, `Stop ${fmt(sl)} (écart ${fmt(risk)})`,
 ...(SUIVI && CONTRE ? [CONTRE.sens ? `⚠️ Trade CONTRE la ${CONTRE.sens.toLowerCase()} en cours sur cet actif (stop ${fmt(CONTRE.stop_courant ?? CONTRE.stop)}) : on ne la ferme pas, on sécurise vite celui-ci` : `⚠️ CONTRE-TENDANCE (structure H4 contraire) : trade plus risqué, on sécurise vite`, `• TP1 ${fmt(e + dir * risk)} (1R) : fermer 50 % et stop au break-even`, `• reste : TP à ${fmt(CIB[0].p)} (${CIB[0].n}, ${String(CIB[0].rr).replace('.', ',')}R)`] : []),
 ...(SUIVI && !CONTRE && IVH ? [`🌪️ Volatilité implicite haute (IV ${IVH.iv.toFixed(0)} % contre ${IVH.med.toFixed(0)} % habituellement, mouvement attendu ±${(IVH.iv / 19).toFixed(1)} % sur la journée) : gestion courte`, `• à 1R (${fmt(e + dir * risk)}) : stop au break-even`, `• TP ${fmt(e + dir * 3 * risk)} (3R) : tout fermer`] : []),
