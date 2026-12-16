@@ -206,5 +206,74 @@
   "clos": 1797356299106,
   "r": -1,
   "note": "corrigé le 15/12 : stoppé (−1R) ; le « 1R atteint » venait de l'ancienne version du module, encore en route jusqu'à 21h41"
+ },
+ {
+  "id": "1797410520000|ACHAT",
+  "t": 1797410592083,
+  "sens": "ACHAT",
+  "dir": 1,
+  "e": 3665.83,
+  "sl": 3660.5,
+  "r1": 3671.08,
+  "r5": 3692.24,
+  "mur": 3711.805,
+  "fin": 1797439392083,
+  "jambes": [
+   {
+    "nom": "1R",
+    "part": 0.2,
+    "taille": 18.46,
+    "tp": 3671.08,
+    "dealId": "00000000-7b1d-ac6e-04a5-00050055311e",
+    "niveau": 3665.83,
+    "garanti": true,
+    "ferme": 1797411981329,
+    "prix_sortie": 3660.35
+   },
+   {
+    "nom": "5R",
+    "part": 0.5,
+    "taille": 46.15,
+    "tp": 3692.24,
+    "dealId": "00000000-7b1d-ac7e-04a5-00050055311e",
+    "niveau": 3665.88,
+    "garanti": true,
+    "ferme": 1797411981329,
+    "prix_sortie": 3660.35
+   },
+   {
+    "nom": "mur",
+    "part": 0.30000000000000004,
+    "taille": 27.69,
+    "tp": 3711.8,
+    "dealId": "00000000-7b1d-ac8d-04a5-00050055311e",
+    "niveau": 3666.31,
+    "garanti": true,
+    "ferme": 1797411981329,
+    "prix_sortie": 3660.35
+   }
+  ],
+  "be": false,
+  "tp5": false,
+  "maxFav": 0.5708884688090703,
+  "zone": {
+   "type": "demand",
+   "tf": "M15",
+   "lo": 3661.605,
+   "hi": 3667.04,
+   "ne": 1797293700000,
+   "flip": true,
+   "bos": 873,
+   "touch": null,
+   "casse": null,
+   "maxAge": 1797552900000
+  },
+  "nconf": 3,
+  "risque": 488.32,
+  "taille": 92.3,
+  "spread": 0.5,
+  "R": 5.29,
+  "clos": 1797411981329,
+  "r": -1
  }
 ]
