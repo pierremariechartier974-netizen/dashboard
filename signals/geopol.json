@@ -1,18 +1,23 @@
 {
- "le": 1797421211461,
+ "le": 1797423669573,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.92,
+   "pic_couverture": 0.78,
    "reference": "7 j",
-   "titres_6h": 13,
-   "titres_24h": 96,
+   "titres_6h": 11,
+   "titres_24h": 98,
    "escalade": 9,
    "apaisement": 1,
-   "ton": 0.3,
+   "ton": 0.38,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "16 Oil Companies Face Senate Sanctions over Appearance Failure - Voice of Nigeria",
+     "source": "Voice of Nigeria",
+     "date": "Wed, 16 Dec 2026 12:06:28 GMT"
+    },
     {
      "titre": "Fifteen years after oil strike shootings: we need to know the truth - https://labourhub.org.uk/",
      "source": "https://labourhub.org.uk/",
@@ -27,11 +32,6 @@
      "titre": "Iranian Navy says oil tanker catches fire after striking mine in restricted zone near Strait of Hormuz - İlke Haber Ajansı",
      "source": "İlke Haber Ajansı",
      "date": "Wed, 16 Dec 2026 09:07:10 GMT"
-    },
-    {
-     "titre": "Oil Rebounds After Tuesday’s Losses Amid Gulf Shipping Threats - WSJ",
-     "source": "WSJ",
-     "date": "Wed, 16 Dec 2026 09:07:00 GMT"
     }
    ],
    "source": "Google News"
@@ -39,15 +39,25 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "élevé",
-   "pic_couverture": 2.03,
+   "pic_couverture": 2.15,
    "reference": "7 j",
-   "titres_6h": 17,
-   "titres_24h": 57,
-   "escalade": 16,
+   "titres_6h": 18,
+   "titres_24h": 52,
+   "escalade": 10,
    "apaisement": 6,
-   "ton": 0.37,
-   "sens_probable": 1,
+   "ton": 0.17,
+   "sens_probable": 0,
    "titres": [
+    {
+     "titre": "CEO update: Taking the long view - Gard.no",
+     "source": "Gard.no",
+     "date": "Wed, 16 Dec 2026 11:45:41 GMT"
+    },
+    {
+     "titre": "War risk cover is turning trade routes into coverage gaps - Insurance Business",
+     "source": "Insurance Business",
+     "date": "Wed, 16 Dec 2026 11:40:26 GMT"
+    },
     {
      "titre": "Review 2026: European defence stocks split after a year of war and rearmament - Invezz",
      "source": "Invezz",
@@ -57,16 +67,6 @@
      "titre": "Shipping Sanctions Compliance Italy: An Operating Model for Owners and Finance Teams - Global Advisory Experts",
      "source": "Global Advisory Experts",
      "date": "Wed, 16 Dec 2026 10:50:40 GMT"
-    },
-    {
-     "titre": "Risk check: Hong Kong, Singapore businesses see geopolitics as top 2027 threat - South China Morning Post",
-     "source": "South China Morning Post",
-     "date": "Wed, 16 Dec 2026 10:00:11 GMT"
-    },
-    {
-     "titre": "Brazilian president accuses US of becoming a ‘safe haven for criminals’, calls on Washington to end Iran war - Middle East Monitor",
-     "source": "Middle East Monitor",
-     "date": "Wed, 16 Dec 2026 09:38:00 GMT"
     }
    ],
    "source": "Google News"
@@ -77,31 +77,31 @@
    "pic_couverture": 1.03,
    "reference": "7 j",
    "titres_6h": 35,
-   "titres_24h": 73,
-   "escalade": 39,
+   "titres_24h": 65,
+   "escalade": 32,
    "apaisement": 8,
-   "ton": 0.53,
+   "ton": 0.47,
    "sens_probable": 0,
    "titres": [
     {
      "titre": "EXCLUSIVE: Zelenskiy says he would step down if it meant Russia would end the war - Reuters",
      "source": "Reuters",
-     "date": "Wed, 16 Dec 2026 11:31:18 GMT"
+     "date": "Wed, 16 Dec 2026 12:15:23 GMT"
     },
     {
-     "titre": "Ukraine updates: Kushner hails record prisoner swap after Russian strikes kill at least seven in Kyiv - DW.com",
-     "source": "DW.com",
-     "date": "Wed, 16 Dec 2026 11:30:16 GMT"
+     "titre": "Russian Recruitment Network Used AI to Lure Foreigners Into Ukraine War: Anthropic - The Defense Post",
+     "source": "The Defense Post",
+     "date": "Wed, 16 Dec 2026 11:55:20 GMT"
     },
     {
-     "titre": "Trump envoys go to Belarus to see major Russia-Ukraine prisoner exchange - KTVN",
-     "source": "KTVN",
-     "date": "Wed, 16 Dec 2026 11:23:30 GMT"
+     "titre": "US is giving 'a stage to a war criminal,' Kyiv School of Economics president says - Euronews",
+     "source": "Euronews",
+     "date": "Wed, 16 Dec 2026 11:50:31 GMT"
     },
     {
-     "titre": "Symposium on Propaganda for War: Caging Minds - Militarised Indoctrination as a Legal Wrong - Opinio Juris",
-     "source": "Opinio Juris",
-     "date": "Wed, 16 Dec 2026 11:02:18 GMT"
+     "titre": "Russia urges Israel’s new government to maintain ‘balanced’ stance on Ukraine war - Ynetnews",
+     "source": "Ynetnews",
+     "date": "Wed, 16 Dec 2026 11:50:09 GMT"
     }
    ],
    "source": "Google News"
@@ -109,15 +109,25 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 1.2,
+   "pic_couverture": 1.51,
    "reference": "7 j",
-   "titres_6h": 12,
-   "titres_24h": 58,
-   "escalade": 7,
-   "apaisement": 1,
-   "ton": 0.29,
+   "titres_6h": 15,
+   "titres_24h": 56,
+   "escalade": 9,
+   "apaisement": 2,
+   "ton": 0.33,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Government opens energy session with gaffes as Vetëvendosje’s Fejza compares Kosovo with France, Italy and Spain - Nacionale",
+     "source": "Nacionale",
+     "date": "Wed, 16 Dec 2026 11:14:36 GMT"
+    },
+    {
+     "titre": "More than 1,000 Russian soldiers set to return home as exchange continues today - dukagjini.com",
+     "source": "dukagjini.com",
+     "date": "Wed, 16 Dec 2026 10:32:17 GMT"
+    },
     {
      "titre": "Gomel: Russia And Ukraine Exchange Prisoners Of War #Gallery - Social News XYZ",
      "source": "Social News XYZ",
@@ -127,32 +137,32 @@
      "titre": "Getting the price right꞉ how tax changes help EU households electrify and lower bills - Ember Energy",
      "source": "Ember Energy",
      "date": "Wed, 16 Dec 2026 10:27:55 GMT"
-    },
-    {
-     "titre": "'Are We Not Already At War?’ Lawyer Ejiofor Questions Tinubu Govt As Nigeria Ranks World’s Second-Deadliest Conflict Zone After Ukraine - Sahara Reporters",
-     "source": "Sahara Reporters",
-     "date": "Wed, 16 Dec 2026 10:12:20 GMT"
-    },
-    {
-     "titre": "BRET STEPHENS: 2027 will be Europe’s crucible year - Northwest Arkansas Democrat-Gazette",
-     "source": "Northwest Arkansas Democrat-Gazette",
-     "date": "Wed, 16 Dec 2026 09:48:00 GMT"
     }
    ],
    "source": "Google News"
   },
   "BTCUSD": {
    "nom": "BTC",
-   "niveau": "élevé",
-   "pic_couverture": 1.85,
+   "niveau": "normal",
+   "pic_couverture": 1.5,
    "reference": "7 j",
-   "titres_6h": 37,
-   "titres_24h": 95,
-   "escalade": 5,
-   "apaisement": 0,
-   "ton": 0.08,
+   "titres_6h": 30,
+   "titres_24h": 97,
+   "escalade": 8,
+   "apaisement": 1,
+   "ton": 0.13,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "SEC Issues Landmark No-Action Letter for WisdomTree’s Tokenized ETF Shares - CCN.com",
+     "source": "CCN.com",
+     "date": "Wed, 16 Dec 2026 11:47:16 GMT"
+    },
+    {
+     "titre": "Franklin Templeton Picks XRP Ledger for New Fund With $500 Minimum - Bitcoin News",
+     "source": "Bitcoin News",
+     "date": "Wed, 16 Dec 2026 11:40:31 GMT"
+    },
     {
      "titre": "$737 Million Exited from Bitcoin ETFs in Three Sessions - Cryptonews.net",
      "source": "Cryptonews.net",
@@ -162,16 +172,6 @@
      "titre": "Metaplanet appoints Forvis Mazars Japan as temporary auditor after regulator sanctions previous firm - Cryptonews.net",
      "source": "Cryptonews.net",
      "date": "Wed, 16 Dec 2026 11:23:30 GMT"
-    },
-    {
-     "titre": "Could Tornado Cash sanctions reversal change Storm’s legal fight? - Cryptopolitan",
-     "source": "Cryptopolitan",
-     "date": "Wed, 16 Dec 2026 10:52:43 GMT"
-    },
-    {
-     "titre": "Why is the crypto market struggling to regain ground? - FXStreet",
-     "source": "FXStreet",
-     "date": "Wed, 16 Dec 2026 10:28:09 GMT"
     }
    ],
    "source": "Google News"
@@ -179,15 +179,36 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 0.68,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 6,
+   "titres_24h": 40,
+   "escalade": 8,
+   "apaisement": 1,
+   "ton": 0.35,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "China Enters 2027 In Stronger Position As Trade Disputes With US Continue - Arise News",
+     "source": "Arise News",
+     "date": "Wed, 16 Dec 2026 11:04:02 GMT"
+    },
+    {
+     "titre": "G20 leaders diverge from Trump before he dines with Xi - Reuters",
+     "source": "Reuters",
+     "date": "Wed, 16 Dec 2026 10:28:41 GMT"
+    },
+    {
+     "titre": "China enters 2027 with upper hand as US trade tensions rumble on - Reuters",
+     "source": "Reuters",
+     "date": "Wed, 16 Dec 2026 09:24:23 GMT"
+    },
+    {
+     "titre": "How To Export To China Duty-Free: 7 Simple Steps For Nigerians - Brand Spur - Brand Spur",
+     "source": "Brand Spur",
+     "date": "Wed, 16 Dec 2026 08:21:09 GMT"
+    }
+   ],
    "source": "Google News"
   }
  },
@@ -904,6 +925,10 @@
    {
     "t": 1797421211461,
     "c6": 13
+   },
+   {
+    "t": 1797423669573,
+    "c6": 11
    }
   ],
   "XAUUSD": [
@@ -1618,6 +1643,10 @@
    {
     "t": 1797421211461,
     "c6": 17
+   },
+   {
+    "t": 1797423669573,
+    "c6": 18
    }
   ],
   "EURUSD": [
@@ -2331,6 +2360,10 @@
    },
    {
     "t": 1797421211461,
+    "c6": 35
+   },
+   {
+    "t": 1797423669573,
     "c6": 35
    }
   ],
@@ -3046,6 +3079,10 @@
    {
     "t": 1797421211461,
     "c6": 12
+   },
+   {
+    "t": 1797423669573,
+    "c6": 15
    }
   ],
   "BTCUSD": [
@@ -3760,6 +3797,10 @@
    {
     "t": 1797421211461,
     "c6": 37
+   },
+   {
+    "t": 1797423669573,
+    "c6": 30
    }
   ],
   "AUDUSD": [
@@ -4474,6 +4515,10 @@
    {
     "t": 1797421211461,
     "c6": 0
+   },
+   {
+    "t": 1797423669573,
+    "c6": 6
    }
   ]
  }
