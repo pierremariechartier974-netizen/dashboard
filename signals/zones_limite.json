@@ -396,5 +396,73 @@
   "annonces": [],
   "fin_veille": 1797408000000,
   "eurusd": 1.07481
+ },
+ {
+  "cle": "USOIL|-1|76.23",
+  "t": 1797417923601,
+  "symbole": "USOIL",
+  "sens": "VENTE",
+  "zone": [
+   76.23,
+   76.82
+  ],
+  "stop": 76.86,
+  "epic": "OIL_CRUDE",
+  "etoiles": 4,
+  "variables": {
+   "vpin_eleve": 0,
+   "flux_aligne": 0,
+   "flux_contre": 0,
+   "zone_h4": 0,
+   "zone_h1_h4": 0,
+   "zone_fraiche": 0,
+   "zone_fvg": 0,
+   "zone_fib": 1,
+   "htf_aligne": 1,
+   "htf_contre": 0,
+   "ema50_h1_aligne": 1,
+   "ema200_h1_aligne": 1,
+   "inter_aligne": 1,
+   "inter_contre": 0,
+   "biais_macro_aligne": 0,
+   "gamma_confluence": 0,
+   "achat": 0,
+   "zone_flip": 0
+  },
+  "obstacles": [
+   {
+    "p": 74.99,
+    "n": "PDL"
+   },
+   {
+    "p": 75.18,
+    "n": "PWL"
+   },
+   {
+    "p": 75.45,
+    "n": "AL"
+   },
+   {
+    "p": 76.27,
+    "n": "demand M15",
+    "zone": 1,
+    "majeur": false
+   },
+   {
+    "p": 76.06,
+    "n": "demand M15",
+    "zone": 1,
+    "majeur": false
+   },
+   {
+    "p": 75.65,
+    "n": "demand M15",
+    "zone": 1,
+    "majeur": false
+   }
+  ],
+  "annonces": [],
+  "fin_veille": 1797458400000,
+  "eurusd": 1.0725
  }
 ]
