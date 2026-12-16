@@ -128,5 +128,7 @@
    "USOIL"
   ],
   "_note": "15/12 : test de l'entrée « ordre limite au bord de la zone » sur la démo Capital.com « Test ordre limit » uniquement (module limite/limite_live.js) ; aucun lien avec Alpine ni le compte « Account »"
- }
+ },
+ "manuelles_alertes": "minimal",
+ "_manuelles_alertes": "16/12 (Pierre) : positions manuelles = un seul message au passage de +1R ; restent les alertes de sécurité (sans stop / stop de secours, perte du jour proche de la limite). Mettre 'complet' pour revenir à toutes les alertes."
 }

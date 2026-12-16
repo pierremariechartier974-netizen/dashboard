@@ -182,6 +182,10 @@ async function surveillerManuelles(msgs) {
     const R = p.stop != null ? Math.abs(p.entree - p.stop) : null, perteStop = p.stop != null ? (p.entree - p.stop) * dir * p.unites * conv : null;
     const risquePct = perteStop != null && perteStop > 0 ? perteStop / p.solde * 100 : 0, rNow = R && P != null ? (P - p.entree) * dir / R : null;
     const tete = `👁️ ${p.nom} · ${nm} ${p.sens} manuel ${p.unites.toLocaleString('fr-FR')} unités @ ${fmt(p.entree, dg)}`;
+    /* demande de Pierre du 16/12 : positions manuelles = un seul message, au passage de +1R ; restent seulement les alertes de sécurité
+       (position sans stop / stop de secours, perte du jour proche de la limite Alpine) */
+    const MIN = (() => { try { return (JSON.parse(fs.readFileSync('execution.json', 'utf8')).manuelles_alertes || 'minimal') === 'minimal'; } catch (e) { return true; } })();
+    if (MIN) S.f.vue = S.f.vue || 1;
     if (!S.f.vue) { S.f.vue = 1;
       const L2 = [`${tete} · stop ${p.stop != null ? fmt(p.stop, dg) : 'AUCUN'} · TP ${p.tp != null ? fmt(p.tp, dg) : '—'}${p.stop != null ? ` · risque ${risquePct.toFixed(2).replace('.', ',')} %` : ''}`];
       if (X && X.sd) { const sd = X.sd, z = sd.zones.find(z => p.entree >= z.lo - 0.3 * a && p.entree <= z.hi + 0.3 * a);
@@ -201,18 +205,18 @@ async function surveillerManuelles(msgs) {
         try { await CTX.placerStop(p.compte, p.positionId, niv, p.tp); S.f.sl_place = now; msgs.push(`🛡️ ${tete} : stop de secours placé à ${fmt(niv, dg)}.${note}`); }
         catch (e) { msgs.push(`🚨 ${tete} : impossible de placer le stop de secours (${e.message}). Mets un stop toi-même.`); S.f.sl_place = now; } }
     }
-    if (risquePct > 1.2 && !S.f.risque) { S.f.risque = 1; msgs.push(`⚠️ ${tete} : risque au stop ${risquePct.toFixed(2).replace('.', ',')} % du compte (> 1 %).`); }
+    if (!MIN && risquePct > 1.2 && !S.f.risque) { S.f.risque = 1; msgs.push(`⚠️ ${tete} : risque au stop ${risquePct.toFixed(2).replace('.', ',')} % du compte (> 1 %).`); }
     /* paliers de gestion (suggestions, la position n'est pas touchée) */
-    if (rNow != null) for (const [seuil, cle, txt] of [[1, 'r1', 'pense à sécuriser'], [1.5, 'r15', 'break-even conseillé (ta règle : BE à 1,5R)'], [2, 'r2', 'TP1 conseillé : 25 % (ou 50 % si contre-tendance) et laisse courir le reste']])
+    if (rNow != null) for (const [seuil, cle, txt] of (MIN ? [[1, 'r1', 'pense à sécuriser (break-even)']] : [[1, 'r1', 'pense à sécuriser'], [1.5, 'r15', 'break-even conseillé (ta règle : BE à 1,5R)'], [2, 'r2', 'TP1 conseillé : 25 % (ou 50 % si contre-tendance) et laisse courir le reste']]))
       if (rNow >= seuil && !S.f[cle]) { S.f[cle] = 1; msgs.push(`📈 ${tete} : +${String(seuil).replace('.', ',')}R atteint (prix ${fmt(P, dg)}) → ${txt}.`); }
     /* annonce forte dans les 10 min (règle Alpine des ±5 min : la position manuelle n'est PAS fermée automatiquement) */
     const ann = (IN.annonces || []).find(e => e.imp === 'High' && p.sym && CFG[p.sym].curs.includes(e.cur) && e.t > now && e.t - now <= 10 * 6e4);
-    if (ann && S.f.annonce !== ann.t) { S.f.annonce = ann.t; msgs.push(`📰 ${tete} : annonce forte ${ann.cur} ${ann.title || ''} à ${new Date(ann.t).toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit', timeZone: 'Indian/Reunion' })}. Règle Alpine : rien d'ouvert ni de fermé à ±5 min. Ta position manuelle n'est pas fermée automatiquement.`); }
+    if (!MIN && ann && S.f.annonce !== ann.t) { S.f.annonce = ann.t; msgs.push(`📰 ${tete} : annonce forte ${ann.cur} ${ann.title || ''} à ${new Date(ann.t).toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit', timeZone: 'Indian/Reunion' })}. Règle Alpine : rien d'ouvert ni de fermé à ±5 min. Ta position manuelle n'est pas fermée automatiquement.`); }
     /* limite du jour proche (perte réalisée + perte latente) */
     const e = E[String(p.compte)], latente = P != null ? (P - p.entree) * dir * p.unites * conv : 0;
     if (e && e.debut) { const perte = (e.debut - p.solde - latente) / e.debut * 100; if (perte >= 2.2 && S.f.jour !== e.jour) { S.f.jour = e.jour; msgs.push(`🛑 ${p.nom} : perte du jour à ${perte.toFixed(2).replace('.', ',')} % (limite 3 %, blocage Alpine). Position ${nm} ${p.sens} encore ouverte.`); } }
     /* canal qui contredit la position */
-    for (const m of CANAUX.filter(m => m.actif === p.sym && m.type === 'signal' && m.sens && m.sens !== p.sens && m.t > (p.ouverte_t || now - 864e5)))
+    if (!MIN) for (const m of CANAUX.filter(m => m.actif === p.sym && m.type === 'signal' && m.sens && m.sens !== p.sens && m.t > (p.ouverte_t || now - 864e5)))
       if (!(S.f.canaux || []).includes(m.id)) { S.f.canaux = [...(S.f.canaux || []), m.id]; msgs.push(`📡 ${tete} : ⚠️ CONTREDIT par ${canalTxt(m)}`); }
   }
 }
