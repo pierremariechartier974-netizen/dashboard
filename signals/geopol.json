@@ -1,5 +1,5 @@
 {
- "le": 1797405070195,
+ "le": 1797407773064,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
@@ -7,12 +7,17 @@
    "pic_couverture": 0.56,
    "reference": "7 j",
    "titres_6h": 8,
-   "titres_24h": 95,
+   "titres_24h": 96,
    "escalade": 10,
    "apaisement": 3,
-   "ton": 0.28,
+   "ton": 0.25,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "IRGC says a non-compliant oil tanker caught fire east of the Strait of Hormuz - Newsquawk",
+     "source": "Newsquawk",
+     "date": "Wed, 16 Dec 2026 07:06:01 GMT"
+    },
     {
      "titre": "Iran's Army: Oil Tanker Catches Fire East of Strait of Hormuz - - WANA News Agency",
      "source": "WANA News Agency",
@@ -27,11 +32,6 @@
      "titre": "Iran Orders Military To Break US Naval Blockade, Security Chief Warns: Steps 'Already Underway' - Benzinga",
      "source": "Benzinga",
      "date": "Wed, 16 Dec 2026 05:41:52 GMT"
-    },
-    {
-     "titre": "Oil Holds Near Four-Month Low as Hormuz Flows Remain Resilient - Bloomberg",
-     "source": "Bloomberg",
-     "date": "Wed, 16 Dec 2026 05:04:00 GMT"
     }
    ],
    "source": "Google News"
@@ -53,34 +53,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.13,
+   "pic_couverture": 1.07,
    "reference": "7 j",
-   "titres_6h": 38,
-   "titres_24h": 94,
-   "escalade": 42,
+   "titres_6h": 36,
+   "titres_24h": 95,
+   "escalade": 39,
    "apaisement": 11,
-   "ton": 0.44,
+   "ton": 0.41,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Daily Update: Russia Loses 1,570 Troops, 563 Drones and 26 Armored Vehicles in One Day - UNITED24 Media",
+     "source": "UNITED24 Media",
+     "date": "Wed, 16 Dec 2026 07:44:16 GMT"
+    },
+    {
+     "titre": "Nearly 14,000 From Central Asia Killed In Russia's War On Ukraine, Leaked Data Shows - Radio Free Europe/Radio Liberty",
+     "source": "Radio Free Europe/Radio Liberty",
+     "date": "Wed, 16 Dec 2026 07:27:04 GMT"
+    },
     {
      "titre": "Ukraine War, Day 1,756: Russia Murders 7+ Civilians In Kyiv - EA WorldView",
      "source": "EA WorldView",
      "date": "Wed, 16 Dec 2026 07:03:46 GMT"
     },
     {
-     "titre": "Russia and Ukraine exchange prisoners in first stage of a swap - TelegraphHerald.com",
-     "source": "TelegraphHerald.com",
-     "date": "Wed, 16 Dec 2026 06:30:00 GMT"
-    },
-    {
-     "titre": "US President Trump’s worldview collides with G20 leaders over tariffs, AI and Ukraine at Miami summit - Asia News Network",
-     "source": "Asia News Network",
-     "date": "Wed, 16 Dec 2026 06:25:45 GMT"
-    },
-    {
-     "titre": "Trump hits out at Zelensky as Ukraine war divides G20 leaders - AFP.com",
-     "source": "AFP.com",
-     "date": "Wed, 16 Dec 2026 06:11:15 GMT"
+     "titre": "Russia and Ukraine say they've exchanged 500 prisoners from each side in the first stage of a swap - AP News",
+     "source": "AP News",
+     "date": "Wed, 16 Dec 2026 06:33:00 GMT"
     }
    ],
    "source": "Google News"
@@ -88,15 +88,20 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.8,
+   "pic_couverture": 0.9,
    "reference": "7 j",
-   "titres_6h": 8,
-   "titres_24h": 59,
+   "titres_6h": 9,
+   "titres_24h": 61,
    "escalade": 5,
    "apaisement": 1,
-   "ton": 0.2,
+   "ton": 0.19,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Kurti announces €20 million from Germany for projects in Kosovo - www.dukagjini.com",
+     "source": "www.dukagjini.com",
+     "date": "Wed, 16 Dec 2026 07:34:43 GMT"
+    },
     {
      "titre": "Australia's hacking crisis a sign of AI future to come - France 24",
      "source": "France 24",
@@ -111,17 +116,47 @@
      "titre": "What German civil society can learn from Ukraine - Table.Briefings",
      "source": "Table.Briefings",
      "date": "Wed, 16 Dec 2026 04:36:42 GMT"
-    },
-    {
-     "titre": "The Achilles heel of emerging economies’ trade - The Business Times",
-     "source": "The Business Times",
-     "date": "Wed, 16 Dec 2026 04:16:00 GMT"
     }
    ],
    "source": "Google News"
   },
   "BTCUSD": {
    "nom": "BTC",
+   "niveau": "normal",
+   "pic_couverture": 1.0,
+   "reference": "7 j",
+   "titres_6h": 20,
+   "titres_24h": 95,
+   "escalade": 4,
+   "apaisement": 1,
+   "ton": 0.06,
+   "sens_probable": 0,
+   "titres": [
+    {
+     "titre": "How low can Bitcoin price go? CryptoQuant CEO outlines $30K worst-case scenario - Crypto News",
+     "source": "Crypto News",
+     "date": "Wed, 16 Dec 2026 07:38:00 GMT"
+    },
+    {
+     "titre": "Crypto ETFs Record $237 Million in Outflows as Bitcoin Funds Extend Withdrawal Streak - FinanceFeeds",
+     "source": "FinanceFeeds",
+     "date": "Wed, 16 Dec 2026 07:29:19 GMT"
+    },
+    {
+     "titre": "Peter Schiff Warns Bitcoin Could Crash to $25,000 by End of 2026 - Coinpedia",
+     "source": "Coinpedia",
+     "date": "Wed, 16 Dec 2026 07:16:20 GMT"
+    },
+    {
+     "titre": "Bitcoin Could Fall to $30K in Deep Bear Case, Analyst Warns - CryptoPotato",
+     "source": "CryptoPotato",
+     "date": "Wed, 16 Dec 2026 07:10:00 GMT"
+    }
+   ],
+   "source": "Google News"
+  },
+  "AUDUSD": {
+   "nom": "AUD/USD",
    "niveau": "normal",
    "pic_couverture": 0.0,
    "reference": "7 j",
@@ -132,41 +167,6 @@
    "ton": 0.0,
    "sens_probable": 0,
    "titres": [],
-   "source": "Google News"
-  },
-  "AUDUSD": {
-   "nom": "AUD/USD",
-   "niveau": "normal",
-   "pic_couverture": 1.47,
-   "reference": "7 j",
-   "titres_6h": 13,
-   "titres_24h": 47,
-   "escalade": 10,
-   "apaisement": 1,
-   "ton": 0.5,
-   "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "US-China trade tensions: Trump-Xi summits leave tariffs, rare earth disputes unresolved - BusinessLine",
-     "source": "BusinessLine",
-     "date": "Wed, 16 Dec 2026 06:42:40 GMT"
-    },
-    {
-     "titre": "Fitch flags four geopolitical risks to global credit in 2027 - The Economic Times",
-     "source": "The Economic Times",
-     "date": "Wed, 16 Dec 2026 05:51:50 GMT"
-    },
-    {
-     "titre": "Why Trump Tariffs Just Rerouted Us Dependence On China Instead Of Breaking It - ИФЗ РАН",
-     "source": "ИФЗ РАН",
-     "date": "Wed, 16 Dec 2026 05:51:16 GMT"
-    },
-    {
-     "titre": "5 China storylines that highlight biopharma’s shifting global landscape in 2026 - BioSpace",
-     "source": "BioSpace",
-     "date": "Wed, 16 Dec 2026 05:23:48 GMT"
-    }
-   ],
    "source": "Google News"
   }
  },
@@ -859,6 +859,10 @@
    {
     "t": 1797405070195,
     "c6": 8
+   },
+   {
+    "t": 1797407773064,
+    "c6": 8
    }
   ],
   "XAUUSD": [
@@ -1548,6 +1552,10 @@
    },
    {
     "t": 1797405070195,
+    "c6": 0
+   },
+   {
+    "t": 1797407773064,
     "c6": 0
    }
   ],
@@ -2239,6 +2247,10 @@
    {
     "t": 1797405070195,
     "c6": 38
+   },
+   {
+    "t": 1797407773064,
+    "c6": 36
    }
   ],
   "GER40": [
@@ -2929,6 +2941,10 @@
    {
     "t": 1797405070195,
     "c6": 8
+   },
+   {
+    "t": 1797407773064,
+    "c6": 9
    }
   ],
   "BTCUSD": [
@@ -3619,6 +3635,10 @@
    {
     "t": 1797405070195,
     "c6": 0
+   },
+   {
+    "t": 1797407773064,
+    "c6": 20
    }
   ],
   "AUDUSD": [
@@ -4309,6 +4329,10 @@
    {
     "t": 1797405070195,
     "c6": 13
+   },
+   {
+    "t": 1797407773064,
+    "c6": 0
    }
   ]
  }
