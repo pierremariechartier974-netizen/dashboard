@@ -132,6 +132,21 @@ for (const [sym, X] of Object.entries(D.symboles)) {
     const cout = ((spH[new Date(tE).getUTCHours()] ?? spMed) + comm) / R, iv = ['XAUUSD', 'BTCUSD', 'USOIL'].includes(sym) && ivHaute(sym, tE);
     const base = sym === 'USOIL' ? 'petrole' : 'normale', G = {};
     for (const mode of [base, 'iv', 'contre']) for (const [suf, cp] of [['', -1], ['_alp', coupe]]) { const g = gerer(fut, e, sl, R, dir, C, mode, cp); if (g) G[(mode === base ? 'normale' : mode) + suf] = { r: +(g.r - cout).toFixed(3), fin: fut[g.i].t + 3e5, sortie: g.sortie }; }
+    /* 16/12 (Pierre) : sorties anticipées sur signe de retournement, une fois +1R atteint ; on ferme le reste à l'ouverture de la bougie M5 suivante.
+       ch = cassure du dernier creux (achat) / sommet (vente) M15 ; zr = rejet M15 confirmé sur une zone SDO opposée ; st = 12 h sans nouveau plus haut */
+    const SORT = { ch: -1, zr: -1, st: -1 }; { let mf = 0, kmf = 0, dern = null; const M15 = []; const opp = (sd.zones || []).filter(z => (z.type === 'demand') !== (dir > 0) && (dir > 0 ? z.lo > e : z.hi < e));
+      let rjz = null;
+      for (let i = 0; i < Math.min(fut.length, 864); i++) { const b = fut[i], f = dir * ((dir > 0 ? b.h : b.l) - e) / R; if (f > mf) { mf = f; kmf = i; }
+        const q = Math.floor(b.t / 9e5) * 9e5, Z = M15[M15.length - 1]; if (Z && Z.t === q) { Z.h = Math.max(Z.h, b.h); Z.l = Math.min(Z.l, b.l); Z.c = b.c; Z.i = i; } else M15.push({ t: q, o: b.o, h: b.h, l: b.l, c: b.c, i });
+        if (SORT.st < 0 && mf >= 1 && i - kmf >= 144) SORT.st = i + 1;
+        const fin15 = (b.t + 3e5) % 9e5 === 0 && M15.length >= 5; if (!fin15) continue; const c = M15[M15.length - 1], n = M15.length;
+        const piv = M15[n - 3], ok = n >= 5 && (dir > 0 ? piv.l < M15[n - 4].l && piv.l < M15[n - 5].l && piv.l < M15[n - 2].l && piv.l < c.l : piv.h > M15[n - 4].h && piv.h > M15[n - 5].h && piv.h > M15[n - 2].h && piv.h > c.h);
+        if (ok) dern = dir > 0 ? piv.l : piv.h;
+        if (SORT.ch < 0 && mf >= 1 && dern != null && (dir > 0 ? c.c < dern : c.c > dern)) SORT.ch = i + 1;
+        if (SORT.zr < 0 && mf >= 1) { if (rjz && (dir > 0 ? c.c < rjz.l : c.c > rjz.h)) SORT.zr = i + 1;
+          else if (!rjz && opp.some(z => dir > 0 ? c.h >= z.lo && c.c < z.lo && c.c < c.o : c.l <= z.hi && c.c > z.hi && c.c > c.o)) rjz = c; } } }
+    for (const [cle, ix] of Object.entries(SORT)) for (const [mode, nom] of [[base, 'normale'], ['olv3', 'olv3']]) { const cp = coupe >= 0 && ix >= 0 ? Math.min(coupe, ix) : ix >= 0 ? ix : coupe;
+      const g = gerer(fut, e, sl, R, dir, C, mode, cp); if (g) G[`${nom}_${cle}_alp`] = { r: +(g.r - cout).toFixed(3), fin: fut[g.i].t + 3e5, sortie: g.sortie === 'annonce' && cp === ix && ix >= 0 ? 'retournement' : g.sortie }; }
     for (const mode of ['olv3', 'olv5', '1R50', '1R25', '1R20']) for (const [suf, cp] of [['', -1], ['_alp', coupe]]) { const g = gerer(fut, e, sl, R, dir, C, mode, cp); if (g) G[mode + suf] = { r: +(g.r - cout).toFixed(3), fin: fut[g.i].t + 3e5, sortie: g.sortie }; }
     for (const [suf, cp] of [['', -1], ['_alp', coupe]]) { const g = gerer(fut, e, sl, R, dir, C, base, cp, 1440); if (g) G['normale120' + suf] = { r: +(g.r - cout).toFixed(3), fin: fut[g.i].t + 3e5, sortie: g.sortie }; }
     if (!G.normale) continue;
