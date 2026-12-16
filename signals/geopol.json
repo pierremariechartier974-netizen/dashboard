@@ -1,16 +1,16 @@
 {
- "le": 1797429074059,
+ "le": 1797431797611,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.64,
+   "pic_couverture": 0.57,
    "reference": "7 j",
-   "titres_6h": 9,
-   "titres_24h": 89,
-   "escalade": 10,
+   "titres_6h": 8,
+   "titres_24h": 91,
+   "escalade": 11,
    "apaisement": 2,
-   "ton": 0.35,
+   "ton": 0.38,
    "sens_probable": 0,
    "titres": [
     {
@@ -39,15 +39,25 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.56,
+   "pic_couverture": 1.33,
    "reference": "7 j",
-   "titres_6h": 13,
-   "titres_24h": 54,
-   "escalade": 11,
-   "apaisement": 6,
-   "ton": 0.2,
+   "titres_6h": 11,
+   "titres_24h": 55,
+   "escalade": 10,
+   "apaisement": 5,
+   "ton": 0.21,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "When Sanctions Become a Shipping Risk -The Hidden Dangers of a Fragmented Maritime World - Sea News",
+     "source": "Sea News",
+     "date": "Wed, 16 Dec 2026 12:36:06 GMT"
+    },
+    {
+     "titre": "CEO update: Taking the long view - Gard.no",
+     "source": "Gard.no",
+     "date": "Wed, 16 Dec 2026 11:45:41 GMT"
+    },
     {
      "titre": "War risk cover is turning trade routes into coverage gaps - Insurance Business",
      "source": "Insurance Business",
@@ -57,16 +67,6 @@
      "titre": "Review 2026: European defence stocks split after a year of war and rearmament - Invezz",
      "source": "Invezz",
      "date": "Wed, 16 Dec 2026 11:04:29 GMT"
-    },
-    {
-     "titre": "Shipping Sanctions Compliance Italy: An Operating Model for Owners and Finance Teams - Global Advisory Experts",
-     "source": "Global Advisory Experts",
-     "date": "Wed, 16 Dec 2026 10:50:40 GMT"
-    },
-    {
-     "titre": "When Sanctions Become a Shipping Risk -The Hidden Dangers of a Fragmented Maritime World - Sea News",
-     "source": "Sea News",
-     "date": "Wed, 16 Dec 2026 10:36:06 GMT"
     }
    ],
    "source": "Google News"
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.21,
+   "pic_couverture": 1.26,
    "reference": "7 j",
-   "titres_6h": 41,
-   "titres_24h": 68,
-   "escalade": 40,
-   "apaisement": 6,
-   "ton": 0.6,
+   "titres_6h": 43,
+   "titres_24h": 67,
+   "escalade": 41,
+   "apaisement": 7,
+   "ton": 0.59,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Ukraine: War and cold forced nearly 4 million to flee - UN News",
-     "source": "UN News",
-     "date": "Wed, 16 Dec 2026 13:43:20 GMT"
+     "titre": "Russia, Ukraine complete large prisoner exchange, returning 1,002 people each - Anadolu Ajansı",
+     "source": "Anadolu Ajansı",
+     "date": "Wed, 16 Dec 2026 14:27:41 GMT"
     },
     {
-     "titre": "Kushner and Witkoff meet with Russian and Ukrainian officials on second day of mass prisoner swap - CBS News",
-     "source": "CBS News",
-     "date": "Wed, 16 Dec 2026 13:43:15 GMT"
+     "titre": "Ending Ukraine War Dominates Media Coverage of G20 - CBN News",
+     "source": "CBN News",
+     "date": "Wed, 16 Dec 2026 14:13:58 GMT"
     },
     {
-     "titre": "G20 Summit ends with debate over Russia-Ukraine war - WQAD",
-     "source": "WQAD",
-     "date": "Wed, 16 Dec 2026 13:37:18 GMT"
+     "titre": "Zelenskyy offers to step down: What will it take to end Russia-Ukraine war? - Al Jazeera",
+     "source": "Al Jazeera",
+     "date": "Wed, 16 Dec 2026 14:09:07 GMT"
     },
     {
-     "titre": "Ukraine brings home 502 POWs on 2nd day of largest prisoner exchange of Russia's war - The Kyiv Independent",
-     "source": "The Kyiv Independent",
-     "date": "Wed, 16 Dec 2026 13:35:52 GMT"
+     "titre": "Hundreds freed in second part of major Russia-Ukraine POW swap - AFP.com",
+     "source": "AFP.com",
+     "date": "Wed, 16 Dec 2026 14:05:55 GMT"
     }
    ],
    "source": "Google News"
@@ -109,15 +109,25 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 1.41,
+   "pic_couverture": 1.72,
    "reference": "7 j",
-   "titres_6h": 14,
+   "titres_6h": 17,
    "titres_24h": 54,
    "escalade": 10,
    "apaisement": 2,
-   "ton": 0.35,
+   "ton": 0.32,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "European gas prices fall to lowest level since September - Philenews",
+     "source": "Philenews",
+     "date": "Wed, 16 Dec 2026 14:12:39 GMT"
+    },
+    {
+     "titre": "Energy security gets back on the right track - Latest news from Azerbaijan",
+     "source": "Latest news from Azerbaijan",
+     "date": "Wed, 16 Dec 2026 13:53:38 GMT"
+    },
     {
      "titre": "Ukraine power generators pledged by Norway in 2024 ‘still not working’ - TVP World",
      "source": "TVP World",
@@ -127,51 +137,41 @@
      "titre": "‘No ready bench’: Leaner Army slower to deploy than Gulf-War era force - Stars and Stripes",
      "source": "Stars and Stripes",
      "date": "Wed, 16 Dec 2026 12:38:03 GMT"
-    },
-    {
-     "titre": "Government opens energy session with gaffes as Vetëvendosje’s Fejza compares Kosovo with France, Italy and Spain - Nacionale",
-     "source": "Nacionale",
-     "date": "Wed, 16 Dec 2026 11:14:36 GMT"
-    },
-    {
-     "titre": "More than 1,000 Russian soldiers set to return home as exchange continues today - dukagjini.com",
-     "source": "dukagjini.com",
-     "date": "Wed, 16 Dec 2026 10:32:17 GMT"
     }
    ],
    "source": "Google News"
   },
   "BTCUSD": {
    "nom": "BTC",
-   "niveau": "normal",
-   "pic_couverture": 1.71,
+   "niveau": "élevé",
+   "pic_couverture": 1.86,
    "reference": "7 j",
-   "titres_6h": 34,
-   "titres_24h": 96,
-   "escalade": 7,
-   "apaisement": 1,
-   "ton": 0.11,
+   "titres_6h": 37,
+   "titres_24h": 95,
+   "escalade": 5,
+   "apaisement": 2,
+   "ton": 0.05,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "U.S. spot Bitcoin ETF net inflows fell to $49.6... - Pluang",
-     "source": "Pluang",
-     "date": "Wed, 16 Dec 2026 13:28:42 GMT"
+     "titre": "Bitcoin Price Prediction: BTC Braces for Its Next Leg Down as ETF Outflows Resume - FXEmpire",
+     "source": "FXEmpire",
+     "date": "Wed, 16 Dec 2026 14:08:42 GMT"
     },
     {
-     "titre": "Coinbase adds 11 BlackRock iShares ETF tokens to Base for non-US investors - Crypto Briefing",
-     "source": "Crypto Briefing",
-     "date": "Wed, 16 Dec 2026 13:13:10 GMT"
+     "titre": "Bitcoin Price Falls To $43,360, Its Lowest Since Dec. 5 - Bitcoin Magazine",
+     "source": "Bitcoin Magazine",
+     "date": "Wed, 16 Dec 2026 14:07:18 GMT"
     },
     {
-     "titre": "Nasdaq Secures SEC Approval to List 3x GraniteShares BTC and Ether ETFs - Cryptonews.net",
-     "source": "Cryptonews.net",
-     "date": "Wed, 16 Dec 2026 13:09:24 GMT"
+     "titre": "SEC Waives Waiting Period, Clears Nasdaq Listing Path for GraniteShares 3x Bitcoin, Ether Funds - BigGo Finance",
+     "source": "BigGo Finance",
+     "date": "Wed, 16 Dec 2026 14:05:00 GMT"
     },
     {
-     "titre": "Coinbase launches tokens tracking BlackRock's IBIT and 10 other iShares ETFs on Base - The Block",
-     "source": "The Block",
-     "date": "Wed, 16 Dec 2026 13:00:00 GMT"
+     "titre": "Bitcoin ETFs Lose $782M in 4 Days as Bitcoin Price Slips Below $44K - Bitcoin News",
+     "source": "Bitcoin News",
+     "date": "Wed, 16 Dec 2026 14:01:18 GMT"
     }
    ],
    "source": "Google News"
@@ -179,34 +179,34 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.9,
+   "pic_couverture": 1.02,
    "reference": "7 j",
-   "titres_6h": 8,
+   "titres_6h": 9,
    "titres_24h": 42,
    "escalade": 10,
    "apaisement": 4,
-   "ton": 0.27,
+   "ton": 0.26,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "A stronger renminbi offers an alternative to tariffs on China - Traders Union",
-     "source": "Traders Union",
-     "date": "Wed, 16 Dec 2026 12:37:31 GMT"
+     "titre": "G20 leaders diverge from Trump as U.S. and China discuss trade - BNN Bloomberg",
+     "source": "BNN Bloomberg",
+     "date": "Wed, 16 Dec 2026 14:23:14 GMT"
     },
     {
-     "titre": "Increased tariffs for Chinese cars still a possibility - Fleet News",
-     "source": "Fleet News",
-     "date": "Wed, 16 Dec 2026 11:15:53 GMT"
-    },
-    {
-     "titre": "China Enters 2027 In Stronger Position As Trade Disputes With US Continue - Arise News",
-     "source": "Arise News",
-     "date": "Wed, 16 Dec 2026 11:04:02 GMT"
+     "titre": "China enters 2027 with upper hand as US trade tensions rumble on - Reuters",
+     "source": "Reuters",
+     "date": "Wed, 16 Dec 2026 13:28:25 GMT"
     },
     {
      "titre": "G20 leaders diverge from Trump before he dines with Xi - Reuters",
      "source": "Reuters",
-     "date": "Wed, 16 Dec 2026 10:28:41 GMT"
+     "date": "Wed, 16 Dec 2026 13:20:24 GMT"
+    },
+    {
+     "titre": "A stronger renminbi offers an alternative to tariffs on China - Traders Union",
+     "source": "Traders Union",
+     "date": "Wed, 16 Dec 2026 12:37:31 GMT"
     }
    ],
    "source": "Google News"
@@ -937,6 +937,10 @@
    {
     "t": 1797429074059,
     "c6": 9
+   },
+   {
+    "t": 1797431797611,
+    "c6": 8
    }
   ],
   "XAUUSD": [
@@ -1663,6 +1667,10 @@
    {
     "t": 1797429074059,
     "c6": 13
+   },
+   {
+    "t": 1797431797611,
+    "c6": 11
    }
   ],
   "EURUSD": [
@@ -2389,6 +2397,10 @@
    {
     "t": 1797429074059,
     "c6": 41
+   },
+   {
+    "t": 1797431797611,
+    "c6": 43
    }
   ],
   "GER40": [
@@ -3115,6 +3127,10 @@
    {
     "t": 1797429074059,
     "c6": 14
+   },
+   {
+    "t": 1797431797611,
+    "c6": 17
    }
   ],
   "BTCUSD": [
@@ -3841,6 +3857,10 @@
    {
     "t": 1797429074059,
     "c6": 34
+   },
+   {
+    "t": 1797431797611,
+    "c6": 37
    }
   ],
   "AUDUSD": [
@@ -4567,6 +4587,10 @@
    {
     "t": 1797429074059,
     "c6": 8
+   },
+   {
+    "t": 1797431797611,
+    "c6": 9
    }
   ]
  }
