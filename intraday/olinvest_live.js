@@ -137,12 +137,15 @@ async function gerer(now, M1) {
     for (const j of tr.jambes) if (!j.ferme && !vivants.has(j.dealId)) { j.ferme = now; j.prix_sortie = prix; }
     const ouvertes = tr.jambes.filter(j => !j.ferme);
     if (!tr.be && ouvertes.length && (tr.maxFav >= 1 || (tr.maxFav >= 0.9 && tr.jambes.some(j => j.nom === '1R' && j.ferme)))) { /* jambe 1R fermée seulement si le prix est vraiment allé à 1R (sinon c'est le stop : bug du 15/12) */
-      const be = +(tr.e + tr.dir * 1.1 * mk.spread).toFixed(2); /* le spread ne compte qu'au BE (consigne du 14/12) */
+      /* 16/12 (Pierre) : BE = entrée + frais (spread) + une petite marge de gain, 2 à 5 pips d'or (0,20 à 0,50 $) selon l'heure :
+         5 aux ouvertures de Londres et New York (7 h-10 h et 13 h-16 h UTC), 3 en séance, 2 le reste du temps */
+      const hU = new Date(now).getUTCHours(), marge = (hU >= 7 && hU < 10) || (hU >= 13 && hU < 16) ? 0.5 : (hU >= 10 && hU < 20) ? 0.3 : 0.2;
+      const be = +(tr.e + tr.dir * (1.1 * mk.spread + marge)).toFixed(2);
       /* si Capital.com refuse un stop aussi proche du prix (distance minimale du stop garanti), on le met à la limite autorisée et on réessaie le BE à la boucle suivante */
       let place = be;
       for (const j of ouvertes) { try { await CAP.stopAuPrix(j.dealId, be, j.tp ?? undefined, j.garanti); j.stop = be; } catch (e) { const mm = /stoploss\.(minvalue|maxvalue): ([\d.]+)/.exec(e.message); console.error('[BE]', e.message);
         if (mm) { const lim = +(+mm[2] + tr.dir * -0.05).toFixed(2); if (tr.dir * (lim - (j.stop ?? tr.sl)) > 0) { try { await CAP.stopAuPrix(j.dealId, lim, j.tp ?? undefined, j.garanti); j.stop = lim; place = lim; } catch (e2) { console.error('[BE limite]', e2.message); } } } } }
-      if (ouvertes.every(j => j.stop === be)) { tr.be = be; await tg(`✅ OR ${tr.sens} ${fmt(tr.e)} : 1R atteint, ${Math.round(C.gestion.p1 * 100)} % encaissés, stop au BE ${fmt(be)}`); sauver('BE'); }
+      if (ouvertes.every(j => j.stop === be)) { tr.be = be; await tg(`✅ OR ${tr.sens} ${fmt(tr.e)} : 1R atteint, ${Math.round(C.gestion.p1 * 100)} % encaissés, stop au BE ${fmt(be)} (entrée + frais + ${Math.round(marge * 10)} pips de marge)`); sauver('BE'); }
       else if (!tr.be_partiel) { tr.be_partiel = true; await tg(`✅ OR ${tr.sens} ${fmt(tr.e)} : 1R atteint, ${Math.round(C.gestion.p1 * 100)} % encaissés. Capital.com refuse un stop si proche : stop avancé à ${fmt(place)}, BE à ${fmt(be)} dès que le prix s'éloigne`); sauver('BE partiel'); }
     }
     /* à partir de 3R (ou au TP2), le reste est protégé : stop à +2R (16/12, pour ne plus rendre un beau gain jusqu'au BE) */
