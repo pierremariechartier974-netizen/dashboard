@@ -54,16 +54,22 @@ for (const [sym, X] of Object.entries(D.symboles)) {
           const a = sd.atr, z = sd.zones.find(z => (z.type === 'demand') === (dir > 0) && ext >= z.lo - 0.2 * a && ext <= z.hi + 0.2 * a); zone = z ? z.tf : null; } } catch (err) { }
         /* suivi sur M1 jusqu'à 21 h UTC */
         const finJ = Math.min(i1, c.i + 8 * 60); const G = { quantis: { tp1: false, be: false, acq: 0, done: null }, tp1: { done: null }, tp2: { done: null }, r2: { done: null } };
+        /* variantes demandées le 16/12 : TP1 à 1R ou 2R (50 % + break-even), reste à la 1re bande, au VWAP, ou à 2R / 3R */
+        const vw0 = c.vw, PX = { r1_b1: [e + dir * R, tp2], r1_vwap: [e + dir * R, vw0], r1_r2: [e + dir * R, e + dir * 2 * R], r2_r3: [e + dir * 2 * R, e + dir * 3 * R], r2_vwap: [e + dir * 2 * R, vw0], b2_vwap: [tp1, vw0] };
+        for (const [n, [a1, a2]] of Object.entries(PX)) { const loin = (x, y) => dir * (y - x) > 0; G[n] = { tp1: false, be: false, acq: 0, done: null, t1: a1, t2: loin(a1, a2) ? a2 : a1 }; }
         for (let i = c.i + 1; i <= finJ && Object.values(G).some(g => g.done == null); i++) { const b = m1[i];
           const hitSL = s => dir < 0 ? b.h >= s : b.l <= s, hit = x => dir < 0 ? b.l <= x : b.h >= x;
           if (G.tp1.done == null) { if (hitSL(sl)) G.tp1.done = -1; else if (hit(tp1)) G.tp1.done = Math.abs(tp1 - e) / R; }
           if (G.tp2.done == null) { if (hitSL(sl)) G.tp2.done = -1; else if (hit(tp2)) G.tp2.done = Math.abs(tp2 - e) / R; }
           if (G.r2.done == null) { if (hitSL(sl)) G.r2.done = -1; else if (hit(e + dir * 2 * R)) G.r2.done = 2; }
+          for (const n of Object.keys(PX)) { const Q = G[n]; if (Q.done != null) continue; const s = Q.be ? e : sl;
+            if (hitSL(s)) Q.done = Q.acq + (Q.tp1 ? 0.5 : 1) * (Q.be ? 0 : -1);
+            else { if (!Q.tp1 && hit(Q.t1)) { Q.tp1 = true; Q.be = true; Q.acq += 0.5 * Math.abs(Q.t1 - e) / R; } if (Q.tp1 && hit(Q.t2)) Q.done = Q.acq + 0.5 * Math.abs(Q.t2 - e) / R; } }
           const Q = G.quantis; if (Q.done == null) { const s = Q.be ? e : sl;
             if (hitSL(s)) Q.done = Q.acq + (Q.tp1 ? 0.5 : 1) * (Q.be ? 0 : -1);
             else { if (!Q.tp1 && hit(tp1)) { Q.tp1 = true; Q.be = true; Q.acq += 0.5 * Math.abs(tp1 - e) / R; } if (Q.tp1 && hit(tp2)) Q.done = Q.acq + 0.5 * Math.abs(tp2 - e) / R; } } }
         const fermeture = (m1[finJ].c - e) * dir / R;
-        for (const [n, g] of Object.entries(G)) if (g.done == null) g.done = n === 'quantis' ? g.acq + (g.tp1 ? 0.5 : 1) * fermeture : fermeture;
+        for (const [n, g] of Object.entries(G)) if (g.done == null) g.done = 'acq' in g ? g.acq + (g.tp1 ? 0.5 : 1) * fermeture : fermeture;
         const cout = ((spH[h] ?? spMed) + comm) / R;
         OUT.push({ sym, t: c.t + 3e5, dir, bande: k, e, sl, R, sigma: c.sg, tp1, tp2, niveaux: niv, vpin: rangVP(c.i), zone, bos4: b4, heure: h,
           r: Object.fromEntries(Object.entries(G).map(([n, g]) => [n, +(g.done - cout).toFixed(3)])), fin_i: finJ, cout: +cout.toFixed(3) });
