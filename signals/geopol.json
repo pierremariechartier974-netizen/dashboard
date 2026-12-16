@@ -1,5 +1,5 @@
 {
- "le": 1797459972970,
+ "le": 1797462660657,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
@@ -7,12 +7,22 @@
    "pic_couverture": 1.67,
    "reference": "7 j",
    "titres_6h": 23,
-   "titres_24h": 88,
+   "titres_24h": 90,
    "escalade": 25,
    "apaisement": 2,
-   "ton": 0.52,
+   "ton": 0.49,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Iran says oil tankers on fire in Strait of Hormuz - The Senior",
+     "source": "The Senior",
+     "date": "Wed, 16 Dec 2026 21:53:25 GMT"
+    },
+    {
+     "titre": "Oil-rich Iran concludes 5-country diplomatic push in Africa as it seeks new economic and political alliances amid US, EU sanctions - Business Insider Africa",
+     "source": "Business Insider Africa",
+     "date": "Wed, 16 Dec 2026 21:01:44 GMT"
+    },
     {
      "titre": "Saudis Slash Oil Production amid Houthi Attacks and Hormuz Threats - Breitbart",
      "source": "Breitbart",
@@ -22,16 +32,6 @@
      "titre": "IRGC reports explosions aboard four oil tankers in Strait of Hormuz - وكالة سبأ",
      "source": "وكالة سبأ",
      "date": "Wed, 16 Dec 2026 20:52:24 GMT"
-    },
-    {
-     "titre": "Brent rises 3.8% after tanker explosions near Strait of Hormuz — Anadolu - UA.NEWS",
-     "source": "UA.NEWS",
-     "date": "Wed, 16 Dec 2026 20:34:31 GMT"
-    },
-    {
-     "titre": "Iran tightens Strait of Hormuz controls after 4 oil tankers explode, warns of legal action beyond the strait - 헤럴드경제",
-     "source": "헤럴드경제",
-     "date": "Wed, 16 Dec 2026 20:33:30 GMT"
     }
    ],
    "source": "Google News"
@@ -39,13 +39,13 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.16,
+   "pic_couverture": 1.52,
    "reference": "7 j",
-   "titres_6h": 10,
-   "titres_24h": 54,
-   "escalade": 12,
-   "apaisement": 1,
-   "ton": 0.5,
+   "titres_6h": 13,
+   "titres_24h": 56,
+   "escalade": 11,
+   "apaisement": 2,
+   "ton": 0.38,
    "sens_probable": 0,
    "titres": [
     {
@@ -54,19 +54,19 @@
      "date": "Wed, 16 Dec 2026 22:08:53 GMT"
     },
     {
+     "titre": "India, EU ink historic free trade deal amid geopolitical churn; PM Modi describes it as 'blueprint' for shared prosperity - Dailyhunt",
+     "source": "Dailyhunt",
+     "date": "Wed, 16 Dec 2026 21:52:36 GMT"
+    },
+    {
+     "titre": "U.S. Supply Executives Expect Growth to Continue in 2027 But More Cautiously amid Elevated Costs, Lingering Geopolitical Risks - TradingView",
+     "source": "TradingView",
+     "date": "Wed, 16 Dec 2026 20:17:00 GMT"
+    },
+    {
      "titre": "US Treasury Secretary Bessent Terms Iran War Short-Term Action For Long-Term Gain - Sahi",
      "source": "Sahi",
      "date": "Wed, 16 Dec 2026 19:49:48 GMT"
-    },
-    {
-     "titre": "Somali bank uses gold as route to loans for women - Hiiraan Online",
-     "source": "Hiiraan Online",
-     "date": "Wed, 16 Dec 2026 19:31:36 GMT"
-    },
-    {
-     "titre": "U.S. Approves $18 Million Investment in Cuban Gold Mine: Key Conditions Unveiled - CubaHeadlines",
-     "source": "CubaHeadlines",
-     "date": "Wed, 16 Dec 2026 19:05:07 GMT"
     }
    ],
    "source": "Google News"
@@ -77,31 +77,31 @@
    "pic_couverture": 0.91,
    "reference": "7 j",
    "titres_6h": 31,
-   "titres_24h": 67,
+   "titres_24h": 70,
    "escalade": 41,
-   "apaisement": 6,
-   "ton": 0.65,
+   "apaisement": 5,
+   "ton": 0.63,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "5 summit takeaways: Trump denounced Ukraine’s leader, basked in spotlight - The Washington Post",
+     "source": "The Washington Post",
+     "date": "Wed, 16 Dec 2026 22:54:04 GMT"
+    },
+    {
+     "titre": "'They treat us like dogs': Ukrainian POWs recount Russian captivity after historic prisoner exchange - The Kyiv Independent",
+     "source": "The Kyiv Independent",
+     "date": "Wed, 16 Dec 2026 22:53:09 GMT"
+    },
+    {
+     "titre": "Russia, Ukraine swap 502 POWs each on second day of war’s biggest exchange - Arab News",
+     "source": "Arab News",
+     "date": "Wed, 16 Dec 2026 22:48:51 GMT"
+    },
     {
      "titre": "Russia and Ukraine initiate largest prison swap since war’s start - Semafor",
      "source": "Semafor",
      "date": "Wed, 16 Dec 2026 22:13:00 GMT"
-    },
-    {
-     "titre": "Evolution of Western Rhetoric on Russia’s Strategic Defeat - Russia Matters",
-     "source": "Russia Matters",
-     "date": "Wed, 16 Dec 2026 22:12:25 GMT"
-    },
-    {
-     "titre": "Trump’s handpicked emissaries, Steve Witkoff and Jared Kushner, struggle to end the Russia-Ukraine war - NBC News",
-     "source": "NBC News",
-     "date": "Wed, 16 Dec 2026 22:00:00 GMT"
-    },
-    {
-     "titre": "Russia and Ukraine swap over 2,000 prisoners; biggest exchange of the war - CBS News",
-     "source": "CBS News",
-     "date": "Wed, 16 Dec 2026 21:40:00 GMT"
     }
    ],
    "source": "Google News"
@@ -109,19 +109,19 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.59,
+   "pic_couverture": 0.3,
    "reference": "7 j",
-   "titres_6h": 6,
+   "titres_6h": 3,
    "titres_24h": 49,
-   "escalade": 6,
+   "escalade": 7,
    "apaisement": 0,
-   "ton": 0.27,
+   "ton": 0.37,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Anti-War Sentiment At The G20 Summit - The Daily Inqilab",
-     "source": "The Daily Inqilab",
-     "date": "Wed, 16 Dec 2026 18:57:44 GMT"
+     "titre": "Pope Leo Voices Concern Over Gaza Crisis, West Bank Violence to Herzog: how 19 outlets framed it - NewsCord",
+     "source": "NewsCord",
+     "date": "Wed, 16 Dec 2026 22:20:42 GMT"
     },
     {
      "titre": "Trump Admits To Backing Jensen Huang To Return As CEO To Prevent Financial Crisis | Watch - Livemint",
@@ -129,9 +129,9 @@
      "date": "Wed, 16 Dec 2026 18:05:02 GMT"
     },
     {
-     "titre": "UKRAINE-CRISIS/ZELENSKIY - Arizona Daily Star",
-     "source": "Arizona Daily Star",
-     "date": "Wed, 16 Dec 2026 17:28:18 GMT"
+     "titre": "UKRAINE-CRISIS/ZELENSKIY - Roanoke Times",
+     "source": "Roanoke Times",
+     "date": "Wed, 16 Dec 2026 17:30:22 GMT"
     },
     {
      "titre": "G20 Summit Exposes Deep Divisions Between Trump and Europe Over Russia - Crude Oil Prices Today | OilPrice.com",
@@ -144,9 +144,9 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.42,
+   "pic_couverture": 1.32,
    "reference": "7 j",
-   "titres_6h": 29,
+   "titres_6h": 27,
    "titres_24h": 97,
    "escalade": 8,
    "apaisement": 3,
@@ -154,24 +154,24 @@
    "sens_probable": 0,
    "titres": [
     {
+     "titre": "Ribbit Capital targets $1.5 billion across three new funds, SEC filings show - Crypto Briefing",
+     "source": "Crypto Briefing",
+     "date": "Wed, 16 Dec 2026 22:48:20 GMT"
+    },
+    {
+     "titre": "SEC clarifies certain lending pools fall outside securities registration requirements - The Block",
+     "source": "The Block",
+     "date": "Wed, 16 Dec 2026 22:35:00 GMT"
+    },
+    {
      "titre": "Initia Halts Blockchain After $3.5M Exploit, Its Third Major Breach in 2 Months - Bitcoin News",
      "source": "Bitcoin News",
-     "date": "Wed, 16 Dec 2026 22:18:35 GMT"
+     "date": "Wed, 16 Dec 2026 22:34:57 GMT"
     },
     {
-     "titre": "NYC Council threatens Polymarket subpoena over youth data - Cryptonews",
-     "source": "Cryptonews",
-     "date": "Wed, 16 Dec 2026 22:08:00 GMT"
-    },
-    {
-     "titre": "SEC staff issue no-action letter for WisdomTree’s tokenized 500-stock ETF shares - Cryptonews",
-     "source": "Cryptonews",
-     "date": "Wed, 16 Dec 2026 22:07:41 GMT"
-    },
-    {
-     "titre": "Market Awaits CFTC Proposed Framework for Crypto Retail as Comment Period Draws to a Close - https://www.globalfinregblog.com/",
-     "source": "https://www.globalfinregblog.com/",
-     "date": "Wed, 16 Dec 2026 22:07:38 GMT"
+     "titre": "BlackRock and Fidelity wipe out nearly all of Bitcoin ETFs’ $809 million rebound - CryptoSlate",
+     "source": "CryptoSlate",
+     "date": "Wed, 16 Dec 2026 22:30:22 GMT"
     }
    ],
    "source": "Google News"
@@ -179,10 +179,10 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.34,
+   "pic_couverture": 0.11,
    "reference": "7 j",
-   "titres_6h": 3,
-   "titres_24h": 32,
+   "titres_6h": 1,
+   "titres_24h": 33,
    "escalade": 5,
    "apaisement": 1,
    "ton": 0.4,
@@ -985,6 +985,10 @@
    {
     "t": 1797459972970,
     "c6": 23
+   },
+   {
+    "t": 1797462660657,
+    "c6": 23
    }
   ],
   "XAUUSD": [
@@ -1759,6 +1763,10 @@
    {
     "t": 1797459972970,
     "c6": 10
+   },
+   {
+    "t": 1797462660657,
+    "c6": 13
    }
   ],
   "EURUSD": [
@@ -2532,6 +2540,10 @@
    },
    {
     "t": 1797459972970,
+    "c6": 31
+   },
+   {
+    "t": 1797462660657,
     "c6": 31
    }
   ],
@@ -3307,6 +3319,10 @@
    {
     "t": 1797459972970,
     "c6": 6
+   },
+   {
+    "t": 1797462660657,
+    "c6": 3
    }
   ],
   "BTCUSD": [
@@ -4081,6 +4097,10 @@
    {
     "t": 1797459972970,
     "c6": 29
+   },
+   {
+    "t": 1797462660657,
+    "c6": 27
    }
   ],
   "AUDUSD": [
@@ -4855,6 +4875,10 @@
    {
     "t": 1797459972970,
     "c6": 3
+   },
+   {
+    "t": 1797462660657,
+    "c6": 1
    }
   ]
  }
