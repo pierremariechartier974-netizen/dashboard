@@ -1,13 +1,13 @@
 {
- "le": 1797426623516,
+ "le": 1797426923267,
  "fenetre": "session de New York",
  "setups": true,
  "actifs": {
-  "XAUUSD": "demand H4 touchée, CHoCH M5 pas encore validé ; aucune supply touchée",
+  "XAUUSD": "demand H4 touchée, CHoCH M5 pas encore validé ; stop trop large (entrée tardive)",
   "EURUSD": "aucune demand touchée ; aucune supply touchée",
   "GER40": "aucune demand touchée ; supply Asie touchée, CHoCH M5 pas encore validé",
   "BTCUSD": "CHoCH M5 trop ancien (plus de 30 min) ; aucune supply touchée",
-  "USOIL": "CHoCH M5 trop ancien (plus de 30 min) ; supply H1 touchée, CHoCH M5 pas encore validé"
+  "USOIL": "CHoCH M5 trop ancien (plus de 30 min) ; aucune supply touchée"
  },
  "sources": {
   "BTCUSD": "Capital.com",
