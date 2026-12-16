@@ -1,37 +1,37 @@
 {
- "le": 1797410471252,
+ "le": 1797413170865,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.7,
+   "pic_couverture": 0.91,
    "reference": "7 j",
-   "titres_6h": 10,
-   "titres_24h": 96,
-   "escalade": 11,
+   "titres_6h": 13,
+   "titres_24h": 95,
+   "escalade": 14,
    "apaisement": 4,
-   "ton": 0.23,
+   "ton": 0.31,
    "sens_probable": 0,
    "titres": [
     {
+     "titre": "Iranian Navy says oil tanker catches fire after striking mine in restricted zone near Strait of Hormuz - İlke Haber Ajansı",
+     "source": "İlke Haber Ajansı",
+     "date": "Wed, 16 Dec 2026 09:07:10 GMT"
+    },
+    {
+     "titre": "Oil Rebounds After Tuesday’s Losses Amid Gulf Shipping Threats - WSJ",
+     "source": "WSJ",
+     "date": "Wed, 16 Dec 2026 09:07:00 GMT"
+    },
+    {
      "titre": "Goldman Sachs Forecasts Surge in Hormuz Bypass Capacity - Egypt Oil & Gas",
      "source": "Egypt Oil & Gas",
-     "date": "Wed, 16 Dec 2026 08:39:39 GMT"
+     "date": "Wed, 16 Dec 2026 08:38:55 GMT"
     },
     {
      "titre": "Iranian Navy Says Oil Tanker Hit Mine East of Strait of Hormuz - Kurdistan TV",
      "source": "Kurdistan TV",
      "date": "Wed, 16 Dec 2026 07:29:30 GMT"
-    },
-    {
-     "titre": "IRGC says a non-compliant oil tanker caught fire east of the Strait of Hormuz - Newsquawk",
-     "source": "Newsquawk",
-     "date": "Wed, 16 Dec 2026 07:06:01 GMT"
-    },
-    {
-     "titre": "Iran's Army: Oil Tanker Catches Fire East of Strait of Hormuz - - WANA News Agency",
-     "source": "WANA News Agency",
-     "date": "Wed, 16 Dec 2026 06:58:14 GMT"
     }
    ],
    "source": "Google News"
@@ -39,15 +39,20 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.44,
+   "pic_couverture": 1.32,
    "reference": "7 j",
-   "titres_6h": 12,
-   "titres_24h": 56,
-   "escalade": 14,
+   "titres_6h": 11,
+   "titres_24h": 55,
+   "escalade": 12,
    "apaisement": 5,
-   "ton": 0.36,
+   "ton": 0.33,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Bilateral Talks and Geopolitical Tensions Take Center Stage at G20 Summit - globalpost.com",
+     "source": "globalpost.com",
+     "date": "Wed, 16 Dec 2026 09:17:36 GMT"
+    },
     {
      "titre": "How Sudan’s Conflict Explains the World - War on the Rocks",
      "source": "War on the Rocks",
@@ -62,11 +67,6 @@
      "titre": "Fitch: Easing US-Iran Tensions Support Global Credit Outlook In 2027 - BusinessToday Malaysia",
      "source": "BusinessToday Malaysia",
      "date": "Wed, 16 Dec 2026 07:46:35 GMT"
-    },
-    {
-     "titre": "Gold falls in UAE as US inflation backs Fed rate hikes - Gulf News",
-     "source": "Gulf News",
-     "date": "Wed, 16 Dec 2026 07:32:52 GMT"
     }
    ],
    "source": "Google News"
@@ -74,69 +74,48 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.04,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 35,
-   "titres_24h": 96,
-   "escalade": 46,
-   "apaisement": 12,
-   "ton": 0.5,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Five Ukraine-Russia war updates as Trump calls for Zelensky to quit - The Independent",
-     "source": "The Independent",
-     "date": "Wed, 16 Dec 2026 08:30:00 GMT"
-    },
-    {
-     "titre": "Trump: Putin Ready to End Ukraine War, Zelenskyy Is Not... - www.jordannews.jo",
-     "source": "www.jordannews.jo",
-     "date": "Wed, 16 Dec 2026 08:17:15 GMT"
-    },
-    {
-     "titre": "Witkoff and Kushner expected in Belarus for final stage of major Russia-Ukraine prisoner exchange - Audacy",
-     "source": "Audacy",
-     "date": "Wed, 16 Dec 2026 08:13:00 GMT"
-    },
-    {
-     "titre": "Russia hits Ukraine with deadly strikes despite start of prisoner swap - Al Arabiya English",
-     "source": "Al Arabiya English",
-     "date": "Wed, 16 Dec 2026 08:11:00 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.6,
+   "pic_couverture": 0.9,
    "reference": "7 j",
-   "titres_6h": 6,
+   "titres_6h": 9,
    "titres_24h": 57,
-   "escalade": 6,
+   "escalade": 7,
    "apaisement": 1,
-   "ton": 0.25,
+   "ton": 0.29,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Mexican president urges Trump-hosted G20 to address Cuba’s energy crisis - Türkiye Today",
+     "source": "Türkiye Today",
+     "date": "Wed, 16 Dec 2026 08:44:42 GMT"
+    },
     {
      "titre": "Kurti announces €20 million from Germany for projects in Kosovo - www.dukagjini.com",
      "source": "www.dukagjini.com",
      "date": "Wed, 16 Dec 2026 07:34:43 GMT"
     },
     {
+     "titre": "Western Leaders Clash With Putin as Vance and Rubio Chat With Russian Foreign Minister - 조선일보",
+     "source": "조선일보",
+     "date": "Wed, 16 Dec 2026 07:28:18 GMT"
+    },
+    {
      "titre": "Australia's hacking crisis a sign of AI future to come - France 24",
      "source": "France 24",
      "date": "Wed, 16 Dec 2026 06:37:28 GMT"
-    },
-    {
-     "titre": "The (Non-Kinetic) War Has Already Started - U.S. Naval Institute",
-     "source": "U.S. Naval Institute",
-     "date": "Wed, 16 Dec 2026 06:30:34 GMT"
-    },
-    {
-     "titre": "Photos show families in Sudan enduring hunger crisis caused by war and drought - WV News",
-     "source": "WV News",
-     "date": "Wed, 16 Dec 2026 05:01:06 GMT"
     }
    ],
    "source": "Google News"
@@ -144,45 +123,24 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.1,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 22,
-   "titres_24h": 95,
-   "escalade": 4,
-   "apaisement": 1,
-   "ton": 0.06,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Why Is Bitcoin Dropping? Binance Inflows Reach 14,600 BTC - Bitcoin Foundation",
-     "source": "Bitcoin Foundation",
-     "date": "Wed, 16 Dec 2026 08:20:27 GMT"
-    },
-    {
-     "titre": "How low can Bitcoin price go? CryptoQuant CEO outlines $30K worst-case scenario - Crypto News",
-     "source": "Crypto News",
-     "date": "Wed, 16 Dec 2026 07:38:00 GMT"
-    },
-    {
-     "titre": "Crypto ETFs Record $237 Million in Outflows as Bitcoin Funds Extend Withdrawal Streak - FinanceFeeds",
-     "source": "FinanceFeeds",
-     "date": "Wed, 16 Dec 2026 07:29:19 GMT"
-    },
-    {
-     "titre": "Peter Schiff Warns Bitcoin Could Crash to $25,000 by End of 2026 - Coinpedia",
-     "source": "Coinpedia",
-     "date": "Wed, 16 Dec 2026 07:16:20 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 1.71,
+   "pic_couverture": 1.37,
    "reference": "7 j",
-   "titres_6h": 15,
-   "titres_24h": 47,
+   "titres_6h": 12,
+   "titres_24h": 43,
    "escalade": 11,
    "apaisement": 1,
    "ton": 0.48,
@@ -199,14 +157,14 @@
      "date": "Wed, 16 Dec 2026 07:05:29 GMT"
     },
     {
-     "titre": "The U.S. Has the Chips but China Controls the Robots - The New York Times",
-     "source": "The New York Times",
-     "date": "Wed, 16 Dec 2026 06:52:00 GMT"
-    },
-    {
      "titre": "The (Non-Kinetic) War Has Already Started - U.S. Naval Institute",
      "source": "U.S. Naval Institute",
      "date": "Wed, 16 Dec 2026 06:30:34 GMT"
+    },
+    {
+     "titre": "Fitch flags four geopolitical risks to global credit in 2027 - The Economic Times",
+     "source": "The Economic Times",
+     "date": "Wed, 16 Dec 2026 05:51:50 GMT"
     }
    ],
    "source": "Google News"
@@ -909,6 +867,10 @@
    {
     "t": 1797410471252,
     "c6": 10
+   },
+   {
+    "t": 1797413170865,
+    "c6": 13
    }
   ],
   "XAUUSD": [
@@ -1607,6 +1569,10 @@
    {
     "t": 1797410471252,
     "c6": 12
+   },
+   {
+    "t": 1797413170865,
+    "c6": 11
    }
   ],
   "EURUSD": [
@@ -2305,6 +2271,10 @@
    {
     "t": 1797410471252,
     "c6": 35
+   },
+   {
+    "t": 1797413170865,
+    "c6": 0
    }
   ],
   "GER40": [
@@ -3003,6 +2973,10 @@
    {
     "t": 1797410471252,
     "c6": 6
+   },
+   {
+    "t": 1797413170865,
+    "c6": 9
    }
   ],
   "BTCUSD": [
@@ -3701,6 +3675,10 @@
    {
     "t": 1797410471252,
     "c6": 22
+   },
+   {
+    "t": 1797413170865,
+    "c6": 0
    }
   ],
   "AUDUSD": [
@@ -4399,6 +4377,10 @@
    {
     "t": 1797410471252,
     "c6": 15
+   },
+   {
+    "t": 1797413170865,
+    "c6": 12
    }
   ]
  }
