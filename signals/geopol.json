@@ -1,18 +1,23 @@
 {
- "le": 1797447967662,
+ "le": 1797450674227,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 1.72,
+   "pic_couverture": 1.73,
    "reference": "7 j",
    "titres_6h": 24,
-   "titres_24h": 81,
-   "escalade": 21,
+   "titres_24h": 79,
+   "escalade": 22,
    "apaisement": 2,
-   "ton": 0.53,
+   "ton": 0.57,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Four oil tankers on fire in Strait of Hormuz, Iran’s IRGC says - The Times of Israel",
+     "source": "The Times of Israel",
+     "date": "Wed, 16 Dec 2026 18:45:03 GMT"
+    },
     {
      "titre": "Iran says oil tankers on fire in Hormuz, announces new 'phase of management' - The Korea Times",
      "source": "The Korea Times",
@@ -22,11 +27,6 @@
      "titre": "Oil shipments defy Iran attacks near Strait of Hormuz - Transport Topics",
      "source": "Transport Topics",
      "date": "Wed, 16 Dec 2026 18:30:00 GMT"
-    },
-    {
-     "titre": "Four oil tankers on fire in Strait of Hormuz, Iran’s IRGC says - The Times of Israel",
-     "source": "The Times of Israel",
-     "date": "Wed, 16 Dec 2026 18:25:35 GMT"
     },
     {
      "titre": "IRGC says four oil tankers exploded near Strait of Hormuz - Middle East Eye",
@@ -39,15 +39,20 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.18,
+   "pic_couverture": 1.29,
    "reference": "7 j",
-   "titres_6h": 10,
+   "titres_6h": 11,
    "titres_24h": 57,
-   "escalade": 16,
-   "apaisement": 3,
-   "ton": 0.39,
+   "escalade": 14,
+   "apaisement": 4,
+   "ton": 0.36,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "U.S. Approves $18 Million Investment in Cuban Gold Mine: Key Conditions Unveiled - CubaHeadlines",
+     "source": "CubaHeadlines",
+     "date": "Wed, 16 Dec 2026 19:05:07 GMT"
+    },
     {
      "titre": "Gold Slumps As USD Advances Following A Surge In Crude Oil Prices - Nasdaq",
      "source": "Nasdaq",
@@ -59,14 +64,9 @@
      "date": "Wed, 16 Dec 2026 18:24:42 GMT"
     },
     {
-     "titre": "Lutnick-linked USA Rare Earth has secretive Gov’t-funded buyer: report - Mining.com",
-     "source": "Mining.com",
-     "date": "Wed, 16 Dec 2026 17:26:15 GMT"
-    },
-    {
-     "titre": "India-EU FTA scraps medical device tariffs, opens European market for AYUSH services - Livemint",
-     "source": "Livemint",
-     "date": "Wed, 16 Dec 2026 17:22:32 GMT"
+     "titre": "The U.S. opens the door to an investment of 18 million dollars in a gold mine in Cuba: these are the conditions - CiberCuba",
+     "source": "CiberCuba",
+     "date": "Wed, 16 Dec 2026 17:58:56 GMT"
     }
    ],
    "source": "Google News"
@@ -74,15 +74,25 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.27,
+   "pic_couverture": 0.97,
    "reference": "7 j",
-   "titres_6h": 43,
-   "titres_24h": 74,
-   "escalade": 45,
-   "apaisement": 11,
+   "titres_6h": 33,
+   "titres_24h": 68,
+   "escalade": 39,
+   "apaisement": 9,
    "ton": 0.54,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "5 summit takeaways: Trump denounced Ukraine’s leader, basked in spotlight - The Washington Post",
+     "source": "The Washington Post",
+     "date": "Wed, 16 Dec 2026 19:31:36 GMT"
+    },
+    {
+     "titre": "Russia Ukraine War - WV News",
+     "source": "WV News",
+     "date": "Wed, 16 Dec 2026 19:13:00 GMT"
+    },
     {
      "titre": "Ukraine war latest: Ukraine returns 1002 POWs over 2 days in biggest prisoner exchange of Russia's war - The Kyiv Independent",
      "source": "The Kyiv Independent",
@@ -92,16 +102,6 @@
      "titre": "Witkoff and Kushner refuse, again, to say Russia illegally invaded Ukraine - The Times",
      "source": "The Times",
      "date": "Wed, 16 Dec 2026 18:45:00 GMT"
-    },
-    {
-     "titre": "Rahm Emanuel responds to President Trump saying he’s ‘neutral’ on the war between Russia and Ukraine - CNN",
-     "source": "CNN",
-     "date": "Wed, 16 Dec 2026 18:34:02 GMT"
-    },
-    {
-     "titre": "Russia hits Ukraine with deadly attacks as biggest prisoner swap continues - Al Jazeera",
-     "source": "Al Jazeera",
-     "date": "Wed, 16 Dec 2026 18:29:50 GMT"
     }
    ],
    "source": "Google News"
@@ -109,24 +109,24 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 1.21,
+   "pic_couverture": 1.0,
    "reference": "7 j",
-   "titres_6h": 12,
-   "titres_24h": 50,
+   "titres_6h": 10,
+   "titres_24h": 49,
    "escalade": 8,
-   "apaisement": 1,
-   "ton": 0.26,
+   "apaisement": 0,
+   "ton": 0.28,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Plans for 2027: Priorities of Tsikhanouskaya’s Office, the Coordination Council and the National Anti-Crisis Management - REFORM.news",
-     "source": "REFORM.news",
-     "date": "Wed, 16 Dec 2026 17:41:49 GMT"
+     "titre": "Anti-War Sentiment At The G20 Summit - The Daily Inqilab",
+     "source": "The Daily Inqilab",
+     "date": "Wed, 16 Dec 2026 18:57:44 GMT"
     },
     {
-     "titre": "UKRAINE-CRISIS/ZELENSKIY - Roanoke Times",
-     "source": "Roanoke Times",
-     "date": "Wed, 16 Dec 2026 17:30:22 GMT"
+     "titre": "UKRAINE-CRISIS/ZELENSKIY - Arizona Daily Star",
+     "source": "Arizona Daily Star",
+     "date": "Wed, 16 Dec 2026 17:28:18 GMT"
     },
     {
      "titre": "G20 Summit Exposes Deep Divisions Between Trump and Europe Over Russia - Crude Oil Prices Today | OilPrice.com",
@@ -144,27 +144,48 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 1.29,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 26,
+   "titres_24h": 96,
+   "escalade": 7,
+   "apaisement": 3,
+   "ton": 0.07,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Trump Family’s Crypto Fortune Down Nearly $4 Billion in 2026: CNBC - Bitcoin News",
+     "source": "Bitcoin News",
+     "date": "Wed, 16 Dec 2026 19:43:42 GMT"
+    },
+    {
+     "titre": "Robinhood seeks OCC national trust bank charter to provide crypto custody - The Block",
+     "source": "The Block",
+     "date": "Wed, 16 Dec 2026 19:21:00 GMT"
+    },
+    {
+     "titre": "Gold vs. Bitcoin: Why Physical Assets Win on Security - ETF Database",
+     "source": "ETF Database",
+     "date": "Wed, 16 Dec 2026 19:16:43 GMT"
+    },
+    {
+     "titre": "Crypto Skeptic Sherrod Brown Picked by Senate Democrats as Next Agriculture Committee Chair - bloomingbit",
+     "source": "bloomingbit",
+     "date": "Wed, 16 Dec 2026 19:02:44 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.57,
+   "pic_couverture": 0.34,
    "reference": "7 j",
-   "titres_6h": 5,
+   "titres_6h": 3,
    "titres_24h": 35,
-   "escalade": 6,
-   "apaisement": 3,
-   "ton": 0.21,
+   "escalade": 5,
+   "apaisement": 2,
+   "ton": 0.25,
    "sens_probable": 0,
    "titres": [
     {
@@ -944,6 +965,10 @@
    {
     "t": 1797447967662,
     "c6": 24
+   },
+   {
+    "t": 1797450674227,
+    "c6": 24
    }
   ],
   "XAUUSD": [
@@ -1698,6 +1723,10 @@
    {
     "t": 1797447967662,
     "c6": 10
+   },
+   {
+    "t": 1797450674227,
+    "c6": 11
    }
   ],
   "EURUSD": [
@@ -2452,6 +2481,10 @@
    {
     "t": 1797447967662,
     "c6": 43
+   },
+   {
+    "t": 1797450674227,
+    "c6": 33
    }
   ],
   "GER40": [
@@ -3206,6 +3239,10 @@
    {
     "t": 1797447967662,
     "c6": 12
+   },
+   {
+    "t": 1797450674227,
+    "c6": 10
    }
   ],
   "BTCUSD": [
@@ -3960,6 +3997,10 @@
    {
     "t": 1797447967662,
     "c6": 0
+   },
+   {
+    "t": 1797450674227,
+    "c6": 26
    }
   ],
   "AUDUSD": [
@@ -4714,6 +4755,10 @@
    {
     "t": 1797447967662,
     "c6": 5
+   },
+   {
+    "t": 1797450674227,
+    "c6": 3
    }
   ]
  }
