@@ -1,37 +1,37 @@
 {
- "le": 1797402366015,
+ "le": 1797405070195,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.42,
+   "pic_couverture": 0.56,
    "reference": "7 j",
-   "titres_6h": 6,
+   "titres_6h": 8,
    "titres_24h": 95,
-   "escalade": 11,
+   "escalade": 10,
    "apaisement": 3,
-   "ton": 0.32,
+   "ton": 0.28,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Iran's Army: Oil Tanker Catches Fire East of Strait of Hormuz - - WANA News Agency",
+     "source": "WANA News Agency",
+     "date": "Wed, 16 Dec 2026 06:58:14 GMT"
+    },
+    {
+     "titre": "Goldman Sachs Predicts Strait of Hormuz Disruption Will Accelerate Global Energy Investment - BigGo Finance",
+     "source": "BigGo Finance",
+     "date": "Wed, 16 Dec 2026 06:35:00 GMT"
+    },
+    {
+     "titre": "Iran Orders Military To Break US Naval Blockade, Security Chief Warns: Steps 'Already Underway' - Benzinga",
+     "source": "Benzinga",
+     "date": "Wed, 16 Dec 2026 05:41:52 GMT"
+    },
     {
      "titre": "Oil Holds Near Four-Month Low as Hormuz Flows Remain Resilient - Bloomberg",
      "source": "Bloomberg",
      "date": "Wed, 16 Dec 2026 05:04:00 GMT"
-    },
-    {
-     "titre": "SPECIAL REPORT | Leading around the chokepoints: how the Gulf’s national oil companies kept barrels moving - Oil & Gas Middle East",
-     "source": "Oil & Gas Middle East",
-     "date": "Wed, 16 Dec 2026 04:00:00 GMT"
-    },
-    {
-     "titre": "Two oil supertankers explode after hitting mines in Strait of Hormuz - GhanaWeb",
-     "source": "GhanaWeb",
-     "date": "Wed, 16 Dec 2026 03:39:20 GMT"
-    },
-    {
-     "titre": "Strait of Hormuz Watch: Iran Proposes Reopening Plan, Shipping Attacks Continue - IndustryWeek",
-     "source": "IndustryWeek",
-     "date": "Wed, 16 Dec 2026 03:35:49 GMT"
     }
    ],
    "source": "Google News"
@@ -39,69 +39,48 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.07,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 9,
-   "titres_24h": 61,
-   "escalade": 10,
-   "apaisement": 6,
-   "ton": 0.17,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Fitch flags four geopolitical risks to global credit in 2027 - The Economic Times",
-     "source": "The Economic Times",
-     "date": "Wed, 16 Dec 2026 05:51:50 GMT"
-    },
-    {
-     "titre": "US-Iran de-escalation to ease credit strain: Fitch Ratings - Mettis Global",
-     "source": "Mettis Global",
-     "date": "Wed, 16 Dec 2026 05:05:00 GMT"
-    },
-    {
-     "titre": "Further geopolitical shocks could test global credit resilience in 2027 despite easing tensions: Fitch - ANI News",
-     "source": "ANI News",
-     "date": "Wed, 16 Dec 2026 04:58:00 GMT"
-    },
-    {
-     "titre": "Indonesian Gold Smuggling Scheme to the U.S. Uncovered, Customs Losses Near USD 6.6 Million - BigGo Finance",
-     "source": "BigGo Finance",
-     "date": "Wed, 16 Dec 2026 03:55:00 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.29,
+   "pic_couverture": 1.13,
    "reference": "7 j",
-   "titres_6h": 43,
+   "titres_6h": 38,
    "titres_24h": 94,
    "escalade": 42,
-   "apaisement": 13,
-   "ton": 0.4,
+   "apaisement": 11,
+   "ton": 0.44,
    "sens_probable": 0,
    "titres": [
     {
+     "titre": "Ukraine War, Day 1,756: Russia Murders 7+ Civilians In Kyiv - EA WorldView",
+     "source": "EA WorldView",
+     "date": "Wed, 16 Dec 2026 07:03:46 GMT"
+    },
+    {
+     "titre": "Russia and Ukraine exchange prisoners in first stage of a swap - TelegraphHerald.com",
+     "source": "TelegraphHerald.com",
+     "date": "Wed, 16 Dec 2026 06:30:00 GMT"
+    },
+    {
+     "titre": "US President Trump’s worldview collides with G20 leaders over tariffs, AI and Ukraine at Miami summit - Asia News Network",
+     "source": "Asia News Network",
+     "date": "Wed, 16 Dec 2026 06:25:45 GMT"
+    },
+    {
      "titre": "Trump hits out at Zelensky as Ukraine war divides G20 leaders - AFP.com",
      "source": "AFP.com",
-     "date": "Wed, 16 Dec 2026 06:21:12 GMT"
-    },
-    {
-     "titre": "The EU's 22nd sanctions package. Unity against Russia, disagreement over visas - Defence24.com",
-     "source": "Defence24.com",
-     "date": "Wed, 16 Dec 2026 06:00:05 GMT"
-    },
-    {
-     "titre": "Vladimir Putin might be the only person left who believes Russia is winning - The Guardian",
-     "source": "The Guardian",
-     "date": "Wed, 16 Dec 2026 06:00:00 GMT"
-    },
-    {
-     "titre": "Why Modern Wars Last So Long - The New York Times",
-     "source": "The New York Times",
-     "date": "Wed, 16 Dec 2026 05:40:00 GMT"
+     "date": "Wed, 16 Dec 2026 06:11:15 GMT"
     }
    ],
    "source": "Google News"
@@ -112,16 +91,21 @@
    "pic_couverture": 0.8,
    "reference": "7 j",
    "titres_6h": 8,
-   "titres_24h": 61,
-   "escalade": 6,
-   "apaisement": 3,
-   "ton": 0.13,
+   "titres_24h": 59,
+   "escalade": 5,
+   "apaisement": 1,
+   "ton": 0.2,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Russia claims strikes on Ukraine military, energy sites - Breakingthenews.net",
-     "source": "Breakingthenews.net",
-     "date": "Wed, 16 Dec 2026 05:53:00 GMT"
+     "titre": "Australia's hacking crisis a sign of AI future to come - France 24",
+     "source": "France 24",
+     "date": "Wed, 16 Dec 2026 06:37:28 GMT"
+    },
+    {
+     "titre": "Photos show families in Sudan enduring hunger crisis caused by war and drought - WV News",
+     "source": "WV News",
+     "date": "Wed, 16 Dec 2026 05:01:06 GMT"
     },
     {
      "titre": "What German civil society can learn from Ukraine - Table.Briefings",
@@ -132,11 +116,6 @@
      "titre": "The Achilles heel of emerging economies’ trade - The Business Times",
      "source": "The Business Times",
      "date": "Wed, 16 Dec 2026 04:16:00 GMT"
-    },
-    {
-     "titre": "Cuba wasn't at the G20, but its energy crisis made the agenda - NBC 6 South Florida",
-     "source": "NBC 6 South Florida",
-     "date": "Wed, 16 Dec 2026 02:30:25 GMT"
     }
    ],
    "source": "Google News"
@@ -144,69 +123,48 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.16,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 23,
-   "titres_24h": 95,
-   "escalade": 8,
-   "apaisement": 1,
-   "ton": 0.12,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Hyperliquid price jumps 5% as whale buying and ETF inflows return - Crypto News",
-     "source": "Crypto News",
-     "date": "Wed, 16 Dec 2026 06:07:00 GMT"
-    },
-    {
-     "titre": "Bitcoin struggles below $45k amid ETF outflows, bears target $40,832 - Invezz",
-     "source": "Invezz",
-     "date": "Wed, 16 Dec 2026 05:33:00 GMT"
-    },
-    {
-     "titre": "Bitcoin Price Drops Below $45K: Binance Sees 14,600 BTC in Loss Linked Inflows - TradingView",
-     "source": "TradingView",
-     "date": "Wed, 16 Dec 2026 05:12:00 GMT"
-    },
-    {
-     "titre": "Bitcoin Sits 5.7% Below Long-Term Holder Cost Basis as ETF Buyers Face 42% Losses - BigGo Finance",
-     "source": "BigGo Finance",
-     "date": "Wed, 16 Dec 2026 05:05:00 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 1.36,
+   "pic_couverture": 1.47,
    "reference": "7 j",
-   "titres_6h": 12,
-   "titres_24h": 49,
+   "titres_6h": 13,
+   "titres_24h": 47,
    "escalade": 10,
-   "apaisement": 2,
-   "ton": 0.4,
+   "apaisement": 1,
+   "ton": 0.5,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "US-China trade tensions: Trump-Xi summits leave tariffs, rare earth disputes unresolved - BusinessLine",
+     "source": "BusinessLine",
+     "date": "Wed, 16 Dec 2026 06:42:40 GMT"
+    },
     {
      "titre": "Fitch flags four geopolitical risks to global credit in 2027 - The Economic Times",
      "source": "The Economic Times",
      "date": "Wed, 16 Dec 2026 05:51:50 GMT"
     },
     {
+     "titre": "Why Trump Tariffs Just Rerouted Us Dependence On China Instead Of Breaking It - ИФЗ РАН",
+     "source": "ИФЗ РАН",
+     "date": "Wed, 16 Dec 2026 05:51:16 GMT"
+    },
+    {
      "titre": "5 China storylines that highlight biopharma’s shifting global landscape in 2026 - BioSpace",
      "source": "BioSpace",
      "date": "Wed, 16 Dec 2026 05:23:48 GMT"
-    },
-    {
-     "titre": "China says Trump vowed to ‘cooperate’ on chips during Xi dinner - The Edge Singapore",
-     "source": "The Edge Singapore",
-     "date": "Wed, 16 Dec 2026 05:05:37 GMT"
-    },
-    {
-     "titre": "China, US agree to cooperate on chips in Xi-Trump meetings - FXStreet",
-     "source": "FXStreet",
-     "date": "Wed, 16 Dec 2026 04:53:21 GMT"
     }
    ],
    "source": "Google News"
@@ -897,6 +855,10 @@
    {
     "t": 1797402366015,
     "c6": 6
+   },
+   {
+    "t": 1797405070195,
+    "c6": 8
    }
   ],
   "XAUUSD": [
@@ -1583,6 +1545,10 @@
    {
     "t": 1797402366015,
     "c6": 9
+   },
+   {
+    "t": 1797405070195,
+    "c6": 0
    }
   ],
   "EURUSD": [
@@ -2269,6 +2235,10 @@
    {
     "t": 1797402366015,
     "c6": 43
+   },
+   {
+    "t": 1797405070195,
+    "c6": 38
    }
   ],
   "GER40": [
@@ -2954,6 +2924,10 @@
    },
    {
     "t": 1797402366015,
+    "c6": 8
+   },
+   {
+    "t": 1797405070195,
     "c6": 8
    }
   ],
@@ -3641,6 +3615,10 @@
    {
     "t": 1797402366015,
     "c6": 23
+   },
+   {
+    "t": 1797405070195,
+    "c6": 0
    }
   ],
   "AUDUSD": [
@@ -4327,6 +4305,10 @@
    {
     "t": 1797402366015,
     "c6": 12
+   },
+   {
+    "t": 1797405070195,
+    "c6": 13
    }
   ]
  }
