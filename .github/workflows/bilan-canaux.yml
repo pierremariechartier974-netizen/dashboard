@@ -1,0 +1,33 @@
+name: Bilan hebdomadaire des canaux (samedi)
+on:
+  schedule: [{ cron: "47 8 * * 6" }]
+  workflow_dispatch:
+permissions: { contents: read }
+jobs:
+  b:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -q -r requirements.txt
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - name: Lecture des canaux (copie en clair dans /tmp seulement)
+        env:
+          TG_API_ID: ${{ secrets.TG_API_ID }}
+          TG_API_HASH: ${{ secrets.TG_API_HASH }}
+          TG_SESSION: ${{ secrets.TG_SESSION }}
+        run: python canaux.py > /dev/null 2>&1 || true; test -f /tmp/canaux.json && echo "canaux prêts" || echo '[]' > /tmp/canaux.json
+      - env:
+          CTRADER_CLIENT_ID: ${{ secrets.CTRADER_CLIENT_ID }}
+          CTRADER_CLIENT_SECRET: ${{ secrets.CTRADER_CLIENT_SECRET }}
+          CTRADER_ACCESS_TOKEN: ${{ secrets.CTRADER_ACCESS_TOKEN }}
+          CTRADER_REFRESH_TOKEN: ${{ secrets.CTRADER_REFRESH_TOKEN }}
+          JOURS: "30"
+          ACTIFS: XAUUSD,EURUSD,GER40,BTCUSD,USOIL
+        run: node verif/ct_donnees.js "" /tmp/ct.json > /dev/null
+      - env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: node verif/canaux_bilan.js
