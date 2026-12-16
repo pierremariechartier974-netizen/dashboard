@@ -31,7 +31,7 @@
      "dealId": "00000000-7b63-2ba4-04a5-00050055311e",
      "niveau": 3642.32,
      "garanti": true,
-     "stop": 3642.21
+     "stop": 3641.41
     },
     {
      "nom": "libre",
@@ -40,12 +40,13 @@
      "tp": null,
      "dealId": "00000000-7b63-2bc5-04a5-00050055311e",
      "niveau": 3642.15,
-     "garanti": true
+     "garanti": true,
+     "stop": 3641.41
     }
    ],
-   "be": false,
+   "be": 3641.41,
    "tp5": false,
-   "maxFav": 1.0209523809524053,
+   "maxFav": 1.358095238095259,
    "zone": {
     "type": "supply",
     "tf": "M15",
@@ -76,6 +77,6 @@
   "M15|3647.36|3657.19": 1797429257411
  },
  "derniere_entree": 1797429257411,
- "derniere_bougie": 1797430380000,
+ "derniere_bougie": 1797430440000,
  "annonce_demarrage": 1797270835903
 }
