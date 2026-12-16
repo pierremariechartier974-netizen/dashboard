@@ -1,5 +1,5 @@
 {
- "le": 1797398423657,
+ "le": 1797398723866,
  "fenetre": "session asiatique",
  "setups": true,
  "actifs": {
@@ -7,7 +7,7 @@
   "EURUSD": "demand H1 touchée, CHoCH M5 pas encore validé ; aucune supply touchée",
   "GER40": "aucune demand touchée ; aucune supply touchée",
   "BTCUSD": "aucune demand touchée ; supply H1 touchée, CHoCH M5 pas encore validé",
-  "USOIL": "aucune demand touchée ; setup vente écarté par les règles apprises : pas de : Zone dans l'OTE Fibonacci 61,8–78,6 %"
+  "USOIL": "aucune demand touchée ; CHoCH M5 trop ancien (plus de 30 min)"
  },
  "sources": {
   "BTCUSD": "Capital.com",
