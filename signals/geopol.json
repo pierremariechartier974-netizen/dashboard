@@ -1,37 +1,37 @@
 {
- "le": 1797450674227,
+ "le": 1797453373184,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
-   "niveau": "normal",
-   "pic_couverture": 1.73,
+   "niveau": "élevé",
+   "pic_couverture": 1.87,
    "reference": "7 j",
-   "titres_6h": 24,
-   "titres_24h": 79,
-   "escalade": 22,
+   "titres_6h": 26,
+   "titres_24h": 81,
+   "escalade": 23,
    "apaisement": 2,
    "ton": 0.57,
-   "sens_probable": 0,
+   "sens_probable": 1,
    "titres": [
     {
-     "titre": "Four oil tankers on fire in Strait of Hormuz, Iran’s IRGC says - The Times of Israel",
-     "source": "The Times of Israel",
-     "date": "Wed, 16 Dec 2026 18:45:03 GMT"
+     "titre": "Saudis Slash Oil Production amid Houthi Attacks and Hormuz Threats - Breitbart",
+     "source": "Breitbart",
+     "date": "Wed, 16 Dec 2026 20:22:35 GMT"
     },
     {
-     "titre": "Iran says oil tankers on fire in Hormuz, announces new 'phase of management' - The Korea Times",
-     "source": "The Korea Times",
-     "date": "Wed, 16 Dec 2026 18:34:00 GMT"
+     "titre": "Brent crude jumps 3.8% after reported tanker explosions near Hormuz - Operativ Məlumat Mərkəzi",
+     "source": "Operativ Məlumat Mərkəzi",
+     "date": "Wed, 16 Dec 2026 20:15:33 GMT"
     },
     {
-     "titre": "Oil shipments defy Iran attacks near Strait of Hormuz - Transport Topics",
-     "source": "Transport Topics",
-     "date": "Wed, 16 Dec 2026 18:30:00 GMT"
+     "titre": "Goldman Sachs sees accelerated energy infrastructure investment following Hormuz disruptions - Oil & Gas Journal",
+     "source": "Oil & Gas Journal",
+     "date": "Wed, 16 Dec 2026 20:01:15 GMT"
     },
     {
-     "titre": "IRGC says four oil tankers exploded near Strait of Hormuz - Middle East Eye",
-     "source": "Middle East Eye",
-     "date": "Wed, 16 Dec 2026 17:45:00 GMT"
+     "titre": "Oman Pitches AI Investors Cheap Power Outside Hormuz - Crude Oil Prices Today | OilPrice.com",
+     "source": "Crude Oil Prices Today | OilPrice.com",
+     "date": "Wed, 16 Dec 2026 20:00:00 GMT"
     }
    ],
    "source": "Google News"
@@ -39,13 +39,13 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.29,
+   "pic_couverture": 1.52,
    "reference": "7 j",
-   "titres_6h": 11,
+   "titres_6h": 13,
    "titres_24h": 57,
-   "escalade": 14,
+   "escalade": 15,
    "apaisement": 4,
-   "ton": 0.36,
+   "ton": 0.38,
    "sens_probable": 0,
    "titres": [
     {
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.97,
+   "pic_couverture": 0.91,
    "reference": "7 j",
-   "titres_6h": 33,
-   "titres_24h": 68,
-   "escalade": 39,
+   "titres_6h": 31,
+   "titres_24h": 72,
+   "escalade": 45,
    "apaisement": 9,
-   "ton": 0.54,
+   "ton": 0.61,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "‘It takes two to tango’: Trump says Putin wants to end Ukraine war and Zelensky doesn’t - The Washington Post",
+     "source": "The Washington Post",
+     "date": "Wed, 16 Dec 2026 19:53:00 GMT"
+    },
     {
      "titre": "5 summit takeaways: Trump denounced Ukraine’s leader, basked in spotlight - The Washington Post",
      "source": "The Washington Post",
      "date": "Wed, 16 Dec 2026 19:31:36 GMT"
     },
     {
+     "titre": "Witkoff, Kushner won’t say if they agree with Putin’s G20 spin on Ukraine war - The Hill",
+     "source": "The Hill",
+     "date": "Wed, 16 Dec 2026 19:31:00 GMT"
+    },
+    {
      "titre": "Russia Ukraine War - WV News",
      "source": "WV News",
      "date": "Wed, 16 Dec 2026 19:13:00 GMT"
-    },
-    {
-     "titre": "Ukraine war latest: Ukraine returns 1002 POWs over 2 days in biggest prisoner exchange of Russia's war - The Kyiv Independent",
-     "source": "The Kyiv Independent",
-     "date": "Wed, 16 Dec 2026 18:53:50 GMT"
-    },
-    {
-     "titre": "Witkoff and Kushner refuse, again, to say Russia illegally invaded Ukraine - The Times",
-     "source": "The Times",
-     "date": "Wed, 16 Dec 2026 18:45:00 GMT"
     }
    ],
    "source": "Google News"
@@ -109,13 +109,13 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 1.0,
+   "pic_couverture": 0.8,
    "reference": "7 j",
-   "titres_6h": 10,
-   "titres_24h": 49,
-   "escalade": 8,
+   "titres_6h": 8,
+   "titres_24h": 47,
+   "escalade": 9,
    "apaisement": 0,
-   "ton": 0.28,
+   "ton": 0.33,
    "sens_probable": 0,
    "titres": [
     {
@@ -134,7 +134,7 @@
      "date": "Wed, 16 Dec 2026 17:00:00 GMT"
     },
     {
-     "titre": "Cuba's Energy Crisis Spirals Into a Food Crisis - Newser",
+     "titre": "Amid US Sanctions, Cuba's Food Crisis Spirals - Newser",
      "source": "Newser",
      "date": "Wed, 16 Dec 2026 16:55:00 GMT"
     }
@@ -144,19 +144,24 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.29,
+   "pic_couverture": 1.24,
    "reference": "7 j",
-   "titres_6h": 26,
+   "titres_6h": 25,
    "titres_24h": 96,
-   "escalade": 7,
+   "escalade": 8,
    "apaisement": 3,
-   "ton": 0.07,
+   "ton": 0.09,
    "sens_probable": 0,
    "titres": [
     {
+     "titre": "Bitcoin Price Threatens 2026 Lows As U.S. Dollar Jumps - Investor's Business Daily",
+     "source": "Investor's Business Daily",
+     "date": "Wed, 16 Dec 2026 19:59:00 GMT"
+    },
+    {
      "titre": "Trump Family’s Crypto Fortune Down Nearly $4 Billion in 2026: CNBC - Bitcoin News",
      "source": "Bitcoin News",
-     "date": "Wed, 16 Dec 2026 19:43:42 GMT"
+     "date": "Wed, 16 Dec 2026 19:47:50 GMT"
     },
     {
      "titre": "Robinhood seeks OCC national trust bank charter to provide crypto custody - The Block",
@@ -167,11 +172,6 @@
      "titre": "Gold vs. Bitcoin: Why Physical Assets Win on Security - ETF Database",
      "source": "ETF Database",
      "date": "Wed, 16 Dec 2026 19:16:43 GMT"
-    },
-    {
-     "titre": "Crypto Skeptic Sherrod Brown Picked by Senate Democrats as Next Agriculture Committee Chair - bloomingbit",
-     "source": "bloomingbit",
-     "date": "Wed, 16 Dec 2026 19:02:44 GMT"
     }
    ],
    "source": "Google News"
@@ -182,10 +182,10 @@
    "pic_couverture": 0.34,
    "reference": "7 j",
    "titres_6h": 3,
-   "titres_24h": 35,
+   "titres_24h": 34,
    "escalade": 5,
    "apaisement": 2,
-   "ton": 0.25,
+   "ton": 0.27,
    "sens_probable": 0,
    "titres": [
     {
@@ -969,6 +969,10 @@
    {
     "t": 1797450674227,
     "c6": 24
+   },
+   {
+    "t": 1797453373184,
+    "c6": 26
    }
   ],
   "XAUUSD": [
@@ -1727,6 +1731,10 @@
    {
     "t": 1797450674227,
     "c6": 11
+   },
+   {
+    "t": 1797453373184,
+    "c6": 13
    }
   ],
   "EURUSD": [
@@ -2485,6 +2493,10 @@
    {
     "t": 1797450674227,
     "c6": 33
+   },
+   {
+    "t": 1797453373184,
+    "c6": 31
    }
   ],
   "GER40": [
@@ -3243,6 +3255,10 @@
    {
     "t": 1797450674227,
     "c6": 10
+   },
+   {
+    "t": 1797453373184,
+    "c6": 8
    }
   ],
   "BTCUSD": [
@@ -4001,6 +4017,10 @@
    {
     "t": 1797450674227,
     "c6": 26
+   },
+   {
+    "t": 1797453373184,
+    "c6": 25
    }
   ],
   "AUDUSD": [
@@ -4758,6 +4778,10 @@
    },
    {
     "t": 1797450674227,
+    "c6": 3
+   },
+   {
+    "t": 1797453373184,
     "c6": 3
    }
   ]
