@@ -40,5 +40,5 @@ jobs:
           git add -A signals 2>/dev/null || true   # TOUT le dossier (exécutions démo, comptes cTrader, frais…) : sinon le rebase refuse et l'ordre est perdu
           if ! git diff --cached --quiet; then
             git commit -m "Exécution : nouvel ordre"
-            for i in 1 2 3; do git pull --rebase --autostash -X theirs -q && git push -q && break; git rebase --abort 2>/dev/null; sleep 5; done
+            for i in 1 2 3; do git pull --rebase --autostash -X theirs -q && git push -q && break; git rebase --abort 2>/dev/null || true; sleep 5; done
           fi

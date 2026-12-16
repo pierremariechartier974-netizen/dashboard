@@ -1,0 +1,21 @@
+name: Reprise d'un ordre non enregistré (lecture seule côté courtier)
+on: workflow_dispatch
+permissions: { contents: write }
+jobs:
+  r:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - env:
+          CAPITAL_API_KEY: ${{ secrets.CAPITAL_API_KEY }}
+          CAPITAL_IDENTIFIER: ${{ secrets.CAPITAL_IDENTIFIER }}
+          CAPITAL_API_PASSWORD: ${{ secrets.CAPITAL_API_PASSWORD }}
+          SIGNAL: '{"cle":"XAUUSD|-1|3630.87","t":1797428123682,"symbole":"XAUUSD","sens":"VENTE","entree":3631.2,"stop":3692.17,"tp1":3570.23,"tp2":3509.25,"tp3":3448.28,"cible3":"liquidité","lots":0.008,"zone":[3630.87,3690.5],"fib":{"tf":"H4","f618":3688.12,"f764":3702.88,"f786":3705.11,"f886":3715.22},"fvg":null,"decalage":0,"confirmations":["Zone flip H4 3 630,87 – 3 690,50 (5/5)","zone de qualité","Fibonacci","tendance alignée","biais macro"],"indicateurs":["DXY -0,05 % sur 1 h, corrélation -0,21 : défavorable","Taux 10 ans US en hausse sur 1 h, corrélation 0,07 : lien faible en ce moment","S&P 500 -0,20 % sur 1 h, corrélation 0,34 : favorable"],"v":10,"variables":{"vpin_eleve":0,"flux_aligne":0,"flux_contre":0,"zone_h4":1,"zone_h1_h4":1,"zone_fraiche":1,"zone_fvg":0,"zone_fib":1,"htf_aligne":1,"htf_contre":0,"ema50_h1_aligne":1,"ema200_h1_aligne":1,"inter_aligne":0,"inter_contre":0,"biais_macro_aligne":1,"gamma_confluence":1,"achat":0,"zone_flip":1},"etoiles":5,"fenetre":"session de New York","compte":"Alpine 5 000 $","usd":50,"fin_veille":1797458400000,"type":"ZONE","source":"Capital.com","epic":"GOLD","liq":[{"name":"PDH","p":3726.74},{"name":"PDL","p":3656.72},{"name":"PWH","p":3854.39},{"name":"PWL","p":3641.43},{"name":"AH","p":3704.27},{"name":"AL","p":3670.62}],"atr":16.739944217569235,"obstacles":[{"p":3617.89,"n":"demand H1","zone":1,"majeur":false},{"p":3603.6,"n":"demand H4","zone":1,"majeur":true},{"p":3490.47,"n":"demand H4","zone":1,"majeur":true},{"p":3602.88,"n":"mur gamma S1"},{"p":3556.71,"n":"mur gamma S2"},{"p":3441.56,"n":"mur gamma S3"}],"annonces":[],"eurusd":1.07089}'
+        run: node verif/reprise_xau.js
+      - run: |
+          git config user.name "scanner-sdo"; git config user.email "scanner-sdo@users.noreply.github.com"
+          git add signals
+          if ! git diff --cached --quiet; then git commit -qm "Reprise : enregistrement du SELL or du 16/12"
+            for i in 1 2 3 4 5; do git pull -q --rebase --autostash -X theirs && git push -q && break; git rebase --abort 2>/dev/null || true; sleep 4; done; fi
