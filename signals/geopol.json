@@ -1,16 +1,16 @@
 {
- "le": 1797418565008,
+ "le": 1797421211461,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.99,
+   "pic_couverture": 0.92,
    "reference": "7 j",
-   "titres_6h": 14,
-   "titres_24h": 97,
-   "escalade": 13,
-   "apaisement": 3,
-   "ton": 0.31,
+   "titres_6h": 13,
+   "titres_24h": 96,
+   "escalade": 9,
+   "apaisement": 1,
+   "ton": 0.3,
    "sens_probable": 0,
    "titres": [
     {
@@ -19,35 +19,45 @@
      "date": "Wed, 16 Dec 2026 09:52:43 GMT"
     },
     {
+     "titre": "Strait of Hormuz Watch: Iran Proposes Reopening Plan, Shipping Attacks Continue - IndustryWeek",
+     "source": "IndustryWeek",
+     "date": "Wed, 16 Dec 2026 09:35:49 GMT"
+    },
+    {
+     "titre": "Iranian Navy says oil tanker catches fire after striking mine in restricted zone near Strait of Hormuz - İlke Haber Ajansı",
+     "source": "İlke Haber Ajansı",
+     "date": "Wed, 16 Dec 2026 09:07:10 GMT"
+    },
+    {
      "titre": "Oil Rebounds After Tuesday’s Losses Amid Gulf Shipping Threats - WSJ",
      "source": "WSJ",
      "date": "Wed, 16 Dec 2026 09:07:00 GMT"
-    },
-    {
-     "titre": "Iranian Navy Reports Fire on an Oil Tanker Following a Collision with a Mine East of the Strait of Hormuz - شبكة يافا الإخبارية",
-     "source": "شبكة يافا الإخبارية",
-     "date": "Wed, 16 Dec 2026 09:02:45 GMT"
-    },
-    {
-     "titre": "Goldman Sachs Forecasts Surge in Hormuz Bypass Capacity - Egypt Oil & Gas",
-     "source": "Egypt Oil & Gas",
-     "date": "Wed, 16 Dec 2026 08:38:55 GMT"
     }
    ],
    "source": "Google News"
   },
   "XAUUSD": {
    "nom": "Or",
-   "niveau": "normal",
-   "pic_couverture": 1.55,
+   "niveau": "élevé",
+   "pic_couverture": 2.03,
    "reference": "7 j",
-   "titres_6h": 13,
-   "titres_24h": 55,
-   "escalade": 15,
-   "apaisement": 5,
-   "ton": 0.4,
-   "sens_probable": 0,
+   "titres_6h": 17,
+   "titres_24h": 57,
+   "escalade": 16,
+   "apaisement": 6,
+   "ton": 0.37,
+   "sens_probable": 1,
    "titres": [
+    {
+     "titre": "Review 2026: European defence stocks split after a year of war and rearmament - Invezz",
+     "source": "Invezz",
+     "date": "Wed, 16 Dec 2026 11:04:29 GMT"
+    },
+    {
+     "titre": "Shipping Sanctions Compliance Italy: An Operating Model for Owners and Finance Teams - Global Advisory Experts",
+     "source": "Global Advisory Experts",
+     "date": "Wed, 16 Dec 2026 10:50:40 GMT"
+    },
     {
      "titre": "Risk check: Hong Kong, Singapore businesses see geopolitics as top 2027 threat - South China Morning Post",
      "source": "South China Morning Post",
@@ -57,16 +67,6 @@
      "titre": "Brazilian president accuses US of becoming a ‘safe haven for criminals’, calls on Washington to end Iran war - Middle East Monitor",
      "source": "Middle East Monitor",
      "date": "Wed, 16 Dec 2026 09:38:00 GMT"
-    },
-    {
-     "titre": "Bilateral Talks and Geopolitical Tensions Take Center Stage at G20 Summit - globalpost.com",
-     "source": "globalpost.com",
-     "date": "Wed, 16 Dec 2026 09:17:36 GMT"
-    },
-    {
-     "titre": "How Sudan’s Conflict Explains the World - War on the Rocks",
-     "source": "War on the Rocks",
-     "date": "Wed, 16 Dec 2026 08:32:22 GMT"
     }
    ],
    "source": "Google News"
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.18,
+   "pic_couverture": 1.03,
    "reference": "7 j",
-   "titres_6h": 40,
-   "titres_24h": 75,
-   "escalade": 40,
-   "apaisement": 9,
-   "ton": 0.51,
+   "titres_6h": 35,
+   "titres_24h": 73,
+   "escalade": 39,
+   "apaisement": 8,
+   "ton": 0.53,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "US delegation arrives in Belarus to observe Russia-Ukraine prisoner exchange - Anadolu Ajansı",
-     "source": "Anadolu Ajansı",
-     "date": "Wed, 16 Dec 2026 10:47:35 GMT"
+     "titre": "EXCLUSIVE: Zelenskiy says he would step down if it meant Russia would end the war - Reuters",
+     "source": "Reuters",
+     "date": "Wed, 16 Dec 2026 11:31:18 GMT"
     },
     {
-     "titre": "Putin Believes Russia’s Battlefield Gains Are Nearly 100 Times Greater Than Independent Estimates - UNITED24 Media",
-     "source": "UNITED24 Media",
-     "date": "Wed, 16 Dec 2026 10:45:46 GMT"
+     "titre": "Ukraine updates: Kushner hails record prisoner swap after Russian strikes kill at least seven in Kyiv - DW.com",
+     "source": "DW.com",
+     "date": "Wed, 16 Dec 2026 11:30:16 GMT"
     },
     {
-     "titre": "Trump Says Putin Wants Ukraine Deal, Questions Zelenskyy’s Willingness: who 27 outlets blamed - NewsCord",
-     "source": "NewsCord",
-     "date": "Wed, 16 Dec 2026 10:37:22 GMT"
+     "titre": "Trump envoys go to Belarus to see major Russia-Ukraine prisoner exchange - KTVN",
+     "source": "KTVN",
+     "date": "Wed, 16 Dec 2026 11:23:30 GMT"
     },
     {
-     "titre": "Russia, Ukraine swap prisoners - The Arkansas Democrat-Gazette",
-     "source": "The Arkansas Democrat-Gazette",
-     "date": "Wed, 16 Dec 2026 10:11:00 GMT"
+     "titre": "Symposium on Propaganda for War: Caging Minds - Militarised Indoctrination as a Legal Wrong - Opinio Juris",
+     "source": "Opinio Juris",
+     "date": "Wed, 16 Dec 2026 11:02:18 GMT"
     }
    ],
    "source": "Google News"
@@ -112,10 +112,10 @@
    "pic_couverture": 1.2,
    "reference": "7 j",
    "titres_6h": 12,
-   "titres_24h": 57,
-   "escalade": 9,
+   "titres_24h": 58,
+   "escalade": 7,
    "apaisement": 1,
-   "ton": 0.38,
+   "ton": 0.29,
    "sens_probable": 0,
    "titres": [
     {
@@ -124,14 +124,14 @@
      "date": "Wed, 16 Dec 2026 10:31:40 GMT"
     },
     {
+     "titre": "Getting the price right꞉ how tax changes help EU households electrify and lower bills - Ember Energy",
+     "source": "Ember Energy",
+     "date": "Wed, 16 Dec 2026 10:27:55 GMT"
+    },
+    {
      "titre": "'Are We Not Already At War?’ Lawyer Ejiofor Questions Tinubu Govt As Nigeria Ranks World’s Second-Deadliest Conflict Zone After Ukraine - Sahara Reporters",
      "source": "Sahara Reporters",
      "date": "Wed, 16 Dec 2026 10:12:20 GMT"
-    },
-    {
-     "titre": "Zelenskyy Offers to Leave Office if It Would Bring Russia-Ukraine War to an End - The Diplomatic Insight",
-     "source": "The Diplomatic Insight",
-     "date": "Wed, 16 Dec 2026 10:06:33 GMT"
     },
     {
      "titre": "BRET STEPHENS: 2027 will be Europe’s crucible year - Northwest Arkansas Democrat-Gazette",
@@ -143,35 +143,35 @@
   },
   "BTCUSD": {
    "nom": "BTC",
-   "niveau": "normal",
-   "pic_couverture": 1.45,
+   "niveau": "élevé",
+   "pic_couverture": 1.85,
    "reference": "7 j",
-   "titres_6h": 29,
-   "titres_24h": 96,
-   "escalade": 6,
+   "titres_6h": 37,
+   "titres_24h": 95,
+   "escalade": 5,
    "apaisement": 0,
-   "ton": 0.14,
+   "ton": 0.08,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Metaplanet appoints Forvis Mazars Japan as temporary auditor after regulator sanctions previous firm - Crypto Briefing",
-     "source": "Crypto Briefing",
-     "date": "Wed, 16 Dec 2026 10:37:44 GMT"
+     "titre": "$737 Million Exited from Bitcoin ETFs in Three Sessions - Cryptonews.net",
+     "source": "Cryptonews.net",
+     "date": "Wed, 16 Dec 2026 11:24:16 GMT"
+    },
+    {
+     "titre": "Metaplanet appoints Forvis Mazars Japan as temporary auditor after regulator sanctions previous firm - Cryptonews.net",
+     "source": "Cryptonews.net",
+     "date": "Wed, 16 Dec 2026 11:23:30 GMT"
+    },
+    {
+     "titre": "Could Tornado Cash sanctions reversal change Storm’s legal fight? - Cryptopolitan",
+     "source": "Cryptopolitan",
+     "date": "Wed, 16 Dec 2026 10:52:43 GMT"
     },
     {
      "titre": "Why is the crypto market struggling to regain ground? - FXStreet",
      "source": "FXStreet",
      "date": "Wed, 16 Dec 2026 10:28:09 GMT"
-    },
-    {
-     "titre": "North Korea took 83% of crypto stolen in 2026 as hacks near $9 billion - MLQ.ai",
-     "source": "MLQ.ai",
-     "date": "Wed, 16 Dec 2026 10:24:14 GMT"
-    },
-    {
-     "titre": "Bitcoin continues to fluctuate below $44,000 amid ETF outflows, macro pressure - Anadolu Ajansı",
-     "source": "Anadolu Ajansı",
-     "date": "Wed, 16 Dec 2026 10:22:25 GMT"
     }
    ],
    "source": "Google News"
@@ -179,36 +179,15 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 1.25,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 11,
-   "titres_24h": 43,
-   "escalade": 12,
-   "apaisement": 3,
-   "ton": 0.38,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "G20 leaders diverge from Trump before he dines with Xi - Reuters",
-     "source": "Reuters",
-     "date": "Wed, 16 Dec 2026 10:28:41 GMT"
-    },
-    {
-     "titre": "China enters 2027 with upper hand as US trade tensions rumble on - Reuters",
-     "source": "Reuters",
-     "date": "Wed, 16 Dec 2026 09:24:23 GMT"
-    },
-    {
-     "titre": "How To Export To China Duty-Free: 7 Simple Steps For Nigerians - Brand Spur - Brand Spur",
-     "source": "Brand Spur",
-     "date": "Wed, 16 Dec 2026 08:21:09 GMT"
-    },
-    {
-     "titre": "U.S. Protectionism Could Last Decades: South Korea Needs Leverage From Shipbuilding and Semiconductors - 매일경제",
-     "source": "매일경제",
-     "date": "Wed, 16 Dec 2026 07:27:23 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   }
  },
@@ -921,6 +900,10 @@
    {
     "t": 1797418565008,
     "c6": 14
+   },
+   {
+    "t": 1797421211461,
+    "c6": 13
    }
   ],
   "XAUUSD": [
@@ -1631,6 +1614,10 @@
    {
     "t": 1797418565008,
     "c6": 13
+   },
+   {
+    "t": 1797421211461,
+    "c6": 17
    }
   ],
   "EURUSD": [
@@ -2341,6 +2328,10 @@
    {
     "t": 1797418565008,
     "c6": 40
+   },
+   {
+    "t": 1797421211461,
+    "c6": 35
    }
   ],
   "GER40": [
@@ -3050,6 +3041,10 @@
    },
    {
     "t": 1797418565008,
+    "c6": 12
+   },
+   {
+    "t": 1797421211461,
     "c6": 12
    }
   ],
@@ -3761,6 +3756,10 @@
    {
     "t": 1797418565008,
     "c6": 29
+   },
+   {
+    "t": 1797421211461,
+    "c6": 37
    }
   ],
   "AUDUSD": [
@@ -4471,6 +4470,10 @@
    {
     "t": 1797418565008,
     "c6": 11
+   },
+   {
+    "t": 1797421211461,
+    "c6": 0
    }
   ]
  }
