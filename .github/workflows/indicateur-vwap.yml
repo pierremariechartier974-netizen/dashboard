@@ -1,0 +1,38 @@
+name: Module indicateur VWAP (démo « Test indicateur »)
+# Boucle d environ 5 h 40 : entre au 1er contact avec les zones 4-5★ du scan, gère les trades, puis se relance. Démo Capital.com « Test ordre limit » uniquement.
+on:
+  schedule:
+    - cron: "11 */4 * * *"
+  workflow_dispatch:
+    inputs:
+      simulation: { description: "1 = détecte et prévient sans passer d'ordre", default: "" }
+      duree: { description: "durée de la boucle en minutes", default: "340" }
+permissions:
+  contents: write
+  actions: write
+concurrency: { group: indicateur-vwap, cancel-in-progress: false }
+jobs:
+  boucle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - name: Surveillance et gestion
+        env:
+          CAPITAL_API_KEY: ${{ secrets.CAPITAL_API_KEY }}
+          CAPITAL_IDENTIFIER: ${{ secrets.CAPITAL_IDENTIFIER }}
+          CAPITAL_API_PASSWORD: ${{ secrets.CAPITAL_API_PASSWORD }}
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          SIMULATION: ${{ inputs.simulation }}
+          DUREE_MIN: ${{ inputs.duree || '340' }}
+        run: |
+          git config user.name scanner-sdo && git config user.email scanner-sdo@users.noreply.github.com
+          node vwap/vwap_live.js
+      - name: Relancer la boucle
+        if: always() && inputs.simulation == ''
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh workflow run indicateur-vwap.yml --ref main -R "$GITHUB_REPOSITORY" || true

@@ -47,6 +47,9 @@ for (const [sym, X] of Object.entries(D.symboles)) {
         if (dir < 0 ? coolH > q : coolB > q) continue;
         const ext = dir < 0 ? c.h : c.l, e = c.c, sl = ext - dir * 0.2 * c.sg, R = Math.abs(e - sl); if (!(R > 0)) continue;
         const tp1 = c.vw + (dir < 0 ? 1 : -1) * (k - 1) * c.sg, tp2 = c.vw + (dir < 0 ? 1 : -1) * (k - 2) * c.sg;
+        /* cibles du bon côté de l'entrée seulement (correctif 16/12 : si la clôture est déjà au-delà de la 2ᵉ bande, le TP1 passe à la bande suivante) */
+        const bons = [tp1, tp2, c.vw].filter(x => dir * (x - e) > 0); if (!bons.length) continue;
+        const T1 = bons[0], T2 = bons.length > 1 ? bons[1] : bons[0];
         const niv = Object.entries(V).filter(([n, x]) => Math.abs(x - ext) <= 0.25 * c.sg || (dir < 0 ? x > e && x <= ext + 0.25 * c.sg : x < e && x >= ext - 0.25 * c.sg)).map(([n]) => n);
         /* contexte SDO / structure à l'heure */
         while (hIdx < h1all.length && h1all[hIdx].t + 36e5 <= c.t) hIdx++;
@@ -55,23 +58,23 @@ for (const [sym, X] of Object.entries(D.symboles)) {
         /* suivi sur M1 jusqu'à 21 h UTC */
         const finJ = Math.min(i1, c.i + 8 * 60); const G = { quantis: { tp1: false, be: false, acq: 0, done: null }, tp1: { done: null }, tp2: { done: null }, r2: { done: null } };
         /* variantes demandées le 16/12 : TP1 à 1R ou 2R (50 % + break-even), reste à la 1re bande, au VWAP, ou à 2R / 3R */
-        const vw0 = c.vw, PX = { r1_b1: [e + dir * R, tp2], r1_vwap: [e + dir * R, vw0], r1_r2: [e + dir * R, e + dir * 2 * R], r2_r3: [e + dir * 2 * R, e + dir * 3 * R], r2_vwap: [e + dir * 2 * R, vw0], b2_vwap: [tp1, vw0] };
+        const vw0 = c.vw, PX = { r1_b1: [e + dir * R, T2], r1_vwap: [e + dir * R, vw0], r1_r2: [e + dir * R, e + dir * 2 * R], r2_r3: [e + dir * 2 * R, e + dir * 3 * R], r2_vwap: [e + dir * 2 * R, vw0], b2_vwap: [T1, vw0] };
         for (const [n, [a1, a2]] of Object.entries(PX)) { const loin = (x, y) => dir * (y - x) > 0; G[n] = { tp1: false, be: false, acq: 0, done: null, t1: a1, t2: loin(a1, a2) ? a2 : a1 }; }
         for (let i = c.i + 1; i <= finJ && Object.values(G).some(g => g.done == null); i++) { const b = m1[i];
           const hitSL = s => dir < 0 ? b.h >= s : b.l <= s, hit = x => dir < 0 ? b.l <= x : b.h >= x;
-          if (G.tp1.done == null) { if (hitSL(sl)) G.tp1.done = -1; else if (hit(tp1)) G.tp1.done = Math.abs(tp1 - e) / R; }
-          if (G.tp2.done == null) { if (hitSL(sl)) G.tp2.done = -1; else if (hit(tp2)) G.tp2.done = Math.abs(tp2 - e) / R; }
+          if (G.tp1.done == null) { if (hitSL(sl)) G.tp1.done = -1; else if (hit(T1)) G.tp1.done = Math.abs(T1 - e) / R; }
+          if (G.tp2.done == null) { if (hitSL(sl)) G.tp2.done = -1; else if (hit(T2)) G.tp2.done = Math.abs(T2 - e) / R; }
           if (G.r2.done == null) { if (hitSL(sl)) G.r2.done = -1; else if (hit(e + dir * 2 * R)) G.r2.done = 2; }
           for (const n of Object.keys(PX)) { const Q = G[n]; if (Q.done != null) continue; const s = Q.be ? e : sl;
             if (hitSL(s)) Q.done = Q.acq + (Q.tp1 ? 0.5 : 1) * (Q.be ? 0 : -1);
             else { if (!Q.tp1 && hit(Q.t1)) { Q.tp1 = true; Q.be = true; Q.acq += 0.5 * Math.abs(Q.t1 - e) / R; } if (Q.tp1 && hit(Q.t2)) Q.done = Q.acq + 0.5 * Math.abs(Q.t2 - e) / R; } }
           const Q = G.quantis; if (Q.done == null) { const s = Q.be ? e : sl;
             if (hitSL(s)) Q.done = Q.acq + (Q.tp1 ? 0.5 : 1) * (Q.be ? 0 : -1);
-            else { if (!Q.tp1 && hit(tp1)) { Q.tp1 = true; Q.be = true; Q.acq += 0.5 * Math.abs(tp1 - e) / R; } if (Q.tp1 && hit(tp2)) Q.done = Q.acq + 0.5 * Math.abs(tp2 - e) / R; } } }
+            else { if (!Q.tp1 && hit(T1)) { Q.tp1 = true; Q.be = true; Q.acq += 0.5 * Math.abs(T1 - e) / R; } if (Q.tp1 && hit(T2)) Q.done = Q.acq + 0.5 * Math.abs(T2 - e) / R; } } }
         const fermeture = (m1[finJ].c - e) * dir / R;
         for (const [n, g] of Object.entries(G)) if (g.done == null) g.done = 'acq' in g ? g.acq + (g.tp1 ? 0.5 : 1) * fermeture : fermeture;
         const cout = ((spH[h] ?? spMed) + comm) / R;
-        OUT.push({ sym, t: c.t + 3e5, dir, bande: k, e, sl, R, sigma: c.sg, tp1, tp2, niveaux: niv, vpin: rangVP(c.i), zone, bos4: b4, heure: h,
+        OUT.push({ sym, t: c.t + 3e5, dir, bande: k, e, sl, R, sigma: c.sg, tp1: T1, tp2: T2, niveaux: niv, vpin: rangVP(c.i), zone, bos4: b4, heure: h,
           r: Object.fromEntries(Object.entries(G).map(([n, g]) => [n, +(g.done - cout).toFixed(3)])), fin_i: finJ, cout: +cout.toFixed(3) });
         if (dir < 0) coolH = q + 6; else coolB = q + 6; /* une seule entrée par toucher (30 min) */
       } }

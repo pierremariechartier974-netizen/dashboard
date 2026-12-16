@@ -2,7 +2,7 @@
  "actif": true,
  "compte_id": null,
  "capital_compte_id": "334380963688952094",
- "_capital_comptes": "Capital.com démo : « Account » 334380963688952094 = bot principal ; « Test Olinvest » 334673768789389598 = module intraday Olinvest (voir intraday_olinvest) ; « Test ordre limit » 334713845129228574 = module ordre limite au bord de la zone (voir limite_bord)",
+ "_capital_comptes": "Capital.com démo : « Account » 334380963688952094 = bot principal ; « Test Olinvest » 334673768789389598 = module intraday Olinvest (voir intraday_olinvest) ; « Test ordre limit » 334713845129228574 = module ordre limite au bord de la zone (voir limite_bord) ; « Test indicateur » 334751129740325150 = module indicateur VWAP (voir indicateur_vwap)",
  "compte_reel": false,
  "demo_seulement": true,
  "risque_pct": 1,
@@ -129,5 +129,22 @@
   "_note": "15/12 : test de l'entrée « ordre limite au bord de la zone » sur la démo Capital.com « Test ordre limit » uniquement (module limite/limite_live.js) ; aucun lien avec Alpine ni le compte « Account »"
  },
  "manuelles_alertes": "minimal",
- "_manuelles_alertes": "16/12 (Pierre) : positions manuelles = un seul message au passage de +1R ; restent les alertes de sécurité (sans stop / stop de secours, perte du jour proche de la limite). Mettre 'complet' pour revenir à toutes les alertes."
+ "_manuelles_alertes": "16/12 (Pierre) : positions manuelles = un seul message au passage de +1R ; restent les alertes de sécurité (sans stop / stop de secours, perte du jour proche de la limite). Mettre 'complet' pour revenir à toutes les alertes.",
+ "indicateur_vwap": {
+  "actif": false,
+  "capital_compte_id": "334751129740325150",
+  "actifs": [
+   "XAUUSD",
+   "GER40",
+   "EURUSD",
+   "BTCUSD"
+  ],
+  "risque_pct": 1,
+  "perte_max_jour_pct": 2.5,
+  "gestion": {
+   "tp1": "bande",
+   "tp2": "bande"
+  },
+  "_note": "16/12 : module « indicateur VWAP » (inspiré de Quantis) sur la démo « Test indicateur » uniquement ; gestion : 'bande' = bande intérieure suivante, 'vwap', ou 'XR'"
+ }
 }
