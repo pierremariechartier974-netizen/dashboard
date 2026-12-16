@@ -1,9 +1,9 @@
 {
- "le": 1797435024704,
+ "le": 1797435324614,
  "fenetre": "session de New York",
  "setups": true,
  "actifs": {
-  "XAUUSD": "demand H4 touchée, CHoCH M5 pas encore validé ; CHoCH M5 trop ancien (plus de 30 min)",
+  "XAUUSD": "aucune demand touchée ; CHoCH M5 trop ancien (plus de 30 min)",
   "EURUSD": "aucune demand touchée ; aucune supply touchée",
   "GER40": "demand H1 touchée, CHoCH M5 pas encore validé ; CHoCH M5 trop ancien (plus de 30 min)",
   "BTCUSD": "demand H1 touchée, CHoCH M5 pas encore validé ; CHoCH M5 trop ancien (plus de 30 min)",
@@ -17,7 +17,7 @@
   "XAUUSD": "Capital.com"
  },
  "stats": {
-  "signaux": 23,
+  "signaux": 24,
   "clos": 22,
   "gagnants": 8,
   "r_total": 0.3

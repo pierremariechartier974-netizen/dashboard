@@ -2865,5 +2865,104 @@
   "issue": "break-even",
   "r": 0,
   "clos_le": 1797414023912
+ },
+ {
+  "cle": "2026-12-16|newyork|EURUSD",
+  "type": "OR",
+  "t": 1797435000000,
+  "symbole": "EURUSD",
+  "sens": "VENTE",
+  "entree": 1.06923,
+  "stop": 1.07111,
+  "tp1": 1.06735,
+  "tp2": 1.06359,
+  "tp3": 1.05983,
+  "cible3": "extension de l'OR",
+  "lots": 0.266,
+  "zone": [
+   1.07023,
+   1.07057
+  ],
+  "fvg": null,
+  "decalage": 0,
+  "confirmations": [
+   "OPR (ouverture de New York) : impulsion baissière",
+   "Retour au 50 % (1,07030)"
+  ],
+  "fenetre": "ouverture de New York",
+  "statut": "ouvert",
+  "etapes": 0,
+  "v": 10,
+  "compte": "Alpine 5 000 $",
+  "usd": 50,
+  "fin_veille": 1797458400000,
+  "source": "Capital.com",
+  "epic": "EURUSD",
+  "liq": [
+   {
+    "name": "PDH",
+    "p": 1.07791
+   },
+   {
+    "name": "PDL",
+    "p": 1.07218
+   },
+   {
+    "name": "PWH",
+    "p": 1.08979
+   },
+   {
+    "name": "PWL",
+    "p": 1.07543
+   },
+   {
+    "name": "AH",
+    "p": 1.07631
+   },
+   {
+    "name": "AL",
+    "p": 1.07351
+   },
+   {
+    "name": "EQH",
+    "p": 1.07464
+   }
+  ],
+  "atr": 0.0011541641486862524,
+  "obstacles": [],
+  "eurusd": 1.06998,
+  "gestion": "suivi",
+  "be_r": 1.5,
+  "tp1_r": 2,
+  "tp1_part": 0.25,
+  "cibles": [
+   {
+    "p": 1.06359,
+    "n": "extension 3R",
+    "rr": 3
+   },
+   {
+    "p": 1.05983,
+    "n": "extension 5R",
+    "rr": 5
+   }
+  ],
+  "risque_facteur": 1,
+  "frais": {
+   "spread": 0.0000700000000000145,
+   "prime": 0.000108,
+   "r": 0.057
+  },
+  "t_potentiel": 1797432623627,
+  "confirme": {
+   "m1": true,
+   "m3": true,
+   "m5": true
+  },
+  "stop_initial": 1.07111,
+  "tp1_pris": false,
+  "tp2_pris": false,
+  "zones_opp": [],
+  "stop_courant": 1.07111
  }
 ]
