@@ -1,22 +1,27 @@
 {
- "le": 1797453373184,
+ "le": 1797454740406,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "élevé",
-   "pic_couverture": 1.87,
+   "pic_couverture": 1.95,
    "reference": "7 j",
-   "titres_6h": 26,
-   "titres_24h": 81,
-   "escalade": 23,
+   "titres_6h": 27,
+   "titres_24h": 82,
+   "escalade": 24,
    "apaisement": 2,
-   "ton": 0.57,
+   "ton": 0.58,
    "sens_probable": 1,
    "titres": [
     {
      "titre": "Saudis Slash Oil Production amid Houthi Attacks and Hormuz Threats - Breitbart",
      "source": "Breitbart",
-     "date": "Wed, 16 Dec 2026 20:22:35 GMT"
+     "date": "Wed, 16 Dec 2026 20:54:18 GMT"
+    },
+    {
+     "titre": "Brent rises 3.8% after tanker explosions near Strait of Hormuz — Anadolu - UA.NEWS",
+     "source": "UA.NEWS",
+     "date": "Wed, 16 Dec 2026 20:34:31 GMT"
     },
     {
      "titre": "Brent crude jumps 3.8% after reported tanker explosions near Hormuz - Operativ Məlumat Mərkəzi",
@@ -24,14 +29,9 @@
      "date": "Wed, 16 Dec 2026 20:15:33 GMT"
     },
     {
-     "titre": "Goldman Sachs sees accelerated energy infrastructure investment following Hormuz disruptions - Oil & Gas Journal",
-     "source": "Oil & Gas Journal",
-     "date": "Wed, 16 Dec 2026 20:01:15 GMT"
-    },
-    {
-     "titre": "Oman Pitches AI Investors Cheap Power Outside Hormuz - Crude Oil Prices Today | OilPrice.com",
-     "source": "Crude Oil Prices Today | OilPrice.com",
-     "date": "Wed, 16 Dec 2026 20:00:00 GMT"
+     "titre": "Oil Tankers Face New Threat In Northern Persian Gulf - TWZ",
+     "source": "TWZ",
+     "date": "Wed, 16 Dec 2026 20:11:44 GMT"
     }
    ],
    "source": "Google News"
@@ -39,15 +39,20 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.52,
+   "pic_couverture": 1.28,
    "reference": "7 j",
-   "titres_6h": 13,
+   "titres_6h": 11,
    "titres_24h": 57,
    "escalade": 15,
    "apaisement": 4,
    "ton": 0.38,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "The U.S. opens the door to an investment of 18 million dollars in a gold mine in Cuba: here are the conditions - CiberCuba",
+     "source": "CiberCuba",
+     "date": "Wed, 16 Dec 2026 19:22:06 GMT"
+    },
     {
      "titre": "U.S. Approves $18 Million Investment in Cuban Gold Mine: Key Conditions Unveiled - CubaHeadlines",
      "source": "CubaHeadlines",
@@ -62,11 +67,6 @@
      "titre": "Gold price dips to two-week low as dollar, yields rise; Fed hike concerns loom - Mining.com",
      "source": "Mining.com",
      "date": "Wed, 16 Dec 2026 18:24:42 GMT"
-    },
-    {
-     "titre": "The U.S. opens the door to an investment of 18 million dollars in a gold mine in Cuba: these are the conditions - CiberCuba",
-     "source": "CiberCuba",
-     "date": "Wed, 16 Dec 2026 17:58:56 GMT"
     }
    ],
    "source": "Google News"
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.91,
+   "pic_couverture": 0.8,
    "reference": "7 j",
-   "titres_6h": 31,
-   "titres_24h": 72,
-   "escalade": 45,
-   "apaisement": 9,
-   "ton": 0.61,
+   "titres_6h": 27,
+   "titres_24h": 70,
+   "escalade": 42,
+   "apaisement": 7,
+   "ton": 0.6,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "‘It takes two to tango’: Trump says Putin wants to end Ukraine war and Zelensky doesn’t - The Washington Post",
-     "source": "The Washington Post",
-     "date": "Wed, 16 Dec 2026 19:53:00 GMT"
-    },
-    {
      "titre": "5 summit takeaways: Trump denounced Ukraine’s leader, basked in spotlight - The Washington Post",
      "source": "The Washington Post",
-     "date": "Wed, 16 Dec 2026 19:31:36 GMT"
+     "date": "Wed, 16 Dec 2026 20:57:23 GMT"
     },
     {
-     "titre": "Witkoff, Kushner won’t say if they agree with Putin’s G20 spin on Ukraine war - The Hill",
-     "source": "The Hill",
-     "date": "Wed, 16 Dec 2026 19:31:00 GMT"
+     "titre": "The Russia-Ukraine War Report Card, Dec. 16, 2026 - Russia Matters",
+     "source": "Russia Matters",
+     "date": "Wed, 16 Dec 2026 20:46:54 GMT"
     },
     {
-     "titre": "Russia Ukraine War - WV News",
-     "source": "WV News",
-     "date": "Wed, 16 Dec 2026 19:13:00 GMT"
+     "titre": "Ukraine hopes to boost mobilization despite war fatigue - DW.com",
+     "source": "DW.com",
+     "date": "Wed, 16 Dec 2026 20:42:07 GMT"
+    },
+    {
+     "titre": "Russia and Ukraine Conduct Their Biggest Prisoner Swap to Date - Foreign Policy",
+     "source": "Foreign Policy",
+     "date": "Wed, 16 Dec 2026 20:37:35 GMT"
     }
    ],
    "source": "Google News"
@@ -109,19 +109,24 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.8,
+   "pic_couverture": 0.9,
    "reference": "7 j",
-   "titres_6h": 8,
-   "titres_24h": 47,
+   "titres_6h": 9,
+   "titres_24h": 48,
    "escalade": 9,
    "apaisement": 0,
-   "ton": 0.33,
+   "ton": 0.32,
    "sens_probable": 0,
    "titres": [
     {
      "titre": "Anti-War Sentiment At The G20 Summit - The Daily Inqilab",
      "source": "The Daily Inqilab",
      "date": "Wed, 16 Dec 2026 18:57:44 GMT"
+    },
+    {
+     "titre": "Trump Admits To Backing Jensen Huang To Return As CEO To Prevent Financial Crisis | Watch - Livemint",
+     "source": "Livemint",
+     "date": "Wed, 16 Dec 2026 18:05:02 GMT"
     },
     {
      "titre": "UKRAINE-CRISIS/ZELENSKIY - Arizona Daily Star",
@@ -132,11 +137,6 @@
      "titre": "G20 Summit Exposes Deep Divisions Between Trump and Europe Over Russia - Crude Oil Prices Today | OilPrice.com",
      "source": "Crude Oil Prices Today | OilPrice.com",
      "date": "Wed, 16 Dec 2026 17:00:00 GMT"
-    },
-    {
-     "titre": "Amid US Sanctions, Cuba's Food Crisis Spirals - Newser",
-     "source": "Newser",
-     "date": "Wed, 16 Dec 2026 16:55:00 GMT"
     }
    ],
    "source": "Google News"
@@ -144,34 +144,34 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.24,
+   "pic_couverture": 1.73,
    "reference": "7 j",
-   "titres_6h": 25,
+   "titres_6h": 35,
    "titres_24h": 96,
-   "escalade": 8,
-   "apaisement": 3,
-   "ton": 0.09,
+   "escalade": 9,
+   "apaisement": 2,
+   "ton": 0.1,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Crypto News Today: Whales Rush Into AlphaPepe Final Presale Stage For 100x Gains Ahead of February Public Launch - StreetInsider",
+     "source": "StreetInsider",
+     "date": "Wed, 16 Dec 2026 20:47:42 GMT"
+    },
+    {
+     "titre": "Bitcoin High Income ETF declares monthly distribution of $0.3878 - TradingView",
+     "source": "TradingView",
+     "date": "Wed, 16 Dec 2026 20:46:17 GMT"
+    },
+    {
+     "titre": "Wrapped Volatility Shares 2x Tokenized ETF (xStock): Funding, Investors, Team and Key Events - CryptoRank",
+     "source": "CryptoRank",
+     "date": "Wed, 16 Dec 2026 20:16:38 GMT"
+    },
     {
      "titre": "Bitcoin Price Threatens 2026 Lows As U.S. Dollar Jumps - Investor's Business Daily",
      "source": "Investor's Business Daily",
      "date": "Wed, 16 Dec 2026 19:59:00 GMT"
-    },
-    {
-     "titre": "Trump Family’s Crypto Fortune Down Nearly $4 Billion in 2026: CNBC - Bitcoin News",
-     "source": "Bitcoin News",
-     "date": "Wed, 16 Dec 2026 19:47:50 GMT"
-    },
-    {
-     "titre": "Robinhood seeks OCC national trust bank charter to provide crypto custody - The Block",
-     "source": "The Block",
-     "date": "Wed, 16 Dec 2026 19:21:00 GMT"
-    },
-    {
-     "titre": "Gold vs. Bitcoin: Why Physical Assets Win on Security - ETF Database",
-     "source": "ETF Database",
-     "date": "Wed, 16 Dec 2026 19:16:43 GMT"
     }
    ],
    "source": "Google News"
@@ -973,6 +973,10 @@
    {
     "t": 1797453373184,
     "c6": 26
+   },
+   {
+    "t": 1797454740406,
+    "c6": 27
    }
   ],
   "XAUUSD": [
@@ -1735,6 +1739,10 @@
    {
     "t": 1797453373184,
     "c6": 13
+   },
+   {
+    "t": 1797454740406,
+    "c6": 11
    }
   ],
   "EURUSD": [
@@ -2497,6 +2505,10 @@
    {
     "t": 1797453373184,
     "c6": 31
+   },
+   {
+    "t": 1797454740406,
+    "c6": 27
    }
   ],
   "GER40": [
@@ -3259,6 +3271,10 @@
    {
     "t": 1797453373184,
     "c6": 8
+   },
+   {
+    "t": 1797454740406,
+    "c6": 9
    }
   ],
   "BTCUSD": [
@@ -4021,6 +4037,10 @@
    {
     "t": 1797453373184,
     "c6": 25
+   },
+   {
+    "t": 1797454740406,
+    "c6": 35
    }
   ],
   "AUDUSD": [
@@ -4782,6 +4802,10 @@
    },
    {
     "t": 1797453373184,
+    "c6": 3
+   },
+   {
+    "t": 1797454740406,
     "c6": 3
    }
   ]
