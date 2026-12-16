@@ -2,7 +2,7 @@
  "actif": true,
  "compte_id": null,
  "capital_compte_id": "334380963688952094",
- "_capital_comptes": "Capital.com démo : « Account » 334380963688952094 = bot principal ; « Test Olinvest » 334673768789389598 = module intraday Olinvest (voir intraday_olinvest) ; « Test ordre limit » 334713845129228574 = module ordre limite au bord de la zone (voir limite_bord) ; « Test indicateur » 334751129740325150 = module indicateur VWAP (voir indicateur_vwap)",
+ "_capital_comptes": "Capital.com démo : « Account » 334380963688952094 = bot principal ; « Test Olinvest » 334673768789389598 = module intraday Olinvest (voir intraday_olinvest) ; « Test ordre limit » 334713845129228574 = module ordre limite au bord de la zone (voir limite_bord) ; « Test indicateur » 334751129740325150 = module indicateur VWAP (voir indicateur_vwap) ; « Test alpha market » 334752413935546654 = module Alpha Markets inversé (voir alpha_inverse)",
  "compte_reel": false,
  "demo_seulement": true,
  "risque_pct": 1,
@@ -147,5 +147,14 @@
   },
   "_note": "16/12 : module « indicateur VWAP » (inspiré de Quantis) sur la démo « Test indicateur » uniquement ; gestion : 'bande' = bande intérieure suivante, 'vwap', ou 'XR'",
   "_backtest": "16/12 (corrigé) : 3e bande + niveau de la veille + VPIN >= 80e centile, 378 trades en 2 ans, +0,175R/trade, +33 000 $ sur 50 000 $, creux −12,4 % ; TP1 à 1R (+0,06R) et TP1 à 2R (+0,06 à +0,10R) moins bons que la gestion aux bandes"
+ },
+ "alpha_inverse": {
+  "actif": true,
+  "capital_compte_id": "334752413935546654",
+  "risque_pct": 1,
+  "perte_max_jour_pct": 2.5,
+  "stop_pips": 30,
+  "tp_r": 2,
+  "_note": "16/12 : inverse des signaux Alpha Markets VIP quand leur entrée tombe dans une zone SDO contraire (étude 2025-2026 : +0,16R/trade sur 263 signaux) ; démo « Test alpha market » uniquement ; contenu du canal jamais en clair"
  }
 }

@@ -306,11 +306,11 @@ async function loadAuto(){try{const[hs,st]=await Promise.all([fetch(RAW+'history
 loadAuto();setInterval(loadAuto,120000);
 /* ---------- comptes et modules de test ---------- */
 async function loadComptes(){try{const g=f=>fetch(RAW+f+'?'+Date.now()).then(r=>r.ok?r.json():null).catch(()=>null);
-  const[ce,it0,ie,lt,le,ic,vt,ve]=await Promise.all([g('comptes_etat.json'),g('intraday_trades.json'),g('intraday_etat.json'),g('limite_trades.json'),g('limite_etat.json'),g('intraday_corrections.json'),g('vwap_trades.json'),g('vwap_etat.json')]);
+  const[ce,it0,ie,lt,le,ic,vt,ve,ar]=await Promise.all([g('comptes_etat.json'),g('intraday_trades.json'),g('intraday_etat.json'),g('limite_trades.json'),g('limite_etat.json'),g('intraday_corrections.json'),g('vwap_trades.json'),g('vwap_etat.json'),g('alpha_resume.json')]);
   const it=(it0||[]).map(x=>ic&&ic[x.id]?{...x,...ic[x.id]}:x); /* corrections manuelles (trades mal estimés par l'ancienne version) */
   const A=ce&&ce['49822512'],plancher=A?A.max*0.94:null,sR=L=>(L||[]).reduce((a,x)=>a+(+x.r||0),0),sg=x=>(x>=0?'+':'')+fx(x,2)+' R';
   const cartes=[['Alpine 5k : solde',A?fx(A.solde,0)+' $':'—'],['Alpine : plancher',plancher?fx(plancher,0)+' $':'—'],['Alpine : marge',A?fx(A.solde-plancher,0)+' $':'—'],
-    ['Test Olinvest',(it||[]).length+' trade(s) · '+sg(sR(it))],['Test ordre limit',(lt||[]).length+' trade(s) · '+sg(sR(lt))],['Test indicateur',(vt||[]).length+' trade(s) · '+sg(sR(vt))]];
+    ['Test Olinvest',(it||[]).length+' trade(s) · '+sg(sR(it))],['Test ordre limit',(lt||[]).length+' trade(s) · '+sg(sR(lt))],['Test indicateur',(vt||[]).length+' trade(s) · '+sg(sR(vt))],['Test alpha market',ar?(ar.trades+' trade(s) · '+sg(ar.total_r)+(ar.ouverts?' · '+ar.ouverts+' ouvert(s)':'')):'—']];
   $('cptStats').innerHTML=cartes.map(([a,b])=>`<div><b>${esc(a)}</b><span class="num">${esc(b)}</span></div>`).join('');
   const hm=t=>new Date(t).toLocaleString('fr-FR',{weekday:'short',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit',timeZone:'Indian/Reunion'});
   const ouv=[...((ie&&ie.ouverts)||[]).map(x=>({...x,mod:'Test Olinvest',symbole:'XAUUSD'})),...((le&&le.ouverts)||[]).map(x=>({...x,mod:'Test ordre limit'})),...((ve&&ve.ouverts)||[]).map(x=>({...x,mod:'Test indicateur'}))];

@@ -1,0 +1,48 @@
+name: Module Alpha Markets inversé (démo « Test alpha market »)
+# Boucle d environ 5 h 40 : lit le canal Alpha Markets VIP chaque minute, prend l inverse des signaux dans une zone SDO contraire. Démo « Test alpha market » uniquement.
+on:
+  schedule:
+    - cron: "31 */4 * * *"
+  workflow_dispatch:
+    inputs:
+      simulation: { description: "1 = détecte et prévient sans passer d'ordre", default: "" }
+      duree: { description: "durée de la boucle en minutes", default: "340" }
+permissions:
+  contents: write
+  actions: write
+concurrency: { group: alpha-inverse, cancel-in-progress: false }
+jobs:
+  boucle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q telethon
+      - name: Surveillance et gestion
+        env:
+          CAPITAL_API_KEY: ${{ secrets.CAPITAL_API_KEY }}
+          CAPITAL_IDENTIFIER: ${{ secrets.CAPITAL_IDENTIFIER }}
+          CAPITAL_API_PASSWORD: ${{ secrets.CAPITAL_API_PASSWORD }}
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          CTRADER_CLIENT_ID: ${{ secrets.CTRADER_CLIENT_ID }}
+          CTRADER_CLIENT_SECRET: ${{ secrets.CTRADER_CLIENT_SECRET }}
+          CTRADER_ACCESS_TOKEN: ${{ secrets.CTRADER_ACCESS_TOKEN }}
+          CTRADER_REFRESH_TOKEN: ${{ secrets.CTRADER_REFRESH_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          TG_API_ID: ${{ secrets.TG_API_ID }}
+          TG_API_HASH: ${{ secrets.TG_API_HASH }}
+          TG_SESSION: ${{ secrets.TG_SESSION }}
+          SIMULATION: ${{ inputs.simulation }}
+          DUREE_MIN: ${{ inputs.duree || '340' }}
+        run: |
+          git config user.name scanner-sdo && git config user.email scanner-sdo@users.noreply.github.com
+          node alpha/alpha_live.js
+      - name: Relancer la boucle
+        if: always() && inputs.simulation == ''
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh workflow run alpha-inverse.yml --ref main -R "$GITHUB_REPOSITORY" || true
