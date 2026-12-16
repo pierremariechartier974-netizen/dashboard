@@ -113,7 +113,7 @@ function trackSuivi(s) {
       if ((b.t + 3e5) % 9e5 === 0 && mf >= 1 && OPP.length) { const c = m15;
         if (rjz && (dir > 0 ? c.c < rjz.l : c.c > rjz.h)) { if (!touche(b, sl)) { r = (c.c - s.entree) * dir / R; ev = `retournement : rejet M15 confirmé sur la zone ${rjz.z.tf} ${fmt(rjz.z.lo, IN.actifs[s.symbole].decimales || 2)}–${fmt(rjz.z.hi, IN.actifs[s.symbole].decimales || 2)}, position fermée`; s.retournement = true; break; } }
         else if (!rjz) { const z = OPP.find(z => dir > 0 ? c.h >= z.lo && c.c < z.lo && c.c < c.o : c.l <= z.hi && c.c > z.hi && c.c > c.o); if (z) rjz = { l: c.l, h: c.h, z }; } } }
-    if (s.geo_be_t && b.t >= s.geo_be_t && st < 1) { st = 1; sl = niveau(1); }
+    if (((s.geo_be_t && b.t >= s.geo_be_t) || (s.kz_be_t && b.t >= s.kz_be_t)) && st < 1) { st = 1; sl = niveau(1); }
     if (touche(b, sl)) { r = (sl - s.entree) * dir / R; ev = st === 0 ? 'stop' : st === 1 ? 'break-even' : `stop suiveur après la cible ${st - 1}`; break; }
     if (st < 1 && hit(b, s.entree + dir * BE * R)) { st = 1; sl = niveau(1); msg = `${String(BE).replace('.', ',')}R atteint : stop au break-even`; }
     if (s.tp1_part && !s.tp1_pris && hit(b, s.entree + dir * s.tp1_r * R)) { s.tp1_pris = true; msg = `TP1 ${String(s.tp1_r).replace('.', ',')}R atteint : ${Math.round(s.tp1_part * 100)} % encaissés, le reste suit les cibles`; }
@@ -149,6 +149,23 @@ function geoOuverts(msgs, moves) {
     let action = contre ? 'le trade va CONTRE la pression probable : surveille-le de près.' : 'la pression probable va dans le sens du trade.';
     if (contre && rNow != null && rNow >= 1 && (s.etapes || 0) < 1) { s.geo_be_t = now; s.etapes = 1; s.stop_courant = s.entree; action = `trade à ${rNow.toFixed(1).replace('.', ',')}R et contre la pression probable : je sécurise, stop au break-even.`; moves.push(s); }
     msgs.push([`🌍 ${CFG[s.symbole] ? CFG[s.symbole].name : s.symbole} ${s.sens} en cours : ${geoTxt(g).replace(/^\S+ /, '')}`, geoTitre(g), `→ ${action}`].filter(Boolean).join('\n'));
+  }
+}
+
+/* 16/12 (Pierre) : dans les 30 min qui précèdent une kill zone (Londres, New York), les trades du bot en gain (≥ 0,3R) pas encore au
+   break-even y passent ; s'ils sont à 1R ou plus et que le TP1 n'est pas pris, le TP1 est encaissé tout de suite (au niveau atteint). */
+function kzAvant30(t) { const a = ENGINE.killzones(t), b = ENGINE.killzones(t + 30 * 6e4); return b.londres && !a.londres ? 'Londres' : b.us && !a.us ? 'New York' : null; }
+function kzSecurite(msgs, moves) {
+  const kz = kzAvant30(now); if (!kz) return;
+  for (const s of hist.filter(x => x.statut === 'ouvert')) {
+    const k = `kzsec|${s.cle}|${s.t}|${Math.floor(now / 36e5)}`; if (ETAT[k]) continue;
+    const A = IN.actifs[s.symbole], dir = s.sens === 'ACHAT' ? 1 : -1, R = Math.abs(s.entree - (s.stop_initial ?? s.stop));
+    const last = A && A.m5 && A.m5.length ? A.m5[A.m5.length - 1][4] : null, rNow = last != null && R ? (last - s.entree) * dir / R : null; if (rNow == null || rNow < 0.3) continue;
+    const L = [];
+    if ((s.etapes || 0) < 1) { s.kz_be_t = now; s.etapes = 1; s.stop_courant = s.entree; L.push('stop au break-even'); }
+    if (rNow >= 1 && s.tp1_part && !s.tp1_pris) { s.tp1_r = Math.max(1, +Math.floor(rNow * 10) / 10); s.tp1_pris = true; L.push(`TP1 encaissé maintenant à ${String(s.tp1_r).replace('.', ',')}R (${Math.round(s.tp1_part * 100)} %)`); }
+    if (!L.length) continue; ETAT[k] = now; moves.push(s);
+    msgs.push(`⏰ ${CFG[s.symbole] ? CFG[s.symbole].name : s.symbole} ${s.sens} à ${rNow.toFixed(1).replace('.', ',')}R, kill zone de ${kz} dans moins de 30 min : ${L.join(' + ')}.`);
   }
 }
 
@@ -494,6 +511,7 @@ async function modeTV() {
   const moves = [];
   for (const s of hist.filter(x => x.statut === 'ouvert')) { const before = s.etapes || 0; const r = track(s); if (s.gestion === 'suivi') { if ((s.etapes || 0) > before && s.statut === 'ouvert') moves.push(s); } else if (before < 1 && (s.etapes || 0) >= 1 && s.statut === 'ouvert') toBE.push(s); if (r) msgs.push(`${CFG[s.symbole].name} ${s.sens} du ${hm(s.t)} : ${r.msg}${s.statut === 'clos' ? ` (${s.r > 0 ? '+' : ''}${fmt(s.r, 2)} R)` : ''}`); }
   try { geoOuverts(msgs, moves); } catch (e) { console.error('[géopolitique]', e.message); }
+  try { kzSecurite(msgs, moves); } catch (e) { console.error('[kill zone sécurité]', e.message); }
   try { canauxOuverts(msgs); } catch (e) { console.error('[canaux]', e.message); }
   try { canauxIdees(msgs); } catch (e) { console.error('[canaux] idées', e.message); }
   for (const sym of IN.setups === false ? [] : IN.actifs_scannes || []) {

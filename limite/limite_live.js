@@ -101,6 +101,8 @@ async function examiner(Z, now) {
 }
 
 /* ---------- gestion des trades ouverts ---------- */
+const kzAvant30 = t => { const E = require('../engine.js'), a = E.killzones(t), b = E.killzones(t + 30 * 6e4); return b.londres && !a.londres ? 'Londres' : b.us && !a.us ? 'New York' : null; }; /* 16/12 : 30 min avant une kill zone */
+
 async function gerer(now) {
   if (!ETAT.ouverts.length) return;
   const P = await CAP.positions(), vivants = new Map(P.map(p => [p.position && p.position.dealId, p]));
@@ -113,7 +115,9 @@ async function gerer(now) {
     /* nouveau stop : break-even, puis cible précédente quand une cible est franchie */
     let niveau = null;
     const beR = tr.gestion === 'normale' ? (RULES.be_r || 1.5) : 1;
-    if (!tr.be && (tr.maxFav >= beR || (tr.gestion === 'contre' && tr.jambes.some(j => j.nom === 'TP1' && j.ferme)))) { niveau = tr.e + tr.dir * 1.1 * Math.abs(mk.offer - mk.bid); tr.be = true; }
+    const kzS = kzAvant30(now), cur = tr.dir * (prix - tr.e) / R;
+    if (kzS && cur >= 1 && !tr.kz_tp1) { const j1 = tr.jambes.find(j => j.nom === 'TP1' && !j.ferme); tr.kz_tp1 = true; if (j1) { try { await CAP.fermer(j1.dealId); j1.ferme = now; j1.sortie = prix; await tg(`⏰ ${tr.symbole} ${tr.sens} à ${cur.toFixed(1)}R, kill zone de ${kzS} dans moins de 30 min : TP1 encaissé maintenant.`); } catch (e) { } } }
+    if (!tr.be && ((kzS && cur >= 0.3) || tr.maxFav >= beR || (tr.gestion === 'contre' && tr.jambes.some(j => j.nom === 'TP1' && j.ferme)))) { niveau = tr.e + tr.dir * 1.1 * Math.abs(mk.offer - mk.bid); tr.be = true; if (kzS && tr.maxFav < beR) await tg(`⏰ ${tr.symbole} ${tr.sens} en gain, kill zone de ${kzS} dans moins de 30 min : stop au break-even.`); }
     if (tr.gestion === 'normale') while (tr.k < tr.cibles.length && tr.dir * (ext - tr.cibles[tr.k]) >= 0) { const nv = tr.k === 0 ? tr.e + tr.dir * R : tr.cibles[tr.k - 1]; if (niveau == null || tr.dir * (nv - niveau) > 0) niveau = nv; tr.k++; }
     if (niveau != null && tr.dir * (niveau - tr.stop) > 0 && ouvertes.length) {
       for (const j of ouvertes) { try { await CAP.stopAuPrix(j.dealId, +niveau.toFixed(d), j.tp ?? undefined, j.garanti); } catch (e) {

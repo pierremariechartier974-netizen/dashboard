@@ -65,9 +65,13 @@ async function traiter(m) {
     } catch (e) { const mm = /stoploss\.(minvalue|maxvalue): ([\d.]+)/.exec(e.message); if (mm && essai === 0) { slP = Math.ceil(Math.abs(+mm[2] - px) / pip) + 1; continue; } await tg(`⚠️ ${paire} : ordre en échec (${e.message}).`); return; } }
 }
 async function taux(dev) { try { const p = await CAP.marche(dev + 'USD'); return (p.bid + p.offer) / 2; } catch (e) { try { const p = await CAP.marche('USD' + dev); return 2 / (p.bid + p.offer); } catch (e2) { return 1; } } }
+const kzAvant30 = t => { const E = require('../engine.js'), a = E.killzones(t), b = E.killzones(t + 30 * 6e4); return b.londres && !a.londres ? 'Londres' : b.us && !a.us ? 'New York' : null; }; /* 16/12 : 30 min avant une kill zone */
 async function gerer() {
   if (!ETAT.ouverts.length) return;
   const P = await CAP.positions(), vivants = new Set(P.map(p => p.position && p.position.dealId));
+  const kzS = kzAvant30(Date.now());
+  if (kzS) for (const o of ETAT.ouverts) { if (o.be || !vivants.has(o.dealId)) continue; const mk = await CAP.marche(o.paire), prix = o.dir > 0 ? mk.bid : mk.offer, cur = o.dir * (prix - o.e) / o.R;
+    if (cur >= 0.3) { const be = +(o.e + o.dir * 1.1 * Math.abs(mk.offer - mk.bid)).toFixed(dec(o.paire)); try { await CAP.stopAuPrix(o.dealId, be, o.tp); o.be = be; await tg(`⏰ ${o.paire} ${o.sens} en gain, kill zone de ${kzS} dans moins de 30 min : stop au break-even.`); sauver('BE kill zone'); } catch (e) { } } }
   for (const o of [...ETAT.ouverts]) { if (vivants.has(o.dealId)) continue;
     const mk = await CAP.marche(o.paire), prix = o.dir > 0 ? mk.bid : mk.offer, d = dec(o.paire);
     const r = o.dir * (prix - o.tp) >= -0.3 * o.R ? 2 : o.dir * (prix - o.sl) <= 0.3 * o.R ? -1 : +(o.dir * (prix - o.e) / o.R).toFixed(2);

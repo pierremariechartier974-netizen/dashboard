@@ -123,6 +123,7 @@ async function entrer(sym, dir, c, ext, niv, rang, now) {
   await tg(`${dir > 0 ? '🔵 ACHAT' : '🔴 VENTE'} ${sym} à ${fmt(e, sym)} (${heureR(now)}) — 3ᵉ bande du VWAP sur ${niv.join(' + ')} · flux toxique au ${Math.round(rang * 100)}ᵉ centile\n⛔ Stop ${fmt(stop, sym)} · risque ${risque.toFixed(0)} $ (1 %)\n🎯 TP1 ${fmt(t1, sym)} (${(Math.abs(t1 - e) / tr.R).toFixed(1)}R, 50 % puis break-even) · TP2 ${fmt(t2, sym)} (${(Math.abs(t2 - e) / tr.R).toFixed(1)}R) · VWAP ${fmt(c.vw + off, sym)}\nBougies : ${DATA[sym].source} · Fermeture au plus tard à ${heureR(tr.fin)}.`);
   sauver(`entrée ${sym} ${sens}`);
 }
+const kzAvant30 = t => { const E = require('../engine.js'), a = E.killzones(t), b = E.killzones(t + 30 * 6e4); return b.londres && !a.londres ? 'Londres' : b.us && !a.us ? 'New York' : null; }; /* 16/12 : 30 min avant une kill zone */
 async function gerer(now) {
   if (!ETAT.ouverts.length) return;
   const P = await CAP.positions(), vivants = new Set(P.map(p => p.position && p.position.dealId));
@@ -131,7 +132,9 @@ async function gerer(now) {
     tr.maxFav = Math.max(tr.maxFav, tr.dir * (prix - tr.e) / R);
     for (const j of tr.jambes) if (!j.ferme && !vivants.has(j.dealId)) { j.ferme = now; j.sortie = tr.dir * (prix - j.tp) >= -0.15 * R ? j.tp : tr.stop; }
     const ouvertes = tr.jambes.filter(j => !j.ferme), tp1 = tr.jambes.find(j => j.nom === 'TP1');
-    if (!tr.be && ouvertes.length && tp1 && tp1.ferme && tp1.sortie === tp1.tp) { /* TP1 réellement pris → break-even */
+    const kzS = kzAvant30(now), cur = tr.dir * (prix - tr.e) / R;
+    if (kzS && cur >= 1 && tp1 && !tp1.ferme && !tr.kz_tp1) { tr.kz_tp1 = true; try { await CAP.fermer(tp1.dealId); tp1.ferme = now; tp1.sortie = tp1.tp = +prix.toFixed(d); await tg(`⏰ ${tr.symbole} ${tr.sens} à ${cur.toFixed(1)}R, kill zone de ${kzS} dans moins de 30 min : TP1 encaissé maintenant.`); } catch (e) { } }
+    if (!tr.be && ouvertes.length && ((kzS && cur >= 0.3) || (tp1 && tp1.ferme && tp1.sortie === tp1.tp))) { /* TP1 réellement pris (ou kill zone dans moins de 30 min) → break-even */
       const be = +(tr.e + tr.dir * 1.1 * Math.abs(mk.offer - mk.bid)).toFixed(d);
       for (const j of ouvertes) { try { await CAP.stopAuPrix(j.dealId, be, j.tp, j.garanti); } catch (e) { console.error('[vwap] BE', e.message); } }
       tr.be = true; tr.stop = be; await tg(`✅ ${tr.symbole} ${tr.sens} ${fmt(tr.e, tr.symbole)} : TP1 pris, stop au break-even (${fmt(be, tr.symbole)}).`); sauver('BE'); }
