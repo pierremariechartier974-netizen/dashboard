@@ -1,32 +1,32 @@
 {
- "le": 1797437170540,
+ "le": 1797439871651,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.64,
+   "pic_couverture": 0.79,
    "reference": "7 j",
-   "titres_6h": 9,
-   "titres_24h": 88,
+   "titres_6h": 11,
+   "titres_24h": 74,
    "escalade": 15,
    "apaisement": 2,
-   "ton": 0.5,
+   "ton": 0.52,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Energy briefs–gains for oil, Iranian drone attack and BP slashes costs - Oklahoma Energy Today",
+     "source": "Oklahoma Energy Today",
+     "date": "Wed, 16 Dec 2026 16:15:51 GMT"
+    },
     {
      "titre": "EU drops Russian Deputy Prime Minister Manturov, Putin aide Trutnev, and nuclear industry executives from draft of 22nd sanctions package - theins.press",
      "source": "theins.press",
      "date": "Wed, 16 Dec 2026 15:56:29 GMT"
     },
     {
-     "titre": "Drones attack two tankers off Iraqi coast near key oil port - Yahoo",
-     "source": "Yahoo",
-     "date": "Wed, 16 Dec 2026 15:33:23 GMT"
-    },
-    {
      "titre": "Saudis Slash Oil Production amid Houthi Attacks and Hormuz Threats - Breitbart",
      "source": "Breitbart",
-     "date": "Wed, 16 Dec 2026 15:31:12 GMT"
+     "date": "Wed, 16 Dec 2026 15:54:31 GMT"
     },
     {
      "titre": "Iraq calls drone strikes on Basra tankers an attempt to disrupt oil exports - The Jerusalem Post",
@@ -39,69 +39,48 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.08,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 9,
-   "titres_24h": 55,
-   "escalade": 13,
-   "apaisement": 5,
-   "ton": 0.29,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Brazil weighs rare earth export curbs over Trump tariffs - Mining.com",
-     "source": "Mining.com",
-     "date": "Wed, 16 Dec 2026 15:53:15 GMT"
-    },
-    {
-     "titre": "Newcleo Plc stock price jumps today even after Nuclear energy startup market value plunges over 75 per cen - The Economic Times",
-     "source": "The Economic Times",
-     "date": "Wed, 16 Dec 2026 14:41:21 GMT"
-    },
-    {
-     "titre": "Why has Australia sold half of its gold reserves? - Al Jazeera",
-     "source": "Al Jazeera",
-     "date": "Wed, 16 Dec 2026 14:39:17 GMT"
-    },
-    {
-     "titre": "When Sanctions Become a Shipping Risk -The Hidden Dangers of a Fragmented Maritime World - Sea News",
-     "source": "Sea News",
-     "date": "Wed, 16 Dec 2026 12:36:06 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.27,
+   "pic_couverture": 1.12,
    "reference": "7 j",
-   "titres_6h": 43,
-   "titres_24h": 69,
-   "escalade": 40,
-   "apaisement": 7,
-   "ton": 0.57,
+   "titres_6h": 38,
+   "titres_24h": 65,
+   "escalade": 36,
+   "apaisement": 8,
+   "ton": 0.51,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "US eyes immediate follow-up Russia-Ukraine peace talks - Anadolu Ajansı",
-     "source": "Anadolu Ajansı",
-     "date": "Wed, 16 Dec 2026 15:37:41 GMT"
+     "titre": "\"China, the U.S and Russia are attacking the freedom of our minds\" - France 24",
+     "source": "France 24",
+     "date": "Wed, 16 Dec 2026 16:40:51 GMT"
     },
     {
-     "titre": "Trump announces new holiday ceasefire in Russia-Ukraine war - NBC News",
-     "source": "NBC News",
-     "date": "Wed, 16 Dec 2026 15:31:41 GMT"
+     "titre": "Trump touts G20 summit wins as Russia-Ukraine war dominates Doral talks - Heartlander News",
+     "source": "Heartlander News",
+     "date": "Wed, 16 Dec 2026 16:37:39 GMT"
     },
     {
-     "titre": "G20 Summit, Ukraine War & the “Long-Overdue Shift” Needed in U.S. Foreign Policy: Matt Duss - Democracy Now!",
-     "source": "Democracy Now!",
-     "date": "Wed, 16 Dec 2026 15:12:37 GMT"
+     "titre": "How to deescalate the Ukraine war - The Washington Post",
+     "source": "The Washington Post",
+     "date": "Wed, 16 Dec 2026 16:31:00 GMT"
     },
     {
-     "titre": "Russia Ukraine War - WV News",
+     "titre": "Russia Ukraine War Daily Life - WV News",
      "source": "WV News",
-     "date": "Wed, 16 Dec 2026 15:05:48 GMT"
+     "date": "Wed, 16 Dec 2026 16:17:16 GMT"
     }
    ],
    "source": "Google News"
@@ -109,69 +88,69 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 1.62,
+   "pic_couverture": 1.11,
    "reference": "7 j",
-   "titres_6h": 16,
+   "titres_6h": 11,
    "titres_24h": 54,
    "escalade": 14,
    "apaisement": 2,
-   "ton": 0.44,
+   "ton": 0.38,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "How to deescalate the Ukraine war - The Washington Post",
+     "source": "The Washington Post",
+     "date": "Wed, 16 Dec 2026 16:31:00 GMT"
+    },
+    {
+     "titre": "White House envoys Kushner, Witkoff greet Ukrainian prisoners of war after swap with Russia - CBC",
+     "source": "CBC",
+     "date": "Wed, 16 Dec 2026 15:53:03 GMT"
+    },
+    {
+     "titre": "European gas prices fall to lowest level since September - Philenews",
+     "source": "Philenews",
+     "date": "Wed, 16 Dec 2026 14:12:39 GMT"
+    },
     {
      "titre": "Energy security gets back on the right track - Latest news from Azerbaijan",
      "source": "Latest news from Azerbaijan",
      "date": "Wed, 16 Dec 2026 13:53:48 GMT"
-    },
-    {
-     "titre": "Watch: New Israel PM Eisenkot Explosive Attack On Netanyahu Over West Asia Crisis - Livemint",
-     "source": "Livemint",
-     "date": "Wed, 16 Dec 2026 13:50:25 GMT"
-    },
-    {
-     "titre": "Ukraine power generators pledged by Norway in 2024 ‘still not working’ - TVP World",
-     "source": "TVP World",
-     "date": "Wed, 16 Dec 2026 13:13:00 GMT"
-    },
-    {
-     "titre": "Why Europe's deportation drive will not solve Bangladesh’s irregular migration crisis - The Business Standard",
-     "source": "The Business Standard",
-     "date": "Wed, 16 Dec 2026 12:50:23 GMT"
     }
    ],
    "source": "Google News"
   },
   "BTCUSD": {
    "nom": "BTC",
-   "niveau": "élevé",
-   "pic_couverture": 1.87,
+   "niveau": "normal",
+   "pic_couverture": 1.77,
    "reference": "7 j",
-   "titres_6h": 37,
-   "titres_24h": 94,
+   "titres_6h": 35,
+   "titres_24h": 95,
    "escalade": 8,
    "apaisement": 2,
    "ton": 0.09,
    "sens_probable": 0,
    "titres": [
     {
+     "titre": "Bitcoin's $40,000 Crash Odds Have Increased Eightfold Since September - Coinpaper",
+     "source": "Coinpaper",
+     "date": "Wed, 16 Dec 2026 16:41:57 GMT"
+    },
+    {
+     "titre": "Cryptocurrencies: Bitcoin Remains Below $50K - ETF Database",
+     "source": "ETF Database",
+     "date": "Wed, 16 Dec 2026 16:18:38 GMT"
+    },
+    {
+     "titre": "Bitcoin ETFs Lose $782M in 4 Days as Bitcoin Price Slips Below $44K - Bitcoin News",
+     "source": "Bitcoin News",
+     "date": "Wed, 16 Dec 2026 16:07:13 GMT"
+    },
+    {
      "titre": "Bitcoin slides to December lows as ETF outflows pile up - Crypto Briefing",
      "source": "Crypto Briefing",
      "date": "Wed, 16 Dec 2026 15:59:11 GMT"
-    },
-    {
-     "titre": "The Binance Hack Tests U.S.-South Korea Crypto Coordination - Korea Economic Institute of America -",
-     "source": "Korea Economic Institute of America -",
-     "date": "Wed, 16 Dec 2026 15:40:54 GMT"
-    },
-    {
-     "titre": "Token Maturity Timeline: 2024 Bitcoin ETFs to GENIUS Act - FinanceFeeds",
-     "source": "FinanceFeeds",
-     "date": "Wed, 16 Dec 2026 15:23:24 GMT"
-    },
-    {
-     "titre": "Bitcoin stalls below $44,000 as ETF outflows raise doubts over sustained demand - The Block",
-     "source": "The Block",
-     "date": "Wed, 16 Dec 2026 15:15:00 GMT"
     }
    ],
    "source": "Google News"
@@ -179,13 +158,13 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.9,
+   "pic_couverture": 1.02,
    "reference": "7 j",
-   "titres_6h": 8,
-   "titres_24h": 41,
-   "escalade": 7,
+   "titres_6h": 9,
+   "titres_24h": 37,
+   "escalade": 6,
    "apaisement": 3,
-   "ton": 0.2,
+   "ton": 0.14,
    "sens_probable": 0,
    "titres": [
     {
@@ -199,14 +178,14 @@
      "date": "Wed, 16 Dec 2026 14:23:14 GMT"
     },
     {
+     "titre": "U.S. Cotton Exports to China Plunge Nearly 90% - RFD-TV",
+     "source": "RFD-TV",
+     "date": "Wed, 16 Dec 2026 13:43:22 GMT"
+    },
+    {
      "titre": "China enters 2027 with upper hand as US trade tensions rumble on - Reuters",
      "source": "Reuters",
      "date": "Wed, 16 Dec 2026 13:28:25 GMT"
-    },
-    {
-     "titre": "G20 leaders diverge from Trump before he dines with Xi - Reuters",
-     "source": "Reuters",
-     "date": "Wed, 16 Dec 2026 13:20:24 GMT"
     }
    ],
    "source": "Google News"
@@ -949,6 +928,10 @@
    {
     "t": 1797437170540,
     "c6": 9
+   },
+   {
+    "t": 1797439871651,
+    "c6": 11
    }
   ],
   "XAUUSD": [
@@ -1687,6 +1670,10 @@
    {
     "t": 1797437170540,
     "c6": 9
+   },
+   {
+    "t": 1797439871651,
+    "c6": 0
    }
   ],
   "EURUSD": [
@@ -2425,6 +2412,10 @@
    {
     "t": 1797437170540,
     "c6": 43
+   },
+   {
+    "t": 1797439871651,
+    "c6": 38
    }
   ],
   "GER40": [
@@ -3163,6 +3154,10 @@
    {
     "t": 1797437170540,
     "c6": 16
+   },
+   {
+    "t": 1797439871651,
+    "c6": 11
    }
   ],
   "BTCUSD": [
@@ -3901,6 +3896,10 @@
    {
     "t": 1797437170540,
     "c6": 37
+   },
+   {
+    "t": 1797439871651,
+    "c6": 35
    }
   ],
   "AUDUSD": [
@@ -4639,6 +4638,10 @@
    {
     "t": 1797437170540,
     "c6": 8
+   },
+   {
+    "t": 1797439871651,
+    "c6": 9
    }
   ]
  }
