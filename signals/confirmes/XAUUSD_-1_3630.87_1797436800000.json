@@ -1,0 +1,145 @@
+{
+ "cle": "XAUUSD|-1|3630.87",
+ "t": 1797436800000,
+ "symbole": "XAUUSD",
+ "sens": "VENTE",
+ "entree": 3618.41,
+ "stop": 3692.17,
+ "tp1": 3544.65,
+ "tp2": 3397.13,
+ "tp3": 3397.13,
+ "cible3": "liquidité",
+ "lots": 0.008,
+ "zone": [
+  3630.87,
+  3690.5
+ ],
+ "fib": {
+  "tf": "H4",
+  "f618": 3688.12,
+  "f764": 3702.88,
+  "f786": 3705.11,
+  "f886": 3715.22
+ },
+ "fvg": null,
+ "decalage": 0,
+ "confirmations": [
+  "Zone flip H4 3 630,87 – 3 690,50 (5/5)",
+  "zone de qualité",
+  "Fibonacci",
+  "tendance alignée",
+  "biais macro"
+ ],
+ "indicateurs": [
+  "DXY -0,05 % sur 1 h, corrélation -0,21 : défavorable",
+  "Taux 10 ans US en hausse sur 1 h, corrélation 0,07 : lien faible en ce moment",
+  "S&P 500 -0,20 % sur 1 h, corrélation 0,34 : favorable"
+ ],
+ "v": 10,
+ "variables": {
+  "vpin_eleve": 0,
+  "flux_aligne": 0,
+  "flux_contre": 0,
+  "zone_h4": 1,
+  "zone_h1_h4": 1,
+  "zone_fraiche": 1,
+  "zone_fvg": 0,
+  "zone_fib": 1,
+  "htf_aligne": 1,
+  "htf_contre": 0,
+  "ema50_h1_aligne": 1,
+  "ema200_h1_aligne": 1,
+  "inter_aligne": 0,
+  "inter_contre": 0,
+  "biais_macro_aligne": 1,
+  "gamma_confluence": 1,
+  "achat": 0,
+  "zone_flip": 1
+ },
+ "etoiles": 5,
+ "fenetre": "session de New York",
+ "compte": "Alpine 5 000 $",
+ "usd": 50,
+ "fin_veille": 1797458400000,
+ "type": "ZONE",
+ "source": "Capital.com",
+ "epic": "GOLD",
+ "liq": [
+  {
+   "name": "PDH",
+   "p": 3726.74
+  },
+  {
+   "name": "PDL",
+   "p": 3656.72
+  },
+  {
+   "name": "PWH",
+   "p": 3854.39
+  },
+  {
+   "name": "PWL",
+   "p": 3641.43
+  },
+  {
+   "name": "AH",
+   "p": 3704.27
+  },
+  {
+   "name": "AL",
+   "p": 3670.62
+  }
+ ],
+ "atr": 16.739944217569235,
+ "obstacles": [
+  {
+   "p": 3617.89,
+   "n": "demand H1",
+   "zone": 1,
+   "majeur": false
+  },
+  {
+   "p": 3603.6,
+   "n": "demand H4",
+   "zone": 1,
+   "majeur": true
+  },
+  {
+   "p": 3490.47,
+   "n": "demand H4",
+   "zone": 1,
+   "majeur": true
+  },
+  {
+   "p": 3602.88,
+   "n": "mur gamma S1"
+  },
+  {
+   "p": 3556.71,
+   "n": "mur gamma S2"
+  },
+  {
+   "p": 3441.56,
+   "n": "mur gamma S3"
+  }
+ ],
+ "eurusd": 1.07089,
+ "statut": "ouvert",
+ "etapes": 0,
+ "gestion": "suivi",
+ "be_r": 1,
+ "tp1_r": 1,
+ "tp1_part": 0.5,
+ "cibles": [
+  {
+   "p": 3397.13,
+   "n": "cible 3R",
+   "rr": 3
+  }
+ ],
+ "obstacle_test": {
+  "p": 3603.6,
+  "n": "demand H4"
+ },
+ "reprise": "enregistrement recréé le 16/12 (push de la veille échoué)"
+}
