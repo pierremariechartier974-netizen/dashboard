@@ -1,18 +1,23 @@
 {
- "le": 1797413170865,
+ "le": 1797415865645,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.91,
+   "pic_couverture": 0.92,
    "reference": "7 j",
    "titres_6h": 13,
    "titres_24h": 95,
    "escalade": 14,
-   "apaisement": 4,
-   "ton": 0.31,
+   "apaisement": 3,
+   "ton": 0.37,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Fifteen years after oil strike shootings: we need to know the truth - labourhub.org.uk",
+     "source": "labourhub.org.uk",
+     "date": "Wed, 16 Dec 2026 09:52:43 GMT"
+    },
     {
      "titre": "Iranian Navy says oil tanker catches fire after striking mine in restricted zone near Strait of Hormuz - İlke Haber Ajansı",
      "source": "İlke Haber Ajansı",
@@ -27,11 +32,6 @@
      "titre": "Goldman Sachs Forecasts Surge in Hormuz Bypass Capacity - Egypt Oil & Gas",
      "source": "Egypt Oil & Gas",
      "date": "Wed, 16 Dec 2026 08:38:55 GMT"
-    },
-    {
-     "titre": "Iranian Navy Says Oil Tanker Hit Mine East of Strait of Hormuz - Kurdistan TV",
-     "source": "Kurdistan TV",
-     "date": "Wed, 16 Dec 2026 07:29:30 GMT"
     }
    ],
    "source": "Google News"
@@ -39,15 +39,25 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.32,
+   "pic_couverture": 1.68,
    "reference": "7 j",
-   "titres_6h": 11,
-   "titres_24h": 55,
-   "escalade": 12,
+   "titres_6h": 14,
+   "titres_24h": 57,
+   "escalade": 15,
    "apaisement": 5,
-   "ton": 0.33,
+   "ton": 0.4,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Risk check: Hong Kong, Singapore businesses see geopolitics as top 2027 threat - South China Morning Post",
+     "source": "South China Morning Post",
+     "date": "Wed, 16 Dec 2026 10:00:11 GMT"
+    },
+    {
+     "titre": "Brazilian president accuses US of becoming a ‘safe haven for criminals’, calls on Washington to end Iran war - Middle East Monitor",
+     "source": "Middle East Monitor",
+     "date": "Wed, 16 Dec 2026 09:38:00 GMT"
+    },
     {
      "titre": "Bilateral Talks and Geopolitical Tensions Take Center Stage at G20 Summit - globalpost.com",
      "source": "globalpost.com",
@@ -57,16 +67,6 @@
      "titre": "How Sudan’s Conflict Explains the World - War on the Rocks",
      "source": "War on the Rocks",
      "date": "Wed, 16 Dec 2026 08:32:22 GMT"
-    },
-    {
-     "titre": "Brent may slide towards $80 as supply returns and Iran risk premium fades - Business Standard",
-     "source": "Business Standard",
-     "date": "Wed, 16 Dec 2026 07:48:49 GMT"
-    },
-    {
-     "titre": "Fitch: Easing US-Iran Tensions Support Global Credit Outlook In 2027 - BusinessToday Malaysia",
-     "source": "BusinessToday Malaysia",
-     "date": "Wed, 16 Dec 2026 07:46:35 GMT"
     }
    ],
    "source": "Google News"
@@ -74,48 +74,69 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 1.01,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 34,
+   "titres_24h": 74,
+   "escalade": 41,
+   "apaisement": 10,
+   "ton": 0.53,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Ukraine war briefing: Zelenskyy says he would step down if it would help end the war - The Guardian",
+     "source": "The Guardian",
+     "date": "Wed, 16 Dec 2026 10:07:00 GMT"
+    },
+    {
+     "titre": "Russian War Recruitment Scheme: 15+ Men, 20 Countries - shattered.io",
+     "source": "shattered.io",
+     "date": "Wed, 16 Dec 2026 09:56:52 GMT"
+    },
+    {
+     "titre": "UK accuses Russia of cyberattack on energy: Are they on the rise? - Al Jazeera",
+     "source": "Al Jazeera",
+     "date": "Wed, 16 Dec 2026 09:56:15 GMT"
+    },
+    {
+     "titre": "G20 Leaders Adopt Miami Summit Declaration Without Mentioning Ukraine or Russia’s War - UNITED24 Media",
+     "source": "UNITED24 Media",
+     "date": "Wed, 16 Dec 2026 09:32:48 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.9,
+   "pic_couverture": 1.4,
    "reference": "7 j",
-   "titres_6h": 9,
-   "titres_24h": 57,
-   "escalade": 7,
+   "titres_6h": 14,
+   "titres_24h": 58,
+   "escalade": 8,
    "apaisement": 1,
    "ton": 0.29,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Mexican president urges Trump-hosted G20 to address Cuba’s energy crisis - Türkiye Today",
-     "source": "Türkiye Today",
-     "date": "Wed, 16 Dec 2026 08:44:42 GMT"
+     "titre": "BRET STEPHENS: 2027 will be Europe’s crucible year - Northwest Arkansas Democrat-Gazette",
+     "source": "Northwest Arkansas Democrat-Gazette",
+     "date": "Wed, 16 Dec 2026 09:48:00 GMT"
     },
     {
-     "titre": "Kurti announces €20 million from Germany for projects in Kosovo - www.dukagjini.com",
-     "source": "www.dukagjini.com",
-     "date": "Wed, 16 Dec 2026 07:34:43 GMT"
+     "titre": "In The Room | Putin, power and Britain’s energy crisis - The Independent",
+     "source": "The Independent",
+     "date": "Wed, 16 Dec 2026 09:45:00 GMT"
     },
     {
-     "titre": "Western Leaders Clash With Putin as Vance and Rubio Chat With Russian Foreign Minister - 조선일보",
-     "source": "조선일보",
-     "date": "Wed, 16 Dec 2026 07:28:18 GMT"
+     "titre": "Global markets trade mixed amid hotter-than-expected US producer inflation - Anadolu Ajansı",
+     "source": "Anadolu Ajansı",
+     "date": "Wed, 16 Dec 2026 09:30:41 GMT"
     },
     {
-     "titre": "Australia's hacking crisis a sign of AI future to come - France 24",
-     "source": "France 24",
-     "date": "Wed, 16 Dec 2026 06:37:28 GMT"
+     "titre": "Trump questions Zelensky's desire to reach an agreement to end the Ukraine war - جريدة القدس",
+     "source": "جريدة القدس",
+     "date": "Wed, 16 Dec 2026 09:28:38 GMT"
     }
    ],
    "source": "Google News"
@@ -123,38 +144,59 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 1.15,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 23,
+   "titres_24h": 95,
+   "escalade": 4,
+   "apaisement": 1,
+   "ton": 0.07,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "What price could sellers get for WisdomTree’s tokenized ETF on a weekend? - Crypto News",
+     "source": "Crypto News",
+     "date": "Wed, 16 Dec 2026 09:54:18 GMT"
+    },
+    {
+     "titre": "BTC Price Prediction: $250M in Bids Near $40K - Bitcoin Foundation",
+     "source": "Bitcoin Foundation",
+     "date": "Wed, 16 Dec 2026 09:50:20 GMT"
+    },
+    {
+     "titre": "How four sessions erased 96% of Bitcoin’s $809M in ETF inflows - Crypto News",
+     "source": "Crypto News",
+     "date": "Wed, 16 Dec 2026 09:02:25 GMT"
+    },
+    {
+     "titre": "Bitcoin ETFs Lose Another $251 Million — Is BTC Facing More Trouble? - Coinpaper",
+     "source": "Coinpaper",
+     "date": "Wed, 16 Dec 2026 09:01:45 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 1.37,
+   "pic_couverture": 1.03,
    "reference": "7 j",
-   "titres_6h": 12,
-   "titres_24h": 43,
-   "escalade": 11,
+   "titres_6h": 9,
+   "titres_24h": 40,
+   "escalade": 10,
    "apaisement": 1,
-   "ton": 0.48,
+   "ton": 0.45,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "China enters 2027 with upper hand as US trade tensions rumble on - Reuters",
+     "source": "Reuters",
+     "date": "Wed, 16 Dec 2026 09:24:23 GMT"
+    },
     {
      "titre": "U.S. Protectionism Could Last Decades: South Korea Needs Leverage From Shipbuilding and Semiconductors - 매일경제",
      "source": "매일경제",
      "date": "Wed, 16 Dec 2026 07:27:23 GMT"
-    },
-    {
-     "titre": "China enters 2027 with upper hand as US trade tensions rumble on - Reuters",
-     "source": "Reuters",
-     "date": "Wed, 16 Dec 2026 07:05:29 GMT"
     },
     {
      "titre": "The (Non-Kinetic) War Has Already Started - U.S. Naval Institute",
@@ -871,6 +913,10 @@
    {
     "t": 1797413170865,
     "c6": 13
+   },
+   {
+    "t": 1797415865645,
+    "c6": 13
    }
   ],
   "XAUUSD": [
@@ -1573,6 +1619,10 @@
    {
     "t": 1797413170865,
     "c6": 11
+   },
+   {
+    "t": 1797415865645,
+    "c6": 14
    }
   ],
   "EURUSD": [
@@ -2275,6 +2325,10 @@
    {
     "t": 1797413170865,
     "c6": 0
+   },
+   {
+    "t": 1797415865645,
+    "c6": 34
    }
   ],
   "GER40": [
@@ -2977,6 +3031,10 @@
    {
     "t": 1797413170865,
     "c6": 9
+   },
+   {
+    "t": 1797415865645,
+    "c6": 14
    }
   ],
   "BTCUSD": [
@@ -3679,6 +3737,10 @@
    {
     "t": 1797413170865,
     "c6": 0
+   },
+   {
+    "t": 1797415865645,
+    "c6": 23
    }
   ],
   "AUDUSD": [
@@ -4381,6 +4443,10 @@
    {
     "t": 1797413170865,
     "c6": 12
+   },
+   {
+    "t": 1797415865645,
+    "c6": 9
    }
   ]
  }
