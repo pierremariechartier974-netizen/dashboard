@@ -378,6 +378,7 @@ function openings(msgs) {
 /* Zones : un seul message à l'ENTRÉE dans une zone 4-5 étoiles, puis la veille M5/M3/M1 lance BUY NOW / SELL NOW si la réaction se confirme.
    Épisode de zone (ETAT ep|actif|type|bas|haut) : ouvert à l'entrée, fermé quand le prix sort de la zone (réaction > 0,5 ATR H1) ou la casse.
    Une zone qui recoupe un épisode ouvert, ou fermé depuis moins de 3 h, ne redéclenche rien. */
+let FORCEES = []; try { FORCEES = JSON.parse(fs.readFileSync(path.join(DIR, 'zones_forcees.json'), 'utf8')).filter(f => !f.utilisee && now < f.jusqu); } catch (e) { } /* 16/12 : zones forcées par Pierre, reprises sans attendre 3 h */
 function zoneAlerts(msgs, status) {
   for (const sym of TV ? [TV.sym] : IN.actifs_scannes || []) {
     const X = sdFor(sym); if (!X || !X.sd) continue;
@@ -397,7 +398,7 @@ function zoneAlerts(msgs, status) {
         msgs.push(`↩️ ${C.name} : le trade de la ${p[2]} ${fmt(lo, d)}–${fmt(hi, d)} a été stoppé, mais la zone n'est pas cassée. Zone désormais mitigée : 2e entrée (une seule) UNIQUEMENT si tout est aligné (5/5, sens H4, intermarché, EMA200), avec une nouvelle confirmation M1.`); }
     }
     const actif = (type, lo, hi) => Object.keys(ETAT).some(k => { const p = k.split('|'); if (p[0] !== 'ep' || p[1] !== sym || p[2] !== type) return false;
-      const E = ETAT[k]; if (E.sortie && now - E.sortie > 3 * 36e5) return false; return lo <= +p[4] + 0.1 * a && hi >= +p[3] - 0.1 * a; });
+      const E = ETAT[k]; if (E.sortie && now - E.sortie > 3 * 36e5) return false; if (E.sortie && FORCEES.some(f => f.symbole === sym && lo <= f.zone[1] && hi >= f.zone[0])) return false; return lo <= +p[4] + 0.1 * a && hi >= +p[3] - 0.1 * a; });
     const asie = {}; sd.liq.forEach(q => { if (q.name === 'AH' || q.name === 'AL') asie[q.name] = q.p; });
     /* 2. entrée dans une nouvelle zone */
     for (const z of sd.zones) {
