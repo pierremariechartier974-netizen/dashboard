@@ -309,6 +309,9 @@ function ideal0() { return null; }
         /* trade en sens inverse d'un trade encore ouvert sur le même actif : c'est un retracement contre la tendance en cours.
            On ne touche pas au trade initial ; celui-ci est sécurisé vite : risque 0,5 %, TP1 à 1R (50 %) + break-even, le reste vise la 1re cible seulement */
         const CONTRE = opposeOuvert(S.symbole, S.sens) || (V0.htf_contre ? { tendance: true } : null);
+        /* 16/12 (Pierre) : trade de test avec un obstacle avant 2R → TP1 un peu avant l'obstacle (obstacle − 0,1R) s'il est à 1,2R ou plus,
+           sinon TP1 fixe à 1R ; 50 % encaissés au TP1 puis break-even */
+        if (OBST_TEST && SUIVI) { const rO = rr(OBST_TEST.p); OLV = null; TP1_R = rO >= 1.2 ? +(rO - 0.1).toFixed(2) : 1; TP1_PART = 0.5; BE_R = TP1_R; }
         if (CONTRE && SUIVI) { OLV = null; CIB = CIB0.slice(0, 1); BE_R = 1; TP1_R = 1; TP1_PART = 0.5; CIB = CIB.slice(0, 1); RF.facteur = Math.min(RF.facteur, 0.5); if (CONTRE.sens) RF.raisons.push(`en sens inverse de la ${CONTRE.sens.toLowerCase()} en cours`); }
         /* volatilité implicite haute (IV du jour > 1,15 × médiane 90 j, or / BTC / pétrole) : sortie complète à 3R, break-even à 1R (règle validée par Pierre le 14/12, backtest IV) */
         let IV_OK = true; try { IV_OK = JSON.parse(fs.readFileSync(path.join('signals', 'rules.json'), 'utf8')).iv_haute_3r !== false; } catch (err) { }
@@ -338,7 +341,7 @@ function ideal0() { return null; }
         const LJ = limiteJour(RF.facteur);
         if (LJ.bloque) { await tg(`⛔ ${nm} ${S.sens} confirmé en M1, mais PAS DE SIGNAL : limite de perte du jour.\nBilan du jour ${LJ.perte.toFixed(1).replace('.', ',')} %, risque encore ouvert ${String(LJ.ouvert).replace('.', ',')} % : ce trade pourrait faire dépasser −2,5 %. Plus de trade aujourd'hui, compteur remis à zéro à minuit.`); return; }
         const lotBase = lots && S.usd ? lots * (5000 / 100) / S.usd * RF.facteur : null; /* spread non déduit (pris en compte seulement au break-even) (pas de prime de stop garanti) */
-        if (OBST_TEST) await tg(`🧪 TEST OBSTACLE (démo « Account » uniquement) · ${nm} ${S.sens} : ${OBST_TEST.n} à ${fmt(OBST_TEST.p)} se trouve avant 2R (${rr(OBST_TEST.p).toFixed(1).replace('.', ',')}R). Le trade est pris sur la démo pour mesurer l'impact, PAS sur Alpine. Ne le prends pas à la main sur ton compte financé.`);
+        if (OBST_TEST) await tg(`🧪 TEST OBSTACLE (démo « Account » uniquement) · ${nm} ${S.sens} : ${OBST_TEST.n} à ${fmt(OBST_TEST.p)} se trouve avant 2R (${rr(OBST_TEST.p).toFixed(1).replace('.', ',')}R). Le trade est pris sur la démo pour mesurer l'impact, PAS sur Alpine. TP1 (50 %) à ${String(TP1_R).replace('.', ',')}R = ${fmt(e + dir * TP1_R * risk)}${rr(OBST_TEST.p) >= 1.2 ? ', juste avant l\'obstacle' : ' (fixe, obstacle trop proche)'}, puis break-even. Ne le prends pas à la main sur ton compte financé.`);
         await tg([`${dir > 0 ? '🟢🟢 BUY NOW' : '🔴🔴 SELL NOW'} · ${S.symbole} · ${lotBase ? lotBase.toFixed(lotBase < 1 ? 3 : 2) + ' lot' : ''}${CONTRE ? ' · ⚠️ CONTRE-TENDANCE' : ''}`,
           `${nm} : ${dir > 0 ? 'ACHÈTE' : 'VENDS'} MAINTENANT à ≈ ${fmt(e)} · stop ${fmt(sl)}${lotBase ? ` (taille pour Alpine 5 000 $, ${String(RF.facteur).replace('.', ',')} % de risque)` : ''}`, c1.conf ? 'Confirmé en M15 (rejet de la zone puis clôture au-delà)' : 'Confirmé en M1', '',
           `Entrée ≈ ${fmt(e)}`, `Stop ${fmt(sl)} (écart ${fmt(risk)})`,
