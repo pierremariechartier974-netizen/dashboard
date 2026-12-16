@@ -70,9 +70,7 @@
    "inverse_autorise": true,
    "actifs": [
     "XAUUSD",
-    "EURUSD",
-    "GER40",
-    "BTCUSD"
+    "EURUSD"
    ],
    "symboles": {
     "GER40": [
@@ -87,7 +85,8 @@
    "pause_jusqu_au": "2026-12-14T14:57:00Z",
    "gestion": "olv3",
    "tampon_pertes": 3,
-   "_protection": "15/12 (backtest 2 ans conditions réelles) : pas de pétrole, gestion 20 % à 1R + BE / 50 % à 3R puis stop +2R / reste suit, et risque limité à 1/3 de la marge au-dessus du plancher : plancher de 6 % jamais franchi sur les 3 échantillons (marge mini 40 $)"
+   "_protection": "15/12 (backtest 2 ans conditions réelles) : pas de pétrole, gestion 20 % à 1R + BE / 50 % à 3R puis stop +2R / reste suit, et risque limité à 1/3 de la marge au-dessus du plancher : plancher de 6 % jamais franchi sur les 3 échantillons (marge mini 40 $)",
+   "_actifs": "16/12 (Pierre) : Alpine = or et EUR/USD seulement ; BTC et DAX retirés des ordres du bot (DAX en manuel, signaux toujours envoyés), pétrole retiré le 15/12"
   }
  ],
  "intraday_olinvest": {

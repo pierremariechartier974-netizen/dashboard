@@ -208,7 +208,7 @@ if (!process.env.GARDER) fs.rmSync(TMP, { recursive: true, force: true });
   check('Module intraday : BE avec spread', /1\.1 \* mk\.spread/.test(IL), 'BE sans spread');
   check('Module intraday : ne touche jamais Alpine ni cTrader', !/ctrader/i.test(IL), 'le module intraday charge cTrader');
   { const AL = (EXC.comptes_ctrader || []).find(a => /Alpine/.test(a.nom)) || {}, CC = lire('ctrader_comptes.js');
-    check('Alpine protégé : pas de pétrole, gestion olv3, coussin 1/3 de la marge au-dessus du plancher', !(AL.actifs || []).includes('USOIL') && AL.gestion === 'olv3' && AL.tampon_pertes === 3 && AL.risque_pct === 1 && AL.perte_max_pct === 6, JSON.stringify({ actifs: AL.actifs, gestion: AL.gestion, tampon: AL.tampon_pertes }));
+    check('Alpine protégé : or et EUR/USD seulement, gestion olv3, coussin 1/3 de la marge au-dessus du plancher', JSON.stringify(AL.actifs) === '["XAUUSD","EURUSD"]' && AL.gestion === 'olv3' && AL.tampon_pertes === 3 && AL.risque_pct === 1 && AL.perte_max_pct === 6, JSON.stringify({ actifs: AL.actifs, gestion: AL.gestion, tampon: AL.tampon_pertes }));
     check('Alpine olv3 : jambes 20 % à 1R et 50 % à 3R, hors contre-tendance et IV haute', /A\.gestion === 'olv3' && !sig\.contre_trade && !sig\.iv_haute\) sig = \{ \.\.\.sig, tp1_r: 1, tp1_part: 0\.2, tp2_r: 3, tp2_part: 0\.5/.test(CC), 'absent');
     check('Alpine olv3 : stop au BE quand le TP1 est pris, +2R quand le TP2 est pris (jamais en arrière)', /parti\('tp2'\) \? rec\.entree \+ dir \* 2 \* R : parti\('tp1'\) \? rec\.entree/.test(CC) && /dir \* \(niveau - p\.stopLoss\) > 0/.test(CC), 'absent');
     check('Alpine : coussin anti-plancher appliqué avant le contrôle du plancher', CC.indexOf('A.tampon_pertes') > 0 && CC.indexOf('A.tampon_pertes') < CC.indexOf('trop près de la perte maximale'), 'absent'); }
@@ -218,6 +218,7 @@ if (!process.env.GARDER) fs.rmSync(TMP, { recursive: true, force: true });
     check('Module ordre limite : ne touche ni Alpine ni cTrader, et le bot principal ne le charge pas', !/ctrader/i.test(LL) && !['veille.js', 'executor.js', 'ctrader_comptes.js'].some(f => /limite_live/.test(lire(f))), 'mélange');
     check('Module ordre limite : stop derrière toute la zone, filtres Asie / kill zone / annonces, limite du jour', /sl = dir > 0 \? lo - 0\.1 \* w : hi \+ 0\.1 \* w/.test(LL) && /sans_asie_utc/.test(LL) && /killzones\(now\)\.avant/.test(LL) && /now >= a - 60 \* 6e4/.test(LL) && /perte_max_jour_pct/.test(LL), 'règle manquante');
     check('Scan : zones transmises au module ordre limite', /zones_limite\.json/.test(SCN), 'absent'); }
+  check('DAX : signal toujours envoyé avec le plan manuel Alpine (TP 2R, risque par 0,01 lot)', /S\.symbole === 'GER40' \? \[`👤 DAX sur Alpine EN MANUEL/.test(lire('veille.js')), 'absent');
   check('Positions manuelles : un seul message à +1R (+ alertes de sécurité)', EXC.manuelles_alertes === 'minimal' && /MIN \? \[\[1, 'r1'/.test(lire('scan.js')) && /if \(!MIN && ann/.test(lire('scan.js')), 'absent');
   check('Bot principal : n\'utilise pas le module intraday', !['veille.js', 'scan.js', 'executor.js', 'ctrader_comptes.js'].some(f => /intraday/.test(lire(f))), 'mélange des deux stratégies');
   check('Alpine : seul compte cTrader du bot principal', (EXC.comptes_ctrader || []).length === 1 && String(EXC.comptes_ctrader[0].compte) === '49822512', 'comptes cTrader modifiés'); }
