@@ -1,16 +1,16 @@
 {
- "le": 1797388869754,
+ "le": 1797391563909,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.99,
+   "pic_couverture": 0.84,
    "reference": "7 j",
-   "titres_6h": 14,
+   "titres_6h": 12,
    "titres_24h": 97,
-   "escalade": 27,
+   "escalade": 26,
    "apaisement": 4,
-   "ton": 0.45,
+   "ton": 0.46,
    "sens_probable": 0,
    "titres": [
     {
@@ -24,14 +24,14 @@
      "date": "Wed, 16 Dec 2026 01:11:00 GMT"
     },
     {
+     "titre": "irgc-claims-two-oil-tankers-disabled-naval-mines-strait-of-hormuz Archives - TV ONE USA",
+     "source": "TV ONE USA",
+     "date": "Wed, 16 Dec 2026 01:08:20 GMT"
+    },
+    {
      "titre": "Crude oil slides to four-month lows as global oversupply concerns outweigh Hormuz risks - Seeking Alpha",
      "source": "Seeking Alpha",
      "date": "Wed, 16 Dec 2026 00:15:54 GMT"
-    },
-    {
-     "titre": "Oil Prices Ease as Mediators Propose US-Iran Ceasefire - EnergyNow",
-     "source": "EnergyNow",
-     "date": "Tue, 15 Dec 2026 23:21:23 GMT"
     }
    ],
    "source": "Google News"
@@ -39,11 +39,11 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.95,
+   "pic_couverture": 1.07,
    "reference": "7 j",
-   "titres_6h": 8,
+   "titres_6h": 9,
    "titres_24h": 60,
-   "escalade": 13,
+   "escalade": 14,
    "apaisement": 2,
    "ton": 0.5,
    "sens_probable": 0,
@@ -54,19 +54,19 @@
      "date": "Wed, 16 Dec 2026 02:28:23 GMT"
     },
     {
-     "titre": "Gold Slips as Fed Rate-Hike Bets, Firm Dollar Weigh on Bullion - finance.biggo.com",
-     "source": "finance.biggo.com",
+     "titre": "Gold Slips as Fed Rate-Hike Bets, Firm Dollar Weigh on Bullion - BigGo Finance",
+     "source": "BigGo Finance",
      "date": "Wed, 16 Dec 2026 02:25:00 GMT"
     },
     {
-     "titre": "India to cut tariffs on US industrial goods including automobiles, says Trump - Lokmat Times",
-     "source": "Lokmat Times",
-     "date": "Tue, 15 Dec 2026 23:56:58 GMT"
+     "titre": "Japan's Olympic golden couple tie the knot - France 24",
+     "source": "France 24",
+     "date": "Wed, 16 Dec 2026 02:05:27 GMT"
     },
     {
-     "titre": "Trump Urges Zelensky To Face Election Amid Ukraine War - KFBK News Radio",
-     "source": "KFBK News Radio",
-     "date": "Tue, 15 Dec 2026 23:36:00 GMT"
+     "titre": "BMO slashes 2027 gold, copper forecasts - Mining.com",
+     "source": "Mining.com",
+     "date": "Wed, 16 Dec 2026 00:18:55 GMT"
     }
    ],
    "source": "Google News"
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.41,
+   "pic_couverture": 1.19,
    "reference": "7 j",
-   "titres_6h": 46,
-   "titres_24h": 85,
-   "escalade": 52,
-   "apaisement": 12,
-   "ton": 0.54,
+   "titres_6h": 39,
+   "titres_24h": 82,
+   "escalade": 44,
+   "apaisement": 13,
+   "ton": 0.45,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Trump Touts G20 Summit Wins As Russia-Ukraine War Dominates Doral Talks - Eurasia Review",
+     "source": "Eurasia Review",
+     "date": "Wed, 16 Dec 2026 02:55:49 GMT"
+    },
+    {
+     "titre": "Trump says Putin wants to end Ukraine war and Zelensky doesn’t - The Washington Post",
+     "source": "The Washington Post",
+     "date": "Wed, 16 Dec 2026 02:41:07 GMT"
+    },
     {
      "titre": "Russian firm used AI to lure foreign recruits into war against Ukraine, tech companies say - The Kyiv Independent",
      "source": "The Kyiv Independent",
      "date": "Wed, 16 Dec 2026 02:34:56 GMT"
     },
     {
-     "titre": "Trump says Putin wants to end Ukraine war and Zelensky doesn’t - The Washington Post",
-     "source": "The Washington Post",
-     "date": "Wed, 16 Dec 2026 02:32:53 GMT"
-    },
-    {
      "titre": "Putin says war in Ukraine is ‘not an invasion’ - Fox Business",
      "source": "Fox Business",
-     "date": "Wed, 16 Dec 2026 02:31:22 GMT"
-    },
-    {
-     "titre": "Trump deepens Zelenskyy rift as Ukraine war hijacks G20 summit; pushes to hold elections in Ukraine - The Hindu",
-     "source": "The Hindu",
-     "date": "Wed, 16 Dec 2026 02:15:14 GMT"
+     "date": "Wed, 16 Dec 2026 02:20:06 GMT"
     }
    ],
    "source": "Google News"
@@ -109,15 +109,20 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 1.01,
+   "pic_couverture": 0.81,
    "reference": "7 j",
-   "titres_6h": 10,
-   "titres_24h": 59,
+   "titres_6h": 8,
+   "titres_24h": 58,
    "escalade": 5,
    "apaisement": 1,
    "ton": 0.17,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Cuba wasn't at the G20, but its energy crisis made the agenda - NBC 6 South Florida",
+     "source": "NBC 6 South Florida",
+     "date": "Wed, 16 Dec 2026 02:30:25 GMT"
+    },
     {
      "titre": "European Greens: Europe must return to its founding promise to protect people - Balkan Green Energy News",
      "source": "Balkan Green Energy News",
@@ -132,11 +137,6 @@
      "titre": "India finds common ground with G20 leaders on seafarer safety, dialogue on conflicts: Foreign Secretay Misri - ANI News",
      "source": "ANI News",
      "date": "Tue, 15 Dec 2026 23:25:00 GMT"
-    },
-    {
-     "titre": "Lessons from Russia’s War Against Ukraine: The Case of Latvia - Substack",
-     "source": "Substack",
-     "date": "Tue, 15 Dec 2026 22:31:47 GMT"
     }
    ],
    "source": "Google News"
@@ -144,50 +144,34 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.37,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 27,
-   "titres_24h": 99,
-   "escalade": 13,
-   "apaisement": 1,
-   "ton": 0.21,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "SEC Staff Opens Door to $16T ETF Market Moving Onchain With WisdomTree Letter - Bitcoin News",
-     "source": "Bitcoin News",
-     "date": "Wed, 16 Dec 2026 01:56:39 GMT"
-    },
-    {
-     "titre": "ARKB Is Now TBIT as 21shares Renames Its Bitcoin ETF - CoinMarketCap",
-     "source": "CoinMarketCap",
-     "date": "Wed, 16 Dec 2026 01:30:00 GMT"
-    },
-    {
-     "titre": "OFAC sanctions Laos Mobile as scam-compound crackdown cuts 18,000 IP addresses - Cryptopolitan",
-     "source": "Cryptopolitan",
-     "date": "Wed, 16 Dec 2026 01:02:49 GMT"
-    },
-    {
-     "titre": "Gemini May Sell Bitcoin as Shares Plunge Below $1 - Bitcoin News",
-     "source": "Bitcoin News",
-     "date": "Wed, 16 Dec 2026 00:55:00 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.9,
+   "pic_couverture": 1.01,
    "reference": "7 j",
-   "titres_6h": 8,
+   "titres_6h": 9,
    "titres_24h": 50,
-   "escalade": 10,
+   "escalade": 11,
    "apaisement": 4,
-   "ton": 0.33,
+   "ton": 0.39,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "China has been prepping for a full-blown trade war with the US, says Economist Andy Xie - CNBC",
+     "source": "CNBC",
+     "date": "Wed, 16 Dec 2026 03:12:22 GMT"
+    },
     {
      "titre": "Opinion | Trump tariffs merely rerouted US dependence on China - South China Morning Post",
      "source": "South China Morning Post",
@@ -202,11 +186,6 @@
      "titre": "U.S. Pres. Trump, China's Xi discuss AI guardrails at 4th summit of 2026 - Japan Wire by Kyodo News",
      "source": "Japan Wire by Kyodo News",
      "date": "Wed, 16 Dec 2026 00:22:00 GMT"
-    },
-    {
-     "titre": "Why Sanctions Over Detained Americans Are Getting Tougher Ri - ИФЗ РАН",
-     "source": "ИФЗ РАН",
-     "date": "Wed, 16 Dec 2026 00:19:58 GMT"
     }
    ],
    "source": "Google News"
@@ -877,6 +856,10 @@
    {
     "t": 1797388869754,
     "c6": 14
+   },
+   {
+    "t": 1797391563909,
+    "c6": 12
    }
   ],
   "XAUUSD": [
@@ -1543,6 +1526,10 @@
    {
     "t": 1797388869754,
     "c6": 8
+   },
+   {
+    "t": 1797391563909,
+    "c6": 9
    }
   ],
   "EURUSD": [
@@ -2209,6 +2196,10 @@
    {
     "t": 1797388869754,
     "c6": 46
+   },
+   {
+    "t": 1797391563909,
+    "c6": 39
    }
   ],
   "GER40": [
@@ -2875,6 +2866,10 @@
    {
     "t": 1797388869754,
     "c6": 10
+   },
+   {
+    "t": 1797391563909,
+    "c6": 8
    }
   ],
   "BTCUSD": [
@@ -3541,6 +3536,10 @@
    {
     "t": 1797388869754,
     "c6": 27
+   },
+   {
+    "t": 1797391563909,
+    "c6": 0
    }
   ],
   "AUDUSD": [
@@ -4207,6 +4206,10 @@
    {
     "t": 1797388869754,
     "c6": 8
+   },
+   {
+    "t": 1797391563909,
+    "c6": 9
    }
   ]
  }
