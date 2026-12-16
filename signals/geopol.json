@@ -1,13 +1,13 @@
 {
- "le": 1797426370620,
+ "le": 1797429074059,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.78,
+   "pic_couverture": 0.64,
    "reference": "7 j",
-   "titres_6h": 11,
-   "titres_24h": 97,
+   "titres_6h": 9,
+   "titres_24h": 89,
    "escalade": 10,
    "apaisement": 2,
    "ton": 0.35,
@@ -38,21 +38,16 @@
   },
   "XAUUSD": {
    "nom": "Or",
-   "niveau": "élevé",
-   "pic_couverture": 2.27,
+   "niveau": "normal",
+   "pic_couverture": 1.56,
    "reference": "7 j",
-   "titres_6h": 19,
+   "titres_6h": 13,
    "titres_24h": 54,
-   "escalade": 10,
-   "apaisement": 7,
-   "ton": 0.11,
+   "escalade": 11,
+   "apaisement": 6,
+   "ton": 0.2,
    "sens_probable": 0,
    "titres": [
-    {
-     "titre": "CEO update: Taking the long view - Gard.no",
-     "source": "Gard.no",
-     "date": "Wed, 16 Dec 2026 11:45:41 GMT"
-    },
     {
      "titre": "War risk cover is turning trade routes into coverage gaps - Insurance Business",
      "source": "Insurance Business",
@@ -67,6 +62,11 @@
      "titre": "Shipping Sanctions Compliance Italy: An Operating Model for Owners and Finance Teams - Global Advisory Experts",
      "source": "Global Advisory Experts",
      "date": "Wed, 16 Dec 2026 10:50:40 GMT"
+    },
+    {
+     "titre": "When Sanctions Become a Shipping Risk -The Hidden Dangers of a Fragmented Maritime World - Sea News",
+     "source": "Sea News",
+     "date": "Wed, 16 Dec 2026 10:36:06 GMT"
     }
    ],
    "source": "Google News"
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.03,
+   "pic_couverture": 1.21,
    "reference": "7 j",
-   "titres_6h": 35,
-   "titres_24h": 61,
-   "escalade": 34,
+   "titres_6h": 41,
+   "titres_24h": 68,
+   "escalade": 40,
    "apaisement": 6,
-   "ton": 0.57,
+   "ton": 0.6,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Symposium on Propaganda for War: A View from Ukraine - How Propaganda Turns Children into Soldiers - Opinio Juris",
-     "source": "Opinio Juris",
-     "date": "Wed, 16 Dec 2026 13:00:44 GMT"
+     "titre": "Ukraine: War and cold forced nearly 4 million to flee - UN News",
+     "source": "UN News",
+     "date": "Wed, 16 Dec 2026 13:43:20 GMT"
     },
     {
-     "titre": "Russia and Ukraine begin largest prisoner swap of war in Belarus - South China Morning Post",
-     "source": "South China Morning Post",
-     "date": "Wed, 16 Dec 2026 12:58:15 GMT"
+     "titre": "Kushner and Witkoff meet with Russian and Ukrainian officials on second day of mass prisoner swap - CBS News",
+     "source": "CBS News",
+     "date": "Wed, 16 Dec 2026 13:43:15 GMT"
     },
     {
-     "titre": "Ukraine War, Day 1,756: Russia Murders 7+ Civilians In Kyiv - EA WorldView",
-     "source": "EA WorldView",
-     "date": "Wed, 16 Dec 2026 12:56:15 GMT"
+     "titre": "G20 Summit ends with debate over Russia-Ukraine war - WQAD",
+     "source": "WQAD",
+     "date": "Wed, 16 Dec 2026 13:37:18 GMT"
     },
     {
-     "titre": "US envoys say seeing prisoners of war exchange between Russia, Ukraine strengthens resolve to end conflict - Anadolu Ajansı",
-     "source": "Anadolu Ajansı",
-     "date": "Wed, 16 Dec 2026 12:53:08 GMT"
+     "titre": "Ukraine brings home 502 POWs on 2nd day of largest prisoner exchange of Russia's war - The Kyiv Independent",
+     "source": "The Kyiv Independent",
+     "date": "Wed, 16 Dec 2026 13:35:52 GMT"
     }
    ],
    "source": "Google News"
@@ -112,31 +112,31 @@
    "pic_couverture": 1.41,
    "reference": "7 j",
    "titres_6h": 14,
-   "titres_24h": 57,
+   "titres_24h": 54,
    "escalade": 10,
    "apaisement": 2,
-   "ton": 0.36,
+   "ton": 0.35,
    "sens_probable": 0,
    "titres": [
     {
+     "titre": "Ukraine power generators pledged by Norway in 2024 ‘still not working’ - TVP World",
+     "source": "TVP World",
+     "date": "Wed, 16 Dec 2026 13:13:00 GMT"
+    },
+    {
      "titre": "‘No ready bench’: Leaner Army slower to deploy than Gulf-War era force - Stars and Stripes",
      "source": "Stars and Stripes",
-     "date": "Wed, 16 Dec 2026 12:36:05 GMT"
+     "date": "Wed, 16 Dec 2026 12:38:03 GMT"
+    },
+    {
+     "titre": "Government opens energy session with gaffes as Vetëvendosje’s Fejza compares Kosovo with France, Italy and Spain - Nacionale",
+     "source": "Nacionale",
+     "date": "Wed, 16 Dec 2026 11:14:36 GMT"
     },
     {
      "titre": "More than 1,000 Russian soldiers set to return home as exchange continues today - dukagjini.com",
      "source": "dukagjini.com",
      "date": "Wed, 16 Dec 2026 10:32:17 GMT"
-    },
-    {
-     "titre": "Gomel: Russia And Ukraine Exchange Prisoners Of War #Gallery - Social News XYZ",
-     "source": "Social News XYZ",
-     "date": "Wed, 16 Dec 2026 10:31:40 GMT"
-    },
-    {
-     "titre": "Getting the price right꞉ how tax changes help EU households electrify and lower bills - Ember Energy",
-     "source": "Ember Energy",
-     "date": "Wed, 16 Dec 2026 10:27:55 GMT"
     }
    ],
    "source": "Google News"
@@ -144,34 +144,34 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.4,
+   "pic_couverture": 1.71,
    "reference": "7 j",
-   "titres_6h": 28,
+   "titres_6h": 34,
    "titres_24h": 96,
-   "escalade": 8,
-   "apaisement": 0,
-   "ton": 0.17,
+   "escalade": 7,
+   "apaisement": 1,
+   "ton": 0.11,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "U.S. spot Bitcoin ETF net inflows fell to $49.6... - Pluang",
+     "source": "Pluang",
+     "date": "Wed, 16 Dec 2026 13:28:42 GMT"
+    },
+    {
+     "titre": "Coinbase adds 11 BlackRock iShares ETF tokens to Base for non-US investors - Crypto Briefing",
+     "source": "Crypto Briefing",
+     "date": "Wed, 16 Dec 2026 13:13:10 GMT"
+    },
+    {
+     "titre": "Nasdaq Secures SEC Approval to List 3x GraniteShares BTC and Ether ETFs - Cryptonews.net",
+     "source": "Cryptonews.net",
+     "date": "Wed, 16 Dec 2026 13:09:24 GMT"
+    },
     {
      "titre": "Coinbase launches tokens tracking BlackRock's IBIT and 10 other iShares ETFs on Base - The Block",
      "source": "The Block",
      "date": "Wed, 16 Dec 2026 13:00:00 GMT"
-    },
-    {
-     "titre": "Bitcoin ETFs Lose $782M in 4 Days as Bitcoin Price Slips Below $44K - Bitcoin News",
-     "source": "Bitcoin News",
-     "date": "Wed, 16 Dec 2026 12:42:48 GMT"
-    },
-    {
-     "titre": "US spot Bitcoin ETF holdings fell to 1.2 millio... - Pluang",
-     "source": "Pluang",
-     "date": "Wed, 16 Dec 2026 12:34:28 GMT"
-    },
-    {
-     "titre": "Bill To Ban Crypto Kiosks Filed By East Texas Representative - EastTexasRadio.com",
-     "source": "EastTexasRadio.com",
-     "date": "Wed, 16 Dec 2026 12:33:22 GMT"
     }
    ],
    "source": "Google News"
@@ -179,15 +179,36 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 0.9,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 8,
+   "titres_24h": 42,
+   "escalade": 10,
+   "apaisement": 4,
+   "ton": 0.27,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "A stronger renminbi offers an alternative to tariffs on China - Traders Union",
+     "source": "Traders Union",
+     "date": "Wed, 16 Dec 2026 12:37:31 GMT"
+    },
+    {
+     "titre": "Increased tariffs for Chinese cars still a possibility - Fleet News",
+     "source": "Fleet News",
+     "date": "Wed, 16 Dec 2026 11:15:53 GMT"
+    },
+    {
+     "titre": "China Enters 2027 In Stronger Position As Trade Disputes With US Continue - Arise News",
+     "source": "Arise News",
+     "date": "Wed, 16 Dec 2026 11:04:02 GMT"
+    },
+    {
+     "titre": "G20 leaders diverge from Trump before he dines with Xi - Reuters",
+     "source": "Reuters",
+     "date": "Wed, 16 Dec 2026 10:28:41 GMT"
+    }
+   ],
    "source": "Google News"
   }
  },
@@ -912,6 +933,10 @@
    {
     "t": 1797426370620,
     "c6": 11
+   },
+   {
+    "t": 1797429074059,
+    "c6": 9
    }
   ],
   "XAUUSD": [
@@ -1634,6 +1659,10 @@
    {
     "t": 1797426370620,
     "c6": 19
+   },
+   {
+    "t": 1797429074059,
+    "c6": 13
    }
   ],
   "EURUSD": [
@@ -2356,6 +2385,10 @@
    {
     "t": 1797426370620,
     "c6": 35
+   },
+   {
+    "t": 1797429074059,
+    "c6": 41
    }
   ],
   "GER40": [
@@ -3077,6 +3110,10 @@
    },
    {
     "t": 1797426370620,
+    "c6": 14
+   },
+   {
+    "t": 1797429074059,
     "c6": 14
    }
   ],
@@ -3800,6 +3837,10 @@
    {
     "t": 1797426370620,
     "c6": 28
+   },
+   {
+    "t": 1797429074059,
+    "c6": 34
    }
   ],
   "AUDUSD": [
@@ -4522,6 +4563,10 @@
    {
     "t": 1797426370620,
     "c6": 0
+   },
+   {
+    "t": 1797429074059,
+    "c6": 8
    }
   ]
  }
