@@ -1,5 +1,5 @@
 {
- "le": 1797454740406,
+ "le": 1797457272061,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
@@ -7,10 +7,10 @@
    "pic_couverture": 1.95,
    "reference": "7 j",
    "titres_6h": 27,
-   "titres_24h": 82,
-   "escalade": 24,
+   "titres_24h": 85,
+   "escalade": 25,
    "apaisement": 2,
-   "ton": 0.58,
+   "ton": 0.56,
    "sens_probable": 1,
    "titres": [
     {
@@ -29,9 +29,9 @@
      "date": "Wed, 16 Dec 2026 20:15:33 GMT"
     },
     {
-     "titre": "Oil Tankers Face New Threat In Northern Persian Gulf - TWZ",
-     "source": "TWZ",
-     "date": "Wed, 16 Dec 2026 20:11:44 GMT"
+     "titre": "Brent crude jumps nearly 4% as reported tanker incidents fuel supply concerns - Anadolu Ajansı",
+     "source": "Anadolu Ajansı",
+     "date": "Wed, 16 Dec 2026 20:11:48 GMT"
     }
    ],
    "source": "Google News"
@@ -39,13 +39,13 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.28,
+   "pic_couverture": 1.51,
    "reference": "7 j",
-   "titres_6h": 11,
+   "titres_6h": 13,
    "titres_24h": 57,
-   "escalade": 15,
-   "apaisement": 4,
-   "ton": 0.38,
+   "escalade": 14,
+   "apaisement": 0,
+   "ton": 0.56,
    "sens_probable": 0,
    "titres": [
     {
@@ -54,9 +54,9 @@
      "date": "Wed, 16 Dec 2026 19:22:06 GMT"
     },
     {
-     "titre": "U.S. Approves $18 Million Investment in Cuban Gold Mine: Key Conditions Unveiled - CubaHeadlines",
-     "source": "CubaHeadlines",
-     "date": "Wed, 16 Dec 2026 19:05:07 GMT"
+     "titre": "US tariffs: Control Committee criticises murky relations between the private sector and the Swiss authorities - Le Temps",
+     "source": "Le Temps",
+     "date": "Wed, 16 Dec 2026 19:09:38 GMT"
     },
     {
      "titre": "Gold Slumps As USD Advances Following A Surge In Crude Oil Prices - Nasdaq",
@@ -64,9 +64,9 @@
      "date": "Wed, 16 Dec 2026 18:41:00 GMT"
     },
     {
-     "titre": "Gold price dips to two-week low as dollar, yields rise; Fed hike concerns loom - Mining.com",
-     "source": "Mining.com",
-     "date": "Wed, 16 Dec 2026 18:24:42 GMT"
+     "titre": "Iran’s War in Space Previews a Fight Over Taiwan - Geopolitical Monitor",
+     "source": "Geopolitical Monitor",
+     "date": "Wed, 16 Dec 2026 18:38:31 GMT"
     }
    ],
    "source": "Google News"
@@ -74,19 +74,24 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.8,
+   "pic_couverture": 0.82,
    "reference": "7 j",
-   "titres_6h": 27,
-   "titres_24h": 70,
-   "escalade": 42,
+   "titres_6h": 28,
+   "titres_24h": 68,
+   "escalade": 43,
    "apaisement": 7,
-   "ton": 0.6,
+   "ton": 0.63,
    "sens_probable": 0,
    "titres": [
     {
      "titre": "5 summit takeaways: Trump denounced Ukraine’s leader, basked in spotlight - The Washington Post",
      "source": "The Washington Post",
      "date": "Wed, 16 Dec 2026 20:57:23 GMT"
+    },
+    {
+     "titre": "Russia Ukraine War - WV News",
+     "source": "WV News",
+     "date": "Wed, 16 Dec 2026 20:56:33 GMT"
     },
     {
      "titre": "The Russia-Ukraine War Report Card, Dec. 16, 2026 - Russia Matters",
@@ -96,12 +101,7 @@
     {
      "titre": "Ukraine hopes to boost mobilization despite war fatigue - DW.com",
      "source": "DW.com",
-     "date": "Wed, 16 Dec 2026 20:42:07 GMT"
-    },
-    {
-     "titre": "Russia and Ukraine Conduct Their Biggest Prisoner Swap to Date - Foreign Policy",
-     "source": "Foreign Policy",
-     "date": "Wed, 16 Dec 2026 20:37:35 GMT"
+     "date": "Wed, 16 Dec 2026 20:44:41 GMT"
     }
    ],
    "source": "Google News"
@@ -109,13 +109,13 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.9,
+   "pic_couverture": 0.89,
    "reference": "7 j",
    "titres_6h": 9,
-   "titres_24h": 48,
+   "titres_24h": 47,
    "escalade": 9,
    "apaisement": 0,
-   "ton": 0.32,
+   "ton": 0.3,
    "sens_probable": 0,
    "titres": [
     {
@@ -144,15 +144,20 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.73,
+   "pic_couverture": 1.53,
    "reference": "7 j",
-   "titres_6h": 35,
-   "titres_24h": 96,
-   "escalade": 9,
+   "titres_6h": 31,
+   "titres_24h": 97,
+   "escalade": 8,
    "apaisement": 2,
-   "ton": 0.1,
+   "ton": 0.09,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "IBIT Price Forecast — IBIT ($24.92) $28.85 Upside Target on $777.8M Four-Day Bitcoin ETF Outflow - TradingNEWS",
+     "source": "TradingNEWS",
+     "date": "Wed, 16 Dec 2026 21:22:05 GMT"
+    },
     {
      "titre": "Crypto News Today: Whales Rush Into AlphaPepe Final Presale Stage For 100x Gains Ahead of February Public Launch - StreetInsider",
      "source": "StreetInsider",
@@ -167,11 +172,6 @@
      "titre": "Wrapped Volatility Shares 2x Tokenized ETF (xStock): Funding, Investors, Team and Key Events - CryptoRank",
      "source": "CryptoRank",
      "date": "Wed, 16 Dec 2026 20:16:38 GMT"
-    },
-    {
-     "titre": "Bitcoin Price Threatens 2026 Lows As U.S. Dollar Jumps - Investor's Business Daily",
-     "source": "Investor's Business Daily",
-     "date": "Wed, 16 Dec 2026 19:59:00 GMT"
     }
    ],
    "source": "Google News"
@@ -179,15 +179,20 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.34,
+   "pic_couverture": 0.46,
    "reference": "7 j",
-   "titres_6h": 3,
-   "titres_24h": 34,
-   "escalade": 5,
-   "apaisement": 2,
-   "ton": 0.27,
+   "titres_6h": 4,
+   "titres_24h": 35,
+   "escalade": 6,
+   "apaisement": 1,
+   "ton": 0.45,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "China Stimulus, Refinery Disruptions Seen Lifting South Korean Refining and Petrochemical Earnings Next Year - 파이낸셜뉴스",
+     "source": "파이낸셜뉴스",
+     "date": "Wed, 16 Dec 2026 20:59:00 GMT"
+    },
     {
      "titre": "The right way to rein in Trump’s tariffs - The Hill",
      "source": "The Hill",
@@ -202,11 +207,6 @@
      "titre": "Brazil weighs rare earth export curbs over Trump tariffs - Mining.com",
      "source": "Mining.com",
      "date": "Wed, 16 Dec 2026 15:54:23 GMT"
-    },
-    {
-     "titre": "U.S. Cotton Exports to China Plunge Nearly 90% - RFD-TV",
-     "source": "RFD-TV",
-     "date": "Wed, 16 Dec 2026 13:43:22 GMT"
     }
    ],
    "source": "Google News"
@@ -977,6 +977,10 @@
    {
     "t": 1797454740406,
     "c6": 27
+   },
+   {
+    "t": 1797457272061,
+    "c6": 27
    }
   ],
   "XAUUSD": [
@@ -1743,6 +1747,10 @@
    {
     "t": 1797454740406,
     "c6": 11
+   },
+   {
+    "t": 1797457272061,
+    "c6": 13
    }
   ],
   "EURUSD": [
@@ -2509,6 +2517,10 @@
    {
     "t": 1797454740406,
     "c6": 27
+   },
+   {
+    "t": 1797457272061,
+    "c6": 28
    }
   ],
   "GER40": [
@@ -3274,6 +3286,10 @@
    },
    {
     "t": 1797454740406,
+    "c6": 9
+   },
+   {
+    "t": 1797457272061,
     "c6": 9
    }
   ],
@@ -4041,6 +4057,10 @@
    {
     "t": 1797454740406,
     "c6": 35
+   },
+   {
+    "t": 1797457272061,
+    "c6": 31
    }
   ],
   "AUDUSD": [
@@ -4807,6 +4827,10 @@
    {
     "t": 1797454740406,
     "c6": 3
+   },
+   {
+    "t": 1797457272061,
+    "c6": 4
    }
   ]
  }
