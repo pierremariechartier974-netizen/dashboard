@@ -1,16 +1,16 @@
 {
- "le": 1797399666846,
+ "le": 1797402366015,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.49,
+   "pic_couverture": 0.42,
    "reference": "7 j",
-   "titres_6h": 7,
-   "titres_24h": 97,
-   "escalade": 12,
+   "titres_6h": 6,
+   "titres_24h": 95,
+   "escalade": 11,
    "apaisement": 3,
-   "ton": 0.3,
+   "ton": 0.32,
    "sens_probable": 0,
    "titres": [
     {
@@ -19,19 +19,19 @@
      "date": "Wed, 16 Dec 2026 05:04:00 GMT"
     },
     {
+     "titre": "SPECIAL REPORT | Leading around the chokepoints: how the Gulf’s national oil companies kept barrels moving - Oil & Gas Middle East",
+     "source": "Oil & Gas Middle East",
+     "date": "Wed, 16 Dec 2026 04:00:00 GMT"
+    },
+    {
      "titre": "Two oil supertankers explode after hitting mines in Strait of Hormuz - GhanaWeb",
      "source": "GhanaWeb",
      "date": "Wed, 16 Dec 2026 03:39:20 GMT"
     },
     {
-     "titre": "Trump says Iran's seaborne crude oil exports down to 'zero' - Gulf News",
-     "source": "Gulf News",
-     "date": "Wed, 16 Dec 2026 01:23:09 GMT"
-    },
-    {
-     "titre": "irgc-claims-two-oil-tankers-disabled-naval-mines-strait-of-hormuz Archives - TV ONE USA",
-     "source": "TV ONE USA",
-     "date": "Wed, 16 Dec 2026 01:08:20 GMT"
+     "titre": "Strait of Hormuz Watch: Iran Proposes Reopening Plan, Shipping Attacks Continue - IndustryWeek",
+     "source": "IndustryWeek",
+     "date": "Wed, 16 Dec 2026 03:35:49 GMT"
     }
    ],
    "source": "Google News"
@@ -39,34 +39,34 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.19,
+   "pic_couverture": 1.07,
    "reference": "7 j",
-   "titres_6h": 10,
+   "titres_6h": 9,
    "titres_24h": 61,
-   "escalade": 14,
-   "apaisement": 5,
-   "ton": 0.35,
+   "escalade": 10,
+   "apaisement": 6,
+   "ton": 0.17,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Fitch flags four geopolitical risks to global credit in 2027 - The Economic Times",
+     "source": "The Economic Times",
+     "date": "Wed, 16 Dec 2026 05:51:50 GMT"
+    },
     {
      "titre": "US-Iran de-escalation to ease credit strain: Fitch Ratings - Mettis Global",
      "source": "Mettis Global",
      "date": "Wed, 16 Dec 2026 05:05:00 GMT"
     },
     {
+     "titre": "Further geopolitical shocks could test global credit resilience in 2027 despite easing tensions: Fitch - ANI News",
+     "source": "ANI News",
+     "date": "Wed, 16 Dec 2026 04:58:00 GMT"
+    },
+    {
      "titre": "Indonesian Gold Smuggling Scheme to the U.S. Uncovered, Customs Losses Near USD 6.6 Million - BigGo Finance",
      "source": "BigGo Finance",
      "date": "Wed, 16 Dec 2026 03:55:00 GMT"
-    },
-    {
-     "titre": "PPP holds public briefing on impeachment - Yonhap News Agency",
-     "source": "Yonhap News Agency",
-     "date": "Wed, 16 Dec 2026 03:33:45 GMT"
-    },
-    {
-     "titre": "Vietnam’s ‘Gold Standard’ U.S. Deal: Turning A Tariff Threat Into A Trade Partnership – OpEd - Eurasia Review",
-     "source": "Eurasia Review",
-     "date": "Wed, 16 Dec 2026 02:35:01 GMT"
     }
    ],
    "source": "Google News"
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.38,
+   "pic_couverture": 1.29,
    "reference": "7 j",
-   "titres_6h": 46,
-   "titres_24h": 92,
-   "escalade": 45,
-   "apaisement": 15,
+   "titres_6h": 43,
+   "titres_24h": 94,
+   "escalade": 42,
+   "apaisement": 13,
    "ton": 0.4,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "What Trump says his ‘gut’ tells him about how the Ukraine war ends - The i Paper",
-     "source": "The i Paper",
-     "date": "Wed, 16 Dec 2026 05:27:48 GMT"
+     "titre": "Trump hits out at Zelensky as Ukraine war divides G20 leaders - AFP.com",
+     "source": "AFP.com",
+     "date": "Wed, 16 Dec 2026 06:21:12 GMT"
     },
     {
-     "titre": "Anthropic, OpenAI, Meta disrupt Russian network recruiting foreigners for Ukraine war - Open Magazine",
-     "source": "Open Magazine",
-     "date": "Wed, 16 Dec 2026 05:27:27 GMT"
+     "titre": "The EU's 22nd sanctions package. Unity against Russia, disagreement over visas - Defence24.com",
+     "source": "Defence24.com",
+     "date": "Wed, 16 Dec 2026 06:00:05 GMT"
     },
     {
-     "titre": "Russian strikes on Kyiv kill seven, as prisoner exchange in Belarus underway - France 24",
-     "source": "France 24",
-     "date": "Wed, 16 Dec 2026 05:11:29 GMT"
+     "titre": "Vladimir Putin might be the only person left who believes Russia is winning - The Guardian",
+     "source": "The Guardian",
+     "date": "Wed, 16 Dec 2026 06:00:00 GMT"
     },
     {
-     "titre": "The war on Russian 'shadow fleet' has been pointless - Responsible Statecraft",
-     "source": "Responsible Statecraft",
-     "date": "Wed, 16 Dec 2026 05:05:20 GMT"
+     "titre": "Why Modern Wars Last So Long - The New York Times",
+     "source": "The New York Times",
+     "date": "Wed, 16 Dec 2026 05:40:00 GMT"
     }
    ],
    "source": "Google News"
@@ -109,34 +109,34 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.6,
+   "pic_couverture": 0.8,
    "reference": "7 j",
-   "titres_6h": 6,
-   "titres_24h": 57,
-   "escalade": 3,
-   "apaisement": 1,
-   "ton": 0.12,
+   "titres_6h": 8,
+   "titres_24h": 61,
+   "escalade": 6,
+   "apaisement": 3,
+   "ton": 0.13,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Russia claims strikes on Ukraine military, energy sites - Breakingthenews.net",
+     "source": "Breakingthenews.net",
+     "date": "Wed, 16 Dec 2026 05:53:00 GMT"
+    },
+    {
+     "titre": "What German civil society can learn from Ukraine - Table.Briefings",
+     "source": "Table.Briefings",
+     "date": "Wed, 16 Dec 2026 04:36:42 GMT"
+    },
+    {
+     "titre": "The Achilles heel of emerging economies’ trade - The Business Times",
+     "source": "The Business Times",
+     "date": "Wed, 16 Dec 2026 04:16:00 GMT"
+    },
     {
      "titre": "Cuba wasn't at the G20, but its energy crisis made the agenda - NBC 6 South Florida",
      "source": "NBC 6 South Florida",
      "date": "Wed, 16 Dec 2026 02:30:25 GMT"
-    },
-    {
-     "titre": "European Greens: Europe must return to its founding promise to protect people - Balkan Green Energy News",
-     "source": "Balkan Green Energy News",
-     "date": "Wed, 16 Dec 2026 02:22:58 GMT"
-    },
-    {
-     "titre": "Putin will 'weaponise' cost of living crisis & make UK food prices soar - The Irish Sun",
-     "source": "The Irish Sun",
-     "date": "Wed, 16 Dec 2026 01:40:55 GMT"
-    },
-    {
-     "titre": "Trump praises Putin ties as G20 declaration omits Ukraine and climate - Periskopi",
-     "source": "Periskopi",
-     "date": "Wed, 16 Dec 2026 01:08:02 GMT"
     }
    ],
    "source": "Google News"
@@ -144,19 +144,24 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.06,
+   "pic_couverture": 1.16,
    "reference": "7 j",
-   "titres_6h": 21,
-   "titres_24h": 96,
-   "escalade": 9,
+   "titres_6h": 23,
+   "titres_24h": 95,
+   "escalade": 8,
    "apaisement": 1,
-   "ton": 0.15,
+   "ton": 0.12,
    "sens_probable": 0,
    "titres": [
     {
+     "titre": "Hyperliquid price jumps 5% as whale buying and ETF inflows return - Crypto News",
+     "source": "Crypto News",
+     "date": "Wed, 16 Dec 2026 06:07:00 GMT"
+    },
+    {
      "titre": "Bitcoin struggles below $45k amid ETF outflows, bears target $40,832 - Invezz",
      "source": "Invezz",
-     "date": "Wed, 16 Dec 2026 05:39:56 GMT"
+     "date": "Wed, 16 Dec 2026 05:33:00 GMT"
     },
     {
      "titre": "Bitcoin Price Drops Below $45K: Binance Sees 14,600 BTC in Loss Linked Inflows - TradingView",
@@ -167,11 +172,6 @@
      "titre": "Bitcoin Sits 5.7% Below Long-Term Holder Cost Basis as ETF Buyers Face 42% Losses - BigGo Finance",
      "source": "BigGo Finance",
      "date": "Wed, 16 Dec 2026 05:05:00 GMT"
-    },
-    {
-     "titre": "Crypto Hack Losses Hit $9.6B in 2026, CertiK Says - shattered.io",
-     "source": "shattered.io",
-     "date": "Wed, 16 Dec 2026 05:01:50 GMT"
     }
    ],
    "source": "Google News"
@@ -179,15 +179,20 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 1.47,
+   "pic_couverture": 1.36,
    "reference": "7 j",
-   "titres_6h": 13,
-   "titres_24h": 51,
+   "titres_6h": 12,
+   "titres_24h": 49,
    "escalade": 10,
    "apaisement": 2,
-   "ton": 0.44,
+   "ton": 0.4,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Fitch flags four geopolitical risks to global credit in 2027 - The Economic Times",
+     "source": "The Economic Times",
+     "date": "Wed, 16 Dec 2026 05:51:50 GMT"
+    },
     {
      "titre": "5 China storylines that highlight biopharma’s shifting global landscape in 2026 - BioSpace",
      "source": "BioSpace",
@@ -202,11 +207,6 @@
      "titre": "China, US agree to cooperate on chips in Xi-Trump meetings - FXStreet",
      "source": "FXStreet",
      "date": "Wed, 16 Dec 2026 04:53:21 GMT"
-    },
-    {
-     "titre": "Fact Check Team: US-China trade truce, who has leverage and who's paying the price? - KATU",
-     "source": "KATU",
-     "date": "Wed, 16 Dec 2026 04:28:07 GMT"
     }
    ],
    "source": "Google News"
@@ -893,6 +893,10 @@
    {
     "t": 1797399666846,
     "c6": 7
+   },
+   {
+    "t": 1797402366015,
+    "c6": 6
    }
   ],
   "XAUUSD": [
@@ -1575,6 +1579,10 @@
    {
     "t": 1797399666846,
     "c6": 10
+   },
+   {
+    "t": 1797402366015,
+    "c6": 9
    }
   ],
   "EURUSD": [
@@ -2257,6 +2265,10 @@
    {
     "t": 1797399666846,
     "c6": 46
+   },
+   {
+    "t": 1797402366015,
+    "c6": 43
    }
   ],
   "GER40": [
@@ -2939,6 +2951,10 @@
    {
     "t": 1797399666846,
     "c6": 6
+   },
+   {
+    "t": 1797402366015,
+    "c6": 8
    }
   ],
   "BTCUSD": [
@@ -3621,6 +3637,10 @@
    {
     "t": 1797399666846,
     "c6": 21
+   },
+   {
+    "t": 1797402366015,
+    "c6": 23
    }
   ],
   "AUDUSD": [
@@ -4303,6 +4323,10 @@
    {
     "t": 1797399666846,
     "c6": 13
+   },
+   {
+    "t": 1797402366015,
+    "c6": 12
    }
   ]
  }
