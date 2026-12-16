@@ -352,5 +352,32 @@
    "frais_nuit": 0
   },
   "ferme": true
+ },
+ {
+  "cle": "2026-12-16|newyork|EURUSD",
+  "signal_t": 1797435000000,
+  "t": 1797435030539,
+  "symbole": "EURUSD",
+  "sens": "VENTE",
+  "broker": "capital",
+  "compte": "334380963688952094",
+  "epic": "EURUSD",
+  "entree_prevue": 1.06923,
+  "prix": 1.0693,
+  "stop": 1.07111,
+  "stop_signal": 1.07111,
+  "tp": 1.05983,
+  "taille": 256400,
+  "dealId": "00000000-7b73-82f8-04a3-f5b70055311e",
+  "dealReference": "o_e320660b-6049-4d98-9870-986a3f054572",
+  "garanti": true,
+  "dealIdTP1": "00000000-7b73-8313-04a3-f5b70055311e",
+  "tailleTP1": 64100,
+  "dealIdTP2": null,
+  "tailleTP2": 0,
+  "risque": 471.78,
+  "devise": "USD",
+  "solde": 49951.78,
+  "notes": []
  }
 ]

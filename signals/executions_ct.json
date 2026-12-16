@@ -25,5 +25,43 @@
   "solde": 5102.51,
   "stop_actuel": 3666.84,
   "ferme": true
+ },
+ {
+  "compte": 49822512,
+  "nom": "Alpine Standard 5k",
+  "gestion_compte": "olv3",
+  "cle": "2026-12-16|newyork|EURUSD",
+  "signal_t": 1797435000000,
+  "t": 1797435033953,
+  "symbole": "EURUSD",
+  "sens": "VENTE",
+  "symbole_ct": "EURUSD",
+  "symbolId": 1,
+  "entree": 1.06923,
+  "stop": 1.07111,
+  "label": "SDO-1797435000000",
+  "legs": [
+   {
+    "positionId": 456687,
+    "volume": 900000,
+    "role": "reste",
+    "prix": 1.06933
+   },
+   {
+    "positionId": 456688,
+    "volume": 1300000,
+    "role": "tp2",
+    "prix": 1.06933
+   },
+   {
+    "positionId": 456689,
+    "volume": 500000,
+    "role": "tp1",
+    "prix": 1.06933
+   }
+  ],
+  "risque_usd": 50.99,
+  "risque_pct": 1,
+  "solde": 5098.95
  }
 ]
