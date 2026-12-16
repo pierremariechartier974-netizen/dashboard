@@ -1,23 +1,18 @@
 {
- "le": 1797394266197,
+ "le": 1797396961326,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.71,
+   "pic_couverture": 0.56,
    "reference": "7 j",
-   "titres_6h": 10,
-   "titres_24h": 97,
-   "escalade": 21,
+   "titres_6h": 8,
+   "titres_24h": 96,
+   "escalade": 13,
    "apaisement": 3,
-   "ton": 0.46,
+   "ton": 0.34,
    "sens_probable": 0,
    "titres": [
-    {
-     "titre": "How Gulf NOCs kept oil and LNG moving around Hormuz - Oil & Gas Middle East",
-     "source": "Oil & Gas Middle East",
-     "date": "Wed, 16 Dec 2026 04:00:00 GMT"
-    },
     {
      "titre": "Oil Holds Near Four-Month Low as Hormuz Flows Remain Resilient - Bloomberg",
      "source": "Bloomberg",
@@ -32,6 +27,11 @@
      "titre": "irgc-claims-two-oil-tankers-disabled-naval-mines-strait-of-hormuz Archives - TV ONE USA",
      "source": "TV ONE USA",
      "date": "Wed, 16 Dec 2026 01:08:20 GMT"
+    },
+    {
+     "titre": "Crude oil slides to four-month lows as global oversupply concerns outweigh Hormuz risks - Seeking Alpha",
+     "source": "Seeking Alpha",
+     "date": "Wed, 16 Dec 2026 00:15:54 GMT"
     }
    ],
    "source": "Google News"
@@ -39,24 +39,19 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.19,
+   "pic_couverture": 1.07,
    "reference": "7 j",
-   "titres_6h": 10,
+   "titres_6h": 9,
    "titres_24h": 60,
-   "escalade": 15,
-   "apaisement": 4,
-   "ton": 0.44,
+   "escalade": 13,
+   "apaisement": 3,
+   "ton": 0.43,
    "sens_probable": 0,
    "titres": [
     {
      "titre": "PPP holds public briefing on impeachment - Yonhap News Agency",
      "source": "Yonhap News Agency",
      "date": "Wed, 16 Dec 2026 03:33:45 GMT"
-    },
-    {
-     "titre": "Vietnam’s ‘Gold Standard’ U.S. Deal: Turning A Tariff Threat Into A Trade Partnership – OpEd - Eurasia Review",
-     "source": "Eurasia Review",
-     "date": "Wed, 16 Dec 2026 02:35:01 GMT"
     },
     {
      "titre": "India pledges $500b for lower US tariffs - Investify",
@@ -67,6 +62,11 @@
      "titre": "Gold Slips as Fed Rate-Hike Bets, Firm Dollar Weigh on Bullion - BigGo Finance",
      "source": "BigGo Finance",
      "date": "Wed, 16 Dec 2026 02:25:00 GMT"
+    },
+    {
+     "titre": "Japan's Olympic golden couple tie the knot - France 24",
+     "source": "France 24",
+     "date": "Wed, 16 Dec 2026 02:05:27 GMT"
     }
    ],
    "source": "Google News"
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.15,
+   "pic_couverture": 1.33,
    "reference": "7 j",
-   "titres_6h": 38,
-   "titres_24h": 85,
-   "escalade": 41,
-   "apaisement": 13,
-   "ton": 0.39,
+   "titres_6h": 44,
+   "titres_24h": 90,
+   "escalade": 42,
+   "apaisement": 14,
+   "ton": 0.38,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Trump says Putin wants to end Ukraine war and Zelensky doesn’t - The Washington Post",
-     "source": "The Washington Post",
-     "date": "Wed, 16 Dec 2026 04:02:53 GMT"
+     "titre": "Tech firms say they busted recruitment campaign for Russia’s war in Ukraine - Al Jazeera",
+     "source": "Al Jazeera",
+     "date": "Wed, 16 Dec 2026 04:31:58 GMT"
     },
     {
-     "titre": "Russia and Ukraine exchange prisoners in first stage of a swap - TelegraphHerald.com",
-     "source": "TelegraphHerald.com",
-     "date": "Wed, 16 Dec 2026 04:00:00 GMT"
+     "titre": "‘Gut says Putin wants a deal’: Trump doubts Zelenskyy’s willingness to end Ukraine war, blames Europe aid - The Times of India",
+     "source": "The Times of India",
+     "date": "Wed, 16 Dec 2026 04:30:00 GMT"
     },
     {
-     "titre": "G20 summit ends in Doral as Trump addresses Cuba, China and Ukraine - NBC 6 South Florida",
-     "source": "NBC 6 South Florida",
-     "date": "Wed, 16 Dec 2026 03:48:53 GMT"
+     "titre": "Ukraine-Russia war latest: Trump ends G20 by cosying up to Putin and telling Zelensky to quit - Yahoo News UK",
+     "source": "Yahoo News UK",
+     "date": "Wed, 16 Dec 2026 04:07:00 GMT"
     },
     {
-     "titre": "Trump-hosted G20 summit declaration avoids mention of Ukraine war - A News",
+     "titre": "Rubio describes exchange with Lavrov as 'mostly casual,' stresses need for dialogue to end Ukraine war - A News",
      "source": "A News",
-     "date": "Wed, 16 Dec 2026 03:37:21 GMT"
+     "date": "Wed, 16 Dec 2026 04:04:30 GMT"
     }
    ],
    "source": "Google News"
@@ -109,20 +109,15 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.9,
+   "pic_couverture": 0.7,
    "reference": "7 j",
-   "titres_6h": 9,
+   "titres_6h": 7,
    "titres_24h": 59,
-   "escalade": 4,
-   "apaisement": 1,
-   "ton": 0.14,
+   "escalade": 7,
+   "apaisement": 2,
+   "ton": 0.24,
    "sens_probable": 0,
    "titres": [
-    {
-     "titre": "Looking back at the world in 2026: Europe amidst a crisis of confidence. - Vietnam.vn",
-     "source": "Vietnam.vn",
-     "date": "Wed, 16 Dec 2026 02:55:28 GMT"
-    },
     {
      "titre": "Cuba wasn't at the G20, but its energy crisis made the agenda - NBC 6 South Florida",
      "source": "NBC 6 South Florida",
@@ -137,6 +132,11 @@
      "titre": "Putin will 'weaponise' cost of living crisis & make UK food prices soar - The Irish Sun",
      "source": "The Irish Sun",
      "date": "Wed, 16 Dec 2026 01:40:55 GMT"
+    },
+    {
+     "titre": "Trump praises Putin ties as G20 declaration omits Ukraine and climate - Periskopi",
+     "source": "Periskopi",
+     "date": "Wed, 16 Dec 2026 01:08:02 GMT"
     }
    ],
    "source": "Google News"
@@ -144,34 +144,34 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.01,
+   "pic_couverture": 1.47,
    "reference": "7 j",
-   "titres_6h": 20,
+   "titres_6h": 29,
    "titres_24h": 95,
    "escalade": 11,
    "apaisement": 1,
-   "ton": 0.2,
+   "ton": 0.17,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "New Bitcoin Buyers Underwater as BTC Trades Near Long-term Holder Cost Basis - Cryptopolitan",
+     "titre": "CFTC roundtable tests which futures markets can trade on weekends - Cryptopolitan",
      "source": "Cryptopolitan",
-     "date": "Wed, 16 Dec 2026 03:41:15 GMT"
+     "date": "Wed, 16 Dec 2026 04:39:39 GMT"
     },
     {
-     "titre": "Crypto Hack Losses Hit Record $9.6 Billion in 2026, Led by Binance Heist: Certik - Bitcoin News",
-     "source": "Bitcoin News",
-     "date": "Wed, 16 Dec 2026 02:15:00 GMT"
+     "titre": "S&P 500 Faces Its Worst Year-End Losing Streak Since 1941: Could Stocks Fall Further? - CryptoRank",
+     "source": "CryptoRank",
+     "date": "Wed, 16 Dec 2026 03:54:21 GMT"
     },
     {
-     "titre": "SEC Staff Opens Door to $16T ETF Market Moving Onchain With WisdomTree Letter - Bitcoin News",
-     "source": "Bitcoin News",
-     "date": "Wed, 16 Dec 2026 01:56:39 GMT"
+     "titre": "Mortgage Rates Today: Kevin O'Leary Warns Homebuyers to Get Used to 7-8% Rates - CryptoRank",
+     "source": "CryptoRank",
+     "date": "Wed, 16 Dec 2026 03:50:22 GMT"
     },
     {
-     "titre": "ARKB Is Now TBIT as 21shares Renames Its Bitcoin ETF - CoinMarketCap",
-     "source": "CoinMarketCap",
-     "date": "Wed, 16 Dec 2026 01:30:00 GMT"
+     "titre": "XRP Treasury Company Evernorth Now Holds More Than 500 Million XRP - CryptoRank",
+     "source": "CryptoRank",
+     "date": "Wed, 16 Dec 2026 03:50:20 GMT"
     }
    ],
    "source": "Google News"
@@ -179,15 +179,25 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 1.01,
+   "pic_couverture": 1.24,
    "reference": "7 j",
-   "titres_6h": 9,
+   "titres_6h": 11,
    "titres_24h": 48,
-   "escalade": 11,
-   "apaisement": 4,
-   "ton": 0.39,
+   "escalade": 10,
+   "apaisement": 3,
+   "ton": 0.41,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "China, US agree to cooperate on chips in Xi-Trump meetings - FXStreet",
+     "source": "FXStreet",
+     "date": "Wed, 16 Dec 2026 04:53:21 GMT"
+    },
+    {
+     "titre": "G20 leaders diverge from Trump before he dines with Xi - Reuters",
+     "source": "Reuters",
+     "date": "Wed, 16 Dec 2026 04:05:26 GMT"
+    },
     {
      "titre": "Russia Makes China a Major Aircraft Engine Offer as Western Sanctions Threaten COMAC - Frontier India",
      "source": "Frontier India",
@@ -197,16 +207,6 @@
      "titre": "China has been prepping for a full-blown trade war with the US, says Economist Andy Xie - CNBC",
      "source": "CNBC",
      "date": "Wed, 16 Dec 2026 03:12:22 GMT"
-    },
-    {
-     "titre": "Opinion | Trump tariffs merely rerouted US dependence on China - South China Morning Post",
-     "source": "South China Morning Post",
-     "date": "Wed, 16 Dec 2026 01:30:07 GMT"
-    },
-    {
-     "titre": "State Department weighs in on Russia’s economic future, Iran sanctions and China ties - Fox News",
-     "source": "Fox News",
-     "date": "Wed, 16 Dec 2026 00:56:31 GMT"
     }
    ],
    "source": "Google News"
@@ -885,6 +885,10 @@
    {
     "t": 1797394266197,
     "c6": 10
+   },
+   {
+    "t": 1797396961326,
+    "c6": 8
    }
   ],
   "XAUUSD": [
@@ -1559,6 +1563,10 @@
    {
     "t": 1797394266197,
     "c6": 10
+   },
+   {
+    "t": 1797396961326,
+    "c6": 9
    }
   ],
   "EURUSD": [
@@ -2233,6 +2241,10 @@
    {
     "t": 1797394266197,
     "c6": 38
+   },
+   {
+    "t": 1797396961326,
+    "c6": 44
    }
   ],
   "GER40": [
@@ -2907,6 +2919,10 @@
    {
     "t": 1797394266197,
     "c6": 9
+   },
+   {
+    "t": 1797396961326,
+    "c6": 7
    }
   ],
   "BTCUSD": [
@@ -3581,6 +3597,10 @@
    {
     "t": 1797394266197,
     "c6": 20
+   },
+   {
+    "t": 1797396961326,
+    "c6": 29
    }
   ],
   "AUDUSD": [
@@ -4255,6 +4275,10 @@
    {
     "t": 1797394266197,
     "c6": 9
+   },
+   {
+    "t": 1797396961326,
+    "c6": 11
    }
   ]
  }
