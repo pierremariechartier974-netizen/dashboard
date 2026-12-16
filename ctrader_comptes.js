@@ -149,11 +149,23 @@ async function controles(annonces, CURS, now = Date.now()) {
         for (const rec of mesRecs) { const vivantes = P.filter(p => p.tradeData.label === rec.label); if (!vivantes.length) { rec.ferme = true; continue; }
           const ids = new Set(vivantes.map(p => String(p.positionId))), dir = rec.sens === 'ACHAT' ? 1 : -1, R = Math.abs(rec.entree - rec.stop);
           const parti = role => rec.legs.some(l => l.role === role && l.positionId && !ids.has(String(l.positionId)));
-          const niveau = parti('tp2') ? rec.entree + dir * 2 * R : parti('tp1') ? rec.entree : null;
+          /* 16/12 : quand le volume est trop petit pour découper les positions (or avec un stop large : 0,02-0,03 lot), la gestion se fait au prix :
+             +1R → on ferme 20 % si le volume le permet et stop au break-even ; +3R → on ferme 50 % si possible et stop à +2R */
+          const aTP1 = rec.legs.some(l => l.role === 'tp1' && l.positionId), aTP2 = rec.legs.some(l => l.role === 'tp2' && l.positionId);
+          if (!aTP1 || !aTP2) { try { const B = await CT.trendbars(c, A.compte, rec.symbolId, 1, Math.max(rec.t, Date.now() - 3 * 864e5), Date.now());
+              for (const b of B) rec.max_fav = Math.max(rec.max_fav || 0, dir * ((dir > 0 ? b.h : b.l) - rec.entree) / R); } catch (e) { console.error('[cTrader] prix olv3', e.message); } }
+          const fav = rec.max_fav || 0, v0 = rec.legs.reduce((a, l) => a + (l.volume || 0), 0);
+          const partiel = async (part, cle) => { if (rec[cle]) return; rec[cle] = true; try { const sy = await CT.findSymbol(c, A.compte, [rec.symbole_ct]), min = +sy.minVolume || 100, step = +sy.stepVolume || 100;
+              const p = vivantes.slice().sort((a, b) => +b.tradeData.volume - +a.tradeData.volume)[0], v = Math.floor(v0 * part / step) * step;
+              if (p && v >= min && +p.tradeData.volume - v >= min) { await CT.closePosition(c, A.compte, p.positionId, v); out.push(`${A.nom} : ${rec.symbole} ${Math.round(part * 100)} % fermés (${(v / 100).toLocaleString('fr-FR')} unités)`); } } catch (e) { console.error('[cTrader] fermeture partielle', e.message); } };
+          if (!aTP1 && fav >= 1) await partiel(0.2, 'olv_p1');
+          if (!aTP2 && fav >= 3) await partiel(0.5, 'olv_p2');
+          const e1 = parti('tp1') || (!aTP1 && fav >= 1), e2 = parti('tp2') || (!aTP2 && fav >= 3);
+          const niveau = e2 ? rec.entree + dir * 2 * R : e1 ? rec.entree : null;
           if (niveau == null || (rec.stop_compte != null && dir * (niveau - rec.stop_compte) <= 0)) continue;
           for (const p of vivantes) if (p.stopLoss == null || dir * (niveau - p.stopLoss) > 0) { try { await CT.amendSL(c, A.compte, p.positionId, +niveau.toFixed(5), p.takeProfit); } catch (e) { console.error('[cTrader] gestion olv3', e.message); } }
           rec.stop_compte = niveau; rec.stop_actuel = rec.stop_actuel ?? niveau;
-          out.push(`${A.nom} : ${rec.symbole} ${parti('tp2') ? '3R atteint, stop à +2R' : '1R atteint, stop au break-even'} (${+niveau.toFixed(5)})`); } }
+          out.push(`${A.nom} : ${rec.symbole} ${e2 ? '3R atteint, stop à +2R' : '1R atteint, stop au break-even'} (${+niveau.toFixed(5)})`); } }
       if (s !== 'fermer' && !proche.length) continue;
       /* le soir : tout ; avant une annonce : seulement les actifs concernés par la devise de l'annonce */
       const recs = L.filter(r => String(r.compte) === String(A.compte) && !r.ferme), visé = r => s === 'fermer' || proche.some(a => ((CURS || {})[r.symbole] || []).includes(a.cur));
