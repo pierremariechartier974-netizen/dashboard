@@ -600,5 +600,67 @@
   "annonces": [],
   "fin_veille": 1797458400000,
   "eurusd": 1.06689
+ },
+ {
+  "cle": "GER40|-1|24975.1",
+  "t": 1797450325442,
+  "symbole": "GER40",
+  "sens": "VENTE",
+  "zone": [
+   24975.1,
+   25063.7
+  ],
+  "stop": 25072.9,
+  "epic": "DE40",
+  "etoiles": 4,
+  "variables": {
+   "vpin_eleve": 0,
+   "flux_aligne": 0,
+   "flux_contre": 0,
+   "zone_h4": 0,
+   "zone_h1_h4": 0,
+   "zone_fraiche": 0,
+   "zone_fvg": 0,
+   "zone_fib": 1,
+   "htf_aligne": 1,
+   "htf_contre": 0,
+   "ema50_h1_aligne": 1,
+   "ema200_h1_aligne": 1,
+   "inter_aligne": 0,
+   "inter_contre": 0,
+   "biais_macro_aligne": 1,
+   "gamma_confluence": 0,
+   "achat": 0,
+   "zone_flip": 0
+  },
+  "obstacles": [
+   {
+    "p": 24906.5,
+    "n": "demand H1",
+    "zone": 1,
+    "majeur": false
+   },
+   {
+    "p": 24894.8,
+    "n": "PDL"
+   },
+   {
+    "p": 24890.5,
+    "n": "PWL"
+   },
+   {
+    "p": 24819,
+    "n": "AL"
+   },
+   {
+    "p": 24954.2,
+    "n": "demand M15",
+    "zone": 1,
+    "majeur": false
+   }
+  ],
+  "annonces": [],
+  "fin_veille": 1797458400000,
+  "eurusd": 1.06678
  }
 ]
