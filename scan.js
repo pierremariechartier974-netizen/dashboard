@@ -169,6 +169,23 @@ function kzSecurite(msgs, moves) {
   }
 }
 
+/* 16/12 (Pierre) : une zone écartée juste avant une kill zone (refus de la veille, ou trade sorti au break-even par la sécurité kill zone)
+   redevient disponible dès que la kill zone a commencé : son épisode est effacé, la prochaine visite du prix relance une veille complète
+   (nouvelle confirmation M15 exigée). Fenêtre : 4 h après le refus ou la sortie, zone non cassée. */
+function kzReprises(msgs) {
+  if (kzAvant30(now) || ENGINE.killzones(now).avant) return;
+  const cand = [], D = path.join(DIR, 'zones_kz');
+  if (fs.existsSync(D)) for (const f of fs.readdirSync(D)) { const F = path.join(D, f); try { const r = JSON.parse(fs.readFileSync(F, 'utf8')); fs.unlinkSync(F); if (r.zone && now - r.t < 4 * 36e5) cand.push(r); } catch (e) { try { fs.unlinkSync(F); } catch (_) { } } }
+  for (const h of hist) if (h.statut === 'clos' && h.kz_be_t && !h.kz_libere && h.zone && now - (h.clos_le || 0) < 4 * 36e5 && (h.r || 0) > -0.2) { h.kz_libere = now; cand.push({ symbole: h.symbole, sens: h.sens, zone: h.zone, motif: 'be' }); }
+  for (const c of cand) {
+    const A = IN.actifs[c.symbole], X = A ? sdFor(c.symbole) : null, a = X && X.sd ? X.sd.atr : 0, [lo, hi] = c.zone, dem = c.sens === 'ACHAT', P = X ? X.P : null;
+    if (P != null && (dem ? P < lo - 0.1 * a : P > hi + 0.1 * a)) continue; /* zone cassée entre-temps : rien à reprendre */
+    let n = 0; for (const k of Object.keys(ETAT)) { const p = k.split('|'); if ((p[0] === 'ep' || p[0] === 're') && p[1] === c.symbole && +p[3] <= hi + 0.1 * a && +p[4] >= lo - 0.1 * a) { delete ETAT[k]; n++; } }
+    const d = X ? X.d : 2;
+    msgs.push(`🔁 ${CFG[c.symbole] ? CFG[c.symbole].name : c.symbole} : kill zone ouverte, la zone ${dem ? 'd\'achat' : 'de vente'} ${fmt(lo, d)}–${fmt(hi, d)} ${c.motif === 'be' ? '(trade sorti au break-even avant la kill zone)' : '(écartée juste avant la kill zone)'} est de nouveau surveillée : nouvelle entrée si le prix y revient et confirme.`);
+  }
+}
+
 /* ---------- canaux Telegram suivis (Olinvest, Kasper, Quantis) : confluences, jamais exécutés ---------- */
 const CANAUX_BRUT = (() => { try { return JSON.parse(fs.readFileSync('/tmp/canaux.json', 'utf8')); } catch (e) { return []; } })();
 /* niveaux incohérents avec le prix (faute de frappe du canal, ex. 66200 au lieu de 46200 sur le BTC) : le message est écarté et signalé */
@@ -374,7 +391,7 @@ function zoneAlerts(msgs, status) {
       else if (dem ? P < lo - 0.1 * a : P > hi + 0.1 * a) ETAT[k].sortie = now, ETAT[k].issue = 'cassée';
       /* trade de cette zone stoppé alors que la zone n'est pas cassée : on la réarme UNE fois pour une 2e entrée (nouvelle veille M1) */
       if (!ETAT[k] || ETAT[k].sortie) continue;
-      const stoppe = hist.find(h => h.symbole === sym && h.statut === 'clos' && h.issue === 'stop' && (h.clos_le || 0) > ETAT[k].entree && h.zone && h.zone[0] <= hi + 0.1 * a && h.zone[1] >= lo - 0.1 * a);
+      const stoppe = hist.find(h => h.symbole === sym && h.statut === 'clos' && h.issue === 'stop' && !h.kz_be_t && (h.clos_le || 0) > ETAT[k].entree && h.zone && h.zone[0] <= hi + 0.1 * a && h.zone[1] >= lo - 0.1 * a);
       const dejaRearme = Object.keys(ETAT).some(r => { const q = r.split('|'); return q[0] === 're' && q[1] === sym && q[2] === p[2] && +q[3] <= hi + 0.1 * a && +q[4] >= lo - 0.1 * a; });
       if (stoppe && !dejaRearme) { ETAT[`re|${sym}|${p[2]}|${p[3]}|${p[4]}`] = { t: now }; delete ETAT[k];
         msgs.push(`↩️ ${C.name} : le trade de la ${p[2]} ${fmt(lo, d)}–${fmt(hi, d)} a été stoppé, mais la zone n'est pas cassée. Zone désormais mitigée : 2e entrée (une seule) UNIQUEMENT si tout est aligné (5/5, sens H4, intermarché, EMA200), avec une nouvelle confirmation M1.`); }
@@ -526,6 +543,7 @@ async function modeTV() {
   }
   if (IN.setups === false) for (const sym of IN.actifs_scannes || []) status.actifs[sym] = 'zones seulement (pas de signaux automatiques à cette heure)';
   try { briefing(msgs); } catch (e) { console.error('[briefing]', e.message); }
+  try { kzReprises(msgs); } catch (e) { console.error('[kill zone reprise]', e.message); }
   try { zoneAlerts(msgs, status); } catch (e) { console.error('[zones]', e.message); }
   try { openings(msgs); } catch (e) { console.error('[opening]', e.message); }
   for (const k of Object.keys(ETAT)) if (now - (Object.values(ETAT[k]).find(v => typeof v === 'number') || ETAT[k]) > 7 * 864e5) delete ETAT[k];

@@ -56,7 +56,7 @@ async function examiner(Z, now) {
   /* filtres au moment du contact (comme le backtest : un contact refusé ne se rattrape pas) */
   const h = new Date(now).getUTCHours(), SA = (RULES.entree || {}).sans_asie_utc || [0, 7];
   if (h >= SA[0] && h < SA[1]) return fini('contact en session asiatique');
-  const kz = ENGINE.killzones(now).avant; if (kz) return fini(`kill zone de ${kz.nom} dans ${kz.dans} min`);
+  const kz = ENGINE.killzones(now).avant; if (kz) { console.log(`[limite] ${sym} ${Z.sens} ${lo}–${hi} : kill zone de ${kz.nom} dans ${kz.dans} min, contact remis à l'ouverture`); return null; } /* 16/12 : zone reprise dès l'ouverture de la kill zone */
   const ann = (Z.annonces || []).find(a => now >= a - 60 * 6e4 && now <= a + 30 * 6e4); if (ann) return fini(`annonce forte à ${heureR(ann)}`);
   const V = Z.variables || {}, inverse = ETAT.ouverts.some(o => o.symbole === sym && o.dir !== dir);
   if (V.htf_contre && RULES.contre_tendance === false) return fini('contre-tendance coupée');
@@ -91,7 +91,7 @@ async function examiner(Z, now) {
     if (!reessai) break;
   }
   if (!jambes.length) return fini('ordres refusés');
-  const e = jambes[0].niveau, tr = { id: Z.cle + '|' + Z.t, symbole: sym, epic: Z.epic, sens: Z.sens, dir, t: now, e, sl: stop, stop, R: Math.abs(e - stop), cibles: CIB, k: 0,
+  const e = jambes[0].niveau, tr = { reprise: !!(ETAT.reprises || {})[Z.cle + '|' + Z.t], id: Z.cle + '|' + Z.t, symbole: sym, epic: Z.epic, sens: Z.sens, dir, t: now, e, sl: stop, stop, R: Math.abs(e - stop), cibles: CIB, k: 0,
     gestion: contre ? 'contre' : iv ? 'iv' : 'normale', be: false, maxFav: 0, fin: now + 72 * 36e5, jambes, risque: +risque.toFixed(2), zone: Z.zone, raisons };
   ETAT.ouverts.push(tr); ETAT.zones[tr.id] = { t: now, issue: 'trade' };
   const G = tr.gestion === 'contre' ? `50 % à 1R (${fmt(e + dir * tr.R, sym)}) + break-even, reste à ${fmt(CIB[0], sym)}` : tr.gestion === 'iv' ? `volatilité implicite haute : break-even à 1R, tout à 3R (${fmt(e + dir * 3 * tr.R, sym)})` : `25 % à 2R (${fmt(e + dir * 2 * tr.R, sym)}), break-even à 1,5R, le reste suit les cibles : ${CIB.map(p => fmt(p, sym)).join(' · ')}`;
@@ -117,7 +117,7 @@ async function gerer(now) {
     const beR = tr.gestion === 'normale' ? (RULES.be_r || 1.5) : 1;
     const kzS = kzAvant30(now), cur = tr.dir * (prix - tr.e) / R;
     if (kzS && cur >= 1 && !tr.kz_tp1) { const j1 = tr.jambes.find(j => j.nom === 'TP1' && !j.ferme); tr.kz_tp1 = true; if (j1) { try { await CAP.fermer(j1.dealId); j1.ferme = now; j1.sortie = prix; await tg(`⏰ ${tr.symbole} ${tr.sens} à ${cur.toFixed(1)}R, kill zone de ${kzS} dans moins de 30 min : TP1 encaissé maintenant.`); } catch (e) { } } }
-    if (!tr.be && ((kzS && cur >= 0.3) || tr.maxFav >= beR || (tr.gestion === 'contre' && tr.jambes.some(j => j.nom === 'TP1' && j.ferme)))) { niveau = tr.e + tr.dir * 1.1 * Math.abs(mk.offer - mk.bid); tr.be = true; if (kzS && tr.maxFav < beR) await tg(`⏰ ${tr.symbole} ${tr.sens} en gain, kill zone de ${kzS} dans moins de 30 min : stop au break-even.`); }
+    if (!tr.be && ((kzS && cur >= 0.3) || tr.maxFav >= beR || (tr.gestion === 'contre' && tr.jambes.some(j => j.nom === 'TP1' && j.ferme)))) { niveau = tr.e + tr.dir * 1.1 * Math.abs(mk.offer - mk.bid); tr.be = true; if (kzS && tr.maxFav < beR) tr.kz_be = now; if (kzS && tr.maxFav < beR) await tg(`⏰ ${tr.symbole} ${tr.sens} en gain, kill zone de ${kzS} dans moins de 30 min : stop au break-even.`); }
     if (tr.gestion === 'normale') while (tr.k < tr.cibles.length && tr.dir * (ext - tr.cibles[tr.k]) >= 0) { const nv = tr.k === 0 ? tr.e + tr.dir * R : tr.cibles[tr.k - 1]; if (niveau == null || tr.dir * (nv - niveau) > 0) niveau = nv; tr.k++; }
     if (niveau != null && tr.dir * (niveau - tr.stop) > 0 && ouvertes.length) {
       for (const j of ouvertes) { try { await CAP.stopAuPrix(j.dealId, +niveau.toFixed(d), j.tp ?? undefined, j.garanti); } catch (e) {
@@ -129,6 +129,7 @@ async function gerer(now) {
     if (tr.jambes.every(j => j.ferme)) {
       const tot = tr.jambes.reduce((a, j) => a + j.taille, 0), r = tr.jambes.reduce((a, j) => a + j.taille / tot * tr.dir * (j.sortie - tr.e) / R, 0);
       const fin = { ...tr, clos: now, r: +r.toFixed(2), usd: +(r * tr.risque).toFixed(2) }; JOURNAL.push(fin); ETAT.ouverts = ETAT.ouverts.filter(x => x !== tr);
+      if (tr.kz_be && !tr.reprise && r > -0.2) { delete ETAT.zones[tr.id]; (ETAT.reprises = ETAT.reprises || {})[tr.id] = now; await tg(`🔁 ${tr.symbole} ${tr.sens} sorti au break-even avant la kill zone : la zone reste surveillée, nouvelle entrée au prochain contact.`); } /* 16/12 */
       const acc = await CAP.compte(), T = JOURNAL.reduce((a, x) => a + x.r, 0);
       await tg(`🏁 ${tr.symbole} ${tr.sens} ${fmt(tr.e, tr.symbole)} clôturé : ${r >= 0 ? '+' : ''}${r.toFixed(2)}R (estimation ; plus loin atteint ${tr.maxFav.toFixed(1)}R)\nModule : ${JOURNAL.length} trade(s), total ${T >= 0 ? '+' : ''}${T.toFixed(1)}R · solde du compte ${acc.solde.toFixed(0)} $`);
       sauver(`clôture ${tr.symbole} ${r.toFixed(2)}R`);
@@ -156,5 +157,6 @@ async function gerer(now) {
   }
   /* ménage : zones traitées de plus de 3 jours */
   for (const [k, v] of Object.entries(ETAT.zones)) if (Date.now() - v.t > 3 * 864e5) delete ETAT.zones[k];
+  for (const [k, v] of Object.entries(ETAT.reprises || {})) if (Date.now() - v > 3 * 864e5) delete ETAT.reprises[k];
   sauver('fin de boucle');
 })();
