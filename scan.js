@@ -103,7 +103,16 @@ function trackSuivi(s) {
   let st = 0, sl = s.stop_initial, ev = null, r = null, msg = null;
   const BE = s.be_r || 1;
   const niveau = k => k === 0 ? s.stop_initial : k === 1 ? s.entree : k === 2 ? s.entree + dir * R : C[k - 3].p;
+  /* 16/12 (Pierre, backtest 2 ans) : sortie sur retournement — une fois +1R atteint, rejet M15 sur une zone SDO opposée (au-delà de l'entrée)
+     puis clôture M15 au-delà de l'extrême de ce rejet → on ferme tout ce qui reste (démo et Alpine) au lieu de laisser le stop suiveur */
+  let OPP = s.zones_opp; if (!OPP) { try { const X = sdFor(s.symbole); OPP = X && X.sd ? X.sd.zones.filter(z => (z.type === 'demand') !== (dir > 0) && (dir > 0 ? z.lo > s.entree : z.hi < s.entree)).map(z => ({ lo: z.lo, hi: z.hi, tf: z.tf })) : []; } catch (e) { OPP = []; } s.zones_opp = OPP; }
+  let mf = 0, m15 = null, rjz = null;
   for (const b of B) {
+    mf = Math.max(mf, dir * ((dir > 0 ? b.h : b.l) - s.entree) / R);
+    { const q = Math.floor(b.t / 9e5) * 9e5; if (!m15 || m15.t !== q) m15 = { t: q, o: b.o, h: b.h, l: b.l, c: b.c }; else { m15.h = Math.max(m15.h, b.h); m15.l = Math.min(m15.l, b.l); m15.c = b.c; }
+      if ((b.t + 3e5) % 9e5 === 0 && mf >= 1 && OPP.length) { const c = m15;
+        if (rjz && (dir > 0 ? c.c < rjz.l : c.c > rjz.h)) { if (!touche(b, sl)) { r = (c.c - s.entree) * dir / R; ev = `retournement : rejet M15 confirmé sur la zone ${rjz.z.tf} ${fmt(rjz.z.lo, IN.actifs[s.symbole].decimales || 2)}–${fmt(rjz.z.hi, IN.actifs[s.symbole].decimales || 2)}, position fermée`; s.retournement = true; break; } }
+        else if (!rjz) { const z = OPP.find(z => dir > 0 ? c.h >= z.lo && c.c < z.lo && c.c < c.o : c.l <= z.hi && c.c > z.hi && c.c > c.o); if (z) rjz = { l: c.l, h: c.h, z }; } } }
     if (s.geo_be_t && b.t >= s.geo_be_t && st < 1) { st = 1; sl = niveau(1); }
     if (touche(b, sl)) { r = (sl - s.entree) * dir / R; ev = st === 0 ? 'stop' : st === 1 ? 'break-even' : `stop suiveur après la cible ${st - 1}`; break; }
     if (st < 1 && hit(b, s.entree + dir * BE * R)) { st = 1; sl = niveau(1); msg = `${String(BE).replace('.', ',')}R atteint : stop au break-even`; }

@@ -471,5 +471,6 @@
   "note_asie": "15/12 : session asiatique rouverte pour l'or et l'EUR/USD (backtest 2 ans conditions réelles : Asie +0,31R/trade, or +0,21R, EUR/USD +1,47R sur peu de trades ; DAX négatif, BTC négatif en 2026). Garde-fou : refermer si les trades d'Asie font moins de 0R après 15 trades."
  },
  "obstacle_test_demo": true,
- "_obstacle_test_demo": "15/12 (demande de Pierre) : trades avec obstacle majeur avant 2R pris sur la démo « Account » seulement (jamais Alpine) pour mesurer l'impact ; bilan chaque samedi"
+ "_obstacle_test_demo": "15/12 (demande de Pierre) : trades avec obstacle majeur avant 2R pris sur la démo « Account » seulement (jamais Alpine) pour mesurer l'impact ; bilan chaque samedi",
+ "sortie_retournement": "16/12 : après +1R, rejet M15 confirmé sur une zone SDO opposée → fermeture du reste (backtest 2 ans : démo +47,1 → +48,3 %, creux −8,9 → −8,0 % ; Alpine +31,8 → +33,3 %) ; cassure M15 et stagnation 12 h testées et rejetées"
 }
