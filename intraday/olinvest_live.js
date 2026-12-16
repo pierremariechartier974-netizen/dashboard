@@ -5,7 +5,7 @@
    - zone M15 ou M30 touchée pour la 1re fois dans l'heure, et zones de ≥ 3 unités de temps (M5, M15, M30, H1) alignées sur le plus haut / bas des 10 dernières minutes ;
    - déclencheur : bougie M1 de retournement (clôture sous le plus bas précédent pour une vente, au-dessus du plus haut pour un achat) ;
    - stop 5 $ (doit rester au-delà du plus haut / bas des 10 min + 0,3 $), risque 1 % ;
-   - gestion : 20 % fermés à 1R + stop au BE (spread compris), 50 % fermés à 5R, le reste jusqu'au prochain mur (zone H1/M30 opposée ou plus haut / bas de la veille, au-delà de 5R) ou 8 h ;
+   - gestion : 20 % fermés à 1R + stop au BE (spread compris), 50 % fermés au TP2 dynamique (juste avant le 1er obstacle entre 2R et 5R, sinon 4R ; stop du reste à +2R dès 3R — 16/12), le reste jusqu'au mur suivant ou 8 h ;
    - pas d'entrée d'1 h avant à 15 min après une annonce forte en USD (30 min après la Fed), 6 trades / jour maxi, arrêt du jour à −3 %.
    Tourne en boucle (~5 h 40) puis le workflow se relance. */
 const fs = require('fs'), path = require('path'), { execSync } = require('child_process');
@@ -92,15 +92,19 @@ async function entrer(s, now) {
   /* garde-fous : compte démo Test Olinvest uniquement */
   const acc = await CAP.compte();
   if (!CAP.estDemo() || String(acc.id) !== String(C.capital_compte_id)) { await tg(`⛔ Refus : le compte actif n'est pas Test Olinvest (${acc.id}). Aucun ordre passé.`); return null; }
-  let D = DIST, mk, px, risque, T, t1, t2, t3, sl, r1, r5, mur, jambes = [];
+  let D = DIST, mk, px, risque, T, t1, t2, t3, sl, r1, r5, mur, tp2R = C.gestion.r2, jambes = [];
   for (let essai = 0; essai < 2; essai++) { let reessai = false;
   mk = await CAP.marche(epic); px = s.dir > 0 ? mk.offer : mk.bid; risque = acc.solde * (C.risque_pct || 1) / 100;
   T = await CAP.taille(epic, risque, D + (mk.prime || 0), 1); if (!(T.taille >= T.min)) return refus(`taille trop petite (${T.taille})`);
   const pas = T.step || T.min, arr = x => +(Math.floor(x / pas + 1e-9) * pas).toFixed(6);
   t1 = arr(T.taille * C.gestion.p1); t2 = arr(T.taille * C.gestion.p2); t3 = +(T.taille - t1 - t2).toFixed(6);
   if (t1 < T.min || t3 < T.min) { t1 = 0; t2 = arr(T.taille * 0.6); t3 = +(T.taille - t2).toFixed(6); } /* trop petit pour 3 morceaux : 60 % / 40 % */
-  sl = +(px - s.dir * D).toFixed(2), r1 = +(px + s.dir * D).toFixed(2), r5 = +(px + s.dir * C.gestion.r2 * D).toFixed(2);
-  mur = s.murs.find(m => Math.abs(m - px) >= C.gestion.r2 * D);
+  /* 16/12 (Pierre) : TP2 dynamique entre 3R et 5R au lieu de 5R fixe — juste avant le 1er obstacle (mur H1/M30, plus haut/bas des jours
+     précédents) situé entre 2R et 5R ; sans obstacle, 4R. Le reste vise l'obstacle suivant. */
+  const dR = m => Math.abs(m - px) / D, obst = s.murs.filter(m => s.dir * (m - px) > 0).sort((a, b) => dR(a) - dR(b)), o1 = obst.find(m => dR(m) >= 2 && dR(m) <= 5);
+  tp2R = o1 != null ? Math.max(1.9, Math.min(5, +(dR(o1) - 0.1).toFixed(2))) : (C.gestion.tp2_defaut || 4);
+  sl = +(px - s.dir * D).toFixed(2), r1 = +(px + s.dir * D).toFixed(2), r5 = +(px + s.dir * tp2R * D).toFixed(2);
+  mur = obst.find(m => dR(m) >= tp2R + 0.5);
   jambes = [];
   for (const [part, taille, tp, nom] of [[C.gestion.p1, t1, r1, '1R'], [C.gestion.p2, t2, r5, '5R'], [1 - C.gestion.p1 - C.gestion.p2, t3, mur ? +mur.toFixed(2) : undefined, mur ? 'mur' : 'libre']]) {
     if (!(taille > 0)) continue;
@@ -116,9 +120,9 @@ async function entrer(s, now) {
   }
     if (!reessai) break; }
   if (!jambes.length) return null;
-  const e = jambes[0].niveau, tr = { id: `${s.t}|${sens}`, t: now, sens, dir: s.dir, e, sl, r1, r5, mur: mur ?? null, fin: now + 8 * 36e5, jambes, be: false, tp5: false, maxFav: 0, zone: s.zone, nconf: s.nconf, risque: +risque.toFixed(2), taille: T.taille, spread: mk.spread, R: D };
+  const e = jambes[0].niveau, tr = { id: `${s.t}|${sens}`, t: now, sens, dir: s.dir, e, sl, r1, r5, tp2R, mur: mur ?? null, fin: now + 8 * 36e5, jambes, be: false, tp5: false, maxFav: 0, zone: s.zone, nconf: s.nconf, risque: +risque.toFixed(2), taille: T.taille, spread: mk.spread, R: D };
   ETAT.ouverts.push(tr); ETAT.zones_prises[cleZ] = now; ETAT.derniere_entree = now;
-  await tg(`${s.dir < 0 ? '🔴 VENTE' : '🔵 ACHAT'} OR à ${fmt(e)} (${heureR(now)})\nZone ${s.zone.tf} ${s.zone.type === 'supply' ? 'd\'offre' : 'de demande'} ${fmt(s.zone.lo)}–${fmt(s.zone.hi)} touchée pour la 1re fois · ${s.nconf} unités de temps alignées\n⛔ Stop ${fmt(sl)} (${fmt(D)} $${D > DIST ? ', minimum Capital.com' : ''}) · risque ${fmt(risque)} $ (${C.risque_pct} %) · ${T.taille} unités\n✅ ${Math.round(C.gestion.p1 * 100)} % à 1R : ${fmt(r1)} puis stop au BE\n✅ ${Math.round(C.gestion.p2 * 100)} % à 5R : ${fmt(r5)}\n🏃 reste : ${mur ? `jusqu'au mur ${fmt(mur)} (${(Math.abs(mur - e) / DIST).toFixed(1)}R)` : 'sans mur au-delà de 5R → fermeture au bout de 8 h'}`);
+  await tg(`${s.dir < 0 ? '🔴 VENTE' : '🔵 ACHAT'} OR à ${fmt(e)} (${heureR(now)})\nZone ${s.zone.tf} ${s.zone.type === 'supply' ? 'd\'offre' : 'de demande'} ${fmt(s.zone.lo)}–${fmt(s.zone.hi)} touchée pour la 1re fois · ${s.nconf} unités de temps alignées\n⛔ Stop ${fmt(sl)} (${fmt(D)} $${D > DIST ? ', minimum Capital.com' : ''}) · risque ${fmt(risque)} $ (${C.risque_pct} %) · ${T.taille} unités\n✅ ${Math.round(C.gestion.p1 * 100)} % à 1R : ${fmt(r1)} puis stop au BE\n✅ ${Math.round(C.gestion.p2 * 100)} % au TP2 ${String(tp2R).replace('.', ',')}R : ${fmt(r5)} (${tp2R === (C.gestion.tp2_defaut || 4) ? 'pas d\'obstacle avant 5R' : 'juste avant l\'obstacle'}) · stop du reste à +2R dès 3R\n🏃 reste : ${mur ? `jusqu'au mur ${fmt(mur)} (${(Math.abs(mur - e) / D).toFixed(1)}R)` : 'sans mur au-delà → fermeture au bout de 8 h'}`);
   sauver(`entrée ${sens} ${fmt(e)}`);
   return tr;
 }
@@ -141,14 +145,19 @@ async function gerer(now, M1) {
       if (ouvertes.every(j => j.stop === be)) { tr.be = be; await tg(`✅ OR ${tr.sens} ${fmt(tr.e)} : 1R atteint, ${Math.round(C.gestion.p1 * 100)} % encaissés, stop au BE ${fmt(be)}`); sauver('BE'); }
       else if (!tr.be_partiel) { tr.be_partiel = true; await tg(`✅ OR ${tr.sens} ${fmt(tr.e)} : 1R atteint, ${Math.round(C.gestion.p1 * 100)} % encaissés. Capital.com refuse un stop si proche : stop avancé à ${fmt(place)}, BE à ${fmt(be)} dès que le prix s'éloigne`); sauver('BE partiel'); }
     }
-    if (!tr.tp5 && tr.maxFav >= C.gestion.r2) { tr.tp5 = true; await tg(`🔥 OR ${tr.sens} ${fmt(tr.e)} : 5R atteint, ${Math.round(C.gestion.p2 * 100)} % encaissés${tr.mur ? `, le reste vise le mur ${fmt(tr.mur)}` : ', le reste court (8 h maxi)'}`); sauver('5R'); }
+    /* à partir de 3R (ou au TP2), le reste est protégé : stop à +2R (16/12, pour ne plus rendre un beau gain jusqu'au BE) */
+    const T2 = tr.tp2R || C.gestion.r2;
+    if (!tr.lock2 && ouvertes.length && tr.maxFav >= Math.min(3, T2)) { const lv = +(tr.e + tr.dir * Math.min(2, T2 - 1) * R).toFixed(2);
+      for (const j of ouvertes) { try { await CAP.stopAuPrix(j.dealId, lv, j.tp ?? undefined, j.garanti); } catch (e) { console.error('[+2R]', e.message); } }
+      tr.lock2 = lv; await tg(`🔒 OR ${tr.sens} ${fmt(tr.e)} : ${Math.min(3, T2).toFixed(1).replace('.', ',')}R atteint, stop du reste remonté à +${String(Math.min(2, +(T2 - 1).toFixed(1))).replace('.', ',')}R (${fmt(lv)})`); sauver('+2R'); }
+    if (!tr.tp5 && tr.maxFav >= T2) { tr.tp5 = true; await tg(`🔥 OR ${tr.sens} ${fmt(tr.e)} : TP2 ${String(T2).replace('.', ',')}R atteint, ${Math.round(C.gestion.p2 * 100)} % encaissés${tr.mur ? `, le reste vise le mur ${fmt(tr.mur)}` : ', le reste court (8 h maxi)'}`); sauver('5R'); }
     if (now >= tr.fin && ouvertes.length) { for (const j of ouvertes) { try { await CAP.fermer(j.dealId); j.ferme = now; j.prix_sortie = prix; } catch (e) { } } await tg(`⏱️ OR ${tr.sens} ${fmt(tr.e)} : 8 h écoulées, le reste est fermé à ${fmt(prix)}`); }
     if (tr.jambes.every(j => j.ferme)) {
       /* résultat en R (estimation à partir des niveaux) */
       let r = 0; for (const j of tr.jambes) { let rj;
         if (j.nom === '1R') rj = tr.maxFav >= 1 ? 1 : -1;
-        else if (j.nom === '5R') rj = tr.maxFav >= C.gestion.r2 ? C.gestion.r2 : tr.be ? 0 : -1;
-        else rj = tr.mur && tr.maxFav >= Math.abs(tr.mur - tr.e) / R ? Math.abs(tr.mur - tr.e) / R : j.ferme >= tr.fin ? tr.dir * (j.prix_sortie - tr.e) / R : tr.be ? 0 : -1;
+        else if (j.nom === '5R') rj = tr.maxFav >= (tr.tp2R || C.gestion.r2) ? (tr.tp2R || C.gestion.r2) : tr.lock2 ? Math.min(2, (tr.tp2R || 5) - 1) : tr.be ? 0 : -1;
+        else rj = tr.mur && tr.maxFav >= Math.abs(tr.mur - tr.e) / R ? Math.abs(tr.mur - tr.e) / R : j.ferme >= tr.fin ? tr.dir * (j.prix_sortie - tr.e) / R : tr.lock2 ? Math.min(2, (tr.tp2R || 5) - 1) : tr.be ? 0 : -1;
         r += j.part * rj; }
       const fin = { ...tr, clos: now, r: +r.toFixed(2) }; JOURNAL.push(fin); ETAT.ouverts = ETAT.ouverts.filter(x => x !== tr);
       const CORR = lire(path.join('signals', 'intraday_corrections.json'), {}), tot = JOURNAL.reduce((a, x) => a + (CORR[x.id] ? CORR[x.id].r : x.r), 0); let solde = ''; try { solde = ` · solde du compte ${fmt((await CAP.compte()).solde)} $`; } catch (e) { }
