@@ -1,1 +1,27 @@
-[]
+[
+ {
+  "compte": 49822512,
+  "nom": "Alpine Standard 5k",
+  "cle": "2026-12-16|londres|XAUUSD",
+  "signal_t": 1797410700000,
+  "t": 1797410722547,
+  "symbole": "XAUUSD",
+  "sens": "VENTE",
+  "symbole_ct": "XAUUSD",
+  "symbolId": 41,
+  "entree": 3666.84,
+  "stop": 3679.21,
+  "label": "SDO-1797410700000",
+  "legs": [
+   {
+    "positionId": 456455,
+    "volume": 400,
+    "role": "reste",
+    "prix": 3666.1
+   }
+  ],
+  "risque_usd": 51.03,
+  "risque_pct": 1,
+  "solde": 5102.51
+ }
+]

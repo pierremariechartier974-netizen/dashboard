@@ -1,0 +1,144 @@
+{
+ "cle": "2026-12-16|londres|XAUUSD",
+ "type": "OR",
+ "t": 1797410700000,
+ "symbole": "XAUUSD",
+ "sens": "VENTE",
+ "entree": 3666.84,
+ "stop": 3679.21,
+ "tp1": 3654.47,
+ "tp2": 3629.73,
+ "tp3": 3629.73,
+ "cible3": "extension de l'OR",
+ "lots": 0.04,
+ "zone": [
+  3673.83,
+  3675.6
+ ],
+ "fvg": null,
+ "decalage": 0,
+ "confirmations": [
+  "OPR (ouverture de Londres) : impulsion baissière",
+  "Retour au 50 % (3 674,18)"
+ ],
+ "fenetre": "ouverture de Londres",
+ "statut": "ouvert",
+ "etapes": 0,
+ "v": 10,
+ "compte": "Alpine 5 000 $",
+ "usd": 50,
+ "fin_veille": 1797418800000,
+ "source": "Capital.com",
+ "epic": "GOLD",
+ "liq": [
+  {
+   "name": "PDH",
+   "p": 3726.74
+  },
+  {
+   "name": "PDL",
+   "p": 3656.72
+  },
+  {
+   "name": "PWH",
+   "p": 3854.39
+  },
+  {
+   "name": "PWL",
+   "p": 3641.43
+  },
+  {
+   "name": "AH",
+   "p": 3704.27
+  },
+  {
+   "name": "AL",
+   "p": 3670.62
+  },
+  {
+   "name": "EQL",
+   "p": 3652.59
+  }
+ ],
+ "atr": 14.829501087931645,
+ "obstacles": [
+  {
+   "p": 3617.89,
+   "n": "demand H1",
+   "zone": 1,
+   "majeur": false
+  },
+  {
+   "p": 3603.6,
+   "n": "demand H4",
+   "zone": 1,
+   "majeur": true
+  },
+  {
+   "p": 3656.72,
+   "n": "PDL"
+  },
+  {
+   "p": 3641.43,
+   "n": "PWL"
+  },
+  {
+   "p": 3670.62,
+   "n": "AL"
+  },
+  {
+   "p": 3652.59,
+   "n": "EQL"
+  },
+  {
+   "p": 3633.21,
+   "n": "mur gamma S1"
+  },
+  {
+   "p": 3585.44,
+   "n": "mur gamma S2"
+  },
+  {
+   "p": 3469.84,
+   "n": "mur gamma S3"
+  },
+  {
+   "p": 3667.04,
+   "n": "demand M15",
+   "zone": 1,
+   "majeur": false
+  },
+  {
+   "p": 3660.07,
+   "n": "demand M15",
+   "zone": 1,
+   "majeur": false
+  }
+ ],
+ "eurusd": 1.074,
+ "gestion": "suivi",
+ "be_r": 1,
+ "cibles": [
+  {
+   "p": 3629.73,
+   "n": "sortie complète (IV haute)",
+   "rr": 3
+  }
+ ],
+ "risque_facteur": 1,
+ "frais": {
+  "spread": 0.5,
+  "prime": 1.177,
+  "r": 0.095
+ },
+ "iv_haute": {
+  "iv": 30.579999923706055,
+  "mediane": 24.43000030517578
+ },
+ "t_potentiel": 1797409223776,
+ "confirme": {
+  "m1": true,
+  "m3": false,
+  "m5": false
+ }
+}

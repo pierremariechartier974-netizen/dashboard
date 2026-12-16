@@ -314,5 +314,32 @@
    "nuits": 0,
    "frais_nuit": 0
   }
+ },
+ {
+  "cle": "2026-12-16|londres|XAUUSD",
+  "signal_t": 1797410700000,
+  "t": 1797410720454,
+  "symbole": "XAUUSD",
+  "sens": "VENTE",
+  "broker": "capital",
+  "compte": "334380963688952094",
+  "epic": "GOLD",
+  "entree_prevue": 3666.84,
+  "prix": 3665.65,
+  "stop": 3679.21,
+  "stop_signal": 3679.21,
+  "tp": 3629.73,
+  "taille": 33.73,
+  "dealId": "00000000-7b37-c129-04a3-f5b70055311e",
+  "dealReference": "o_c5e199bc-0a88-4225-aa12-86abc67fe503",
+  "garanti": true,
+  "dealIdTP1": null,
+  "tailleTP1": 0,
+  "dealIdTP2": null,
+  "tailleTP2": 0,
+  "risque": 458.73,
+  "devise": "USD",
+  "solde": 49843.69,
+  "notes": []
  }
 ]
