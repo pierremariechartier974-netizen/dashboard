@@ -131,7 +131,7 @@
  "manuelles_alertes": "minimal",
  "_manuelles_alertes": "16/12 (Pierre) : positions manuelles = un seul message au passage de +1R ; restent les alertes de sécurité (sans stop / stop de secours, perte du jour proche de la limite). Mettre 'complet' pour revenir à toutes les alertes.",
  "indicateur_vwap": {
-  "actif": false,
+  "actif": true,
   "capital_compte_id": "334751129740325150",
   "actifs": [
    "XAUUSD",
@@ -145,6 +145,7 @@
    "tp1": "bande",
    "tp2": "bande"
   },
-  "_note": "16/12 : module « indicateur VWAP » (inspiré de Quantis) sur la démo « Test indicateur » uniquement ; gestion : 'bande' = bande intérieure suivante, 'vwap', ou 'XR'"
+  "_note": "16/12 : module « indicateur VWAP » (inspiré de Quantis) sur la démo « Test indicateur » uniquement ; gestion : 'bande' = bande intérieure suivante, 'vwap', ou 'XR'",
+  "_backtest": "16/12 (corrigé) : 3e bande + niveau de la veille + VPIN >= 80e centile, 378 trades en 2 ans, +0,175R/trade, +33 000 $ sur 50 000 $, creux −12,4 % ; TP1 à 1R (+0,06R) et TP1 à 2R (+0,06 à +0,10R) moins bons que la gestion aux bandes"
  }
 }
