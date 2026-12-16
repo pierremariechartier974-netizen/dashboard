@@ -1,22 +1,27 @@
 {
- "le": 1797396961326,
+ "le": 1797399666846,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.56,
+   "pic_couverture": 0.49,
    "reference": "7 j",
-   "titres_6h": 8,
-   "titres_24h": 96,
-   "escalade": 13,
+   "titres_6h": 7,
+   "titres_24h": 97,
+   "escalade": 12,
    "apaisement": 3,
-   "ton": 0.34,
+   "ton": 0.3,
    "sens_probable": 0,
    "titres": [
     {
      "titre": "Oil Holds Near Four-Month Low as Hormuz Flows Remain Resilient - Bloomberg",
      "source": "Bloomberg",
-     "date": "Wed, 16 Dec 2026 03:21:00 GMT"
+     "date": "Wed, 16 Dec 2026 05:04:00 GMT"
+    },
+    {
+     "titre": "Two oil supertankers explode after hitting mines in Strait of Hormuz - GhanaWeb",
+     "source": "GhanaWeb",
+     "date": "Wed, 16 Dec 2026 03:39:20 GMT"
     },
     {
      "titre": "Trump says Iran's seaborne crude oil exports down to 'zero' - Gulf News",
@@ -27,11 +32,6 @@
      "titre": "irgc-claims-two-oil-tankers-disabled-naval-mines-strait-of-hormuz Archives - TV ONE USA",
      "source": "TV ONE USA",
      "date": "Wed, 16 Dec 2026 01:08:20 GMT"
-    },
-    {
-     "titre": "Crude oil slides to four-month lows as global oversupply concerns outweigh Hormuz risks - Seeking Alpha",
-     "source": "Seeking Alpha",
-     "date": "Wed, 16 Dec 2026 00:15:54 GMT"
     }
    ],
    "source": "Google News"
@@ -39,34 +39,34 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.07,
+   "pic_couverture": 1.19,
    "reference": "7 j",
-   "titres_6h": 9,
-   "titres_24h": 60,
-   "escalade": 13,
-   "apaisement": 3,
-   "ton": 0.43,
+   "titres_6h": 10,
+   "titres_24h": 61,
+   "escalade": 14,
+   "apaisement": 5,
+   "ton": 0.35,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "US-Iran de-escalation to ease credit strain: Fitch Ratings - Mettis Global",
+     "source": "Mettis Global",
+     "date": "Wed, 16 Dec 2026 05:05:00 GMT"
+    },
+    {
+     "titre": "Indonesian Gold Smuggling Scheme to the U.S. Uncovered, Customs Losses Near USD 6.6 Million - BigGo Finance",
+     "source": "BigGo Finance",
+     "date": "Wed, 16 Dec 2026 03:55:00 GMT"
+    },
     {
      "titre": "PPP holds public briefing on impeachment - Yonhap News Agency",
      "source": "Yonhap News Agency",
      "date": "Wed, 16 Dec 2026 03:33:45 GMT"
     },
     {
-     "titre": "India pledges $500b for lower US tariffs - Investify",
-     "source": "Investify",
-     "date": "Wed, 16 Dec 2026 02:28:23 GMT"
-    },
-    {
-     "titre": "Gold Slips as Fed Rate-Hike Bets, Firm Dollar Weigh on Bullion - BigGo Finance",
-     "source": "BigGo Finance",
-     "date": "Wed, 16 Dec 2026 02:25:00 GMT"
-    },
-    {
-     "titre": "Japan's Olympic golden couple tie the knot - France 24",
-     "source": "France 24",
-     "date": "Wed, 16 Dec 2026 02:05:27 GMT"
+     "titre": "Vietnam’s ‘Gold Standard’ U.S. Deal: Turning A Tariff Threat Into A Trade Partnership – OpEd - Eurasia Review",
+     "source": "Eurasia Review",
+     "date": "Wed, 16 Dec 2026 02:35:01 GMT"
     }
    ],
    "source": "Google News"
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.33,
+   "pic_couverture": 1.38,
    "reference": "7 j",
-   "titres_6h": 44,
-   "titres_24h": 90,
-   "escalade": 42,
-   "apaisement": 14,
-   "ton": 0.38,
+   "titres_6h": 46,
+   "titres_24h": 92,
+   "escalade": 45,
+   "apaisement": 15,
+   "ton": 0.4,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Tech firms say they busted recruitment campaign for Russia’s war in Ukraine - Al Jazeera",
-     "source": "Al Jazeera",
-     "date": "Wed, 16 Dec 2026 04:31:58 GMT"
+     "titre": "What Trump says his ‘gut’ tells him about how the Ukraine war ends - The i Paper",
+     "source": "The i Paper",
+     "date": "Wed, 16 Dec 2026 05:27:48 GMT"
     },
     {
-     "titre": "‘Gut says Putin wants a deal’: Trump doubts Zelenskyy’s willingness to end Ukraine war, blames Europe aid - The Times of India",
-     "source": "The Times of India",
-     "date": "Wed, 16 Dec 2026 04:30:00 GMT"
+     "titre": "Anthropic, OpenAI, Meta disrupt Russian network recruiting foreigners for Ukraine war - Open Magazine",
+     "source": "Open Magazine",
+     "date": "Wed, 16 Dec 2026 05:27:27 GMT"
     },
     {
-     "titre": "Ukraine-Russia war latest: Trump ends G20 by cosying up to Putin and telling Zelensky to quit - Yahoo News UK",
-     "source": "Yahoo News UK",
-     "date": "Wed, 16 Dec 2026 04:07:00 GMT"
+     "titre": "Russian strikes on Kyiv kill seven, as prisoner exchange in Belarus underway - France 24",
+     "source": "France 24",
+     "date": "Wed, 16 Dec 2026 05:11:29 GMT"
     },
     {
-     "titre": "Rubio describes exchange with Lavrov as 'mostly casual,' stresses need for dialogue to end Ukraine war - A News",
-     "source": "A News",
-     "date": "Wed, 16 Dec 2026 04:04:30 GMT"
+     "titre": "The war on Russian 'shadow fleet' has been pointless - Responsible Statecraft",
+     "source": "Responsible Statecraft",
+     "date": "Wed, 16 Dec 2026 05:05:20 GMT"
     }
    ],
    "source": "Google News"
@@ -109,13 +109,13 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.7,
+   "pic_couverture": 0.6,
    "reference": "7 j",
-   "titres_6h": 7,
-   "titres_24h": 59,
-   "escalade": 7,
-   "apaisement": 2,
-   "ton": 0.24,
+   "titres_6h": 6,
+   "titres_24h": 57,
+   "escalade": 3,
+   "apaisement": 1,
+   "ton": 0.12,
    "sens_probable": 0,
    "titres": [
     {
@@ -144,34 +144,34 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.47,
+   "pic_couverture": 1.06,
    "reference": "7 j",
-   "titres_6h": 29,
-   "titres_24h": 95,
-   "escalade": 11,
+   "titres_6h": 21,
+   "titres_24h": 96,
+   "escalade": 9,
    "apaisement": 1,
-   "ton": 0.17,
+   "ton": 0.15,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "CFTC roundtable tests which futures markets can trade on weekends - Cryptopolitan",
-     "source": "Cryptopolitan",
-     "date": "Wed, 16 Dec 2026 04:39:39 GMT"
+     "titre": "Bitcoin struggles below $45k amid ETF outflows, bears target $40,832 - Invezz",
+     "source": "Invezz",
+     "date": "Wed, 16 Dec 2026 05:39:56 GMT"
     },
     {
-     "titre": "S&P 500 Faces Its Worst Year-End Losing Streak Since 1941: Could Stocks Fall Further? - CryptoRank",
-     "source": "CryptoRank",
-     "date": "Wed, 16 Dec 2026 03:54:21 GMT"
+     "titre": "Bitcoin Price Drops Below $45K: Binance Sees 14,600 BTC in Loss Linked Inflows - TradingView",
+     "source": "TradingView",
+     "date": "Wed, 16 Dec 2026 05:12:00 GMT"
     },
     {
-     "titre": "Mortgage Rates Today: Kevin O'Leary Warns Homebuyers to Get Used to 7-8% Rates - CryptoRank",
-     "source": "CryptoRank",
-     "date": "Wed, 16 Dec 2026 03:50:22 GMT"
+     "titre": "Bitcoin Sits 5.7% Below Long-Term Holder Cost Basis as ETF Buyers Face 42% Losses - BigGo Finance",
+     "source": "BigGo Finance",
+     "date": "Wed, 16 Dec 2026 05:05:00 GMT"
     },
     {
-     "titre": "XRP Treasury Company Evernorth Now Holds More Than 500 Million XRP - CryptoRank",
-     "source": "CryptoRank",
-     "date": "Wed, 16 Dec 2026 03:50:20 GMT"
+     "titre": "Crypto Hack Losses Hit $9.6B in 2026, CertiK Says - shattered.io",
+     "source": "shattered.io",
+     "date": "Wed, 16 Dec 2026 05:01:50 GMT"
     }
    ],
    "source": "Google News"
@@ -179,34 +179,34 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 1.24,
+   "pic_couverture": 1.47,
    "reference": "7 j",
-   "titres_6h": 11,
-   "titres_24h": 48,
+   "titres_6h": 13,
+   "titres_24h": 51,
    "escalade": 10,
-   "apaisement": 3,
-   "ton": 0.41,
+   "apaisement": 2,
+   "ton": 0.44,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "5 China storylines that highlight biopharma’s shifting global landscape in 2026 - BioSpace",
+     "source": "BioSpace",
+     "date": "Wed, 16 Dec 2026 05:23:48 GMT"
+    },
+    {
+     "titre": "China says Trump vowed to ‘cooperate’ on chips during Xi dinner - The Edge Singapore",
+     "source": "The Edge Singapore",
+     "date": "Wed, 16 Dec 2026 05:05:37 GMT"
+    },
     {
      "titre": "China, US agree to cooperate on chips in Xi-Trump meetings - FXStreet",
      "source": "FXStreet",
      "date": "Wed, 16 Dec 2026 04:53:21 GMT"
     },
     {
-     "titre": "G20 leaders diverge from Trump before he dines with Xi - Reuters",
-     "source": "Reuters",
-     "date": "Wed, 16 Dec 2026 04:05:26 GMT"
-    },
-    {
-     "titre": "Russia Makes China a Major Aircraft Engine Offer as Western Sanctions Threaten COMAC - Frontier India",
-     "source": "Frontier India",
-     "date": "Wed, 16 Dec 2026 03:58:00 GMT"
-    },
-    {
-     "titre": "China has been prepping for a full-blown trade war with the US, says Economist Andy Xie - CNBC",
-     "source": "CNBC",
-     "date": "Wed, 16 Dec 2026 03:12:22 GMT"
+     "titre": "Fact Check Team: US-China trade truce, who has leverage and who's paying the price? - KATU",
+     "source": "KATU",
+     "date": "Wed, 16 Dec 2026 04:28:07 GMT"
     }
    ],
    "source": "Google News"
@@ -889,6 +889,10 @@
    {
     "t": 1797396961326,
     "c6": 8
+   },
+   {
+    "t": 1797399666846,
+    "c6": 7
    }
   ],
   "XAUUSD": [
@@ -1567,6 +1571,10 @@
    {
     "t": 1797396961326,
     "c6": 9
+   },
+   {
+    "t": 1797399666846,
+    "c6": 10
    }
   ],
   "EURUSD": [
@@ -2245,6 +2253,10 @@
    {
     "t": 1797396961326,
     "c6": 44
+   },
+   {
+    "t": 1797399666846,
+    "c6": 46
    }
   ],
   "GER40": [
@@ -2923,6 +2935,10 @@
    {
     "t": 1797396961326,
     "c6": 7
+   },
+   {
+    "t": 1797399666846,
+    "c6": 6
    }
   ],
   "BTCUSD": [
@@ -3601,6 +3617,10 @@
    {
     "t": 1797396961326,
     "c6": 29
+   },
+   {
+    "t": 1797399666846,
+    "c6": 21
    }
   ],
   "AUDUSD": [
@@ -4279,6 +4299,10 @@
    {
     "t": 1797396961326,
     "c6": 11
+   },
+   {
+    "t": 1797399666846,
+    "c6": 13
    }
   ]
  }
