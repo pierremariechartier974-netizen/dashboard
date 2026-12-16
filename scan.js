@@ -168,6 +168,24 @@ function canauxOuverts(msgs) {
       msgs.push(`📡 ${CFG[s.symbole] ? CFG[s.symbole].name : s.symbole} ${s.sens} en cours · ${m.sens === s.sens ? '✅ confirmé par' : '⚠️ CONTREDIT par'} ${canalTxt(m)}`);
 }
 
+/* 16/12 (Pierre) : veille continue des canaux (Olinvest, Kasper, Quantis) → « idée de setup » à chaque nouveau signal,
+   avec la lecture du bot au même prix (zone SDO dans le même sens ou non, structure H4, zone déjà surveillée). Jamais exécuté. */
+function canauxIdees(msgs) {
+  const dej = ETAT.idees_t || now - 15 * 6e4; ETAT.idees_t = now; ETAT.idees_n = ETAT.idees_n || 0;
+  for (const m of CANAUX.filter(x => x.t > dej && x.sens && x.type === 'signal' && CFG[x.actif])) {
+    const S = sdFor(m.actif), dir = m.sens === 'ACHAT' ? 1 : -1, L = [];
+    if (S && S.sd) { const a = S.sd.atr || 0, prix = m.entree || (m.zone ? (m.zone[0] + m.zone[1]) / 2 : S.P), fx = x => (+x).toFixed(S.d ?? 2);
+      const zs = S.sd.zones.filter(z => (z.type === 'demand') === (dir > 0) && prix >= z.lo - 0.3 * a && prix <= z.hi + 0.3 * a);
+      const contre = S.sd.zones.filter(z => (z.type === 'demand') !== (dir > 0) && prix >= z.lo - 0.3 * a && prix <= z.hi + 0.3 * a);
+      L.push(zs.length ? `✅ le bot a une zone ${zs[0].type === 'demand' ? 'de demande' : "d'offre"} ${zs[0].tf} ${fx(zs[0].lo)}–${fx(zs[0].hi)} au même endroit` : contre.length ? `⚠️ le bot voit au contraire une zone ${contre[0].type === 'demand' ? 'de demande' : "d'offre"} ${contre[0].tf} ${fx(contre[0].lo)}–${fx(contre[0].hi)} à ce prix` : '❔ pas de zone SDO du bot à ce prix');
+      try { const h1b = toBars(IN.actifs[m.actif].h1 || []), b4 = h1b.length > 200 ? ENGINE.lastBOS(SDO.resample(h1b, 4), 2) : 0; if (b4) L.push(b4 === dir ? 'structure H4 dans le même sens' : 'structure H4 contraire'); } catch (e) { } }
+    const suivi = Object.keys(ETAT).some(k => k.startsWith('ep|' + m.actif + '|' + (dir > 0 ? 'demand' : 'supply'))) || hist.some(x => x.statut === 'ouvert' && x.symbole === m.actif && x.sens === m.sens);
+    if (suivi) L.push('le bot surveille déjà ce secteur');
+    ETAT.idees_n++;
+    msgs.push(`💡 Idée de setup · ${canalTxt(m)}\nLecture du bot : ${L.join(' · ') || 'indisponible'}\n(Pour info seulement : le bot ne copie jamais un canal.)`);
+  }
+}
+
 /* ---------- surveillance des positions ouvertes À LA MAIN sur les comptes cTrader (Alpine) ----------
    Alertes une seule fois par sujet : position détectée (lecture SDO), stop absent (stop de secours au bout de 10 min),
    risque > 1,2 %, paliers 1R / 1,5R / 2R, annonce forte proche (règle des ±5 min), limite du jour proche, canal qui contredit. */
@@ -468,6 +486,7 @@ async function modeTV() {
   for (const s of hist.filter(x => x.statut === 'ouvert')) { const before = s.etapes || 0; const r = track(s); if (s.gestion === 'suivi') { if ((s.etapes || 0) > before && s.statut === 'ouvert') moves.push(s); } else if (before < 1 && (s.etapes || 0) >= 1 && s.statut === 'ouvert') toBE.push(s); if (r) msgs.push(`${CFG[s.symbole].name} ${s.sens} du ${hm(s.t)} : ${r.msg}${s.statut === 'clos' ? ` (${s.r > 0 ? '+' : ''}${fmt(s.r, 2)} R)` : ''}`); }
   try { geoOuverts(msgs, moves); } catch (e) { console.error('[géopolitique]', e.message); }
   try { canauxOuverts(msgs); } catch (e) { console.error('[canaux]', e.message); }
+  try { canauxIdees(msgs); } catch (e) { console.error('[canaux] idées', e.message); }
   for (const sym of IN.setups === false ? [] : IN.actifs_scannes || []) {
     const A = IN.actifs[sym]; if (!A) { status.actifs[sym] = 'bougies indisponibles'; continue; }
     const N = newsFor(sym), r = detect(sym, A, IN.contexte, N);
