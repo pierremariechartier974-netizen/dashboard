@@ -1,0 +1,42 @@
+name: Étude signaux Alpha Markets VIP (chiffré, pour Claude)
+on:
+  workflow_dispatch:
+    inputs:
+      paires: { default: "EURUSD,GBPUSD,EURJPY,EURCHF,USDCHF,GBPJPY,GBPCHF,EURCAD,GBPCAD,CADJPY,GBPAUD,EURAUD,CADCHF,USDCAD,EURNZD,CHFJPY,AUDNZD,NZDCAD,AUDCAD,USDJPY,AUDJPY,EURGBP,GBPNZD,AUDUSD" }
+      depuis: { default: "2024-12-01" }
+permissions: { contents: write }
+jobs:
+  e:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q telethon cryptography
+      - env:
+          TG_API_ID: ${{ secrets.TG_API_ID }}
+          TG_API_HASH: ${{ secrets.TG_API_HASH }}
+          TG_SESSION: ${{ secrets.TG_SESSION }}
+        run: python verif/olinvest_historique.py "alpha markets vip" "${{ inputs.depuis }}"
+      - env:
+          CTRADER_CLIENT_ID: ${{ secrets.CTRADER_CLIENT_ID }}
+          CTRADER_CLIENT_SECRET: ${{ secrets.CTRADER_CLIENT_SECRET }}
+          CTRADER_ACCESS_TOKEN: ${{ secrets.CTRADER_ACCESS_TOKEN }}
+          CTRADER_REFRESH_TOKEN: ${{ secrets.CTRADER_REFRESH_TOKEN }}
+          JOURS: "760"
+        run: |
+          echo '[]' > /tmp/tout.json
+          for P in $(echo "${{ inputs.paires }}" | tr ',' ' '); do
+            ACTIFS=$P node verif/ct_donnees.js "" /tmp/ct.json 2>&1 | tail -1 || continue
+            node --max-old-space-size=6000 verif/amvip_bt.js /tmp/ct.json || continue
+            node -e "const a=require('/tmp/tout.json'),b=require('/tmp/amvip.json');require('fs').writeFileSync('/tmp/tout.json',JSON.stringify(a.concat(b)))"
+            sleep 5
+          done
+      - run: python verif/chiffrer.py amvip=/tmp/tout.json
+      - run: |
+          git config user.name scanner-sdo && git config user.email scanner-sdo@users.noreply.github.com
+          git checkout -q --orphan lecture-amvip && git rm -rq --cached . && cp /tmp/canal.enc canal.enc
+          git add canal.enc && git commit -qm "étude chiffrée" && git push -qf origin lecture-amvip
