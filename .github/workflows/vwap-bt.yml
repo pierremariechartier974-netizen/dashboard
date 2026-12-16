@@ -1,0 +1,38 @@
+name: Backtest VWAP + bandes + niveaux de la veille + VPIN (2 ans M1 Alpine)
+on: workflow_dispatch
+permissions: { contents: write, actions: read }
+jobs:
+  e:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    strategy:
+      fail-fast: false
+      matrix: { actif: [XAUUSD, GER40, SPX500, EURUSD, BTCUSD] }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - env:
+          CTRADER_CLIENT_ID: ${{ secrets.CTRADER_CLIENT_ID }}
+          CTRADER_CLIENT_SECRET: ${{ secrets.CTRADER_CLIENT_SECRET }}
+          CTRADER_ACCESS_TOKEN: ${{ secrets.CTRADER_ACCESS_TOKEN }}
+          CTRADER_REFRESH_TOKEN: ${{ secrets.CTRADER_REFRESH_TOKEN }}
+          JOURS: "730"
+          ACTIFS: ${{ matrix.actif }}
+        run: sleep $(( ${{ strategy.job-index }} * 30 )); node verif/ct_donnees.js "" /tmp/ct.json
+      - run: node --max-old-space-size=6500 verif/vwap_bt.js /tmp/ct.json && gzip -c /tmp/vwap.json > /tmp/v.json.gz
+      - uses: actions/upload-artifact@v4
+        with: { name: "v-${{ matrix.actif }}", path: /tmp/v.json.gz, retention-days: 7 }
+  rassembler:
+    needs: e
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { path: /tmp/art }
+      - run: |
+          git config user.name scanner-sdo && git config user.email scanner-sdo@users.noreply.github.com
+          tar -C /tmp/art -cf /tmp/art.tar .
+          git checkout -q --orphan vwap-bt && git rm -rq --cached . && cp /tmp/art.tar art.tar
+          git add art.tar && git commit -qm "backtest VWAP" && git push -qf origin vwap-bt
