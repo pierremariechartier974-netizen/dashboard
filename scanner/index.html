@@ -306,15 +306,15 @@ async function loadAuto(){try{const[hs,st]=await Promise.all([fetch(RAW+'history
 loadAuto();setInterval(loadAuto,120000);
 /* ---------- comptes et modules de test ---------- */
 async function loadComptes(){try{const g=f=>fetch(RAW+f+'?'+Date.now()).then(r=>r.ok?r.json():null).catch(()=>null);
-  const[ce,it0,ie,lt,le,ic]=await Promise.all([g('comptes_etat.json'),g('intraday_trades.json'),g('intraday_etat.json'),g('limite_trades.json'),g('limite_etat.json'),g('intraday_corrections.json')]);
+  const[ce,it0,ie,lt,le,ic,vt,ve]=await Promise.all([g('comptes_etat.json'),g('intraday_trades.json'),g('intraday_etat.json'),g('limite_trades.json'),g('limite_etat.json'),g('intraday_corrections.json'),g('vwap_trades.json'),g('vwap_etat.json')]);
   const it=(it0||[]).map(x=>ic&&ic[x.id]?{...x,...ic[x.id]}:x); /* corrections manuelles (trades mal estimés par l'ancienne version) */
   const A=ce&&ce['49822512'],plancher=A?A.max*0.94:null,sR=L=>(L||[]).reduce((a,x)=>a+(+x.r||0),0),sg=x=>(x>=0?'+':'')+fx(x,2)+' R';
   const cartes=[['Alpine 5k : solde',A?fx(A.solde,0)+' $':'—'],['Alpine : plancher',plancher?fx(plancher,0)+' $':'—'],['Alpine : marge',A?fx(A.solde-plancher,0)+' $':'—'],
-    ['Test Olinvest',(it||[]).length+' trade(s) · '+sg(sR(it))],['Test ordre limit',(lt||[]).length+' trade(s) · '+sg(sR(lt))]];
+    ['Test Olinvest',(it||[]).length+' trade(s) · '+sg(sR(it))],['Test ordre limit',(lt||[]).length+' trade(s) · '+sg(sR(lt))],['Test indicateur',(vt||[]).length+' trade(s) · '+sg(sR(vt))]];
   $('cptStats').innerHTML=cartes.map(([a,b])=>`<div><b>${esc(a)}</b><span class="num">${esc(b)}</span></div>`).join('');
   const hm=t=>new Date(t).toLocaleString('fr-FR',{weekday:'short',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit',timeZone:'Indian/Reunion'});
-  const ouv=[...((ie&&ie.ouverts)||[]).map(x=>({...x,mod:'Test Olinvest',symbole:'XAUUSD'})),...((le&&le.ouverts)||[]).map(x=>({...x,mod:'Test ordre limit'}))];
-  const clos=[...(it||[]).map(x=>({...x,mod:'Test Olinvest',symbole:'XAUUSD'})),...(lt||[]).map(x=>({...x,mod:'Test ordre limit'}))].sort((a,b)=>b.clos-a.clos).slice(0,10);
+  const ouv=[...((ie&&ie.ouverts)||[]).map(x=>({...x,mod:'Test Olinvest',symbole:'XAUUSD'})),...((le&&le.ouverts)||[]).map(x=>({...x,mod:'Test ordre limit'})),...((ve&&ve.ouverts)||[]).map(x=>({...x,mod:'Test indicateur'}))];
+  const clos=[...(it||[]).map(x=>({...x,mod:'Test Olinvest',symbole:'XAUUSD'})),...(lt||[]).map(x=>({...x,mod:'Test ordre limit'})),...(vt||[]).map(x=>({...x,mod:'Test indicateur'}))].sort((a,b)=>b.clos-a.clos).slice(0,10);
   $('cptList').innerHTML=[...ouv.map(x=>`<li><div class="h"><b>${esc(x.mod)} · ${esc(x.symbole)} ${esc(x.sens)}</b><span class="note" style="margin:0">${esc(hm(x.t))}</span><span class="r" style="color:var(--mute)">ouvert</span></div><div class="num" style="font-size:14px">Entrée ${fx(x.e,2)} · stop ${fx(x.stop??x.sl,2)}</div></li>`),
     ...clos.map(x=>`<li><div class="h"><b>${esc(x.mod)} · ${esc(x.symbole)} ${esc(x.sens)}</b><span class="note" style="margin:0">${esc(hm(x.clos))}</span><span class="r" style="color:${x.r>0?'var(--pos)':x.r<0?'var(--neg)':'var(--mute)'}">${sg(+x.r)}</span></div></li>`)].join('')||'<li class="note">Aucun trade des modules de test pour l\'instant.</li>';
 }catch(e){$('cptStats').textContent='Comptes indisponibles pour le moment.'}}
