@@ -1,18 +1,28 @@
 {
- "le": 1797407773064,
+ "le": 1797410471252,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.56,
+   "pic_couverture": 0.7,
    "reference": "7 j",
-   "titres_6h": 8,
+   "titres_6h": 10,
    "titres_24h": 96,
-   "escalade": 10,
-   "apaisement": 3,
-   "ton": 0.25,
+   "escalade": 11,
+   "apaisement": 4,
+   "ton": 0.23,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Goldman Sachs Forecasts Surge in Hormuz Bypass Capacity - Egypt Oil & Gas",
+     "source": "Egypt Oil & Gas",
+     "date": "Wed, 16 Dec 2026 08:39:39 GMT"
+    },
+    {
+     "titre": "Iranian Navy Says Oil Tanker Hit Mine East of Strait of Hormuz - Kurdistan TV",
+     "source": "Kurdistan TV",
+     "date": "Wed, 16 Dec 2026 07:29:30 GMT"
+    },
     {
      "titre": "IRGC says a non-compliant oil tanker caught fire east of the Strait of Hormuz - Newsquawk",
      "source": "Newsquawk",
@@ -22,16 +32,6 @@
      "titre": "Iran's Army: Oil Tanker Catches Fire East of Strait of Hormuz - - WANA News Agency",
      "source": "WANA News Agency",
      "date": "Wed, 16 Dec 2026 06:58:14 GMT"
-    },
-    {
-     "titre": "Goldman Sachs Predicts Strait of Hormuz Disruption Will Accelerate Global Energy Investment - BigGo Finance",
-     "source": "BigGo Finance",
-     "date": "Wed, 16 Dec 2026 06:35:00 GMT"
-    },
-    {
-     "titre": "Iran Orders Military To Break US Naval Blockade, Security Chief Warns: Steps 'Already Underway' - Benzinga",
-     "source": "Benzinga",
-     "date": "Wed, 16 Dec 2026 05:41:52 GMT"
     }
    ],
    "source": "Google News"
@@ -39,48 +39,69 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 1.44,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 12,
+   "titres_24h": 56,
+   "escalade": 14,
+   "apaisement": 5,
+   "ton": 0.36,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "How Sudan’s Conflict Explains the World - War on the Rocks",
+     "source": "War on the Rocks",
+     "date": "Wed, 16 Dec 2026 08:32:22 GMT"
+    },
+    {
+     "titre": "Brent may slide towards $80 as supply returns and Iran risk premium fades - Business Standard",
+     "source": "Business Standard",
+     "date": "Wed, 16 Dec 2026 07:48:49 GMT"
+    },
+    {
+     "titre": "Fitch: Easing US-Iran Tensions Support Global Credit Outlook In 2027 - BusinessToday Malaysia",
+     "source": "BusinessToday Malaysia",
+     "date": "Wed, 16 Dec 2026 07:46:35 GMT"
+    },
+    {
+     "titre": "Gold falls in UAE as US inflation backs Fed rate hikes - Gulf News",
+     "source": "Gulf News",
+     "date": "Wed, 16 Dec 2026 07:32:52 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.07,
+   "pic_couverture": 1.04,
    "reference": "7 j",
-   "titres_6h": 36,
-   "titres_24h": 95,
-   "escalade": 39,
-   "apaisement": 11,
-   "ton": 0.41,
+   "titres_6h": 35,
+   "titres_24h": 96,
+   "escalade": 46,
+   "apaisement": 12,
+   "ton": 0.5,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Daily Update: Russia Loses 1,570 Troops, 563 Drones and 26 Armored Vehicles in One Day - UNITED24 Media",
-     "source": "UNITED24 Media",
-     "date": "Wed, 16 Dec 2026 07:44:16 GMT"
+     "titre": "Five Ukraine-Russia war updates as Trump calls for Zelensky to quit - The Independent",
+     "source": "The Independent",
+     "date": "Wed, 16 Dec 2026 08:30:00 GMT"
     },
     {
-     "titre": "Nearly 14,000 From Central Asia Killed In Russia's War On Ukraine, Leaked Data Shows - Radio Free Europe/Radio Liberty",
-     "source": "Radio Free Europe/Radio Liberty",
-     "date": "Wed, 16 Dec 2026 07:27:04 GMT"
+     "titre": "Trump: Putin Ready to End Ukraine War, Zelenskyy Is Not... - www.jordannews.jo",
+     "source": "www.jordannews.jo",
+     "date": "Wed, 16 Dec 2026 08:17:15 GMT"
     },
     {
-     "titre": "Ukraine War, Day 1,756: Russia Murders 7+ Civilians In Kyiv - EA WorldView",
-     "source": "EA WorldView",
-     "date": "Wed, 16 Dec 2026 07:03:46 GMT"
+     "titre": "Witkoff and Kushner expected in Belarus for final stage of major Russia-Ukraine prisoner exchange - Audacy",
+     "source": "Audacy",
+     "date": "Wed, 16 Dec 2026 08:13:00 GMT"
     },
     {
-     "titre": "Russia and Ukraine say they've exchanged 500 prisoners from each side in the first stage of a swap - AP News",
-     "source": "AP News",
-     "date": "Wed, 16 Dec 2026 06:33:00 GMT"
+     "titre": "Russia hits Ukraine with deadly strikes despite start of prisoner swap - Al Arabiya English",
+     "source": "Al Arabiya English",
+     "date": "Wed, 16 Dec 2026 08:11:00 GMT"
     }
    ],
    "source": "Google News"
@@ -88,13 +109,13 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.9,
+   "pic_couverture": 0.6,
    "reference": "7 j",
-   "titres_6h": 9,
-   "titres_24h": 61,
-   "escalade": 5,
+   "titres_6h": 6,
+   "titres_24h": 57,
+   "escalade": 6,
    "apaisement": 1,
-   "ton": 0.19,
+   "ton": 0.25,
    "sens_probable": 0,
    "titres": [
     {
@@ -108,14 +129,14 @@
      "date": "Wed, 16 Dec 2026 06:37:28 GMT"
     },
     {
+     "titre": "The (Non-Kinetic) War Has Already Started - U.S. Naval Institute",
+     "source": "U.S. Naval Institute",
+     "date": "Wed, 16 Dec 2026 06:30:34 GMT"
+    },
+    {
      "titre": "Photos show families in Sudan enduring hunger crisis caused by war and drought - WV News",
      "source": "WV News",
      "date": "Wed, 16 Dec 2026 05:01:06 GMT"
-    },
-    {
-     "titre": "What German civil society can learn from Ukraine - Table.Briefings",
-     "source": "Table.Briefings",
-     "date": "Wed, 16 Dec 2026 04:36:42 GMT"
     }
    ],
    "source": "Google News"
@@ -123,15 +144,20 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.0,
+   "pic_couverture": 1.1,
    "reference": "7 j",
-   "titres_6h": 20,
+   "titres_6h": 22,
    "titres_24h": 95,
    "escalade": 4,
    "apaisement": 1,
    "ton": 0.06,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Why Is Bitcoin Dropping? Binance Inflows Reach 14,600 BTC - Bitcoin Foundation",
+     "source": "Bitcoin Foundation",
+     "date": "Wed, 16 Dec 2026 08:20:27 GMT"
+    },
     {
      "titre": "How low can Bitcoin price go? CryptoQuant CEO outlines $30K worst-case scenario - Crypto News",
      "source": "Crypto News",
@@ -146,11 +172,6 @@
      "titre": "Peter Schiff Warns Bitcoin Could Crash to $25,000 by End of 2026 - Coinpedia",
      "source": "Coinpedia",
      "date": "Wed, 16 Dec 2026 07:16:20 GMT"
-    },
-    {
-     "titre": "Bitcoin Could Fall to $30K in Deep Bear Case, Analyst Warns - CryptoPotato",
-     "source": "CryptoPotato",
-     "date": "Wed, 16 Dec 2026 07:10:00 GMT"
     }
    ],
    "source": "Google News"
@@ -158,15 +179,36 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 1.71,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 15,
+   "titres_24h": 47,
+   "escalade": 11,
+   "apaisement": 1,
+   "ton": 0.48,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "U.S. Protectionism Could Last Decades: South Korea Needs Leverage From Shipbuilding and Semiconductors - 매일경제",
+     "source": "매일경제",
+     "date": "Wed, 16 Dec 2026 07:27:23 GMT"
+    },
+    {
+     "titre": "China enters 2027 with upper hand as US trade tensions rumble on - Reuters",
+     "source": "Reuters",
+     "date": "Wed, 16 Dec 2026 07:05:29 GMT"
+    },
+    {
+     "titre": "The U.S. Has the Chips but China Controls the Robots - The New York Times",
+     "source": "The New York Times",
+     "date": "Wed, 16 Dec 2026 06:52:00 GMT"
+    },
+    {
+     "titre": "The (Non-Kinetic) War Has Already Started - U.S. Naval Institute",
+     "source": "U.S. Naval Institute",
+     "date": "Wed, 16 Dec 2026 06:30:34 GMT"
+    }
+   ],
    "source": "Google News"
   }
  },
@@ -863,6 +905,10 @@
    {
     "t": 1797407773064,
     "c6": 8
+   },
+   {
+    "t": 1797410471252,
+    "c6": 10
    }
   ],
   "XAUUSD": [
@@ -1557,6 +1603,10 @@
    {
     "t": 1797407773064,
     "c6": 0
+   },
+   {
+    "t": 1797410471252,
+    "c6": 12
    }
   ],
   "EURUSD": [
@@ -2251,6 +2301,10 @@
    {
     "t": 1797407773064,
     "c6": 36
+   },
+   {
+    "t": 1797410471252,
+    "c6": 35
    }
   ],
   "GER40": [
@@ -2945,6 +2999,10 @@
    {
     "t": 1797407773064,
     "c6": 9
+   },
+   {
+    "t": 1797410471252,
+    "c6": 6
    }
   ],
   "BTCUSD": [
@@ -3639,6 +3697,10 @@
    {
     "t": 1797407773064,
     "c6": 20
+   },
+   {
+    "t": 1797410471252,
+    "c6": 22
    }
   ],
   "AUDUSD": [
@@ -4333,6 +4395,10 @@
    {
     "t": 1797407773064,
     "c6": 0
+   },
+   {
+    "t": 1797410471252,
+    "c6": 15
    }
   ]
  }
