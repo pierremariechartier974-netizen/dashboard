@@ -44,9 +44,21 @@ function profil(B) { let hi = -Infinity, lo = Infinity; for (const b of B) { hi 
   while (acc < 0.7 * tot && (a > 0 || b < nb - 1)) { const va = a > 0 ? V[a - 1] : -1, vb = b < nb - 1 ? V[b + 1] : -1; if (va >= vb) { a--; acc += V[a]; } else { b++; acc += V[b]; } }
   return { 'plus haut de la veille': hi, 'plus bas de la veille': lo, 'POC de la veille': lo + (poc + 0.5) * pas, 'VAH de la veille': lo + (b + 1) * pas, 'VAL de la veille': lo + a * pas }; }
 const DATA = {};
+/* 16/12 (idée de Pierre) : bougies M1 lues sur cTrader (compte Alpine, LECTURE SEULE, aucun ordre) — mêmes prix et mêmes volumes que le backtest ;
+   repli sur Capital.com si cTrader ne répond pas. Les niveaux sont ensuite décalés de l'écart de prix Alpine → Capital.com au moment de l'ordre. */
+let CT = null, CTS = null, CTSYM = {}; const CT_NOMS = { XAUUSD: ['XAUUSD', 'GOLD'], GER40: ['DAXEUR', 'GER40', 'DE40'], EURUSD: ['EURUSD'], BTCUSD: ['BTCUSD'] };
+const CT_COMPTE = (() => { try { return JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'execution.json'), 'utf8')).comptes_ctrader[0].compte; } catch (e) { return null; } })();
+async function m1ct(sym, de, a) {
+  if (!process.env.CTRADER_CLIENT_ID || !CT_COMPTE) return null;
+  try { if (!CT) CT = require('../ctrader.js'); if (!CTS) { CTS = await CT.session(CT_COMPTE, false); CTSYM = {}; }
+    if (!CTSYM[sym]) { const s = await CT.findSymbol(CTS, CT_COMPTE, CT_NOMS[sym] || [sym]); if (!s) return null; CTSYM[sym] = s; }
+    const out = []; for (let t = de; t < a; t += 3 * 864e5) { out.push(...await CT.trendbars(CTS, CT_COMPTE, CTSYM[sym].symbolId, 1, t, Math.min(a, t + 3 * 864e5))); await sleep(260); }
+    const vu = new Set(); return out.filter(b => !vu.has(b.t) && vu.add(b.t)).map(b => ({ t: b.t, o: b.o, h: b.h, l: b.l, c: b.c, v: b.v || 1 })).sort((x, y) => x.t - y.t);
+  } catch (e) { console.error('[vwap] cTrader', sym, e.message); try { CTS && CTS.close(); } catch (e2) { } CTS = null; return null; } }
 async function charger(sym, now) { /* 10 jours de M1 au démarrage, puis ajout des dernières minutes */
   const D = DATA[sym] = DATA[sym] || { B: [] }, epic = EPIC[sym];
-  const de = D.B.length ? D.B[D.B.length - 1].t - 5 * 6e4 : now - 10 * 864e5, n = await m1(epic, de, now);
+  const de = D.B.length ? D.B[D.B.length - 1].t - 5 * 6e4 : now - 10 * 864e5; let n = await m1ct(sym, de, now);
+  if (n && n.length) D.source = 'cTrader Alpine'; else { if (D.source === 'cTrader Alpine') { D.B = []; } n = await m1(epic, D.B.length ? de : now - 10 * 864e5, now); D.source = 'Capital.com'; }
   const vu = new Map(D.B.map((b, i) => [b.t, i])); for (const b of n) { if (vu.has(b.t)) D.B[vu.get(b.t)] = b; else D.B.push(b); }
   D.B = D.B.filter(b => b.t > now - 11 * 864e5).sort((x, y) => x.t - y.t); return D; }
 function analyser(sym, now) {
@@ -82,16 +94,18 @@ async function examiner(sym, now) {
 async function entrer(sym, dir, c, ext, niv, rang, now) {
   const acc = await CAP.compte(); if (!CAP.estDemo() || String(acc.id) !== String(C.capital_compte_id)) { await tg(`⛔ Refus : compte actif ${acc.id}, attendu « Test indicateur ». Aucun ordre.`); return; }
   const epic = EPIC[sym], mk = await CAP.marche(epic), px = dir > 0 ? mk.offer : mk.bid, sens = dir > 0 ? 'ACHAT' : 'VENTE';
-  let sl = ext - dir * 0.2 * c.sg; const R0 = Math.abs(px - sl); if (!(R0 > 0) || dir * (px - sl) <= 0) return;
+  const off = px - c.c; /* écart de prix entre la source des bougies (cTrader Alpine) et Capital.com : tous les niveaux sont décalés d'autant */
+  if (Math.abs(off) > 1.5 * c.sg) { await tg(`⚠️ ${sym} : prix Capital.com trop éloigné de la clôture du signal (${fmt(off, sym)}), trade écarté.`); return; }
+  let sl = ext - dir * 0.2 * c.sg + off; const R0 = Math.abs(px - sl); if (!(R0 > 0) || dir * (px - sl) <= 0) return;
   const risque = acc.solde * (C.risque_pct || 1) / 100;
   const perdu = -Math.min(0, JOURNAL.filter(x => jourR(x.clos) === jourR(now)).reduce((a, x) => a + (x.usd || 0), 0)), ouvert = ETAT.ouverts.filter(o => !o.be).reduce((a, o) => a + o.risque, 0);
   if ((perdu + ouvert + risque) / acc.solde * 100 > (C.perte_max_jour_pct || 2.5)) { await tg(`⏸️ ${sym} ${sens} : signal valide mais limite du jour atteinte.`); return; }
   if (ETAT.ouverts.some(o => o.symbole === sym)) { console.log('[vwap] déjà une position sur', sym); return; }
-  const G = C.gestion || { tp1: 'bande', tp2: 'bande' }, bande = k => c.vw - dir * k * c.sg;
-  const cible = (x, R) => x === 'bande' ? null : x === 'vwap' ? c.vw : /^(\d)R$/.test(x) ? px + dir * +x[0] * R : null;
+  const G = C.gestion || { tp1: 'bande', tp2: 'bande' }, bande = k => c.vw - dir * k * c.sg + off;
+  const cible = (x, R) => x === 'bande' ? null : x === 'vwap' ? c.vw + off : /^(\d)R$/.test(x) ? px + dir * +x[0] * R : null;
   let stop = sl, jambes = [], T, R, t1, t2;
   for (let essai = 0; essai < 3; essai++) {
-    R = Math.abs(px - stop); const bons = [bande(2), bande(1), c.vw].filter(x => dir * (x - px) > 0); /* cibles du bon côté seulement */
+    R = Math.abs(px - stop); const bons = [bande(2), bande(1), c.vw + off].filter(x => dir * (x - px) > 0); /* cibles du bon côté seulement */
     if (!bons.length) { console.log('[vwap] prix déjà au-delà du VWAP : écarté'); return; }
     t1 = cible(G.tp1, R) ?? bons[0]; t2 = cible(G.tp2, R) ?? (bons[1] ?? bons[0]); if (dir * (t2 - t1) < 0) t2 = t1;
     const T0 = await CAP.taille(epic, risque, 1, 1), fx = T0.devise === 'EUR' && acc.devise === 'USD' ? 1.08 : 1; T = await CAP.taille(epic, risque, R, fx);
@@ -106,7 +120,7 @@ async function entrer(sym, dir, c, ext, niv, rang, now) {
   if (!jambes.length) return;
   const e = jambes[0].niveau, tr = { id: `${sym}|${c.t}|${dir}`, symbole: sym, epic, sens, dir, t: now, e, sl: stop, stop, R: Math.abs(e - stop), t1, t2, be: false, maxFav: 0, fin: Math.min(now + 8 * 36e5, Math.floor(now / 864e5) * 864e5 + 21 * 36e5), jambes, risque: +risque.toFixed(2), niveaux: niv, vpin: rang };
   ETAT.ouverts.push(tr);
-  await tg(`${dir > 0 ? '🔵 ACHAT' : '🔴 VENTE'} ${sym} à ${fmt(e, sym)} (${heureR(now)}) — 3ᵉ bande du VWAP sur ${niv.join(' + ')} · flux toxique au ${Math.round(rang * 100)}ᵉ centile\n⛔ Stop ${fmt(stop, sym)} · risque ${risque.toFixed(0)} $ (1 %)\n🎯 TP1 ${fmt(t1, sym)} (${(Math.abs(t1 - e) / tr.R).toFixed(1)}R, 50 % puis break-even) · TP2 ${fmt(t2, sym)} (${(Math.abs(t2 - e) / tr.R).toFixed(1)}R) · VWAP ${fmt(c.vw, sym)}\nFermeture au plus tard à ${heureR(tr.fin)}.`);
+  await tg(`${dir > 0 ? '🔵 ACHAT' : '🔴 VENTE'} ${sym} à ${fmt(e, sym)} (${heureR(now)}) — 3ᵉ bande du VWAP sur ${niv.join(' + ')} · flux toxique au ${Math.round(rang * 100)}ᵉ centile\n⛔ Stop ${fmt(stop, sym)} · risque ${risque.toFixed(0)} $ (1 %)\n🎯 TP1 ${fmt(t1, sym)} (${(Math.abs(t1 - e) / tr.R).toFixed(1)}R, 50 % puis break-even) · TP2 ${fmt(t2, sym)} (${(Math.abs(t2 - e) / tr.R).toFixed(1)}R) · VWAP ${fmt(c.vw + off, sym)}\nBougies : ${DATA[sym].source} · Fermeture au plus tard à ${heureR(tr.fin)}.`);
   sauver(`entrée ${sym} ${sens}`);
 }
 async function gerer(now) {
