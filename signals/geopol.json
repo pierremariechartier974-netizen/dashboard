@@ -1,16 +1,16 @@
 {
- "le": 1797482471475,
+ "le": 1797485179521,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.98,
+   "pic_couverture": 0.77,
    "reference": "7 j",
-   "titres_6h": 14,
-   "titres_24h": 88,
-   "escalade": 19,
-   "apaisement": 4,
-   "ton": 0.33,
+   "titres_6h": 11,
+   "titres_24h": 85,
+   "escalade": 18,
+   "apaisement": 5,
+   "ton": 0.29,
    "sens_probable": 0,
    "titres": [
     {
@@ -39,15 +39,25 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.58,
+   "pic_couverture": 0.92,
    "reference": "7 j",
-   "titres_6h": 5,
-   "titres_24h": 54,
-   "escalade": 13,
+   "titres_6h": 8,
+   "titres_24h": 57,
+   "escalade": 12,
    "apaisement": 1,
-   "ton": 0.55,
+   "ton": 0.48,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "India, EU ink historic free trade deal amid geopolitical churn; PM Modi describes it as ‘blueprint’ for shared prosperity - DD India",
+     "source": "DD India",
+     "date": "Thu, 17 Dec 2026 04:45:30 GMT"
+    },
+    {
+     "titre": "A young refugee who lost almost everything after escaping Nazi-occupied Hungary went on to build Barrick - The Times of India",
+     "source": "The Times of India",
+     "date": "Thu, 17 Dec 2026 04:10:00 GMT"
+    },
     {
      "titre": "AION 2 RMT Ban Wave Guide: 6,566 Sanctions, Negative Kina Fix & Market Restrictions - MMOexp",
      "source": "MMOexp",
@@ -57,16 +67,6 @@
      "titre": "Gold and foreign currency prices on December 17: Simultaneously falling - Laodong.vn",
      "source": "Laodong.vn",
      "date": "Thu, 17 Dec 2026 02:30:00 GMT"
-    },
-    {
-     "titre": "Why Are Gold and Stocks Falling Together? Megan King Diaz Explains - GoldSilver",
-     "source": "GoldSilver",
-     "date": "Thu, 17 Dec 2026 01:42:32 GMT"
-    },
-    {
-     "titre": "DW News. . The Israeli military has struck a UN facility with a shell, killing at least four peacekeepers and injuring several others. Israel expressed regret, saying the strike was unintentional. Syria condemned the incident, saying it \"comes in the context of a continuous Israeli escalation against Syrian territory,\" referring to ongoing Israeli military operations in the country. #dwnews - Facebook",
-     "source": "Facebook",
-     "date": "Thu, 17 Dec 2026 01:33:04 GMT"
     }
    ],
    "source": "Google News"
@@ -77,31 +77,31 @@
    "pic_couverture": 0.67,
    "reference": "7 j",
    "titres_6h": 23,
-   "titres_24h": 64,
-   "escalade": 31,
+   "titres_24h": 61,
+   "escalade": 30,
    "apaisement": 4,
-   "ton": 0.6,
+   "ton": 0.63,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Zelensky Rules Out Putin Meeting in Ukraine, Belarus, Russia - Kyiv Post",
-     "source": "Kyiv Post",
-     "date": "Thu, 17 Dec 2026 04:21:58 GMT"
+     "titre": "Watch Former NATO Chief on War, Putin and Trump - Bloomberg.com",
+     "source": "Bloomberg.com",
+     "date": "Thu, 17 Dec 2026 05:02:43 GMT"
     },
     {
-     "titre": "Corruption, AI and the Russia-Ukraine war: These are the takeaways from the G20 summit - CNN",
-     "source": "CNN",
-     "date": "Thu, 17 Dec 2026 04:00:00 GMT"
+     "titre": "‘Life’s victory over death’: the IVF children born after their fathers died in Ukraine war - The Guardian",
+     "source": "The Guardian",
+     "date": "Thu, 17 Dec 2026 05:00:00 GMT"
     },
     {
-     "titre": "EU reaffirms support for Ukraine, backs 22nd sanctions package against Russia - Anadolu Ajansı",
-     "source": "Anadolu Ajansı",
-     "date": "Thu, 17 Dec 2026 03:36:13 GMT"
+     "titre": "Russia-Ukraine War: Flamingo Missiles Strike Russian Plant 2,185 Km Away - NDTV",
+     "source": "NDTV",
+     "date": "Thu, 17 Dec 2026 04:35:49 GMT"
     },
     {
-     "titre": "5 summit takeaways: Trump denounced Ukraine’s leader, basked in spotlight - The Washington Post",
-     "source": "The Washington Post",
-     "date": "Thu, 17 Dec 2026 03:25:05 GMT"
+     "titre": "Ukraine war briefing: US envoys Witkoff and Kushner travel to Belarus to witness prisoner exchange - The Guardian",
+     "source": "The Guardian",
+     "date": "Thu, 17 Dec 2026 04:18:00 GMT"
     }
    ],
    "source": "Google News"
@@ -109,19 +109,24 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.49,
+   "pic_couverture": 0.6,
    "reference": "7 j",
-   "titres_6h": 5,
+   "titres_6h": 6,
    "titres_24h": 52,
-   "escalade": 4,
+   "escalade": 3,
    "apaisement": 1,
-   "ton": 0.21,
+   "ton": 0.17,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Half of UK homes to spend 10% of income on energy next year, analysis suggests - 3FM Isle of Man",
-     "source": "3FM Isle of Man",
+     "titre": "Half of UK homes to spend 10% of income on energy next year, analysis suggests - Mansfield Radio",
+     "source": "Mansfield Radio",
      "date": "Thu, 17 Dec 2026 03:52:00 GMT"
+    },
+    {
+     "titre": "Russia, Ukraine complete 1,002-for-1,002 prisoner swap - chinadailyhk",
+     "source": "chinadailyhk",
+     "date": "Thu, 17 Dec 2026 02:28:07 GMT"
     },
     {
      "titre": "US plans to end deportation protections for Sudanese nationals - Yahoo News New Zealand",
@@ -129,14 +134,9 @@
      "date": "Thu, 17 Dec 2026 02:02:00 GMT"
     },
     {
-     "titre": "Ceasefire, prisoner swap offer respite from Ukraine crisis - China Daily Global Edition",
-     "source": "China Daily Global Edition",
+     "titre": "Ceasefire, prisoner swap offer respite from Ukraine crisis - China Daily",
+     "source": "China Daily",
      "date": "Thu, 17 Dec 2026 01:45:44 GMT"
-    },
-    {
-     "titre": "Fresh Ship Attacks Rock UAE! Fujairah Faces New Threat As Gulf Shipping Crisis Explodes - The Times of India",
-     "source": "The Times of India",
-     "date": "Thu, 17 Dec 2026 01:00:00 GMT"
     }
    ],
    "source": "Google News"
@@ -144,34 +144,34 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.35,
+   "pic_couverture": 1.63,
    "reference": "7 j",
-   "titres_6h": 28,
+   "titres_6h": 34,
    "titres_24h": 99,
-   "escalade": 9,
-   "apaisement": 1,
+   "escalade": 8,
+   "apaisement": 0,
    "ton": 0.14,
    "sens_probable": 0,
    "titres": [
     {
+     "titre": "US Dollar vs. Euro: Could EUR/USD Fall to Parity in 2027? - CryptoRank",
+     "source": "CryptoRank",
+     "date": "Thu, 17 Dec 2026 05:24:46 GMT"
+    },
+    {
+     "titre": "Can XRP Benefit From Franklin Templeton's New Tokenized Fund? - CryptoRank",
+     "source": "CryptoRank",
+     "date": "Thu, 17 Dec 2026 05:18:48 GMT"
+    },
+    {
+     "titre": "Nebraska sues Crypto.com and Underdog prediction markets over sports contracts - The Block",
+     "source": "The Block",
+     "date": "Thu, 17 Dec 2026 05:09:00 GMT"
+    },
+    {
      "titre": "Brazil’s Senate Passes Crypto Customer Protection Bill - The Defiant",
      "source": "The Defiant",
      "date": "Thu, 17 Dec 2026 04:36:25 GMT"
-    },
-    {
-     "titre": "Bitcoin Holders Move 919,000 BTC Away From Quantum-Vulnerable Addresses - CryptoRank",
-     "source": "CryptoRank",
-     "date": "Thu, 17 Dec 2026 04:34:38 GMT"
-    },
-    {
-     "titre": "SEC Says Certain DeFi Lending Pools Don’t Need Securities Registration - Cryptopolitan",
-     "source": "Cryptopolitan",
-     "date": "Thu, 17 Dec 2026 04:28:12 GMT"
-    },
-    {
-     "titre": "Secondary sanctions threaten Kyrgyzstan's banking sector, crypto firms as EU readies 22nd package - AKIpress News Agency",
-     "source": "AKIpress News Agency",
-     "date": "Thu, 17 Dec 2026 04:04:00 GMT"
     }
    ],
    "source": "Google News"
@@ -179,19 +179,24 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 1.17,
+   "pic_couverture": 1.53,
    "reference": "7 j",
-   "titres_6h": 10,
+   "titres_6h": 13,
    "titres_24h": 36,
-   "escalade": 11,
-   "apaisement": 4,
+   "escalade": 14,
+   "apaisement": 5,
    "ton": 0.5,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "China hails US ties after G20 talks, despite tensions - KLSE Screener",
-     "source": "KLSE Screener",
-     "date": "Thu, 17 Dec 2026 04:38:19 GMT"
+     "titre": "China hails US ties after G20 talks, despite tensions - Free Malaysia Today",
+     "source": "Free Malaysia Today",
+     "date": "Thu, 17 Dec 2026 05:17:25 GMT"
+    },
+    {
+     "titre": "Supreme Court Taking up Trump’s $83M Carroll Case and House Passing China Organ Harvesting Sanctions Bill: Panel Reacts - NTD News",
+     "source": "NTD News",
+     "date": "Thu, 17 Dec 2026 05:00:47 GMT"
     },
     {
      "titre": "Zero tariffs put China within reach of Namibian business - Windhoek Observer",
@@ -202,11 +207,6 @@
      "titre": "US Battery Tariffs — Section 232 Probe Targets China, Impacts Korean EV Giants - The Korea Daily",
      "source": "The Korea Daily",
      "date": "Thu, 17 Dec 2026 03:12:11 GMT"
-    },
-    {
-     "titre": "Export Companies Worry More About China Competition Than U.S. Tariffs - 조선일보",
-     "source": "조선일보",
-     "date": "Thu, 17 Dec 2026 02:15:38 GMT"
     }
    ],
    "source": "Google News"
@@ -1021,6 +1021,10 @@
    {
     "t": 1797482471475,
     "c6": 14
+   },
+   {
+    "t": 1797485179521,
+    "c6": 11
    }
   ],
   "XAUUSD": [
@@ -1831,6 +1835,10 @@
    {
     "t": 1797482471475,
     "c6": 5
+   },
+   {
+    "t": 1797485179521,
+    "c6": 8
    }
   ],
   "EURUSD": [
@@ -2640,6 +2648,10 @@
    },
    {
     "t": 1797482471475,
+    "c6": 23
+   },
+   {
+    "t": 1797485179521,
     "c6": 23
    }
   ],
@@ -3451,6 +3463,10 @@
    {
     "t": 1797482471475,
     "c6": 5
+   },
+   {
+    "t": 1797485179521,
+    "c6": 6
    }
   ],
   "BTCUSD": [
@@ -4261,6 +4277,10 @@
    {
     "t": 1797482471475,
     "c6": 28
+   },
+   {
+    "t": 1797485179521,
+    "c6": 34
    }
   ],
   "AUDUSD": [
@@ -5071,6 +5091,10 @@
    {
     "t": 1797482471475,
     "c6": 10
+   },
+   {
+    "t": 1797485179521,
+    "c6": 13
    }
   ]
  }
