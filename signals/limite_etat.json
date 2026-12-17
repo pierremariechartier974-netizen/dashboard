@@ -1,43 +1,6 @@
 {
  "ouverts": [
   {
-   "id": "XAUUSD|-1|3630.87|1797428123682",
-   "symbole": "XAUUSD",
-   "epic": "GOLD",
-   "sens": "VENTE",
-   "dir": -1,
-   "t": 1797428222260,
-   "e": 3631,
-   "sl": 3696.463,
-   "stop": 3696.463,
-   "R": 65.46300000000019,
-   "cibles": [
-    3490.47,
-    3441.56
-   ],
-   "k": 0,
-   "gestion": "iv",
-   "be": false,
-   "maxFav": 0.26045246933382415,
-   "fin": 1797687422260,
-   "jambes": [
-    {
-     "nom": "reste",
-     "taille": 7.61,
-     "tp": 3436.33,
-     "dealId": "00000000-7b72-38fd-04a5-24780055311e",
-     "niveau": 3631,
-     "garanti": true
-    }
-   ],
-   "risque": 494.92,
-   "zone": [
-    3630.87,
-    3690.5
-   ],
-   "raisons": []
-  },
-  {
    "reprise": false,
    "id": "GER40|-1|25111.6|1797495325045",
    "symbole": "GER40",
