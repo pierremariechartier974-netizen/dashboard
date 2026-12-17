@@ -1,18 +1,23 @@
 {
- "le": 1797493276548,
+ "le": 1797495532588,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 1.54,
+   "pic_couverture": 1.68,
    "reference": "7 j",
-   "titres_6h": 22,
+   "titres_6h": 24,
    "titres_24h": 95,
-   "escalade": 25,
-   "apaisement": 5,
-   "ton": 0.38,
+   "escalade": 23,
+   "apaisement": 4,
+   "ton": 0.39,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Has the oil industry cracked the Hormuz chokepoint? - صحيفة مال",
+     "source": "صحيفة مال",
+     "date": "Thu, 17 Dec 2026 07:53:50 GMT"
+    },
     {
      "titre": "Oil Jumps: Hormuz Tanker Claims Lift Crude as Buru Energy (ASX:BRU) Stays in Focus - Kalkine Media",
      "source": "Kalkine Media",
@@ -27,11 +32,6 @@
      "titre": "Has the oil industry cracked the Hormuz chokepoint?: Bousso - TradingView",
      "source": "TradingView",
      "date": "Thu, 17 Dec 2026 07:00:00 GMT"
-    },
-    {
-     "titre": "NEITI Report: 16 oil companies risk Senate sanctions over audit crisis - Peoples Gazette Nigeria",
-     "source": "Peoples Gazette Nigeria",
-     "date": "Thu, 17 Dec 2026 06:49:29 GMT"
     }
    ],
    "source": "Google News"
@@ -39,13 +39,13 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.15,
+   "pic_couverture": 0.92,
    "reference": "7 j",
-   "titres_6h": 10,
-   "titres_24h": 58,
-   "escalade": 8,
-   "apaisement": 2,
-   "ton": 0.3,
+   "titres_6h": 8,
+   "titres_24h": 59,
+   "escalade": 10,
+   "apaisement": 3,
+   "ton": 0.33,
    "sens_probable": 0,
    "titres": [
     {
@@ -59,14 +59,14 @@
      "date": "Thu, 17 Dec 2026 06:57:45 GMT"
     },
     {
-     "titre": "The U.S. opens the door to an investment of 18 million dollars in a gold mine in Cuba: these are the conditions - CiberCuba",
-     "source": "CiberCuba",
-     "date": "Thu, 17 Dec 2026 05:01:01 GMT"
-    },
-    {
      "titre": "Gold rebounds from two-week low as markets assess Fed rate outlook - UrduPoint",
      "source": "UrduPoint",
      "date": "Thu, 17 Dec 2026 05:00:05 GMT"
+    },
+    {
+     "titre": "A young refugee who lost almost everything after escaping Nazi-occupied Hungary went on to build Barrick - The Times of India",
+     "source": "The Times of India",
+     "date": "Thu, 17 Dec 2026 04:10:00 GMT"
     }
    ],
    "source": "Google News"
@@ -74,13 +74,13 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.74,
+   "pic_couverture": 0.68,
    "reference": "7 j",
-   "titres_6h": 25,
-   "titres_24h": 63,
-   "escalade": 28,
+   "titres_6h": 23,
+   "titres_24h": 64,
+   "escalade": 26,
    "apaisement": 3,
-   "ton": 0.6,
+   "ton": 0.59,
    "sens_probable": 0,
    "titres": [
     {
@@ -109,15 +109,20 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.9,
+   "pic_couverture": 0.91,
    "reference": "7 j",
    "titres_6h": 9,
-   "titres_24h": 51,
-   "escalade": 6,
+   "titres_24h": 52,
+   "escalade": 7,
    "apaisement": 2,
-   "ton": 0.25,
+   "ton": 0.31,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "One killed and 23 injured in Russian attacks in Ukraine - dukagjini.com",
+     "source": "dukagjini.com",
+     "date": "Thu, 17 Dec 2026 08:12:54 GMT"
+    },
     {
      "titre": "Fitch expects lower US-Iran tensions to ease global credit pressures in 2027 - Anadolu Ajansı",
      "source": "Anadolu Ajansı",
@@ -129,14 +134,9 @@
      "date": "Thu, 17 Dec 2026 06:42:26 GMT"
     },
     {
-     "titre": "Energy crisis fuels calls to cut methane emissions - New Age BD",
-     "source": "New Age BD",
-     "date": "Thu, 17 Dec 2026 05:38:46 GMT"
-    },
-    {
-     "titre": "Energy efficiency: Reducing red tape could increase emissions - Table.Briefings",
-     "source": "Table.Briefings",
-     "date": "Thu, 17 Dec 2026 05:25:31 GMT"
+     "titre": "Trump is angry with Zelenskyy over Ukraine’s strikes on Russia’s energy sector, - Wall Street Journal - Цензор.НЕТ",
+     "source": "Цензор.НЕТ",
+     "date": "Thu, 17 Dec 2026 06:16:00 GMT"
     }
    ],
    "source": "Google News"
@@ -144,34 +144,34 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.05,
+   "pic_couverture": 1.2,
    "reference": "7 j",
-   "titres_6h": 22,
-   "titres_24h": 99,
-   "escalade": 7,
+   "titres_6h": 25,
+   "titres_24h": 98,
+   "escalade": 9,
    "apaisement": 0,
-   "ton": 0.13,
+   "ton": 0.17,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Senators press OCC’s Gould on World Liberty bank charter after USD1 depeg - Cryptonews",
+     "source": "Cryptonews",
+     "date": "Thu, 17 Dec 2026 08:08:01 GMT"
+    },
+    {
+     "titre": "Hacked off: 2026 a year in crypto crime like none before it - CoinGeek",
+     "source": "CoinGeek",
+     "date": "Thu, 17 Dec 2026 08:00:00 GMT"
+    },
+    {
+     "titre": "Is Fresh Bitcoin Demand Real? One Warning Sits Inside the Data - BeInCrypto",
+     "source": "BeInCrypto",
+     "date": "Thu, 17 Dec 2026 07:33:27 GMT"
+    },
     {
      "titre": "7 Crypto Claims of 2026 Hit Developers, 0 Verified - shattered.io",
      "source": "shattered.io",
      "date": "Thu, 17 Dec 2026 07:32:01 GMT"
-    },
-    {
-     "titre": "The biggest crypto news events of 2026 - News24",
-     "source": "News24",
-     "date": "Thu, 17 Dec 2026 06:59:45 GMT"
-    },
-    {
-     "titre": "SEC staff says qualifying DeFi lending pools do not involve securities - Crypto News",
-     "source": "Crypto News",
-     "date": "Thu, 17 Dec 2026 06:31:00 GMT"
-    },
-    {
-     "titre": "2026 crypto year in review: A challenging market, a transforming financial system - Moomoo",
-     "source": "Moomoo",
-     "date": "Thu, 17 Dec 2026 06:29:27 GMT"
     }
    ],
    "source": "Google News"
@@ -182,31 +182,31 @@
    "pic_couverture": 1.07,
    "reference": "7 j",
    "titres_6h": 9,
-   "titres_24h": 34,
+   "titres_24h": 36,
    "escalade": 14,
-   "apaisement": 7,
-   "ton": 0.37,
+   "apaisement": 8,
+   "ton": 0.29,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Developing | Beijing confirms further extension of US-China trade truce - South China Morning Post",
+     "source": "South China Morning Post",
+     "date": "Thu, 17 Dec 2026 07:28:44 GMT"
+    },
+    {
+     "titre": "US tariffs could turn Canada’s carmakers to China: Carney - New Age BD",
+     "source": "New Age BD",
+     "date": "Thu, 17 Dec 2026 07:11:49 GMT"
+    },
     {
      "titre": "[Column] North Korea’s new economic strategy - 한겨레",
      "source": "한겨레",
      "date": "Thu, 17 Dec 2026 06:54:00 GMT"
     },
     {
-     "titre": "China hails US ties after G20 talks, despite tensions - Bangladesh Sangbad Sangstha (BSS)",
-     "source": "Bangladesh Sangbad Sangstha (BSS)",
-     "date": "Thu, 17 Dec 2026 06:29:35 GMT"
-    },
-    {
-     "titre": "Supreme Court Taking up Trump’s $83M Carroll Case and House Passing China Organ Harvesting Sanctions Bill: Panel Reacts - NTD News",
-     "source": "NTD News",
-     "date": "Thu, 17 Dec 2026 05:00:47 GMT"
-    },
-    {
-     "titre": "Zero tariffs put China within reach of Namibian business - Windhoek Observer",
-     "source": "Windhoek Observer",
-     "date": "Thu, 17 Dec 2026 04:33:05 GMT"
+     "titre": "China hails US ties after G20 talks, despite tensions - The New Indian Express",
+     "source": "The New Indian Express",
+     "date": "Thu, 17 Dec 2026 06:19:17 GMT"
     }
    ],
    "source": "Google News"
@@ -1037,6 +1037,10 @@
    {
     "t": 1797493276548,
     "c6": 22
+   },
+   {
+    "t": 1797495532588,
+    "c6": 24
    }
   ],
   "XAUUSD": [
@@ -1863,6 +1867,10 @@
    {
     "t": 1797493276548,
     "c6": 10
+   },
+   {
+    "t": 1797495532588,
+    "c6": 8
    }
   ],
   "EURUSD": [
@@ -2689,6 +2697,10 @@
    {
     "t": 1797493276548,
     "c6": 25
+   },
+   {
+    "t": 1797495532588,
+    "c6": 23
    }
   ],
   "GER40": [
@@ -3514,6 +3526,10 @@
    },
    {
     "t": 1797493276548,
+    "c6": 9
+   },
+   {
+    "t": 1797495532588,
     "c6": 9
    }
   ],
@@ -4341,6 +4357,10 @@
    {
     "t": 1797493276548,
     "c6": 22
+   },
+   {
+    "t": 1797495532588,
+    "c6": 25
    }
   ],
   "AUDUSD": [
@@ -5166,6 +5186,10 @@
    },
    {
     "t": 1797493276548,
+    "c6": 9
+   },
+   {
+    "t": 1797495532588,
     "c6": 9
    }
   ]
