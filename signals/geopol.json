@@ -1,18 +1,23 @@
 {
- "le": 1797539765331,
+ "le": 1797542463966,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "élevé",
-   "pic_couverture": 2.23,
+   "pic_couverture": 2.13,
    "reference": "7 j",
-   "titres_6h": 33,
-   "titres_24h": 96,
-   "escalade": 43,
+   "titres_6h": 32,
+   "titres_24h": 95,
+   "escalade": 47,
    "apaisement": 4,
-   "ton": 0.57,
+   "ton": 0.61,
    "sens_probable": 1,
    "titres": [
+    {
+     "titre": "Global oil industry adapts to persistent Strait of Hormuz disruptions - Oil & Gas 360",
+     "source": "Oil & Gas 360",
+     "date": "Thu, 17 Dec 2026 20:37:20 GMT"
+    },
     {
      "titre": "Iran hits record eight oil tankers in the Strait of Hormuz as part of 'new phase of management' - New York Post",
      "source": "New York Post",
@@ -24,55 +29,15 @@
      "date": "Thu, 17 Dec 2026 20:01:35 GMT"
     },
     {
-     "titre": "China sought safe transit for Red Sea oil shipments from Houthis: Report - Middle East Eye",
-     "source": "Middle East Eye",
-     "date": "Thu, 17 Dec 2026 19:37:00 GMT"
-    },
-    {
-     "titre": "Iran hits at least eight oil tankers in 24 hours, sources say - Report.az",
-     "source": "Report.az",
-     "date": "Thu, 17 Dec 2026 19:21:28 GMT"
+     "titre": "Iran attacks most tankers in single day since start of war - Al Jazeera",
+     "source": "Al Jazeera",
+     "date": "Thu, 17 Dec 2026 19:48:29 GMT"
     }
    ],
    "source": "Google News"
   },
   "XAUUSD": {
    "nom": "Or",
-   "niveau": "élevé",
-   "pic_couverture": 2.32,
-   "reference": "7 j",
-   "titres_6h": 20,
-   "titres_24h": 54,
-   "escalade": 20,
-   "apaisement": 3,
-   "ton": 0.46,
-   "sens_probable": 1,
-   "titres": [
-    {
-     "titre": "U.S. Navy: New 9th Fleet won’t alter local operations - Tribune & Georgian",
-     "source": "Tribune & Georgian",
-     "date": "Thu, 17 Dec 2026 20:00:36 GMT"
-    },
-    {
-     "titre": "Gold Surges Amid Dip-Buying, Risk-On Sentiment In U.S. Equities - Nasdaq",
-     "source": "Nasdaq",
-     "date": "Thu, 17 Dec 2026 18:40:00 GMT"
-    },
-    {
-     "titre": "The Heaviest Gold Nuclei Are Tightly Bound - American Physical Society",
-     "source": "American Physical Society",
-     "date": "Thu, 17 Dec 2026 18:02:50 GMT"
-    },
-    {
-     "titre": "Gold rates in Hyderabad fall sharply in 2026 after hitting record high - The Siasat Daily",
-     "source": "The Siasat Daily",
-     "date": "Thu, 17 Dec 2026 17:41:57 GMT"
-    }
-   ],
-   "source": "Google News"
-  },
-  "EURUSD": {
-   "nom": "EUR/USD",
    "niveau": "normal",
    "pic_couverture": 0.0,
    "reference": "7 j",
@@ -85,92 +50,85 @@
    "titres": [],
    "source": "Google News"
   },
-  "GER40": {
-   "nom": "DAX",
+  "EURUSD": {
+   "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.23,
+   "pic_couverture": 1.52,
    "reference": "7 j",
-   "titres_6h": 12,
-   "titres_24h": 56,
-   "escalade": 14,
-   "apaisement": 1,
-   "ton": 0.38,
+   "titres_6h": 51,
+   "titres_24h": 97,
+   "escalade": 68,
+   "apaisement": 5,
+   "ton": 0.73,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "The Ministry of Foreign Affairs named five countries that supplied Russia with fuel in November in circumvention of sanctions - Українські Національні Новини (УНН)",
-     "source": "Українські Національні Новини (УНН)",
-     "date": "Thu, 17 Dec 2026 17:56:54 GMT"
+     "titre": "Corrupt officials end up paying for Ukraine's war robots: seized cash goes to corps that took back 176 square km from Russian soldiers - Euromaidan Press",
+     "source": "Euromaidan Press",
+     "date": "Thu, 17 Dec 2026 20:48:37 GMT"
     },
     {
-     "titre": "Ukraine Says Russia Imported 440,000 Tons of Fuel in November, Seeks Sanctions on 8 Tankers - UNITED24 Media",
-     "source": "UNITED24 Media",
-     "date": "Thu, 17 Dec 2026 17:44:36 GMT"
+     "titre": "Ukraine’s Resilience Has Its Limits - Foreign Policy",
+     "source": "Foreign Policy",
+     "date": "Thu, 17 Dec 2026 20:48:04 GMT"
     },
     {
-     "titre": "Five countries supplied Russia with fuel by bypassing sanctions, Foreign Ministry says - Цензор.НЕТ",
-     "source": "Цензор.НЕТ",
-     "date": "Thu, 17 Dec 2026 17:28:00 GMT"
+     "titre": "Video Trump’s diplomatic efforts to end Russia’s war in Ukraine face scrutiny - ABC News - Breaking News, Latest News and Videos",
+     "source": "ABC News - Breaking News, Latest News and Videos",
+     "date": "Thu, 17 Dec 2026 20:44:58 GMT"
     },
     {
-     "titre": "Donald Trump Envoy Accused of Blocking Efforts to Free Americans in Russia - LittleThings.com",
-     "source": "LittleThings.com",
-     "date": "Thu, 17 Dec 2026 17:19:59 GMT"
+     "titre": "Putin Faces European Criticism Over Ukraine War at G20 Summit - caspiannews.com",
+     "source": "caspiannews.com",
+     "date": "Thu, 17 Dec 2026 20:44:43 GMT"
     }
    ],
    "source": "Google News"
   },
+  "GER40": {
+   "nom": "DAX",
+   "niveau": "normal",
+   "pic_couverture": 0.0,
+   "reference": "7 j",
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
+   "sens_probable": 0,
+   "titres": [],
+   "source": "Google News"
+  },
   "BTCUSD": {
    "nom": "BTC",
-   "niveau": "élevé",
-   "pic_couverture": 2.1,
+   "niveau": "normal",
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 45,
-   "titres_24h": 98,
-   "escalade": 33,
-   "apaisement": 3,
-   "ton": 0.37,
-   "sens_probable": -1,
-   "titres": [
-    {
-     "titre": "Mercado Bitcoin Resumes Withdrawals 45 Days After Hack, With Trading Still Curbed - bloomingbit",
-     "source": "bloomingbit",
-     "date": "Thu, 17 Dec 2026 20:29:47 GMT"
-    },
-    {
-     "titre": "Mercado Bitcoin reopens crypto withdrawals 45 days after November hack - TradingView",
-     "source": "TradingView",
-     "date": "Thu, 17 Dec 2026 20:11:02 GMT"
-    },
-    {
-     "titre": "Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack - Decrypt",
-     "source": "Decrypt",
-     "date": "Thu, 17 Dec 2026 20:05:41 GMT"
-    },
-    {
-     "titre": "Prediction: Where Could Bitcoin End 2026? - 24/7 Wall St.",
-     "source": "24/7 Wall St.",
-     "date": "Thu, 17 Dec 2026 19:58:00 GMT"
-    }
-   ],
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
+   "sens_probable": 0,
+   "titres": [],
    "source": "Google News"
   },
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.71,
+   "pic_couverture": 0.7,
    "reference": "7 j",
    "titres_6h": 6,
-   "titres_24h": 47,
-   "escalade": 13,
-   "apaisement": 13,
-   "ton": 0.0,
+   "titres_24h": 45,
+   "escalade": 12,
+   "apaisement": 11,
+   "ton": 0.05,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "How Iran Uses Billions in Gold to Evade U.S. Sanctions - The New York Times",
-     "source": "The New York Times",
-     "date": "Thu, 17 Dec 2026 17:17:26 GMT"
+     "titre": "The Year in Sanctions, Risk, and Compliance: Experts dish on China export controls, Iran war, Nvidia, more - Kharon",
+     "source": "Kharon",
+     "date": "Thu, 17 Dec 2026 20:41:45 GMT"
     },
     {
      "titre": "KuCoin Global to fight EU transaction ban in new Russia sanctions package - Invezz",
@@ -183,9 +141,9 @@
      "date": "Thu, 17 Dec 2026 17:10:00 GMT"
     },
     {
-     "titre": "China says US-China trade truce will be extended further - Social News XYZ",
-     "source": "Social News XYZ",
-     "date": "Thu, 17 Dec 2026 15:37:49 GMT"
+     "titre": "China enters new year with upper hand over US - Taipei Times",
+     "source": "Taipei Times",
+     "date": "Thu, 17 Dec 2026 16:00:00 GMT"
     }
    ],
    "source": "Google News"
@@ -1092,6 +1050,10 @@
    {
     "t": 1797539765331,
     "c6": 33
+   },
+   {
+    "t": 1797542463966,
+    "c6": 32
    }
   ],
   "XAUUSD": [
@@ -1994,6 +1956,10 @@
    {
     "t": 1797539765331,
     "c6": 20
+   },
+   {
+    "t": 1797542463966,
+    "c6": 0
    }
   ],
   "EURUSD": [
@@ -2896,6 +2862,10 @@
    {
     "t": 1797539765331,
     "c6": 0
+   },
+   {
+    "t": 1797542463966,
+    "c6": 51
    }
   ],
   "GER40": [
@@ -3798,6 +3768,10 @@
    {
     "t": 1797539765331,
     "c6": 12
+   },
+   {
+    "t": 1797542463966,
+    "c6": 0
    }
   ],
   "BTCUSD": [
@@ -4700,6 +4674,10 @@
    {
     "t": 1797539765331,
     "c6": 45
+   },
+   {
+    "t": 1797542463966,
+    "c6": 0
    }
   ],
   "AUDUSD": [
@@ -5601,6 +5579,10 @@
    },
    {
     "t": 1797539765331,
+    "c6": 6
+   },
+   {
+    "t": 1797542463966,
     "c6": 6
    }
   ]
