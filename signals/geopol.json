@@ -1,37 +1,37 @@
 {
- "le": 1797506181384,
+ "le": 1797508916265,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 1.47,
+   "pic_couverture": 1.68,
    "reference": "7 j",
-   "titres_6h": 21,
-   "titres_24h": 96,
-   "escalade": 20,
-   "apaisement": 1,
-   "ton": 0.54,
+   "titres_6h": 24,
+   "titres_24h": 92,
+   "escalade": 27,
+   "apaisement": 2,
+   "ton": 0.57,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Stop Watching Brent and WTI on Hormuz: Iraq Gets $55, Japan Pays $125, and a 2027 Price War Is Likely - Anas Alhajji | Substack",
+     "source": "Anas Alhajji | Substack",
+     "date": "Thu, 17 Dec 2026 11:24:58 GMT"
+    },
+    {
+     "titre": "2 Indians Missing After Projectile Attack Sinks Oil Tanker In Gulf Of Aden - NDTV",
+     "source": "NDTV",
+     "date": "Thu, 17 Dec 2026 11:22:26 GMT"
+    },
+    {
+     "titre": "Oil prices extend gains as Middle East tanker attacks fan supply concerns - Reuters",
+     "source": "Reuters",
+     "date": "Thu, 17 Dec 2026 11:18:37 GMT"
+    },
     {
      "titre": "India condemns oil tanker attack as 7 seafarers remain missing - Anadolu Ajansı",
      "source": "Anadolu Ajansı",
      "date": "Thu, 17 Dec 2026 10:58:58 GMT"
-    },
-    {
-     "titre": "Two oil tankers hit mines near Strait of Hormuz, Iran says - Middle East Eye",
-     "source": "Middle East Eye",
-     "date": "Thu, 17 Dec 2026 10:47:00 GMT"
-    },
-    {
-     "titre": "Oil Extends Gains as Middle East Shipping Risks Threaten Resilient Gulf Flows - WSJ",
-     "source": "WSJ",
-     "date": "Thu, 17 Dec 2026 09:51:00 GMT"
-    },
-    {
-     "titre": "Saudi-linked oil tanker sinks off Djibouti after projectile strike, seven missing - DefenceWeb",
-     "source": "DefenceWeb",
-     "date": "Thu, 17 Dec 2026 09:47:59 GMT"
     }
    ],
    "source": "Google News"
@@ -39,36 +39,15 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.81,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 7,
-   "titres_24h": 58,
-   "escalade": 8,
-   "apaisement": 3,
-   "ton": 0.28,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "The Financial Surveillance System Has a Gaping Hole the Shape of a Gold Bar - The New York Times",
-     "source": "The New York Times",
-     "date": "Thu, 17 Dec 2026 10:02:25 GMT"
-    },
-    {
-     "titre": "How Iran Uses Billions in Gold to Evade U.S. Sanctions - The New York Times",
-     "source": "The New York Times",
-     "date": "Thu, 17 Dec 2026 10:00:35 GMT"
-    },
-    {
-     "titre": "S&P rally but still falling: Five reasons why for US indices, Gold in falling wedge? [Video] - FXStreet",
-     "source": "FXStreet",
-     "date": "Thu, 17 Dec 2026 09:02:36 GMT"
-    },
-    {
-     "titre": "Opinion | Why China Is Hoarding Gold, And What It Knows About The US - NDTV",
-     "source": "NDTV",
-     "date": "Thu, 17 Dec 2026 08:35:01 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "EURUSD": {
@@ -88,75 +67,19 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 1.62,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 16,
-   "titres_24h": 51,
-   "escalade": 10,
-   "apaisement": 3,
-   "ton": 0.28,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Saudi Arabia’s Iran War Crisis Is Now a Royal Test for MBS - Newsweek",
-     "source": "Newsweek",
-     "date": "Thu, 17 Dec 2026 11:06:00 GMT"
-    },
-    {
-     "titre": "No ceasefire, no peace: The wars that continued to dominate global headlines in 2026 - شبكة تواصل الإخبارية",
-     "source": "شبكة تواصل الإخبارية",
-     "date": "Thu, 17 Dec 2026 09:40:52 GMT"
-    },
-    {
-     "titre": "Denmark turns for second \"nuclear umbrella\" - China Military Online",
-     "source": "China Military Online",
-     "date": "Thu, 17 Dec 2026 09:38:04 GMT"
-    },
-    {
-     "titre": "Preview 2027: Sustained electrification push offers path out of fossil cost trap – Agora Energiewende - Clean Energy Wire",
-     "source": "Clean Energy Wire",
-     "date": "Thu, 17 Dec 2026 09:30:00 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "BTCUSD": {
    "nom": "BTC",
-   "niveau": "normal",
-   "pic_couverture": 1.71,
-   "reference": "7 j",
-   "titres_6h": 36,
-   "titres_24h": 99,
-   "escalade": 12,
-   "apaisement": 0,
-   "ton": 0.18,
-   "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Crypto market catches a break as Bitcoin price retakes $45K and altcoins rally - Crypto News",
-     "source": "Crypto News",
-     "date": "Thu, 17 Dec 2026 10:57:38 GMT"
-    },
-    {
-     "titre": "EU bans transactions with Kyrgyz crypto firms over Russia sanctions evasion - Crypto Briefing",
-     "source": "Crypto Briefing",
-     "date": "Thu, 17 Dec 2026 10:39:16 GMT"
-    },
-    {
-     "titre": "EU Adopts 22nd Russia Sanctions Package - Mirage News",
-     "source": "Mirage News",
-     "date": "Thu, 17 Dec 2026 10:28:00 GMT"
-    },
-    {
-     "titre": "What's driving crypto recovery? - FXStreet",
-     "source": "FXStreet",
-     "date": "Thu, 17 Dec 2026 10:22:37 GMT"
-    }
-   ],
-   "source": "Google News"
-  },
-  "AUDUSD": {
-   "nom": "AUD/USD",
    "niveau": "normal",
    "pic_couverture": 0.0,
    "reference": "7 j",
@@ -167,6 +90,41 @@
    "ton": 0.0,
    "sens_probable": 0,
    "titres": [],
+   "source": "Google News"
+  },
+  "AUDUSD": {
+   "nom": "AUD/USD",
+   "niveau": "normal",
+   "pic_couverture": 1.54,
+   "reference": "7 j",
+   "titres_6h": 13,
+   "titres_24h": 46,
+   "escalade": 11,
+   "apaisement": 15,
+   "ton": -0.17,
+   "sens_probable": 0,
+   "titres": [
+    {
+     "titre": "APEC Summit in Shenzhen Marred by Geopolitical Rifts and Trump’s Unabated Trade War - Vocal",
+     "source": "Vocal",
+     "date": "Thu, 17 Dec 2026 11:53:01 GMT"
+    },
+    {
+     "titre": "China Keeps Trade Truce in Play as Deadline Nears - NAI500",
+     "source": "NAI500",
+     "date": "Thu, 17 Dec 2026 11:27:39 GMT"
+    },
+    {
+     "titre": "Beijing says it's working on extending trade truce with the US - 95.5 WSB",
+     "source": "95.5 WSB",
+     "date": "Thu, 17 Dec 2026 10:05:30 GMT"
+    },
+    {
+     "titre": "US, China Extend Trade Truce a Day After Trump-Xi Summit - bloomingbit",
+     "source": "bloomingbit",
+     "date": "Thu, 17 Dec 2026 10:02:44 GMT"
+    }
+   ],
    "source": "Google News"
   }
  },
@@ -1015,6 +973,10 @@
    {
     "t": 1797506181384,
     "c6": 21
+   },
+   {
+    "t": 1797508916265,
+    "c6": 24
    }
   ],
   "XAUUSD": [
@@ -1861,6 +1823,10 @@
    {
     "t": 1797506181384,
     "c6": 7
+   },
+   {
+    "t": 1797508916265,
+    "c6": 0
    }
   ],
   "EURUSD": [
@@ -2706,6 +2672,10 @@
    },
    {
     "t": 1797506181384,
+    "c6": 0
+   },
+   {
+    "t": 1797508916265,
     "c6": 0
    }
   ],
@@ -3553,6 +3523,10 @@
    {
     "t": 1797506181384,
     "c6": 16
+   },
+   {
+    "t": 1797508916265,
+    "c6": 0
    }
   ],
   "BTCUSD": [
@@ -4399,6 +4373,10 @@
    {
     "t": 1797506181384,
     "c6": 36
+   },
+   {
+    "t": 1797508916265,
+    "c6": 0
    }
   ],
   "AUDUSD": [
@@ -5245,6 +5223,10 @@
    {
     "t": 1797506181384,
     "c6": 0
+   },
+   {
+    "t": 1797508916265,
+    "c6": 13
    }
   ]
  }
