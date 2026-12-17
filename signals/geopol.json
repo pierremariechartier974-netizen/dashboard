@@ -1,14 +1,14 @@
 {
- "le": 1797536774205,
+ "le": 1797537311143,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "élevé",
-   "pic_couverture": 2.24,
+   "pic_couverture": 2.11,
    "reference": "7 j",
-   "titres_6h": 33,
+   "titres_6h": 31,
    "titres_24h": 97,
-   "escalade": 45,
+   "escalade": 44,
    "apaisement": 4,
    "ton": 0.59,
    "sens_probable": 1,
@@ -39,19 +39,24 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "élevé",
-   "pic_couverture": 2.22,
+   "pic_couverture": 2.33,
    "reference": "7 j",
-   "titres_6h": 19,
+   "titres_6h": 20,
    "titres_24h": 53,
-   "escalade": 21,
+   "escalade": 20,
    "apaisement": 3,
-   "ton": 0.5,
+   "ton": 0.47,
    "sens_probable": 1,
    "titres": [
     {
      "titre": "Gold Surges Amid Dip-Buying, Risk-On Sentiment In U.S. Equities - Nasdaq",
      "source": "Nasdaq",
      "date": "Thu, 17 Dec 2026 18:40:00 GMT"
+    },
+    {
+     "titre": "The Heaviest Gold Nuclei Are Tightly Bound - American Physical Society",
+     "source": "American Physical Society",
+     "date": "Thu, 17 Dec 2026 18:02:50 GMT"
     },
     {
      "titre": "Gold rates in Hyderabad fall sharply in 2026 after hitting record high - The Siasat Daily",
@@ -62,11 +67,6 @@
      "titre": "Israel’s New Leadership and What Comes Next - Geopolitical Futures",
      "source": "Geopolitical Futures",
      "date": "Thu, 17 Dec 2026 17:23:48 GMT"
-    },
-    {
-     "titre": "How Iran Uses Billions in Gold to Evade U.S. Sanctions - The New York Times",
-     "source": "The New York Times",
-     "date": "Thu, 17 Dec 2026 17:17:26 GMT"
     }
    ],
    "source": "Google News"
@@ -78,15 +78,20 @@
    "reference": "7 j",
    "titres_6h": 57,
    "titres_24h": 94,
-   "escalade": 65,
-   "apaisement": 5,
-   "ton": 0.68,
+   "escalade": 64,
+   "apaisement": 7,
+   "ton": 0.65,
    "sens_probable": 0,
    "titres": [
     {
      "titre": "EU Targets Sports, Crypto, and Ex-Combatants with 22nd Sanctions Package Against Russia - Kharon",
      "source": "Kharon",
      "date": "Thu, 17 Dec 2026 19:32:40 GMT"
+    },
+    {
+     "titre": "EU locks sanctions on Russia's war economy until 2029 and closes crypto loophole for first time - Euromaidan Press",
+     "source": "Euromaidan Press",
+     "date": "Thu, 17 Dec 2026 19:30:00 GMT"
     },
     {
      "titre": "EU Extends Russia Sanctions To 2029 As 3 UAE Entities Face Curbs - Forbes Middle East",
@@ -97,11 +102,6 @@
      "titre": "RUSSIA: New European Union sanctions on Russia formally adopted and published, in direct conflict with the IOC’s view of athlete rights - The Sports Examiner",
      "source": "The Sports Examiner",
      "date": "Thu, 17 Dec 2026 19:21:55 GMT"
-    },
-    {
-     "titre": "Putin vows to modernise Russia’s nuclear forces, wider use of AI in Ukraine war - Firstpost",
-     "source": "Firstpost",
-     "date": "Thu, 17 Dec 2026 19:16:33 GMT"
     }
    ],
    "source": "Google News"
@@ -109,15 +109,20 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 1.64,
+   "pic_couverture": 1.74,
    "reference": "7 j",
-   "titres_6h": 16,
+   "titres_6h": 17,
    "titres_24h": 56,
    "escalade": 14,
    "apaisement": 1,
-   "ton": 0.35,
+   "ton": 0.36,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Five Countries Supplied Fuel to Russia in Circumvention of Sanctions — Foreign Ministry - UA.NEWS",
+     "source": "UA.NEWS",
+     "date": "Thu, 17 Dec 2026 18:57:11 GMT"
+    },
     {
      "titre": "The Ministry of Foreign Affairs named five countries that supplied Russia with fuel in November in circumvention of sanctions - Українські Національні Новини (УНН)",
      "source": "Українські Національні Новини (УНН)",
@@ -132,11 +137,6 @@
      "titre": "Five countries supplied Russia with fuel by bypassing sanctions, Foreign Ministry says - Цензор.НЕТ",
      "source": "Цензор.НЕТ",
      "date": "Thu, 17 Dec 2026 17:28:00 GMT"
-    },
-    {
-     "titre": "Donald Trump Envoy Accused of Blocking Efforts to Free Americans in Russia - LittleThings.com",
-     "source": "LittleThings.com",
-     "date": "Thu, 17 Dec 2026 17:19:59 GMT"
     }
    ],
    "source": "Google News"
@@ -147,31 +147,31 @@
    "pic_couverture": 2.26,
    "reference": "7 j",
    "titres_6h": 48,
-   "titres_24h": 97,
-   "escalade": 31,
+   "titres_24h": 98,
+   "escalade": 32,
    "apaisement": 0,
    "ton": 0.39,
    "sens_probable": -1,
    "titres": [
+    {
+     "titre": "BMO: Bank of Montreal prices 200% leveraged Bitcoin ETF notes due 2029 - Quantisnow",
+     "source": "Quantisnow",
+     "date": "Thu, 17 Dec 2026 19:54:23 GMT"
+    },
     {
      "titre": "EU Targets Sports, Crypto, and Ex-Combatants with 22nd Sanctions Package Against Russia - Kharon",
      "source": "Kharon",
      "date": "Thu, 17 Dec 2026 19:32:40 GMT"
     },
     {
+     "titre": "EU locks sanctions on Russia's war economy until 2029 and closes crypto loophole for first time - Euromaidan Press",
+     "source": "Euromaidan Press",
+     "date": "Thu, 17 Dec 2026 19:30:00 GMT"
+    },
+    {
      "titre": "US Spot-Bitcoin ETFs See Five Straight Trading Days of Net Outflows, Topping $1 Billion - bloomingbit",
      "source": "bloomingbit",
      "date": "Thu, 17 Dec 2026 19:14:21 GMT"
-    },
-    {
-     "titre": "Russia, Brazil move to close gaps in crypto regulation - TradingView",
-     "source": "TradingView",
-     "date": "Thu, 17 Dec 2026 18:45:33 GMT"
-    },
-    {
-     "titre": "Bitcoin ETF Outflows Hit $1.06B as Holdings Sink to 19-Month Low - Bitcoin News",
-     "source": "Bitcoin News",
-     "date": "Thu, 17 Dec 2026 18:32:10 GMT"
     }
    ],
    "source": "Google News"
@@ -179,13 +179,13 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.83,
+   "pic_couverture": 0.71,
    "reference": "7 j",
-   "titres_6h": 7,
+   "titres_6h": 6,
    "titres_24h": 46,
    "escalade": 12,
-   "apaisement": 15,
-   "ton": -0.14,
+   "apaisement": 16,
+   "ton": -0.17,
    "sens_probable": 0,
    "titres": [
     {
@@ -1105,6 +1105,10 @@
    {
     "t": 1797536774205,
     "c6": 33
+   },
+   {
+    "t": 1797537311143,
+    "c6": 31
    }
   ],
   "XAUUSD": [
@@ -1999,6 +2003,10 @@
    {
     "t": 1797536774205,
     "c6": 19
+   },
+   {
+    "t": 1797537311143,
+    "c6": 20
    }
   ],
   "EURUSD": [
@@ -2892,6 +2900,10 @@
    },
    {
     "t": 1797536774205,
+    "c6": 57
+   },
+   {
+    "t": 1797537311143,
     "c6": 57
    }
   ],
@@ -3787,6 +3799,10 @@
    {
     "t": 1797536774205,
     "c6": 16
+   },
+   {
+    "t": 1797537311143,
+    "c6": 17
    }
   ],
   "BTCUSD": [
@@ -4680,6 +4696,10 @@
    },
    {
     "t": 1797536774205,
+    "c6": 48
+   },
+   {
+    "t": 1797537311143,
     "c6": 48
    }
   ],
@@ -5575,6 +5595,10 @@
    {
     "t": 1797536774205,
     "c6": 7
+   },
+   {
+    "t": 1797537311143,
+    "c6": 6
    }
   ]
  }
