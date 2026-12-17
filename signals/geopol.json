@@ -1,51 +1,72 @@
 {
- "le": 1797523282249,
+ "le": 1797525990213,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
-   "niveau": "normal",
-   "pic_couverture": 0.0,
+   "niveau": "élevé",
+   "pic_couverture": 2.55,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
-   "sens_probable": 0,
-   "titres": [],
+   "titres_6h": 37,
+   "titres_24h": 97,
+   "escalade": 38,
+   "apaisement": 3,
+   "ton": 0.55,
+   "sens_probable": 1,
+   "titres": [
+    {
+     "titre": "Oil prices up more than 3% as Middle East tanker attacks fan supply concerns - Reuters",
+     "source": "Reuters",
+     "date": "Thu, 17 Dec 2026 16:34:03 GMT"
+    },
+    {
+     "titre": "Crude oil jumps 3% as at least five tankers come under attack in Persian Gulf - MLQ.ai",
+     "source": "MLQ.ai",
+     "date": "Thu, 17 Dec 2026 16:25:03 GMT"
+    },
+    {
+     "titre": "Goldman Sachs sees twist in oil supply amid Hormuz crisis - TheStreet",
+     "source": "TheStreet",
+     "date": "Thu, 17 Dec 2026 16:03:00 GMT"
+    },
+    {
+     "titre": "Oil prices swung through 2026 as war with Iran disrupted shipping - qz.com",
+     "source": "qz.com",
+     "date": "Thu, 17 Dec 2026 15:56:32 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "XAUUSD": {
    "nom": "Or",
    "niveau": "élevé",
-   "pic_couverture": 2.34,
+   "pic_couverture": 2.57,
    "reference": "7 j",
-   "titres_6h": 20,
+   "titres_6h": 22,
    "titres_24h": 55,
-   "escalade": 16,
+   "escalade": 17,
    "apaisement": 4,
-   "ton": 0.43,
+   "ton": 0.42,
    "sens_probable": 1,
    "titres": [
+    {
+     "titre": "A way around sanctions found: Iran’s gold plan - TodayPress.tv",
+     "source": "TodayPress.tv",
+     "date": "Thu, 17 Dec 2026 16:35:00 GMT"
+    },
+    {
+     "titre": "To Dodge US Sanctions, Iran Turns to Billions in Gold - Newser",
+     "source": "Newser",
+     "date": "Thu, 17 Dec 2026 16:21:00 GMT"
+    },
+    {
+     "titre": "Iran Uses Gold to Bypass US Sanctions During Wartime - bsinews.id",
+     "source": "bsinews.id",
+     "date": "Thu, 17 Dec 2026 16:05:05 GMT"
+    },
     {
      "titre": "Iran Isn't Messing Around Anymore: It Brought In 65 Tons of Gold in Sanctions-Busting Quantities - National Security Journal",
      "source": "National Security Journal",
      "date": "Thu, 17 Dec 2026 15:31:45 GMT"
-    },
-    {
-     "titre": "Iran uses billions of dollars' worth of gold to evade Trump's \"stranglehold\" - NYT - Українські Національні Новини (УНН)",
-     "source": "Українські Національні Новини (УНН)",
-     "date": "Thu, 17 Dec 2026 15:30:42 GMT"
-    },
-    {
-     "titre": "Iran's $5.8 Billion Gold Haul Exposes US Sanctions Gap - Newsmax",
-     "source": "Newsmax",
-     "date": "Thu, 17 Dec 2026 15:27:57 GMT"
-    },
-    {
-     "titre": "Iran's half-year GDP contracts 10.8% amid war with US: statistics centre - Investify",
-     "source": "Investify",
-     "date": "Thu, 17 Dec 2026 15:21:36 GMT"
     }
    ],
    "source": "Google News"
@@ -53,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "élevé",
-   "pic_couverture": 1.83,
+   "pic_couverture": 1.89,
    "reference": "7 j",
-   "titres_6h": 61,
-   "titres_24h": 93,
-   "escalade": 62,
-   "apaisement": 6,
-   "ton": 0.69,
+   "titres_6h": 63,
+   "titres_24h": 92,
+   "escalade": 59,
+   "apaisement": 8,
+   "ton": 0.65,
    "sens_probable": -1,
    "titres": [
+    {
+     "titre": "RUSSIA : How Christians Against War became a \"foreign agent\" - Forum 18",
+     "source": "Forum 18",
+     "date": "Thu, 17 Dec 2026 16:39:48 GMT"
+    },
+    {
+     "titre": "Zelensky meets EU chiefs after saying Trump 'taking Russia's side' - France 24",
+     "source": "France 24",
+     "date": "Thu, 17 Dec 2026 16:19:35 GMT"
+    },
+    {
+     "titre": "EU cuts off Kyrgyzstan’s entire crypto sector in latest Russia sanctions package - CoinDesk",
+     "source": "CoinDesk",
+     "date": "Thu, 17 Dec 2026 16:09:17 GMT"
+    },
     {
      "titre": "Russian state pollster asks whether nuclear weapons can be used to win a war - https://theins.press/en",
      "source": "https://theins.press/en",
      "date": "Thu, 17 Dec 2026 15:52:35 GMT"
-    },
-    {
-     "titre": "What's in the EU's 22nd package of sanctions against Russia? - Reuters",
-     "source": "Reuters",
-     "date": "Thu, 17 Dec 2026 15:44:07 GMT"
-    },
-    {
-     "titre": "Lukashenko says US proposed humanitarian corridor for Ukrainian grain through Belarus - Anadolu Ajansı",
-     "source": "Anadolu Ajansı",
-     "date": "Thu, 17 Dec 2026 15:29:16 GMT"
-    },
-    {
-     "titre": "Foreign Affairs Council: Press remarks by High Representative Kaja Kallas upon arrival - EEAS",
-     "source": "EEAS",
-     "date": "Thu, 17 Dec 2026 15:23:50 GMT"
     }
    ],
    "source": "Google News"
@@ -88,29 +109,71 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 1.53,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 15,
+   "titres_24h": 56,
+   "escalade": 12,
+   "apaisement": 2,
+   "ton": 0.26,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Britain to Scrap 700-Year-Old Unelected Lords Under Burnham Plan - Newsweek",
+     "source": "Newsweek",
+     "date": "Thu, 17 Dec 2026 15:18:00 GMT"
+    },
+    {
+     "titre": "Post-Quantum Data Availability: Challenges for Rollups Ahead of 2027 - blockchain.news",
+     "source": "blockchain.news",
+     "date": "Thu, 17 Dec 2026 15:02:00 GMT"
+    },
+    {
+     "titre": "Binance Opens Free Community Hubs in Kyiv and Odesa Amid Energy Crisis - Blockchain News",
+     "source": "Blockchain News",
+     "date": "Thu, 17 Dec 2026 15:01:00 GMT"
+    },
+    {
+     "titre": "Russia Sends Warning Over Secret ‘Operation Legoland’ Spy Force Reports - Newsweek",
+     "source": "Newsweek",
+     "date": "Thu, 17 Dec 2026 14:59:00 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "BTCUSD": {
    "nom": "BTC",
-   "niveau": "normal",
-   "pic_couverture": 0.0,
+   "niveau": "élevé",
+   "pic_couverture": 2.44,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
+   "titres_6h": 52,
+   "titres_24h": 98,
+   "escalade": 34,
    "apaisement": 0,
-   "ton": 0.0,
-   "sens_probable": 0,
-   "titres": [],
+   "ton": 0.41,
+   "sens_probable": -1,
+   "titres": [
+    {
+     "titre": "EU bans transactions with KuCoin and seven Russian crypto miners in 22nd sanctions package - IntelliNews",
+     "source": "IntelliNews",
+     "date": "Thu, 17 Dec 2026 16:23:35 GMT"
+    },
+    {
+     "titre": "Crypto: The European Union Toughens Its Tone Against KuCoin and Moscow's Financial Allies - Cointribune",
+     "source": "Cointribune",
+     "date": "Thu, 17 Dec 2026 16:17:04 GMT"
+    },
+    {
+     "titre": "EU cuts off Kyrgyzstan’s entire crypto sector in latest Russia sanctions package - CoinDesk",
+     "source": "CoinDesk",
+     "date": "Thu, 17 Dec 2026 16:09:17 GMT"
+    },
+    {
+     "titre": "KuCoin challenges EU ban, sets January 7 withdrawal deadline - Crypto News",
+     "source": "Crypto News",
+     "date": "Thu, 17 Dec 2026 16:04:49 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "AUDUSD": {
@@ -1001,6 +1064,10 @@
    {
     "t": 1797523282249,
     "c6": 0
+   },
+   {
+    "t": 1797525990213,
+    "c6": 37
    }
   ],
   "XAUUSD": [
@@ -1875,6 +1942,10 @@
    {
     "t": 1797523282249,
     "c6": 20
+   },
+   {
+    "t": 1797525990213,
+    "c6": 22
    }
   ],
   "EURUSD": [
@@ -2749,6 +2820,10 @@
    {
     "t": 1797523282249,
     "c6": 61
+   },
+   {
+    "t": 1797525990213,
+    "c6": 63
    }
   ],
   "GER40": [
@@ -3623,6 +3698,10 @@
    {
     "t": 1797523282249,
     "c6": 0
+   },
+   {
+    "t": 1797525990213,
+    "c6": 15
    }
   ],
   "BTCUSD": [
@@ -4497,6 +4576,10 @@
    {
     "t": 1797523282249,
     "c6": 0
+   },
+   {
+    "t": 1797525990213,
+    "c6": 52
    }
   ],
   "AUDUSD": [
@@ -5370,6 +5453,10 @@
    },
    {
     "t": 1797523282249,
+    "c6": 0
+   },
+   {
+    "t": 1797525990213,
     "c6": 0
    }
   ]
