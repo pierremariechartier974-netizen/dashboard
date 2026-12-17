@@ -1,11 +1,11 @@
 {
- "le": 1797496225489,
+ "le": 1797496525509,
  "fenetre": "kill zone de Londres",
  "setups": true,
  "actifs": {
   "XAUUSD": "demand H1 touchée, CHoCH M5 pas encore validé ; CHoCH M5 trop ancien (plus de 30 min)",
-  "EURUSD": "CHoCH M5 trop ancien (plus de 30 min) ; supply Asie touchée, CHoCH M5 pas encore validé",
-  "GER40": "obstacle majeur avant 2R ; supply H4 touchée, CHoCH M5 pas encore validé",
+  "EURUSD": "CHoCH M5 trop ancien (plus de 30 min) ; aucune supply touchée",
+  "GER40": "CHoCH M5 trop ancien (plus de 30 min) ; supply H4 touchée, CHoCH M5 pas encore validé",
   "BTCUSD": "aucune demand touchée ; CHoCH M5 trop ancien (plus de 30 min)",
   "USOIL": "aucune demand touchée ; supply H4 touchée, CHoCH M5 pas encore validé"
  },
@@ -18,7 +18,7 @@
  },
  "stats": {
   "signaux": 25,
-  "clos": 23,
+  "clos": 24,
   "gagnants": 9,
   "r_total": 0.85
  }
