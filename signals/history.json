@@ -3099,7 +3099,7 @@
    }
   ],
   "eurusd": 1.07089,
-  "statut": "ouvert",
+  "statut": "clos",
   "etapes": 0,
   "gestion": "suivi",
   "be_r": 1,
@@ -3137,7 +3137,10 @@
     "tf": "H4"
    }
   ],
-  "stop_courant": 3692.17
+  "stop_courant": 3692.17,
+  "issue": "stop",
+  "r": -1,
+  "clos_le": 1797512724812
  },
  {
   "cle": "GER40|-1|25111.6",
