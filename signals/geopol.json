@@ -1,18 +1,28 @@
 {
- "le": 1797471906842,
+ "le": 1797474375113,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 1.44,
+   "pic_couverture": 1.07,
    "reference": "7 j",
-   "titres_6h": 20,
-   "titres_24h": 78,
-   "escalade": 23,
-   "apaisement": 4,
-   "ton": 0.39,
+   "titres_6h": 15,
+   "titres_24h": 82,
+   "escalade": 24,
+   "apaisement": 3,
+   "ton": 0.46,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Iran Claims Four Oil Tankers Caught Fire in Strait of Hormuz, Announces Tighter Maritime Surveillance - Hindusthan Samachar English",
+     "source": "Hindusthan Samachar English",
+     "date": "Thu, 17 Dec 2026 02:16:21 GMT"
+    },
+    {
+     "titre": "Iran says oil tankers on fire in Strait of Hormuz - Neos Kosmos",
+     "source": "Neos Kosmos",
+     "date": "Thu, 17 Dec 2026 02:02:12 GMT"
+    },
     {
      "titre": "Oil Prices Rose As Strait Of Hormuz Risks Came Back - Finimize",
      "source": "Finimize",
@@ -22,16 +32,6 @@
      "titre": "Oil tanker sunk, four crew missing after attack off Djibouti - Al Jazeera",
      "source": "Al Jazeera",
      "date": "Thu, 17 Dec 2026 00:07:49 GMT"
-    },
-    {
-     "titre": "Strait of Hormuz Watch: Iran Proposes Reopening Plan, Shipping Attacks Continue - IndustryWeek",
-     "source": "IndustryWeek",
-     "date": "Wed, 16 Dec 2026 23:25:19 GMT"
-    },
-    {
-     "titre": "Saudis Slash Oil Production amid Houthi Attacks and Hormuz Threats - Breitbart",
-     "source": "Breitbart",
-     "date": "Wed, 16 Dec 2026 22:52:14 GMT"
     }
    ],
    "source": "Google News"
@@ -39,10 +39,10 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.17,
+   "pic_couverture": 0.82,
    "reference": "7 j",
-   "titres_6h": 10,
-   "titres_24h": 53,
+   "titres_6h": 7,
+   "titres_24h": 50,
    "escalade": 13,
    "apaisement": 1,
    "ton": 0.52,
@@ -54,11 +54,6 @@
      "date": "Thu, 17 Dec 2026 01:33:04 GMT"
     },
     {
-     "titre": "US court case exposes how Iran taps into Turkey’s corporate and financial sectors to evade sanctions - Nordic Monitor",
-     "source": "Nordic Monitor",
-     "date": "Wed, 16 Dec 2026 23:28:34 GMT"
-    },
-    {
      "titre": "KWS wins top public service award as Kindiki demands sanctions - 5050 Markets Kenya",
      "source": "5050 Markets Kenya",
      "date": "Wed, 16 Dec 2026 22:24:00 GMT"
@@ -67,6 +62,11 @@
      "titre": "‘Give back the gold!’ Milei under pressure after Argentina sends bars to UK - Mining.com",
      "source": "Mining.com",
      "date": "Wed, 16 Dec 2026 22:09:24 GMT"
+    },
+    {
+     "titre": "India, EU ink historic free trade deal amid geopolitical churn; PM Modi describes it as 'blueprint' for shared prosperity - Dailyhunt",
+     "source": "Dailyhunt",
+     "date": "Wed, 16 Dec 2026 21:52:36 GMT"
     }
    ],
    "source": "Google News"
@@ -74,29 +74,60 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 0.7,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 24,
+   "titres_24h": 65,
+   "escalade": 30,
+   "apaisement": 8,
+   "ton": 0.48,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "5 summit takeaways: Trump denounced Ukraine’s leader, basked in spotlight - The Washington Post",
+     "source": "The Washington Post",
+     "date": "Thu, 17 Dec 2026 01:54:12 GMT"
+    },
+    {
+     "titre": "Ceasefire, prisoner swap offer respite from Ukraine crisis - China Daily",
+     "source": "China Daily",
+     "date": "Thu, 17 Dec 2026 01:45:44 GMT"
+    },
+    {
+     "titre": "US journalist visits Russia, finds disconnect over Ukraine war - NewsNation",
+     "source": "NewsNation",
+     "date": "Thu, 17 Dec 2026 01:06:57 GMT"
+    },
+    {
+     "titre": "Ukraine war briefing: US envoys Witkoff and Kushner travel to Belarus to witness prisoner exchange - The Guardian",
+     "source": "The Guardian",
+     "date": "Thu, 17 Dec 2026 00:33:00 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.39,
+   "pic_couverture": 0.59,
    "reference": "7 j",
-   "titres_6h": 4,
-   "titres_24h": 55,
-   "escalade": 9,
+   "titres_6h": 6,
+   "titres_24h": 54,
+   "escalade": 8,
    "apaisement": 1,
-   "ton": 0.4,
+   "ton": 0.37,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "US plans to end deportation protections for Sudanese nationals - Yahoo News New Zealand",
+     "source": "Yahoo News New Zealand",
+     "date": "Thu, 17 Dec 2026 02:02:00 GMT"
+    },
+    {
+     "titre": "Ceasefire, prisoner swap offer respite from Ukraine crisis - China Daily",
+     "source": "China Daily",
+     "date": "Thu, 17 Dec 2026 01:45:44 GMT"
+    },
     {
      "titre": "Fresh Ship Attacks Rock UAE! Fujairah Faces New Threat As Gulf Shipping Crisis Explodes - The Times of India",
      "source": "The Times of India",
@@ -106,16 +137,6 @@
      "titre": "Putin Looks Like He Will Now Do Anything to Try and Win the Ukraine War (Or Destroy It) - National Security Journal",
      "source": "National Security Journal",
      "date": "Thu, 17 Dec 2026 00:12:50 GMT"
-    },
-    {
-     "titre": "Pope Leo Voices Concern Over Gaza Crisis, West Bank Violence to Herzog: how 19 outlets framed it - NewsCord",
-     "source": "NewsCord",
-     "date": "Wed, 16 Dec 2026 22:20:42 GMT"
-    },
-    {
-     "titre": "Cuba Braces for Its Hardest Year in Decades Amid Deepening Economic Crisis - The European Times",
-     "source": "The European Times",
-     "date": "Wed, 16 Dec 2026 21:26:45 GMT"
     }
    ],
    "source": "Google News"
@@ -123,13 +144,13 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.46,
+   "pic_couverture": 1.07,
    "reference": "7 j",
-   "titres_6h": 30,
-   "titres_24h": 98,
-   "escalade": 11,
-   "apaisement": 2,
-   "ton": 0.13,
+   "titres_6h": 22,
+   "titres_24h": 99,
+   "escalade": 9,
+   "apaisement": 0,
+   "ton": 0.17,
    "sens_probable": 0,
    "titres": [
     {
@@ -138,19 +159,19 @@
      "date": "Thu, 17 Dec 2026 01:25:00 GMT"
     },
     {
+     "titre": "Italy bans social media accounts for children under 13 - Cryptopolitan",
+     "source": "Cryptopolitan",
+     "date": "Thu, 17 Dec 2026 01:23:00 GMT"
+    },
+    {
      "titre": "Ukraine sells seized crypto for $7.7 million - grafa.com",
      "source": "grafa.com",
      "date": "Thu, 17 Dec 2026 01:21:25 GMT"
     },
     {
-     "titre": "Initia hacked for third time in three months, losses approach $7M - CryptoRank",
-     "source": "CryptoRank",
-     "date": "Thu, 17 Dec 2026 01:09:42 GMT"
-    },
-    {
-     "titre": "Bitcoin Holds Near $44,000 as ETF Outflows and Quantum Risks Weigh on Market - Businesskorea",
-     "source": "Businesskorea",
-     "date": "Thu, 17 Dec 2026 00:40:51 GMT"
+     "titre": "Bitcoin Clings to $44,000 as Spot ETF Outflows Hit $777.8 Million and Dollar Surges to 2026 High - BigGo Finance",
+     "source": "BigGo Finance",
+     "date": "Thu, 17 Dec 2026 00:55:00 GMT"
     }
    ],
    "source": "Google News"
@@ -158,15 +179,25 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.69,
+   "pic_couverture": 0.92,
    "reference": "7 j",
-   "titres_6h": 6,
+   "titres_6h": 8,
    "titres_24h": 35,
-   "escalade": 9,
+   "escalade": 10,
    "apaisement": 3,
-   "ton": 0.55,
+   "ton": 0.58,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Export Companies Worry More About China Competition Than U.S. Tariffs - 조선일보",
+     "source": "조선일보",
+     "date": "Thu, 17 Dec 2026 02:16:56 GMT"
+    },
+    {
+     "titre": "Trump–Xi Summit: Tariffs, Rare Earths, and Chips Unresolved; Nvidia Is Fueling China’s Robot Army - NTD News",
+     "source": "NTD News",
+     "date": "Thu, 17 Dec 2026 02:15:00 GMT"
+    },
     {
      "titre": "EU, UK aim to strike deal on steel tariffs by year-end - China Daily",
      "source": "China Daily",
@@ -176,16 +207,6 @@
      "titre": "Trump Couldn't Bring China to Heel With Tariffs... Japan: \"Xi Jinping Holds the Initiative in U.S.-China Talks\" - 파이낸셜뉴스",
      "source": "파이낸셜뉴스",
      "date": "Thu, 17 Dec 2026 00:31:11 GMT"
-    },
-    {
-     "titre": "Senate to weigh new China partnership, admissions sanctions language - The Ubyssey",
-     "source": "The Ubyssey",
-     "date": "Wed, 16 Dec 2026 23:59:25 GMT"
-    },
-    {
-     "titre": "Looming US Sanctions on Iran Put China Oil Buying in Spotlight - EnergyNow.com",
-     "source": "EnergyNow.com",
-     "date": "Wed, 16 Dec 2026 22:29:18 GMT"
     }
    ],
    "source": "Google News"
@@ -984,6 +1005,10 @@
    {
     "t": 1797471906842,
     "c6": 20
+   },
+   {
+    "t": 1797474375113,
+    "c6": 15
    }
   ],
   "XAUUSD": [
@@ -1778,6 +1803,10 @@
    {
     "t": 1797471906842,
     "c6": 10
+   },
+   {
+    "t": 1797474375113,
+    "c6": 7
    }
   ],
   "EURUSD": [
@@ -2572,6 +2601,10 @@
    {
     "t": 1797471906842,
     "c6": 0
+   },
+   {
+    "t": 1797474375113,
+    "c6": 24
    }
   ],
   "GER40": [
@@ -3366,6 +3399,10 @@
    {
     "t": 1797471906842,
     "c6": 4
+   },
+   {
+    "t": 1797474375113,
+    "c6": 6
    }
   ],
   "BTCUSD": [
@@ -4160,6 +4197,10 @@
    {
     "t": 1797471906842,
     "c6": 30
+   },
+   {
+    "t": 1797474375113,
+    "c6": 22
    }
   ],
   "AUDUSD": [
@@ -4954,6 +4995,10 @@
    {
     "t": 1797471906842,
     "c6": 6
+   },
+   {
+    "t": 1797474375113,
+    "c6": 8
    }
   ]
  }
