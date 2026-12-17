@@ -1,22 +1,27 @@
 {
- "le": 1797503482788,
+ "le": 1797506181384,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 1.54,
+   "pic_couverture": 1.47,
    "reference": "7 j",
-   "titres_6h": 22,
-   "titres_24h": 97,
-   "escalade": 23,
+   "titres_6h": 21,
+   "titres_24h": 96,
+   "escalade": 20,
    "apaisement": 1,
-   "ton": 0.51,
+   "ton": 0.54,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Sanctioned Oil Tanker Exits Hormuz With Transponders Switched On - Bloomberg.com",
-     "source": "Bloomberg.com",
-     "date": "Thu, 17 Dec 2026 10:03:18 GMT"
+     "titre": "India condemns oil tanker attack as 7 seafarers remain missing - Anadolu Ajansı",
+     "source": "Anadolu Ajansı",
+     "date": "Thu, 17 Dec 2026 10:58:58 GMT"
+    },
+    {
+     "titre": "Two oil tankers hit mines near Strait of Hormuz, Iran says - Middle East Eye",
+     "source": "Middle East Eye",
+     "date": "Thu, 17 Dec 2026 10:47:00 GMT"
     },
     {
      "titre": "Oil Extends Gains as Middle East Shipping Risks Threaten Resilient Gulf Flows - WSJ",
@@ -24,14 +29,9 @@
      "date": "Thu, 17 Dec 2026 09:51:00 GMT"
     },
     {
-     "titre": "Iran's navy says oil tanker catches fire in Strait of Hormuz - Oman Observer",
-     "source": "Oman Observer",
-     "date": "Thu, 17 Dec 2026 09:45:00 GMT"
-    },
-    {
-     "titre": "Oil prices extend gains as Middle East tanker attacks fan supply concerns - Reuters",
-     "source": "Reuters",
-     "date": "Thu, 17 Dec 2026 09:43:17 GMT"
+     "titre": "Saudi-linked oil tanker sinks off Djibouti after projectile strike, seven missing - DefenceWeb",
+     "source": "DefenceWeb",
+     "date": "Thu, 17 Dec 2026 09:47:59 GMT"
     }
    ],
    "source": "Google News"
@@ -42,10 +42,10 @@
    "pic_couverture": 0.81,
    "reference": "7 j",
    "titres_6h": 7,
-   "titres_24h": 55,
+   "titres_24h": 58,
    "escalade": 8,
    "apaisement": 3,
-   "ton": 0.26,
+   "ton": 0.28,
    "sens_probable": 0,
    "titres": [
     {
@@ -54,7 +54,7 @@
      "date": "Thu, 17 Dec 2026 10:02:25 GMT"
     },
     {
-     "titre": "Iran Is Using Billions in Gold to Elude Trump’s ‘Stranglehold’ - The New York Times",
+     "titre": "How Iran Uses Billions in Gold to Evade U.S. Sanctions - The New York Times",
      "source": "The New York Times",
      "date": "Thu, 17 Dec 2026 10:00:35 GMT"
     },
@@ -74,54 +74,33 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.1,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 37,
-   "titres_24h": 81,
-   "escalade": 36,
-   "apaisement": 4,
-   "ton": 0.59,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "EU Adopts 22nd Russia Sanctions Package - Mirage News",
-     "source": "Mirage News",
-     "date": "Thu, 17 Dec 2026 10:28:00 GMT"
-    },
-    {
-     "titre": "Belarus tired of Ukraine war, ready to help end it, Lukashenko says - Türkiye Today",
-     "source": "Türkiye Today",
-     "date": "Thu, 17 Dec 2026 10:25:02 GMT"
-    },
-    {
-     "titre": "22nd package of sanctions: EU extends sanctions for three more years and cuts off Russia’s financial networks, revenue streams, and access to the EU - Council, European Union",
-     "source": "Council, European Union",
-     "date": "Thu, 17 Dec 2026 10:24:16 GMT"
-    },
-    {
-     "titre": "US envoys arrive in Belarus for Ukraine-Russia prisoner swap - Jefferson City News Tribune",
-     "source": "Jefferson City News Tribune",
-     "date": "Thu, 17 Dec 2026 10:00:00 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 1.72,
+   "pic_couverture": 1.62,
    "reference": "7 j",
-   "titres_6h": 17,
-   "titres_24h": 55,
-   "escalade": 11,
+   "titres_6h": 16,
+   "titres_24h": 51,
+   "escalade": 10,
    "apaisement": 3,
-   "ton": 0.31,
+   "ton": 0.28,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "EU adopts 22nd package of Russia sanctions - Breakingthenews.net",
-     "source": "Breakingthenews.net",
-     "date": "Thu, 17 Dec 2026 10:27:00 GMT"
+     "titre": "Saudi Arabia’s Iran War Crisis Is Now a Royal Test for MBS - Newsweek",
+     "source": "Newsweek",
+     "date": "Thu, 17 Dec 2026 11:06:00 GMT"
     },
     {
      "titre": "No ceasefire, no peace: The wars that continued to dominate global headlines in 2026 - شبكة تواصل الإخبارية",
@@ -144,34 +123,34 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.57,
+   "pic_couverture": 1.71,
    "reference": "7 j",
-   "titres_6h": 33,
-   "titres_24h": 98,
-   "escalade": 13,
+   "titres_6h": 36,
+   "titres_24h": 99,
+   "escalade": 12,
    "apaisement": 0,
-   "ton": 0.21,
+   "ton": 0.18,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Crypto market catches a break as Bitcoin price retakes $45K and altcoins rally - Crypto News",
+     "source": "Crypto News",
+     "date": "Thu, 17 Dec 2026 10:57:38 GMT"
+    },
+    {
+     "titre": "EU bans transactions with Kyrgyz crypto firms over Russia sanctions evasion - Crypto Briefing",
+     "source": "Crypto Briefing",
+     "date": "Thu, 17 Dec 2026 10:39:16 GMT"
+    },
     {
      "titre": "EU Adopts 22nd Russia Sanctions Package - Mirage News",
      "source": "Mirage News",
      "date": "Thu, 17 Dec 2026 10:28:00 GMT"
     },
     {
-     "titre": "Coinbase Puts S&P 500, Gold and Bitcoin ETF Exposure on Base With Tokens Tied to 11 iShares ETFs - unchainedcrypto.com",
-     "source": "unchainedcrypto.com",
-     "date": "Thu, 17 Dec 2026 10:11:00 GMT"
-    },
-    {
-     "titre": "The two senators who wrote a crypto bill and split on the CLARITY Act - Crypto News",
-     "source": "Crypto News",
-     "date": "Thu, 17 Dec 2026 09:48:25 GMT"
-    },
-    {
-     "titre": "Coinbase brings BlackRock’s stock, gold and Treasury ETFs to a market that never closes - CryptoSlate",
-     "source": "CryptoSlate",
-     "date": "Thu, 17 Dec 2026 09:30:26 GMT"
+     "titre": "What's driving crypto recovery? - FXStreet",
+     "source": "FXStreet",
+     "date": "Thu, 17 Dec 2026 10:22:37 GMT"
     }
    ],
    "source": "Google News"
@@ -179,36 +158,15 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 1.42,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 12,
-   "titres_24h": 47,
-   "escalade": 11,
-   "apaisement": 12,
-   "ton": -0.04,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "U.S. and China working to extend trade truce, Beijing says - NBC News",
-     "source": "NBC News",
-     "date": "Thu, 17 Dec 2026 10:21:32 GMT"
-    },
-    {
-     "titre": "US, China Extend Trade Truce a Day After Trump-Xi Summit - bloomingbit",
-     "source": "bloomingbit",
-     "date": "Thu, 17 Dec 2026 10:02:44 GMT"
-    },
-    {
-     "titre": "Tariffs: China confirms extension of trade truce with the United States - la Repubblica",
-     "source": "la Repubblica",
-     "date": "Thu, 17 Dec 2026 09:26:20 GMT"
-    },
-    {
-     "titre": "The US-China trade truce is about to expire; is this a positive sign or a deadlock? - Vietnam.vn",
-     "source": "Vietnam.vn",
-     "date": "Thu, 17 Dec 2026 09:08:40 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   }
  },
@@ -1053,6 +1011,10 @@
    {
     "t": 1797503482788,
     "c6": 22
+   },
+   {
+    "t": 1797506181384,
+    "c6": 21
    }
   ],
   "XAUUSD": [
@@ -1894,6 +1856,10 @@
    },
    {
     "t": 1797503482788,
+    "c6": 7
+   },
+   {
+    "t": 1797506181384,
     "c6": 7
    }
   ],
@@ -2737,6 +2703,10 @@
    {
     "t": 1797503482788,
     "c6": 37
+   },
+   {
+    "t": 1797506181384,
+    "c6": 0
    }
   ],
   "GER40": [
@@ -3579,6 +3549,10 @@
    {
     "t": 1797503482788,
     "c6": 17
+   },
+   {
+    "t": 1797506181384,
+    "c6": 16
    }
   ],
   "BTCUSD": [
@@ -4421,6 +4395,10 @@
    {
     "t": 1797503482788,
     "c6": 33
+   },
+   {
+    "t": 1797506181384,
+    "c6": 36
    }
   ],
   "AUDUSD": [
@@ -5263,6 +5241,10 @@
    {
     "t": 1797503482788,
     "c6": 12
+   },
+   {
+    "t": 1797506181384,
+    "c6": 0
    }
   ]
  }
