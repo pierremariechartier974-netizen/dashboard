@@ -21,7 +21,8 @@ function guards(sig, now) {
   if (rJour * CONF.risque_pct - CONF.risque_pct * (sig.risque_facteur || 1) < -CONF.perte_max_jour_pct - 1e-9) return `perte du jour (${(rJour * CONF.risque_pct).toFixed(1)} %) au niveau de la limite de ${CONF.perte_max_jour_pct} %`;
   const lock = (sig.annonces || []).find(a => now >= a - 60 * 6e4 && now <= a + 30 * 6e4); if (lock) return 'annonce économique forte proche';
   /* même zone : déjà exécuté seulement si c'est le même signal (même heure de confirmation) ou un ordre passé sur cette zone il y a moins de 2 h */
-  if (ex.some(e => e.cle === sig.cle && (e.t === sig.t || e.signal_t === sig.t || now - e.t < 2 * 36e5 || (!e.ferme && now - e.t < 3 * 864e5)))) return 'signal déjà exécuté (position de la même zone encore ouverte)';
+  if (ex.some(e => e.cle === sig.cle && (e.t === sig.t || e.signal_t === sig.t))) return 'signal déjà exécuté';
+  if (ex.filter(e => e.cle === sig.cle && !e.ferme && now - e.t < 3 * 864e5).length >= 2) return 'déjà 2 positions ouvertes sur cette zone (position de la même zone encore ouverte)'; /* 17/12 : 2e entrée permise à demi-risque */
   return null;
 }
 

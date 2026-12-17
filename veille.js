@@ -28,7 +28,7 @@ function limiteJour(risqueNouveau = 1) {
   const perte = H.filter(x => x.statut === 'clos' && jour(x.t) === auj).reduce((a, x) => a + (+x.r || 0) * (x.risque_facteur || 1), 0);
   const ouvert = H.filter(x => x.statut === 'ouvert' && !x.etapes && jour(x.t) === auj).reduce((a, x) => a + (x.risque_facteur || 1), 0);
   /* limite de perte nette du jour (les gains compensent les pertes) : 2,5 % ; plus de nouveau trade si le pire cas la dépasserait */
-  return { perte, ouvert, bloque: perte - ouvert - risqueNouveau < -LIMITE_JOUR - 1e-9 };
+  return { perte, ouvert, H, bloque: perte - ouvert - risqueNouveau < -LIMITE_JOUR - 1e-9 };
 }
 
 /* plan complet pour un trade écarté par le bot (pour le tester à la main) : entrée, stop, TP1 2R, cibles, taille Alpine 5 000 $ à 1 % */
@@ -342,6 +342,12 @@ function ideal0() { return null; }
         /* règle du 15/12 : pas d'entrée pendant la session asiatique (0 h - 7 h UTC = 4 h - 11 h La Réunion) : −0,11R/trade sur 12 mois */
         { const SA = ENTREE.sans_asie_utc, h = new Date().getUTCHours();
           if (!process.env.VERIF_SANS_KZ && Array.isArray(SA) && h >= SA[0] && h < SA[1] && !(ENTREE.asie_autorisee || []).includes(S.symbole)) { /* or et EUR/USD autorisés en Asie depuis le 15/12 (backtest 2 ans conditions réelles) */ await tg(`Pas de signal · ${nm} ${S.sens} : confirmé, mais en session asiatique (pas d'entrée entre ${(SA[0] + 4) % 24} h et ${(SA[1] + 4) % 24} h, heure de La Réunion). Trade écarté.` + planManuel(e, sl, dir)); return; } }
+        /* 17/12 (Pierre) : 2e entrée sur une zone déjà en position autorisée à demi-risque, jamais de 3e ; plafond de 3 % de risque ouvert sur l'ensemble des trades du bot */
+        { const H0 = limiteJour(0).H, zO = H0.filter(x => x.statut === 'ouvert' && x.symbole === S.symbole && x.sens === S.sens && Array.isArray(x.zone) && Array.isArray(S.zone) && x.zone[0] <= S.zone[1] && x.zone[1] >= S.zone[0]);
+          if (zO.length >= 2) { await tg(`Pas de signal · ${nm} ${S.sens} : déjà 2 trades ouverts sur cette zone, pas de 3e entrée.`); return; }
+          if (zO.length === 1) { RF.facteur = Math.min(RF.facteur, 0.5); RF.raisons.push('2e entrée sur une zone déjà en position'); }
+          const RO = H0.filter(x => x.statut === 'ouvert' && !(x.etapes >= 1)).reduce((a, x) => a + (x.risque_facteur || 1), 0), MAXO = (() => { try { return JSON.parse(fs.readFileSync(path.join('signals', 'rules.json'), 'utf8')).risque_ouvert_max_pct || 3; } catch (err) { return 3; } })();
+          if (RO + RF.facteur > MAXO + 1e-9) { await tg(`⛔ ${nm} ${S.sens} confirmé, mais PAS DE SIGNAL : ${String(+RO.toFixed(2)).replace('.', ',')} % de risque déjà ouvert sur des trades pas encore au break-even (plafond ${MAXO} %).` + planManuel(e, sl, dir)); return; } }
         const LJ = limiteJour(RF.facteur);
         if (LJ.bloque) { await tg(`⛔ ${nm} ${S.sens} confirmé en M1, mais PAS DE SIGNAL : limite de perte du jour.\nBilan du jour ${LJ.perte.toFixed(1).replace('.', ',')} %, risque encore ouvert ${String(LJ.ouvert).replace('.', ',')} % : ce trade pourrait faire dépasser −2,5 %. Plus de trade aujourd'hui, compteur remis à zéro à minuit.`); return; }
         const lotBase = lots && S.usd ? lots * (5000 / 100) / S.usd * RF.facteur : null; /* spread non déduit (pris en compte seulement au break-even) (pas de prime de stop garanti) */

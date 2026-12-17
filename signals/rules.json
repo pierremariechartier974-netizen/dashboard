@@ -472,5 +472,7 @@
  },
  "obstacle_test_demo": true,
  "_obstacle_test_demo": "15/12 (demande de Pierre) : trades avec obstacle majeur avant 2R pris sur la démo « Account » seulement (jamais Alpine) pour mesurer l'impact ; bilan chaque samedi",
- "sortie_retournement": "16/12 : après +1R, rejet M15 confirmé sur une zone SDO opposée → fermeture du reste (backtest 2 ans : démo +47,1 → +48,3 %, creux −8,9 → −8,0 % ; Alpine +31,8 → +33,3 %) ; cassure M15 et stagnation 12 h testées et rejetées"
+ "sortie_retournement": "16/12 : après +1R, rejet M15 confirmé sur une zone SDO opposée → fermeture du reste (backtest 2 ans : démo +47,1 → +48,3 %, creux −8,9 → −8,0 % ; Alpine +31,8 → +33,3 %) ; cassure M15 et stagnation 12 h testées et rejetées",
+ "risque_ouvert_max_pct": 3,
+ "_risque_ouvert": "17/12 (Pierre) : 2e entrée sur une zone déjà en position à 0,5 % ; pas de 3e ; plus de nouveau trade si le risque ouvert (trades pas encore au break-even) dépasse 3 % ; limite de perte du jour 2,5 % démo, 3 % Alpine"
 }

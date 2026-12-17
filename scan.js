@@ -407,8 +407,8 @@ function zoneAlerts(msgs, status) {
       if (!inside) continue;
       const nomZ = `${z.flip ? 'zone flip' : sup ? 'supply' : 'demand'} ${z.tf} ${fmt(z.lo, d)}–${fmt(z.hi, d)}`;
       if (actif(z.type, z.lo, z.hi)) { if (TV) TVR.push(`${nomZ} : déjà signalée, la veille M1 est en cours ou vient de se terminer.`); continue; }
-      /* 17/12 : jamais un 2e trade sur une zone dont le trade est encore ouvert (doublon DAX du 17/12) */
-      if (hist.some(h => h.statut === 'ouvert' && h.symbole === sym && Array.isArray(h.zone) && (h.sens === 'ACHAT') === (z.type === 'demand') && h.zone[0] <= z.hi && h.zone[1] >= z.lo)) { if (TV) TVR.push(`${nomZ} : un trade de cette zone est encore ouvert.`); continue; }
+      /* 17/12 : au plus 2 trades ouverts par zone */
+      if (hist.filter(h => h.statut === 'ouvert' && h.symbole === sym && Array.isArray(h.zone) && (h.sens === 'ACHAT') === (z.type === 'demand') && h.zone[0] <= z.hi && h.zone[1] >= z.lo).length >= 2) { if (TV) TVR.push(`${nomZ} : déjà 2 trades ouverts sur cette zone.`); continue; } /* 17/12 : 2e entrée permise (demi-risque, décidé par la veille) */
       const dirZ = sup ? -1 : 1, FB = ENGINE.fibCheck(z, dirZ, sd); if (z.flip && !FB.hit) { if (TV) TVR.push(`${nomZ} : zone flip hors du retracement Fibonacci 50–88,6 %.`); continue; }
       const h1b = toBars(A.h1 || []), b4 = h1b.length > 200 ? ENGINE.lastBOS(SDO.resample(h1b, 4), 2) : 0, I = h1b.length > 200 ? ENGINE.htf(h1b, SDO.resample(h1b, 4)) : null;
       const IMz = ENGINE.intermarket(sym, toBars(A.m5), dirZ, null, CORR), bz = ctx && ctx.biais ? ctx.biais.score : 0;
