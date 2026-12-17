@@ -1,95 +1,179 @@
 {
- "le": 1797508916265,
+ "le": 1797511582692,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
-   "niveau": "normal",
-   "pic_couverture": 1.68,
+   "niveau": "élevé",
+   "pic_couverture": 1.96,
    "reference": "7 j",
-   "titres_6h": 24,
-   "titres_24h": 92,
-   "escalade": 27,
-   "apaisement": 2,
-   "ton": 0.57,
-   "sens_probable": 0,
+   "titres_6h": 28,
+   "titres_24h": 97,
+   "escalade": 25,
+   "apaisement": 3,
+   "ton": 0.49,
+   "sens_probable": 1,
    "titres": [
+    {
+     "titre": "Two oil tankers explode in Strait of Hormuz - Operativ Media",
+     "source": "Operativ Media",
+     "date": "Thu, 17 Dec 2026 12:24:37 GMT"
+    },
+    {
+     "titre": "Has the oil industry cracked the Hormuz chokepoint?: Bousso - TradingView",
+     "source": "TradingView",
+     "date": "Thu, 17 Dec 2026 12:00:00 GMT"
+    },
+    {
+     "titre": "Iran Says Two Tankers Hit Mines during Oil Transfers as Part of New Hormuz Management Phase - ASHARQ AL-AWSAT English",
+     "source": "ASHARQ AL-AWSAT English",
+     "date": "Thu, 17 Dec 2026 11:50:16 GMT"
+    },
     {
      "titre": "Stop Watching Brent and WTI on Hormuz: Iraq Gets $55, Japan Pays $125, and a 2027 Price War Is Likely - Anas Alhajji | Substack",
      "source": "Anas Alhajji | Substack",
      "date": "Thu, 17 Dec 2026 11:24:58 GMT"
-    },
-    {
-     "titre": "2 Indians Missing After Projectile Attack Sinks Oil Tanker In Gulf Of Aden - NDTV",
-     "source": "NDTV",
-     "date": "Thu, 17 Dec 2026 11:22:26 GMT"
-    },
-    {
-     "titre": "Oil prices extend gains as Middle East tanker attacks fan supply concerns - Reuters",
-     "source": "Reuters",
-     "date": "Thu, 17 Dec 2026 11:18:37 GMT"
-    },
-    {
-     "titre": "India condemns oil tanker attack as 7 seafarers remain missing - Anadolu Ajansı",
-     "source": "Anadolu Ajansı",
-     "date": "Thu, 17 Dec 2026 10:58:58 GMT"
     }
    ],
    "source": "Google News"
   },
   "XAUUSD": {
    "nom": "Or",
-   "niveau": "normal",
-   "pic_couverture": 0.0,
+   "niveau": "élevé",
+   "pic_couverture": 1.97,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
-   "sens_probable": 0,
-   "titres": [],
+   "titres_6h": 17,
+   "titres_24h": 58,
+   "escalade": 11,
+   "apaisement": 2,
+   "ton": 0.39,
+   "sens_probable": 1,
+   "titres": [
+    {
+     "titre": "Iran Uses 5.8 Billion Dollars in Gold to Bypass Sanctions - cwibc.co.id",
+     "source": "cwibc.co.id",
+     "date": "Thu, 17 Dec 2026 12:12:22 GMT"
+    },
+    {
+     "titre": "Britt files bill to award Congressional Gold Medal to 761st Tank Battalion - Alabama Political Reporter",
+     "source": "Alabama Political Reporter",
+     "date": "Thu, 17 Dec 2026 12:02:00 GMT"
+    },
+    {
+     "titre": "APEC Summit in Shenzhen Marred by Geopolitical Rifts and Trump’s Unabated Trade War - Vocal",
+     "source": "Vocal",
+     "date": "Thu, 17 Dec 2026 11:53:01 GMT"
+    },
+    {
+     "titre": "Iran Imports 65 Tons of Gold to Bypass US Sanctions - Demokratis.co.id",
+     "source": "Demokratis.co.id",
+     "date": "Thu, 17 Dec 2026 11:47:39 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 1.46,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 49,
+   "titres_24h": 91,
+   "escalade": 49,
+   "apaisement": 9,
+   "ton": 0.58,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Russians fighting in Ukraine will not be allowed into the EU. New sanctions extended for longer - Defence24.com",
+     "source": "Defence24.com",
+     "date": "Thu, 17 Dec 2026 12:40:02 GMT"
+    },
+    {
+     "titre": "Botswana’s president asks Russia to stop recruiting citizens for war in Ukraine - Anadolu Ajansı",
+     "source": "Anadolu Ajansı",
+     "date": "Thu, 17 Dec 2026 12:37:14 GMT"
+    },
+    {
+     "titre": "22nd EU Russia Sanctions Package Targets A7-Linked Crypto Firms - Bitcoin Foundation",
+     "source": "Bitcoin Foundation",
+     "date": "Thu, 17 Dec 2026 12:35:44 GMT"
+    },
+    {
+     "titre": "Russian strikes kill 8 in Ukraine as EU responds with new sanctions - Al Jazeera",
+     "source": "Al Jazeera",
+     "date": "Thu, 17 Dec 2026 12:33:53 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 1.33,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 13,
+   "titres_24h": 50,
+   "escalade": 6,
+   "apaisement": 3,
+   "ton": 0.12,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Marko Mihkelson: G20 Miami takeaway that world headed for deepening crisis - ERR",
+     "source": "ERR",
+     "date": "Thu, 17 Dec 2026 12:29:00 GMT"
+    },
+    {
+     "titre": "A State Without Territory: How Estonia Is Preparing to Weather a Possible War with Russia - LIGA.net",
+     "source": "LIGA.net",
+     "date": "Thu, 17 Dec 2026 12:00:05 GMT"
+    },
+    {
+     "titre": "“Fatherless Crime Crisis:” The Push to Save America’s At-Risk Youth - FOX News Radio",
+     "source": "FOX News Radio",
+     "date": "Thu, 17 Dec 2026 11:13:03 GMT"
+    },
+    {
+     "titre": "Geopolitical scenario planning and strategic foresight - World Economic Forum",
+     "source": "World Economic Forum",
+     "date": "Thu, 17 Dec 2026 10:26:21 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "BTCUSD": {
    "nom": "BTC",
-   "niveau": "normal",
-   "pic_couverture": 0.0,
+   "niveau": "élevé",
+   "pic_couverture": 1.99,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
+   "titres_6h": 42,
+   "titres_24h": 99,
+   "escalade": 19,
    "apaisement": 0,
-   "ton": 0.0,
-   "sens_probable": 0,
-   "titres": [],
+   "ton": 0.3,
+   "sens_probable": -1,
+   "titres": [
+    {
+     "titre": "22nd EU Russia Sanctions Package Targets A7-Linked Crypto Firms - Bitcoin Foundation",
+     "source": "Bitcoin Foundation",
+     "date": "Thu, 17 Dec 2026 12:35:44 GMT"
+    },
+    {
+     "titre": "Warren, Brown and Waters Seize Key Crypto Oversight Committees - Bitcoin News",
+     "source": "Bitcoin News",
+     "date": "Thu, 17 Dec 2026 12:33:55 GMT"
+    },
+    {
+     "titre": "EU Extends Sanctions to Kyrgyzstan’s Crypto Market for the First Time - ForkLog",
+     "source": "ForkLog",
+     "date": "Thu, 17 Dec 2026 12:24:00 GMT"
+    },
+    {
+     "titre": "EU Adopts 22nd Russia Sanctions Package Targeting Crypto Networks: how 13 outlets framed it - NewsCord",
+     "source": "NewsCord",
+     "date": "Thu, 17 Dec 2026 12:22:53 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "AUDUSD": {
@@ -99,9 +183,9 @@
    "reference": "7 j",
    "titres_6h": 13,
    "titres_24h": 46,
-   "escalade": 11,
-   "apaisement": 15,
-   "ton": -0.17,
+   "escalade": 12,
+   "apaisement": 13,
+   "ton": -0.04,
    "sens_probable": 0,
    "titres": [
     {
@@ -115,14 +199,14 @@
      "date": "Thu, 17 Dec 2026 11:27:39 GMT"
     },
     {
+     "titre": "China opposes European sanctions over Iran nuclear programme - New Age BD",
+     "source": "New Age BD",
+     "date": "Thu, 17 Dec 2026 10:40:19 GMT"
+    },
+    {
      "titre": "Beijing says it's working on extending trade truce with the US - 95.5 WSB",
      "source": "95.5 WSB",
      "date": "Thu, 17 Dec 2026 10:05:30 GMT"
-    },
-    {
-     "titre": "US, China Extend Trade Truce a Day After Trump-Xi Summit - bloomingbit",
-     "source": "bloomingbit",
-     "date": "Thu, 17 Dec 2026 10:02:44 GMT"
     }
    ],
    "source": "Google News"
@@ -977,6 +1061,10 @@
    {
     "t": 1797508916265,
     "c6": 24
+   },
+   {
+    "t": 1797511582692,
+    "c6": 28
    }
   ],
   "XAUUSD": [
@@ -1827,6 +1915,10 @@
    {
     "t": 1797508916265,
     "c6": 0
+   },
+   {
+    "t": 1797511582692,
+    "c6": 17
    }
   ],
   "EURUSD": [
@@ -2677,6 +2769,10 @@
    {
     "t": 1797508916265,
     "c6": 0
+   },
+   {
+    "t": 1797511582692,
+    "c6": 49
    }
   ],
   "GER40": [
@@ -3527,6 +3623,10 @@
    {
     "t": 1797508916265,
     "c6": 0
+   },
+   {
+    "t": 1797511582692,
+    "c6": 13
    }
   ],
   "BTCUSD": [
@@ -4377,6 +4477,10 @@
    {
     "t": 1797508916265,
     "c6": 0
+   },
+   {
+    "t": 1797511582692,
+    "c6": 42
    }
   ],
   "AUDUSD": [
@@ -5226,6 +5330,10 @@
    },
    {
     "t": 1797508916265,
+    "c6": 13
+   },
+   {
+    "t": 1797511582692,
     "c6": 13
    }
   ]
