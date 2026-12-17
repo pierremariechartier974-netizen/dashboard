@@ -1,37 +1,37 @@
 {
- "le": 1797545148929,
+ "le": 1797547854158,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
-   "niveau": "normal",
-   "pic_couverture": 1.74,
+   "niveau": "élevé",
+   "pic_couverture": 1.86,
    "reference": "7 j",
-   "titres_6h": 26,
-   "titres_24h": 96,
-   "escalade": 43,
+   "titres_6h": 28,
+   "titres_24h": 97,
+   "escalade": 44,
    "apaisement": 4,
-   "ton": 0.59,
-   "sens_probable": 0,
+   "ton": 0.58,
+   "sens_probable": 1,
    "titres": [
     {
-     "titre": "Four oil tankers hit mines near Strait of Hormuz in single day — Iran - TRT World",
-     "source": "TRT World",
-     "date": "Thu, 17 Dec 2026 21:54:26 GMT"
+     "titre": "Iran hits eight oil tankers near Strait of Hormuz, sources report - Ticker News",
+     "source": "Ticker News",
+     "date": "Thu, 17 Dec 2026 22:31:49 GMT"
     },
     {
-     "titre": "IRGC Navy Reports Explosion of Fourth Tanker in Strait of Hormuz - - WANA News Agency",
-     "source": "WANA News Agency",
-     "date": "Thu, 17 Dec 2026 20:48:29 GMT"
+     "titre": "Middle East Tanker Attacks Send Crude Soaring; WTI Jumps 4% to $81.51, Gold Rebounds 2.6% - BigGo Finance",
+     "source": "BigGo Finance",
+     "date": "Thu, 17 Dec 2026 22:05:00 GMT"
     },
     {
-     "titre": "Oil Extends Rally as Iran Steps Up Attacks on Shipping - WSJ",
-     "source": "WSJ",
-     "date": "Thu, 17 Dec 2026 20:39:00 GMT"
+     "titre": "CHARTED: Oil Trade Through the Strait of Hormuz by Country – Visual Capitalist - EnergyNow.com",
+     "source": "EnergyNow.com",
+     "date": "Thu, 17 Dec 2026 21:24:48 GMT"
     },
     {
-     "titre": "Global oil industry adapts to persistent Strait of Hormuz disruptions - Oil & Gas 360",
-     "source": "Oil & Gas 360",
-     "date": "Thu, 17 Dec 2026 20:37:20 GMT"
+     "titre": "Iran Hits at Least Eight Oil Tankers in 24 Hours in Biggest Wave of Attacks Since War Began - International Business Times",
+     "source": "International Business Times",
+     "date": "Thu, 17 Dec 2026 21:22:40 GMT"
     }
    ],
    "source": "Google News"
@@ -39,13 +39,13 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.62,
+   "pic_couverture": 1.61,
    "reference": "7 j",
    "titres_6h": 14,
    "titres_24h": 55,
-   "escalade": 22,
+   "escalade": 24,
    "apaisement": 2,
-   "ton": 0.53,
+   "ton": 0.61,
    "sens_probable": 0,
    "titres": [
     {
@@ -64,9 +64,9 @@
      "date": "Thu, 17 Dec 2026 21:26:07 GMT"
     },
     {
-     "titre": "Memories of 1971: 5 artistes dissect their favourite Liberation War films - The Daily Star",
-     "source": "The Daily Star",
-     "date": "Thu, 17 Dec 2026 20:13:38 GMT"
+     "titre": "Gold Forecast: Gold Loses $3500 as Tariff Fears and Inflation Revive Rate Concerns - Forex.com",
+     "source": "Forex.com",
+     "date": "Thu, 17 Dec 2026 21:02:56 GMT"
     }
    ],
    "source": "Google News"
@@ -74,15 +74,20 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.54,
+   "pic_couverture": 1.36,
    "reference": "7 j",
-   "titres_6h": 52,
-   "titres_24h": 96,
-   "escalade": 65,
-   "apaisement": 5,
-   "ton": 0.7,
+   "titres_6h": 46,
+   "titres_24h": 98,
+   "escalade": 61,
+   "apaisement": 6,
+   "ton": 0.64,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Wartime Ukraine takes another big step toward future EU membership - Atlantic Council",
+     "source": "Atlantic Council",
+     "date": "Thu, 17 Dec 2026 22:43:00 GMT"
+    },
     {
      "titre": "Sweden Launches New $50.6 Million Winter Lifeline to Keep Ukraine’s Power and Heat Running - UNITED24 Media",
      "source": "UNITED24 Media",
@@ -97,11 +102,6 @@
      "titre": "Utah governor disagrees with Trump's rhetoric around war in Ukraine - KSL",
      "source": "KSL",
      "date": "Thu, 17 Dec 2026 21:39:19 GMT"
-    },
-    {
-     "titre": "'Russia wants to keep the war going' — Peace talks should not be put off until April, Zelensky says - The Kyiv Independent",
-     "source": "The Kyiv Independent",
-     "date": "Thu, 17 Dec 2026 21:29:28 GMT"
     }
    ],
    "source": "Google News"
@@ -109,13 +109,13 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.92,
+   "pic_couverture": 0.81,
    "reference": "7 j",
-   "titres_6h": 9,
-   "titres_24h": 57,
-   "escalade": 14,
+   "titres_6h": 8,
+   "titres_24h": 54,
+   "escalade": 11,
    "apaisement": 1,
-   "ton": 0.43,
+   "ton": 0.38,
    "sens_probable": 0,
    "titres": [
     {
@@ -129,14 +129,14 @@
      "date": "Thu, 17 Dec 2026 18:57:11 GMT"
     },
     {
-     "titre": "Nordic Countries Plan 250-Plane Combined Air Force to Combat Russia Threat - Newsweek",
-     "source": "Newsweek",
-     "date": "Thu, 17 Dec 2026 18:41:00 GMT"
-    },
-    {
      "titre": "The Ministry of Foreign Affairs named five countries that supplied Russia with fuel in November in circumvention of sanctions - Українські Національні Новини (УНН)",
      "source": "Українські Національні Новини (УНН)",
      "date": "Thu, 17 Dec 2026 17:56:54 GMT"
+    },
+    {
+     "titre": "Ukraine Says Russia Imported 440,000 Tons of Fuel in November, Seeks Sanctions on 8 Tankers - UNITED24 Media",
+     "source": "UNITED24 Media",
+     "date": "Thu, 17 Dec 2026 17:44:36 GMT"
     }
    ],
    "source": "Google News"
@@ -144,34 +144,34 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "élevé",
-   "pic_couverture": 1.92,
+   "pic_couverture": 1.96,
    "reference": "7 j",
-   "titres_6h": 41,
-   "titres_24h": 97,
+   "titres_6h": 42,
+   "titres_24h": 99,
    "escalade": 34,
    "apaisement": 3,
-   "ton": 0.4,
+   "ton": 0.38,
    "sens_probable": -1,
    "titres": [
     {
+     "titre": "Prediction: Could Bitcoin Fall to $25,000 Before It Reaches $100,000 Again? - 24/7 Wall St.",
+     "source": "24/7 Wall St.",
+     "date": "Thu, 17 Dec 2026 22:47:00 GMT"
+    },
+    {
+     "titre": "Crypto Market Today, Dec. 17: Bitcoin Surges 4.5% as Ethereum Jumps Nearly 10% on Major SEC DeFi Development - The Motley Fool",
+     "source": "The Motley Fool",
+     "date": "Thu, 17 Dec 2026 22:44:06 GMT"
+    },
+    {
+     "titre": "Mercado Bitcoin reopens crypto withdrawals 45 days after November hack - Cryptonews.net",
+     "source": "Cryptonews.net",
+     "date": "Thu, 17 Dec 2026 22:18:29 GMT"
+    },
+    {
      "titre": "Quantum Threat Pushes Bitcoin Sentiment to Extreme Bearishness, JPMorgan Analysis Shows ETF Outflows and Short Interest at Record Highs - BigGo Finance",
      "source": "BigGo Finance",
-     "date": "Thu, 17 Dec 2026 21:59:43 GMT"
-    },
-    {
-     "titre": "SEC Proposes Crypto Framework for Broker-Dealers - Forvis Mazars US",
-     "source": "Forvis Mazars US",
-     "date": "Thu, 17 Dec 2026 21:50:31 GMT"
-    },
-    {
-     "titre": "Ethereum’s Outperformance of Bitcoin Hinges on ETF Flows and Quantum Security - Investing.com",
-     "source": "Investing.com",
-     "date": "Thu, 17 Dec 2026 21:36:28 GMT"
-    },
-    {
-     "titre": "IBIT Price Forecast — IBIT ($24.76) $28.57 Upside Target on Bitcoin ETF Outflows Hitting $1.06B in Five Days - TradingNEWS",
-     "source": "TradingNEWS",
-     "date": "Thu, 17 Dec 2026 21:29:29 GMT"
+     "date": "Thu, 17 Dec 2026 21:55:00 GMT"
     }
    ],
    "source": "Google News"
@@ -179,15 +179,20 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.59,
+   "pic_couverture": 0.83,
    "reference": "7 j",
-   "titres_6h": 5,
+   "titres_6h": 7,
    "titres_24h": 47,
    "escalade": 11,
-   "apaisement": 6,
-   "ton": 0.28,
+   "apaisement": 5,
+   "ton": 0.33,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Trump ties China trade truce extension to satisfactory deal - Chosunbiz",
+     "source": "Chosunbiz",
+     "date": "Thu, 17 Dec 2026 22:10:00 GMT"
+    },
     {
      "titre": "The ‘Affiliates Rule’ at the Heart of Lutnick’s Hearing Is Still an Issue—and Could Reignite the U.S.-China Trade War - Barron's",
      "source": "Barron's",
@@ -202,11 +207,6 @@
      "titre": "How Iran Uses Billions in Gold to Evade U.S. Sanctions - The New York Times",
      "source": "The New York Times",
      "date": "Thu, 17 Dec 2026 17:17:26 GMT"
-    },
-    {
-     "titre": "KuCoin Global to fight EU transaction ban in new Russia sanctions package - Invezz",
-     "source": "Invezz",
-     "date": "Thu, 17 Dec 2026 17:12:02 GMT"
     }
    ],
    "source": "Google News"
@@ -1121,6 +1121,10 @@
    {
     "t": 1797545148929,
     "c6": 26
+   },
+   {
+    "t": 1797547854158,
+    "c6": 28
    }
   ],
   "XAUUSD": [
@@ -2030,6 +2034,10 @@
    },
    {
     "t": 1797545148929,
+    "c6": 14
+   },
+   {
+    "t": 1797547854158,
     "c6": 14
    }
   ],
@@ -2941,6 +2949,10 @@
    {
     "t": 1797545148929,
     "c6": 52
+   },
+   {
+    "t": 1797547854158,
+    "c6": 46
    }
   ],
   "GER40": [
@@ -3851,6 +3863,10 @@
    {
     "t": 1797545148929,
     "c6": 9
+   },
+   {
+    "t": 1797547854158,
+    "c6": 8
    }
   ],
   "BTCUSD": [
@@ -4761,6 +4777,10 @@
    {
     "t": 1797545148929,
     "c6": 41
+   },
+   {
+    "t": 1797547854158,
+    "c6": 42
    }
   ],
   "AUDUSD": [
@@ -5671,6 +5691,10 @@
    {
     "t": 1797545148929,
     "c6": 5
+   },
+   {
+    "t": 1797547854158,
+    "c6": 7
    }
   ]
  }
