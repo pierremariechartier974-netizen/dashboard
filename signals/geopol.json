@@ -1,18 +1,23 @@
 {
- "le": 1797547854158,
+ "le": 1797550240241,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
-   "niveau": "élevé",
-   "pic_couverture": 1.86,
+   "niveau": "normal",
+   "pic_couverture": 1.79,
    "reference": "7 j",
-   "titres_6h": 28,
-   "titres_24h": 97,
-   "escalade": 44,
-   "apaisement": 4,
-   "ton": 0.58,
-   "sens_probable": 1,
+   "titres_6h": 27,
+   "titres_24h": 96,
+   "escalade": 38,
+   "apaisement": 3,
+   "ton": 0.57,
+   "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Iran Strikes at Least Eight Oil Tankers in 24 Hours, Marking Biggest Wave Since War Began - International Business Times",
+     "source": "International Business Times",
+     "date": "Thu, 17 Dec 2026 23:06:55 GMT"
+    },
     {
      "titre": "Iran hits eight oil tankers near Strait of Hormuz, sources report - Ticker News",
      "source": "Ticker News",
@@ -24,14 +29,9 @@
      "date": "Thu, 17 Dec 2026 22:05:00 GMT"
     },
     {
-     "titre": "CHARTED: Oil Trade Through the Strait of Hormuz by Country – Visual Capitalist - EnergyNow.com",
-     "source": "EnergyNow.com",
-     "date": "Thu, 17 Dec 2026 21:24:48 GMT"
-    },
-    {
-     "titre": "Iran Hits at Least Eight Oil Tankers in 24 Hours in Biggest Wave of Attacks Since War Began - International Business Times",
-     "source": "International Business Times",
-     "date": "Thu, 17 Dec 2026 21:22:40 GMT"
+     "titre": "Four oil tankers hit mines near Strait of Hormuz in single day — Iran - TRT World",
+     "source": "TRT World",
+     "date": "Thu, 17 Dec 2026 21:54:26 GMT"
     }
    ],
    "source": "Google News"
@@ -39,15 +39,25 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.61,
+   "pic_couverture": 1.38,
    "reference": "7 j",
-   "titres_6h": 14,
-   "titres_24h": 55,
-   "escalade": 24,
-   "apaisement": 2,
-   "ton": 0.61,
+   "titres_6h": 12,
+   "titres_24h": 50,
+   "escalade": 21,
+   "apaisement": 3,
+   "ton": 0.51,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Behind China’s renewed push to turn geopolitical turmoil into yuan gains - The Mighty 790 KFGO",
+     "source": "The Mighty 790 KFGO",
+     "date": "Thu, 17 Dec 2026 23:16:34 GMT"
+    },
+    {
+     "titre": "Iran is moving billions in gold to stay afloat under US sanctions, blockade: report - New York Post",
+     "source": "New York Post",
+     "date": "Thu, 17 Dec 2026 22:57:00 GMT"
+    },
     {
      "titre": "Iran imported 65 tons of gold amid US sanctions - NewsBytes",
      "source": "NewsBytes",
@@ -57,16 +67,6 @@
      "titre": "Iran secured billions in gold through export deals to counter pressures of US sanctions: Report | World News - Hindustan Times",
      "source": "Hindustan Times",
      "date": "Thu, 17 Dec 2026 21:33:29 GMT"
-    },
-    {
-     "titre": "Iran using Gold to keep its economy afloat - FXStreet",
-     "source": "FXStreet",
-     "date": "Thu, 17 Dec 2026 21:26:07 GMT"
-    },
-    {
-     "titre": "Gold Forecast: Gold Loses $3500 as Tariff Fears and Inflation Revive Rate Concerns - Forex.com",
-     "source": "Forex.com",
-     "date": "Thu, 17 Dec 2026 21:02:56 GMT"
     }
    ],
    "source": "Google News"
@@ -77,31 +77,31 @@
    "pic_couverture": 1.36,
    "reference": "7 j",
    "titres_6h": 46,
-   "titres_24h": 98,
-   "escalade": 61,
-   "apaisement": 6,
+   "titres_24h": 99,
+   "escalade": 59,
+   "apaisement": 5,
    "ton": 0.64,
    "sens_probable": 0,
    "titres": [
     {
+     "titre": "OFAC Updates Russia Sanctions Licenses for Sakhalin-2 - Eurasia Business News",
+     "source": "Eurasia Business News",
+     "date": "Thu, 17 Dec 2026 23:27:02 GMT"
+    },
+    {
+     "titre": "Ukraine News Today: Breaking Updates & Live Coverage - December 18, 2026 from Kyiv Post - Kyiv Post",
+     "source": "Kyiv Post",
+     "date": "Thu, 17 Dec 2026 23:05:51 GMT"
+    },
+    {
+     "titre": "Ukraine's Zelenskiy says European response this week was like first day of the war - Reuters",
+     "source": "Reuters",
+     "date": "Thu, 17 Dec 2026 23:02:38 GMT"
+    },
+    {
      "titre": "Wartime Ukraine takes another big step toward future EU membership - Atlantic Council",
      "source": "Atlantic Council",
      "date": "Thu, 17 Dec 2026 22:43:00 GMT"
-    },
-    {
-     "titre": "Sweden Launches New $50.6 Million Winter Lifeline to Keep Ukraine’s Power and Heat Running - UNITED24 Media",
-     "source": "UNITED24 Media",
-     "date": "Thu, 17 Dec 2026 21:46:44 GMT"
-    },
-    {
-     "titre": "Opinion | Ukraine Is Our War, Like It or Not - WSJ",
-     "source": "WSJ",
-     "date": "Thu, 17 Dec 2026 21:44:00 GMT"
-    },
-    {
-     "titre": "Utah governor disagrees with Trump's rhetoric around war in Ukraine - KSL",
-     "source": "KSL",
-     "date": "Thu, 17 Dec 2026 21:39:19 GMT"
     }
    ],
    "source": "Google News"
@@ -109,13 +109,13 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.81,
+   "pic_couverture": 0.41,
    "reference": "7 j",
-   "titres_6h": 8,
-   "titres_24h": 54,
+   "titres_6h": 4,
+   "titres_24h": 53,
    "escalade": 11,
    "apaisement": 1,
-   "ton": 0.38,
+   "ton": 0.4,
    "sens_probable": 0,
    "titres": [
     {
@@ -143,35 +143,35 @@
   },
   "BTCUSD": {
    "nom": "BTC",
-   "niveau": "élevé",
-   "pic_couverture": 1.96,
+   "niveau": "normal",
+   "pic_couverture": 1.77,
    "reference": "7 j",
-   "titres_6h": 42,
-   "titres_24h": 99,
-   "escalade": 34,
+   "titres_6h": 38,
+   "titres_24h": 97,
+   "escalade": 31,
    "apaisement": 3,
-   "ton": 0.38,
-   "sens_probable": -1,
+   "ton": 0.35,
+   "sens_probable": 0,
    "titres": [
+    {
+     "titre": "DOJ Hits Jack Dorsey's Block With $964 Million Criminal Resolution - Bitcoin News",
+     "source": "Bitcoin News",
+     "date": "Thu, 17 Dec 2026 23:15:20 GMT"
+    },
+    {
+     "titre": "Crypto Market Today, Dec. 17: Bitcoin Surges 4.5% as Ethereum Jumps Nearly 10% on Major SEC DeFi Development - Nasdaq",
+     "source": "Nasdaq",
+     "date": "Thu, 17 Dec 2026 23:04:00 GMT"
+    },
+    {
+     "titre": "SEC Staff Clarifies Securities Rules for Onchain Lending Pools, but Legal Risks Remain - Bitcoin News",
+     "source": "Bitcoin News",
+     "date": "Thu, 17 Dec 2026 23:00:12 GMT"
+    },
     {
      "titre": "Prediction: Could Bitcoin Fall to $25,000 Before It Reaches $100,000 Again? - 24/7 Wall St.",
      "source": "24/7 Wall St.",
      "date": "Thu, 17 Dec 2026 22:47:00 GMT"
-    },
-    {
-     "titre": "Crypto Market Today, Dec. 17: Bitcoin Surges 4.5% as Ethereum Jumps Nearly 10% on Major SEC DeFi Development - The Motley Fool",
-     "source": "The Motley Fool",
-     "date": "Thu, 17 Dec 2026 22:44:06 GMT"
-    },
-    {
-     "titre": "Mercado Bitcoin reopens crypto withdrawals 45 days after November hack - Cryptonews.net",
-     "source": "Cryptonews.net",
-     "date": "Thu, 17 Dec 2026 22:18:29 GMT"
-    },
-    {
-     "titre": "Quantum Threat Pushes Bitcoin Sentiment to Extreme Bearishness, JPMorgan Analysis Shows ETF Outflows and Short Interest at Record Highs - BigGo Finance",
-     "source": "BigGo Finance",
-     "date": "Thu, 17 Dec 2026 21:55:00 GMT"
     }
    ],
    "source": "Google News"
@@ -179,13 +179,13 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.83,
+   "pic_couverture": 0.47,
    "reference": "7 j",
-   "titres_6h": 7,
-   "titres_24h": 47,
-   "escalade": 11,
-   "apaisement": 5,
-   "ton": 0.33,
+   "titres_6h": 4,
+   "titres_24h": 49,
+   "escalade": 9,
+   "apaisement": 4,
+   "ton": 0.31,
    "sens_probable": 0,
    "titres": [
     {
@@ -194,19 +194,19 @@
      "date": "Thu, 17 Dec 2026 22:10:00 GMT"
     },
     {
-     "titre": "The ‘Affiliates Rule’ at the Heart of Lutnick’s Hearing Is Still an Issue—and Could Reignite the U.S.-China Trade War - Barron's",
+     "titre": "Lutnick’s Testimony Highlights How Nvidia Scandal Could Spark U.S.-China Trade War - Barron's",
      "source": "Barron's",
-     "date": "Thu, 17 Dec 2026 21:28:00 GMT"
+     "date": "Thu, 17 Dec 2026 22:07:00 GMT"
+    },
+    {
+     "titre": "China says US-China trade truce will be extended further - Social News XYZ",
+     "source": "Social News XYZ",
+     "date": "Thu, 17 Dec 2026 21:37:49 GMT"
     },
     {
      "titre": "The Year in Sanctions, Risk, and Compliance: Experts dish on China export controls, Iran war, Nvidia, more - Kharon",
      "source": "Kharon",
      "date": "Thu, 17 Dec 2026 20:41:45 GMT"
-    },
-    {
-     "titre": "How Iran Uses Billions in Gold to Evade U.S. Sanctions - The New York Times",
-     "source": "The New York Times",
-     "date": "Thu, 17 Dec 2026 17:17:26 GMT"
     }
    ],
    "source": "Google News"
@@ -1125,6 +1125,10 @@
    {
     "t": 1797547854158,
     "c6": 28
+   },
+   {
+    "t": 1797550240241,
+    "c6": 27
    }
   ],
   "XAUUSD": [
@@ -2039,6 +2043,10 @@
    {
     "t": 1797547854158,
     "c6": 14
+   },
+   {
+    "t": 1797550240241,
+    "c6": 12
    }
   ],
   "EURUSD": [
@@ -2952,6 +2960,10 @@
    },
    {
     "t": 1797547854158,
+    "c6": 46
+   },
+   {
+    "t": 1797550240241,
     "c6": 46
    }
   ],
@@ -3867,6 +3879,10 @@
    {
     "t": 1797547854158,
     "c6": 8
+   },
+   {
+    "t": 1797550240241,
+    "c6": 4
    }
   ],
   "BTCUSD": [
@@ -4781,6 +4797,10 @@
    {
     "t": 1797547854158,
     "c6": 42
+   },
+   {
+    "t": 1797550240241,
+    "c6": 38
    }
   ],
   "AUDUSD": [
@@ -5695,6 +5715,10 @@
    {
     "t": 1797547854158,
     "c6": 7
+   },
+   {
+    "t": 1797550240241,
+    "c6": 4
    }
   ]
  }
