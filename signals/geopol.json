@@ -1,16 +1,16 @@
 {
- "le": 1797468073083,
+ "le": 1797470780275,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 1.01,
+   "pic_couverture": 1.15,
    "reference": "7 j",
-   "titres_6h": 14,
-   "titres_24h": 75,
-   "escalade": 25,
+   "titres_6h": 16,
+   "titres_24h": 77,
+   "escalade": 27,
    "apaisement": 4,
-   "ton": 0.44,
+   "ton": 0.45,
    "sens_probable": 0,
    "titres": [
     {
@@ -24,14 +24,14 @@
      "date": "Wed, 16 Dec 2026 22:52:14 GMT"
     },
     {
+     "titre": "Oil Edges Higher as Iran Tempers Hopes of Swift Hormuz Reopening - EnergyNow",
+     "source": "EnergyNow",
+     "date": "Wed, 16 Dec 2026 22:30:23 GMT"
+    },
+    {
      "titre": "Oil Pares Gains as Traders Weigh Oman-Iran Talks - EnergyNow.com",
      "source": "EnergyNow.com",
      "date": "Wed, 16 Dec 2026 22:29:59 GMT"
-    },
-    {
-     "titre": "Iran says oil tankers on fire in Strait of Hormuz - The Canberra Times",
-     "source": "The Canberra Times",
-     "date": "Wed, 16 Dec 2026 21:53:53 GMT"
     }
    ],
    "source": "Google News"
@@ -39,13 +39,13 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.17,
+   "pic_couverture": 0.94,
    "reference": "7 j",
-   "titres_6h": 10,
-   "titres_24h": 54,
-   "escalade": 14,
+   "titres_6h": 8,
+   "titres_24h": 52,
+   "escalade": 11,
    "apaisement": 2,
-   "ton": 0.5,
+   "ton": 0.41,
    "sens_probable": 0,
    "titres": [
     {
@@ -59,14 +59,14 @@
      "date": "Wed, 16 Dec 2026 23:04:48 GMT"
     },
     {
-     "titre": "KWS wins top public service award as Kindiki demands sanctions - 5050 Markets Kenya",
-     "source": "5050 Markets Kenya",
-     "date": "Wed, 16 Dec 2026 22:24:00 GMT"
-    },
-    {
      "titre": "India, EU ink historic free trade deal amid geopolitical churn; PM Modi describes it as 'blueprint' for shared prosperity - Dailyhunt",
      "source": "Dailyhunt",
      "date": "Wed, 16 Dec 2026 21:52:36 GMT"
+    },
+    {
+     "titre": "Vietnam on the brink of the bipolar world order at the end of 1946 - Vietnam.vn",
+     "source": "Vietnam.vn",
+     "date": "Wed, 16 Dec 2026 21:41:21 GMT"
     }
    ],
    "source": "Google News"
@@ -74,19 +74,24 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.79,
+   "pic_couverture": 0.7,
    "reference": "7 j",
-   "titres_6h": 27,
-   "titres_24h": 69,
-   "escalade": 44,
+   "titres_6h": 24,
+   "titres_24h": 65,
+   "escalade": 37,
    "apaisement": 4,
-   "ton": 0.71,
+   "ton": 0.65,
    "sens_probable": 0,
    "titres": [
     {
+     "titre": "Russia, Ukraine exchange more than 1,000 prisoners as US envoys observe - KJCT News 8",
+     "source": "KJCT News 8",
+     "date": "Thu, 17 Dec 2026 00:44:23 GMT"
+    },
+    {
      "titre": "Ukraine war briefing: US envoys Witkoff and Kushner travel to Belarus to witness prisoner exchange - The Guardian",
      "source": "The Guardian",
-     "date": "Thu, 17 Dec 2026 00:33:00 GMT"
+     "date": "Thu, 17 Dec 2026 00:35:00 GMT"
     },
     {
      "titre": "Inside largest Ukraine-Russia prisoner swap since war began - CBS News",
@@ -94,14 +99,9 @@
      "date": "Thu, 17 Dec 2026 00:13:00 GMT"
     },
     {
-     "titre": "5 summit takeaways: Trump denounced Ukraine’s leader, basked in spotlight - The Washington Post",
-     "source": "The Washington Post",
-     "date": "Wed, 16 Dec 2026 23:57:23 GMT"
-    },
-    {
-     "titre": "Russia and Ukraine exchange prisoners in largest swap of war - NBC News",
-     "source": "NBC News",
-     "date": "Wed, 16 Dec 2026 23:56:06 GMT"
+     "titre": "Russia Ukraine War - WV News",
+     "source": "WV News",
+     "date": "Thu, 17 Dec 2026 00:04:26 GMT"
     }
    ],
    "source": "Google News"
@@ -115,7 +115,7 @@
    "titres_24h": 53,
    "escalade": 8,
    "apaisement": 0,
-   "ton": 0.42,
+   "ton": 0.44,
    "sens_probable": 0,
    "titres": [
     {
@@ -144,34 +144,34 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.21,
+   "pic_couverture": 1.17,
    "reference": "7 j",
-   "titres_6h": 25,
-   "titres_24h": 97,
-   "escalade": 8,
+   "titres_6h": 24,
+   "titres_24h": 98,
+   "escalade": 9,
    "apaisement": 2,
-   "ton": 0.1,
+   "ton": 0.11,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Ukraine sells seized crypto for $7.7 million - grafa.com",
+     "source": "grafa.com",
+     "date": "Thu, 17 Dec 2026 01:21:25 GMT"
+    },
+    {
+     "titre": "Initia hacked for third time in three months, losses approach $7M - CryptoRank",
+     "source": "CryptoRank",
+     "date": "Thu, 17 Dec 2026 01:09:42 GMT"
+    },
+    {
+     "titre": "Bitcoin Holds Near $44,000 as ETF Outflows and Quantum Risks Weigh on Market - Businesskorea",
+     "source": "Businesskorea",
+     "date": "Thu, 17 Dec 2026 00:40:51 GMT"
+    },
     {
      "titre": "Bitcoin Hangs Near $44,000 Despite Chip-Stock Rally as Strong Dollar, ETF Outflows Weigh - bloomingbit",
      "source": "bloomingbit",
      "date": "Thu, 17 Dec 2026 00:30:19 GMT"
-    },
-    {
-     "titre": "WisdomTree sees tokenization helping US ETFs reach $50 trillion, but liquidity remains a major hurdle - CryptoSlate",
-     "source": "CryptoSlate",
-     "date": "Thu, 17 Dec 2026 00:10:00 GMT"
-    },
-    {
-     "titre": "Bitcoin Is Falling Faster Than Altcoins for the First Time in Three Years: Why? - Coinpaper",
-     "source": "Coinpaper",
-     "date": "Thu, 17 Dec 2026 00:02:25 GMT"
-    },
-    {
-     "titre": "Anthony Pompliano Says Bitcoin and AI Are Emerging as One Major Investment Theme Amid BTC Pullback - CryptoRank",
-     "source": "CryptoRank",
-     "date": "Wed, 16 Dec 2026 23:36:14 GMT"
     }
    ],
    "source": "Google News"
@@ -182,31 +182,31 @@
    "pic_couverture": 0.57,
    "reference": "7 j",
    "titres_6h": 5,
-   "titres_24h": 35,
-   "escalade": 5,
-   "apaisement": 1,
-   "ton": 0.4,
+   "titres_24h": 32,
+   "escalade": 6,
+   "apaisement": 3,
+   "ton": 0.3,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "EU, UK aim to strike deal on steel tariffs by year-end - China Daily",
+     "source": "China Daily",
+     "date": "Thu, 17 Dec 2026 01:06:14 GMT"
+    },
+    {
+     "titre": "Trump Couldn't Bring China to Heel With Tariffs... Japan: \"Xi Jinping Holds the Initiative in U.S.-China Talks\" - 파이낸셜뉴스",
+     "source": "파이낸셜뉴스",
+     "date": "Thu, 17 Dec 2026 00:31:11 GMT"
+    },
     {
      "titre": "Senate to weigh new China partnership, admissions sanctions language - The Ubyssey",
      "source": "The Ubyssey",
      "date": "Wed, 16 Dec 2026 23:59:25 GMT"
     },
     {
-     "titre": "‘No One Can Tell Us What to Do,’ Carney Signals to the World - The New York Times",
-     "source": "The New York Times",
-     "date": "Wed, 16 Dec 2026 23:44:38 GMT"
-    },
-    {
      "titre": "Trump and Xi Jinping fail to make trade breakthrough after G20 talks - The Times",
      "source": "The Times",
      "date": "Wed, 16 Dec 2026 21:20:00 GMT"
-    },
-    {
-     "titre": "China Stimulus, Refinery Disruptions Seen Lifting South Korean Refining and Petrochemical Earnings Next Year - 파이낸셜뉴스",
-     "source": "파이낸셜뉴스",
-     "date": "Wed, 16 Dec 2026 20:59:00 GMT"
     }
    ],
    "source": "Google News"
@@ -997,6 +997,10 @@
    {
     "t": 1797468073083,
     "c6": 14
+   },
+   {
+    "t": 1797470780275,
+    "c6": 16
    }
   ],
   "XAUUSD": [
@@ -1783,6 +1787,10 @@
    {
     "t": 1797468073083,
     "c6": 10
+   },
+   {
+    "t": 1797470780275,
+    "c6": 8
    }
   ],
   "EURUSD": [
@@ -2569,6 +2577,10 @@
    {
     "t": 1797468073083,
     "c6": 27
+   },
+   {
+    "t": 1797470780275,
+    "c6": 24
    }
   ],
   "GER40": [
@@ -3354,6 +3366,10 @@
    },
    {
     "t": 1797468073083,
+    "c6": 3
+   },
+   {
+    "t": 1797470780275,
     "c6": 3
    }
   ],
@@ -4141,6 +4157,10 @@
    {
     "t": 1797468073083,
     "c6": 25
+   },
+   {
+    "t": 1797470780275,
+    "c6": 24
    }
   ],
   "AUDUSD": [
@@ -4926,6 +4946,10 @@
    },
    {
     "t": 1797468073083,
+    "c6": 5
+   },
+   {
+    "t": 1797470780275,
     "c6": 5
    }
   ]
