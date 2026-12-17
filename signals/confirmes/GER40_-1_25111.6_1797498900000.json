@@ -1,0 +1,186 @@
+{
+ "cle": "GER40|-1|25111.6",
+ "t": 1797498900000,
+ "symbole": "GER40",
+ "sens": "VENTE",
+ "entree": 25075.5,
+ "stop": 25264.5,
+ "tp1": 24886.5,
+ "tp2": 24508.5,
+ "tp3": 24130.5,
+ "cible3": "liquidité",
+ "lots": 0.025,
+ "zone": [
+  25111.6,
+  25257.9
+ ],
+ "fib": {
+  "tf": "H4",
+  "f618": 25152.1,
+  "f764": 25241.4,
+  "f786": 25254.9,
+  "f886": 25316.1
+ },
+ "fvg": null,
+ "decalage": 0,
+ "confirmations": [
+  "Zone flip H4 25 111,6 – 25 257,9 (5/5)",
+  "zone de qualité",
+  "Fibonacci",
+  "tendance alignée",
+  "biais macro"
+ ],
+ "indicateurs": [
+  "S&P 500 +0,14 % sur 1 h, corrélation 0,73 : neutre",
+  "Nasdaq 100 +0,10 % sur 1 h, corrélation 0,66 : neutre",
+  "DXY -0,01 % sur 1 h, corrélation 0,05 : lien faible en ce moment"
+ ],
+ "v": 10,
+ "variables": {
+  "vpin_eleve": 0,
+  "flux_aligne": 0,
+  "flux_contre": 0,
+  "zone_h4": 1,
+  "zone_h1_h4": 1,
+  "zone_fraiche": 0,
+  "zone_fvg": 0,
+  "zone_fib": 1,
+  "htf_aligne": 1,
+  "htf_contre": 0,
+  "ema50_h1_aligne": 0,
+  "ema200_h1_aligne": 1,
+  "inter_aligne": 0,
+  "inter_contre": 0,
+  "biais_macro_aligne": 1,
+  "gamma_confluence": 0,
+  "achat": 0,
+  "zone_flip": 1
+ },
+ "etoiles": 5,
+ "fenetre": "kill zone de Londres",
+ "compte": "Alpine 5 000 $",
+ "usd": 50,
+ "fin_veille": 1797505200000,
+ "type": "ZONE",
+ "source": "Capital.com",
+ "epic": "DE40",
+ "liq": [
+  {
+   "name": "PDH",
+   "p": 25105.8
+  },
+  {
+   "name": "PDL",
+   "p": 24773.8
+  },
+  {
+   "name": "PWH",
+   "p": 26076.1
+  },
+  {
+   "name": "PWL",
+   "p": 24890.5
+  },
+  {
+   "name": "AH",
+   "p": 25130.4
+  },
+  {
+   "name": "AL",
+   "p": 25014.4
+  },
+  {
+   "name": "EQH",
+   "p": 25907.7
+  }
+ ],
+ "atr": 66.4602084248522,
+ "obstacles": [
+  {
+   "p": 25093.6,
+   "n": "demand H1",
+   "zone": 1,
+   "majeur": false
+  },
+  {
+   "p": 24975.2,
+   "n": "demand H1",
+   "zone": 1,
+   "majeur": true
+  },
+  {
+   "p": 25105.8,
+   "n": "PDH"
+  },
+  {
+   "p": 24773.8,
+   "n": "PDL"
+  },
+  {
+   "p": 24890.5,
+   "n": "PWL"
+  },
+  {
+   "p": 25130.4,
+   "n": "AH"
+  },
+  {
+   "p": 25014.4,
+   "n": "AL"
+  },
+  {
+   "p": 25103.7,
+   "n": "demand M15",
+   "zone": 1,
+   "majeur": false
+  },
+  {
+   "p": 25052.4,
+   "n": "demand M15",
+   "zone": 1,
+   "majeur": false
+  },
+  {
+   "p": 24954.2,
+   "n": "demand M15",
+   "zone": 1,
+   "majeur": false
+  }
+ ],
+ "eurusd": 1.06815,
+ "gestion": "suivi",
+ "be_r": 1,
+ "tp1_r": 1,
+ "tp1_part": 0.5,
+ "cibles": [
+  {
+   "p": 24508.5,
+   "n": "extension 3R",
+   "rr": 3
+  },
+  {
+   "p": 24130.5,
+   "n": "extension 5R",
+   "rr": 5
+  }
+ ],
+ "risque_facteur": 1,
+ "frais": {
+  "spread": 1.8000000000029104,
+  "prime": 5.441,
+  "r": 0.029
+ },
+ "obstacle_test": {
+  "n": "demand H1",
+  "p": 24975.2,
+  "rr": 0.53
+ },
+ "t_potentiel": 1797495325045,
+ "confirme": {
+  "m1": true,
+  "m3": true,
+  "m5": true
+ },
+ "statut": "ouvert",
+ "etapes": 0
+}
