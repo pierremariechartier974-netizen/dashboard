@@ -1,18 +1,23 @@
 {
- "le": 1797528678848,
+ "le": 1797531370759,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "élevé",
-   "pic_couverture": 2.4,
+   "pic_couverture": 2.26,
    "reference": "7 j",
-   "titres_6h": 35,
+   "titres_6h": 33,
    "titres_24h": 96,
-   "escalade": 40,
+   "escalade": 39,
    "apaisement": 4,
-   "ton": 0.57,
+   "ton": 0.55,
    "sens_probable": 1,
    "titres": [
+    {
+     "titre": "Iran reportedly hits at least 8 oil tankers across Mideast within 24 hours - The Times of Israel",
+     "source": "The Times of Israel",
+     "date": "Thu, 17 Dec 2026 17:30:48 GMT"
+    },
     {
      "titre": "EU lifts sanctions on Georgian oil refinery after it halted Russian imports - Arab News",
      "source": "Arab News",
@@ -24,69 +29,50 @@
      "date": "Thu, 17 Dec 2026 17:17:02 GMT"
     },
     {
-     "titre": "Iran hits 8 oil tankers across West Asia in 24 hrs amid US blockade | US Air Force officer quits over Iran war | Inshorts - Inshorts",
-     "source": "Inshorts",
-     "date": "Thu, 17 Dec 2026 17:02:40 GMT"
-    },
-    {
-     "titre": "Iran strikes 8 oil tankers in 24 hours as attacks escalate across West Asia - Firstpost",
-     "source": "Firstpost",
-     "date": "Thu, 17 Dec 2026 16:31:05 GMT"
+     "titre": "ENERGY WATCH: Oil markets crack Hormuz - TradingView",
+     "source": "TradingView",
+     "date": "Thu, 17 Dec 2026 17:00:00 GMT"
     }
    ],
    "source": "Google News"
   },
   "XAUUSD": {
    "nom": "Or",
-   "niveau": "normal",
-   "pic_couverture": 0.0,
-   "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
-   "sens_probable": 0,
-   "titres": [],
-   "source": "Google News"
-  },
-  "EURUSD": {
-   "nom": "EUR/USD",
    "niveau": "élevé",
-   "pic_couverture": 1.84,
+   "pic_couverture": 2.12,
    "reference": "7 j",
-   "titres_6h": 61,
-   "titres_24h": 92,
-   "escalade": 58,
-   "apaisement": 9,
-   "ton": 0.61,
-   "sens_probable": -1,
+   "titres_6h": 18,
+   "titres_24h": 54,
+   "escalade": 20,
+   "apaisement": 4,
+   "ton": 0.47,
+   "sens_probable": 1,
    "titres": [
     {
-     "titre": "‘Life’s victory over death’: the IVF children born after their fathers died in Ukraine war - The Guardian",
-     "source": "The Guardian",
-     "date": "Thu, 17 Dec 2026 17:23:00 GMT"
+     "titre": "How Iran Uses Billions in Gold to Evade U.S. Sanctions - The New York Times",
+     "source": "The New York Times",
+     "date": "Thu, 17 Dec 2026 17:17:26 GMT"
     },
     {
-     "titre": "How Latvia’s drunk drivers are helping Ukraine fight Russia | Column - Tampa Bay Times",
-     "source": "Tampa Bay Times",
-     "date": "Thu, 17 Dec 2026 17:17:53 GMT"
+     "titre": "Iran uses gold to circumvent US sanctions, NYT reports - Region - World - Ahram Online",
+     "source": "Ahram Online",
+     "date": "Thu, 17 Dec 2026 17:13:15 GMT"
     },
     {
-     "titre": "EU adopts new Russia sanctions package targeting athletes and crypto - Reuters",
-     "source": "Reuters",
-     "date": "Thu, 17 Dec 2026 17:08:48 GMT"
+     "titre": "KuCoin Global to fight EU transaction ban in new Russia sanctions package - Invezz",
+     "source": "Invezz",
+     "date": "Thu, 17 Dec 2026 16:51:02 GMT"
     },
     {
-     "titre": "Putin wasn't in Miami. But Russia was everywhere - The Kyiv Independent",
-     "source": "The Kyiv Independent",
-     "date": "Thu, 17 Dec 2026 17:06:41 GMT"
+     "titre": "A way around sanctions found: Iran’s gold plan - TodayPress.tv",
+     "source": "TodayPress.tv",
+     "date": "Thu, 17 Dec 2026 16:35:00 GMT"
     }
    ],
    "source": "Google News"
   },
-  "GER40": {
-   "nom": "DAX",
+  "EURUSD": {
+   "nom": "EUR/USD",
    "niveau": "normal",
    "pic_couverture": 0.0,
    "reference": "7 j",
@@ -99,32 +85,109 @@
    "titres": [],
    "source": "Google News"
   },
+  "GER40": {
+   "nom": "DAX",
+   "niveau": "élevé",
+   "pic_couverture": 1.94,
+   "reference": "7 j",
+   "titres_6h": 19,
+   "titres_24h": 56,
+   "escalade": 14,
+   "apaisement": 3,
+   "ton": 0.29,
+   "sens_probable": -1,
+   "titres": [
+    {
+     "titre": "Ukraine urges ceasefire to continue after New Year - Breakingthenews.net",
+     "source": "Breakingthenews.net",
+     "date": "Thu, 17 Dec 2026 18:10:00 GMT"
+    },
+    {
+     "titre": "Ukraine Says Russia Imported 440,000 Tons of Fuel in November, Seeks Sanctions on 8 Tankers - UNITED24 Media",
+     "source": "UNITED24 Media",
+     "date": "Thu, 17 Dec 2026 17:44:36 GMT"
+    },
+    {
+     "titre": "Five countries supplied Russia with fuel by bypassing sanctions, Foreign Ministry says - Цензор.НЕТ",
+     "source": "Цензор.НЕТ",
+     "date": "Thu, 17 Dec 2026 17:28:00 GMT"
+    },
+    {
+     "titre": "Five countries supplied fuel to Russia bypassing sanctions, Ukraine's FM says - RBC-Ukraine",
+     "source": "RBC-Ukraine",
+     "date": "Thu, 17 Dec 2026 17:00:39 GMT"
+    }
+   ],
+   "source": "Google News"
+  },
   "BTCUSD": {
    "nom": "BTC",
-   "niveau": "normal",
-   "pic_couverture": 0.0,
+   "niveau": "élevé",
+   "pic_couverture": 2.92,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
+   "titres_6h": 62,
+   "titres_24h": 98,
+   "escalade": 29,
    "apaisement": 0,
-   "ton": 0.0,
-   "sens_probable": 0,
-   "titres": [],
+   "ton": 0.35,
+   "sens_probable": -1,
+   "titres": [
+    {
+     "titre": "iShares Core S&P 500 ETF (Derivatives) Analytics - CryptoRank",
+     "source": "CryptoRank",
+     "date": "Thu, 17 Dec 2026 18:03:50 GMT"
+    },
+    {
+     "titre": "Bitcoin Climbs 4% Despite Money Leaving Bitcoin ETFs: Can BTC's Rebound Last While ETF Investors Keep Pulling Out? - 24/7 Wall St.",
+     "source": "24/7 Wall St.",
+     "date": "Thu, 17 Dec 2026 17:41:00 GMT"
+    },
+    {
+     "titre": "US spot Bitcoin ETF buyers sit 36% underwater but still hold 87% of peak holdings, Maartunn says - TradingView",
+     "source": "TradingView",
+     "date": "Thu, 17 Dec 2026 17:36:25 GMT"
+    },
+    {
+     "titre": "VanEck Gold Miners Tokenized ETF (Robinhood): Funding, Investors, Team and Key Events - CryptoRank",
+     "source": "CryptoRank",
+     "date": "Thu, 17 Dec 2026 17:33:40 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 1.06,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 9,
+   "titres_24h": 46,
+   "escalade": 12,
+   "apaisement": 16,
+   "ton": -0.17,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "How Iran Uses Billions in Gold to Evade U.S. Sanctions - The New York Times",
+     "source": "The New York Times",
+     "date": "Thu, 17 Dec 2026 17:17:26 GMT"
+    },
+    {
+     "titre": "KuCoin Global to fight EU transaction ban in new Russia sanctions package - Invezz",
+     "source": "Invezz",
+     "date": "Thu, 17 Dec 2026 17:12:02 GMT"
+    },
+    {
+     "titre": "China says US-China trade truce will be extended further - Social News XYZ",
+     "source": "Social News XYZ",
+     "date": "Thu, 17 Dec 2026 15:37:49 GMT"
+    },
+    {
+     "titre": "Hong Kong Court Sanctions US$2.27 Billion Scheme For China SCE Group Holdings Limited - Legal 500",
+     "source": "Legal 500",
+     "date": "Thu, 17 Dec 2026 15:35:34 GMT"
+    }
+   ],
    "source": "Google News"
   }
  },
@@ -1009,6 +1072,10 @@
    {
     "t": 1797528678848,
     "c6": 35
+   },
+   {
+    "t": 1797531370759,
+    "c6": 33
    }
   ],
   "XAUUSD": [
@@ -1891,6 +1958,10 @@
    {
     "t": 1797528678848,
     "c6": 0
+   },
+   {
+    "t": 1797531370759,
+    "c6": 18
    }
   ],
   "EURUSD": [
@@ -2773,6 +2844,10 @@
    {
     "t": 1797528678848,
     "c6": 61
+   },
+   {
+    "t": 1797531370759,
+    "c6": 0
    }
   ],
   "GER40": [
@@ -3655,6 +3730,10 @@
    {
     "t": 1797528678848,
     "c6": 0
+   },
+   {
+    "t": 1797531370759,
+    "c6": 19
    }
   ],
   "BTCUSD": [
@@ -4537,6 +4616,10 @@
    {
     "t": 1797528678848,
     "c6": 0
+   },
+   {
+    "t": 1797531370759,
+    "c6": 62
    }
   ],
   "AUDUSD": [
@@ -5419,6 +5502,10 @@
    {
     "t": 1797528678848,
     "c6": 0
+   },
+   {
+    "t": 1797531370759,
+    "c6": 9
    }
   ]
  }
