@@ -1,37 +1,37 @@
 {
- "le": 1797542463966,
+ "le": 1797545148929,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
-   "niveau": "élevé",
-   "pic_couverture": 2.13,
+   "niveau": "normal",
+   "pic_couverture": 1.74,
    "reference": "7 j",
-   "titres_6h": 32,
-   "titres_24h": 95,
-   "escalade": 47,
+   "titres_6h": 26,
+   "titres_24h": 96,
+   "escalade": 43,
    "apaisement": 4,
-   "ton": 0.61,
-   "sens_probable": 1,
+   "ton": 0.59,
+   "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Four oil tankers hit mines near Strait of Hormuz in single day — Iran - TRT World",
+     "source": "TRT World",
+     "date": "Thu, 17 Dec 2026 21:54:26 GMT"
+    },
+    {
+     "titre": "IRGC Navy Reports Explosion of Fourth Tanker in Strait of Hormuz - - WANA News Agency",
+     "source": "WANA News Agency",
+     "date": "Thu, 17 Dec 2026 20:48:29 GMT"
+    },
+    {
+     "titre": "Oil Extends Rally as Iran Steps Up Attacks on Shipping - WSJ",
+     "source": "WSJ",
+     "date": "Thu, 17 Dec 2026 20:39:00 GMT"
+    },
     {
      "titre": "Global oil industry adapts to persistent Strait of Hormuz disruptions - Oil & Gas 360",
      "source": "Oil & Gas 360",
      "date": "Thu, 17 Dec 2026 20:37:20 GMT"
-    },
-    {
-     "titre": "Iran hits record eight oil tankers in the Strait of Hormuz as part of 'new phase of management' - New York Post",
-     "source": "New York Post",
-     "date": "Thu, 17 Dec 2026 20:14:00 GMT"
-    },
-    {
-     "titre": "Oil prices settle up 4% as Middle East tanker attacks fan supply concerns - Reuters",
-     "source": "Reuters",
-     "date": "Thu, 17 Dec 2026 20:01:35 GMT"
-    },
-    {
-     "titre": "Iran attacks most tankers in single day since start of war - Al Jazeera",
-     "source": "Al Jazeera",
-     "date": "Thu, 17 Dec 2026 19:48:29 GMT"
     }
    ],
    "source": "Google News"
@@ -39,48 +39,69 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 1.62,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 14,
+   "titres_24h": 55,
+   "escalade": 22,
+   "apaisement": 2,
+   "ton": 0.53,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Iran imported 65 tons of gold amid US sanctions - NewsBytes",
+     "source": "NewsBytes",
+     "date": "Thu, 17 Dec 2026 21:49:21 GMT"
+    },
+    {
+     "titre": "Iran secured billions in gold through export deals to counter pressures of US sanctions: Report | World News - Hindustan Times",
+     "source": "Hindustan Times",
+     "date": "Thu, 17 Dec 2026 21:33:29 GMT"
+    },
+    {
+     "titre": "Iran using Gold to keep its economy afloat - FXStreet",
+     "source": "FXStreet",
+     "date": "Thu, 17 Dec 2026 21:26:07 GMT"
+    },
+    {
+     "titre": "Memories of 1971: 5 artistes dissect their favourite Liberation War films - The Daily Star",
+     "source": "The Daily Star",
+     "date": "Thu, 17 Dec 2026 20:13:38 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.52,
+   "pic_couverture": 1.54,
    "reference": "7 j",
-   "titres_6h": 51,
-   "titres_24h": 97,
-   "escalade": 68,
+   "titres_6h": 52,
+   "titres_24h": 96,
+   "escalade": 65,
    "apaisement": 5,
-   "ton": 0.73,
+   "ton": 0.7,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Corrupt officials end up paying for Ukraine's war robots: seized cash goes to corps that took back 176 square km from Russian soldiers - Euromaidan Press",
-     "source": "Euromaidan Press",
-     "date": "Thu, 17 Dec 2026 20:48:37 GMT"
+     "titre": "Sweden Launches New $50.6 Million Winter Lifeline to Keep Ukraine’s Power and Heat Running - UNITED24 Media",
+     "source": "UNITED24 Media",
+     "date": "Thu, 17 Dec 2026 21:46:44 GMT"
     },
     {
-     "titre": "Ukraine’s Resilience Has Its Limits - Foreign Policy",
-     "source": "Foreign Policy",
-     "date": "Thu, 17 Dec 2026 20:48:04 GMT"
+     "titre": "Opinion | Ukraine Is Our War, Like It or Not - WSJ",
+     "source": "WSJ",
+     "date": "Thu, 17 Dec 2026 21:44:00 GMT"
     },
     {
-     "titre": "Video Trump’s diplomatic efforts to end Russia’s war in Ukraine face scrutiny - ABC News - Breaking News, Latest News and Videos",
-     "source": "ABC News - Breaking News, Latest News and Videos",
-     "date": "Thu, 17 Dec 2026 20:44:58 GMT"
+     "titre": "Utah governor disagrees with Trump's rhetoric around war in Ukraine - KSL",
+     "source": "KSL",
+     "date": "Thu, 17 Dec 2026 21:39:19 GMT"
     },
     {
-     "titre": "Putin Faces European Criticism Over Ukraine War at G20 Summit - caspiannews.com",
-     "source": "caspiannews.com",
-     "date": "Thu, 17 Dec 2026 20:44:43 GMT"
+     "titre": "'Russia wants to keep the war going' — Peace talks should not be put off until April, Zelensky says - The Kyiv Independent",
+     "source": "The Kyiv Independent",
+     "date": "Thu, 17 Dec 2026 21:29:28 GMT"
     }
    ],
    "source": "Google News"
@@ -88,62 +109,104 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 0.92,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 9,
+   "titres_24h": 57,
+   "escalade": 14,
+   "apaisement": 1,
+   "ton": 0.43,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Triple nightmare for Ukraine: Russian advance, US pressure, and EU funding crisis in 2027 - Bankingnews",
+     "source": "Bankingnews",
+     "date": "Thu, 17 Dec 2026 19:38:27 GMT"
+    },
+    {
+     "titre": "Five Countries Supplied Fuel to Russia in Circumvention of Sanctions — Foreign Ministry - UA.NEWS",
+     "source": "UA.NEWS",
+     "date": "Thu, 17 Dec 2026 18:57:11 GMT"
+    },
+    {
+     "titre": "Nordic Countries Plan 250-Plane Combined Air Force to Combat Russia Threat - Newsweek",
+     "source": "Newsweek",
+     "date": "Thu, 17 Dec 2026 18:41:00 GMT"
+    },
+    {
+     "titre": "The Ministry of Foreign Affairs named five countries that supplied Russia with fuel in November in circumvention of sanctions - Українські Національні Новини (УНН)",
+     "source": "Українські Національні Новини (УНН)",
+     "date": "Thu, 17 Dec 2026 17:56:54 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "BTCUSD": {
    "nom": "BTC",
-   "niveau": "normal",
-   "pic_couverture": 0.0,
+   "niveau": "élevé",
+   "pic_couverture": 1.92,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
-   "sens_probable": 0,
-   "titres": [],
+   "titres_6h": 41,
+   "titres_24h": 97,
+   "escalade": 34,
+   "apaisement": 3,
+   "ton": 0.4,
+   "sens_probable": -1,
+   "titres": [
+    {
+     "titre": "Quantum Threat Pushes Bitcoin Sentiment to Extreme Bearishness, JPMorgan Analysis Shows ETF Outflows and Short Interest at Record Highs - BigGo Finance",
+     "source": "BigGo Finance",
+     "date": "Thu, 17 Dec 2026 21:59:43 GMT"
+    },
+    {
+     "titre": "SEC Proposes Crypto Framework for Broker-Dealers - Forvis Mazars US",
+     "source": "Forvis Mazars US",
+     "date": "Thu, 17 Dec 2026 21:50:31 GMT"
+    },
+    {
+     "titre": "Ethereum’s Outperformance of Bitcoin Hinges on ETF Flows and Quantum Security - Investing.com",
+     "source": "Investing.com",
+     "date": "Thu, 17 Dec 2026 21:36:28 GMT"
+    },
+    {
+     "titre": "IBIT Price Forecast — IBIT ($24.76) $28.57 Upside Target on Bitcoin ETF Outflows Hitting $1.06B in Five Days - TradingNEWS",
+     "source": "TradingNEWS",
+     "date": "Thu, 17 Dec 2026 21:29:29 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.7,
+   "pic_couverture": 0.59,
    "reference": "7 j",
-   "titres_6h": 6,
-   "titres_24h": 45,
-   "escalade": 12,
-   "apaisement": 11,
-   "ton": 0.05,
+   "titres_6h": 5,
+   "titres_24h": 47,
+   "escalade": 11,
+   "apaisement": 6,
+   "ton": 0.28,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "The ‘Affiliates Rule’ at the Heart of Lutnick’s Hearing Is Still an Issue—and Could Reignite the U.S.-China Trade War - Barron's",
+     "source": "Barron's",
+     "date": "Thu, 17 Dec 2026 21:28:00 GMT"
+    },
     {
      "titre": "The Year in Sanctions, Risk, and Compliance: Experts dish on China export controls, Iran war, Nvidia, more - Kharon",
      "source": "Kharon",
      "date": "Thu, 17 Dec 2026 20:41:45 GMT"
     },
     {
+     "titre": "How Iran Uses Billions in Gold to Evade U.S. Sanctions - The New York Times",
+     "source": "The New York Times",
+     "date": "Thu, 17 Dec 2026 17:17:26 GMT"
+    },
+    {
      "titre": "KuCoin Global to fight EU transaction ban in new Russia sanctions package - Invezz",
      "source": "Invezz",
      "date": "Thu, 17 Dec 2026 17:12:02 GMT"
-    },
-    {
-     "titre": "Why have sanctions failed to make Iran and Russia back down? | Counting the Cost - Modern Ghana",
-     "source": "Modern Ghana",
-     "date": "Thu, 17 Dec 2026 17:10:00 GMT"
-    },
-    {
-     "titre": "China enters new year with upper hand over US - Taipei Times",
-     "source": "Taipei Times",
-     "date": "Thu, 17 Dec 2026 16:00:00 GMT"
     }
    ],
    "source": "Google News"
@@ -1054,6 +1117,10 @@
    {
     "t": 1797542463966,
     "c6": 32
+   },
+   {
+    "t": 1797545148929,
+    "c6": 26
    }
   ],
   "XAUUSD": [
@@ -1960,6 +2027,10 @@
    {
     "t": 1797542463966,
     "c6": 0
+   },
+   {
+    "t": 1797545148929,
+    "c6": 14
    }
   ],
   "EURUSD": [
@@ -2866,6 +2937,10 @@
    {
     "t": 1797542463966,
     "c6": 51
+   },
+   {
+    "t": 1797545148929,
+    "c6": 52
    }
   ],
   "GER40": [
@@ -3772,6 +3847,10 @@
    {
     "t": 1797542463966,
     "c6": 0
+   },
+   {
+    "t": 1797545148929,
+    "c6": 9
    }
   ],
   "BTCUSD": [
@@ -4678,6 +4757,10 @@
    {
     "t": 1797542463966,
     "c6": 0
+   },
+   {
+    "t": 1797545148929,
+    "c6": 41
    }
   ],
   "AUDUSD": [
@@ -5584,6 +5667,10 @@
    {
     "t": 1797542463966,
     "c6": 6
+   },
+   {
+    "t": 1797545148929,
+    "c6": 5
    }
   ]
  }
