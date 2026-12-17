@@ -1,22 +1,22 @@
 {
- "le": 1797519683045,
+ "le": 1797520818093,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "élevé",
-   "pic_couverture": 2.42,
+   "pic_couverture": 2.56,
    "reference": "7 j",
-   "titres_6h": 35,
-   "titres_24h": 96,
-   "escalade": 33,
+   "titres_6h": 37,
+   "titres_24h": 97,
+   "escalade": 34,
    "apaisement": 3,
-   "ton": 0.55,
+   "ton": 0.54,
    "sens_probable": 1,
    "titres": [
     {
-     "titre": "Oil Price Today: Brent $88.83 After Tanker Attacks Near Fujairah and Basra - FinanceFeeds",
-     "source": "FinanceFeeds",
-     "date": "Thu, 17 Dec 2026 14:59:18 GMT"
+     "titre": "Iran attacked at least eight oil tankers in a day - media - Українські Національні Новини (УНН)",
+     "source": "Українські Національні Новини (УНН)",
+     "date": "Thu, 17 Dec 2026 15:08:32 GMT"
     },
     {
      "titre": "Iran hits at least eight oil tankers in a day, sources say - Internazionale",
@@ -39,69 +39,48 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.52,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 13,
-   "titres_24h": 53,
-   "escalade": 11,
-   "apaisement": 3,
-   "ton": 0.4,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Iran Imports 65 Tons of Gold to Bypass US Sanctions - Limapagi",
-     "source": "Limapagi",
-     "date": "Thu, 17 Dec 2026 13:39:52 GMT"
-    },
-    {
-     "titre": "Cameco Stock Gains Bullish Momentum as Nuclear Energy Demand and Uranium Supply Opportunities Strengthen Growth Expectations - kalkine.ca",
-     "source": "kalkine.ca",
-     "date": "Thu, 17 Dec 2026 13:16:00 GMT"
-    },
-    {
-     "titre": "Iran reportedly imported 65 tons of gold as sanctions pressure deepened and its economy deteriorated - International Business Times",
-     "source": "International Business Times",
-     "date": "Thu, 17 Dec 2026 12:47:37 GMT"
-    },
-    {
-     "titre": "Iran Uses 5.8 Billion Dollars in Gold to Bypass Sanctions - cwibc.co.id",
-     "source": "cwibc.co.id",
-     "date": "Thu, 17 Dec 2026 12:12:22 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "EURUSD": {
    "nom": "EUR/USD",
-   "niveau": "normal",
-   "pic_couverture": 1.68,
+   "niveau": "élevé",
+   "pic_couverture": 1.83,
    "reference": "7 j",
-   "titres_6h": 56,
-   "titres_24h": 94,
-   "escalade": 64,
+   "titres_6h": 61,
+   "titres_24h": 92,
+   "escalade": 63,
    "apaisement": 7,
-   "ton": 0.7,
-   "sens_probable": 0,
+   "ton": 0.67,
+   "sens_probable": -1,
    "titres": [
+    {
+     "titre": "ECB raises interest rates for third time in 2026 amid Iran war energy inflation - DW.com",
+     "source": "DW.com",
+     "date": "Thu, 17 Dec 2026 15:03:24 GMT"
+    },
+    {
+     "titre": "Russia Steps Up Sabotage in Europe Amid Setbacks in Ukraine - The New York Times",
+     "source": "The New York Times",
+     "date": "Thu, 17 Dec 2026 15:00:04 GMT"
+    },
+    {
+     "titre": "Russia Sends Warning Over Secret ‘Operation Legoland’ Spy Force Reports - Newsweek",
+     "source": "Newsweek",
+     "date": "Thu, 17 Dec 2026 14:59:00 GMT"
+    },
     {
      "titre": "ECB raises its deposit rate to 2.75% as the Iran war energy shock drags on - Startup Fortune",
      "source": "Startup Fortune",
      "date": "Thu, 17 Dec 2026 14:56:22 GMT"
-    },
-    {
-     "titre": "ECB Hikes for Third Time to Combat Iran-War Boost to Inflation - Bloomberg.com",
-     "source": "Bloomberg.com",
-     "date": "Thu, 17 Dec 2026 14:46:28 GMT"
-    },
-    {
-     "titre": "KuCoin reacts to EU ban around Russia sanctions - FX News Group",
-     "source": "FX News Group",
-     "date": "Thu, 17 Dec 2026 14:38:48 GMT"
-    },
-    {
-     "titre": "KuCoin \"Rejects\" Russia Sanctions Allegations, Plans EU Legal Challenge - Finance Magnates",
-     "source": "Finance Magnates",
-     "date": "Thu, 17 Dec 2026 14:32:36 GMT"
     }
    ],
    "source": "Google News"
@@ -112,12 +91,17 @@
    "pic_couverture": 1.85,
    "reference": "7 j",
    "titres_6h": 18,
-   "titres_24h": 56,
-   "escalade": 10,
+   "titres_24h": 54,
+   "escalade": 9,
    "apaisement": 2,
-   "ton": 0.25,
+   "ton": 0.22,
    "sens_probable": -1,
    "titres": [
+    {
+     "titre": "Binance Opens Free Community Hubs in Kyiv and Odesa Amid Energy Crisis - blockchain.news",
+     "source": "blockchain.news",
+     "date": "Thu, 17 Dec 2026 15:01:00 GMT"
+    },
     {
      "titre": "The Iran War Just Crossed a Point of No Return No One Ever Thought Possible: The Houthis Fired a Cruise Missile at Saudi Arabia's Capital - National Security Journal",
      "source": "National Security Journal",
@@ -132,27 +116,43 @@
      "titre": "Russia hopes global energy market competition will be protected from restrictions: Top diplomat - Anadolu Ajansı",
      "source": "Anadolu Ajansı",
      "date": "Thu, 17 Dec 2026 13:33:28 GMT"
-    },
-    {
-     "titre": "EXCLUSIVE The ranking of countries in relevant Romanian online sources: Ukraine leads the foreign affairs agenda. Serbia in the spotlight: the crisis in Barič - Informat.ro",
-     "source": "Informat.ro",
-     "date": "Thu, 17 Dec 2026 12:52:55 GMT"
     }
    ],
    "source": "Google News"
   },
   "BTCUSD": {
    "nom": "BTC",
-   "niveau": "normal",
-   "pic_couverture": 0.0,
+   "niveau": "élevé",
+   "pic_couverture": 2.36,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
+   "titres_6h": 50,
+   "titres_24h": 98,
+   "escalade": 28,
    "apaisement": 0,
-   "ton": 0.0,
-   "sens_probable": 0,
-   "titres": [],
+   "ton": 0.37,
+   "sens_probable": -1,
+   "titres": [
+    {
+     "titre": "SEC invites public feedback on proposed US GAAP taxonomy changes for crypto - Crypto Briefing",
+     "source": "Crypto Briefing",
+     "date": "Thu, 17 Dec 2026 15:03:18 GMT"
+    },
+    {
+     "titre": "EU adopts 22nd Russia sanctions package targeting crypto | Tap to know more | Inshorts - Inshorts",
+     "source": "Inshorts",
+     "date": "Thu, 17 Dec 2026 15:02:25 GMT"
+    },
+    {
+     "titre": "Bitcoin, Ethereum rally up to 4% as crypto markets rebound; analysts flag more hurdles - The Economic Times",
+     "source": "The Economic Times",
+     "date": "Thu, 17 Dec 2026 14:56:07 GMT"
+    },
+    {
+     "titre": "EU MiCA Passporting Loophole Exposes Gaps in Regional Crypto Supervision - FF News",
+     "source": "FF News",
+     "date": "Thu, 17 Dec 2026 14:46:32 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "AUDUSD": {
@@ -162,9 +162,9 @@
    "reference": "7 j",
    "titres_6h": 14,
    "titres_24h": 44,
-   "escalade": 11,
+   "escalade": 10,
    "apaisement": 15,
-   "ton": -0.17,
+   "ton": -0.22,
    "sens_probable": 0,
    "titres": [
     {
@@ -1056,6 +1056,10 @@
    {
     "t": 1797519683045,
     "c6": 35
+   },
+   {
+    "t": 1797520818093,
+    "c6": 37
    }
   ],
   "XAUUSD": [
@@ -1922,6 +1926,10 @@
    {
     "t": 1797519683045,
     "c6": 13
+   },
+   {
+    "t": 1797520818093,
+    "c6": 0
    }
   ],
   "EURUSD": [
@@ -2788,6 +2796,10 @@
    {
     "t": 1797519683045,
     "c6": 56
+   },
+   {
+    "t": 1797520818093,
+    "c6": 61
    }
   ],
   "GER40": [
@@ -3653,6 +3665,10 @@
    },
    {
     "t": 1797519683045,
+    "c6": 18
+   },
+   {
+    "t": 1797520818093,
     "c6": 18
    }
   ],
@@ -4520,6 +4536,10 @@
    {
     "t": 1797519683045,
     "c6": 0
+   },
+   {
+    "t": 1797520818093,
+    "c6": 50
    }
   ],
   "AUDUSD": [
@@ -5385,6 +5405,10 @@
    },
    {
     "t": 1797519683045,
+    "c6": 14
+   },
+   {
+    "t": 1797520818093,
     "c6": 14
    }
   ]
