@@ -49,6 +49,58 @@
    ],
    "raisons": [],
    "kz_tp1": true
+  },
+  {
+   "reprise": false,
+   "id": "XAUUSD|-1|3691.52|1797539123534",
+   "symbole": "XAUUSD",
+   "epic": "GOLD",
+   "sens": "VENTE",
+   "dir": -1,
+   "t": 1797539153466,
+   "e": 3709.64,
+   "sl": 3730.2619999999997,
+   "stop": 3730.2619999999997,
+   "R": 20.621999999999844,
+   "cibles": [
+    3664.07,
+    3652.86,
+    3641.43,
+    3613.7,
+    3603.6,
+    3494.68
+   ],
+   "k": 0,
+   "gestion": "normale",
+   "be": false,
+   "maxFav": 0,
+   "fin": 1797798353466,
+   "jambes": [
+    {
+     "nom": "TP1",
+     "taille": 2.9,
+     "tp": 3668.49,
+     "dealId": "00000000-7bde-f041-04a5-24780055311e",
+     "niveau": 3709.64,
+     "garanti": true
+    },
+    {
+     "nom": "reste",
+     "taille": 8.7,
+     "tp": 3494.68,
+     "dealId": "00000000-7bde-f050-04a5-24780055311e",
+     "niveau": 3709.63,
+     "garanti": true
+    }
+   ],
+   "risque": 239.01,
+   "zone": [
+    3691.52,
+    3726.74
+   ],
+   "raisons": [
+    "contre EMA200 H1"
+   ]
   }
  ],
  "zones": {
@@ -127,6 +179,10 @@
   "BTCUSD|-1|45519|1797533124090": {
    "t": 1797533200711,
    "issue": "limite du jour (2.0 % perdus, 0 $ en risque)"
+  },
+  "XAUUSD|-1|3691.52|1797539123534": {
+   "t": 1797539153466,
+   "issue": "trade"
   }
  },
  "annonce_demarrage": 1797342617099
