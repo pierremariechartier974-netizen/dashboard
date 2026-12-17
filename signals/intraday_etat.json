@@ -29,7 +29,8 @@
      "tp": 3668.16,
      "dealId": "00000000-7b6a-4ef2-04a5-00050055311e",
      "niveau": 3680.07,
-     "garanti": true
+     "garanti": true,
+     "stop": 3679.33
     },
     {
      "nom": "mur",
@@ -38,12 +39,13 @@
      "tp": 3665.14,
      "dealId": "00000000-7b6a-4f0b-04a5-00050055311e",
      "niveau": 3679.86,
-     "garanti": true
+     "garanti": true,
+     "stop": 3679.32
     }
    ],
    "be": false,
    "tp5": false,
-   "maxFav": 0,
+   "maxFav": 1.009416195856898,
    "zone": {
     "type": "supply",
     "tf": "M15",
@@ -59,7 +61,8 @@
    "risque": 471.81,
    "taille": 88.85,
    "spread": 0.5,
-   "R": 5.31
+   "R": 5.31,
+   "be_partiel": true
   }
  ],
  "zones_prises": {
@@ -74,6 +77,6 @@
   "M15|3682.55|3687.01": 1797497831644
  },
  "derniere_entree": 1797497831644,
- "derniere_bougie": 1797497760000,
+ "derniere_bougie": 1797498420000,
  "annonce_demarrage": 1797270835903
 }
