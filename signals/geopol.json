@@ -1,18 +1,28 @@
 {
- "le": 1797537311143,
+ "le": 1797539765331,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "élevé",
-   "pic_couverture": 2.11,
+   "pic_couverture": 2.23,
    "reference": "7 j",
-   "titres_6h": 31,
-   "titres_24h": 97,
-   "escalade": 44,
+   "titres_6h": 33,
+   "titres_24h": 96,
+   "escalade": 43,
    "apaisement": 4,
-   "ton": 0.59,
+   "ton": 0.57,
    "sens_probable": 1,
    "titres": [
+    {
+     "titre": "Iran hits record eight oil tankers in the Strait of Hormuz as part of 'new phase of management' - New York Post",
+     "source": "New York Post",
+     "date": "Thu, 17 Dec 2026 20:14:00 GMT"
+    },
+    {
+     "titre": "Oil prices settle up 4% as Middle East tanker attacks fan supply concerns - Reuters",
+     "source": "Reuters",
+     "date": "Thu, 17 Dec 2026 20:01:35 GMT"
+    },
     {
      "titre": "China sought safe transit for Red Sea oil shipments from Houthis: Report - Middle East Eye",
      "source": "Middle East Eye",
@@ -22,16 +32,6 @@
      "titre": "Iran hits at least eight oil tankers in 24 hours, sources say - Report.az",
      "source": "Report.az",
      "date": "Thu, 17 Dec 2026 19:21:28 GMT"
-    },
-    {
-     "titre": "Oil Extends Rally as Iran Steps Up Attacks on Shipping - WSJ",
-     "source": "WSJ",
-     "date": "Thu, 17 Dec 2026 18:49:34 GMT"
-    },
-    {
-     "titre": "Attack targets Saudi-linked oil tanker off Djibouti, 7 crew members missing - جريدة القدس",
-     "source": "جريدة القدس",
-     "date": "Thu, 17 Dec 2026 18:45:02 GMT"
     }
    ],
    "source": "Google News"
@@ -39,15 +39,20 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "élevé",
-   "pic_couverture": 2.33,
+   "pic_couverture": 2.32,
    "reference": "7 j",
    "titres_6h": 20,
-   "titres_24h": 53,
+   "titres_24h": 54,
    "escalade": 20,
    "apaisement": 3,
-   "ton": 0.47,
+   "ton": 0.46,
    "sens_probable": 1,
    "titres": [
+    {
+     "titre": "U.S. Navy: New 9th Fleet won’t alter local operations - Tribune & Georgian",
+     "source": "Tribune & Georgian",
+     "date": "Thu, 17 Dec 2026 20:00:36 GMT"
+    },
     {
      "titre": "Gold Surges Amid Dip-Buying, Risk-On Sentiment In U.S. Equities - Nasdaq",
      "source": "Nasdaq",
@@ -62,11 +67,6 @@
      "titre": "Gold rates in Hyderabad fall sharply in 2026 after hitting record high - The Siasat Daily",
      "source": "The Siasat Daily",
      "date": "Thu, 17 Dec 2026 17:41:57 GMT"
-    },
-    {
-     "titre": "Israel’s New Leadership and What Comes Next - Geopolitical Futures",
-     "source": "Geopolitical Futures",
-     "date": "Thu, 17 Dec 2026 17:23:48 GMT"
     }
    ],
    "source": "Google News"
@@ -74,55 +74,29 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.72,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 57,
-   "titres_24h": 94,
-   "escalade": 64,
-   "apaisement": 7,
-   "ton": 0.65,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "EU Targets Sports, Crypto, and Ex-Combatants with 22nd Sanctions Package Against Russia - Kharon",
-     "source": "Kharon",
-     "date": "Thu, 17 Dec 2026 19:32:40 GMT"
-    },
-    {
-     "titre": "EU locks sanctions on Russia's war economy until 2029 and closes crypto loophole for first time - Euromaidan Press",
-     "source": "Euromaidan Press",
-     "date": "Thu, 17 Dec 2026 19:30:00 GMT"
-    },
-    {
-     "titre": "EU Extends Russia Sanctions To 2029 As 3 UAE Entities Face Curbs - Forbes Middle East",
-     "source": "Forbes Middle East",
-     "date": "Thu, 17 Dec 2026 19:25:57 GMT"
-    },
-    {
-     "titre": "RUSSIA: New European Union sanctions on Russia formally adopted and published, in direct conflict with the IOC’s view of athlete rights - The Sports Examiner",
-     "source": "The Sports Examiner",
-     "date": "Thu, 17 Dec 2026 19:21:55 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 1.74,
+   "pic_couverture": 1.23,
    "reference": "7 j",
-   "titres_6h": 17,
+   "titres_6h": 12,
    "titres_24h": 56,
    "escalade": 14,
    "apaisement": 1,
-   "ton": 0.36,
+   "ton": 0.38,
    "sens_probable": 0,
    "titres": [
-    {
-     "titre": "Five Countries Supplied Fuel to Russia in Circumvention of Sanctions — Foreign Ministry - UA.NEWS",
-     "source": "UA.NEWS",
-     "date": "Thu, 17 Dec 2026 18:57:11 GMT"
-    },
     {
      "titre": "The Ministry of Foreign Affairs named five countries that supplied Russia with fuel in November in circumvention of sanctions - Українські Національні Новини (УНН)",
      "source": "Українські Національні Новини (УНН)",
@@ -137,6 +111,11 @@
      "titre": "Five countries supplied Russia with fuel by bypassing sanctions, Foreign Ministry says - Цензор.НЕТ",
      "source": "Цензор.НЕТ",
      "date": "Thu, 17 Dec 2026 17:28:00 GMT"
+    },
+    {
+     "titre": "Donald Trump Envoy Accused of Blocking Efforts to Free Americans in Russia - LittleThings.com",
+     "source": "LittleThings.com",
+     "date": "Thu, 17 Dec 2026 17:19:59 GMT"
     }
    ],
    "source": "Google News"
@@ -144,34 +123,34 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "élevé",
-   "pic_couverture": 2.26,
+   "pic_couverture": 2.1,
    "reference": "7 j",
-   "titres_6h": 48,
+   "titres_6h": 45,
    "titres_24h": 98,
-   "escalade": 32,
-   "apaisement": 0,
-   "ton": 0.39,
+   "escalade": 33,
+   "apaisement": 3,
+   "ton": 0.37,
    "sens_probable": -1,
    "titres": [
     {
-     "titre": "BMO: Bank of Montreal prices 200% leveraged Bitcoin ETF notes due 2029 - Quantisnow",
-     "source": "Quantisnow",
-     "date": "Thu, 17 Dec 2026 19:54:23 GMT"
-    },
-    {
-     "titre": "EU Targets Sports, Crypto, and Ex-Combatants with 22nd Sanctions Package Against Russia - Kharon",
-     "source": "Kharon",
-     "date": "Thu, 17 Dec 2026 19:32:40 GMT"
-    },
-    {
-     "titre": "EU locks sanctions on Russia's war economy until 2029 and closes crypto loophole for first time - Euromaidan Press",
-     "source": "Euromaidan Press",
-     "date": "Thu, 17 Dec 2026 19:30:00 GMT"
-    },
-    {
-     "titre": "US Spot-Bitcoin ETFs See Five Straight Trading Days of Net Outflows, Topping $1 Billion - bloomingbit",
+     "titre": "Mercado Bitcoin Resumes Withdrawals 45 Days After Hack, With Trading Still Curbed - bloomingbit",
      "source": "bloomingbit",
-     "date": "Thu, 17 Dec 2026 19:14:21 GMT"
+     "date": "Thu, 17 Dec 2026 20:29:47 GMT"
+    },
+    {
+     "titre": "Mercado Bitcoin reopens crypto withdrawals 45 days after November hack - TradingView",
+     "source": "TradingView",
+     "date": "Thu, 17 Dec 2026 20:11:02 GMT"
+    },
+    {
+     "titre": "Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack - Decrypt",
+     "source": "Decrypt",
+     "date": "Thu, 17 Dec 2026 20:05:41 GMT"
+    },
+    {
+     "titre": "Prediction: Where Could Bitcoin End 2026? - 24/7 Wall St.",
+     "source": "24/7 Wall St.",
+     "date": "Thu, 17 Dec 2026 19:58:00 GMT"
     }
    ],
    "source": "Google News"
@@ -182,10 +161,10 @@
    "pic_couverture": 0.71,
    "reference": "7 j",
    "titres_6h": 6,
-   "titres_24h": 46,
-   "escalade": 12,
-   "apaisement": 16,
-   "ton": -0.17,
+   "titres_24h": 47,
+   "escalade": 13,
+   "apaisement": 13,
+   "ton": 0.0,
    "sens_probable": 0,
    "titres": [
     {
@@ -1109,6 +1088,10 @@
    {
     "t": 1797537311143,
     "c6": 31
+   },
+   {
+    "t": 1797539765331,
+    "c6": 33
    }
   ],
   "XAUUSD": [
@@ -2006,6 +1989,10 @@
    },
    {
     "t": 1797537311143,
+    "c6": 20
+   },
+   {
+    "t": 1797539765331,
     "c6": 20
    }
   ],
@@ -2905,6 +2892,10 @@
    {
     "t": 1797537311143,
     "c6": 57
+   },
+   {
+    "t": 1797539765331,
+    "c6": 0
    }
   ],
   "GER40": [
@@ -3803,6 +3794,10 @@
    {
     "t": 1797537311143,
     "c6": 17
+   },
+   {
+    "t": 1797539765331,
+    "c6": 12
    }
   ],
   "BTCUSD": [
@@ -4701,6 +4696,10 @@
    {
     "t": 1797537311143,
     "c6": 48
+   },
+   {
+    "t": 1797539765331,
+    "c6": 45
    }
   ],
   "AUDUSD": [
@@ -5598,6 +5597,10 @@
    },
    {
     "t": 1797537311143,
+    "c6": 6
+   },
+   {
+    "t": 1797539765331,
     "c6": 6
    }
   ]
