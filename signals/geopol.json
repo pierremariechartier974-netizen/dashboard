@@ -1,78 +1,43 @@
 {
- "le": 1797531370759,
+ "le": 1797534061740,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "élevé",
-   "pic_couverture": 2.26,
+   "pic_couverture": 2.52,
    "reference": "7 j",
-   "titres_6h": 33,
-   "titres_24h": 96,
-   "escalade": 39,
+   "titres_6h": 37,
+   "titres_24h": 98,
+   "escalade": 44,
    "apaisement": 4,
-   "ton": 0.55,
+   "ton": 0.59,
    "sens_probable": 1,
    "titres": [
     {
-     "titre": "Iran reportedly hits at least 8 oil tankers across Mideast within 24 hours - The Times of Israel",
-     "source": "The Times of Israel",
-     "date": "Thu, 17 Dec 2026 17:30:48 GMT"
+     "titre": "Attack targets Saudi-linked oil tanker off Djibouti, 7 crew members missing - جريدة القدس",
+     "source": "جريدة القدس",
+     "date": "Thu, 17 Dec 2026 18:45:02 GMT"
     },
     {
-     "titre": "EU lifts sanctions on Georgian oil refinery after it halted Russian imports - Arab News",
-     "source": "Arab News",
-     "date": "Thu, 17 Dec 2026 17:25:46 GMT"
+     "titre": "Oil prices rise on renewed tanker attacks - Oil & Gas Journal",
+     "source": "Oil & Gas Journal",
+     "date": "Thu, 17 Dec 2026 18:42:27 GMT"
     },
     {
-     "titre": "Oil prices up more than 3% as Middle East tanker attacks fan supply concerns - Reuters",
-     "source": "Reuters",
-     "date": "Thu, 17 Dec 2026 17:17:02 GMT"
+     "titre": "Iran strikes 8 oil tankers in 24 hours in biggest single-day assault on shipping since war - Ynetnews",
+     "source": "Ynetnews",
+     "date": "Thu, 17 Dec 2026 18:39:53 GMT"
     },
     {
-     "titre": "ENERGY WATCH: Oil markets crack Hormuz - TradingView",
-     "source": "TradingView",
-     "date": "Thu, 17 Dec 2026 17:00:00 GMT"
+     "titre": "EU expands sanctions on Russian energy sector, shadow fleet - Oil & Gas Journal",
+     "source": "Oil & Gas Journal",
+     "date": "Thu, 17 Dec 2026 18:32:13 GMT"
     }
    ],
    "source": "Google News"
   },
   "XAUUSD": {
    "nom": "Or",
-   "niveau": "élevé",
-   "pic_couverture": 2.12,
-   "reference": "7 j",
-   "titres_6h": 18,
-   "titres_24h": 54,
-   "escalade": 20,
-   "apaisement": 4,
-   "ton": 0.47,
-   "sens_probable": 1,
-   "titres": [
-    {
-     "titre": "How Iran Uses Billions in Gold to Evade U.S. Sanctions - The New York Times",
-     "source": "The New York Times",
-     "date": "Thu, 17 Dec 2026 17:17:26 GMT"
-    },
-    {
-     "titre": "Iran uses gold to circumvent US sanctions, NYT reports - Region - World - Ahram Online",
-     "source": "Ahram Online",
-     "date": "Thu, 17 Dec 2026 17:13:15 GMT"
-    },
-    {
-     "titre": "KuCoin Global to fight EU transaction ban in new Russia sanctions package - Invezz",
-     "source": "Invezz",
-     "date": "Thu, 17 Dec 2026 16:51:02 GMT"
-    },
-    {
-     "titre": "A way around sanctions found: Iran’s gold plan - TodayPress.tv",
-     "source": "TodayPress.tv",
-     "date": "Thu, 17 Dec 2026 16:35:00 GMT"
-    }
-   ],
-   "source": "Google News"
-  },
-  "EURUSD": {
-   "nom": "EUR/USD",
    "niveau": "normal",
    "pic_couverture": 0.0,
    "reference": "7 j",
@@ -85,17 +50,52 @@
    "titres": [],
    "source": "Google News"
   },
+  "EURUSD": {
+   "nom": "EUR/USD",
+   "niveau": "élevé",
+   "pic_couverture": 1.81,
+   "reference": "7 j",
+   "titres_6h": 60,
+   "titres_24h": 93,
+   "escalade": 61,
+   "apaisement": 7,
+   "ton": 0.64,
+   "sens_probable": -1,
+   "titres": [
+    {
+     "titre": "Zelensky ready to step down if Russia agrees to end Ukraine war - The Hill",
+     "source": "The Hill",
+     "date": "Thu, 17 Dec 2026 18:36:00 GMT"
+    },
+    {
+     "titre": "EU expands sanctions on Russian energy sector, shadow fleet - Oil & Gas Journal",
+     "source": "Oil & Gas Journal",
+     "date": "Thu, 17 Dec 2026 18:32:13 GMT"
+    },
+    {
+     "titre": "Putin outlines plans to modernize Russia’s military and vows to meet war goals in Ukraine - Los Angeles Times",
+     "source": "Los Angeles Times",
+     "date": "Thu, 17 Dec 2026 18:28:45 GMT"
+    },
+    {
+     "titre": "‘Life’s victory over death’: the IVF children born after their fathers died in Ukraine war - The Guardian",
+     "source": "The Guardian",
+     "date": "Thu, 17 Dec 2026 18:19:00 GMT"
+    }
+   ],
+   "source": "Google News"
+  },
   "GER40": {
    "nom": "DAX",
-   "niveau": "élevé",
-   "pic_couverture": 1.94,
+   "niveau": "normal",
+   "pic_couverture": 1.53,
    "reference": "7 j",
-   "titres_6h": 19,
-   "titres_24h": 56,
-   "escalade": 14,
-   "apaisement": 3,
+   "titres_6h": 15,
+   "titres_24h": 54,
+   "escalade": 12,
+   "apaisement": 2,
    "ton": 0.29,
-   "sens_probable": -1,
+   "sens_probable": 0,
    "titres": [
     {
      "titre": "Ukraine urges ceasefire to continue after New Year - Breakingthenews.net",
@@ -123,34 +123,34 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "élevé",
-   "pic_couverture": 2.92,
+   "pic_couverture": 2.62,
    "reference": "7 j",
-   "titres_6h": 62,
+   "titres_6h": 56,
    "titres_24h": 98,
    "escalade": 29,
    "apaisement": 0,
-   "ton": 0.35,
+   "ton": 0.36,
    "sens_probable": -1,
    "titres": [
     {
-     "titre": "iShares Core S&P 500 ETF (Derivatives) Analytics - CryptoRank",
-     "source": "CryptoRank",
-     "date": "Thu, 17 Dec 2026 18:03:50 GMT"
-    },
-    {
-     "titre": "Bitcoin Climbs 4% Despite Money Leaving Bitcoin ETFs: Can BTC's Rebound Last While ETF Investors Keep Pulling Out? - 24/7 Wall St.",
-     "source": "24/7 Wall St.",
-     "date": "Thu, 17 Dec 2026 17:41:00 GMT"
-    },
-    {
-     "titre": "US spot Bitcoin ETF buyers sit 36% underwater but still hold 87% of peak holdings, Maartunn says - TradingView",
+     "titre": "Russia, Brazil move to close gaps in crypto regulation - TradingView",
      "source": "TradingView",
-     "date": "Thu, 17 Dec 2026 17:36:25 GMT"
+     "date": "Thu, 17 Dec 2026 18:45:33 GMT"
     },
     {
-     "titre": "VanEck Gold Miners Tokenized ETF (Robinhood): Funding, Investors, Team and Key Events - CryptoRank",
-     "source": "CryptoRank",
-     "date": "Thu, 17 Dec 2026 17:33:40 GMT"
+     "titre": "Bitcoin ETF Outflows Hit $1.06B as Holdings Sink to 19-Month Low - Bitcoin News",
+     "source": "Bitcoin News",
+     "date": "Thu, 17 Dec 2026 18:32:10 GMT"
+    },
+    {
+     "titre": "Bitcoin Security Consortium Proposes Post-Quantum Safeguards for Satoshi-Era Coins - FF News",
+     "source": "FF News",
+     "date": "Thu, 17 Dec 2026 18:16:33 GMT"
+    },
+    {
+     "titre": "EU adopts new Russia sanctions package targeting athletes and crypto - Reuters",
+     "source": "Reuters",
+     "date": "Thu, 17 Dec 2026 18:15:56 GMT"
     }
    ],
    "source": "Google News"
@@ -158,13 +158,13 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 1.06,
+   "pic_couverture": 0.94,
    "reference": "7 j",
-   "titres_6h": 9,
-   "titres_24h": 46,
+   "titres_6h": 8,
+   "titres_24h": 49,
    "escalade": 12,
    "apaisement": 16,
-   "ton": -0.17,
+   "ton": -0.16,
    "sens_probable": 0,
    "titres": [
     {
@@ -178,14 +178,14 @@
      "date": "Thu, 17 Dec 2026 17:12:02 GMT"
     },
     {
+     "titre": "China enters new year with upper hand over US - Taipei Times",
+     "source": "Taipei Times",
+     "date": "Thu, 17 Dec 2026 16:00:00 GMT"
+    },
+    {
      "titre": "China says US-China trade truce will be extended further - Social News XYZ",
      "source": "Social News XYZ",
      "date": "Thu, 17 Dec 2026 15:37:49 GMT"
-    },
-    {
-     "titre": "Hong Kong Court Sanctions US$2.27 Billion Scheme For China SCE Group Holdings Limited - Legal 500",
-     "source": "Legal 500",
-     "date": "Thu, 17 Dec 2026 15:35:34 GMT"
     }
    ],
    "source": "Google News"
@@ -1076,6 +1076,10 @@
    {
     "t": 1797531370759,
     "c6": 33
+   },
+   {
+    "t": 1797534061740,
+    "c6": 37
    }
   ],
   "XAUUSD": [
@@ -1962,6 +1966,10 @@
    {
     "t": 1797531370759,
     "c6": 18
+   },
+   {
+    "t": 1797534061740,
+    "c6": 0
    }
   ],
   "EURUSD": [
@@ -2848,6 +2856,10 @@
    {
     "t": 1797531370759,
     "c6": 0
+   },
+   {
+    "t": 1797534061740,
+    "c6": 60
    }
   ],
   "GER40": [
@@ -3734,6 +3746,10 @@
    {
     "t": 1797531370759,
     "c6": 19
+   },
+   {
+    "t": 1797534061740,
+    "c6": 15
    }
   ],
   "BTCUSD": [
@@ -4620,6 +4636,10 @@
    {
     "t": 1797531370759,
     "c6": 62
+   },
+   {
+    "t": 1797534061740,
+    "c6": 56
    }
   ],
   "AUDUSD": [
@@ -5506,6 +5526,10 @@
    {
     "t": 1797531370759,
     "c6": 9
+   },
+   {
+    "t": 1797534061740,
+    "c6": 8
    }
   ]
  }
