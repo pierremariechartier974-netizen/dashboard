@@ -52,6 +52,9 @@ async function annonceProche(now) {
   return ANN.L.find(a => { const t = Date.parse(a.heure_utc), fed = /FOMC|Fed|Powell|Federal Funds/i.test(a.annonce || ''); return now >= t - 60 * 6e4 && now <= t + (fed ? 30 : 15) * 6e4; });
 }
 
+/* 17/12 (Pierre) : trace des refus et des déclencheurs écartés, lue par le bilan du samedi (signaux Olinvest face au module) */
+function noter(t, sens, e, raison) { const L = ETAT.diag = ETAT.diag || []; const last = L[L.length - 1]; if (last && last.t === t && last.sens === sens) return;
+  L.push({ t, sens, e: +(+e).toFixed(2), raison }); const lim = Date.now() - 10 * 864e5; while (L.length && (L[0].t < lim || L.length > 3000)) L.shift(); }
 /* ---------- détection ---------- */
 async function detecter(now, M1) {
   const ferme = M1.filter(b => b.t + 6e4 <= now); if (ferme.length < 15) return null;
@@ -65,7 +68,7 @@ async function detecter(now, M1) {
     let n = 0, frais = null;
     for (const tf of Object.keys(HTF)) { const A = actives(Zc[tf].Z, b.t, type).filter(z => ext >= z.lo - TOL && ext <= z.hi + TOL); if (A.length) n++;
       const F = A.filter(z => z.touch >= b.t - 60 * 6e4); /* comme le backtest : 1er contact dans l'heure (ou en cours) */ if (F.length && (tf === 'M15' || tf === 'M30') && !frais) frais = F[0]; }
-    if (!frais || n < (C.confluence_min || 3)) continue;
+    if (!frais || n < (C.confluence_min || 3)) { noter(b.t, dir < 0 ? 'VENTE' : 'ACHAT', b.c, !n ? 'aucune zone sur le plus haut / bas des 10 min' : !frais ? `zone M15/M30 pas touchée pour la 1re fois dans l'heure (${n} unité(s) de temps)` : `confluence ${n}/${C.confluence_min || 3} unités de temps`); continue; }
     const opp = dir < 0 ? 'demand' : 'supply', murs = [];
     for (const tf of ['H1', 'M30']) for (const z of actives(Zc[tf].Z, b.t, opp)) murs.push(dir < 0 ? z.hi : z.lo);
     const H1 = Zc.H1.B, j0 = Math.floor(b.t / 864e5) * 864e5; for (let dd = 1; dd < 5; dd++) { const V = H1.filter(x => x.t >= j0 - dd * 864e5 && x.t < j0 - (dd - 1) * 864e5); if (V.length > 10) { murs.push(dir < 0 ? Math.min(...V.map(x => x.l)) : Math.max(...V.map(x => x.h))); break; } }
@@ -78,7 +81,7 @@ async function detecter(now, M1) {
 const jourUTC = t => Math.floor(t / 864e5);
 async function entrer(s, now) {
   const cleZ = `${s.zone.tf}|${s.zone.lo.toFixed(2)}|${s.zone.hi.toFixed(2)}`, sens = s.dir > 0 ? 'ACHAT' : 'VENTE';
-  const refus = r => { console.log(`[intraday] ${sens} ${fmt(s.e)} non pris : ${r}`); return null; };
+  const refus = r => { console.log(`[intraday] ${sens} ${fmt(s.e)} non pris : ${r}`); noter(s.t, sens, s.e, r); return null; };
   if (ETAT.zones_prises[cleZ]) return refus('zone déjà jouée');
   if (now - ETAT.derniere_entree < 15 * 6e4) return refus('moins de 15 min depuis la dernière entrée');
   if (Math.abs(s.ext - s.e) + 0.3 > DIST) return refus(`plus haut / bas récent à ${fmt(Math.abs(s.ext - s.e))} $ : stop de ${DIST} $ trop court`);

@@ -33,6 +33,20 @@ for (const canal of [...new Set(R.map(x => x.m.canal))]) { const C = R.filter(x 
   if (T.length) { L.push(`  visé 2R : ${f(T.reduce((a, x) => a + x.r2, 0))} au total (${f(moy(T.map(x => x.r2)))} par signal) · leur TP1 : ${T.some(x => x.rT != null) ? f(T.filter(x => x.rT != null).reduce((a, x) => a + x.rT, 0)) : '—'}`);
     for (const lec of ['zone dans le même sens', 'aucune zone', 'zone contraire']) { const S = T.filter(x => x.lecture === lec); if (S.length) L.push(`  · ${lec} pour le bot : ${S.length} signal(s), ${f(moy(S.map(x => x.r2)))} par signal`); } }
   for (const x of C.filter(x => x.lecture === 'aucune zone' && x.r2 > 0.5)) L.push(`  💡 vu par le canal, pas par le bot : ${x.m.actif} ${x.m.sens} le ${new Date(x.m.t).toLocaleString('fr-FR', { timeZone: 'Indian/Reunion', day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' })} → ${f(x.r2)}`); }
+/* 17/12 (Pierre) : chaque signal Olinvest face au module « Test Olinvest » (pris ? sinon pourquoi), pour décider des modifications sur la durée */
+try { const lireJ = (f, d) => { try { return JSON.parse(fs.readFileSync(f, 'utf8')); } catch (e) { return d; } };
+  const EI = lireJ('signals/intraday_etat.json', {}), JI = lireJ('signals/intraday_trades.json', []), TR = [...JI, ...(EI.ouverts || [])], DG = EI.diag || [];
+  const O = R.filter(x => /olinvest/i.test(x.m.canal || '') && x.m.actif === 'XAUUSD'), cause = {};
+  if (O.length) { L.push(`\n🧪 Module Test Olinvest face aux ${O.length} signal(s) or d'Olinvest :`);
+    for (const x of O) { const m = x.m, q = new Date(m.t).toLocaleString('fr-FR', { timeZone: 'Indian/Reunion', weekday: 'short', day: 'numeric', hour: '2-digit', minute: '2-digit' });
+      const pr = TR.find(t => t.sens === m.sens && Math.abs(t.t - m.t) <= 45 * 6e4);
+      const HU = (lireJ('execution.json', {}).intraday_olinvest || {}).heures_utc || [6, 18], hu = new Date(m.t).getUTCHours(), wd = new Date(m.t).getUTCDay();
+      let c; if (!pr && (hu < HU[0] || hu > HU[1] || wd % 6 === 0)) { c = 'hors des heures du module'; cause[c] = (cause[c] || 0) + 1; } else if (pr) c = `pris aussi par le module${pr.r != null ? ` (${f(pr.r)})` : ' (en cours)'}`;
+      else { const dg = DG.filter(d => d.sens === m.sens && Math.abs(d.t - m.t) <= 30 * 6e4).sort((a, b) => Math.abs(a.t - m.t) - Math.abs(b.t - m.t))[0];
+        c = dg ? dg.raison.replace(/[0-9]+([.,][0-9]+)? \$/g, 'N $').replace(/\([0-9] unité.*\)/, '').trim() : 'aucune bougie M1 de retournement dans la demi-heure'; cause[c] = (cause[c] || 0) + 1;
+        if (dg) c = dg.raison; }
+      L.push(`  · ${q} ${m.sens} → ${c}${x.r2 != null ? ` · le signal a fait ${f(x.r2)} (visé 2R)` : x.statut === 'jamais déclenché' ? ' · jamais déclenché' : ''}`); }
+    const top = Object.entries(cause).sort((a, b) => b[1] - a[1]); if (top.length) L.push(`  Causes des manqués : ${top.map(([k, v]) => `${k} (${v})`).join(' ; ')}`); } } catch (e) { console.error('[bilan] module Olinvest', e.message); }
 if (L.length === 1) L.push('Aucun signal exploitable cette semaine sur les actifs du bot.');
 const texte = L.join('\n'); fs.writeFileSync('/tmp/canaux_bilan.txt', texte);
 (async () => { const tok = process.env.TELEGRAM_TOKEN, chat = process.env.TELEGRAM_CHAT_ID || (fs.existsSync('signals/telegram_chat.txt') ? fs.readFileSync('signals/telegram_chat.txt', 'utf8').trim() : '');
