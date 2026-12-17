@@ -1,53 +1,63 @@
 {
- "le": 1797514278146,
+ "le": 1797516984802,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "élevé",
-   "pic_couverture": 1.81,
+   "pic_couverture": 2.5,
    "reference": "7 j",
-   "titres_6h": 26,
-   "titres_24h": 92,
-   "escalade": 29,
-   "apaisement": 3,
-   "ton": 0.54,
+   "titres_6h": 36,
+   "titres_24h": 96,
+   "escalade": 33,
+   "apaisement": 4,
+   "ton": 0.52,
    "sens_probable": 1,
    "titres": [
+    {
+     "titre": "EU lifts sanctions on oil refinery in Georgia - JAMnews",
+     "source": "JAMnews",
+     "date": "Thu, 17 Dec 2026 13:53:22 GMT"
+    },
+    {
+     "titre": "Two oil tankers explode after hitting mines in Strait of Hormuz, Iran says - Social News XYZ",
+     "source": "Social News XYZ",
+     "date": "Thu, 17 Dec 2026 13:38:10 GMT"
+    },
+    {
+     "titre": "Brent tops 87 dollars after fresh attacks around Strait of Hormuz - energynews.pro",
+     "source": "energynews.pro",
+     "date": "Thu, 17 Dec 2026 13:31:49 GMT"
+    },
     {
      "titre": "Oil prices extend gains as Middle East tanker attacks fan supply concerns - Reuters",
      "source": "Reuters",
      "date": "Thu, 17 Dec 2026 13:28:16 GMT"
-    },
-    {
-     "titre": "Ukrainian strike damages two processing units at major Russian oil refinery - The New Voice of Ukraine",
-     "source": "The New Voice of Ukraine",
-     "date": "Thu, 17 Dec 2026 12:50:00 GMT"
-    },
-    {
-     "titre": "Another Oil Tanker Reportedly Hit in Strait of Hormuz - WANA News Agency",
-     "source": "WANA News Agency",
-     "date": "Thu, 17 Dec 2026 12:45:54 GMT"
-    },
-    {
-     "titre": "Two oil tankers explode in Strait of Hormuz - Operativ Media",
-     "source": "Operativ Media",
-     "date": "Thu, 17 Dec 2026 12:24:37 GMT"
     }
    ],
    "source": "Google News"
   },
   "XAUUSD": {
    "nom": "Or",
-   "niveau": "normal",
-   "pic_couverture": 1.74,
+   "niveau": "élevé",
+   "pic_couverture": 1.86,
    "reference": "7 j",
-   "titres_6h": 15,
+   "titres_6h": 16,
    "titres_24h": 55,
-   "escalade": 12,
+   "escalade": 13,
    "apaisement": 2,
-   "ton": 0.45,
-   "sens_probable": 0,
+   "ton": 0.48,
+   "sens_probable": 1,
    "titres": [
+    {
+     "titre": "ECB raises interest rates for third time to 2.75% as Iran war fuels inflation fears - Moneycontrol.com",
+     "source": "Moneycontrol.com",
+     "date": "Thu, 17 Dec 2026 13:58:51 GMT"
+    },
+    {
+     "titre": "Iran Imports 65 Tons of Gold to Bypass US Sanctions - Limapagi",
+     "source": "Limapagi",
+     "date": "Thu, 17 Dec 2026 13:39:52 GMT"
+    },
     {
      "titre": "Cameco Stock Gains Bullish Momentum as Nuclear Energy Demand and Uranium Supply Opportunities Strengthen Growth Expectations - kalkine.ca",
      "source": "kalkine.ca",
@@ -57,95 +67,148 @@
      "titre": "Iran reportedly imported 65 tons of gold as sanctions pressure deepened and its economy deteriorated - International Business Times",
      "source": "International Business Times",
      "date": "Thu, 17 Dec 2026 12:47:37 GMT"
-    },
-    {
-     "titre": "Iran Uses 5.8 Billion Dollars in Gold to Bypass Sanctions - cwibc.co.id",
-     "source": "cwibc.co.id",
-     "date": "Thu, 17 Dec 2026 12:12:22 GMT"
-    },
-    {
-     "titre": "Britt files bill to award Congressional Gold Medal to 761st Tank Battalion - Alabama Political Reporter",
-     "source": "Alabama Political Reporter",
-     "date": "Thu, 17 Dec 2026 12:02:00 GMT"
     }
    ],
    "source": "Google News"
   },
   "EURUSD": {
    "nom": "EUR/USD",
-   "niveau": "normal",
-   "pic_couverture": 1.52,
+   "niveau": "élevé",
+   "pic_couverture": 1.86,
    "reference": "7 j",
-   "titres_6h": 51,
+   "titres_6h": 62,
    "titres_24h": 94,
-   "escalade": 55,
+   "escalade": 62,
    "apaisement": 8,
-   "ton": 0.64,
-   "sens_probable": 0,
+   "ton": 0.67,
+   "sens_probable": -1,
    "titres": [
     {
-     "titre": "EU adopts 22nd Russia sanctions package targeting crypto firms - Cryptonews.net",
-     "source": "Cryptonews.net",
-     "date": "Thu, 17 Dec 2026 13:28:08 GMT"
+     "titre": "EU approves 22nd package of sanctions against Russia - AzerNews",
+     "source": "AzerNews",
+     "date": "Thu, 17 Dec 2026 14:11:00 GMT"
     },
     {
-     "titre": "EU Targets KuCoin and Kyrgyz Crypto in Russia Sanctions - The Defiant",
-     "source": "The Defiant",
-     "date": "Thu, 17 Dec 2026 13:16:20 GMT"
+     "titre": "Ukraine’s Resilience Has Its Limits - Foreign Policy",
+     "source": "Foreign Policy",
+     "date": "Thu, 17 Dec 2026 14:02:59 GMT"
     },
     {
-     "titre": "EU sanctions Russian businessman who helped fund Trump Jr's Bahamas wedding - Reuters",
+     "titre": "EU adopts new Russia sanctions package targeting athletes and crypto - Reuters",
      "source": "Reuters",
-     "date": "Thu, 17 Dec 2026 13:16:08 GMT"
+     "date": "Thu, 17 Dec 2026 14:00:55 GMT"
     },
     {
-     "titre": "Europe Tries to Talk Putin Back From the Brink Amid Fears of a NATO Strike Within Weeks - Kyiv Post",
-     "source": "Kyiv Post",
-     "date": "Thu, 17 Dec 2026 12:58:19 GMT"
+     "titre": "EU adopts 22nd sanctions package against Russia, extends curbs for 36 months - TRT World",
+     "source": "TRT World",
+     "date": "Thu, 17 Dec 2026 13:38:43 GMT"
     }
    ],
    "source": "Google News"
   },
   "GER40": {
    "nom": "DAX",
-   "niveau": "normal",
-   "pic_couverture": 0.0,
+   "niveau": "élevé",
+   "pic_couverture": 2.04,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 20,
+   "titres_24h": 54,
+   "escalade": 8,
+   "apaisement": 2,
+   "ton": 0.18,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "The Iran War Just Crossed a Point of No Return No One Ever Thought Possible: The Houthis Fired a Cruise Missile at Saudi Arabia's Capital - National Security Journal",
+     "source": "National Security Journal",
+     "date": "Thu, 17 Dec 2026 14:05:09 GMT"
+    },
+    {
+     "titre": "The G20 addresses the Ukraine crisis - GZERO Media",
+     "source": "GZERO Media",
+     "date": "Thu, 17 Dec 2026 13:57:02 GMT"
+    },
+    {
+     "titre": "Russia hopes global energy market competition will be protected from restrictions: Top diplomat - Anadolu Ajansı",
+     "source": "Anadolu Ajansı",
+     "date": "Thu, 17 Dec 2026 13:33:28 GMT"
+    },
+    {
+     "titre": "EXCLUSIVE The ranking of countries in relevant Romanian online sources: Ukraine leads the foreign affairs agenda. Serbia in the spotlight: the crisis in Barič - Informat.ro",
+     "source": "Informat.ro",
+     "date": "Thu, 17 Dec 2026 12:52:55 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "BTCUSD": {
    "nom": "BTC",
-   "niveau": "normal",
-   "pic_couverture": 0.0,
+   "niveau": "élevé",
+   "pic_couverture": 2.18,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
+   "titres_6h": 46,
+   "titres_24h": 98,
+   "escalade": 25,
    "apaisement": 0,
-   "ton": 0.0,
-   "sens_probable": 0,
-   "titres": [],
+   "ton": 0.35,
+   "sens_probable": -1,
+   "titres": [
+    {
+     "titre": "EU adopts new Russia sanctions package targeting athletes and crypto - Reuters",
+     "source": "Reuters",
+     "date": "Thu, 17 Dec 2026 14:00:55 GMT"
+    },
+    {
+     "titre": "KuCoin Global says it will challenge EU transaction ban tied to Russia sanctions - Crypto Briefing",
+     "source": "Crypto Briefing",
+     "date": "Thu, 17 Dec 2026 13:56:52 GMT"
+    },
+    {
+     "titre": "EU locks sanctions on Russia's war economy until 2029 and closes crypto loophole for first time - Euromaidan Press",
+     "source": "Euromaidan Press",
+     "date": "Thu, 17 Dec 2026 13:38:36 GMT"
+    },
+    {
+     "titre": "Onramp Releases The Repricing, a Year-End Report on Bitcoin and Where It Goes From Here - TradingView",
+     "source": "TradingView",
+     "date": "Thu, 17 Dec 2026 13:30:12 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 1.41,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 12,
+   "titres_24h": 42,
+   "escalade": 10,
+   "apaisement": 13,
+   "ton": -0.13,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "No Return to Pre-Trump Tariffs? Biden-Era Official Says Trump’s Trade Policy Could Outlast His Presidency - Benzinga",
+     "source": "Benzinga",
+     "date": "Thu, 17 Dec 2026 13:25:49 GMT"
+    },
+    {
+     "titre": "China, US to Work Toward Extending Trade Truce - Newsmax",
+     "source": "Newsmax",
+     "date": "Thu, 17 Dec 2026 12:53:48 GMT"
+    },
+    {
+     "titre": "China hails US ties after G20 talks despite tensions - The Korea Times",
+     "source": "The Korea Times",
+     "date": "Thu, 17 Dec 2026 12:09:04 GMT"
+    },
+    {
+     "titre": "APEC Summit in Shenzhen Marred by Geopolitical Rifts and Trump’s Unabated Trade War - Vocal",
+     "source": "Vocal",
+     "date": "Thu, 17 Dec 2026 11:53:01 GMT"
+    }
+   ],
    "source": "Google News"
   }
  },
@@ -1006,6 +1069,10 @@
    {
     "t": 1797514278146,
     "c6": 26
+   },
+   {
+    "t": 1797516984802,
+    "c6": 36
    }
   ],
   "XAUUSD": [
@@ -1864,6 +1931,10 @@
    {
     "t": 1797514278146,
     "c6": 15
+   },
+   {
+    "t": 1797516984802,
+    "c6": 16
    }
   ],
   "EURUSD": [
@@ -2722,6 +2793,10 @@
    {
     "t": 1797514278146,
     "c6": 51
+   },
+   {
+    "t": 1797516984802,
+    "c6": 62
    }
   ],
   "GER40": [
@@ -3580,6 +3655,10 @@
    {
     "t": 1797514278146,
     "c6": 0
+   },
+   {
+    "t": 1797516984802,
+    "c6": 20
    }
   ],
   "BTCUSD": [
@@ -4438,6 +4517,10 @@
    {
     "t": 1797514278146,
     "c6": 0
+   },
+   {
+    "t": 1797516984802,
+    "c6": 46
    }
   ],
   "AUDUSD": [
@@ -5296,6 +5379,10 @@
    {
     "t": 1797514278146,
     "c6": 0
+   },
+   {
+    "t": 1797516984802,
+    "c6": 12
    }
   ]
  }
