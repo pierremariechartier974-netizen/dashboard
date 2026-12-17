@@ -1,43 +1,8 @@
 {
- "le": 1797520818093,
+ "le": 1797523282249,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
-   "niveau": "élevé",
-   "pic_couverture": 2.56,
-   "reference": "7 j",
-   "titres_6h": 37,
-   "titres_24h": 97,
-   "escalade": 34,
-   "apaisement": 3,
-   "ton": 0.54,
-   "sens_probable": 1,
-   "titres": [
-    {
-     "titre": "Iran attacked at least eight oil tankers in a day - media - Українські Національні Новини (УНН)",
-     "source": "Українські Національні Новини (УНН)",
-     "date": "Thu, 17 Dec 2026 15:08:32 GMT"
-    },
-    {
-     "titre": "Iran hits at least eight oil tankers in a day, sources say - Internazionale",
-     "source": "Internazionale",
-     "date": "Thu, 17 Dec 2026 14:50:38 GMT"
-    },
-    {
-     "titre": "Oil Tanker Sinks After Attack Off Djibouti, Four Crew Members Remain Missing - Arise News",
-     "source": "Arise News",
-     "date": "Thu, 17 Dec 2026 14:29:01 GMT"
-    },
-    {
-     "titre": "Oil Climbs 3% as Shipping Attacks Threaten Resilient Gulf Flows - WSJ",
-     "source": "WSJ",
-     "date": "Thu, 17 Dec 2026 14:14:00 GMT"
-    }
-   ],
-   "source": "Google News"
-  },
-  "XAUUSD": {
-   "nom": "Or",
    "niveau": "normal",
    "pic_couverture": 0.0,
    "reference": "7 j",
@@ -50,144 +15,116 @@
    "titres": [],
    "source": "Google News"
   },
+  "XAUUSD": {
+   "nom": "Or",
+   "niveau": "élevé",
+   "pic_couverture": 2.34,
+   "reference": "7 j",
+   "titres_6h": 20,
+   "titres_24h": 55,
+   "escalade": 16,
+   "apaisement": 4,
+   "ton": 0.43,
+   "sens_probable": 1,
+   "titres": [
+    {
+     "titre": "Iran Isn't Messing Around Anymore: It Brought In 65 Tons of Gold in Sanctions-Busting Quantities - National Security Journal",
+     "source": "National Security Journal",
+     "date": "Thu, 17 Dec 2026 15:31:45 GMT"
+    },
+    {
+     "titre": "Iran uses billions of dollars' worth of gold to evade Trump's \"stranglehold\" - NYT - Українські Національні Новини (УНН)",
+     "source": "Українські Національні Новини (УНН)",
+     "date": "Thu, 17 Dec 2026 15:30:42 GMT"
+    },
+    {
+     "titre": "Iran's $5.8 Billion Gold Haul Exposes US Sanctions Gap - Newsmax",
+     "source": "Newsmax",
+     "date": "Thu, 17 Dec 2026 15:27:57 GMT"
+    },
+    {
+     "titre": "Iran's half-year GDP contracts 10.8% amid war with US: statistics centre - Investify",
+     "source": "Investify",
+     "date": "Thu, 17 Dec 2026 15:21:36 GMT"
+    }
+   ],
+   "source": "Google News"
+  },
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "élevé",
    "pic_couverture": 1.83,
    "reference": "7 j",
    "titres_6h": 61,
-   "titres_24h": 92,
-   "escalade": 63,
-   "apaisement": 7,
-   "ton": 0.67,
+   "titres_24h": 93,
+   "escalade": 62,
+   "apaisement": 6,
+   "ton": 0.69,
    "sens_probable": -1,
    "titres": [
     {
-     "titre": "ECB raises interest rates for third time in 2026 amid Iran war energy inflation - DW.com",
-     "source": "DW.com",
-     "date": "Thu, 17 Dec 2026 15:03:24 GMT"
+     "titre": "Russian state pollster asks whether nuclear weapons can be used to win a war - https://theins.press/en",
+     "source": "https://theins.press/en",
+     "date": "Thu, 17 Dec 2026 15:52:35 GMT"
     },
     {
-     "titre": "Russia Steps Up Sabotage in Europe Amid Setbacks in Ukraine - The New York Times",
-     "source": "The New York Times",
-     "date": "Thu, 17 Dec 2026 15:00:04 GMT"
+     "titre": "What's in the EU's 22nd package of sanctions against Russia? - Reuters",
+     "source": "Reuters",
+     "date": "Thu, 17 Dec 2026 15:44:07 GMT"
     },
     {
-     "titre": "Russia Sends Warning Over Secret ‘Operation Legoland’ Spy Force Reports - Newsweek",
-     "source": "Newsweek",
-     "date": "Thu, 17 Dec 2026 14:59:00 GMT"
+     "titre": "Lukashenko says US proposed humanitarian corridor for Ukrainian grain through Belarus - Anadolu Ajansı",
+     "source": "Anadolu Ajansı",
+     "date": "Thu, 17 Dec 2026 15:29:16 GMT"
     },
     {
-     "titre": "ECB raises its deposit rate to 2.75% as the Iran war energy shock drags on - Startup Fortune",
-     "source": "Startup Fortune",
-     "date": "Thu, 17 Dec 2026 14:56:22 GMT"
+     "titre": "Foreign Affairs Council: Press remarks by High Representative Kaja Kallas upon arrival - EEAS",
+     "source": "EEAS",
+     "date": "Thu, 17 Dec 2026 15:23:50 GMT"
     }
    ],
    "source": "Google News"
   },
   "GER40": {
    "nom": "DAX",
-   "niveau": "élevé",
-   "pic_couverture": 1.85,
+   "niveau": "normal",
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 18,
-   "titres_24h": 54,
-   "escalade": 9,
-   "apaisement": 2,
-   "ton": 0.22,
-   "sens_probable": -1,
-   "titres": [
-    {
-     "titre": "Binance Opens Free Community Hubs in Kyiv and Odesa Amid Energy Crisis - blockchain.news",
-     "source": "blockchain.news",
-     "date": "Thu, 17 Dec 2026 15:01:00 GMT"
-    },
-    {
-     "titre": "The Iran War Just Crossed a Point of No Return No One Ever Thought Possible: The Houthis Fired a Cruise Missile at Saudi Arabia's Capital - National Security Journal",
-     "source": "National Security Journal",
-     "date": "Thu, 17 Dec 2026 14:05:09 GMT"
-    },
-    {
-     "titre": "The G20 addresses the Ukraine crisis - GZERO Media",
-     "source": "GZERO Media",
-     "date": "Thu, 17 Dec 2026 13:57:02 GMT"
-    },
-    {
-     "titre": "Russia hopes global energy market competition will be protected from restrictions: Top diplomat - Anadolu Ajansı",
-     "source": "Anadolu Ajansı",
-     "date": "Thu, 17 Dec 2026 13:33:28 GMT"
-    }
-   ],
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
+   "sens_probable": 0,
+   "titres": [],
    "source": "Google News"
   },
   "BTCUSD": {
    "nom": "BTC",
-   "niveau": "élevé",
-   "pic_couverture": 2.36,
+   "niveau": "normal",
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 50,
-   "titres_24h": 98,
-   "escalade": 28,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
    "apaisement": 0,
-   "ton": 0.37,
-   "sens_probable": -1,
-   "titres": [
-    {
-     "titre": "SEC invites public feedback on proposed US GAAP taxonomy changes for crypto - Crypto Briefing",
-     "source": "Crypto Briefing",
-     "date": "Thu, 17 Dec 2026 15:03:18 GMT"
-    },
-    {
-     "titre": "EU adopts 22nd Russia sanctions package targeting crypto | Tap to know more | Inshorts - Inshorts",
-     "source": "Inshorts",
-     "date": "Thu, 17 Dec 2026 15:02:25 GMT"
-    },
-    {
-     "titre": "Bitcoin, Ethereum rally up to 4% as crypto markets rebound; analysts flag more hurdles - The Economic Times",
-     "source": "The Economic Times",
-     "date": "Thu, 17 Dec 2026 14:56:07 GMT"
-    },
-    {
-     "titre": "EU MiCA Passporting Loophole Exposes Gaps in Regional Crypto Supervision - FF News",
-     "source": "FF News",
-     "date": "Thu, 17 Dec 2026 14:46:32 GMT"
-    }
-   ],
+   "ton": 0.0,
+   "sens_probable": 0,
+   "titres": [],
    "source": "Google News"
   },
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 1.65,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 14,
-   "titres_24h": 44,
-   "escalade": 10,
-   "apaisement": 15,
-   "ton": -0.22,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "The U.S.-China Trade Truce Is Only a Temporary Peace - RealClearWorld",
-     "source": "RealClearWorld",
-     "date": "Thu, 17 Dec 2026 13:51:52 GMT"
-    },
-    {
-     "titre": "No Return to Pre-Trump Tariffs? Biden-Era Official Says Trump’s Trade Policy Could Outlast His Presidency - Benzinga",
-     "source": "Benzinga",
-     "date": "Thu, 17 Dec 2026 13:25:49 GMT"
-    },
-    {
-     "titre": "China, US to Work Toward Extending Trade Truce - Newsmax",
-     "source": "Newsmax",
-     "date": "Thu, 17 Dec 2026 12:53:48 GMT"
-    },
-    {
-     "titre": "China confirms talks to extend US tariff truce beyond January - Fibre2Fashion",
-     "source": "Fibre2Fashion",
-     "date": "Thu, 17 Dec 2026 12:52:34 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   }
  },
@@ -1060,6 +997,10 @@
    {
     "t": 1797520818093,
     "c6": 37
+   },
+   {
+    "t": 1797523282249,
+    "c6": 0
    }
   ],
   "XAUUSD": [
@@ -1930,6 +1871,10 @@
    {
     "t": 1797520818093,
     "c6": 0
+   },
+   {
+    "t": 1797523282249,
+    "c6": 20
    }
   ],
   "EURUSD": [
@@ -2799,6 +2744,10 @@
    },
    {
     "t": 1797520818093,
+    "c6": 61
+   },
+   {
+    "t": 1797523282249,
     "c6": 61
    }
   ],
@@ -3670,6 +3619,10 @@
    {
     "t": 1797520818093,
     "c6": 18
+   },
+   {
+    "t": 1797523282249,
+    "c6": 0
    }
   ],
   "BTCUSD": [
@@ -4540,6 +4493,10 @@
    {
     "t": 1797520818093,
     "c6": 50
+   },
+   {
+    "t": 1797523282249,
+    "c6": 0
    }
   ],
   "AUDUSD": [
@@ -5410,6 +5367,10 @@
    {
     "t": 1797520818093,
     "c6": 14
+   },
+   {
+    "t": 1797523282249,
+    "c6": 0
    }
   ]
  }
