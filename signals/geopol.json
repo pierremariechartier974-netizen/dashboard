@@ -1,5 +1,5 @@
 {
- "le": 1797477073536,
+ "le": 1797479771324,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
@@ -7,10 +7,10 @@
    "pic_couverture": 0.99,
    "reference": "7 j",
    "titres_6h": 14,
-   "titres_24h": 84,
-   "escalade": 23,
+   "titres_24h": 85,
+   "escalade": 20,
    "apaisement": 3,
-   "ton": 0.43,
+   "ton": 0.39,
    "sens_probable": 0,
    "titres": [
     {
@@ -19,19 +19,19 @@
      "date": "Thu, 17 Dec 2026 02:45:51 GMT"
     },
     {
-     "titre": "Iran says four oil tankers caught fire in Strait of Hormuz - Investify",
-     "source": "Investify",
-     "date": "Thu, 17 Dec 2026 02:30:00 GMT"
-    },
-    {
-     "titre": "Oil prices rise as tanker attacks in West Asia revive supply concerns - Business Standard",
-     "source": "Business Standard",
-     "date": "Thu, 17 Dec 2026 02:28:54 GMT"
+     "titre": "Oil prices rise as Middle East tanker attacks revive supply concerns - CNBC",
+     "source": "CNBC",
+     "date": "Thu, 17 Dec 2026 02:37:00 GMT"
     },
     {
      "titre": "Iran says oil tankers on fire in Strait of Hormuz - Neos Kosmos",
      "source": "Neos Kosmos",
      "date": "Thu, 17 Dec 2026 02:02:12 GMT"
+    },
+    {
+     "titre": "Oil Prices Rose As Strait Of Hormuz Risks Came Back - Finimize",
+     "source": "Finimize",
+     "date": "Thu, 17 Dec 2026 01:04:28 GMT"
     }
    ],
    "source": "Google News"
@@ -39,15 +39,25 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.93,
+   "pic_couverture": 0.81,
    "reference": "7 j",
-   "titres_6h": 8,
+   "titres_6h": 7,
    "titres_24h": 53,
-   "escalade": 14,
+   "escalade": 13,
    "apaisement": 1,
-   "ton": 0.57,
+   "ton": 0.55,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Gold and foreign currency prices on December 17: Simultaneously falling - Laodong.vn",
+     "source": "Laodong.vn",
+     "date": "Thu, 17 Dec 2026 02:30:00 GMT"
+    },
+    {
+     "titre": "Why Are Gold and Stocks Falling Together? Megan King Diaz Explains - GoldSilver",
+     "source": "GoldSilver",
+     "date": "Thu, 17 Dec 2026 01:42:32 GMT"
+    },
     {
      "titre": "DW News. . The Israeli military has struck a UN facility with a shell, killing at least four peacekeepers and injuring several others. Israel expressed regret, saying the strike was unintentional. Syria condemned the incident, saying it \"comes in the context of a continuous Israeli escalation against Syrian territory,\" referring to ongoing Israeli military operations in the country. #dwnews - Facebook",
      "source": "Facebook",
@@ -57,16 +67,6 @@
      "titre": "US court case exposes how Iran taps into Turkey’s corporate and financial sectors to evade sanctions - Nordic Monitor",
      "source": "Nordic Monitor",
      "date": "Wed, 16 Dec 2026 23:28:34 GMT"
-    },
-    {
-     "titre": "Gold price dips to two-week low as dollar, yields rise; Fed hike concerns loom - Mining.com",
-     "source": "Mining.com",
-     "date": "Wed, 16 Dec 2026 23:04:48 GMT"
-    },
-    {
-     "titre": "KWS wins top public service award as Kindiki demands sanctions - 5050 Markets Kenya",
-     "source": "5050 Markets Kenya",
-     "date": "Wed, 16 Dec 2026 22:24:00 GMT"
     }
    ],
    "source": "Google News"
@@ -74,15 +74,20 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.79,
+   "pic_couverture": 0.62,
    "reference": "7 j",
-   "titres_6h": 27,
-   "titres_24h": 67,
-   "escalade": 32,
-   "apaisement": 9,
-   "ton": 0.47,
+   "titres_6h": 21,
+   "titres_24h": 63,
+   "escalade": 33,
+   "apaisement": 5,
+   "ton": 0.64,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "EU reaffirms support for Ukraine, backs 22nd sanctions package against Russia - Anadolu Ajansı",
+     "source": "Anadolu Ajansı",
+     "date": "Thu, 17 Dec 2026 03:36:13 GMT"
+    },
     {
      "titre": "5 summit takeaways: Trump denounced Ukraine’s leader, basked in spotlight - The Washington Post",
      "source": "The Washington Post",
@@ -94,14 +99,9 @@
      "date": "Thu, 17 Dec 2026 02:53:59 GMT"
     },
     {
-     "titre": "Macron rejects Trump’s claim on Ukraine war talks - Ticker News",
-     "source": "Ticker News",
-     "date": "Thu, 17 Dec 2026 02:40:59 GMT"
-    },
-    {
-     "titre": "Trump’s Peace Diplomacy and the Limits of US Mediation - Kyiv Post",
-     "source": "Kyiv Post",
-     "date": "Thu, 17 Dec 2026 02:29:08 GMT"
+     "titre": "Russia and Ukraine Swap Record Number of POWs - The New York Times",
+     "source": "The New York Times",
+     "date": "Thu, 17 Dec 2026 02:52:00 GMT"
     }
    ],
    "source": "Google News"
@@ -112,12 +112,17 @@
    "pic_couverture": 0.59,
    "reference": "7 j",
    "titres_6h": 6,
-   "titres_24h": 55,
-   "escalade": 6,
+   "titres_24h": 54,
+   "escalade": 4,
    "apaisement": 1,
-   "ton": 0.29,
+   "ton": 0.18,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Russia, Ukraine complete 1,002-for-1,002 prisoner swap - chinadailyhk",
+     "source": "chinadailyhk",
+     "date": "Thu, 17 Dec 2026 02:28:07 GMT"
+    },
     {
      "titre": "US plans to end deportation protections for Sudanese nationals - Yahoo News New Zealand",
      "source": "Yahoo News New Zealand",
@@ -132,11 +137,6 @@
      "titre": "Fresh Ship Attacks Rock UAE! Fujairah Faces New Threat As Gulf Shipping Crisis Explodes - The Times of India",
      "source": "The Times of India",
      "date": "Thu, 17 Dec 2026 01:00:00 GMT"
-    },
-    {
-     "titre": "Putin Looks Like He Will Now Do Anything to Try and Win the Ukraine War (Or Destroy It) - National Security Journal",
-     "source": "National Security Journal",
-     "date": "Thu, 17 Dec 2026 00:12:50 GMT"
     }
    ],
    "source": "Google News"
@@ -144,34 +144,34 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.5,
+   "pic_couverture": 1.45,
    "reference": "7 j",
-   "titres_6h": 31,
-   "titres_24h": 100,
-   "escalade": 12,
+   "titres_6h": 30,
+   "titres_24h": 99,
+   "escalade": 10,
    "apaisement": 1,
-   "ton": 0.18,
+   "ton": 0.16,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Cryptocurrencies: Bitcoin Remains Below $50K - Seeking Alpha",
+     "source": "Seeking Alpha",
+     "date": "Thu, 17 Dec 2026 03:40:00 GMT"
+    },
     {
      "titre": "Bitcoin ETF Investors Are Pulling Out. Are XRP Investors Doing the Same? - 24/7 Wall St.",
      "source": "24/7 Wall St.",
      "date": "Thu, 17 Dec 2026 02:53:00 GMT"
     },
     {
+     "titre": "SEC Staff Says Qualifying DeFi Pools Don’t Require Securities Registration: how 7 outlets framed it - NewsCord",
+     "source": "NewsCord",
+     "date": "Thu, 17 Dec 2026 02:21:59 GMT"
+    },
+    {
      "titre": "Amina Bank sees Ethereum outpacing Bitcoin in selloff - CFOtech Asia",
      "source": "CFOtech Asia",
      "date": "Thu, 17 Dec 2026 01:25:00 GMT"
-    },
-    {
-     "titre": "Ukraine sells seized crypto for $7.7 million - grafa.com",
-     "source": "grafa.com",
-     "date": "Thu, 17 Dec 2026 01:21:25 GMT"
-    },
-    {
-     "titre": "Initia hacked for third time in three months, losses approach $7M - CryptoRank",
-     "source": "CryptoRank",
-     "date": "Thu, 17 Dec 2026 01:09:42 GMT"
     }
    ],
    "source": "Google News"
@@ -179,15 +179,20 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 1.05,
+   "pic_couverture": 0.93,
    "reference": "7 j",
-   "titres_6h": 9,
-   "titres_24h": 33,
+   "titres_6h": 8,
+   "titres_24h": 35,
    "escalade": 11,
-   "apaisement": 4,
-   "ton": 0.5,
+   "apaisement": 3,
+   "ton": 0.67,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "US Battery Tariffs — Section 232 Probe Targets China, Impacts Korean EV Giants - The Korea Daily",
+     "source": "The Korea Daily",
+     "date": "Thu, 17 Dec 2026 03:12:11 GMT"
+    },
     {
      "titre": "Export Companies Worry More About China Competition Than U.S. Tariffs - 조선일보",
      "source": "조선일보",
@@ -202,11 +207,6 @@
      "titre": "43% of Export Firms Say “Next Year’s Business Environment Will Be Similar to This Year’s” ... Top Risk Is Competition With China, Not U.S. Tariffs - 파이낸셜뉴스",
      "source": "파이낸셜뉴스",
      "date": "Thu, 17 Dec 2026 02:00:00 GMT"
-    },
-    {
-     "titre": "China's Foreign Minister Says U.S.-China Trade Talks Will Continue, Avoids Truce Question - 파이낸셜뉴스",
-     "source": "파이낸셜뉴스",
-     "date": "Thu, 17 Dec 2026 01:36:37 GMT"
     }
    ],
    "source": "Google News"
@@ -1013,6 +1013,10 @@
    {
     "t": 1797477073536,
     "c6": 14
+   },
+   {
+    "t": 1797479771324,
+    "c6": 14
    }
   ],
   "XAUUSD": [
@@ -1815,6 +1819,10 @@
    {
     "t": 1797477073536,
     "c6": 8
+   },
+   {
+    "t": 1797479771324,
+    "c6": 7
    }
   ],
   "EURUSD": [
@@ -2617,6 +2625,10 @@
    {
     "t": 1797477073536,
     "c6": 27
+   },
+   {
+    "t": 1797479771324,
+    "c6": 21
    }
   ],
   "GER40": [
@@ -3418,6 +3430,10 @@
    },
    {
     "t": 1797477073536,
+    "c6": 6
+   },
+   {
+    "t": 1797479771324,
     "c6": 6
    }
   ],
@@ -4221,6 +4237,10 @@
    {
     "t": 1797477073536,
     "c6": 31
+   },
+   {
+    "t": 1797479771324,
+    "c6": 30
    }
   ],
   "AUDUSD": [
@@ -5023,6 +5043,10 @@
    {
     "t": 1797477073536,
     "c6": 9
+   },
+   {
+    "t": 1797479771324,
+    "c6": 8
    }
   ]
  }
