@@ -1,58 +1,53 @@
 {
- "le": 1797516984802,
+ "le": 1797519683045,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "élevé",
-   "pic_couverture": 2.5,
+   "pic_couverture": 2.42,
    "reference": "7 j",
-   "titres_6h": 36,
+   "titres_6h": 35,
    "titres_24h": 96,
    "escalade": 33,
-   "apaisement": 4,
-   "ton": 0.52,
+   "apaisement": 3,
+   "ton": 0.55,
    "sens_probable": 1,
    "titres": [
     {
-     "titre": "EU lifts sanctions on oil refinery in Georgia - JAMnews",
-     "source": "JAMnews",
-     "date": "Thu, 17 Dec 2026 13:53:22 GMT"
+     "titre": "Oil Price Today: Brent $88.83 After Tanker Attacks Near Fujairah and Basra - FinanceFeeds",
+     "source": "FinanceFeeds",
+     "date": "Thu, 17 Dec 2026 14:59:18 GMT"
     },
     {
-     "titre": "Two oil tankers explode after hitting mines in Strait of Hormuz, Iran says - Social News XYZ",
-     "source": "Social News XYZ",
-     "date": "Thu, 17 Dec 2026 13:38:10 GMT"
+     "titre": "Iran hits at least eight oil tankers in a day, sources say - Internazionale",
+     "source": "Internazionale",
+     "date": "Thu, 17 Dec 2026 14:50:38 GMT"
     },
     {
-     "titre": "Brent tops 87 dollars after fresh attacks around Strait of Hormuz - energynews.pro",
-     "source": "energynews.pro",
-     "date": "Thu, 17 Dec 2026 13:31:49 GMT"
+     "titre": "Oil Tanker Sinks After Attack Off Djibouti, Four Crew Members Remain Missing - Arise News",
+     "source": "Arise News",
+     "date": "Thu, 17 Dec 2026 14:29:01 GMT"
     },
     {
-     "titre": "Oil prices extend gains as Middle East tanker attacks fan supply concerns - Reuters",
-     "source": "Reuters",
-     "date": "Thu, 17 Dec 2026 13:28:16 GMT"
+     "titre": "Oil Climbs 3% as Shipping Attacks Threaten Resilient Gulf Flows - WSJ",
+     "source": "WSJ",
+     "date": "Thu, 17 Dec 2026 14:14:00 GMT"
     }
    ],
    "source": "Google News"
   },
   "XAUUSD": {
    "nom": "Or",
-   "niveau": "élevé",
-   "pic_couverture": 1.86,
+   "niveau": "normal",
+   "pic_couverture": 1.52,
    "reference": "7 j",
-   "titres_6h": 16,
-   "titres_24h": 55,
-   "escalade": 13,
-   "apaisement": 2,
-   "ton": 0.48,
-   "sens_probable": 1,
+   "titres_6h": 13,
+   "titres_24h": 53,
+   "escalade": 11,
+   "apaisement": 3,
+   "ton": 0.4,
+   "sens_probable": 0,
    "titres": [
-    {
-     "titre": "ECB raises interest rates for third time to 2.75% as Iran war fuels inflation fears - Moneycontrol.com",
-     "source": "Moneycontrol.com",
-     "date": "Thu, 17 Dec 2026 13:58:51 GMT"
-    },
     {
      "titre": "Iran Imports 65 Tons of Gold to Bypass US Sanctions - Limapagi",
      "source": "Limapagi",
@@ -67,41 +62,46 @@
      "titre": "Iran reportedly imported 65 tons of gold as sanctions pressure deepened and its economy deteriorated - International Business Times",
      "source": "International Business Times",
      "date": "Thu, 17 Dec 2026 12:47:37 GMT"
+    },
+    {
+     "titre": "Iran Uses 5.8 Billion Dollars in Gold to Bypass Sanctions - cwibc.co.id",
+     "source": "cwibc.co.id",
+     "date": "Thu, 17 Dec 2026 12:12:22 GMT"
     }
    ],
    "source": "Google News"
   },
   "EURUSD": {
    "nom": "EUR/USD",
-   "niveau": "élevé",
-   "pic_couverture": 1.86,
+   "niveau": "normal",
+   "pic_couverture": 1.68,
    "reference": "7 j",
-   "titres_6h": 62,
+   "titres_6h": 56,
    "titres_24h": 94,
-   "escalade": 62,
-   "apaisement": 8,
-   "ton": 0.67,
-   "sens_probable": -1,
+   "escalade": 64,
+   "apaisement": 7,
+   "ton": 0.7,
+   "sens_probable": 0,
    "titres": [
     {
-     "titre": "EU approves 22nd package of sanctions against Russia - AzerNews",
-     "source": "AzerNews",
-     "date": "Thu, 17 Dec 2026 14:11:00 GMT"
+     "titre": "ECB raises its deposit rate to 2.75% as the Iran war energy shock drags on - Startup Fortune",
+     "source": "Startup Fortune",
+     "date": "Thu, 17 Dec 2026 14:56:22 GMT"
     },
     {
-     "titre": "Ukraine’s Resilience Has Its Limits - Foreign Policy",
-     "source": "Foreign Policy",
-     "date": "Thu, 17 Dec 2026 14:02:59 GMT"
+     "titre": "ECB Hikes for Third Time to Combat Iran-War Boost to Inflation - Bloomberg.com",
+     "source": "Bloomberg.com",
+     "date": "Thu, 17 Dec 2026 14:46:28 GMT"
     },
     {
-     "titre": "EU adopts new Russia sanctions package targeting athletes and crypto - Reuters",
-     "source": "Reuters",
-     "date": "Thu, 17 Dec 2026 14:00:55 GMT"
+     "titre": "KuCoin reacts to EU ban around Russia sanctions - FX News Group",
+     "source": "FX News Group",
+     "date": "Thu, 17 Dec 2026 14:38:48 GMT"
     },
     {
-     "titre": "EU adopts 22nd sanctions package against Russia, extends curbs for 36 months - TRT World",
-     "source": "TRT World",
-     "date": "Thu, 17 Dec 2026 13:38:43 GMT"
+     "titre": "KuCoin \"Rejects\" Russia Sanctions Allegations, Plans EU Legal Challenge - Finance Magnates",
+     "source": "Finance Magnates",
+     "date": "Thu, 17 Dec 2026 14:32:36 GMT"
     }
    ],
    "source": "Google News"
@@ -109,14 +109,14 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "élevé",
-   "pic_couverture": 2.04,
+   "pic_couverture": 1.85,
    "reference": "7 j",
-   "titres_6h": 20,
-   "titres_24h": 54,
-   "escalade": 8,
+   "titres_6h": 18,
+   "titres_24h": 56,
+   "escalade": 10,
    "apaisement": 2,
-   "ton": 0.18,
-   "sens_probable": 0,
+   "ton": 0.25,
+   "sens_probable": -1,
    "titres": [
     {
      "titre": "The Iran War Just Crossed a Point of No Return No One Ever Thought Possible: The Houthis Fired a Cruise Missile at Saudi Arabia's Capital - National Security Journal",
@@ -143,51 +143,35 @@
   },
   "BTCUSD": {
    "nom": "BTC",
-   "niveau": "élevé",
-   "pic_couverture": 2.18,
+   "niveau": "normal",
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 46,
-   "titres_24h": 98,
-   "escalade": 25,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
    "apaisement": 0,
-   "ton": 0.35,
-   "sens_probable": -1,
-   "titres": [
-    {
-     "titre": "EU adopts new Russia sanctions package targeting athletes and crypto - Reuters",
-     "source": "Reuters",
-     "date": "Thu, 17 Dec 2026 14:00:55 GMT"
-    },
-    {
-     "titre": "KuCoin Global says it will challenge EU transaction ban tied to Russia sanctions - Crypto Briefing",
-     "source": "Crypto Briefing",
-     "date": "Thu, 17 Dec 2026 13:56:52 GMT"
-    },
-    {
-     "titre": "EU locks sanctions on Russia's war economy until 2029 and closes crypto loophole for first time - Euromaidan Press",
-     "source": "Euromaidan Press",
-     "date": "Thu, 17 Dec 2026 13:38:36 GMT"
-    },
-    {
-     "titre": "Onramp Releases The Repricing, a Year-End Report on Bitcoin and Where It Goes From Here - TradingView",
-     "source": "TradingView",
-     "date": "Thu, 17 Dec 2026 13:30:12 GMT"
-    }
-   ],
+   "ton": 0.0,
+   "sens_probable": 0,
+   "titres": [],
    "source": "Google News"
   },
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 1.41,
+   "pic_couverture": 1.65,
    "reference": "7 j",
-   "titres_6h": 12,
-   "titres_24h": 42,
-   "escalade": 10,
-   "apaisement": 13,
-   "ton": -0.13,
+   "titres_6h": 14,
+   "titres_24h": 44,
+   "escalade": 11,
+   "apaisement": 15,
+   "ton": -0.17,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "The U.S.-China Trade Truce Is Only a Temporary Peace - RealClearWorld",
+     "source": "RealClearWorld",
+     "date": "Thu, 17 Dec 2026 13:51:52 GMT"
+    },
     {
      "titre": "No Return to Pre-Trump Tariffs? Biden-Era Official Says Trump’s Trade Policy Could Outlast His Presidency - Benzinga",
      "source": "Benzinga",
@@ -199,14 +183,9 @@
      "date": "Thu, 17 Dec 2026 12:53:48 GMT"
     },
     {
-     "titre": "China hails US ties after G20 talks despite tensions - The Korea Times",
-     "source": "The Korea Times",
-     "date": "Thu, 17 Dec 2026 12:09:04 GMT"
-    },
-    {
-     "titre": "APEC Summit in Shenzhen Marred by Geopolitical Rifts and Trump’s Unabated Trade War - Vocal",
-     "source": "Vocal",
-     "date": "Thu, 17 Dec 2026 11:53:01 GMT"
+     "titre": "China confirms talks to extend US tariff truce beyond January - Fibre2Fashion",
+     "source": "Fibre2Fashion",
+     "date": "Thu, 17 Dec 2026 12:52:34 GMT"
     }
    ],
    "source": "Google News"
@@ -1073,6 +1052,10 @@
    {
     "t": 1797516984802,
     "c6": 36
+   },
+   {
+    "t": 1797519683045,
+    "c6": 35
    }
   ],
   "XAUUSD": [
@@ -1935,6 +1918,10 @@
    {
     "t": 1797516984802,
     "c6": 16
+   },
+   {
+    "t": 1797519683045,
+    "c6": 13
    }
   ],
   "EURUSD": [
@@ -2797,6 +2784,10 @@
    {
     "t": 1797516984802,
     "c6": 62
+   },
+   {
+    "t": 1797519683045,
+    "c6": 56
    }
   ],
   "GER40": [
@@ -3659,6 +3650,10 @@
    {
     "t": 1797516984802,
     "c6": 20
+   },
+   {
+    "t": 1797519683045,
+    "c6": 18
    }
   ],
   "BTCUSD": [
@@ -4521,6 +4516,10 @@
    {
     "t": 1797516984802,
     "c6": 46
+   },
+   {
+    "t": 1797519683045,
+    "c6": 0
    }
   ],
   "AUDUSD": [
@@ -5383,6 +5382,10 @@
    {
     "t": 1797516984802,
     "c6": 12
+   },
+   {
+    "t": 1797519683045,
+    "c6": 14
    }
   ]
  }
