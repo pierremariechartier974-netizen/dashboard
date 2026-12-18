@@ -39,6 +39,48 @@
     46352
    ],
    "raisons": []
+  },
+  {
+   "reprise": false,
+   "id": "BTCUSD|-1|45715|1797638124571",
+   "symbole": "BTCUSD",
+   "epic": "BTCUSD",
+   "sens": "VENTE",
+   "dir": -1,
+   "t": 1797638183202,
+   "e": 45710.2,
+   "sl": 46415.7,
+   "stop": 46415.7,
+   "R": 705.5,
+   "cibles": [
+    44302,
+    44025,
+    43082,
+    40000
+   ],
+   "k": 0,
+   "gestion": "iv",
+   "be": false,
+   "maxFav": 0,
+   "fin": 1797897383202,
+   "jambes": [
+    {
+     "nom": "reste",
+     "taille": 0.345,
+     "tp": 43638,
+     "dealId": "00000000-7c00-8ed0-04a5-24780055311e",
+     "niveau": 45710.2,
+     "garanti": true
+    }
+   ],
+   "risque": 239.64,
+   "zone": [
+    45715,
+    46352
+   ],
+   "raisons": [
+    "flux contre"
+   ]
   }
  ],
  "zones": {
@@ -120,6 +162,10 @@
   },
   "BTCUSD|-1|45715|1797617124386": {
    "t": 1797617191102,
+   "issue": "trade"
+  },
+  "BTCUSD|-1|45715|1797638124571": {
+   "t": 1797638183202,
    "issue": "trade"
   }
  },
