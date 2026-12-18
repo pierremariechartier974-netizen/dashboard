@@ -1,18 +1,28 @@
 {
- "le": 1797604581288,
+ "le": 1797607281121,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 1.56,
+   "pic_couverture": 1.5,
    "reference": "7 j",
-   "titres_6h": 25,
-   "titres_24h": 98,
-   "escalade": 30,
+   "titres_6h": 24,
+   "titres_24h": 97,
+   "escalade": 31,
    "apaisement": 4,
-   "ton": 0.58,
+   "ton": 0.56,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Hormuz War Insurance Costs Rise After Latest Wave of Attacks - Bloomberg.com",
+     "source": "Bloomberg.com",
+     "date": "Fri, 18 Dec 2026 14:53:05 GMT"
+    },
+    {
+     "titre": "At Least Six Oil Tankers Attacked Near Strait Of Hormuz As Iran Tightens Control - Yahoo",
+     "source": "Yahoo",
+     "date": "Fri, 18 Dec 2026 14:30:00 GMT"
+    },
     {
      "titre": "EU Lifts Sanctions On Georgian Oil Refinery After Progress On Ending Russian Oil Imports - Arise News",
      "source": "Arise News",
@@ -22,16 +32,6 @@
      "titre": "Tanker Attacks Near Strait of Hormuz Reach Record High as Oil Markets React - International Business Times",
      "source": "International Business Times",
      "date": "Fri, 18 Dec 2026 13:06:37 GMT"
-    },
-    {
-     "titre": "Havana reports 1,500 MW of solar amid US oil blockade - energynews.pro",
-     "source": "energynews.pro",
-     "date": "Fri, 18 Dec 2026 13:01:58 GMT"
-    },
-    {
-     "titre": "Oil Rises Over 5% Amid Strait of Hormuz Tanker Attacks - grafa.com",
-     "source": "grafa.com",
-     "date": "Fri, 18 Dec 2026 12:54:00 GMT"
     }
    ],
    "source": "Google News"
@@ -39,15 +39,20 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.15,
+   "pic_couverture": 1.27,
    "reference": "7 j",
-   "titres_6h": 10,
-   "titres_24h": 42,
-   "escalade": 6,
+   "titres_6h": 11,
+   "titres_24h": 41,
+   "escalade": 8,
    "apaisement": 3,
-   "ton": 0.18,
+   "ton": 0.26,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Keralam Home department sanctions prosecution of former TDB president A. Padmakumar in Sabarimala gold theft case - The Hindu",
+     "source": "The Hindu",
+     "date": "Fri, 18 Dec 2026 14:54:24 GMT"
+    },
     {
      "titre": "US shot itself in the foot, says Zhou Xiaochuan, as China taps geopolitical turmoil to expand yuan’s global role: Analysis - 联合早报",
      "source": "联合早报",
@@ -62,66 +67,61 @@
      "titre": "How China Is Turning Global Geopolitical Turmoil into an Opportunity for the Yuan - Modern Diplomacy",
      "source": "Modern Diplomacy",
      "date": "Fri, 18 Dec 2026 12:20:33 GMT"
-    },
-    {
-     "titre": "Romania demands Russia return 91.5 tonnes of gold — Der Spiegel - UA.NEWS",
-     "source": "UA.NEWS",
-     "date": "Fri, 18 Dec 2026 12:11:18 GMT"
     }
    ],
    "source": "Google News"
   },
   "EURUSD": {
    "nom": "EUR/USD",
-   "niveau": "élevé",
-   "pic_couverture": 1.83,
+   "niveau": "normal",
+   "pic_couverture": 1.77,
    "reference": "7 j",
-   "titres_6h": 63,
-   "titres_24h": 91,
-   "escalade": 41,
+   "titres_6h": 61,
+   "titres_24h": 92,
+   "escalade": 45,
    "apaisement": 4,
-   "ton": 0.52,
-   "sens_probable": -1,
+   "ton": 0.55,
+   "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Ukraine strikes Crimea's Kerch Bridge again but causes no critical damage, a Russian official says - AP News",
+     "source": "AP News",
+     "date": "Fri, 18 Dec 2026 15:11:00 GMT"
+    },
+    {
+     "titre": "Ukraine proposes extending holiday ceasefires with Russia to prevent war from resuming, Zelensky says - The Kyiv Independent",
+     "source": "The Kyiv Independent",
+     "date": "Fri, 18 Dec 2026 15:08:35 GMT"
+    },
+    {
+     "titre": "The Trump Administration Only Wants to Believe Russia’s Version of History - Rolling Stone",
+     "source": "Rolling Stone",
+     "date": "Fri, 18 Dec 2026 15:05:29 GMT"
+    },
     {
      "titre": "EU 22nd Russia sanctions package hits KuCoin and crypto - The Paypers",
      "source": "The Paypers",
-     "date": "Fri, 18 Dec 2026 14:18:18 GMT"
-    },
-    {
-     "titre": "Russia’s Infiltration of Dobropillia Ends With Ukrainian Forces Clearing the City - UNITED24 Media",
-     "source": "UNITED24 Media",
-     "date": "Fri, 18 Dec 2026 14:17:43 GMT"
-    },
-    {
-     "titre": "Former German Chancellor Schroeder Quits Russian Retail Board After 2 Months Over Sanctions - UNITED24 Media",
-     "source": "UNITED24 Media",
-     "date": "Fri, 18 Dec 2026 14:10:50 GMT"
-    },
-    {
-     "titre": "Russia Is Still Repairing the Crimean Bridge—Now Its Railway Has Reportedly Been Hit - UNITED24 Media",
-     "source": "UNITED24 Media",
-     "date": "Fri, 18 Dec 2026 13:58:53 GMT"
+     "date": "Fri, 18 Dec 2026 14:48:04 GMT"
     }
    ],
    "source": "Google News"
   },
   "GER40": {
    "nom": "DAX",
-   "niveau": "élevé",
-   "pic_couverture": 1.84,
+   "niveau": "normal",
+   "pic_couverture": 1.74,
    "reference": "7 j",
-   "titres_6h": 18,
-   "titres_24h": 57,
-   "escalade": 10,
-   "apaisement": 1,
-   "ton": 0.31,
-   "sens_probable": -1,
+   "titres_6h": 17,
+   "titres_24h": 54,
+   "escalade": 12,
+   "apaisement": 0,
+   "ton": 0.4,
+   "sens_probable": 0,
    "titres": [
     {
-     "titre": "Pakistan Poverty Crisis: 7.2 Crore People Pushed Below Poverty Line in 7 Years - News Arena India",
-     "source": "News Arena India",
-     "date": "Fri, 18 Dec 2026 12:45:00 GMT"
+     "titre": "Donald Trump Could Make His Biggest Mistake Ever: Invading Cuba and Creating a New Military Crisis - National Security Journal",
+     "source": "National Security Journal",
+     "date": "Fri, 18 Dec 2026 14:59:05 GMT"
     },
     {
      "titre": "For the First Time Since 2022 Russia Cuts Defense Contracts to Stop a Growing Cash Crisis - UNITED24 Media",
@@ -129,14 +129,14 @@
      "date": "Fri, 18 Dec 2026 12:38:39 GMT"
     },
     {
-     "titre": "India redraws its energy map beyond Hormuz - Daily Sun",
-     "source": "Daily Sun",
-     "date": "Fri, 18 Dec 2026 12:25:47 GMT"
-    },
-    {
      "titre": "Japan announces record defence spending as it tells citizens to prepare for conflict - The Guardian",
      "source": "The Guardian",
      "date": "Fri, 18 Dec 2026 12:20:00 GMT"
+    },
+    {
+     "titre": "Russia reports Ukrainian drone attack on Crimean rail bridge - AzerNews",
+     "source": "AzerNews",
+     "date": "Fri, 18 Dec 2026 12:10:00 GMT"
     }
    ],
    "source": "Google News"
@@ -144,34 +144,34 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "élevé",
-   "pic_couverture": 2.03,
+   "pic_couverture": 1.95,
    "reference": "7 j",
-   "titres_6h": 46,
+   "titres_6h": 44,
    "titres_24h": 97,
-   "escalade": 15,
-   "apaisement": 9,
+   "escalade": 14,
+   "apaisement": 8,
    "ton": 0.09,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "EU Crypto Ban Targets Kyrgyzstan: Which Exchanges and Users Are Affected? - Coinpaper",
-     "source": "Coinpaper",
-     "date": "Fri, 18 Dec 2026 14:24:32 GMT"
+     "titre": "Your broker could hold Bitcoin, but not protect it like stocks - TheStreet",
+     "source": "TheStreet",
+     "date": "Fri, 18 Dec 2026 15:00:00 GMT"
+    },
+    {
+     "titre": "Kevin O'Leary Says Bitcoin Could 'Easily' Fall to $25,000. Today Michael Saylor's Strategy Is Down 4% as Citi Slashes Its Target to $105 - 24/7 Wall St.",
+     "source": "24/7 Wall St.",
+     "date": "Fri, 18 Dec 2026 14:53:00 GMT"
     },
     {
      "titre": "EU 22nd Russia sanctions package hits KuCoin and crypto - The Paypers",
      "source": "The Paypers",
-     "date": "Fri, 18 Dec 2026 14:18:18 GMT"
+     "date": "Fri, 18 Dec 2026 14:48:04 GMT"
     },
     {
-     "titre": "Bitcoin Price Prediction: Setting Sail to $40K as ETF Outflows Near $1 Billion - FXEmpire",
-     "source": "FXEmpire",
-     "date": "Fri, 18 Dec 2026 14:12:38 GMT"
-    },
-    {
-     "titre": "Standard Chartered sticks with bullish Arbitrum outlook despite crypto selloff - The Block",
-     "source": "The Block",
-     "date": "Fri, 18 Dec 2026 14:00:00 GMT"
+     "titre": "EU Crypto Ban Targets Kyrgyzstan: Which Exchanges and Users Are Affected? - Coinpaper",
+     "source": "Coinpaper",
+     "date": "Fri, 18 Dec 2026 14:24:32 GMT"
     }
    ],
    "source": "Google News"
@@ -183,11 +183,16 @@
    "reference": "7 j",
    "titres_6h": 10,
    "titres_24h": 53,
-   "escalade": 13,
+   "escalade": 12,
    "apaisement": 6,
-   "ton": 0.32,
+   "ton": 0.27,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Globalization is thriving, but China’s manufacturing dominance is a concern - The Hill",
+     "source": "The Hill",
+     "date": "Fri, 18 Dec 2026 15:00:00 GMT"
+    },
     {
      "titre": "US shot itself in the foot, says Zhou Xiaochuan, as China taps geopolitical turmoil to expand yuan’s global role: Analysis - 联合早报",
      "source": "联合早报",
@@ -202,11 +207,6 @@
      "titre": "European Commission Seeks Approval for Trade Deals With Australia - Vinetur",
      "source": "Vinetur",
      "date": "Fri, 18 Dec 2026 13:07:26 GMT"
-    },
-    {
-     "titre": "China confirms it's working with the U.S. to extend fragile trade truce ahead of Jan. 10 deadline - Fortune",
-     "source": "Fortune",
-     "date": "Fri, 18 Dec 2026 12:43:00 GMT"
     }
    ],
    "source": "Google News"
@@ -214,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797000366183,
-    "c6": 18
-   },
    {
     "t": 1797003069294,
     "c6": 24
@@ -1153,13 +1149,13 @@
    {
     "t": 1797604581288,
     "c6": 25
+   },
+   {
+    "t": 1797607281121,
+    "c6": 24
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797000366183,
-    "c6": 17
-   },
    {
     "t": 1797003069294,
     "c6": 14
@@ -2095,13 +2091,13 @@
    {
     "t": 1797604581288,
     "c6": 10
+   },
+   {
+    "t": 1797607281121,
+    "c6": 11
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797000366183,
-    "c6": 41
-   },
    {
     "t": 1797003069294,
     "c6": 42
@@ -3037,13 +3033,13 @@
    {
     "t": 1797604581288,
     "c6": 63
+   },
+   {
+    "t": 1797607281121,
+    "c6": 61
    }
   ],
   "GER40": [
-   {
-    "t": 1797000366183,
-    "c6": 19
-   },
    {
     "t": 1797003069294,
     "c6": 17
@@ -3979,13 +3975,13 @@
    {
     "t": 1797604581288,
     "c6": 18
+   },
+   {
+    "t": 1797607281121,
+    "c6": 17
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797000366183,
-    "c6": 33
-   },
    {
     "t": 1797003069294,
     "c6": 0
@@ -4921,13 +4917,13 @@
    {
     "t": 1797604581288,
     "c6": 46
+   },
+   {
+    "t": 1797607281121,
+    "c6": 44
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797000366183,
-    "c6": 7
-   },
    {
     "t": 1797003069294,
     "c6": 0
@@ -5862,6 +5858,10 @@
    },
    {
     "t": 1797604581288,
+    "c6": 10
+   },
+   {
+    "t": 1797607281121,
     "c6": 10
    }
   ]
