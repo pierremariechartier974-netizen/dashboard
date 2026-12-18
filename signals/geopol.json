@@ -1,18 +1,28 @@
 {
- "le": 1797555379124,
+ "le": 1797558082376,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 1.25,
+   "pic_couverture": 1.11,
    "reference": "7 j",
-   "titres_6h": 19,
+   "titres_6h": 17,
    "titres_24h": 97,
-   "escalade": 37,
+   "escalade": 33,
    "apaisement": 3,
-   "ton": 0.61,
+   "ton": 0.58,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Iran hits 8 oil tankers across Middle East in 24 hours, highest daily toll since war began - The Times of India",
+     "source": "The Times of India",
+     "date": "Fri, 18 Dec 2026 01:06:00 GMT"
+    },
+    {
+     "titre": "Iran hits eight Gulf tankers in a day, Reuters says, as Brent rises 4% - DNE Africa",
+     "source": "DNE Africa",
+     "date": "Fri, 18 Dec 2026 00:52:04 GMT"
+    },
     {
      "titre": "Crude Oil Prices Rise in Middle East, 17 Dec 2026 - CMB News",
      "source": "CMB News",
@@ -22,16 +32,6 @@
      "titre": "Iran Strikes at Least Eight Oil Tankers in 24 Hours, Marking Biggest Wave Since War Began - International Business Times",
      "source": "International Business Times",
      "date": "Thu, 17 Dec 2026 23:06:55 GMT"
-    },
-    {
-     "titre": "Iran hits eight oil tankers near Strait of Hormuz, sources report - Ticker News",
-     "source": "Ticker News",
-     "date": "Thu, 17 Dec 2026 22:31:49 GMT"
-    },
-    {
-     "titre": "Natural Gas, WTI Oil, Brent Oil Forecasts – Oil Soars As Iran Attacks Another Vessel In Hormuz - FXEmpire",
-     "source": "FXEmpire",
-     "date": "Thu, 17 Dec 2026 22:27:02 GMT"
     }
    ],
    "source": "Google News"
@@ -39,13 +39,13 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.03,
+   "pic_couverture": 1.04,
    "reference": "7 j",
    "titres_6h": 9,
-   "titres_24h": 44,
-   "escalade": 18,
+   "titres_24h": 41,
+   "escalade": 16,
    "apaisement": 1,
-   "ton": 0.59,
+   "ton": 0.58,
    "sens_probable": 0,
    "titres": [
     {
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.92,
+   "pic_couverture": 0.83,
    "reference": "7 j",
-   "titres_6h": 31,
+   "titres_6h": 28,
    "titres_24h": 96,
-   "escalade": 52,
+   "escalade": 49,
    "apaisement": 5,
-   "ton": 0.64,
+   "ton": 0.61,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Ukraine war briefing: Russia to roll out more AI on battlefield, Putin says - The Guardian",
-     "source": "The Guardian",
-     "date": "Fri, 18 Dec 2026 00:46:00 GMT"
+     "titre": "Opinion | Wars, debt, inflation, the AI bubble. It could all come to a head in 2027 - South China Morning Post",
+     "source": "South China Morning Post",
+     "date": "Fri, 18 Dec 2026 01:30:08 GMT"
     },
     {
-     "titre": "EU Adopts 22nd Russia Sanctions Package Targeting Crypto Networks: 30 outlets compared - NewsCord",
-     "source": "NewsCord",
-     "date": "Fri, 18 Dec 2026 00:28:48 GMT"
+     "titre": "Europe Has Extended Sanctions On Moscow Until 2029. Russia's Answer To Elon Musk's Starlink Is Now A Target. - International Business Times",
+     "source": "International Business Times",
+     "date": "Fri, 18 Dec 2026 01:26:01 GMT"
     },
     {
-     "titre": "Commentary: Russia's nuclear gambit raises the stakes for US in Ukraine and beyond - Iowa Capital Dispatch",
-     "source": "Iowa Capital Dispatch",
-     "date": "Thu, 17 Dec 2026 23:58:04 GMT"
+     "titre": "Zelensky accuses Trump of 'taking Russia's side' after meeting EU chiefs - France 24",
+     "source": "France 24",
+     "date": "Fri, 18 Dec 2026 01:12:50 GMT"
     },
     {
-     "titre": "OFAC Updates Russia Sanctions Licenses for Sakhalin-2 - Eurasia Business News",
-     "source": "Eurasia Business News",
-     "date": "Thu, 17 Dec 2026 23:27:02 GMT"
+     "titre": "Russia overspends on military by 54% in 2026, Reuters reports - The Kyiv Independent",
+     "source": "The Kyiv Independent",
+     "date": "Fri, 18 Dec 2026 01:11:07 GMT"
     }
    ],
    "source": "Google News"
@@ -109,15 +109,20 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.41,
+   "pic_couverture": 0.3,
    "reference": "7 j",
-   "titres_6h": 4,
-   "titres_24h": 56,
-   "escalade": 9,
+   "titres_6h": 3,
+   "titres_24h": 55,
+   "escalade": 8,
    "apaisement": 1,
-   "ton": 0.33,
+   "ton": 0.3,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Opinion | Wars, debt, inflation, the AI bubble. It could all come to a head in 2027 - South China Morning Post",
+     "source": "South China Morning Post",
+     "date": "Fri, 18 Dec 2026 01:30:08 GMT"
+    },
     {
      "titre": "An uncertain winter: Kyiv braces for winter with heating and power at risk - The Journal",
      "source": "The Journal",
@@ -132,11 +137,6 @@
      "titre": "Triple nightmare for Ukraine: Russian advance, US pressure, and EU funding crisis in 2027 - Bankingnews",
      "source": "Bankingnews",
      "date": "Thu, 17 Dec 2026 19:38:27 GMT"
-    },
-    {
-     "titre": "Five Countries Supplied Fuel to Russia in Circumvention of Sanctions — Foreign Ministry - UA.NEWS",
-     "source": "UA.NEWS",
-     "date": "Thu, 17 Dec 2026 18:57:11 GMT"
     }
    ],
    "source": "Google News"
@@ -144,34 +144,34 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.3,
+   "pic_couverture": 1.38,
    "reference": "7 j",
-   "titres_6h": 28,
-   "titres_24h": 98,
-   "escalade": 29,
-   "apaisement": 3,
-   "ton": 0.37,
+   "titres_6h": 30,
+   "titres_24h": 96,
+   "escalade": 25,
+   "apaisement": 4,
+   "ton": 0.31,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "KuCoin challenges EU transaction ban as users face deadline - grafa.com",
-     "source": "grafa.com",
-     "date": "Fri, 18 Dec 2026 00:44:04 GMT"
-    },
-    {
-     "titre": "Wells Fargo Cuts Micron Stock Price Target for 12 Months by Over 38% - CryptoRank",
+     "titre": "Solana Price Prediction as SOL Fast-Tracks Its Post-Quantum Upgrade - CryptoRank",
      "source": "CryptoRank",
-     "date": "Fri, 18 Dec 2026 00:00:00 GMT"
+     "date": "Fri, 18 Dec 2026 01:14:55 GMT"
     },
     {
-     "titre": "Bitcoin ETF Outflows Hit $1.06B as Holdings Sink to 19-Month Low - Bitcoin News",
-     "source": "Bitcoin News",
-     "date": "Thu, 17 Dec 2026 23:25:00 GMT"
+     "titre": "BlackRock Offloads Over $13 Billion of These Two Cryptocurrencies So Far in December - Coinpedia",
+     "source": "Coinpedia",
+     "date": "Fri, 18 Dec 2026 01:06:17 GMT"
     },
     {
-     "titre": "DOJ Hits Jack Dorsey's Block With $964 Million Criminal Resolution - Bitcoin News",
-     "source": "Bitcoin News",
-     "date": "Thu, 17 Dec 2026 23:15:20 GMT"
+     "titre": "Brazil's Largest Crypto Exchange Resumes Withdrawals After $49 Million Hack - Yahoo Finance",
+     "source": "Yahoo Finance",
+     "date": "Fri, 18 Dec 2026 01:00:00 GMT"
+    },
+    {
+     "titre": "Gold Price Forecast: Can Gold Reclaim $4,000 Before the End of 2026? - CryptoRank",
+     "source": "CryptoRank",
+     "date": "Fri, 18 Dec 2026 00:57:42 GMT"
     }
    ],
    "source": "Google News"
@@ -179,15 +179,20 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.83,
+   "pic_couverture": 1.07,
    "reference": "7 j",
-   "titres_6h": 7,
+   "titres_6h": 9,
    "titres_24h": 47,
-   "escalade": 10,
+   "escalade": 8,
    "apaisement": 4,
-   "ton": 0.35,
+   "ton": 0.24,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "How China is using global turmoil to expand the yuan’s reach - Nation Thailand",
+     "source": "Nation Thailand",
+     "date": "Fri, 18 Dec 2026 00:32:00 GMT"
+    },
     {
      "titre": "Trump Says He’ll Extend U.S.-China Trade Truce if They Reach the Right Deal - 파이낸셜뉴스",
      "source": "파이낸셜뉴스",
@@ -199,14 +204,9 @@
      "date": "Thu, 17 Dec 2026 23:35:44 GMT"
     },
     {
-     "titre": "US should rule out sanctions exemptions for NK economic zones amid forced labor practices: report - The Korea Times",
-     "source": "The Korea Times",
-     "date": "Thu, 17 Dec 2026 22:41:00 GMT"
-    },
-    {
-     "titre": "Trump ties China trade truce extension to satisfactory deal - Chosunbiz",
-     "source": "Chosunbiz",
-     "date": "Thu, 17 Dec 2026 22:10:00 GMT"
+     "titre": "China enters the new year with upper hand - KLSE Screener",
+     "source": "KLSE Screener",
+     "date": "Thu, 17 Dec 2026 23:17:28 GMT"
     }
    ],
    "source": "Google News"
@@ -1137,6 +1137,10 @@
    {
     "t": 1797555379124,
     "c6": 19
+   },
+   {
+    "t": 1797558082376,
+    "c6": 17
    }
   ],
   "XAUUSD": [
@@ -2062,6 +2066,10 @@
    },
    {
     "t": 1797555379124,
+    "c6": 9
+   },
+   {
+    "t": 1797558082376,
     "c6": 9
    }
   ],
@@ -2989,6 +2997,10 @@
    {
     "t": 1797555379124,
     "c6": 31
+   },
+   {
+    "t": 1797558082376,
+    "c6": 28
    }
   ],
   "GER40": [
@@ -3915,6 +3927,10 @@
    {
     "t": 1797555379124,
     "c6": 4
+   },
+   {
+    "t": 1797558082376,
+    "c6": 3
    }
   ],
   "BTCUSD": [
@@ -4841,6 +4857,10 @@
    {
     "t": 1797555379124,
     "c6": 28
+   },
+   {
+    "t": 1797558082376,
+    "c6": 30
    }
   ],
   "AUDUSD": [
@@ -5767,6 +5787,10 @@
    {
     "t": 1797555379124,
     "c6": 7
+   },
+   {
+    "t": 1797558082376,
+    "c6": 9
    }
   ]
  }
