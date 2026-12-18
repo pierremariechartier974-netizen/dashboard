@@ -32,7 +32,7 @@
      "dealId": "00000000-7c09-eaf7-04a5-00050055311e",
      "niveau": 3650.35,
      "garanti": true,
-     "stop": 3649.96
+     "stop": 3649.42
     },
     {
      "nom": "libre",
@@ -42,12 +42,12 @@
      "dealId": "00000000-7c09-eb0f-04a5-00050055311e",
      "niveau": 3650.32,
      "garanti": true,
-     "stop": 3649.96
+     "stop": 3649.42
     }
    ],
-   "be": false,
+   "be": 3649.42,
    "tp5": false,
-   "maxFav": 1.0722433460075804,
+   "maxFav": 1.134980988593118,
    "zone": {
     "type": "supply",
     "tf": "M15",
