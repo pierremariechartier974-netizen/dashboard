@@ -1,223 +1,93 @@
 {
- "le": 1797609342496,
+ "le": 1797611796619,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 1.44,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 23,
-   "titres_24h": 97,
-   "escalade": 31,
-   "apaisement": 4,
-   "ton": 0.56,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Eight oil tankers have been hit as Iran steps up its attacks across the Middle East - The Independent",
-     "source": "The Independent",
-     "date": "Fri, 18 Dec 2026 15:44:00 GMT"
-    },
-    {
-     "titre": "Hormuz War Insurance Costs Rise After Latest Wave of Attacks - Bloomberg.com",
-     "source": "Bloomberg.com",
-     "date": "Fri, 18 Dec 2026 14:53:05 GMT"
-    },
-    {
-     "titre": "At Least Six Oil Tankers Attacked Near Strait Of Hormuz As Iran Tightens Control - Yahoo",
-     "source": "Yahoo",
-     "date": "Fri, 18 Dec 2026 14:30:00 GMT"
-    },
-    {
-     "titre": "EU Lifts Sanctions On Georgian Oil Refinery After Progress On Ending Russian Oil Imports - Arise News",
-     "source": "Arise News",
-     "date": "Fri, 18 Dec 2026 13:41:15 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.28,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 11,
-   "titres_24h": 40,
-   "escalade": 8,
-   "apaisement": 3,
-   "ton": 0.26,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Keralam Home department sanctions prosecution of former TDB president A. Padmakumar in Sabarimala gold theft case - The Hindu",
-     "source": "The Hindu",
-     "date": "Fri, 18 Dec 2026 14:54:24 GMT"
-    },
-    {
-     "titre": "US shot itself in the foot, says Zhou Xiaochuan, as China taps geopolitical turmoil to expand yuan’s global role: Analysis - 联合早报",
-     "source": "联合早报",
-     "date": "Fri, 18 Dec 2026 13:53:15 GMT"
-    },
-    {
-     "titre": "Gold prices drop in global and local markets - Aaj English TV",
-     "source": "Aaj English TV",
-     "date": "Fri, 18 Dec 2026 12:28:28 GMT"
-    },
-    {
-     "titre": "How China Is Turning Global Geopolitical Turmoil into an Opportunity for the Yuan - Modern Diplomacy",
-     "source": "Modern Diplomacy",
-     "date": "Fri, 18 Dec 2026 12:20:33 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.75,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 60,
-   "titres_24h": 91,
-   "escalade": 49,
-   "apaisement": 8,
-   "ton": 0.54,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Zelenskyy sees Christmas ceasefires as chance to end Russia-Ukraine war - TRT World",
-     "source": "TRT World",
-     "date": "Fri, 18 Dec 2026 15:50:17 GMT"
-    },
-    {
-     "titre": "Ukraine strikes Crimea's Kerch Bridge again as Zelenskyy urges an extended ceasefire - The Killeen Daily Herald",
-     "source": "The Killeen Daily Herald",
-     "date": "Fri, 18 Dec 2026 15:32:44 GMT"
-    },
-    {
-     "titre": "Russia Will Not Break Through in Donetsk Region in 2027, Says Ukraine’s National Guard Commander - UNITED24 Media",
-     "source": "UNITED24 Media",
-     "date": "Fri, 18 Dec 2026 15:23:45 GMT"
-    },
-    {
-     "titre": "Ukraine strikes Crimea's Kerch Bridge again but causes no critical damage, a Russian official says - KTVN",
-     "source": "KTVN",
-     "date": "Fri, 18 Dec 2026 15:11:11 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "GER40": {
    "nom": "DAX",
-   "niveau": "élevé",
-   "pic_couverture": 1.85,
+   "niveau": "normal",
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 18,
-   "titres_24h": 59,
-   "escalade": 10,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
    "apaisement": 0,
-   "ton": 0.32,
-   "sens_probable": -1,
-   "titres": [
-    {
-     "titre": "Maps Show Difference Between Putin’s Land Gain Claims And Reality - Newsweek",
-     "source": "Newsweek",
-     "date": "Fri, 18 Dec 2026 15:28:00 GMT"
-    },
-    {
-     "titre": "Donald Trump Could Make His Biggest Mistake Ever: Invading Cuba and Creating a New Military Crisis - National Security Journal",
-     "source": "National Security Journal",
-     "date": "Fri, 18 Dec 2026 14:59:05 GMT"
-    },
-    {
-     "titre": "Polish President Says US Wants To Build ‘Fort Trump’ Military Base - Newsweek",
-     "source": "Newsweek",
-     "date": "Fri, 18 Dec 2026 14:43:00 GMT"
-    },
-    {
-     "titre": "Transnistria Votes as Russia’s Grip Weakens and Moldova’s Influence Grows - globalpost.com",
-     "source": "globalpost.com",
-     "date": "Fri, 18 Dec 2026 13:51:49 GMT"
-    }
-   ],
+   "ton": 0.0,
+   "sens_probable": 0,
+   "titres": [],
    "source": "Google News"
   },
   "BTCUSD": {
    "nom": "BTC",
-   "niveau": "élevé",
-   "pic_couverture": 2.25,
+   "niveau": "normal",
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 51,
-   "titres_24h": 98,
-   "escalade": 14,
-   "apaisement": 7,
-   "ton": 0.09,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "90% of Altcoins Outperform Bitcoin! Glassnode’s Critical Assessment for the Altcoin Season - Cryptonews.net",
-     "source": "Cryptonews.net",
-     "date": "Fri, 18 Dec 2026 15:48:12 GMT"
-    },
-    {
-     "titre": "What's next as Ethereum holds above $1,400? - FXStreet",
-     "source": "FXStreet",
-     "date": "Fri, 18 Dec 2026 15:42:10 GMT"
-    },
-    {
-     "titre": "Tom Lee Predicted $250,000 Bitcoin in 2026 But BTC Trades Below $50,000. Claude Examines What Went Wrong - 24/7 Wall St.",
-     "source": "24/7 Wall St.",
-     "date": "Fri, 18 Dec 2026 15:39:00 GMT"
-    },
-    {
-     "titre": "Bitcoin crash warning: Why Kevin O’Leary and Peter Schiff predict BTC USD price could fall to $25,000? Reg - The Economic Times",
-     "source": "The Economic Times",
-     "date": "Fri, 18 Dec 2026 15:28:49 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 1.34,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 11,
-   "titres_24h": 53,
-   "escalade": 12,
-   "apaisement": 6,
-   "ton": 0.29,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "India to have lower tariffs than peers in US market at all times: Goyal - Livemint",
-     "source": "Livemint",
-     "date": "Fri, 18 Dec 2026 15:47:17 GMT"
-    },
-    {
-     "titre": "Globalization is thriving, but China’s manufacturing dominance is a concern - The Hill",
-     "source": "The Hill",
-     "date": "Fri, 18 Dec 2026 15:00:00 GMT"
-    },
-    {
-     "titre": "US shot itself in the foot, says Zhou Xiaochuan, as China taps geopolitical turmoil to expand yuan’s global role: Analysis - 联合早报",
-     "source": "联合早报",
-     "date": "Fri, 18 Dec 2026 13:53:15 GMT"
-    },
-    {
-     "titre": "Russia thrown out of women’s World Cup event after EU sanctions - Sportstar",
-     "source": "Sportstar",
-     "date": "Fri, 18 Dec 2026 13:41:46 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   }
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797005770707,
-    "c6": 0
-   },
    {
     "t": 1797008475162,
     "c6": 0
@@ -1153,13 +1023,13 @@
    {
     "t": 1797609342496,
     "c6": 23
+   },
+   {
+    "t": 1797611796619,
+    "c6": 0
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797005770707,
-    "c6": 16
-   },
    {
     "t": 1797008475162,
     "c6": 13
@@ -2095,13 +1965,13 @@
    {
     "t": 1797609342496,
     "c6": 11
+   },
+   {
+    "t": 1797611796619,
+    "c6": 0
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797005770707,
-    "c6": 44
-   },
    {
     "t": 1797008475162,
     "c6": 47
@@ -3037,13 +2907,13 @@
    {
     "t": 1797609342496,
     "c6": 60
+   },
+   {
+    "t": 1797611796619,
+    "c6": 0
    }
   ],
   "GER40": [
-   {
-    "t": 1797005770707,
-    "c6": 18
-   },
    {
     "t": 1797008475162,
     "c6": 14
@@ -3979,13 +3849,13 @@
    {
     "t": 1797609342496,
     "c6": 18
+   },
+   {
+    "t": 1797611796619,
+    "c6": 0
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797005770707,
-    "c6": 33
-   },
    {
     "t": 1797008475162,
     "c6": 36
@@ -4921,13 +4791,13 @@
    {
     "t": 1797609342496,
     "c6": 51
+   },
+   {
+    "t": 1797611796619,
+    "c6": 0
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797005770707,
-    "c6": 10
-   },
    {
     "t": 1797008475162,
     "c6": 0
@@ -5863,6 +5733,10 @@
    {
     "t": 1797609342496,
     "c6": 11
+   },
+   {
+    "t": 1797611796619,
+    "c6": 0
    }
   ]
  }
