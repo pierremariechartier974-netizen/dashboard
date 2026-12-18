@@ -1,22 +1,22 @@
 {
- "le": 1797561607968,
+ "le": 1797564098459,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.9,
+   "pic_couverture": 0.77,
    "reference": "7 j",
-   "titres_6h": 14,
+   "titres_6h": 12,
    "titres_24h": 97,
    "escalade": 30,
-   "apaisement": 3,
-   "ton": 0.54,
+   "apaisement": 1,
+   "ton": 0.62,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "In Cuba, solar power drive accelerates in face of US oil blockade - RTL Today",
-     "source": "RTL Today",
-     "date": "Fri, 18 Dec 2026 02:15:00 GMT"
+     "titre": "In Cuba, Solar Power Drive Accelerates In Face Of US Oil Blockade - Barron's",
+     "source": "Barron's",
+     "date": "Fri, 18 Dec 2026 01:56:00 GMT"
     },
     {
      "titre": "Natural Gas, WTI Oil, Brent Oil Forecasts – Oil Soars As Iran Attacks Another Vessel In Hormuz - FXEmpire",
@@ -39,11 +39,11 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.02,
+   "pic_couverture": 1.03,
    "reference": "7 j",
    "titres_6h": 9,
-   "titres_24h": 39,
-   "escalade": 16,
+   "titres_24h": 40,
+   "escalade": 15,
    "apaisement": 1,
    "ton": 0.54,
    "sens_probable": 0,
@@ -59,14 +59,14 @@
      "date": "Fri, 18 Dec 2026 00:54:23 GMT"
     },
     {
+     "titre": "ME war driving coal consumption to new high: IEA - Business Recorder",
+     "source": "Business Recorder",
+     "date": "Fri, 18 Dec 2026 00:41:50 GMT"
+    },
+    {
      "titre": "Iran taps $9 billion in gold to withstand US sanctions - Mining.com.au",
      "source": "Mining.com.au",
      "date": "Fri, 18 Dec 2026 00:39:17 GMT"
-    },
-    {
-     "titre": "Iran is moving billions in gold to stay afloat under US sanctions, blockade: report - New York Post",
-     "source": "New York Post",
-     "date": "Thu, 17 Dec 2026 22:57:00 GMT"
     }
    ],
    "source": "Google News"
@@ -74,11 +74,11 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.77,
+   "pic_couverture": 0.62,
    "reference": "7 j",
-   "titres_6h": 26,
-   "titres_24h": 96,
-   "escalade": 49,
+   "titres_6h": 21,
+   "titres_24h": 97,
+   "escalade": 45,
    "apaisement": 5,
    "ton": 0.61,
    "sens_probable": 0,
@@ -89,6 +89,11 @@
      "date": "Fri, 18 Dec 2026 02:01:12 GMT"
     },
     {
+     "titre": "Foreign Affairs Council: Press remarks by High Representative Kaja Kallas upon arrival - EEAS",
+     "source": "EEAS",
+     "date": "Fri, 18 Dec 2026 01:40:04 GMT"
+    },
+    {
      "titre": "Opinion | Wars, debt, inflation, the AI bubble. It could all come to a head in 2027 - South China Morning Post",
      "source": "South China Morning Post",
      "date": "Fri, 18 Dec 2026 01:30:08 GMT"
@@ -97,11 +102,6 @@
      "titre": "Europe Has Extended Sanctions On Moscow Until 2029. Russia's Answer To Elon Musk's Starlink Is Now A Target. - International Business Times",
      "source": "International Business Times",
      "date": "Fri, 18 Dec 2026 01:26:01 GMT"
-    },
-    {
-     "titre": "Zelensky accuses Trump of 'taking Russia's side' after meeting EU chiefs - France 24",
-     "source": "France 24",
-     "date": "Fri, 18 Dec 2026 01:12:50 GMT"
     }
    ],
    "source": "Google News"
@@ -109,19 +109,24 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.4,
+   "pic_couverture": 0.51,
    "reference": "7 j",
-   "titres_6h": 4,
-   "titres_24h": 57,
+   "titres_6h": 5,
+   "titres_24h": 56,
    "escalade": 7,
    "apaisement": 0,
-   "ton": 0.39,
+   "ton": 0.44,
    "sens_probable": 0,
    "titres": [
     {
      "titre": "Outlook Bleak for Russia's Devastated Downstream Sector - Energy Intelligence",
      "source": "Energy Intelligence",
-     "date": "Fri, 18 Dec 2026 02:26:15 GMT"
+     "date": "Fri, 18 Dec 2026 02:27:06 GMT"
+    },
+    {
+     "titre": "Putin will 'weaponise' cost of living crisis & make UK food prices soar - The Irish Sun",
+     "source": "The Irish Sun",
+     "date": "Fri, 18 Dec 2026 01:32:25 GMT"
     },
     {
      "titre": "Opinion | Wars, debt, inflation, the AI bubble. It could all come to a head in 2027 - South China Morning Post",
@@ -132,11 +137,6 @@
      "titre": "An uncertain winter: Kyiv braces for winter with heating and power at risk - The Journal",
      "source": "The Journal",
      "date": "Fri, 18 Dec 2026 00:06:00 GMT"
-    },
-    {
-     "titre": "Europe is speed-building an alternative to US-made Patriot batteries. Here's why - Stuff",
-     "source": "Stuff",
-     "date": "Thu, 17 Dec 2026 20:58:03 GMT"
     }
    ],
    "source": "Google News"
@@ -147,12 +147,17 @@
    "pic_couverture": 1.32,
    "reference": "7 j",
    "titres_6h": 29,
-   "titres_24h": 96,
-   "escalade": 25,
-   "apaisement": 3,
-   "ton": 0.34,
+   "titres_24h": 95,
+   "escalade": 24,
+   "apaisement": 4,
+   "ton": 0.32,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Mercado Bitcoin Hack: Withdrawals Reopen After 45 Days - shattered.io",
+     "source": "shattered.io",
+     "date": "Fri, 18 Dec 2026 03:17:59 GMT"
+    },
     {
      "titre": "Crypto thefts soar past $9bn to new high, researchers say - BBC",
      "source": "BBC",
@@ -167,11 +172,6 @@
      "titre": "Solana Price Prediction as SOL Fast-Tracks Its Post-Quantum Upgrade - CryptoRank",
      "source": "CryptoRank",
      "date": "Fri, 18 Dec 2026 01:14:55 GMT"
-    },
-    {
-     "titre": "BlackRock Offloads Over $13 Billion of These Two Cryptocurrencies So Far in December - Coinpedia",
-     "source": "Coinpedia",
-     "date": "Fri, 18 Dec 2026 01:06:17 GMT"
     }
    ],
    "source": "Google News"
@@ -179,15 +179,20 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 1.07,
+   "pic_couverture": 1.19,
    "reference": "7 j",
-   "titres_6h": 9,
-   "titres_24h": 45,
-   "escalade": 9,
+   "titres_6h": 10,
+   "titres_24h": 46,
+   "escalade": 11,
    "apaisement": 5,
-   "ton": 0.22,
+   "ton": 0.32,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Belarusian president calls for normalized ties with EU, warns against escalation - China.org.cn",
+     "source": "China.org.cn",
+     "date": "Fri, 18 Dec 2026 02:43:55 GMT"
+    },
     {
      "titre": "How China is using global turmoil to expand the yuan’s reach - Nation Thailand",
      "source": "Nation Thailand",
@@ -202,11 +207,6 @@
      "titre": "EU seeks approval for Australia trade deal that could save exporters €1 billion a year - CEO Magazyn",
      "source": "CEO Magazyn",
      "date": "Thu, 17 Dec 2026 23:35:44 GMT"
-    },
-    {
-     "titre": "China enters the new year with upper hand - KLSE Screener",
-     "source": "KLSE Screener",
-     "date": "Thu, 17 Dec 2026 23:17:28 GMT"
     }
    ],
    "source": "Google News"
@@ -1149,6 +1149,10 @@
    {
     "t": 1797561607968,
     "c6": 14
+   },
+   {
+    "t": 1797564098459,
+    "c6": 12
    }
   ],
   "XAUUSD": [
@@ -2086,6 +2090,10 @@
    },
    {
     "t": 1797561607968,
+    "c6": 9
+   },
+   {
+    "t": 1797564098459,
     "c6": 9
    }
   ],
@@ -3025,6 +3033,10 @@
    {
     "t": 1797561607968,
     "c6": 26
+   },
+   {
+    "t": 1797564098459,
+    "c6": 21
    }
   ],
   "GER40": [
@@ -3963,6 +3975,10 @@
    {
     "t": 1797561607968,
     "c6": 4
+   },
+   {
+    "t": 1797564098459,
+    "c6": 5
    }
   ],
   "BTCUSD": [
@@ -4900,6 +4916,10 @@
    },
    {
     "t": 1797561607968,
+    "c6": 29
+   },
+   {
+    "t": 1797564098459,
     "c6": 29
    }
   ],
@@ -5839,6 +5859,10 @@
    {
     "t": 1797561607968,
     "c6": 9
+   },
+   {
+    "t": 1797564098459,
+    "c6": 10
    }
   ]
  }
