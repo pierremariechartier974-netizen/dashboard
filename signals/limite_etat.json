@@ -54,50 +54,6 @@
     "contre EMA200 H1"
    ],
    "kz_tp1": true
-  },
-  {
-   "reprise": false,
-   "id": "BTCUSD|-1|44750|1797605124844",
-   "symbole": "BTCUSD",
-   "epic": "BTCUSD",
-   "sens": "VENTE",
-   "dir": -1,
-   "t": 1797605182353,
-   "e": 45109.78,
-   "sl": 45446.3,
-   "stop": 45054.78,
-   "R": 336.5200000000041,
-   "cibles": [
-    44273,
-    44025,
-    43890,
-    43082,
-    42000,
-    40000
-   ],
-   "k": 0,
-   "gestion": "iv",
-   "be": true,
-   "maxFav": 1.7776952335670648,
-   "fin": 1797864382353,
-   "jambes": [
-    {
-     "nom": "reste",
-     "taille": 0.6977,
-     "tp": 44058,
-     "dealId": "00000000-7bfc-f230-04a5-24780055311e",
-     "niveau": 45109.78,
-     "garanti": true
-    }
-   ],
-   "risque": 242.14,
-   "zone": [
-    44750,
-    45383
-   ],
-   "raisons": [
-    "flux contre"
-   ]
   }
  ],
  "zones": {
