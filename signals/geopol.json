@@ -1,5 +1,5 @@
 {
- "le": 1797622590495,
+ "le": 1797625280094,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
@@ -7,31 +7,31 @@
    "pic_couverture": 0.86,
    "reference": "7 j",
    "titres_6h": 14,
-   "titres_24h": 96,
-   "escalade": 28,
+   "titres_24h": 98,
+   "escalade": 29,
    "apaisement": 2,
-   "ton": 0.58,
+   "ton": 0.57,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Tanker attacks put the risk premium back into crude - Daily Voice Of Asia",
-     "source": "Daily Voice Of Asia",
-     "date": "Fri, 18 Dec 2026 18:37:49 GMT"
+     "titre": "State Department sanctions Iran’s oil and petrochemical products trade - JNS",
+     "source": "JNS",
+     "date": "Fri, 18 Dec 2026 20:15:00 GMT"
+    },
+    {
+     "titre": "Oil tanker catches fire after striking naval mine east of Strait of Hormuz: Iranian navy - Anadolu Ajansı",
+     "source": "Anadolu Ajansı",
+     "date": "Fri, 18 Dec 2026 19:56:51 GMT"
     },
     {
      "titre": "West of Suez: Brent tests $90/b on Hormuz attacks - Quantum Commodity Intelligence",
      "source": "Quantum Commodity Intelligence",
-     "date": "Fri, 18 Dec 2026 18:21:02 GMT"
+     "date": "Fri, 18 Dec 2026 19:13:34 GMT"
     },
     {
      "titre": "Iran hits eight oil tankers in biggest single-day assault on shipping since war began - The Independent",
      "source": "The Independent",
      "date": "Fri, 18 Dec 2026 17:35:00 GMT"
-    },
-    {
-     "titre": "U.S. military planning on Cuba follows a year of rising pressure - qz.com",
-     "source": "qz.com",
-     "date": "Fri, 18 Dec 2026 16:48:42 GMT"
     }
    ],
    "source": "Google News"
@@ -39,69 +39,48 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.93,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 8,
-   "titres_24h": 37,
-   "escalade": 8,
-   "apaisement": 2,
-   "ton": 0.25,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Turkey supplied 75 percent of Iran’s gold imports in war’s first 6 months: report - Turkish Minute",
-     "source": "Turkish Minute",
-     "date": "Fri, 18 Dec 2026 17:09:20 GMT"
-    },
-    {
-     "titre": "NYT: How Iran Uses Gold as Money - Howl.link",
-     "source": "Howl.link",
-     "date": "Fri, 18 Dec 2026 17:02:06 GMT"
-    },
-    {
-     "titre": "Ukraine targets WMIB gold - IIHF",
-     "source": "IIHF",
-     "date": "Fri, 18 Dec 2026 16:08:18 GMT"
-    },
-    {
-     "titre": "Gold Loan Defaults Nearly Double in Five Months as Outstanding Loans Hit â‚¹22.5 Lakh Crore - LiveChennai",
-     "source": "LiveChennai",
-     "date": "Fri, 18 Dec 2026 16:00:37 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.32,
+   "pic_couverture": 1.4,
    "reference": "7 j",
-   "titres_6h": 45,
-   "titres_24h": 83,
-   "escalade": 49,
-   "apaisement": 10,
-   "ton": 0.52,
+   "titres_6h": 47,
+   "titres_24h": 82,
+   "escalade": 53,
+   "apaisement": 11,
+   "ton": 0.56,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Ukraine war latest: Dobropillia cleared of Russian troops despite being outnumbered 4 to 1, Ukraine says - The Kyiv Independent",
+     "titre": "EU adopts 22nd package of sanctions against Russia - finchannel",
+     "source": "finchannel",
+     "date": "Fri, 18 Dec 2026 20:20:16 GMT"
+    },
+    {
+     "titre": "Russian losses in the war with Ukraine. Mediazona count, updated - Mediazona",
+     "source": "Mediazona",
+     "date": "Fri, 18 Dec 2026 20:17:02 GMT"
+    },
+    {
+     "titre": "EU's 22nd Russia Sanctions Package: Key Business Impacts - Clark Hill",
+     "source": "Clark Hill",
+     "date": "Fri, 18 Dec 2026 20:11:11 GMT"
+    },
+    {
+     "titre": "EU bans exports to Russia of key explosives component after Kyiv Independent investigation - The Kyiv Independent",
      "source": "The Kyiv Independent",
-     "date": "Fri, 18 Dec 2026 18:48:24 GMT"
-    },
-    {
-     "titre": "Ukraine Strikes Crimea Bridge Days Before Ceasefire - Newser",
-     "source": "Newser",
-     "date": "Fri, 18 Dec 2026 18:40:00 GMT"
-    },
-    {
-     "titre": "Germany’s Schroeder Steps Down From Board of Russian Retailer - Kyiv Post",
-     "source": "Kyiv Post",
-     "date": "Fri, 18 Dec 2026 18:37:26 GMT"
-    },
-    {
-     "titre": "Ukraine strikes Crimea’s Kerch Bridge again as Zelenskyy urges an extended ceasefire - AP News",
-     "source": "AP News",
-     "date": "Fri, 18 Dec 2026 18:17:00 GMT"
+     "date": "Fri, 18 Dec 2026 19:56:34 GMT"
     }
    ],
    "source": "Google News"
@@ -109,13 +88,13 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "élevé",
-   "pic_couverture": 1.86,
+   "pic_couverture": 2.16,
    "reference": "7 j",
-   "titres_6h": 18,
-   "titres_24h": 58,
+   "titres_6h": 21,
+   "titres_24h": 56,
    "escalade": 11,
    "apaisement": 2,
-   "ton": 0.23,
+   "ton": 0.24,
    "sens_probable": -1,
    "titres": [
     {
@@ -134,44 +113,44 @@
      "date": "Fri, 18 Dec 2026 18:49:04 GMT"
     },
     {
-     "titre": "Energy crisis looms for Central Asia - Eurasianet",
-     "source": "Eurasianet",
-     "date": "Fri, 18 Dec 2026 18:24:52 GMT"
+     "titre": "PERSPECTIVE: Iran War Risks Fracturing Saudi-Russia Oil Pact: Bousso - EnergyNow",
+     "source": "EnergyNow",
+     "date": "Fri, 18 Dec 2026 18:34:34 GMT"
     }
    ],
    "source": "Google News"
   },
   "BTCUSD": {
    "nom": "BTC",
-   "niveau": "élevé",
-   "pic_couverture": 1.87,
+   "niveau": "normal",
+   "pic_couverture": 1.74,
    "reference": "7 j",
-   "titres_6h": 43,
+   "titres_6h": 40,
    "titres_24h": 99,
-   "escalade": 18,
-   "apaisement": 4,
+   "escalade": 15,
+   "apaisement": 2,
    "ton": 0.17,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "$89.4 Million Exits Bitcoin ETFs, While Ethereum Funds See Inflows - Cryptonews.net",
-     "source": "Cryptonews.net",
-     "date": "Fri, 18 Dec 2026 19:03:21 GMT"
+     "titre": "United States Oil Fund Tokenized ETF (Backpack Securities): Funding, Investors, Team and Key Events - CryptoRank",
+     "source": "CryptoRank",
+     "date": "Fri, 18 Dec 2026 19:58:30 GMT"
     },
     {
-     "titre": "SEC Staff Says Some Crypto Lending Pools Fall Outside Securities Laws - PYMNTS.com",
-     "source": "PYMNTS.com",
-     "date": "Fri, 18 Dec 2026 18:42:11 GMT"
+     "titre": "The one bitcoin price level to watch this Sunday night: Why BTC USD's weekly close above $51,600 matters t - The Economic Times",
+     "source": "The Economic Times",
+     "date": "Fri, 18 Dec 2026 19:43:59 GMT"
     },
     {
-     "titre": "Traders are shorting BlackRock’s Bitcoin ETF at record levels as its assets shrink by $30 billion - CryptoSlate",
-     "source": "CryptoSlate",
-     "date": "Fri, 18 Dec 2026 18:40:46 GMT"
+     "titre": "Bitcoin ETFs Face a Reality Check: What QQQ’s 2002 Crash Says About Their Future - Benzinga",
+     "source": "Benzinga",
+     "date": "Fri, 18 Dec 2026 19:39:58 GMT"
     },
     {
-     "titre": "EU Hits Kyrgyzstan With First Country-Wide Crypto Ban - Bitcoin News",
-     "source": "Bitcoin News",
-     "date": "Fri, 18 Dec 2026 18:30:00 GMT"
+     "titre": "North Korean Hackers Hid Behind Sham Employer ‘CITA Lab’ to Hit Crypto Firms, FBI Says - unchainedcrypto.com",
+     "source": "unchainedcrypto.com",
+     "date": "Fri, 18 Dec 2026 19:15:00 GMT"
     }
    ],
    "source": "Google News"
@@ -179,49 +158,20 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.73,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 6,
-   "titres_24h": 46,
-   "escalade": 7,
-   "apaisement": 5,
-   "ton": 0.14,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Los Angeles container port set to break volume record after US-China trade truce - KELO-AM",
-     "source": "KELO-AM",
-     "date": "Fri, 18 Dec 2026 19:34:34 GMT"
-    },
-    {
-     "titre": "Geely's new Belgium plant: a way around EV tariffs - Investor Junkie",
-     "source": "Investor Junkie",
-     "date": "Fri, 18 Dec 2026 16:02:14 GMT"
-    },
-    {
-     "titre": "India to have lower tariffs than peers in US market at all times: Goyal - Livemint",
-     "source": "Livemint",
-     "date": "Fri, 18 Dec 2026 15:47:17 GMT"
-    },
-    {
-     "titre": "Opinion - Globalization is thriving, but China’s manufacturing dominance is a concern - AOL.com",
-     "source": "AOL.com",
-     "date": "Fri, 18 Dec 2026 15:18:19 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   }
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797018976654,
-    "c6": 21
-   },
-   {
-    "t": 1797019261236,
-    "c6": 20
-   },
    {
     "t": 1797021981145,
     "c6": 18
@@ -1153,17 +1103,13 @@
    {
     "t": 1797622590495,
     "c6": 14
+   },
+   {
+    "t": 1797625280094,
+    "c6": 14
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797018976654,
-    "c6": 10
-   },
-   {
-    "t": 1797019261236,
-    "c6": 8
-   },
    {
     "t": 1797021981145,
     "c6": 5
@@ -2095,17 +2041,13 @@
    {
     "t": 1797622590495,
     "c6": 8
+   },
+   {
+    "t": 1797625280094,
+    "c6": 0
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797018976654,
-    "c6": 73
-   },
-   {
-    "t": 1797019261236,
-    "c6": 75
-   },
    {
     "t": 1797021981145,
     "c6": 71
@@ -3037,17 +2979,13 @@
    {
     "t": 1797622590495,
     "c6": 45
+   },
+   {
+    "t": 1797625280094,
+    "c6": 47
    }
   ],
   "GER40": [
-   {
-    "t": 1797018976654,
-    "c6": 11
-   },
-   {
-    "t": 1797019261236,
-    "c6": 13
-   },
    {
     "t": 1797021981145,
     "c6": 11
@@ -3979,17 +3917,13 @@
    {
     "t": 1797622590495,
     "c6": 18
+   },
+   {
+    "t": 1797625280094,
+    "c6": 21
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797018976654,
-    "c6": 34
-   },
-   {
-    "t": 1797019261236,
-    "c6": 33
-   },
    {
     "t": 1797021981145,
     "c6": 33
@@ -4921,17 +4855,13 @@
    {
     "t": 1797622590495,
     "c6": 43
+   },
+   {
+    "t": 1797625280094,
+    "c6": 40
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797018976654,
-    "c6": 13
-   },
-   {
-    "t": 1797019261236,
-    "c6": 13
-   },
    {
     "t": 1797021981145,
     "c6": 13
@@ -5863,6 +5793,10 @@
    {
     "t": 1797622590495,
     "c6": 6
+   },
+   {
+    "t": 1797625280094,
+    "c6": 0
    }
   ]
  }
