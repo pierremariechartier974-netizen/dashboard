@@ -1,18 +1,23 @@
 {
- "le": 1797607281121,
+ "le": 1797609342496,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 1.5,
+   "pic_couverture": 1.44,
    "reference": "7 j",
-   "titres_6h": 24,
+   "titres_6h": 23,
    "titres_24h": 97,
    "escalade": 31,
    "apaisement": 4,
    "ton": 0.56,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Eight oil tankers have been hit as Iran steps up its attacks across the Middle East - The Independent",
+     "source": "The Independent",
+     "date": "Fri, 18 Dec 2026 15:44:00 GMT"
+    },
     {
      "titre": "Hormuz War Insurance Costs Rise After Latest Wave of Attacks - Bloomberg.com",
      "source": "Bloomberg.com",
@@ -27,11 +32,6 @@
      "titre": "EU Lifts Sanctions On Georgian Oil Refinery After Progress On Ending Russian Oil Imports - Arise News",
      "source": "Arise News",
      "date": "Fri, 18 Dec 2026 13:41:15 GMT"
-    },
-    {
-     "titre": "Tanker Attacks Near Strait of Hormuz Reach Record High as Oil Markets React - International Business Times",
-     "source": "International Business Times",
-     "date": "Fri, 18 Dec 2026 13:06:37 GMT"
     }
    ],
    "source": "Google News"
@@ -39,10 +39,10 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.27,
+   "pic_couverture": 1.28,
    "reference": "7 j",
    "titres_6h": 11,
-   "titres_24h": 41,
+   "titres_24h": 40,
    "escalade": 8,
    "apaisement": 3,
    "ton": 0.26,
@@ -74,69 +74,69 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.77,
+   "pic_couverture": 1.75,
    "reference": "7 j",
-   "titres_6h": 61,
-   "titres_24h": 92,
-   "escalade": 45,
-   "apaisement": 4,
-   "ton": 0.55,
+   "titres_6h": 60,
+   "titres_24h": 91,
+   "escalade": 49,
+   "apaisement": 8,
+   "ton": 0.54,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Ukraine strikes Crimea's Kerch Bridge again but causes no critical damage, a Russian official says - AP News",
-     "source": "AP News",
-     "date": "Fri, 18 Dec 2026 15:11:00 GMT"
+     "titre": "Zelenskyy sees Christmas ceasefires as chance to end Russia-Ukraine war - TRT World",
+     "source": "TRT World",
+     "date": "Fri, 18 Dec 2026 15:50:17 GMT"
     },
     {
-     "titre": "Ukraine proposes extending holiday ceasefires with Russia to prevent war from resuming, Zelensky says - The Kyiv Independent",
-     "source": "The Kyiv Independent",
-     "date": "Fri, 18 Dec 2026 15:08:35 GMT"
+     "titre": "Ukraine strikes Crimea's Kerch Bridge again as Zelenskyy urges an extended ceasefire - The Killeen Daily Herald",
+     "source": "The Killeen Daily Herald",
+     "date": "Fri, 18 Dec 2026 15:32:44 GMT"
     },
     {
-     "titre": "The Trump Administration Only Wants to Believe Russia’s Version of History - Rolling Stone",
-     "source": "Rolling Stone",
-     "date": "Fri, 18 Dec 2026 15:05:29 GMT"
+     "titre": "Russia Will Not Break Through in Donetsk Region in 2027, Says Ukraine’s National Guard Commander - UNITED24 Media",
+     "source": "UNITED24 Media",
+     "date": "Fri, 18 Dec 2026 15:23:45 GMT"
     },
     {
-     "titre": "EU 22nd Russia sanctions package hits KuCoin and crypto - The Paypers",
-     "source": "The Paypers",
-     "date": "Fri, 18 Dec 2026 14:48:04 GMT"
+     "titre": "Ukraine strikes Crimea's Kerch Bridge again but causes no critical damage, a Russian official says - KTVN",
+     "source": "KTVN",
+     "date": "Fri, 18 Dec 2026 15:11:11 GMT"
     }
    ],
    "source": "Google News"
   },
   "GER40": {
    "nom": "DAX",
-   "niveau": "normal",
-   "pic_couverture": 1.74,
+   "niveau": "élevé",
+   "pic_couverture": 1.85,
    "reference": "7 j",
-   "titres_6h": 17,
-   "titres_24h": 54,
-   "escalade": 12,
+   "titres_6h": 18,
+   "titres_24h": 59,
+   "escalade": 10,
    "apaisement": 0,
-   "ton": 0.4,
-   "sens_probable": 0,
+   "ton": 0.32,
+   "sens_probable": -1,
    "titres": [
+    {
+     "titre": "Maps Show Difference Between Putin’s Land Gain Claims And Reality - Newsweek",
+     "source": "Newsweek",
+     "date": "Fri, 18 Dec 2026 15:28:00 GMT"
+    },
     {
      "titre": "Donald Trump Could Make His Biggest Mistake Ever: Invading Cuba and Creating a New Military Crisis - National Security Journal",
      "source": "National Security Journal",
      "date": "Fri, 18 Dec 2026 14:59:05 GMT"
     },
     {
-     "titre": "For the First Time Since 2022 Russia Cuts Defense Contracts to Stop a Growing Cash Crisis - UNITED24 Media",
-     "source": "UNITED24 Media",
-     "date": "Fri, 18 Dec 2026 12:38:39 GMT"
+     "titre": "Polish President Says US Wants To Build ‘Fort Trump’ Military Base - Newsweek",
+     "source": "Newsweek",
+     "date": "Fri, 18 Dec 2026 14:43:00 GMT"
     },
     {
-     "titre": "Japan announces record defence spending as it tells citizens to prepare for conflict - The Guardian",
-     "source": "The Guardian",
-     "date": "Fri, 18 Dec 2026 12:20:00 GMT"
-    },
-    {
-     "titre": "Russia reports Ukrainian drone attack on Crimean rail bridge - AzerNews",
-     "source": "AzerNews",
-     "date": "Fri, 18 Dec 2026 12:10:00 GMT"
+     "titre": "Transnistria Votes as Russia’s Grip Weakens and Moldova’s Influence Grows - globalpost.com",
+     "source": "globalpost.com",
+     "date": "Fri, 18 Dec 2026 13:51:49 GMT"
     }
    ],
    "source": "Google News"
@@ -144,34 +144,34 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "élevé",
-   "pic_couverture": 1.95,
+   "pic_couverture": 2.25,
    "reference": "7 j",
-   "titres_6h": 44,
-   "titres_24h": 97,
+   "titres_6h": 51,
+   "titres_24h": 98,
    "escalade": 14,
-   "apaisement": 8,
+   "apaisement": 7,
    "ton": 0.09,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Your broker could hold Bitcoin, but not protect it like stocks - TheStreet",
-     "source": "TheStreet",
-     "date": "Fri, 18 Dec 2026 15:00:00 GMT"
+     "titre": "90% of Altcoins Outperform Bitcoin! Glassnode’s Critical Assessment for the Altcoin Season - Cryptonews.net",
+     "source": "Cryptonews.net",
+     "date": "Fri, 18 Dec 2026 15:48:12 GMT"
     },
     {
-     "titre": "Kevin O'Leary Says Bitcoin Could 'Easily' Fall to $25,000. Today Michael Saylor's Strategy Is Down 4% as Citi Slashes Its Target to $105 - 24/7 Wall St.",
+     "titre": "What's next as Ethereum holds above $1,400? - FXStreet",
+     "source": "FXStreet",
+     "date": "Fri, 18 Dec 2026 15:42:10 GMT"
+    },
+    {
+     "titre": "Tom Lee Predicted $250,000 Bitcoin in 2026 But BTC Trades Below $50,000. Claude Examines What Went Wrong - 24/7 Wall St.",
      "source": "24/7 Wall St.",
-     "date": "Fri, 18 Dec 2026 14:53:00 GMT"
+     "date": "Fri, 18 Dec 2026 15:39:00 GMT"
     },
     {
-     "titre": "EU 22nd Russia sanctions package hits KuCoin and crypto - The Paypers",
-     "source": "The Paypers",
-     "date": "Fri, 18 Dec 2026 14:48:04 GMT"
-    },
-    {
-     "titre": "EU Crypto Ban Targets Kyrgyzstan: Which Exchanges and Users Are Affected? - Coinpaper",
-     "source": "Coinpaper",
-     "date": "Fri, 18 Dec 2026 14:24:32 GMT"
+     "titre": "Bitcoin crash warning: Why Kevin O’Leary and Peter Schiff predict BTC USD price could fall to $25,000? Reg - The Economic Times",
+     "source": "The Economic Times",
+     "date": "Fri, 18 Dec 2026 15:28:49 GMT"
     }
    ],
    "source": "Google News"
@@ -179,15 +179,20 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 1.22,
+   "pic_couverture": 1.34,
    "reference": "7 j",
-   "titres_6h": 10,
+   "titres_6h": 11,
    "titres_24h": 53,
    "escalade": 12,
    "apaisement": 6,
-   "ton": 0.27,
+   "ton": 0.29,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "India to have lower tariffs than peers in US market at all times: Goyal - Livemint",
+     "source": "Livemint",
+     "date": "Fri, 18 Dec 2026 15:47:17 GMT"
+    },
     {
      "titre": "Globalization is thriving, but China’s manufacturing dominance is a concern - The Hill",
      "source": "The Hill",
@@ -202,11 +207,6 @@
      "titre": "Russia thrown out of women’s World Cup event after EU sanctions - Sportstar",
      "source": "Sportstar",
      "date": "Fri, 18 Dec 2026 13:41:46 GMT"
-    },
-    {
-     "titre": "European Commission Seeks Approval for Trade Deals With Australia - Vinetur",
-     "source": "Vinetur",
-     "date": "Fri, 18 Dec 2026 13:07:26 GMT"
     }
    ],
    "source": "Google News"
@@ -214,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797003069294,
-    "c6": 24
-   },
    {
     "t": 1797005770707,
     "c6": 0
@@ -1153,13 +1149,13 @@
    {
     "t": 1797607281121,
     "c6": 24
+   },
+   {
+    "t": 1797609342496,
+    "c6": 23
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797003069294,
-    "c6": 14
-   },
    {
     "t": 1797005770707,
     "c6": 16
@@ -2095,13 +2091,13 @@
    {
     "t": 1797607281121,
     "c6": 11
+   },
+   {
+    "t": 1797609342496,
+    "c6": 11
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797003069294,
-    "c6": 42
-   },
    {
     "t": 1797005770707,
     "c6": 44
@@ -3037,13 +3033,13 @@
    {
     "t": 1797607281121,
     "c6": 61
+   },
+   {
+    "t": 1797609342496,
+    "c6": 60
    }
   ],
   "GER40": [
-   {
-    "t": 1797003069294,
-    "c6": 17
-   },
    {
     "t": 1797005770707,
     "c6": 18
@@ -3979,13 +3975,13 @@
    {
     "t": 1797607281121,
     "c6": 17
+   },
+   {
+    "t": 1797609342496,
+    "c6": 18
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797003069294,
-    "c6": 0
-   },
    {
     "t": 1797005770707,
     "c6": 33
@@ -4921,13 +4917,13 @@
    {
     "t": 1797607281121,
     "c6": 44
+   },
+   {
+    "t": 1797609342496,
+    "c6": 51
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797003069294,
-    "c6": 0
-   },
    {
     "t": 1797005770707,
     "c6": 10
@@ -5863,6 +5859,10 @@
    {
     "t": 1797607281121,
     "c6": 10
+   },
+   {
+    "t": 1797609342496,
+    "c6": 11
    }
   ]
  }
