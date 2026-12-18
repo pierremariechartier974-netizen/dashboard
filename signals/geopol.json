@@ -1,223 +1,93 @@
 {
- "le": 1797625680978,
+ "le": 1797628291460,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.93,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 15,
-   "titres_24h": 98,
-   "escalade": 29,
-   "apaisement": 2,
-   "ton": 0.57,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "State Department sanctions Iran’s oil and petrochemical products trade - JNS",
-     "source": "JNS",
-     "date": "Fri, 18 Dec 2026 20:15:00 GMT"
-    },
-    {
-     "titre": "Oil tanker catches fire after striking naval mine east of Strait of Hormuz: Iranian navy - Anadolu Ajansı",
-     "source": "Anadolu Ajansı",
-     "date": "Fri, 18 Dec 2026 19:56:51 GMT"
-    },
-    {
-     "titre": "West of Suez: Brent tests $90/b on Hormuz attacks - Quantum Commodity Intelligence",
-     "source": "Quantum Commodity Intelligence",
-     "date": "Fri, 18 Dec 2026 19:13:34 GMT"
-    },
-    {
-     "titre": "Tanker attacks put the risk premium back into crude - Daily Voice Of Asia",
-     "source": "Daily Voice Of Asia",
-     "date": "Fri, 18 Dec 2026 18:37:49 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.7,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 6,
-   "titres_24h": 35,
-   "escalade": 5,
-   "apaisement": 2,
-   "ton": 0.15,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Turkey supplied 75 percent of Iran’s gold imports in war’s first 6 months: report - Turkish Minute",
-     "source": "Turkish Minute",
-     "date": "Fri, 18 Dec 2026 17:09:20 GMT"
-    },
-    {
-     "titre": "NYT: How Iran Uses Gold as Money - Howl.link",
-     "source": "Howl.link",
-     "date": "Fri, 18 Dec 2026 17:02:06 GMT"
-    },
-    {
-     "titre": "Ukraine targets WMIB gold - IIHF",
-     "source": "IIHF",
-     "date": "Fri, 18 Dec 2026 16:08:18 GMT"
-    },
-    {
-     "titre": "Gold Loan Defaults Nearly Double in Five Months as Outstanding Loans Hit â‚¹22.5 Lakh Crore - LiveChennai",
-     "source": "LiveChennai",
-     "date": "Fri, 18 Dec 2026 16:00:37 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.37,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 46,
-   "titres_24h": 83,
-   "escalade": 54,
-   "apaisement": 11,
-   "ton": 0.57,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "EU adopts 22nd package of sanctions against Russia - finchannel",
-     "source": "finchannel",
-     "date": "Fri, 18 Dec 2026 20:20:16 GMT"
-    },
-    {
-     "titre": "Russian losses in the war with Ukraine. Mediazona count, updated - Mediazona",
-     "source": "Mediazona",
-     "date": "Fri, 18 Dec 2026 20:17:02 GMT"
-    },
-    {
-     "titre": "EU's 22nd Russia Sanctions Package: Key Business Impacts - Clark Hill",
-     "source": "Clark Hill",
-     "date": "Fri, 18 Dec 2026 20:11:11 GMT"
-    },
-    {
-     "titre": "EU bans exports to Russia of key explosives component after Kyiv Independent investigation - The Kyiv Independent",
-     "source": "The Kyiv Independent",
-     "date": "Fri, 18 Dec 2026 19:56:34 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "GER40": {
    "nom": "DAX",
-   "niveau": "élevé",
-   "pic_couverture": 2.27,
+   "niveau": "normal",
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 22,
-   "titres_24h": 57,
-   "escalade": 11,
-   "apaisement": 2,
-   "ton": 0.24,
-   "sens_probable": -1,
-   "titres": [
-    {
-     "titre": "DW News. . Lawmakers in Germany's upper house of parliament, the Bundesrat, have voted to set up a commission to examine whether the far-right Alternative for Germany party is unconstitutional. The expert panel has until November 2027 to establish whether there is enough evidence to ban the AfD or restrict its access to public funds. \n#dwgermanpolitics - Facebook",
-     "source": "Facebook",
-     "date": "Fri, 18 Dec 2026 20:20:06 GMT"
-    },
-    {
-     "titre": "Egypt, Italy Discuss Regional Escalation, Energy Cooperation and Key International Crises - Sada Elbalad English",
-     "source": "Sada Elbalad English",
-     "date": "Fri, 18 Dec 2026 19:09:12 GMT"
-    },
-    {
-     "titre": "The Grand Show - Greater Kashmir",
-     "source": "Greater Kashmir",
-     "date": "Fri, 18 Dec 2026 18:58:37 GMT"
-    },
-    {
-     "titre": "France and Italy save electricity through long-term strategies: How a ruling party MP used them to justify Kosovo's energy crisis - Nacionale",
-     "source": "Nacionale",
-     "date": "Fri, 18 Dec 2026 18:49:04 GMT"
-    }
-   ],
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
+   "sens_probable": 0,
+   "titres": [],
    "source": "Google News"
   },
   "BTCUSD": {
    "nom": "BTC",
-   "niveau": "élevé",
-   "pic_couverture": 1.87,
+   "niveau": "normal",
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 43,
-   "titres_24h": 98,
-   "escalade": 16,
-   "apaisement": 4,
-   "ton": 0.14,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Bitcoin ETFs Face a Reality Check: What QQQ’s 2002 Crash Says About Their Future - Benzinga",
-     "source": "Benzinga",
-     "date": "Fri, 18 Dec 2026 19:39:58 GMT"
-    },
-    {
-     "titre": "Citigroup Expects Crypto ETFs to See Zero Net Inflows in 2027 - PYMNTS.com",
-     "source": "PYMNTS.com",
-     "date": "Fri, 18 Dec 2026 19:32:01 GMT"
-    },
-    {
-     "titre": "SEC staff grants no-action relief for Equiniti’s Digital Share Bridge, Bullish says - Crypto Briefing",
-     "source": "Crypto Briefing",
-     "date": "Fri, 18 Dec 2026 19:10:06 GMT"
-    },
-    {
-     "titre": "Bullish (BLSH), Equiniti get SEC relief for real-time conversion of tokenized stocks - CoinDesk",
-     "source": "CoinDesk",
-     "date": "Fri, 18 Dec 2026 19:09:13 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.73,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 6,
-   "titres_24h": 44,
-   "escalade": 9,
-   "apaisement": 5,
-   "ton": 0.25,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Trade Year in Review: Transshipment, Tariffs, De Minimis, Forced Labor, CAFTA-DR - Sandler, Travis & Rosenberg, P.A.",
-     "source": "Sandler, Travis & Rosenberg, P.A.",
-     "date": "Fri, 18 Dec 2026 19:57:05 GMT"
-    },
-    {
-     "titre": "Los Angeles container port set to break volume record after US-China trade truce - KELO-AM",
-     "source": "KELO-AM",
-     "date": "Fri, 18 Dec 2026 19:34:34 GMT"
-    },
-    {
-     "titre": "Claims possibility of China trade war risked security of US AI chips - The Australian",
-     "source": "The Australian",
-     "date": "Fri, 18 Dec 2026 16:52:29 GMT"
-    },
-    {
-     "titre": "Geely's new Belgium plant: a way around EV tariffs - Investor Junkie",
-     "source": "Investor Junkie",
-     "date": "Fri, 18 Dec 2026 16:02:14 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   }
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797021981145,
-    "c6": 18
-   },
    {
     "t": 1797024684608,
     "c6": 15
@@ -1153,13 +1023,13 @@
    {
     "t": 1797625680978,
     "c6": 15
+   },
+   {
+    "t": 1797628291460,
+    "c6": 0
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797021981145,
-    "c6": 5
-   },
    {
     "t": 1797024684608,
     "c6": 5
@@ -2095,13 +1965,13 @@
    {
     "t": 1797625680978,
     "c6": 6
+   },
+   {
+    "t": 1797628291460,
+    "c6": 0
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797021981145,
-    "c6": 71
-   },
    {
     "t": 1797024684608,
     "c6": 72
@@ -3037,13 +2907,13 @@
    {
     "t": 1797625680978,
     "c6": 46
+   },
+   {
+    "t": 1797628291460,
+    "c6": 0
    }
   ],
   "GER40": [
-   {
-    "t": 1797021981145,
-    "c6": 11
-   },
    {
     "t": 1797024684608,
     "c6": 12
@@ -3979,13 +3849,13 @@
    {
     "t": 1797625680978,
     "c6": 22
+   },
+   {
+    "t": 1797628291460,
+    "c6": 0
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797021981145,
-    "c6": 33
-   },
    {
     "t": 1797024684608,
     "c6": 30
@@ -4921,13 +4791,13 @@
    {
     "t": 1797625680978,
     "c6": 43
+   },
+   {
+    "t": 1797628291460,
+    "c6": 0
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797021981145,
-    "c6": 13
-   },
    {
     "t": 1797024684608,
     "c6": 12
@@ -5863,6 +5733,10 @@
    {
     "t": 1797625680978,
     "c6": 6
+   },
+   {
+    "t": 1797628291460,
+    "c6": 0
    }
   ]
  }
