@@ -1,18 +1,28 @@
 {
- "le": 1797591079408,
+ "le": 1797593776017,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 1.42,
+   "pic_couverture": 1.48,
    "reference": "7 j",
-   "titres_6h": 23,
+   "titres_6h": 24,
    "titres_24h": 97,
-   "escalade": 24,
+   "escalade": 27,
    "apaisement": 3,
-   "ton": 0.6,
+   "ton": 0.63,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Middle East and European nations to discuss shipping security in Berlin - The Arab Weekly",
+     "source": "The Arab Weekly",
+     "date": "Fri, 18 Dec 2026 11:35:12 GMT"
+    },
+    {
+     "titre": "Tanker Attacks Hit One-Day High as Iran Targets Gulf Oil Routes: Report - The Defense Post",
+     "source": "The Defense Post",
+     "date": "Fri, 18 Dec 2026 11:02:02 GMT"
+    },
     {
      "titre": "ONGC Videsh, Repsol and Reliance strike US$7.5 billion oil deal with PDVSA - Latin Lawyer",
      "source": "Latin Lawyer",
@@ -22,16 +32,6 @@
      "titre": "Cuba rapidly expands photovoltaic energy / Solar panels mitigate the effects of power outages and the oil blockade - Informat.ro",
      "source": "Informat.ro",
      "date": "Fri, 18 Dec 2026 10:21:38 GMT"
-    },
-    {
-     "titre": "Iran reports four oil tankers hit by explosions in Hormuz - energynews.pro",
-     "source": "energynews.pro",
-     "date": "Fri, 18 Dec 2026 10:16:42 GMT"
-    },
-    {
-     "titre": "Iran’s economic reckoning looms as US blockade drains Tehran’s oil revenues - Ynetnews",
-     "source": "Ynetnews",
-     "date": "Fri, 18 Dec 2026 09:29:22 GMT"
     }
    ],
    "source": "Google News"
@@ -43,11 +43,16 @@
    "reference": "7 j",
    "titres_6h": 10,
    "titres_24h": 43,
-   "escalade": 9,
+   "escalade": 7,
    "apaisement": 1,
-   "ton": 0.5,
+   "ton": 0.43,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Insight: Behind China's renewed push to turn geopolitical turmoil into yuan gains - Reuters",
+     "source": "Reuters",
+     "date": "Fri, 18 Dec 2026 11:05:48 GMT"
+    },
     {
      "titre": "Sudanese Journalist Accuses Egypt of Undermining Peace Efforts, Constraining Army’s Response to Ethiopia Initiative - ENA English",
      "source": "ENA English",
@@ -62,11 +67,6 @@
      "titre": "Gold And Bitcoin: Can They Recover in 2027? - CMC Markets",
      "source": "CMC Markets",
      "date": "Fri, 18 Dec 2026 09:00:27 GMT"
-    },
-    {
-     "titre": "Gold extends losses as US rate hike expectations rise - Aaj English TV",
-     "source": "Aaj English TV",
-     "date": "Fri, 18 Dec 2026 08:27:12 GMT"
     }
    ],
    "source": "Google News"
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.17,
+   "pic_couverture": 1.35,
    "reference": "7 j",
-   "titres_6h": 41,
-   "titres_24h": 91,
-   "escalade": 32,
-   "apaisement": 1,
-   "ton": 0.65,
+   "titres_6h": 47,
+   "titres_24h": 88,
+   "escalade": 35,
+   "apaisement": 2,
+   "ton": 0.59,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "‘Russian narrative’: Polish FM hits out at German far-right leader over Zelenskyy remarks - TVP World",
-     "source": "TVP World",
-     "date": "Fri, 18 Dec 2026 10:42:00 GMT"
+     "titre": "Russia’s Vologda Region Cuts Election Funding as Military Procurement Spending Nearly Doubles - UNITED24 Media",
+     "source": "UNITED24 Media",
+     "date": "Fri, 18 Dec 2026 11:26:36 GMT"
     },
     {
-     "titre": "Ukraine strikes key bridge that connects Russia with Crimea - Al Jazeera",
-     "source": "Al Jazeera",
-     "date": "Fri, 18 Dec 2026 10:41:15 GMT"
+     "titre": "Russia vs Europe: is the confrontation escalating? - eurotopics.net",
+     "source": "eurotopics.net",
+     "date": "Fri, 18 Dec 2026 11:26:17 GMT"
     },
     {
-     "titre": "Russian attacks kill 5, injure at least 46 across Ukraine over past day as Zaporizhzhia Oblast reports 20 wounded, including children - The Kyiv Independent",
-     "source": "The Kyiv Independent",
-     "date": "Fri, 18 Dec 2026 10:38:54 GMT"
+     "titre": "Former German chancellor Schroeder leaves Russian company board after EU sanctions - Reuters",
+     "source": "Reuters",
+     "date": "Fri, 18 Dec 2026 11:16:51 GMT"
     },
     {
-     "titre": "EU Court of Justice confirms sanctions against Russian businessmen Aven and Fridman - INSIGHT EU MONITORING",
-     "source": "INSIGHT EU MONITORING",
-     "date": "Fri, 18 Dec 2026 10:33:44 GMT"
+     "titre": "All Ukraine Wants for Christmas Is Weapons - Foreign Policy",
+     "source": "Foreign Policy",
+     "date": "Fri, 18 Dec 2026 11:09:20 GMT"
     }
    ],
    "source": "Google News"
@@ -109,15 +109,25 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 1.31,
+   "pic_couverture": 1.41,
    "reference": "7 j",
-   "titres_6h": 13,
+   "titres_6h": 14,
    "titres_24h": 60,
-   "escalade": 4,
+   "escalade": 6,
    "apaisement": 1,
-   "ton": 0.14,
+   "ton": 0.21,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Russia vs Europe: is the confrontation escalating? - eurotopics.net",
+     "source": "eurotopics.net",
+     "date": "Fri, 18 Dec 2026 11:26:17 GMT"
+    },
+    {
+     "titre": "Tallinn tests walkie-talkie communication for crisis situations - Baltic News Network",
+     "source": "Baltic News Network",
+     "date": "Fri, 18 Dec 2026 11:24:39 GMT"
+    },
     {
      "titre": "Preview 2027: Europe must be selective with support for clean industry – Bruegel - Clean Energy Wire",
      "source": "Clean Energy Wire",
@@ -127,16 +137,6 @@
      "titre": "Germany is emerging from a multiyear slump, says Bundesbank - Financial Times",
      "source": "Financial Times",
      "date": "Fri, 18 Dec 2026 10:00:07 GMT"
-    },
-    {
-     "titre": "'Offered a job, not a war': Southeast Asians duped into Russia's fight - The Edge Malaysia",
-     "source": "The Edge Malaysia",
-     "date": "Fri, 18 Dec 2026 09:29:32 GMT"
-    },
-    {
-     "titre": "Hormuz crisis to push global coal demand to record high - Pajhwok Afghan News",
-     "source": "Pajhwok Afghan News",
-     "date": "Fri, 18 Dec 2026 09:18:33 GMT"
     }
    ],
    "source": "Google News"
@@ -144,34 +144,34 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.66,
+   "pic_couverture": 1.71,
    "reference": "7 j",
-   "titres_6h": 38,
-   "titres_24h": 98,
-   "escalade": 13,
-   "apaisement": 8,
-   "ton": 0.09,
+   "titres_6h": 39,
+   "titres_24h": 97,
+   "escalade": 11,
+   "apaisement": 9,
+   "ton": 0.04,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Block agrees to $964M DOJ deal over Cash App AML failures - Cryptonews",
-     "source": "Cryptonews",
-     "date": "Fri, 18 Dec 2026 10:43:45 GMT"
+     "titre": "Japan's ruling parties propose easing tax reporting for trust-type stablecoins, paving the way for open onchain circulation - The Block",
+     "source": "The Block",
+     "date": "Fri, 18 Dec 2026 11:17:00 GMT"
     },
     {
-     "titre": "KuCoin CEO vows court fight over EU ban, cites denied due process - Cryptopolitan",
-     "source": "Cryptopolitan",
-     "date": "Fri, 18 Dec 2026 10:22:45 GMT"
+     "titre": "Crypto ETFs Could See Zero Net Inflows in 2027 as Encryption Risks Loom, Citi Says - FinanceFeeds",
+     "source": "FinanceFeeds",
+     "date": "Fri, 18 Dec 2026 11:11:11 GMT"
     },
     {
-     "titre": "JPMorgan Stock Forecast 2027: Could AI Agents Drive the Bank's Next Wave of Growth? - CryptoRank",
-     "source": "CryptoRank",
-     "date": "Fri, 18 Dec 2026 10:14:51 GMT"
+     "titre": "Bitcoin rebounds amid a better risk sentiment, but the Fed remains a bigger problem - investingLive",
+     "source": "investingLive",
+     "date": "Fri, 18 Dec 2026 11:06:38 GMT"
     },
     {
-     "titre": "KuCoin faces EU transaction ban as customers race against January 7 withdrawal deadline - CryptoSlate",
-     "source": "CryptoSlate",
-     "date": "Fri, 18 Dec 2026 10:00:01 GMT"
+     "titre": "Bitcoin Rebounds to $44,000 but Fear Index Stuck at 6 as ETF Outflows Hamper Recovery - BigGo Finance",
+     "source": "BigGo Finance",
+     "date": "Fri, 18 Dec 2026 10:55:00 GMT"
     }
    ],
    "source": "Google News"
@@ -179,15 +179,20 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.73,
+   "pic_couverture": 0.97,
    "reference": "7 j",
-   "titres_6h": 6,
-   "titres_24h": 48,
-   "escalade": 10,
+   "titres_6h": 8,
+   "titres_24h": 52,
+   "escalade": 11,
    "apaisement": 4,
-   "ton": 0.33,
+   "ton": 0.41,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Former German chancellor Schroeder leaves Russian company board after EU sanctions - Reuters",
+     "source": "Reuters",
+     "date": "Fri, 18 Dec 2026 11:16:51 GMT"
+    },
     {
      "titre": "Iran's $5.8 billion 'gold trade': How Tehran worked around US sanctions - The Times of India",
      "source": "The Times of India",
@@ -199,14 +204,9 @@
      "date": "Fri, 18 Dec 2026 09:19:16 GMT"
     },
     {
-     "titre": "US in talks with China to resume crude oil exports to Chinese refineries - Nairametrics",
-     "source": "Nairametrics",
-     "date": "Fri, 18 Dec 2026 07:12:08 GMT"
-    },
-    {
-     "titre": "'Go Easy on Export Controls on China to Avoid a Trade War': China’s Influence Laid Bare in U.S. Infighting - 뉴스1",
-     "source": "뉴스1",
-     "date": "Fri, 18 Dec 2026 06:53:12 GMT"
+     "titre": "US, China in early talks to resume crude oil trade for refining - Profit by Pakistan Today",
+     "source": "Profit by Pakistan Today",
+     "date": "Fri, 18 Dec 2026 07:34:22 GMT"
     }
    ],
    "source": "Google News"
@@ -214,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1796986861368,
-    "c6": 16
-   },
    {
     "t": 1796989564721,
     "c6": 19
@@ -1153,13 +1149,13 @@
    {
     "t": 1797591079408,
     "c6": 23
+   },
+   {
+    "t": 1797593776017,
+    "c6": 24
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1796986861368,
-    "c6": 13
-   },
    {
     "t": 1796989564721,
     "c6": 13
@@ -2095,13 +2091,13 @@
    {
     "t": 1797591079408,
     "c6": 10
+   },
+   {
+    "t": 1797593776017,
+    "c6": 10
    }
   ],
   "EURUSD": [
-   {
-    "t": 1796986861368,
-    "c6": 34
-   },
    {
     "t": 1796989564721,
     "c6": 33
@@ -3037,13 +3033,13 @@
    {
     "t": 1797591079408,
     "c6": 41
+   },
+   {
+    "t": 1797593776017,
+    "c6": 47
    }
   ],
   "GER40": [
-   {
-    "t": 1796986861368,
-    "c6": 12
-   },
    {
     "t": 1796989564721,
     "c6": 13
@@ -3979,13 +3975,13 @@
    {
     "t": 1797591079408,
     "c6": 13
+   },
+   {
+    "t": 1797593776017,
+    "c6": 14
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1796986861368,
-    "c6": 30
-   },
    {
     "t": 1796989564721,
     "c6": 24
@@ -4921,13 +4917,13 @@
    {
     "t": 1797591079408,
     "c6": 38
+   },
+   {
+    "t": 1797593776017,
+    "c6": 39
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1796986861368,
-    "c6": 12
-   },
    {
     "t": 1796989564721,
     "c6": 13
@@ -5863,6 +5859,10 @@
    {
     "t": 1797591079408,
     "c6": 6
+   },
+   {
+    "t": 1797593776017,
+    "c6": 8
    }
   ]
  }
