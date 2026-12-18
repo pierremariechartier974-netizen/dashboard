@@ -2,56 +2,6 @@
  "ouverts": [
   {
    "reprise": false,
-   "id": "GER40|-1|25111.6|1797495325045",
-   "symbole": "GER40",
-   "epic": "DE40",
-   "sens": "VENTE",
-   "dir": -1,
-   "t": 1797495418642,
-   "e": 25175,
-   "sl": 25272.530000000002,
-   "stop": 25173.02,
-   "R": 97.53000000000247,
-   "cibles": [
-    24954.2,
-    24890.5,
-    24773.8
-   ],
-   "k": 0,
-   "gestion": "normale",
-   "be": true,
-   "maxFav": 1.7584333025735226,
-   "fin": 1797754618642,
-   "jambes": [
-    {
-     "nom": "TP1",
-     "taille": 1.142,
-     "tp": 24973.9,
-     "dealId": "00000000-7b7b-12a6-04a5-24780055311e",
-     "niveau": 25175,
-     "garanti": true,
-     "ferme": 1797516009428,
-     "sortie": 25060.4
-    },
-    {
-     "nom": "reste",
-     "taille": 3.429,
-     "tp": 24773.8,
-     "dealId": "00000000-7b7b-12de-04a5-24780055311e",
-     "niveau": 25172.5,
-     "garanti": true
-    }
-   ],
-   "risque": 486.04,
-   "zone": [
-    25111.6,
-    25257.9
-   ],
-   "raisons": [],
-   "kz_tp1": true
-  },
-  {
-   "reprise": false,
    "id": "XAUUSD|-1|3691.52|1797539123534",
    "symbole": "XAUUSD",
    "epic": "GOLD",
@@ -73,7 +23,7 @@
    "k": 0,
    "gestion": "normale",
    "be": true,
-   "maxFav": 1.805838424983031,
+   "maxFav": 2.0992144311900054,
    "fin": 1797798353466,
    "jambes": [
     {
@@ -82,7 +32,9 @@
      "tp": 3668.49,
      "dealId": "00000000-7bde-f041-04a5-24780055311e",
      "niveau": 3709.64,
-     "garanti": true
+     "garanti": true,
+     "ferme": 1797578660716,
+     "sortie": 3668.49
     },
     {
      "nom": "reste",
@@ -100,7 +52,8 @@
    ],
    "raisons": [
     "contre EMA200 H1"
-   ]
+   ],
+   "kz_tp1": true
   }
  ],
  "zones": {
