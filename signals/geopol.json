@@ -1,13 +1,13 @@
 {
- "le": 1797619894363,
+ "le": 1797622590495,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 1.04,
+   "pic_couverture": 0.86,
    "reference": "7 j",
-   "titres_6h": 17,
-   "titres_24h": 97,
+   "titres_6h": 14,
+   "titres_24h": 96,
    "escalade": 28,
    "apaisement": 2,
    "ton": 0.58,
@@ -39,12 +39,12 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.7,
+   "pic_couverture": 0.93,
    "reference": "7 j",
-   "titres_6h": 6,
+   "titres_6h": 8,
    "titres_24h": 37,
-   "escalade": 9,
-   "apaisement": 3,
+   "escalade": 8,
+   "apaisement": 2,
    "ton": 0.25,
    "sens_probable": 0,
    "titres": [
@@ -52,6 +52,11 @@
      "titre": "Turkey supplied 75 percent of Iran’s gold imports in war’s first 6 months: report - Turkish Minute",
      "source": "Turkish Minute",
      "date": "Fri, 18 Dec 2026 17:09:20 GMT"
+    },
+    {
+     "titre": "NYT: How Iran Uses Gold as Money - Howl.link",
+     "source": "Howl.link",
+     "date": "Fri, 18 Dec 2026 17:02:06 GMT"
     },
     {
      "titre": "Ukraine targets WMIB gold - IIHF",
@@ -62,11 +67,6 @@
      "titre": "Gold Loan Defaults Nearly Double in Five Months as Outstanding Loans Hit â‚¹22.5 Lakh Crore - LiveChennai",
      "source": "LiveChennai",
      "date": "Fri, 18 Dec 2026 16:00:37 GMT"
-    },
-    {
-     "titre": "The US-South Korean civil nuclear alliance - Atlantic Council",
-     "source": "Atlantic Council",
-     "date": "Fri, 18 Dec 2026 15:32:00 GMT"
     }
    ],
    "source": "Google News"
@@ -74,13 +74,13 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.55,
+   "pic_couverture": 1.32,
    "reference": "7 j",
-   "titres_6h": 53,
-   "titres_24h": 86,
-   "escalade": 53,
-   "apaisement": 11,
-   "ton": 0.53,
+   "titres_6h": 45,
+   "titres_24h": 83,
+   "escalade": 49,
+   "apaisement": 10,
+   "ton": 0.52,
    "sens_probable": 0,
    "titres": [
     {
@@ -99,44 +99,44 @@
      "date": "Fri, 18 Dec 2026 18:37:26 GMT"
     },
     {
-     "titre": "Russia's games at women's water polo World Cup in Portugal canceled over EU sanctions - Times West Virginian",
-     "source": "Times West Virginian",
-     "date": "Fri, 18 Dec 2026 18:15:00 GMT"
+     "titre": "Ukraine strikes Crimea’s Kerch Bridge again as Zelenskyy urges an extended ceasefire - AP News",
+     "source": "AP News",
+     "date": "Fri, 18 Dec 2026 18:17:00 GMT"
     }
    ],
    "source": "Google News"
   },
   "GER40": {
    "nom": "DAX",
-   "niveau": "normal",
-   "pic_couverture": 1.55,
+   "niveau": "élevé",
+   "pic_couverture": 1.86,
    "reference": "7 j",
-   "titres_6h": 15,
-   "titres_24h": 55,
+   "titres_6h": 18,
+   "titres_24h": 58,
    "escalade": 11,
-   "apaisement": 3,
-   "ton": 0.22,
-   "sens_probable": 0,
+   "apaisement": 2,
+   "ton": 0.23,
+   "sens_probable": -1,
    "titres": [
+    {
+     "titre": "Egypt, Italy Discuss Regional Escalation, Energy Cooperation and Key International Crises - Sada Elbalad English",
+     "source": "Sada Elbalad English",
+     "date": "Fri, 18 Dec 2026 19:09:12 GMT"
+    },
+    {
+     "titre": "The Grand Show - Greater Kashmir",
+     "source": "Greater Kashmir",
+     "date": "Fri, 18 Dec 2026 18:58:37 GMT"
+    },
+    {
+     "titre": "France and Italy save electricity through long-term strategies: How a ruling party MP used them to justify Kosovo's energy crisis - Nacionale",
+     "source": "Nacionale",
+     "date": "Fri, 18 Dec 2026 18:49:04 GMT"
+    },
     {
      "titre": "Energy crisis looms for Central Asia - Eurasianet",
      "source": "Eurasianet",
      "date": "Fri, 18 Dec 2026 18:24:52 GMT"
-    },
-    {
-     "titre": "Watch: Zelensky Urges India To push For Ceasefire With Russia And Black Sea Reopening - Livemint",
-     "source": "Livemint",
-     "date": "Fri, 18 Dec 2026 18:19:10 GMT"
-    },
-    {
-     "titre": "Putin Vows To Beef Up Russia’s NATO Border Amid Questions Over Troops - Newsweek",
-     "source": "Newsweek",
-     "date": "Fri, 18 Dec 2026 18:12:00 GMT"
-    },
-    {
-     "titre": "How Moscow and Washington Got Ukraine Wrong in 1991—and Why Nothing Has Changed - Newsweek",
-     "source": "Newsweek",
-     "date": "Fri, 18 Dec 2026 17:37:00 GMT"
     }
    ],
    "source": "Google News"
@@ -144,15 +144,20 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "élevé",
-   "pic_couverture": 2.01,
+   "pic_couverture": 1.87,
    "reference": "7 j",
-   "titres_6h": 46,
+   "titres_6h": 43,
    "titres_24h": 99,
-   "escalade": 15,
-   "apaisement": 5,
-   "ton": 0.13,
+   "escalade": 18,
+   "apaisement": 4,
+   "ton": 0.17,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "$89.4 Million Exits Bitcoin ETFs, While Ethereum Funds See Inflows - Cryptonews.net",
+     "source": "Cryptonews.net",
+     "date": "Fri, 18 Dec 2026 19:03:21 GMT"
+    },
     {
      "titre": "SEC Staff Says Some Crypto Lending Pools Fall Outside Securities Laws - PYMNTS.com",
      "source": "PYMNTS.com",
@@ -164,14 +169,9 @@
      "date": "Fri, 18 Dec 2026 18:40:46 GMT"
     },
     {
-     "titre": "Coinbase claims no SSNs were accessed in Au10tix breach - CryptoRank",
-     "source": "CryptoRank",
-     "date": "Fri, 18 Dec 2026 18:29:30 GMT"
-    },
-    {
-     "titre": "Bitcoin Price Near $45K as JPMorgan Flags Record Bearish Bets - FinanceFeeds",
-     "source": "FinanceFeeds",
-     "date": "Fri, 18 Dec 2026 18:24:50 GMT"
+     "titre": "EU Hits Kyrgyzstan With First Country-Wide Crypto Ban - Bitcoin News",
+     "source": "Bitcoin News",
+     "date": "Fri, 18 Dec 2026 18:30:00 GMT"
     }
    ],
    "source": "Google News"
@@ -179,15 +179,20 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.61,
+   "pic_couverture": 0.73,
    "reference": "7 j",
-   "titres_6h": 5,
-   "titres_24h": 50,
-   "escalade": 9,
+   "titres_6h": 6,
+   "titres_24h": 46,
+   "escalade": 7,
    "apaisement": 5,
-   "ton": 0.27,
+   "ton": 0.14,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Los Angeles container port set to break volume record after US-China trade truce - KELO-AM",
+     "source": "KELO-AM",
+     "date": "Fri, 18 Dec 2026 19:34:34 GMT"
+    },
     {
      "titre": "Geely's new Belgium plant: a way around EV tariffs - Investor Junkie",
      "source": "Investor Junkie",
@@ -199,14 +204,9 @@
      "date": "Fri, 18 Dec 2026 15:47:17 GMT"
     },
     {
-     "titre": "US shot itself in the foot, says Zhou Xiaochuan, as China taps geopolitical turmoil to expand yuan’s global role: Analysis - 联合早报",
-     "source": "联合早报",
-     "date": "Fri, 18 Dec 2026 13:53:15 GMT"
-    },
-    {
-     "titre": "Russia thrown out of women’s World Cup event after EU sanctions - Sportstar",
-     "source": "Sportstar",
-     "date": "Fri, 18 Dec 2026 13:41:46 GMT"
+     "titre": "Opinion - Globalization is thriving, but China’s manufacturing dominance is a concern - AOL.com",
+     "source": "AOL.com",
+     "date": "Fri, 18 Dec 2026 15:18:19 GMT"
     }
    ],
    "source": "Google News"
@@ -214,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797016456781,
-    "c6": 17
-   },
    {
     "t": 1797018976654,
     "c6": 21
@@ -1153,13 +1149,13 @@
    {
     "t": 1797619894363,
     "c6": 17
+   },
+   {
+    "t": 1797622590495,
+    "c6": 14
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797016456781,
-    "c6": 13
-   },
    {
     "t": 1797018976654,
     "c6": 10
@@ -2095,13 +2091,13 @@
    {
     "t": 1797619894363,
     "c6": 6
+   },
+   {
+    "t": 1797622590495,
+    "c6": 8
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797016456781,
-    "c6": 70
-   },
    {
     "t": 1797018976654,
     "c6": 73
@@ -3037,13 +3033,13 @@
    {
     "t": 1797619894363,
     "c6": 53
+   },
+   {
+    "t": 1797622590495,
+    "c6": 45
    }
   ],
   "GER40": [
-   {
-    "t": 1797016456781,
-    "c6": 13
-   },
    {
     "t": 1797018976654,
     "c6": 11
@@ -3979,13 +3975,13 @@
    {
     "t": 1797619894363,
     "c6": 15
+   },
+   {
+    "t": 1797622590495,
+    "c6": 18
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797016456781,
-    "c6": 37
-   },
    {
     "t": 1797018976654,
     "c6": 34
@@ -4921,13 +4917,13 @@
    {
     "t": 1797619894363,
     "c6": 46
+   },
+   {
+    "t": 1797622590495,
+    "c6": 43
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797016456781,
-    "c6": 10
-   },
    {
     "t": 1797018976654,
     "c6": 13
@@ -5863,6 +5859,10 @@
    {
     "t": 1797619894363,
     "c6": 5
+   },
+   {
+    "t": 1797622590495,
+    "c6": 6
    }
   ]
  }
