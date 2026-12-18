@@ -1,18 +1,28 @@
 {
- "le": 1797580269561,
+ "le": 1797582981394,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.93,
+   "pic_couverture": 0.87,
    "reference": "7 j",
-   "titres_6h": 15,
-   "titres_24h": 97,
+   "titres_6h": 14,
+   "titres_24h": 96,
    "escalade": 25,
-   "apaisement": 3,
-   "ton": 0.61,
+   "apaisement": 5,
+   "ton": 0.54,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Oil Rises Over 5% Amid Strait of Hormuz Tanker Attacks - grafa.com",
+     "source": "grafa.com",
+     "date": "Fri, 18 Dec 2026 08:10:02 GMT"
+    },
+    {
+     "titre": "All 15 Indian seafarers safe after oil tanker targeted in Strait of Hormuz attack: Shipping Minister Sonowal - ANI News",
+     "source": "ANI News",
+     "date": "Fri, 18 Dec 2026 08:05:00 GMT"
+    },
     {
      "titre": "Iran: Oil tankers catch fire after hitting mines in Hormuz - L'Unione Sarda",
      "source": "L'Unione Sarda",
@@ -22,16 +32,6 @@
      "titre": "Iran sees no serious US negotiations as tanker strikes intensify - The Arab Weekly",
      "source": "The Arab Weekly",
      "date": "Fri, 18 Dec 2026 06:58:40 GMT"
-    },
-    {
-     "titre": "Iran vows heightened surveillance of ship-to-ship oil transfers in Hormuz - The New Region",
-     "source": "The New Region",
-     "date": "Fri, 18 Dec 2026 06:32:26 GMT"
-    },
-    {
-     "titre": "Iran attacks record eight oil tankers in Strait of Hormuz in 24 ho - Views Bangladesh",
-     "source": "Views Bangladesh",
-     "date": "Fri, 18 Dec 2026 06:29:29 GMT"
     }
    ],
    "source": "Google News"
@@ -39,20 +39,15 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.57,
+   "pic_couverture": 0.23,
    "reference": "7 j",
-   "titres_6h": 5,
-   "titres_24h": 42,
-   "escalade": 7,
+   "titres_6h": 2,
+   "titres_24h": 41,
+   "escalade": 8,
    "apaisement": 0,
-   "ton": 0.54,
+   "ton": 0.62,
    "sens_probable": 0,
    "titres": [
-    {
-     "titre": "Ports, gold and power: Inside the UAE’s expanding role in Africa - Hiiraan Online",
-     "source": "Hiiraan Online",
-     "date": "Fri, 18 Dec 2026 07:12:06 GMT"
-    },
     {
      "titre": "Behind China's renewed push to turn geopolitical turmoil into yuan gains - Reuters",
      "source": "Reuters",
@@ -61,12 +56,17 @@
     {
      "titre": "Iran uses billions of dollars in gold to bypass US sanctions and counter Trump's economic pressure - Hiru News",
      "source": "Hiru News",
-     "date": "Fri, 18 Dec 2026 05:57:22 GMT"
+     "date": "Fri, 18 Dec 2026 06:02:16 GMT"
     },
     {
      "titre": "How Tehran Traded Billions in Bullion to Sidestep Western Financial Embargoes - azat.tv",
      "source": "azat.tv",
      "date": "Fri, 18 Dec 2026 02:30:00 GMT"
+    },
+    {
+     "titre": "Iran taps $9 billion in gold to withstand US sanctions - Mining.com.au",
+     "source": "Mining.com.au",
+     "date": "Fri, 18 Dec 2026 02:29:24 GMT"
     }
    ],
    "source": "Google News"
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.46,
+   "pic_couverture": 0.6,
    "reference": "7 j",
-   "titres_6h": 16,
-   "titres_24h": 98,
-   "escalade": 26,
-   "apaisement": 3,
-   "ton": 0.55,
+   "titres_6h": 21,
+   "titres_24h": 100,
+   "escalade": 30,
+   "apaisement": 4,
+   "ton": 0.58,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Japan’s biggest postwar military buildup reaches factories and homes - The Mighty 790 KFGO",
-     "source": "The Mighty 790 KFGO",
-     "date": "Fri, 18 Dec 2026 07:50:22 GMT"
+     "titre": "Ukraine brings 1,002 soldiers home in largest exchange of war as holiday ceasefire takes shape - The Ukrainian Weekly",
+     "source": "The Ukrainian Weekly",
+     "date": "Fri, 18 Dec 2026 08:27:47 GMT"
     },
     {
-     "titre": "1759 Days of russia-Ukraine War – russian Casualties in Ukraine - Defense Express",
-     "source": "Defense Express",
-     "date": "Fri, 18 Dec 2026 07:24:41 GMT"
+     "titre": "Five updates from the Ukraine-Russia war as Crimean Bridge is struck again - The Independent",
+     "source": "The Independent",
+     "date": "Fri, 18 Dec 2026 08:20:00 GMT"
     },
     {
-     "titre": "General Staff: Russia has lost 1,693,039 troops in Ukraine since Feb. 24, 2022 - The Kyiv Independent",
-     "source": "The Kyiv Independent",
-     "date": "Fri, 18 Dec 2026 07:15:39 GMT"
+     "titre": "Ukraine News Today: Breaking Updates & Live Coverage - December 18, 2026 from Kyiv Post - Kyiv Post",
+     "source": "Kyiv Post",
+     "date": "Fri, 18 Dec 2026 08:01:57 GMT"
     },
     {
-     "titre": "3 killed, 13 injured in Russia-Ukraine overnight strikes - Anadolu Ajansı",
-     "source": "Anadolu Ajansı",
-     "date": "Fri, 18 Dec 2026 07:04:35 GMT"
+     "titre": "KuCoin Rejects EU Transaction Ban Under 22nd Russia Sanctions Package, Plans Legal Challenge - FinanceFeeds",
+     "source": "FinanceFeeds",
+     "date": "Fri, 18 Dec 2026 07:55:40 GMT"
     }
    ],
    "source": "Google News"
@@ -112,12 +112,17 @@
    "pic_couverture": 1.0,
    "reference": "7 j",
    "titres_6h": 10,
-   "titres_24h": 55,
-   "escalade": 2,
-   "apaisement": 1,
-   "ton": 0.07,
+   "titres_24h": 57,
+   "escalade": 3,
+   "apaisement": 2,
+   "ton": 0.06,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Russia exploiting Britain’s military recruitment crisis to undermine confidence in UK’s ability to fight a war - www.lbc.co.uk",
+     "source": "www.lbc.co.uk",
+     "date": "Fri, 18 Dec 2026 08:24:34 GMT"
+    },
     {
      "titre": "Handmade, high-end — and barely hanging on. How Ukraine's independent brands try to survive wartime economy - The Kyiv Independent",
      "source": "The Kyiv Independent",
@@ -132,11 +137,6 @@
      "titre": "Revolt against Trump, the crisis in Ukraine, and the Kremlin's secret war: where these changes are leading - LIGA.net",
      "source": "LIGA.net",
      "date": "Fri, 18 Dec 2026 06:16:18 GMT"
-    },
-    {
-     "titre": "Europe funds Ukraine’s mobilization crisis - BLiTZ - Fears None But God",
-     "source": "BLiTZ - Fears None But God",
-     "date": "Fri, 18 Dec 2026 05:30:27 GMT"
     }
    ],
    "source": "Google News"
@@ -144,15 +144,25 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.93,
+   "pic_couverture": 0.92,
    "reference": "7 j",
    "titres_6h": 21,
    "titres_24h": 97,
-   "escalade": 14,
+   "escalade": 13,
    "apaisement": 5,
-   "ton": 0.19,
+   "ton": 0.17,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Mercado Bitcoin Resumes Cryptocurrency Withdrawals After Hack - ForkLog",
+     "source": "ForkLog",
+     "date": "Fri, 18 Dec 2026 08:00:00 GMT"
+    },
+    {
+     "titre": "Analysts Set Nike Inc Stock Price Target for 2027 Amid Broader Declining Sales - CryptoRank",
+     "source": "CryptoRank",
+     "date": "Fri, 18 Dec 2026 07:58:56 GMT"
+    },
     {
      "titre": "Crypto Markets Today: Ether leads as SEC clarifies DeFi lending pools - TechBullion",
      "source": "TechBullion",
@@ -162,16 +172,6 @@
      "titre": "Bitcoin Slips While Ether and Altcoins Advance as ETF Outflows Top $1 Billion - BigGo Finance",
      "source": "BigGo Finance",
      "date": "Fri, 18 Dec 2026 07:29:40 GMT"
-    },
-    {
-     "titre": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K - TradingView",
-     "source": "TradingView",
-     "date": "Fri, 18 Dec 2026 07:24:00 GMT"
-    },
-    {
-     "titre": "David Schwartz Responds to XRP Influencer’s Controversial Advice to Quit Working - CryptoRank",
-     "source": "CryptoRank",
-     "date": "Fri, 18 Dec 2026 07:07:29 GMT"
     }
    ],
    "source": "Google News"
@@ -183,15 +183,20 @@
    "reference": "7 j",
    "titres_6h": 7,
    "titres_24h": 49,
-   "escalade": 11,
+   "escalade": 12,
    "apaisement": 5,
-   "ton": 0.3,
+   "ton": 0.33,
    "sens_probable": 0,
    "titres": [
     {
      "titre": "Could US lamb tariffs knock $2 a kilogram off Australian prices? - Farm Online",
      "source": "Farm Online",
      "date": "Fri, 18 Dec 2026 06:10:10 GMT"
+    },
+    {
+     "titre": "Claims possibility of China trade war risked security of US AI chips - The Australian",
+     "source": "The Australian",
+     "date": "Fri, 18 Dec 2026 05:48:45 GMT"
     },
     {
      "titre": "EU adopts 22nd sanctions package against Russia, extends economic restrictions through 2029 - 巴士的報",
@@ -202,11 +207,6 @@
      "titre": "More than just chips and tariffs: PM Wong says S'pore's ties with US and China 'in good shape' - The Straits Times",
      "source": "The Straits Times",
      "date": "Fri, 18 Dec 2026 04:14:53 GMT"
-    },
-    {
-     "titre": "Democrats join Republicans to demand escalation against China in Lutnick hearing - World Socialist Web Site",
-     "source": "World Socialist Web Site",
-     "date": "Fri, 18 Dec 2026 04:11:21 GMT"
     }
    ],
    "source": "Google News"
@@ -214,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1796976067575,
-    "c6": 0
-   },
    {
     "t": 1796978772352,
     "c6": 9
@@ -1149,13 +1145,13 @@
    {
     "t": 1797580269561,
     "c6": 15
+   },
+   {
+    "t": 1797582981394,
+    "c6": 14
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1796976067575,
-    "c6": 10
-   },
    {
     "t": 1796978772352,
     "c6": 11
@@ -2087,13 +2083,13 @@
    {
     "t": 1797580269561,
     "c6": 5
+   },
+   {
+    "t": 1797582981394,
+    "c6": 2
    }
   ],
   "EURUSD": [
-   {
-    "t": 1796976067575,
-    "c6": 19
-   },
    {
     "t": 1796978772352,
     "c6": 0
@@ -3025,13 +3021,13 @@
    {
     "t": 1797580269561,
     "c6": 16
+   },
+   {
+    "t": 1797582981394,
+    "c6": 21
    }
   ],
   "GER40": [
-   {
-    "t": 1796976067575,
-    "c6": 5
-   },
    {
     "t": 1796978772352,
     "c6": 6
@@ -3963,13 +3959,13 @@
    {
     "t": 1797580269561,
     "c6": 10
+   },
+   {
+    "t": 1797582981394,
+    "c6": 10
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1796976067575,
-    "c6": 17
-   },
    {
     "t": 1796978772352,
     "c6": 18
@@ -4901,13 +4897,13 @@
    {
     "t": 1797580269561,
     "c6": 21
+   },
+   {
+    "t": 1797582981394,
+    "c6": 21
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1796976067575,
-    "c6": 14
-   },
    {
     "t": 1796978772352,
     "c6": 14
@@ -5838,6 +5834,10 @@
    },
    {
     "t": 1797580269561,
+    "c6": 7
+   },
+   {
+    "t": 1797582981394,
     "c6": 7
    }
   ]
