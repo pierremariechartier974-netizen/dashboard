@@ -1,17 +1,17 @@
 {
- "le": 1797552677235,
+ "le": 1797555379124,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
-   "niveau": "élevé",
-   "pic_couverture": 1.85,
+   "niveau": "normal",
+   "pic_couverture": 1.25,
    "reference": "7 j",
-   "titres_6h": 28,
+   "titres_6h": 19,
    "titres_24h": 97,
-   "escalade": 39,
+   "escalade": 37,
    "apaisement": 3,
-   "ton": 0.59,
-   "sens_probable": 1,
+   "ton": 0.61,
+   "sens_probable": 0,
    "titres": [
     {
      "titre": "Crude Oil Prices Rise in Middle East, 17 Dec 2026 - CMB News",
@@ -39,48 +39,69 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 1.03,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 9,
+   "titres_24h": 44,
+   "escalade": 18,
+   "apaisement": 1,
+   "ton": 0.59,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Behind China's renewed push to turn geopolitical turmoil into yuan gains - Reuters",
+     "source": "Reuters",
+     "date": "Thu, 17 Dec 2026 23:44:15 GMT"
+    },
+    {
+     "titre": "Iran is moving billions in gold to stay afloat under US sanctions, blockade: report - New York Post",
+     "source": "New York Post",
+     "date": "Thu, 17 Dec 2026 22:57:00 GMT"
+    },
+    {
+     "titre": "Iran imported 65 tons of gold amid US sanctions - NewsBytes",
+     "source": "NewsBytes",
+     "date": "Thu, 17 Dec 2026 21:49:21 GMT"
+    },
+    {
+     "titre": "Iran secured billions in gold through export deals to counter pressures of US sanctions: Report | World News - Hindustan Times",
+     "source": "Hindustan Times",
+     "date": "Thu, 17 Dec 2026 21:33:29 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.12,
+   "pic_couverture": 0.92,
    "reference": "7 j",
-   "titres_6h": 38,
-   "titres_24h": 98,
-   "escalade": 58,
+   "titres_6h": 31,
+   "titres_24h": 96,
+   "escalade": 52,
    "apaisement": 5,
-   "ton": 0.65,
+   "ton": 0.64,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Ukraine war briefing: Russia to roll out more AI on battlefield, Putin says - The Guardian",
+     "source": "The Guardian",
+     "date": "Fri, 18 Dec 2026 00:46:00 GMT"
+    },
+    {
+     "titre": "EU Adopts 22nd Russia Sanctions Package Targeting Crypto Networks: 30 outlets compared - NewsCord",
+     "source": "NewsCord",
+     "date": "Fri, 18 Dec 2026 00:28:48 GMT"
+    },
+    {
+     "titre": "Commentary: Russia's nuclear gambit raises the stakes for US in Ukraine and beyond - Iowa Capital Dispatch",
+     "source": "Iowa Capital Dispatch",
+     "date": "Thu, 17 Dec 2026 23:58:04 GMT"
+    },
     {
      "titre": "OFAC Updates Russia Sanctions Licenses for Sakhalin-2 - Eurasia Business News",
      "source": "Eurasia Business News",
      "date": "Thu, 17 Dec 2026 23:27:02 GMT"
-    },
-    {
-     "titre": "Singaporean jailed 3½ years for joining Russia-Ukraine war after deserting NS - CNA",
-     "source": "CNA",
-     "date": "Thu, 17 Dec 2026 23:24:04 GMT"
-    },
-    {
-     "titre": "Ukraine's Zelenskiy Says European Response This Week Was Like First Day of the War - U.S. News & World Report",
-     "source": "U.S. News & World Report",
-     "date": "Thu, 17 Dec 2026 23:09:35 GMT"
-    },
-    {
-     "titre": "Ukraine News Today: Breaking Updates & Live Coverage - December 18, 2026 from Kyiv Post - Kyiv Post",
-     "source": "Kyiv Post",
-     "date": "Thu, 17 Dec 2026 23:05:51 GMT"
     }
    ],
    "source": "Google News"
@@ -91,16 +112,21 @@
    "pic_couverture": 0.41,
    "reference": "7 j",
    "titres_6h": 4,
-   "titres_24h": 54,
-   "escalade": 12,
+   "titres_24h": 56,
+   "escalade": 9,
    "apaisement": 1,
-   "ton": 0.41,
+   "ton": 0.33,
    "sens_probable": 0,
    "titres": [
     {
      "titre": "An uncertain winter: Kyiv braces for winter with heating and power at risk - The Journal",
      "source": "The Journal",
      "date": "Fri, 18 Dec 2026 00:06:00 GMT"
+    },
+    {
+     "titre": "Europe is speed-building an alternative to US-made Patriot batteries. Here's why - Stuff",
+     "source": "Stuff",
+     "date": "Thu, 17 Dec 2026 20:58:03 GMT"
     },
     {
      "titre": "Triple nightmare for Ukraine: Russian advance, US pressure, and EU funding crisis in 2027 - Bankingnews",
@@ -111,11 +137,6 @@
      "titre": "Five Countries Supplied Fuel to Russia in Circumvention of Sanctions — Foreign Ministry - UA.NEWS",
      "source": "UA.NEWS",
      "date": "Thu, 17 Dec 2026 18:57:11 GMT"
-    },
-    {
-     "titre": "Nordic Countries Plan 250-Plane Combined Air Force to Combat Russia Threat - Newsweek",
-     "source": "Newsweek",
-     "date": "Thu, 17 Dec 2026 18:41:00 GMT"
     }
    ],
    "source": "Google News"
@@ -123,34 +144,34 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.55,
+   "pic_couverture": 1.3,
    "reference": "7 j",
-   "titres_6h": 33,
-   "titres_24h": 97,
-   "escalade": 30,
+   "titres_6h": 28,
+   "titres_24h": 98,
+   "escalade": 29,
    "apaisement": 3,
-   "ton": 0.36,
+   "ton": 0.37,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "KuCoin challenges EU transaction ban as users face deadline - grafa.com",
+     "source": "grafa.com",
+     "date": "Fri, 18 Dec 2026 00:44:04 GMT"
+    },
+    {
+     "titre": "Wells Fargo Cuts Micron Stock Price Target for 12 Months by Over 38% - CryptoRank",
+     "source": "CryptoRank",
+     "date": "Fri, 18 Dec 2026 00:00:00 GMT"
+    },
+    {
+     "titre": "Bitcoin ETF Outflows Hit $1.06B as Holdings Sink to 19-Month Low - Bitcoin News",
+     "source": "Bitcoin News",
+     "date": "Thu, 17 Dec 2026 23:25:00 GMT"
+    },
     {
      "titre": "DOJ Hits Jack Dorsey's Block With $964 Million Criminal Resolution - Bitcoin News",
      "source": "Bitcoin News",
      "date": "Thu, 17 Dec 2026 23:15:20 GMT"
-    },
-    {
-     "titre": "Crypto Market Today, Dec. 17: Bitcoin Surges 4.5% as Ethereum Jumps Nearly 10% on Major SEC DeFi Development - Nasdaq",
-     "source": "Nasdaq",
-     "date": "Thu, 17 Dec 2026 23:04:00 GMT"
-    },
-    {
-     "titre": "SEC Staff Clarifies Securities Rules for Onchain Lending Pools, but Legal Risks Remain - Bitcoin News",
-     "source": "Bitcoin News",
-     "date": "Thu, 17 Dec 2026 23:00:12 GMT"
-    },
-    {
-     "titre": "Prediction: Could Bitcoin Fall to $25,000 Before It Reaches $100,000 Again? - 24/7 Wall St.",
-     "source": "24/7 Wall St.",
-     "date": "Thu, 17 Dec 2026 22:47:00 GMT"
     }
    ],
    "source": "Google News"
@@ -158,15 +179,20 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.71,
+   "pic_couverture": 0.83,
    "reference": "7 j",
-   "titres_6h": 6,
-   "titres_24h": 48,
-   "escalade": 11,
+   "titres_6h": 7,
+   "titres_24h": 47,
+   "escalade": 10,
    "apaisement": 4,
-   "ton": 0.39,
+   "ton": 0.35,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Trump Says He’ll Extend U.S.-China Trade Truce if They Reach the Right Deal - 파이낸셜뉴스",
+     "source": "파이낸셜뉴스",
+     "date": "Fri, 18 Dec 2026 00:23:27 GMT"
+    },
     {
      "titre": "EU seeks approval for Australia trade deal that could save exporters €1 billion a year - CEO Magazyn",
      "source": "CEO Magazyn",
@@ -181,11 +207,6 @@
      "titre": "Trump ties China trade truce extension to satisfactory deal - Chosunbiz",
      "source": "Chosunbiz",
      "date": "Thu, 17 Dec 2026 22:10:00 GMT"
-    },
-    {
-     "titre": "Lutnick’s Testimony Highlights How Nvidia Scandal Could Spark U.S.-China Trade War - Barron's",
-     "source": "Barron's",
-     "date": "Thu, 17 Dec 2026 22:07:00 GMT"
     }
    ],
    "source": "Google News"
@@ -1112,6 +1133,10 @@
    {
     "t": 1797552677235,
     "c6": 28
+   },
+   {
+    "t": 1797555379124,
+    "c6": 19
    }
   ],
   "XAUUSD": [
@@ -2034,6 +2059,10 @@
    {
     "t": 1797552677235,
     "c6": 0
+   },
+   {
+    "t": 1797555379124,
+    "c6": 9
    }
   ],
   "EURUSD": [
@@ -2956,6 +2985,10 @@
    {
     "t": 1797552677235,
     "c6": 38
+   },
+   {
+    "t": 1797555379124,
+    "c6": 31
    }
   ],
   "GER40": [
@@ -3877,6 +3910,10 @@
    },
    {
     "t": 1797552677235,
+    "c6": 4
+   },
+   {
+    "t": 1797555379124,
     "c6": 4
    }
   ],
@@ -4800,6 +4837,10 @@
    {
     "t": 1797552677235,
     "c6": 33
+   },
+   {
+    "t": 1797555379124,
+    "c6": 28
    }
   ],
   "AUDUSD": [
@@ -5722,6 +5763,10 @@
    {
     "t": 1797552677235,
     "c6": 6
+   },
+   {
+    "t": 1797555379124,
+    "c6": 7
    }
   ]
  }
