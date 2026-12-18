@@ -1,18 +1,23 @@
 {
- "le": 1797564098459,
+ "le": 1797566776002,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.77,
+   "pic_couverture": 0.57,
    "reference": "7 j",
-   "titres_6h": 12,
+   "titres_6h": 9,
    "titres_24h": 97,
-   "escalade": 30,
+   "escalade": 28,
    "apaisement": 1,
-   "ton": 0.62,
+   "ton": 0.66,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Russia hikes crude exports despite sanctions; little change in G7 tankers’ share - Cyprus Shipping News",
+     "source": "Cyprus Shipping News",
+     "date": "Fri, 18 Dec 2026 03:46:42 GMT"
+    },
     {
      "titre": "In Cuba, Solar Power Drive Accelerates In Face Of US Oil Blockade - Barron's",
      "source": "Barron's",
@@ -27,11 +32,6 @@
      "titre": "Iran hits 8 oil tankers across Middle East in 24 hours, highest daily toll since war began - The Times of India",
      "source": "The Times of India",
      "date": "Fri, 18 Dec 2026 01:06:00 GMT"
-    },
-    {
-     "titre": "Oil Prices Today: Brent Near $89 Despite Five Tanker Attacks, But 23 Million Barrels A Day Keep Supply Fears In Check - NDTV Profit",
-     "source": "NDTV Profit",
-     "date": "Fri, 18 Dec 2026 00:53:38 GMT"
     }
    ],
    "source": "Google News"
@@ -39,13 +39,13 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.03,
+   "pic_couverture": 0.57,
    "reference": "7 j",
-   "titres_6h": 9,
+   "titres_6h": 5,
    "titres_24h": 40,
-   "escalade": 15,
+   "escalade": 12,
    "apaisement": 1,
-   "ton": 0.54,
+   "ton": 0.5,
    "sens_probable": 0,
    "titres": [
     {
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.62,
+   "pic_couverture": 0.52,
    "reference": "7 j",
-   "titres_6h": 21,
-   "titres_24h": 97,
-   "escalade": 45,
-   "apaisement": 5,
-   "ton": 0.61,
+   "titres_6h": 18,
+   "titres_24h": 98,
+   "escalade": 44,
+   "apaisement": 3,
+   "ton": 0.63,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Explosions heard near Crimean Bridge as Ukraine reportedly targets key crossing again - The Kyiv Independent",
-     "source": "The Kyiv Independent",
-     "date": "Fri, 18 Dec 2026 02:01:12 GMT"
+     "titre": "Romania says it foiled multiple Russian-linked sabotage attempts - Al Jazeera",
+     "source": "Al Jazeera",
+     "date": "Fri, 18 Dec 2026 03:45:00 GMT"
+    },
+    {
+     "titre": "Are Thais being tricked into fighting Russia’s war? | The Signal EP 55 - Nation Thailand",
+     "source": "Nation Thailand",
+     "date": "Fri, 18 Dec 2026 03:15:00 GMT"
     },
     {
      "titre": "Foreign Affairs Council: Press remarks by High Representative Kaja Kallas upon arrival - EEAS",
      "source": "EEAS",
-     "date": "Fri, 18 Dec 2026 01:40:04 GMT"
+     "date": "Fri, 18 Dec 2026 02:23:08 GMT"
     },
     {
-     "titre": "Opinion | Wars, debt, inflation, the AI bubble. It could all come to a head in 2027 - South China Morning Post",
-     "source": "South China Morning Post",
-     "date": "Fri, 18 Dec 2026 01:30:08 GMT"
-    },
-    {
-     "titre": "Europe Has Extended Sanctions On Moscow Until 2029. Russia's Answer To Elon Musk's Starlink Is Now A Target. - International Business Times",
-     "source": "International Business Times",
-     "date": "Fri, 18 Dec 2026 01:26:01 GMT"
+     "titre": "Explosions heard near Crimean Bridge as Ukraine reportedly targets key crossing again - The Kyiv Independent",
+     "source": "The Kyiv Independent",
+     "date": "Fri, 18 Dec 2026 02:01:12 GMT"
     }
    ],
    "source": "Google News"
@@ -109,10 +109,10 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.51,
+   "pic_couverture": 0.4,
    "reference": "7 j",
-   "titres_6h": 5,
-   "titres_24h": 56,
+   "titres_6h": 4,
+   "titres_24h": 58,
    "escalade": 7,
    "apaisement": 0,
    "ton": 0.44,
@@ -144,34 +144,34 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.32,
+   "pic_couverture": 1.13,
    "reference": "7 j",
-   "titres_6h": 29,
+   "titres_6h": 25,
    "titres_24h": 95,
-   "escalade": 24,
+   "escalade": 21,
    "apaisement": 4,
-   "ton": 0.32,
+   "ton": 0.29,
    "sens_probable": 0,
    "titres": [
     {
+     "titre": "Bitcoin and Ethereum ETF Outflows Hit $294 Million: Will Crypto Prices Recover? - CryptoRank",
+     "source": "CryptoRank",
+     "date": "Fri, 18 Dec 2026 04:04:50 GMT"
+    },
+    {
+     "titre": "Another Popular Restaurant Chain Closes All Locations After 16 Years - CryptoRank",
+     "source": "CryptoRank",
+     "date": "Fri, 18 Dec 2026 04:04:47 GMT"
+    },
+    {
+     "titre": "Bitcoin Mining in 2027: Is Solo Mining a Viable Alternative to Mining Pools? - CryptoRank",
+     "source": "CryptoRank",
+     "date": "Fri, 18 Dec 2026 04:02:42 GMT"
+    },
+    {
      "titre": "Mercado Bitcoin Hack: Withdrawals Reopen After 45 Days - shattered.io",
      "source": "shattered.io",
-     "date": "Fri, 18 Dec 2026 03:17:59 GMT"
-    },
-    {
-     "titre": "Crypto thefts soar past $9bn to new high, researchers say - BBC",
-     "source": "BBC",
-     "date": "Fri, 18 Dec 2026 02:13:28 GMT"
-    },
-    {
-     "titre": "Bitcoin ETF short interest hits a record as quantum fears deepen, JPMorgan says - investingLive",
-     "source": "investingLive",
-     "date": "Fri, 18 Dec 2026 01:59:43 GMT"
-    },
-    {
-     "titre": "Solana Price Prediction as SOL Fast-Tracks Its Post-Quantum Upgrade - CryptoRank",
-     "source": "CryptoRank",
-     "date": "Fri, 18 Dec 2026 01:14:55 GMT"
+     "date": "Fri, 18 Dec 2026 03:17:53 GMT"
     }
    ],
    "source": "Google News"
@@ -183,11 +183,16 @@
    "reference": "7 j",
    "titres_6h": 10,
    "titres_24h": 46,
-   "escalade": 11,
+   "escalade": 12,
    "apaisement": 5,
-   "ton": 0.32,
+   "ton": 0.35,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Why the US-China rivalry is about more than tariffs - The Citizen",
+     "source": "The Citizen",
+     "date": "Fri, 18 Dec 2026 03:24:33 GMT"
+    },
     {
      "titre": "Belarusian president calls for normalized ties with EU, warns against escalation - China.org.cn",
      "source": "China.org.cn",
@@ -202,11 +207,6 @@
      "titre": "Trump Says He’ll Extend U.S.-China Trade Truce if They Reach the Right Deal - 파이낸셜뉴스",
      "source": "파이낸셜뉴스",
      "date": "Fri, 18 Dec 2026 00:23:27 GMT"
-    },
-    {
-     "titre": "EU seeks approval for Australia trade deal that could save exporters €1 billion a year - CEO Magazyn",
-     "source": "CEO Magazyn",
-     "date": "Thu, 17 Dec 2026 23:35:44 GMT"
     }
    ],
    "source": "Google News"
@@ -214,14 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1796960082721,
-    "c6": 3
-   },
-   {
-    "t": 1796960131163,
-    "c6": 14
-   },
    {
     "t": 1796962569815,
     "c6": 12
@@ -1153,17 +1145,13 @@
    {
     "t": 1797564098459,
     "c6": 12
+   },
+   {
+    "t": 1797566776002,
+    "c6": 9
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1796960082721,
-    "c6": 3
-   },
-   {
-    "t": 1796960131163,
-    "c6": 9
-   },
    {
     "t": 1796962569815,
     "c6": 10
@@ -2095,17 +2083,13 @@
    {
     "t": 1797564098459,
     "c6": 9
+   },
+   {
+    "t": 1797566776002,
+    "c6": 5
    }
   ],
   "EURUSD": [
-   {
-    "t": 1796960082721,
-    "c6": 4
-   },
-   {
-    "t": 1796960131163,
-    "c6": 13
-   },
    {
     "t": 1796962569815,
     "c6": 12
@@ -3037,17 +3021,13 @@
    {
     "t": 1797564098459,
     "c6": 21
+   },
+   {
+    "t": 1797566776002,
+    "c6": 18
    }
   ],
   "GER40": [
-   {
-    "t": 1796960082721,
-    "c6": 0
-   },
-   {
-    "t": 1796960131163,
-    "c6": 2
-   },
    {
     "t": 1796962569815,
     "c6": 3
@@ -3979,17 +3959,13 @@
    {
     "t": 1797564098459,
     "c6": 5
+   },
+   {
+    "t": 1797566776002,
+    "c6": 4
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1796960082721,
-    "c6": 3
-   },
-   {
-    "t": 1796960131163,
-    "c6": 17
-   },
    {
     "t": 1796962569815,
     "c6": 14
@@ -4921,17 +4897,13 @@
    {
     "t": 1797564098459,
     "c6": 29
+   },
+   {
+    "t": 1797566776002,
+    "c6": 25
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1796960082721,
-    "c6": 4
-   },
-   {
-    "t": 1796960131163,
-    "c6": 13
-   },
    {
     "t": 1796962569815,
     "c6": 12
@@ -5862,6 +5834,10 @@
    },
    {
     "t": 1797564098459,
+    "c6": 10
+   },
+   {
+    "t": 1797566776002,
     "c6": 10
    }
   ]
