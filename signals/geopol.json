@@ -1,18 +1,23 @@
 {
- "le": 1797614481132,
+ "le": 1797617193128,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 1.3,
+   "pic_couverture": 1.05,
    "reference": "7 j",
-   "titres_6h": 21,
-   "titres_24h": 97,
-   "escalade": 32,
-   "apaisement": 4,
-   "ton": 0.54,
+   "titres_6h": 17,
+   "titres_24h": 96,
+   "escalade": 28,
+   "apaisement": 3,
+   "ton": 0.53,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Iran hits eight oil tankers in biggest single-day assault on shipping since war began - The Independent",
+     "source": "The Independent",
+     "date": "Fri, 18 Dec 2026 17:35:00 GMT"
+    },
     {
      "titre": "U.S. military planning on Cuba follows a year of rising pressure - qz.com",
      "source": "qz.com",
@@ -27,11 +32,6 @@
      "titre": "Cuba Ramps Up Solar Power Push Amid US Oil Blockade - Deccan Chronicle",
      "source": "Deccan Chronicle",
      "date": "Fri, 18 Dec 2026 16:19:10 GMT"
-    },
-    {
-     "titre": "The US Oil Blockade Against Iran: Three Scenarios for Breaking the Siege and Changing the Balance of Pressure - Howl.link",
-     "source": "Howl.link",
-     "date": "Fri, 18 Dec 2026 16:14:41 GMT"
     }
    ],
    "source": "Google News"
@@ -39,29 +39,29 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.4,
+   "pic_couverture": 0.81,
    "reference": "7 j",
-   "titres_6h": 12,
-   "titres_24h": 43,
-   "escalade": 12,
+   "titres_6h": 7,
+   "titres_24h": 36,
+   "escalade": 8,
    "apaisement": 3,
-   "ton": 0.32,
+   "ton": 0.23,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Frontline Update: The Stories That Defined Our Year - Institute for War & Peace Reporting - IWPR",
-     "source": "Institute for War & Peace Reporting - IWPR",
-     "date": "Fri, 18 Dec 2026 16:33:19 GMT"
+     "titre": "Turkey supplied 75 percent of Iran’s gold imports in war’s first 6 months: report - Turkish Minute",
+     "source": "Turkish Minute",
+     "date": "Fri, 18 Dec 2026 17:09:20 GMT"
+    },
+    {
+     "titre": "Gold Loan Defaults Nearly Double in Five Months as Outstanding Loans Hit â‚¹22.5 Lakh Crore - LiveChennai",
+     "source": "LiveChennai",
+     "date": "Fri, 18 Dec 2026 16:00:37 GMT"
     },
     {
      "titre": "Keralam Home department sanctions prosecution of former TDB president A. Padmakumar in Sabarimala gold theft case - The Hindu",
      "source": "The Hindu",
      "date": "Fri, 18 Dec 2026 14:54:24 GMT"
-    },
-    {
-     "titre": "Prosecution sanction granted against A. Padmakumar, two former TDB members in Sabarimala gold theft case - The Statesman",
-     "source": "The Statesman",
-     "date": "Fri, 18 Dec 2026 14:49:00 GMT"
     },
     {
      "titre": "US shot itself in the foot, says Zhou Xiaochuan, as China taps geopolitical turmoil to expand yuan’s global role: Analysis - 联合早报",
@@ -74,50 +74,60 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.46,
+   "pic_couverture": 1.52,
    "reference": "7 j",
-   "titres_6h": 50,
-   "titres_24h": 83,
-   "escalade": 49,
-   "apaisement": 10,
-   "ton": 0.54,
+   "titres_6h": 52,
+   "titres_24h": 86,
+   "escalade": 51,
+   "apaisement": 9,
+   "ton": 0.55,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Russia's games at women's water polo World Cup in Portugal canceled over EU sanctions - Yahoo Sports",
-     "source": "Yahoo Sports",
-     "date": "Fri, 18 Dec 2026 17:09:06 GMT"
+     "titre": "Moscow enlists Southeast Asians for Ukraine war - Latest news from Azerbaijan",
+     "source": "Latest news from Azerbaijan",
+     "date": "Fri, 18 Dec 2026 17:49:16 GMT"
     },
     {
-     "titre": "Ukraine hopes to hold another prisoner exchange during holiday ceasefire – Zelensky - Ukrinform",
-     "source": "Ukrinform",
-     "date": "Fri, 18 Dec 2026 16:59:00 GMT"
+     "titre": "Ukraine is given a choice between surrender and death - The Kyiv Independent",
+     "source": "The Kyiv Independent",
+     "date": "Fri, 18 Dec 2026 17:40:01 GMT"
     },
     {
-     "titre": "Russian Women’s Team Tossed From Water Polo World Cup Event After EU Sanctions - The Moscow Times",
-     "source": "The Moscow Times",
-     "date": "Fri, 18 Dec 2026 16:50:16 GMT"
+     "titre": "EU forces board Russian shadow fleet tanker in Gulf of Aden - The Kyiv Independent",
+     "source": "The Kyiv Independent",
+     "date": "Fri, 18 Dec 2026 17:32:38 GMT"
     },
     {
-     "titre": "Poland warns cyberattacks could rise tenfold in 2027 amid ‘digital war’ with Russia - Anadolu Ajansı",
-     "source": "Anadolu Ajansı",
-     "date": "Fri, 18 Dec 2026 16:30:35 GMT"
+     "titre": "Russia's games at women's water polo World Cup in Portugal canceled over EU sanctions - Oskaloosa Herald",
+     "source": "Oskaloosa Herald",
+     "date": "Fri, 18 Dec 2026 17:09:07 GMT"
     }
    ],
    "source": "Google News"
   },
   "GER40": {
    "nom": "DAX",
-   "niveau": "élevé",
-   "pic_couverture": 1.97,
+   "niveau": "normal",
+   "pic_couverture": 1.76,
    "reference": "7 j",
-   "titres_6h": 19,
+   "titres_6h": 17,
    "titres_24h": 57,
    "escalade": 11,
    "apaisement": 2,
-   "ton": 0.26,
-   "sens_probable": -1,
+   "ton": 0.24,
+   "sens_probable": 0,
    "titres": [
+    {
+     "titre": "How Moscow and Washington Got Ukraine Wrong in 1991—and Why Nothing Has Changed - Newsweek",
+     "source": "Newsweek",
+     "date": "Fri, 18 Dec 2026 17:37:00 GMT"
+    },
+    {
+     "titre": "Japan announces record defence spending as it tells citizens to prepare for conflict - The Guardian",
+     "source": "The Guardian",
+     "date": "Fri, 18 Dec 2026 17:07:00 GMT"
+    },
     {
      "titre": "World War III fears rise as Ukraine and Iran conflicts connect, pulling in China and Europe - Bankingnews",
      "source": "Bankingnews",
@@ -127,22 +137,47 @@
      "titre": "Ukrainian soldiers freeze sperm so partners can have children - Radio Moldova",
      "source": "Radio Moldova",
      "date": "Fri, 18 Dec 2026 16:38:01 GMT"
-    },
-    {
-     "titre": "The 39-km narrow stretch that punched above its weight in India's oil story - The Economic Times",
-     "source": "The Economic Times",
-     "date": "Fri, 18 Dec 2026 16:35:59 GMT"
-    },
-    {
-     "titre": "Iran questions credibility of Berlin talks, says lasting peace requires condemnation of aggression - Tehran Times",
-     "source": "Tehran Times",
-     "date": "Fri, 18 Dec 2026 16:04:49 GMT"
     }
    ],
    "source": "Google News"
   },
   "BTCUSD": {
    "nom": "BTC",
+   "niveau": "élevé",
+   "pic_couverture": 1.97,
+   "reference": "7 j",
+   "titres_6h": 45,
+   "titres_24h": 98,
+   "escalade": 17,
+   "apaisement": 5,
+   "ton": 0.16,
+   "sens_probable": 0,
+   "titres": [
+    {
+     "titre": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high - TradingView",
+     "source": "TradingView",
+     "date": "Fri, 18 Dec 2026 17:40:44 GMT"
+    },
+    {
+     "titre": "Bitcoin Price Battles $46K Resistance as Crypto Liquidations Top $500 Million - Bitcoin News",
+     "source": "Bitcoin News",
+     "date": "Fri, 18 Dec 2026 17:32:06 GMT"
+    },
+    {
+     "titre": "Bets Against Bitcoin ETF IBIT Hit Record Highs, JPMorgan Says - CoinMarketCap",
+     "source": "CoinMarketCap",
+     "date": "Fri, 18 Dec 2026 17:00:00 GMT"
+    },
+    {
+     "titre": "Bitcoin Fell Below $50K; Why Are Tokenized Stocks Up Fivefold? - ETF Database",
+     "source": "ETF Database",
+     "date": "Fri, 18 Dec 2026 16:44:05 GMT"
+    }
+   ],
+   "source": "Google News"
+  },
+  "AUDUSD": {
+   "nom": "AUD/USD",
    "niveau": "normal",
    "pic_couverture": 0.0,
    "reference": "7 j",
@@ -154,49 +189,10 @@
    "sens_probable": 0,
    "titres": [],
    "source": "Google News"
-  },
-  "AUDUSD": {
-   "nom": "AUD/USD",
-   "niveau": "normal",
-   "pic_couverture": 0.85,
-   "reference": "7 j",
-   "titres_6h": 7,
-   "titres_24h": 48,
-   "escalade": 9,
-   "apaisement": 6,
-   "ton": 0.19,
-   "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "India to have lower tariffs than peers in US market at all times: Goyal - Livemint",
-     "source": "Livemint",
-     "date": "Fri, 18 Dec 2026 15:47:17 GMT"
-    },
-    {
-     "titre": "US shot itself in the foot, says Zhou Xiaochuan, as China taps geopolitical turmoil to expand yuan’s global role: Analysis - 联合早报",
-     "source": "联合早报",
-     "date": "Fri, 18 Dec 2026 13:53:15 GMT"
-    },
-    {
-     "titre": "Russia thrown out of women’s World Cup event after EU sanctions - Sportstar",
-     "source": "Sportstar",
-     "date": "Fri, 18 Dec 2026 13:41:46 GMT"
-    },
-    {
-     "titre": "European Commission Seeks Approval for Trade Deals With Australia - Vinetur",
-     "source": "Vinetur",
-     "date": "Fri, 18 Dec 2026 13:07:26 GMT"
-    }
-   ],
-   "source": "Google News"
   }
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797011175985,
-    "c6": 22
-   },
    {
     "t": 1797013872278,
     "c6": 0
@@ -1132,13 +1128,13 @@
    {
     "t": 1797614481132,
     "c6": 21
+   },
+   {
+    "t": 1797617193128,
+    "c6": 17
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797011175985,
-    "c6": 0
-   },
    {
     "t": 1797013872278,
     "c6": 12
@@ -2074,13 +2070,13 @@
    {
     "t": 1797614481132,
     "c6": 12
+   },
+   {
+    "t": 1797617193128,
+    "c6": 7
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797011175985,
-    "c6": 62
-   },
    {
     "t": 1797013872278,
     "c6": 70
@@ -3016,13 +3012,13 @@
    {
     "t": 1797614481132,
     "c6": 50
+   },
+   {
+    "t": 1797617193128,
+    "c6": 52
    }
   ],
   "GER40": [
-   {
-    "t": 1797011175985,
-    "c6": 12
-   },
    {
     "t": 1797013872278,
     "c6": 13
@@ -3958,13 +3954,13 @@
    {
     "t": 1797614481132,
     "c6": 19
+   },
+   {
+    "t": 1797617193128,
+    "c6": 17
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797011175985,
-    "c6": 0
-   },
    {
     "t": 1797013872278,
     "c6": 38
@@ -4900,13 +4896,13 @@
    {
     "t": 1797614481132,
     "c6": 0
+   },
+   {
+    "t": 1797617193128,
+    "c6": 45
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797011175985,
-    "c6": 0
-   },
    {
     "t": 1797013872278,
     "c6": 9
@@ -5842,6 +5838,10 @@
    {
     "t": 1797614481132,
     "c6": 7
+   },
+   {
+    "t": 1797617193128,
+    "c6": 0
    }
   ]
  }
