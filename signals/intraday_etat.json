@@ -32,7 +32,9 @@
      "dealId": "00000000-7bf1-aa4b-04a5-00050055311e",
      "niveau": 3669.19,
      "garanti": true,
-     "stop": 3668.26
+     "stop": 3668.26,
+     "ferme": 1797584725834,
+     "prix_sortie": 3654.71
     },
     {
      "nom": "mur",
@@ -47,7 +49,7 @@
    ],
    "be": 3668.26,
    "tp5": false,
-   "maxFav": 1.5856873822975657,
+   "maxFav": 3.2203389830508304,
    "zone": {
     "type": "supply",
     "tf": "M15",
@@ -64,7 +66,8 @@
    "risque": 456.65,
    "taille": 85.99,
    "spread": 0.5,
-   "R": 5.31
+   "R": 5.31,
+   "lock2": 3658.69
   }
  ],
  "zones_prises": {
@@ -83,7 +86,7 @@
   "M15|3668.18|3676.28": 1797582123749
  },
  "derniere_entree": 1797582123749,
- "derniere_bougie": 1797584340000,
+ "derniere_bougie": 1797584640000,
  "annonce_demarrage": 1797270835903,
  "diag": [
   {
@@ -583,6 +586,30 @@
    "sens": "VENTE",
    "e": 3665.48,
    "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (2 unité(s) de temps)"
+  },
+  {
+   "t": 1797584400000,
+   "sens": "VENTE",
+   "e": 3660.84,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (2 unité(s) de temps)"
+  },
+  {
+   "t": 1797584460000,
+   "sens": "VENTE",
+   "e": 3659.87,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (2 unité(s) de temps)"
+  },
+  {
+   "t": 1797584520000,
+   "sens": "VENTE",
+   "e": 3656.61,
+   "raison": "confluence 2/3 unités de temps"
+  },
+  {
+   "t": 1797584580000,
+   "sens": "VENTE",
+   "e": 3655.28,
+   "raison": "confluence 2/3 unités de temps"
   }
  ]
 }
