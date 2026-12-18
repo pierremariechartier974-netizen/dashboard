@@ -1,22 +1,27 @@
 {
- "le": 1797560794156,
+ "le": 1797561607968,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.97,
+   "pic_couverture": 0.9,
    "reference": "7 j",
-   "titres_6h": 15,
+   "titres_6h": 14,
    "titres_24h": 97,
-   "escalade": 34,
-   "apaisement": 2,
-   "ton": 0.62,
+   "escalade": 30,
+   "apaisement": 3,
+   "ton": 0.54,
    "sens_probable": 0,
    "titres": [
     {
      "titre": "In Cuba, solar power drive accelerates in face of US oil blockade - RTL Today",
      "source": "RTL Today",
      "date": "Fri, 18 Dec 2026 02:15:00 GMT"
+    },
+    {
+     "titre": "Natural Gas, WTI Oil, Brent Oil Forecasts – Oil Soars As Iran Attacks Another Vessel In Hormuz - FXEmpire",
+     "source": "FXEmpire",
+     "date": "Fri, 18 Dec 2026 01:29:42 GMT"
     },
     {
      "titre": "Iran hits 8 oil tankers across Middle East in 24 hours, highest daily toll since war began - The Times of India",
@@ -27,11 +32,6 @@
      "titre": "Oil Prices Today: Brent Near $89 Despite Five Tanker Attacks, But 23 Million Barrels A Day Keep Supply Fears In Check - NDTV Profit",
      "source": "NDTV Profit",
      "date": "Fri, 18 Dec 2026 00:53:38 GMT"
-    },
-    {
-     "titre": "Iran hits eight Gulf tankers in a day, Reuters says, as Brent rises 4% - DNE Africa",
-     "source": "DNE Africa",
-     "date": "Fri, 18 Dec 2026 00:52:04 GMT"
     }
    ],
    "source": "Google News"
@@ -39,15 +39,20 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.91,
+   "pic_couverture": 1.02,
    "reference": "7 j",
-   "titres_6h": 8,
+   "titres_6h": 9,
    "titres_24h": 39,
    "escalade": 16,
    "apaisement": 1,
-   "ton": 0.58,
+   "ton": 0.54,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "How Tehran Traded Billions in Bullion to Sidestep Western Financial Embargoes - azat.tv",
+     "source": "azat.tv",
+     "date": "Fri, 18 Dec 2026 02:30:00 GMT"
+    },
     {
      "titre": "Behind China's renewed push to turn geopolitical turmoil into yuan gains - Reuters",
      "source": "Reuters",
@@ -62,11 +67,6 @@
      "titre": "Iran is moving billions in gold to stay afloat under US sanctions, blockade: report - New York Post",
      "source": "New York Post",
      "date": "Thu, 17 Dec 2026 22:57:00 GMT"
-    },
-    {
-     "titre": "Iran imported 65 tons of gold amid US sanctions - NewsBytes",
-     "source": "NewsBytes",
-     "date": "Thu, 17 Dec 2026 21:49:21 GMT"
     }
    ],
    "source": "Google News"
@@ -74,7 +74,7 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.76,
+   "pic_couverture": 0.77,
    "reference": "7 j",
    "titres_6h": 26,
    "titres_24h": 96,
@@ -94,14 +94,14 @@
      "date": "Fri, 18 Dec 2026 01:30:08 GMT"
     },
     {
-     "titre": "Foreign Affairs Council: Press remarks by High Representative Kaja Kallas upon arrival - EEAS",
-     "source": "EEAS",
-     "date": "Fri, 18 Dec 2026 01:26:01 GMT"
-    },
-    {
      "titre": "Europe Has Extended Sanctions On Moscow Until 2029. Russia's Answer To Elon Musk's Starlink Is Now A Target. - International Business Times",
      "source": "International Business Times",
      "date": "Fri, 18 Dec 2026 01:26:01 GMT"
+    },
+    {
+     "titre": "Zelensky accuses Trump of 'taking Russia's side' after meeting EU chiefs - France 24",
+     "source": "France 24",
+     "date": "Fri, 18 Dec 2026 01:12:50 GMT"
     }
    ],
    "source": "Google News"
@@ -109,15 +109,20 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.3,
+   "pic_couverture": 0.4,
    "reference": "7 j",
-   "titres_6h": 3,
-   "titres_24h": 58,
+   "titres_6h": 4,
+   "titres_24h": 57,
    "escalade": 7,
-   "apaisement": 1,
-   "ton": 0.33,
+   "apaisement": 0,
+   "ton": 0.39,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Outlook Bleak for Russia's Devastated Downstream Sector - Energy Intelligence",
+     "source": "Energy Intelligence",
+     "date": "Fri, 18 Dec 2026 02:26:15 GMT"
+    },
     {
      "titre": "Opinion | Wars, debt, inflation, the AI bubble. It could all come to a head in 2027 - South China Morning Post",
      "source": "South China Morning Post",
@@ -132,11 +137,6 @@
      "titre": "Europe is speed-building an alternative to US-made Patriot batteries. Here's why - Stuff",
      "source": "Stuff",
      "date": "Thu, 17 Dec 2026 20:58:03 GMT"
-    },
-    {
-     "titre": "Triple nightmare for Ukraine: Russian advance, US pressure, and EU funding crisis in 2027 - Bankingnews",
-     "source": "Bankingnews",
-     "date": "Thu, 17 Dec 2026 19:38:27 GMT"
     }
    ],
    "source": "Google News"
@@ -144,13 +144,13 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.41,
+   "pic_couverture": 1.32,
    "reference": "7 j",
-   "titres_6h": 31,
+   "titres_6h": 29,
    "titres_24h": 96,
    "escalade": 25,
-   "apaisement": 4,
-   "ton": 0.31,
+   "apaisement": 3,
+   "ton": 0.34,
    "sens_probable": 0,
    "titres": [
     {
@@ -183,9 +183,9 @@
    "reference": "7 j",
    "titres_6h": 9,
    "titres_24h": 45,
-   "escalade": 8,
-   "apaisement": 4,
-   "ton": 0.24,
+   "escalade": 9,
+   "apaisement": 5,
+   "ton": 0.22,
    "sens_probable": 0,
    "titres": [
     {
@@ -1145,6 +1145,10 @@
    {
     "t": 1797560794156,
     "c6": 15
+   },
+   {
+    "t": 1797561607968,
+    "c6": 14
    }
   ],
   "XAUUSD": [
@@ -2079,6 +2083,10 @@
    {
     "t": 1797560794156,
     "c6": 8
+   },
+   {
+    "t": 1797561607968,
+    "c6": 9
    }
   ],
   "EURUSD": [
@@ -3012,6 +3020,10 @@
    },
    {
     "t": 1797560794156,
+    "c6": 26
+   },
+   {
+    "t": 1797561607968,
     "c6": 26
    }
   ],
@@ -3947,6 +3959,10 @@
    {
     "t": 1797560794156,
     "c6": 3
+   },
+   {
+    "t": 1797561607968,
+    "c6": 4
    }
   ],
   "BTCUSD": [
@@ -4881,6 +4897,10 @@
    {
     "t": 1797560794156,
     "c6": 31
+   },
+   {
+    "t": 1797561607968,
+    "c6": 29
    }
   ],
   "AUDUSD": [
@@ -5814,6 +5834,10 @@
    },
    {
     "t": 1797560794156,
+    "c6": 9
+   },
+   {
+    "t": 1797561607968,
     "c6": 9
    }
   ]
