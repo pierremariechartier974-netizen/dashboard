@@ -1,60 +1,144 @@
 {
- "le": 1797611796619,
+ "le": 1797614481132,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 1.3,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 21,
+   "titres_24h": 97,
+   "escalade": 32,
+   "apaisement": 4,
+   "ton": 0.54,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "U.S. military planning on Cuba follows a year of rising pressure - qz.com",
+     "source": "qz.com",
+     "date": "Fri, 18 Dec 2026 16:48:42 GMT"
+    },
+    {
+     "titre": "The 39-km narrow stretch that punched above its weight in India's oil story - The Economic Times",
+     "source": "The Economic Times",
+     "date": "Fri, 18 Dec 2026 16:35:59 GMT"
+    },
+    {
+     "titre": "Cuba Ramps Up Solar Power Push Amid US Oil Blockade - Deccan Chronicle",
+     "source": "Deccan Chronicle",
+     "date": "Fri, 18 Dec 2026 16:19:10 GMT"
+    },
+    {
+     "titre": "The US Oil Blockade Against Iran: Three Scenarios for Breaking the Siege and Changing the Balance of Pressure - Howl.link",
+     "source": "Howl.link",
+     "date": "Fri, 18 Dec 2026 16:14:41 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 1.4,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 12,
+   "titres_24h": 43,
+   "escalade": 12,
+   "apaisement": 3,
+   "ton": 0.32,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Frontline Update: The Stories That Defined Our Year - Institute for War & Peace Reporting - IWPR",
+     "source": "Institute for War & Peace Reporting - IWPR",
+     "date": "Fri, 18 Dec 2026 16:33:19 GMT"
+    },
+    {
+     "titre": "Keralam Home department sanctions prosecution of former TDB president A. Padmakumar in Sabarimala gold theft case - The Hindu",
+     "source": "The Hindu",
+     "date": "Fri, 18 Dec 2026 14:54:24 GMT"
+    },
+    {
+     "titre": "Prosecution sanction granted against A. Padmakumar, two former TDB members in Sabarimala gold theft case - The Statesman",
+     "source": "The Statesman",
+     "date": "Fri, 18 Dec 2026 14:49:00 GMT"
+    },
+    {
+     "titre": "US shot itself in the foot, says Zhou Xiaochuan, as China taps geopolitical turmoil to expand yuan’s global role: Analysis - 联合早报",
+     "source": "联合早报",
+     "date": "Fri, 18 Dec 2026 13:53:15 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 1.46,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 50,
+   "titres_24h": 83,
+   "escalade": 49,
+   "apaisement": 10,
+   "ton": 0.54,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Russia's games at women's water polo World Cup in Portugal canceled over EU sanctions - Yahoo Sports",
+     "source": "Yahoo Sports",
+     "date": "Fri, 18 Dec 2026 17:09:06 GMT"
+    },
+    {
+     "titre": "Ukraine hopes to hold another prisoner exchange during holiday ceasefire – Zelensky - Ukrinform",
+     "source": "Ukrinform",
+     "date": "Fri, 18 Dec 2026 16:59:00 GMT"
+    },
+    {
+     "titre": "Russian Women’s Team Tossed From Water Polo World Cup Event After EU Sanctions - The Moscow Times",
+     "source": "The Moscow Times",
+     "date": "Fri, 18 Dec 2026 16:50:16 GMT"
+    },
+    {
+     "titre": "Poland warns cyberattacks could rise tenfold in 2027 amid ‘digital war’ with Russia - Anadolu Ajansı",
+     "source": "Anadolu Ajansı",
+     "date": "Fri, 18 Dec 2026 16:30:35 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "GER40": {
    "nom": "DAX",
-   "niveau": "normal",
-   "pic_couverture": 0.0,
+   "niveau": "élevé",
+   "pic_couverture": 1.97,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
-   "sens_probable": 0,
-   "titres": [],
+   "titres_6h": 19,
+   "titres_24h": 57,
+   "escalade": 11,
+   "apaisement": 2,
+   "ton": 0.26,
+   "sens_probable": -1,
+   "titres": [
+    {
+     "titre": "World War III fears rise as Ukraine and Iran conflicts connect, pulling in China and Europe - Bankingnews",
+     "source": "Bankingnews",
+     "date": "Fri, 18 Dec 2026 17:01:06 GMT"
+    },
+    {
+     "titre": "Ukrainian soldiers freeze sperm so partners can have children - Radio Moldova",
+     "source": "Radio Moldova",
+     "date": "Fri, 18 Dec 2026 16:38:01 GMT"
+    },
+    {
+     "titre": "The 39-km narrow stretch that punched above its weight in India's oil story - The Economic Times",
+     "source": "The Economic Times",
+     "date": "Fri, 18 Dec 2026 16:35:59 GMT"
+    },
+    {
+     "titre": "Iran questions credibility of Berlin talks, says lasting peace requires condemnation of aggression - Tehran Times",
+     "source": "Tehran Times",
+     "date": "Fri, 18 Dec 2026 16:04:49 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "BTCUSD": {
@@ -74,24 +158,41 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 0.85,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 7,
+   "titres_24h": 48,
+   "escalade": 9,
+   "apaisement": 6,
+   "ton": 0.19,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "India to have lower tariffs than peers in US market at all times: Goyal - Livemint",
+     "source": "Livemint",
+     "date": "Fri, 18 Dec 2026 15:47:17 GMT"
+    },
+    {
+     "titre": "US shot itself in the foot, says Zhou Xiaochuan, as China taps geopolitical turmoil to expand yuan’s global role: Analysis - 联合早报",
+     "source": "联合早报",
+     "date": "Fri, 18 Dec 2026 13:53:15 GMT"
+    },
+    {
+     "titre": "Russia thrown out of women’s World Cup event after EU sanctions - Sportstar",
+     "source": "Sportstar",
+     "date": "Fri, 18 Dec 2026 13:41:46 GMT"
+    },
+    {
+     "titre": "European Commission Seeks Approval for Trade Deals With Australia - Vinetur",
+     "source": "Vinetur",
+     "date": "Fri, 18 Dec 2026 13:07:26 GMT"
+    }
+   ],
    "source": "Google News"
   }
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797008475162,
-    "c6": 0
-   },
    {
     "t": 1797011175985,
     "c6": 22
@@ -1027,13 +1128,13 @@
    {
     "t": 1797611796619,
     "c6": 0
+   },
+   {
+    "t": 1797614481132,
+    "c6": 21
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797008475162,
-    "c6": 13
-   },
    {
     "t": 1797011175985,
     "c6": 0
@@ -1969,13 +2070,13 @@
    {
     "t": 1797611796619,
     "c6": 0
+   },
+   {
+    "t": 1797614481132,
+    "c6": 12
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797008475162,
-    "c6": 47
-   },
    {
     "t": 1797011175985,
     "c6": 62
@@ -2911,13 +3012,13 @@
    {
     "t": 1797611796619,
     "c6": 0
+   },
+   {
+    "t": 1797614481132,
+    "c6": 50
    }
   ],
   "GER40": [
-   {
-    "t": 1797008475162,
-    "c6": 14
-   },
    {
     "t": 1797011175985,
     "c6": 12
@@ -3853,13 +3954,13 @@
    {
     "t": 1797611796619,
     "c6": 0
+   },
+   {
+    "t": 1797614481132,
+    "c6": 19
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797008475162,
-    "c6": 36
-   },
    {
     "t": 1797011175985,
     "c6": 0
@@ -4795,13 +4896,13 @@
    {
     "t": 1797611796619,
     "c6": 0
+   },
+   {
+    "t": 1797614481132,
+    "c6": 0
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797008475162,
-    "c6": 0
-   },
    {
     "t": 1797011175985,
     "c6": 0
@@ -5737,6 +5838,10 @@
    {
     "t": 1797611796619,
     "c6": 0
+   },
+   {
+    "t": 1797614481132,
+    "c6": 7
    }
   ]
  }
