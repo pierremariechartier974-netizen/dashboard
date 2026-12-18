@@ -1,22 +1,22 @@
 {
- "le": 1797633658036,
+ "le": 1797636369473,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.68,
+   "pic_couverture": 0.49,
    "reference": "7 j",
-   "titres_6h": 11,
-   "titres_24h": 97,
-   "escalade": 24,
+   "titres_6h": 8,
+   "titres_24h": 98,
+   "escalade": 22,
    "apaisement": 1,
    "ton": 0.57,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "WH Hits Cuba With New Sanctions on Finance, Solar, Oil - Yahoo",
-     "source": "Yahoo",
-     "date": "Fri, 18 Dec 2026 20:36:49 GMT"
+     "titre": "U.S. Imposes New Sanctions Targeting Cuba’s Solar Energy and Oil Sectors - teleSUR English",
+     "source": "teleSUR English",
+     "date": "Fri, 18 Dec 2026 22:53:39 GMT"
     },
     {
      "titre": "Oil tanker catches fire after hitting sea mine in Hormuz, says Iran’s navy - Roya News English",
@@ -29,9 +29,9 @@
      "date": "Fri, 18 Dec 2026 20:16:48 GMT"
     },
     {
-     "titre": "US increases pressure on Iran, new sanctions against oil sector - Pamfleti",
-     "source": "Pamfleti",
-     "date": "Fri, 18 Dec 2026 20:03:00 GMT"
+     "titre": "Oil tanker catches fire after striking naval mine east of Strait of Hormuz: Iranian navy - Anadolu Ajansı",
+     "source": "Anadolu Ajansı",
+     "date": "Fri, 18 Dec 2026 19:56:51 GMT"
     }
    ],
    "source": "Google News"
@@ -39,19 +39,24 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.46,
+   "pic_couverture": 0.23,
    "reference": "7 j",
-   "titres_6h": 4,
-   "titres_24h": 35,
-   "escalade": 6,
-   "apaisement": 3,
-   "ton": 0.16,
+   "titres_6h": 2,
+   "titres_24h": 52,
+   "escalade": 10,
+   "apaisement": 1,
+   "ton": 0.43,
    "sens_probable": 0,
    "titres": [
     {
      "titre": "Weekly Graphic: Oil Price Fluctuations - Geopolitical Futures",
      "source": "Geopolitical Futures",
      "date": "Fri, 18 Dec 2026 21:11:11 GMT"
+    },
+    {
+     "titre": "New US Sanctions Target Cuba’s Reliance on Chinese Solar Panels - Livemint",
+     "source": "Livemint",
+     "date": "Fri, 18 Dec 2026 19:25:35 GMT"
     },
     {
      "titre": "Turkey supplied 75 percent of Iran’s gold imports in war’s first 6 months: report - Turkish Minute",
@@ -62,11 +67,6 @@
      "titre": "Japan announces record defence spending as it tells citizens to prepare for conflict - The Guardian",
      "source": "The Guardian",
      "date": "Fri, 18 Dec 2026 17:07:00 GMT"
-    },
-    {
-     "titre": "NYT: How Iran Uses Gold as Money - Howl.link",
-     "source": "Howl.link",
-     "date": "Fri, 18 Dec 2026 17:02:06 GMT"
     }
    ],
    "source": "Google News"
@@ -78,30 +78,30 @@
    "reference": "7 j",
    "titres_6h": 36,
    "titres_24h": 87,
-   "escalade": 50,
-   "apaisement": 8,
-   "ton": 0.61,
+   "escalade": 48,
+   "apaisement": 7,
+   "ton": 0.62,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Russian losses in the war with Ukraine. Mediazona count, updated - Mediazona",
+     "source": "Mediazona",
+     "date": "Fri, 18 Dec 2026 23:15:21 GMT"
+    },
+    {
+     "titre": "Binance Halts All Transactions With KuCoin After EU’s 22nd Russia Sanctions Package - bloomingbit",
+     "source": "bloomingbit",
+     "date": "Fri, 18 Dec 2026 23:00:38 GMT"
+    },
+    {
+     "titre": "Common Man For Ukraine Makes 5th Christmas Mission To War-Torn Country, 17th In All - InDepthNH.org",
+     "source": "InDepthNH.org",
+     "date": "Fri, 18 Dec 2026 22:45:51 GMT"
+    },
     {
      "titre": "EU Adopts New Russia Sanctions, Extending Economic Measures Through 2029 - GreekReporter.com",
      "source": "GreekReporter.com",
      "date": "Fri, 18 Dec 2026 22:31:39 GMT"
-    },
-    {
-     "titre": "Ukraine Strikes Russian Refinery Supplying Fuel to Forces in Temporarily Occupied Crimea - UNITED24 Media",
-     "source": "UNITED24 Media",
-     "date": "Fri, 18 Dec 2026 22:01:37 GMT"
-    },
-    {
-     "titre": "DW News. . Former German chancellor Gerhard Schröder is putting his seat on a Russian supermarket chain's board on hold for an indefinite period, according to Russian media reports on Friday. #dwgermanpolitics - Facebook",
-     "source": "Facebook",
-     "date": "Fri, 18 Dec 2026 22:00:23 GMT"
-    },
-    {
-     "titre": "Ukraine reportedly strikes Russia's Ilsky oil refinery - The Kyiv Independent",
-     "source": "The Kyiv Independent",
-     "date": "Fri, 18 Dec 2026 21:05:14 GMT"
     }
    ],
    "source": "Google News"
@@ -109,10 +109,10 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 1.64,
+   "pic_couverture": 1.53,
    "reference": "7 j",
-   "titres_6h": 16,
-   "titres_24h": 56,
+   "titres_6h": 15,
+   "titres_24h": 57,
    "escalade": 10,
    "apaisement": 2,
    "ton": 0.26,
@@ -124,19 +124,19 @@
      "date": "Fri, 18 Dec 2026 21:46:30 GMT"
     },
     {
-     "titre": "DW News. . Lawmakers in Germany's upper house of parliament, the Bundesrat, have voted to set up a commission to examine whether the far-right Alternative for Germany party is unconstitutional. The expert panel has until November 2027 to establish whether there is enough evidence to ban the AfD or restrict its access to public funds. \n#dwgermanpolitics - Facebook",
-     "source": "Facebook",
-     "date": "Fri, 18 Dec 2026 20:20:06 GMT"
-    },
-    {
-     "titre": "Arakhamia answers whether there is a deadlock in peace talks - LIGA.net",
-     "source": "LIGA.net",
-     "date": "Fri, 18 Dec 2026 19:38:00 GMT"
+     "titre": "ECB Raises Interest Rates for Third Consecutive Time Amid Rising Energy Prices - SFG Media",
+     "source": "SFG Media",
+     "date": "Fri, 18 Dec 2026 21:01:50 GMT"
     },
     {
      "titre": "World War III fears rise as Ukraine and Iran conflicts connect, pulling in China and Europe - Bankingnews",
      "source": "Bankingnews",
      "date": "Fri, 18 Dec 2026 19:36:41 GMT"
+    },
+    {
+     "titre": "Egypt, Italy Discuss Regional Escalation, Energy Cooperation and Key International Crises - Sada Elbalad English",
+     "source": "Sada Elbalad English",
+     "date": "Fri, 18 Dec 2026 19:09:12 GMT"
     }
    ],
    "source": "Google News"
@@ -148,13 +148,23 @@
    "reference": "7 j",
    "titres_6h": 25,
    "titres_24h": 98,
-   "escalade": 16,
+   "escalade": 15,
    "apaisement": 0,
-   "ton": 0.23,
+   "ton": 0.22,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "US Opens 401(k) Plans to Crypto: How Much Money Could Flow Into Bitcoin Now? - Coinpaper",
+     "titre": "Ethereum (ETH) ETF Inflows Hit $49.3M, Best Day Since November 4 - Cryptonews.net",
+     "source": "Cryptonews.net",
+     "date": "Fri, 18 Dec 2026 23:23:18 GMT"
+    },
+    {
+     "titre": "Ether reclaims second spot with $175B market value, ahead of Tether’s USDt stablecoin - Cryptonews.net",
+     "source": "Cryptonews.net",
+     "date": "Fri, 18 Dec 2026 22:48:30 GMT"
+    },
+    {
+     "titre": "US Opens 401(k) Retirement Plans to Crypto: How Much Money Could Flow Into Bitcoin? - Coinpaper",
      "source": "Coinpaper",
      "date": "Fri, 18 Dec 2026 22:38:53 GMT"
     },
@@ -162,16 +172,6 @@
      "titre": "SEC staff issues no-action letter letting Equiniti, Bullish convert shares to tokens - The Block",
      "source": "The Block",
      "date": "Fri, 18 Dec 2026 22:09:00 GMT"
-    },
-    {
-     "titre": "Stolen stablecoins now move in just 29 minutes: How North Korea-linked hackers are racing to beat crypto f - The Economic Times",
-     "source": "The Economic Times",
-     "date": "Fri, 18 Dec 2026 21:50:37 GMT"
-    },
-    {
-     "titre": "IBIT Price Forecast — NASDAQ:IBIT ($25.35) $27.40 Upside Target as Bitcoin ETF Outflows Slow 68% - TradingNEWS",
-     "source": "TradingNEWS",
-     "date": "Fri, 18 Dec 2026 21:36:21 GMT"
     }
    ],
    "source": "Google News"
@@ -179,34 +179,34 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.49,
+   "pic_couverture": 0.86,
    "reference": "7 j",
-   "titres_6h": 4,
-   "titres_24h": 42,
+   "titres_6h": 7,
+   "titres_24h": 45,
    "escalade": 10,
    "apaisement": 4,
-   "ton": 0.35,
+   "ton": 0.33,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Trade Year in Review: Transshipment, Tariffs, De Minimis, Forced Labor, CAFTA-DR - Sandler, Travis & Rosenberg, P.A.",
-     "source": "Sandler, Travis & Rosenberg, P.A.",
-     "date": "Fri, 18 Dec 2026 19:57:05 GMT"
-    },
-    {
-     "titre": "Los Angeles container port set to break volume record after US-China trade truce - The Mighty 790 KFGO",
-     "source": "The Mighty 790 KFGO",
-     "date": "Fri, 18 Dec 2026 19:29:35 GMT"
-    },
-    {
-     "titre": "New US Sanctions Target Cuba’s Reliance on Chinese Solar Panels - Bloomberg.com",
-     "source": "Bloomberg.com",
-     "date": "Fri, 18 Dec 2026 18:59:40 GMT"
+     "titre": "Trump optimistic on Canada and China trade deal timelines - Washington Examiner",
+     "source": "Washington Examiner",
+     "date": "Fri, 18 Dec 2026 23:22:10 GMT"
     },
     {
      "titre": "Claims possibility of China trade war risked security of US AI chips - The Australian",
      "source": "The Australian",
-     "date": "Fri, 18 Dec 2026 16:52:29 GMT"
+     "date": "Fri, 18 Dec 2026 21:49:13 GMT"
+    },
+    {
+     "titre": "European Commission Asks EU Governments to Clear the Signing of Trade Deals With Australia - Vinetur",
+     "source": "Vinetur",
+     "date": "Fri, 18 Dec 2026 20:15:42 GMT"
+    },
+    {
+     "titre": "Trade Year in Review: Transshipment, Tariffs, De Minimis, Forced Labor, CAFTA-DR - Sandler, Travis & Rosenberg, P.A.",
+     "source": "Sandler, Travis & Rosenberg, P.A.",
+     "date": "Fri, 18 Dec 2026 19:57:05 GMT"
     }
    ],
    "source": "Google News"
@@ -214,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797030050797,
-    "c6": 13
-   },
    {
     "t": 1797032761898,
     "c6": 14
@@ -1153,13 +1149,13 @@
    {
     "t": 1797633658036,
     "c6": 11
+   },
+   {
+    "t": 1797636369473,
+    "c6": 8
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797030050797,
-    "c6": 9
-   },
    {
     "t": 1797032761898,
     "c6": 8
@@ -2095,13 +2091,13 @@
    {
     "t": 1797633658036,
     "c6": 4
+   },
+   {
+    "t": 1797636369473,
+    "c6": 2
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797030050797,
-    "c6": 65
-   },
    {
     "t": 1797032761898,
     "c6": 54
@@ -3037,13 +3033,13 @@
    {
     "t": 1797633658036,
     "c6": 36
+   },
+   {
+    "t": 1797636369473,
+    "c6": 36
    }
   ],
   "GER40": [
-   {
-    "t": 1797030050797,
-    "c6": 6
-   },
    {
     "t": 1797032761898,
     "c6": 7
@@ -3979,13 +3975,13 @@
    {
     "t": 1797633658036,
     "c6": 16
+   },
+   {
+    "t": 1797636369473,
+    "c6": 15
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797030050797,
-    "c6": 18
-   },
    {
     "t": 1797032761898,
     "c6": 19
@@ -4921,13 +4917,13 @@
    {
     "t": 1797633658036,
     "c6": 25
+   },
+   {
+    "t": 1797636369473,
+    "c6": 25
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797030050797,
-    "c6": 10
-   },
    {
     "t": 1797032761898,
     "c6": 10
@@ -5863,6 +5859,10 @@
    {
     "t": 1797633658036,
     "c6": 4
+   },
+   {
+    "t": 1797636369473,
+    "c6": 7
    }
   ]
  }
