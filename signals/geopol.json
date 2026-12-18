@@ -1,22 +1,22 @@
 {
- "le": 1797569474965,
+ "le": 1797572176800,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.76,
+   "pic_couverture": 0.63,
    "reference": "7 j",
-   "titres_6h": 12,
+   "titres_6h": 10,
    "titres_24h": 97,
-   "escalade": 25,
-   "apaisement": 1,
-   "ton": 0.62,
+   "escalade": 24,
+   "apaisement": 0,
+   "ton": 0.67,
    "sens_probable": 0,
    "titres": [
     {
      "titre": "Iran Strikes Eight Tankers in One Day, Hitting Iraq and UAE Oil Transfer Hubs - The SOFX Report",
      "source": "The SOFX Report",
-     "date": "Fri, 18 Dec 2026 04:27:08 GMT"
+     "date": "Fri, 18 Dec 2026 04:46:51 GMT"
     },
     {
      "titre": "Record Eight Tankers Struck By Mines In Hormuz In One Day As Iran Announces Oil Smuggling Crackdown - The Times of India",
@@ -39,13 +39,13 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.68,
+   "pic_couverture": 0.57,
    "reference": "7 j",
-   "titres_6h": 6,
+   "titres_6h": 5,
    "titres_24h": 41,
-   "escalade": 10,
+   "escalade": 6,
    "apaisement": 0,
-   "ton": 0.5,
+   "ton": 0.46,
    "sens_probable": 0,
    "titres": [
     {
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.49,
+   "pic_couverture": 0.43,
    "reference": "7 j",
-   "titres_6h": 17,
-   "titres_24h": 97,
-   "escalade": 41,
-   "apaisement": 4,
-   "ton": 0.61,
+   "titres_6h": 15,
+   "titres_24h": 99,
+   "escalade": 39,
+   "apaisement": 2,
+   "ton": 0.67,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Russia’s War on Ukraine Is Now a War on Europe - Bloomberg.com",
+     "source": "Bloomberg.com",
+     "date": "Fri, 18 Dec 2026 05:00:00 GMT"
+    },
     {
      "titre": "Ukraine News Today: Breaking Updates & Live Coverage - December 18, 2026 from Kyiv Post - Kyiv Post",
      "source": "Kyiv Post",
      "date": "Fri, 18 Dec 2026 04:31:27 GMT"
     },
     {
+     "titre": "Foreign Affairs Council: Press remarks by High Representative Kaja Kallas upon arrival - EEAS",
+     "source": "EEAS",
+     "date": "Fri, 18 Dec 2026 04:25:49 GMT"
+    },
+    {
      "titre": "Taiwan, Order of Malta sign MOU to help Ukrainian war amputees - Focus Taiwan",
      "source": "Focus Taiwan",
      "date": "Fri, 18 Dec 2026 04:01:00 GMT"
-    },
-    {
-     "titre": "Romania says it foiled multiple Russian-linked sabotage attempts - Al Jazeera",
-     "source": "Al Jazeera",
-     "date": "Fri, 18 Dec 2026 03:45:00 GMT"
-    },
-    {
-     "titre": "Foreign Affairs Council: Press remarks by High Representative Kaja Kallas upon arrival - EEAS",
-     "source": "EEAS",
-     "date": "Fri, 18 Dec 2026 03:23:23 GMT"
     }
    ],
    "source": "Google News"
@@ -109,15 +109,20 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.5,
+   "pic_couverture": 0.6,
    "reference": "7 j",
-   "titres_6h": 5,
+   "titres_6h": 6,
    "titres_24h": 59,
-   "escalade": 7,
+   "escalade": 5,
    "apaisement": 0,
-   "ton": 0.47,
+   "ton": 0.36,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Europe’s Automotive Industry Between Chinese Competition and EU Industrial Policy - Intereconomics | Review of European Economic Policy",
+     "source": "Intereconomics | Review of European Economic Policy",
+     "date": "Fri, 18 Dec 2026 04:52:30 GMT"
+    },
     {
      "titre": "Germany to Face Energy Crisis in Early 2027 Amid Gas Shortage - AfD - www.nampa.org",
      "source": "www.nampa.org",
@@ -132,11 +137,6 @@
      "titre": "Outlook Bleak for Russia's Devastated Downstream Sector - Energy Intelligence",
      "source": "Energy Intelligence",
      "date": "Fri, 18 Dec 2026 02:27:06 GMT"
-    },
-    {
-     "titre": "Opinion | Wars, debt, inflation, the AI bubble. It could all come to a head in 2027 - South China Morning Post",
-     "source": "South China Morning Post",
-     "date": "Fri, 18 Dec 2026 01:30:08 GMT"
     }
    ],
    "source": "Google News"
@@ -144,34 +144,34 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.94,
+   "pic_couverture": 0.85,
    "reference": "7 j",
-   "titres_6h": 21,
-   "titres_24h": 95,
-   "escalade": 20,
+   "titres_6h": 19,
+   "titres_24h": 96,
+   "escalade": 15,
    "apaisement": 4,
-   "ton": 0.29,
+   "ton": 0.2,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "U.S. Spot Bitcoin ETFs See $89.35 Million in Net Outflows - bloomingbit",
+     "source": "bloomingbit",
+     "date": "Fri, 18 Dec 2026 05:25:31 GMT"
+    },
+    {
+     "titre": "Bitcoin developers publish revised ‘Waystone’ quantum upgrade proposal following community pushback - The Block",
+     "source": "The Block",
+     "date": "Fri, 18 Dec 2026 04:44:00 GMT"
+    },
     {
      "titre": "Bitcoin and Ethereum ETF Outflows Hit $294 Million: Will Crypto Prices Recover? - CryptoRank",
      "source": "CryptoRank",
      "date": "Fri, 18 Dec 2026 04:04:50 GMT"
     },
     {
-     "titre": "Another Popular Restaurant Chain Closes All Locations After 16 Years - CryptoRank",
-     "source": "CryptoRank",
-     "date": "Fri, 18 Dec 2026 04:04:47 GMT"
-    },
-    {
-     "titre": "Bitcoin Mining in 2027: Is Solo Mining a Viable Alternative to Mining Pools? - CryptoRank",
-     "source": "CryptoRank",
-     "date": "Fri, 18 Dec 2026 04:02:42 GMT"
-    },
-    {
-     "titre": "Mercado Bitcoin Hack: Withdrawals Reopen After 45 Days - shattered.io",
-     "source": "shattered.io",
-     "date": "Fri, 18 Dec 2026 03:17:53 GMT"
+     "titre": "SEC Staff Clarifies Securities Rules for Onchain Lending Pools, but Legal Risks Remain - Bitcoin News",
+     "source": "Bitcoin News",
+     "date": "Fri, 18 Dec 2026 03:45:00 GMT"
     }
    ],
    "source": "Google News"
@@ -179,13 +179,13 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 1.08,
+   "pic_couverture": 0.72,
    "reference": "7 j",
-   "titres_6h": 9,
-   "titres_24h": 49,
-   "escalade": 13,
-   "apaisement": 6,
-   "ton": 0.32,
+   "titres_6h": 6,
+   "titres_24h": 48,
+   "escalade": 9,
+   "apaisement": 5,
+   "ton": 0.24,
    "sens_probable": 0,
    "titres": [
     {
@@ -214,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1796965274126,
-    "c6": 7
-   },
    {
     "t": 1796967967801,
     "c6": 7
@@ -1149,13 +1145,13 @@
    {
     "t": 1797569474965,
     "c6": 12
+   },
+   {
+    "t": 1797572176800,
+    "c6": 10
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1796965274126,
-    "c6": 10
-   },
    {
     "t": 1796967967801,
     "c6": 9
@@ -2087,13 +2083,13 @@
    {
     "t": 1797569474965,
     "c6": 6
+   },
+   {
+    "t": 1797572176800,
+    "c6": 5
    }
   ],
   "EURUSD": [
-   {
-    "t": 1796965274126,
-    "c6": 7
-   },
    {
     "t": 1796967967801,
     "c6": 13
@@ -3025,13 +3021,13 @@
    {
     "t": 1797569474965,
     "c6": 17
+   },
+   {
+    "t": 1797572176800,
+    "c6": 15
    }
   ],
   "GER40": [
-   {
-    "t": 1796965274126,
-    "c6": 0
-   },
    {
     "t": 1796967967801,
     "c6": 3
@@ -3963,13 +3959,13 @@
    {
     "t": 1797569474965,
     "c6": 5
+   },
+   {
+    "t": 1797572176800,
+    "c6": 6
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1796965274126,
-    "c6": 0
-   },
    {
     "t": 1796967967801,
     "c6": 13
@@ -4901,13 +4897,13 @@
    {
     "t": 1797569474965,
     "c6": 21
+   },
+   {
+    "t": 1797572176800,
+    "c6": 19
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1796965274126,
-    "c6": 12
-   },
    {
     "t": 1796967967801,
     "c6": 10
@@ -5839,6 +5835,10 @@
    {
     "t": 1797569474965,
     "c6": 9
+   },
+   {
+    "t": 1797572176800,
+    "c6": 6
    }
   ]
  }
