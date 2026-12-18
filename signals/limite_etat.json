@@ -23,7 +23,7 @@
    "k": 3,
    "gestion": "normale",
    "be": true,
-   "maxFav": 3.394918048685884,
+   "maxFav": 3.8885656095432384,
    "fin": 1797798353466,
    "jambes": [
     {
@@ -54,6 +54,50 @@
     "contre EMA200 H1"
    ],
    "kz_tp1": true
+  },
+  {
+   "reprise": false,
+   "id": "BTCUSD|-1|44750|1797605124844",
+   "symbole": "BTCUSD",
+   "epic": "BTCUSD",
+   "sens": "VENTE",
+   "dir": -1,
+   "t": 1797605182353,
+   "e": 45109.78,
+   "sl": 45446.3,
+   "stop": 45446.3,
+   "R": 336.5200000000041,
+   "cibles": [
+    44273,
+    44025,
+    43890,
+    43082,
+    42000,
+    40000
+   ],
+   "k": 0,
+   "gestion": "iv",
+   "be": false,
+   "maxFav": 0,
+   "fin": 1797864382353,
+   "jambes": [
+    {
+     "nom": "reste",
+     "taille": 0.6977,
+     "tp": 44058,
+     "dealId": "00000000-7bfc-f230-04a5-24780055311e",
+     "niveau": 45109.78,
+     "garanti": true
+    }
+   ],
+   "risque": 242.14,
+   "zone": [
+    44750,
+    45383
+   ],
+   "raisons": [
+    "flux contre"
+   ]
   }
  ],
  "zones": {
@@ -140,6 +184,10 @@
   "EURUSD|-1|1.07308|1797563424467": {
    "t": 1797563491068,
    "issue": "contact en session asiatique"
+  },
+  "BTCUSD|-1|44750|1797605124844": {
+   "t": 1797605182353,
+   "issue": "trade"
   }
  },
  "annonce_demarrage": 1797342617099
