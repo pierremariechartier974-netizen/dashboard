@@ -1,30 +1,51 @@
 {
- "le": 1797599169463,
+ "le": 1797601875387,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 1.31,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 21,
+   "titres_24h": 97,
+   "escalade": 30,
+   "apaisement": 4,
+   "ton": 0.6,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "EU Lifts Sanctions On Georgian Oil Refinery After Progress On Ending Russian Oil Imports - Arise News",
+     "source": "Arise News",
+     "date": "Fri, 18 Dec 2026 13:34:41 GMT"
+    },
+    {
+     "titre": "Tanker Attacks Near Strait of Hormuz Reach Record High as Oil Markets React - International Business Times",
+     "source": "International Business Times",
+     "date": "Fri, 18 Dec 2026 13:06:37 GMT"
+    },
+    {
+     "titre": "Tanker attacks put the risk premium back into crude - Daily Voice Of Asia",
+     "source": "Daily Voice Of Asia",
+     "date": "Fri, 18 Dec 2026 12:35:42 GMT"
+    },
+    {
+     "titre": "Four Oil Tankers Reported Damaged in Strait of Hormuz as Iran Cites Explosions and Naval Mines - International Business Times",
+     "source": "International Business Times",
+     "date": "Fri, 18 Dec 2026 11:39:51 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.59,
+   "pic_couverture": 1.36,
    "reference": "7 j",
-   "titres_6h": 14,
+   "titres_6h": 12,
    "titres_24h": 42,
-   "escalade": 7,
+   "escalade": 8,
    "apaisement": 3,
-   "ton": 0.24,
+   "ton": 0.28,
    "sens_probable": 0,
    "titres": [
     {
@@ -53,49 +74,28 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.64,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 57,
-   "titres_24h": 88,
-   "escalade": 42,
-   "apaisement": 2,
-   "ton": 0.62,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "December Monthly Content Review Memo - NPR",
-     "source": "NPR",
-     "date": "Fri, 18 Dec 2026 13:00:00 GMT"
-    },
-    {
-     "titre": "News EU hits Russia with more trade sanctions, but hauliers have concerns - The Loadstar",
-     "source": "The Loadstar",
-     "date": "Fri, 18 Dec 2026 12:51:00 GMT"
-    },
-    {
-     "titre": "For the First Time Since 2022 Russia Cuts Defense Contracts to Stop a Growing Cash Crisis - UNITED24 Media",
-     "source": "UNITED24 Media",
-     "date": "Fri, 18 Dec 2026 12:38:39 GMT"
-    },
-    {
-     "titre": "Putin defends war. Days later, Ukraine hits his prized Crimea bridge - Al Jazeera",
-     "source": "Al Jazeera",
-     "date": "Fri, 18 Dec 2026 12:33:45 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "GER40": {
    "nom": "DAX",
-   "niveau": "normal",
-   "pic_couverture": 1.72,
+   "niveau": "élevé",
+   "pic_couverture": 1.83,
    "reference": "7 j",
-   "titres_6h": 17,
-   "titres_24h": 58,
-   "escalade": 9,
+   "titres_6h": 18,
+   "titres_24h": 57,
+   "escalade": 10,
    "apaisement": 1,
-   "ton": 0.29,
-   "sens_probable": 0,
+   "ton": 0.3,
+   "sens_probable": -1,
    "titres": [
     {
      "titre": "For the First Time Since 2022 Russia Cuts Defense Contracts to Stop a Growing Cash Crisis - UNITED24 Media",
@@ -103,19 +103,19 @@
      "date": "Fri, 18 Dec 2026 12:38:39 GMT"
     },
     {
-     "titre": "Pakistan Poverty Crisis: 7.2 Crore People Pushed Below Poverty Line in 7 Years - News Arena India",
-     "source": "News Arena India",
-     "date": "Fri, 18 Dec 2026 12:27:58 GMT"
+     "titre": "Japan announces record defence spending as it tells citizens to prepare for conflict - The Guardian",
+     "source": "The Guardian",
+     "date": "Fri, 18 Dec 2026 12:20:00 GMT"
     },
     {
-     "titre": "Chilling WW3 fears erupt as Russia 'war in Europe' escalates - Daily Express",
-     "source": "Daily Express",
-     "date": "Fri, 18 Dec 2026 11:53:00 GMT"
+     "titre": "Russia reports Ukrainian drone attack on Crimean rail bridge - AzerNews",
+     "source": "AzerNews",
+     "date": "Fri, 18 Dec 2026 12:10:00 GMT"
     },
     {
-     "titre": "Care in conflict: The care dimensions of the full-scale war in Ukraine - ReliefWeb",
-     "source": "ReliefWeb",
-     "date": "Fri, 18 Dec 2026 11:50:38 GMT"
+     "titre": "Chilling WW3 fears erupt as Russia 'war in Europe' escalates - AOL.co.uk",
+     "source": "AOL.co.uk",
+     "date": "Fri, 18 Dec 2026 11:53:36 GMT"
     }
    ],
    "source": "Google News"
@@ -123,34 +123,34 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "élevé",
-   "pic_couverture": 2.02,
+   "pic_couverture": 2.03,
    "reference": "7 j",
    "titres_6h": 46,
    "titres_24h": 97,
    "escalade": 14,
-   "apaisement": 8,
-   "ton": 0.1,
+   "apaisement": 9,
+   "ton": 0.08,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Bitcoin trades at $44,600 as crypto markets see renewed selling pressure despite US tech stock rebound - The Economic Times",
-     "source": "The Economic Times",
-     "date": "Fri, 18 Dec 2026 12:48:36 GMT"
-    },
-    {
-     "titre": "2011 Bitcoin Whale Wakes With $22.9M as Vaneck Flags $1M BTC Shuffle - Bitcoin News",
+     "titre": "EU Hits Kyrgyzstan With First Country-Wide Crypto Ban - Bitcoin News",
      "source": "Bitcoin News",
-     "date": "Fri, 18 Dec 2026 12:46:59 GMT"
+     "date": "Fri, 18 Dec 2026 13:45:54 GMT"
     },
     {
-     "titre": "Bitcoin Hashrate Near 1,000 EH/s Is Hiding a Mining Revenue Squeeze - CryptoRank",
-     "source": "CryptoRank",
-     "date": "Fri, 18 Dec 2026 12:21:23 GMT"
+     "titre": "Bitcoin crash protection premium surpasses FTX levels as quantum fears grow - Crypto News",
+     "source": "Crypto News",
+     "date": "Fri, 18 Dec 2026 13:28:38 GMT"
     },
     {
-     "titre": "Citi sees zero crypto ETF inflows in 2027, sets $72,597 Bitcoin target - Cryptopolitan",
-     "source": "Cryptopolitan",
-     "date": "Fri, 18 Dec 2026 12:20:56 GMT"
+     "titre": "Bitcoin's 2027 recovery may hinge on quantum-proof upgrades and ETF inflows, experts say - FXStreet",
+     "source": "FXStreet",
+     "date": "Fri, 18 Dec 2026 13:22:13 GMT"
+    },
+    {
+     "titre": "North Korean Hackers Posed as Crypto Firm 'CITA Lab' to Target DevOps Staff: FBI - Decrypt",
+     "source": "Decrypt",
+     "date": "Fri, 18 Dec 2026 13:18:36 GMT"
     }
    ],
    "source": "Google News"
@@ -158,13 +158,13 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.98,
+   "pic_couverture": 0.86,
    "reference": "7 j",
-   "titres_6h": 8,
-   "titres_24h": 53,
+   "titres_6h": 7,
+   "titres_24h": 52,
    "escalade": 12,
-   "apaisement": 5,
-   "ton": 0.35,
+   "apaisement": 6,
+   "ton": 0.29,
    "sens_probable": 0,
    "titres": [
     {
@@ -178,9 +178,9 @@
      "date": "Fri, 18 Dec 2026 12:32:42 GMT"
     },
     {
-     "titre": "Nike’s Q2 Results Don’t Change The Thesis, Citi Says — China Reset, Shipping Delays, Tariffs Test The Turnaround - Yahoo Finance",
-     "source": "Yahoo Finance",
-     "date": "Fri, 18 Dec 2026 11:48:01 GMT"
+     "titre": "Nike’s Q2 Results Don’t Change The Thesis, Citi Says — China Reset, Shipping Delays, Tariffs Test The Turnaround - Stocktwits",
+     "source": "Stocktwits",
+     "date": "Fri, 18 Dec 2026 11:51:11 GMT"
     },
     {
      "titre": "Former German chancellor Schroeder leaves Russian company board after EU sanctions - Reuters",
@@ -193,10 +193,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1796994961812,
-    "c6": 22
-   },
    {
     "t": 1796997660009,
     "c6": 24
@@ -1132,13 +1128,13 @@
    {
     "t": 1797599169463,
     "c6": 0
+   },
+   {
+    "t": 1797601875387,
+    "c6": 21
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1796994961812,
-    "c6": 0
-   },
    {
     "t": 1796997660009,
     "c6": 17
@@ -2074,13 +2070,13 @@
    {
     "t": 1797599169463,
     "c6": 14
+   },
+   {
+    "t": 1797601875387,
+    "c6": 12
    }
   ],
   "EURUSD": [
-   {
-    "t": 1796994961812,
-    "c6": 36
-   },
    {
     "t": 1796997660009,
     "c6": 37
@@ -3016,13 +3012,13 @@
    {
     "t": 1797599169463,
     "c6": 57
+   },
+   {
+    "t": 1797601875387,
+    "c6": 0
    }
   ],
   "GER40": [
-   {
-    "t": 1796994961812,
-    "c6": 20
-   },
    {
     "t": 1796997660009,
     "c6": 19
@@ -3958,13 +3954,13 @@
    {
     "t": 1797599169463,
     "c6": 17
+   },
+   {
+    "t": 1797601875387,
+    "c6": 18
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1796994961812,
-    "c6": 28
-   },
    {
     "t": 1796997660009,
     "c6": 36
@@ -4900,13 +4896,13 @@
    {
     "t": 1797599169463,
     "c6": 46
+   },
+   {
+    "t": 1797601875387,
+    "c6": 46
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1796994961812,
-    "c6": 9
-   },
    {
     "t": 1796997660009,
     "c6": 6
@@ -5842,6 +5838,10 @@
    {
     "t": 1797599169463,
     "c6": 8
+   },
+   {
+    "t": 1797601875387,
+    "c6": 7
    }
   ]
  }
