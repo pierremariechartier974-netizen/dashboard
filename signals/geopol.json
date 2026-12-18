@@ -1,5 +1,5 @@
 {
- "le": 1797585683320,
+ "le": 1797585888898,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
@@ -8,9 +8,9 @@
    "reference": "7 j",
    "titres_6h": 17,
    "titres_24h": 97,
-   "escalade": 23,
+   "escalade": 22,
    "apaisement": 3,
-   "ton": 0.59,
+   "ton": 0.58,
    "sens_probable": 0,
    "titres": [
     {
@@ -74,15 +74,20 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.8,
+   "pic_couverture": 0.88,
    "reference": "7 j",
-   "titres_6h": 28,
+   "titres_6h": 31,
    "titres_24h": 99,
    "escalade": 29,
-   "apaisement": 3,
-   "ton": 0.58,
+   "apaisement": 2,
+   "ton": 0.59,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Takeaways from AP investigation on Russia's bombing of a civilian Ukrainian shelter - Newsday",
+     "source": "Newsday",
+     "date": "Fri, 18 Dec 2026 09:20:37 GMT"
+    },
     {
      "titre": "'Offered a job, not a war': Southeast Asians duped into Russia's fight - Reuters",
      "source": "Reuters",
@@ -97,11 +102,6 @@
      "titre": "EU adopts 22nd package of sanctions against Russia - The European Sting",
      "source": "The European Sting",
      "date": "Fri, 18 Dec 2026 09:07:42 GMT"
-    },
-    {
-     "titre": "Russia Ukraine War Shelter Attack - chronicleonline.com",
-     "source": "chronicleonline.com",
-     "date": "Fri, 18 Dec 2026 09:00:29 GMT"
     }
    ],
    "source": "Google News"
@@ -109,10 +109,10 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.9,
+   "pic_couverture": 0.8,
    "reference": "7 j",
-   "titres_6h": 9,
-   "titres_24h": 57,
+   "titres_6h": 8,
+   "titres_24h": 59,
    "escalade": 2,
    "apaisement": 2,
    "ton": 0.0,
@@ -124,11 +124,6 @@
      "date": "Fri, 18 Dec 2026 08:24:34 GMT"
     },
     {
-     "titre": "U.S. military developing plans for potential operation in Cuba — CNN - The New Voice of Ukraine",
-     "source": "The New Voice of Ukraine",
-     "date": "Fri, 18 Dec 2026 07:49:00 GMT"
-    },
-    {
      "titre": "Handmade, high-end — and barely hanging on. How Ukraine's independent brands try to survive wartime economy - The Kyiv Independent",
      "source": "The Kyiv Independent",
      "date": "Fri, 18 Dec 2026 07:37:46 GMT"
@@ -137,6 +132,11 @@
      "titre": "Congress overrides Trump’s Epstein veto as his administration’s crisis deepens - World Socialist Web Site",
      "source": "World Socialist Web Site",
      "date": "Fri, 18 Dec 2026 06:48:01 GMT"
+    },
+    {
+     "titre": "Revolt against Trump, the crisis in Ukraine, and the Kremlin's secret war: where these changes are leading - LIGA.net",
+     "source": "LIGA.net",
+     "date": "Fri, 18 Dec 2026 06:16:18 GMT"
     }
    ],
    "source": "Google News"
@@ -150,9 +150,19 @@
    "titres_24h": 98,
    "escalade": 10,
    "apaisement": 5,
-   "ton": 0.11,
+   "ton": 0.1,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Crypto ETFs Record $34 Million in Outflows as Bitcoin Funds Extend Losing Streak to Six Days - FinanceFeeds",
+     "source": "FinanceFeeds",
+     "date": "Fri, 18 Dec 2026 09:22:54 GMT"
+    },
+    {
+     "titre": "FBI says TraderTraitor used fake company to target crypto firms as North Korean thefts near $8 billion - The Block",
+     "source": "The Block",
+     "date": "Fri, 18 Dec 2026 09:19:00 GMT"
+    },
     {
      "titre": "Bitcoin ETFs Bleed $89 Million as BTC Price Faces Fresh Pressure - Coinpaper",
      "source": "Coinpaper",
@@ -162,16 +172,6 @@
      "titre": "A $2.7 billion ETF attracted just $1 in tokenized assets for every $500,000 under management - CryptoSlate",
      "source": "CryptoSlate",
      "date": "Fri, 18 Dec 2026 08:55:36 GMT"
-    },
-    {
-     "titre": "JPMorgan Flags Historic Bitcoin Bearishness as Quantum Fears Weigh on Market - BigGo Finance",
-     "source": "BigGo Finance",
-     "date": "Fri, 18 Dec 2026 08:35:00 GMT"
-    },
-    {
-     "titre": "Mercado Bitcoin Resumes Cryptocurrency Withdrawals After Hack - ForkLog",
-     "source": "ForkLog",
-     "date": "Fri, 18 Dec 2026 08:00:00 GMT"
     }
    ],
    "source": "Google News"
@@ -179,34 +179,34 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.73,
+   "pic_couverture": 1.09,
    "reference": "7 j",
-   "titres_6h": 6,
-   "titres_24h": 49,
-   "escalade": 10,
-   "apaisement": 5,
-   "ton": 0.25,
+   "titres_6h": 9,
+   "titres_24h": 64,
+   "escalade": 14,
+   "apaisement": 9,
+   "ton": 0.19,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Brussels Seeks Approval to Sign EU–Australia Trade Deal - EU Today",
+     "source": "EU Today",
+     "date": "Fri, 18 Dec 2026 07:45:00 GMT"
+    },
+    {
+     "titre": "US tariff decision next week could have profound impact on Aussie lamb’s fortunes in 2027 - Sheep Central",
+     "source": "Sheep Central",
+     "date": "Fri, 18 Dec 2026 06:42:58 GMT"
+    },
     {
      "titre": "Could US lamb tariffs knock $2 a kilogram off Australian prices? - Farm Online",
      "source": "Farm Online",
      "date": "Fri, 18 Dec 2026 06:10:10 GMT"
     },
     {
-     "titre": "Claims possibility of China trade war risked security of US AI chips - The Australian",
-     "source": "The Australian",
-     "date": "Fri, 18 Dec 2026 05:48:45 GMT"
-    },
-    {
-     "titre": "EU adopts 22nd sanctions package against Russia, extends economic restrictions through 2029 - 巴士的報",
-     "source": "巴士的報",
-     "date": "Fri, 18 Dec 2026 04:47:11 GMT"
-    },
-    {
-     "titre": "More than just chips and tariffs: PM Wong says S'pore's ties with US and China 'in good shape' - The Straits Times",
-     "source": "The Straits Times",
-     "date": "Fri, 18 Dec 2026 04:14:53 GMT"
+     "titre": "US, China prepare to resume American oil supplies to Chinese market - Latest news from Azerbaijan",
+     "source": "Latest news from Azerbaijan",
+     "date": "Fri, 18 Dec 2026 05:51:39 GMT"
     }
    ],
    "source": "Google News"
@@ -1149,6 +1149,10 @@
    {
     "t": 1797585683320,
     "c6": 17
+   },
+   {
+    "t": 1797585888898,
+    "c6": 17
    }
   ],
   "XAUUSD": [
@@ -2086,6 +2090,10 @@
    },
    {
     "t": 1797585683320,
+    "c6": 3
+   },
+   {
+    "t": 1797585888898,
     "c6": 3
    }
   ],
@@ -3025,6 +3033,10 @@
    {
     "t": 1797585683320,
     "c6": 28
+   },
+   {
+    "t": 1797585888898,
+    "c6": 31
    }
   ],
   "GER40": [
@@ -3963,6 +3975,10 @@
    {
     "t": 1797585683320,
     "c6": 9
+   },
+   {
+    "t": 1797585888898,
+    "c6": 8
    }
   ],
   "BTCUSD": [
@@ -4900,6 +4916,10 @@
    },
    {
     "t": 1797585683320,
+    "c6": 26
+   },
+   {
+    "t": 1797585888898,
     "c6": 26
    }
   ],
@@ -5839,6 +5859,10 @@
    {
     "t": 1797585683320,
     "c6": 6
+   },
+   {
+    "t": 1797585888898,
+    "c6": 9
    }
   ]
  }
