@@ -1,37 +1,37 @@
 {
- "le": 1797582981394,
+ "le": 1797585683320,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.87,
+   "pic_couverture": 1.05,
    "reference": "7 j",
-   "titres_6h": 14,
-   "titres_24h": 96,
-   "escalade": 25,
-   "apaisement": 5,
-   "ton": 0.54,
+   "titres_6h": 17,
+   "titres_24h": 97,
+   "escalade": 23,
+   "apaisement": 3,
+   "ton": 0.59,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Singapore-flagged oil tanker targeted in Strait of Hormuz; all 15 Indian seafarers safe - The Hindu",
+     "source": "The Hindu",
+     "date": "Fri, 18 Dec 2026 09:03:03 GMT"
+    },
+    {
+     "titre": "All 15 Indian Seafarers Safe After Oil tanker Targeted In Strait Of Hormuz Attack: Shipping Minister Sonowal - ETV Bharat",
+     "source": "ETV Bharat",
+     "date": "Fri, 18 Dec 2026 08:59:33 GMT"
+    },
+    {
+     "titre": "Oil prices on pace for 5 per cent weekly gain as Iran escalates Hormuz attacks - The National",
+     "source": "The National",
+     "date": "Fri, 18 Dec 2026 08:38:37 GMT"
+    },
     {
      "titre": "Oil Rises Over 5% Amid Strait of Hormuz Tanker Attacks - grafa.com",
      "source": "grafa.com",
      "date": "Fri, 18 Dec 2026 08:10:02 GMT"
-    },
-    {
-     "titre": "All 15 Indian seafarers safe after oil tanker targeted in Strait of Hormuz attack: Shipping Minister Sonowal - ANI News",
-     "source": "ANI News",
-     "date": "Fri, 18 Dec 2026 08:05:00 GMT"
-    },
-    {
-     "titre": "Iran: Oil tankers catch fire after hitting mines in Hormuz - L'Unione Sarda",
-     "source": "L'Unione Sarda",
-     "date": "Fri, 18 Dec 2026 07:37:06 GMT"
-    },
-    {
-     "titre": "Iran sees no serious US negotiations as tanker strikes intensify - The Arab Weekly",
-     "source": "The Arab Weekly",
-     "date": "Fri, 18 Dec 2026 06:58:40 GMT"
     }
    ],
    "source": "Google News"
@@ -39,15 +39,20 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.23,
+   "pic_couverture": 0.34,
    "reference": "7 j",
-   "titres_6h": 2,
-   "titres_24h": 41,
-   "escalade": 8,
+   "titres_6h": 3,
+   "titres_24h": 40,
+   "escalade": 7,
    "apaisement": 0,
-   "ton": 0.62,
+   "ton": 0.54,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Gold And Bitcoin: Can They Recover in 2027? - CMC Markets",
+     "source": "CMC Markets",
+     "date": "Fri, 18 Dec 2026 09:00:27 GMT"
+    },
     {
      "titre": "Behind China's renewed push to turn geopolitical turmoil into yuan gains - Reuters",
      "source": "Reuters",
@@ -59,14 +64,9 @@
      "date": "Fri, 18 Dec 2026 06:02:16 GMT"
     },
     {
-     "titre": "How Tehran Traded Billions in Bullion to Sidestep Western Financial Embargoes - azat.tv",
-     "source": "azat.tv",
+     "titre": "How Tehran Traded Billions in Bullion to Sidestep Western Financial Embargoes - Azat TV",
+     "source": "Azat TV",
      "date": "Fri, 18 Dec 2026 02:30:00 GMT"
-    },
-    {
-     "titre": "Iran taps $9 billion in gold to withstand US sanctions - Mining.com.au",
-     "source": "Mining.com.au",
-     "date": "Fri, 18 Dec 2026 02:29:24 GMT"
     }
    ],
    "source": "Google News"
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.6,
+   "pic_couverture": 0.8,
    "reference": "7 j",
-   "titres_6h": 21,
-   "titres_24h": 100,
-   "escalade": 30,
-   "apaisement": 4,
+   "titres_6h": 28,
+   "titres_24h": 99,
+   "escalade": 29,
+   "apaisement": 3,
    "ton": 0.58,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Ukraine brings 1,002 soldiers home in largest exchange of war as holiday ceasefire takes shape - The Ukrainian Weekly",
-     "source": "The Ukrainian Weekly",
-     "date": "Fri, 18 Dec 2026 08:27:47 GMT"
+     "titre": "'Offered a job, not a war': Southeast Asians duped into Russia's fight - Reuters",
+     "source": "Reuters",
+     "date": "Fri, 18 Dec 2026 09:15:07 GMT"
     },
     {
-     "titre": "Five updates from the Ukraine-Russia war as Crimean Bridge is struck again - The Independent",
-     "source": "The Independent",
-     "date": "Fri, 18 Dec 2026 08:20:00 GMT"
+     "titre": "Ukraine strikes the Kerch Bridge in Crimea again, a Russia-appointed official says - Audacy",
+     "source": "Audacy",
+     "date": "Fri, 18 Dec 2026 09:14:00 GMT"
     },
     {
-     "titre": "Ukraine News Today: Breaking Updates & Live Coverage - December 18, 2026 from Kyiv Post - Kyiv Post",
-     "source": "Kyiv Post",
-     "date": "Fri, 18 Dec 2026 08:01:57 GMT"
+     "titre": "EU adopts 22nd package of sanctions against Russia - The European Sting",
+     "source": "The European Sting",
+     "date": "Fri, 18 Dec 2026 09:07:42 GMT"
     },
     {
-     "titre": "KuCoin Rejects EU Transaction Ban Under 22nd Russia Sanctions Package, Plans Legal Challenge - FinanceFeeds",
-     "source": "FinanceFeeds",
-     "date": "Fri, 18 Dec 2026 07:55:40 GMT"
+     "titre": "Russia Ukraine War Shelter Attack - chronicleonline.com",
+     "source": "chronicleonline.com",
+     "date": "Fri, 18 Dec 2026 09:00:29 GMT"
     }
    ],
    "source": "Google News"
@@ -109,19 +109,24 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 1.0,
+   "pic_couverture": 0.9,
    "reference": "7 j",
-   "titres_6h": 10,
+   "titres_6h": 9,
    "titres_24h": 57,
-   "escalade": 3,
+   "escalade": 2,
    "apaisement": 2,
-   "ton": 0.06,
+   "ton": 0.0,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Russia exploiting Britain’s military recruitment crisis to undermine confidence in UK’s ability to fight a war - www.lbc.co.uk",
-     "source": "www.lbc.co.uk",
+     "titre": "Russia exploiting Britain’s military recruitment crisis to undermine confidence in UK’s ability to fight a war - LBC",
+     "source": "LBC",
      "date": "Fri, 18 Dec 2026 08:24:34 GMT"
+    },
+    {
+     "titre": "U.S. military developing plans for potential operation in Cuba — CNN - The New Voice of Ukraine",
+     "source": "The New Voice of Ukraine",
+     "date": "Fri, 18 Dec 2026 07:49:00 GMT"
     },
     {
      "titre": "Handmade, high-end — and barely hanging on. How Ukraine's independent brands try to survive wartime economy - The Kyiv Independent",
@@ -132,11 +137,6 @@
      "titre": "Congress overrides Trump’s Epstein veto as his administration’s crisis deepens - World Socialist Web Site",
      "source": "World Socialist Web Site",
      "date": "Fri, 18 Dec 2026 06:48:01 GMT"
-    },
-    {
-     "titre": "Revolt against Trump, the crisis in Ukraine, and the Kremlin's secret war: where these changes are leading - LIGA.net",
-     "source": "LIGA.net",
-     "date": "Fri, 18 Dec 2026 06:16:18 GMT"
     }
    ],
    "source": "Google News"
@@ -144,34 +144,34 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.92,
+   "pic_couverture": 1.14,
    "reference": "7 j",
-   "titres_6h": 21,
-   "titres_24h": 97,
-   "escalade": 13,
+   "titres_6h": 26,
+   "titres_24h": 98,
+   "escalade": 10,
    "apaisement": 5,
-   "ton": 0.17,
+   "ton": 0.11,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Bitcoin ETFs Bleed $89 Million as BTC Price Faces Fresh Pressure - Coinpaper",
+     "source": "Coinpaper",
+     "date": "Fri, 18 Dec 2026 08:58:23 GMT"
+    },
+    {
+     "titre": "A $2.7 billion ETF attracted just $1 in tokenized assets for every $500,000 under management - CryptoSlate",
+     "source": "CryptoSlate",
+     "date": "Fri, 18 Dec 2026 08:55:36 GMT"
+    },
+    {
+     "titre": "JPMorgan Flags Historic Bitcoin Bearishness as Quantum Fears Weigh on Market - BigGo Finance",
+     "source": "BigGo Finance",
+     "date": "Fri, 18 Dec 2026 08:35:00 GMT"
+    },
     {
      "titre": "Mercado Bitcoin Resumes Cryptocurrency Withdrawals After Hack - ForkLog",
      "source": "ForkLog",
      "date": "Fri, 18 Dec 2026 08:00:00 GMT"
-    },
-    {
-     "titre": "Analysts Set Nike Inc Stock Price Target for 2027 Amid Broader Declining Sales - CryptoRank",
-     "source": "CryptoRank",
-     "date": "Fri, 18 Dec 2026 07:58:56 GMT"
-    },
-    {
-     "titre": "Crypto Markets Today: Ether leads as SEC clarifies DeFi lending pools - TechBullion",
-     "source": "TechBullion",
-     "date": "Fri, 18 Dec 2026 07:30:00 GMT"
-    },
-    {
-     "titre": "Bitcoin Slips While Ether and Altcoins Advance as ETF Outflows Top $1 Billion - BigGo Finance",
-     "source": "BigGo Finance",
-     "date": "Fri, 18 Dec 2026 07:29:40 GMT"
     }
    ],
    "source": "Google News"
@@ -179,13 +179,13 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.84,
+   "pic_couverture": 0.73,
    "reference": "7 j",
-   "titres_6h": 7,
+   "titres_6h": 6,
    "titres_24h": 49,
-   "escalade": 12,
+   "escalade": 10,
    "apaisement": 5,
-   "ton": 0.33,
+   "ton": 0.25,
    "sens_probable": 0,
    "titres": [
     {
@@ -214,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1796978772352,
-    "c6": 9
-   },
    {
     "t": 1796981471577,
     "c6": 9
@@ -1149,13 +1145,13 @@
    {
     "t": 1797582981394,
     "c6": 14
+   },
+   {
+    "t": 1797585683320,
+    "c6": 17
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1796978772352,
-    "c6": 11
-   },
    {
     "t": 1796981471577,
     "c6": 0
@@ -2087,13 +2083,13 @@
    {
     "t": 1797582981394,
     "c6": 2
+   },
+   {
+    "t": 1797585683320,
+    "c6": 3
    }
   ],
   "EURUSD": [
-   {
-    "t": 1796978772352,
-    "c6": 0
-   },
    {
     "t": 1796981471577,
     "c6": 34
@@ -3025,13 +3021,13 @@
    {
     "t": 1797582981394,
     "c6": 21
+   },
+   {
+    "t": 1797585683320,
+    "c6": 28
    }
   ],
   "GER40": [
-   {
-    "t": 1796978772352,
-    "c6": 6
-   },
    {
     "t": 1796981471577,
     "c6": 6
@@ -3963,13 +3959,13 @@
    {
     "t": 1797582981394,
     "c6": 10
+   },
+   {
+    "t": 1797585683320,
+    "c6": 9
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1796978772352,
-    "c6": 18
-   },
    {
     "t": 1796981471577,
     "c6": 23
@@ -4901,13 +4897,13 @@
    {
     "t": 1797582981394,
     "c6": 21
+   },
+   {
+    "t": 1797585683320,
+    "c6": 26
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1796978772352,
-    "c6": 14
-   },
    {
     "t": 1796981471577,
     "c6": 14
@@ -5839,6 +5835,10 @@
    {
     "t": 1797582981394,
     "c6": 7
+   },
+   {
+    "t": 1797585683320,
+    "c6": 6
    }
   ]
  }
