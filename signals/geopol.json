@@ -1,32 +1,63 @@
 {
- "le": 1797692466946,
+ "le": 1797695170695,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 1.37,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 23,
+   "titres_24h": 97,
+   "escalade": 38,
+   "apaisement": 4,
+   "ton": 0.5,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "US Treasury lifts sanctions on companies and oil tankers linked to Iran - سانا",
+     "source": "سانا",
+     "date": "Sat, 19 Dec 2026 15:38:06 GMT"
+    },
+    {
+     "titre": "Two oil tankers explode in Strait of Hormuz, Iran warns ships - Daijiworld",
+     "source": "Daijiworld",
+     "date": "Sat, 19 Dec 2026 14:53:02 GMT"
+    },
+    {
+     "titre": "US Lifts Sanctions On Six Companies, Nine Tankers Linked To Iranian Oil - The Whistler Newspaper",
+     "source": "The Whistler Newspaper",
+     "date": "Sat, 19 Dec 2026 14:51:23 GMT"
+    },
+    {
+     "titre": "Ukraine strikes one of Russia's largest oil refineries, sparking massive fires - RBC-Ukraine",
+     "source": "RBC-Ukraine",
+     "date": "Sat, 19 Dec 2026 14:35:30 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.79,
+   "pic_couverture": 1.13,
    "reference": "7 j",
-   "titres_6h": 7,
-   "titres_24h": 54,
+   "titres_6h": 10,
+   "titres_24h": 51,
    "escalade": 8,
    "apaisement": 1,
-   "ton": 0.29,
+   "ton": 0.28,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "2026 ends and 2027 begins with America on an economic and geopolitical precipice - Orange County Register",
+     "source": "Orange County Register",
+     "date": "Sat, 19 Dec 2026 15:00:49 GMT"
+    },
+    {
+     "titre": "Government prepares to end fuel subsidies as relief scheme expires on December 20 - Aaj English TV",
+     "source": "Aaj English TV",
+     "date": "Sat, 19 Dec 2026 14:37:01 GMT"
+    },
     {
      "titre": "The 124-year-old coin from South Africa worth R1.4 million - BusinessTech",
      "source": "BusinessTech",
@@ -36,16 +67,6 @@
      "titre": "Countries split over public and private funding for small nuclear reac… - Rich Picks Daily",
      "source": "Rich Picks Daily",
      "date": "Sat, 19 Dec 2026 14:00:00 GMT"
-    },
-    {
-     "titre": "Gold prices rise in global and local markets - Aaj English TV",
-     "source": "Aaj English TV",
-     "date": "Sat, 19 Dec 2026 12:27:25 GMT"
-    },
-    {
-     "titre": "‘Strong sense of crisis’: Japan is rethinking its military future — Five big changes in its new defence strategy - Livemint",
-     "source": "Livemint",
-     "date": "Sat, 19 Dec 2026 11:02:39 GMT"
     }
    ],
    "source": "Google News"
@@ -53,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.17,
+   "pic_couverture": 1.29,
    "reference": "7 j",
-   "titres_6h": 40,
-   "titres_24h": 91,
-   "escalade": 45,
-   "apaisement": 7,
-   "ton": 0.61,
+   "titres_6h": 44,
+   "titres_24h": 92,
+   "escalade": 48,
+   "apaisement": 6,
+   "ton": 0.64,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Zelenskyy denies that U.S. is ignoring his calls, says he’ll keep asking for support - CTV News",
-     "source": "CTV News",
-     "date": "Sat, 19 Dec 2026 14:46:19 GMT"
+     "titre": "2026 in photos. The defining images of the year in Ukraine and around the world - The New Voice of Ukraine",
+     "source": "The New Voice of Ukraine",
+     "date": "Sat, 19 Dec 2026 15:40:38 GMT"
     },
     {
-     "titre": "TRT Afrika - Türkiye brings Europe and Middle East together in Berlin talks on Ukraine, Gaza and Iran - Howl.link",
-     "source": "Howl.link",
-     "date": "Sat, 19 Dec 2026 14:46:17 GMT"
+     "titre": "Southeast Asians duped into joining Russia's war on Ukraine - NST Online",
+     "source": "NST Online",
+     "date": "Sat, 19 Dec 2026 15:30:12 GMT"
     },
     {
-     "titre": "European Press Weighs Escalating Risk of Russian War Spreading to NATO and EU Territory - Kyiv Post",
-     "source": "Kyiv Post",
-     "date": "Sat, 19 Dec 2026 14:42:02 GMT"
+     "titre": "Japan Prepares for Prolonged War in Biggest Military Overhaul Since 1945 - UNITED24 Media",
+     "source": "UNITED24 Media",
+     "date": "Sat, 19 Dec 2026 15:25:31 GMT"
     },
     {
-     "titre": "Ukraine's drone chief Magyar on record Russian losses, isolating Crimea, and the future of war - The Kyiv Independent",
-     "source": "The Kyiv Independent",
-     "date": "Sat, 19 Dec 2026 14:38:50 GMT"
+     "titre": "Ukraine charges suspect for car bomb that killed military commander in Kyiv - CBS News",
+     "source": "CBS News",
+     "date": "Sat, 19 Dec 2026 15:02:51 GMT"
     }
    ],
    "source": "Google News"
@@ -88,15 +109,36 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 1.69,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 17,
+   "titres_24h": 52,
+   "escalade": 12,
+   "apaisement": 1,
+   "ton": 0.42,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Putin will 'weaponise' cost of living crisis & make UK food prices soar - The Irish Sun",
+     "source": "The Irish Sun",
+     "date": "Sat, 19 Dec 2026 14:47:36 GMT"
+    },
+    {
+     "titre": "Admission from Brussels: The European Union could fall apart! - TodayPress.tv",
+     "source": "TodayPress.tv",
+     "date": "Sat, 19 Dec 2026 14:33:30 GMT"
+    },
+    {
+     "titre": "Belgium's crisis threatens Ukraine funding and stalls frozen Russian assets decision - Bankingnews",
+     "source": "Bankingnews",
+     "date": "Sat, 19 Dec 2026 13:22:16 GMT"
+    },
+    {
+     "titre": "Ships carrying 10 Azerbaijanis hit by drones – Captain missing - TodayPress.tv",
+     "source": "TodayPress.tv",
+     "date": "Sat, 19 Dec 2026 13:21:39 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "BTCUSD": {
@@ -105,12 +147,17 @@
    "pic_couverture": 0.7,
    "reference": "7 j",
    "titres_6h": 17,
-   "titres_24h": 100,
-   "escalade": 9,
+   "titres_24h": 99,
+   "escalade": 11,
    "apaisement": 1,
-   "ton": 0.24,
+   "ton": 0.27,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Bitcoin ETF Forecast: How Much Could Spot Bitcoin ETFs Hold by 2030? - Benzinga",
+     "source": "Benzinga",
+     "date": "Sat, 19 Dec 2026 15:30:05 GMT"
+    },
     {
      "titre": "Bitcoin’s Weekend Price Rally Above $47K Masks Mounting Christmas Selling Pressure - Bitcoin News",
      "source": "Bitcoin News",
@@ -125,11 +172,6 @@
      "titre": "Binance Restricts Transactions With 16 Crypto Providers Under EU Sanctions | CryptoQuorum - Howl.link",
      "source": "Howl.link",
      "date": "Sat, 19 Dec 2026 14:15:48 GMT"
-    },
-    {
-     "titre": "Can Bitcoin Get Back Above $58,000 Before Year-End? Gemini Responds to Fidelity's Jurrien Timmer - 24/7 Wall St.",
-     "source": "24/7 Wall St.",
-     "date": "Sat, 19 Dec 2026 14:01:00 GMT"
     }
    ],
    "source": "Google News"
@@ -137,19 +179,19 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.72,
+   "pic_couverture": 0.6,
    "reference": "7 j",
-   "titres_6h": 6,
-   "titres_24h": 37,
-   "escalade": 12,
+   "titres_6h": 5,
+   "titres_24h": 35,
+   "escalade": 11,
    "apaisement": 1,
-   "ton": 0.69,
+   "ton": 0.71,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "China issues a warning to Washington over sanctions against a joint venture in Cuba - CiberCuba",
+     "titre": "China issues a warning to Washington over sanctions against joint venture in Cuba - CiberCuba",
      "source": "CiberCuba",
-     "date": "Sat, 19 Dec 2026 12:30:22 GMT"
+     "date": "Sat, 19 Dec 2026 15:01:01 GMT"
     },
     {
      "titre": "China Keeps EPDM Rubber Tariffs Through 2031, U.S. Levies Top 214% - BigGo Finance",
@@ -172,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797090057325,
-    "c6": 17
-   },
    {
     "t": 1797092758812,
     "c6": 17
@@ -1111,13 +1149,13 @@
    {
     "t": 1797692466946,
     "c6": 0
+   },
+   {
+    "t": 1797695170695,
+    "c6": 23
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797090057325,
-    "c6": 8
-   },
    {
     "t": 1797092758812,
     "c6": 7
@@ -2053,13 +2091,13 @@
    {
     "t": 1797692466946,
     "c6": 7
+   },
+   {
+    "t": 1797695170695,
+    "c6": 10
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797090057325,
-    "c6": 31
-   },
    {
     "t": 1797092758812,
     "c6": 29
@@ -2995,13 +3033,13 @@
    {
     "t": 1797692466946,
     "c6": 40
+   },
+   {
+    "t": 1797695170695,
+    "c6": 44
    }
   ],
   "GER40": [
-   {
-    "t": 1797090057325,
-    "c6": 14
-   },
    {
     "t": 1797092758812,
     "c6": 14
@@ -3937,13 +3975,13 @@
    {
     "t": 1797692466946,
     "c6": 0
+   },
+   {
+    "t": 1797695170695,
+    "c6": 17
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797090057325,
-    "c6": 19
-   },
    {
     "t": 1797092758812,
     "c6": 20
@@ -4879,13 +4917,13 @@
    {
     "t": 1797692466946,
     "c6": 17
+   },
+   {
+    "t": 1797695170695,
+    "c6": 17
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797090057325,
-    "c6": 6
-   },
    {
     "t": 1797092758812,
     "c6": 3
@@ -5821,6 +5859,10 @@
    {
     "t": 1797692466946,
     "c6": 6
+   },
+   {
+    "t": 1797695170695,
+    "c6": 5
    }
   ]
  }
