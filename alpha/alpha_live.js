@@ -47,22 +47,63 @@ async function traiter(m) {
   try { ctx = await contexteSDO(paire, (mk.bid + mk.offer) / 2, leurDir); } catch (e) { CTS = null; }
   if (!ctx) { await tg(`ℹ️ Signal ${paire} reçu : contexte SDO indisponible (cTrader), pas de trade.`); return; }
   const z = ctx.contre[0];
-  if (!z) { await tg(`ℹ️ Signal ${paire} ${x[2]} : leur entrée n'est pas dans une zone contraire${ctx.pour.length ? ` (elle est même dans une ${ctx.pour[0].type} ${ctx.pour[0].tf} de leur sens)` : ''} → pas de trade.`); return; }
-  if (ETAT.ouverts.some(o => o.paire === paire)) { await tg(`ℹ️ ${paire} : déjà une position ouverte, signal ignoré.`); return; }
-  const acc = await CAP.compte(); if (!CAP.estDemo() || String(acc.id) !== String(C.capital_compte_id)) { await tg(`⛔ Refus : compte actif ${acc.id}, attendu « Test alpha market ».`); return; }
+  if (!z) { const H = C.surveillance_h || 4; ETAT.surv = (ETAT.surv || []).filter(w => w.paire !== paire); ETAT.surv.push({ paire, t: Date.now(), fin: Date.now() + H * 36e5, origine: x[2] }); sauver('surveillance');
+    await tg(`👀 Signal ${paire} ${x[2]} : leur entrée n'est pas dans une zone contraire${ctx.pour.length ? ` (elle est dans une ${ctx.pour[0].type} ${ctx.pour[0].tf} de leur sens)` : ''}. On ne les suit pas : ${paire} est surveillé ${H} h avec notre règle (zone H1/H4 touchée + rejet M5 confirmé).`); return; }
+  await passer(paire, nous, (C.stop_pips || 30) * pip, `INVERSE de leur ${x[2]} (leur entrée est dans une ${z.type} ${z.tf} ${z.lo.toFixed(d)}–${z.hi.toFixed(d)})`, 'inverse');
+}
+/* ordre au marché commun (inverse ou règle propre) : stop à distPrix, TP 2R, risque du module, limite du jour, une position par paire */
+async function passer(paire, nous, distPrix, libelle, regle) {
+  const sens = nous > 0 ? 'ACHAT' : 'VENTE', pip = pipDe(paire), d = dec(paire);
+  if (ETAT.ouverts.some(o => o.paire === paire)) { await tg(`ℹ️ ${paire} : déjà une position ouverte, pas de nouvelle entrée.`); return false; }
+  const acc = await CAP.compte(); if (!CAP.estDemo() || String(acc.id) !== String(C.capital_compte_id)) { await tg(`⛔ Refus : compte actif ${acc.id}, attendu « Test alpha market ».`); return false; }
   const jour = t => Math.floor((t + 4 * 36e5) / 864e5), perdu = -Math.min(0, ETAT.journal.filter(j => jour(j.clos) === jour(Date.now())).reduce((a, j) => a + (j.usd || 0), 0));
-  const risque = acc.solde * (C.risque_pct || 1) / 100; if ((perdu + ETAT.ouverts.length * risque + risque) / acc.solde * 100 > (C.perte_max_jour_pct || 2.5)) { await tg(`⏸️ ${paire} : limite du jour, pas de trade.`); return; }
-  const px = nous > 0 ? mk.offer : mk.bid; let slP = C.stop_pips || 30;
+  const risque = acc.solde * (C.risque_pct || 1) / 100; if ((perdu + ETAT.ouverts.length * risque + risque) / acc.solde * 100 > (C.perte_max_jour_pct || 2.5)) { await tg(`⏸️ ${paire} : limite du jour, pas de trade.`); return false; }
+  const mk = await CAP.marche(paire), px = nous > 0 ? mk.offer : mk.bid; let dist = distPrix;
   for (let essai = 0; essai < 2; essai++) {
-    const sl = px - nous * slP * pip, tp = px + nous * (C.tp_r || 2) * slP * pip;
+    const sl = px - nous * dist, tp = px + nous * (C.tp_r || 2) * dist;
     const T0 = await CAP.taille(paire, risque, 1, 1), fx = T0.devise && T0.devise !== 'USD' && acc.devise === 'USD' ? (await taux(T0.devise)) : 1;
-    const T = await CAP.taille(paire, risque, slP * pip, fx); if (!(T.taille >= T.min)) { await tg(`⚠️ ${paire} : taille trop petite.`); return; }
+    const T = await CAP.taille(paire, risque, dist, fx); if (!(T.taille >= T.min)) { await tg(`⚠️ ${paire} : taille trop petite.`); return false; }
     try { const r = await CAP.ouvrir(paire, sens, T.taille, +sl.toFixed(d), +tp.toFixed(d)); const id = r.affectedDeals && r.affectedDeals[0] ? r.affectedDeals[0].dealId : r.dealId;
-      if (r.dealStatus !== 'ACCEPTED' || !id) { await tg(`⚠️ ${paire} : ordre refusé (${r.reason || r.dealStatus}).`); return; }
-      const e = +r.level || px; ETAT.ouverts.push({ paire, dir: nous, sens, e, sl, tp, R: slP * pip, dealId: id, t: Date.now(), risque: +risque.toFixed(2) });
-      await tg(`${nous > 0 ? '🔵 ACHAT' : '🔴 VENTE'} ${paire} à ${e.toFixed(d)} — INVERSE de leur ${x[2]} (leur entrée est dans une ${z.type} ${z.tf} ${z.lo.toFixed(d)}–${z.hi.toFixed(d)})\n⛔ Stop ${sl.toFixed(d)} (${slP} pips) · 🎯 TP ${tp.toFixed(d)} (${(C.tp_r || 2) * slP} pips, 2R) · risque ${risque.toFixed(0)} $ (1 %)`);
-      sauver('entrée'); return;
-    } catch (e) { const mm = /stoploss\.(minvalue|maxvalue): ([\d.]+)/.exec(e.message); if (mm && essai === 0) { slP = Math.ceil(Math.abs(+mm[2] - px) / pip) + 1; continue; } await tg(`⚠️ ${paire} : ordre en échec (${e.message}).`); return; } }
+      if (r.dealStatus !== 'ACCEPTED' || !id) { await tg(`⚠️ ${paire} : ordre refusé (${r.reason || r.dealStatus}).`); return false; }
+      const e = +r.level || px; ETAT.ouverts.push({ paire, dir: nous, sens, e, sl, tp, R: dist, dealId: id, t: Date.now(), risque: +risque.toFixed(2), regle });
+      await tg(`${nous > 0 ? '🔵 ACHAT' : '🔴 VENTE'} ${paire} à ${e.toFixed(d)} — ${libelle}\n⛔ Stop ${sl.toFixed(d)} (${(dist / pip).toFixed(1)} pips) · 🎯 TP ${tp.toFixed(d)} (2R) · risque ${risque.toFixed(0)} $`);
+      sauver('entrée'); return true;
+    } catch (e) { const mm = /stoploss\.(minvalue|maxvalue): ([\d.]+)/.exec(e.message); if (mm && essai === 0) { dist = Math.abs(+mm[2] - px) + pip; continue; } await tg(`⚠️ ${paire} : ordre en échec (${e.message}).`); return false; } }
+  return false;
+}
+/* 19/12 (Pierre) : signal sans incohérence nette → on ne les suit pas (−0,19R/trade sur 706 signaux) ; on surveille l'actif annoncé
+   pendant quelques heures avec NOTRE règle : zone SDO H1 touchée, rejet M5 confirmé, stop resserré au-delà de l'extrême atteint dans la zone, TP 2R */
+const ZONES = {};
+async function barres(paire, periode, depuis) {
+  if (!CT) CT = require('../ctrader.js'); if (!CTS) CTS = await CT.session(CTC, false);
+  const s = await CT.findSymbol(CTS, CTC, [paire]); if (!s) return null;
+  const B = await CT.trendbars(CTS, CTC, s.symbolId, periode, depuis, Date.now()), vu = new Set();
+  return B.filter(b => !vu.has(b.t) && vu.add(b.t)).sort((a, b) => a.t - b.t);
+}
+async function surveiller() {
+  const now = Date.now(); ETAT.surv = (ETAT.surv || []).filter(w => now < w.fin && !w.fait);
+  for (const w of ETAT.surv) {
+    if (ETAT.ouverts.some(o => o.paire === w.paire)) continue;
+    try {
+      if (!ZONES[w.paire] || now - ZONES[w.paire].t > 36e5) { const h = await barres(w.paire, 9, now - 60 * 864e5); if (!h || h.length < 300) continue; const h1 = h.filter(b => b.t + 36e5 <= now).slice(-1000); ZONES[w.paire] = { t: now, sd: SDO.analyze(h1, h1[h1.length - 1].c) }; }
+      const sd = ZONES[w.paire].sd, M1 = (await barres(w.paire, 1, w.t)) || []; if (M1.length < 10) continue;
+      const rngs = M1.slice(-30).map(b => b.h - b.l).sort((a, b) => a - b), rng = rngs[rngs.length >> 1] || 0, last = M1[M1.length - 1];
+      for (const z of sd.zones.filter(z => z.tf === 'H1' || z.tf === 'H4')) {
+        const dir = z.type === 'demand' ? 1 : -1, iT = M1.findIndex(b => dir > 0 ? b.l <= z.hi : b.h >= z.lo); if (iT < 0) continue;
+        const zStop = dir > 0 ? z.lo - 0.1 * (z.hi - z.lo) : z.hi + 0.1 * (z.hi - z.lo);
+        if (M1.slice(iT).some(b => dir > 0 ? b.c < zStop : b.c > zStop)) continue; /* zone cassée */
+        const M5 = []; for (const b of M1.slice(iT)) { const q = Math.floor(b.t / 3e5) * 3e5, Z = M5[M5.length - 1]; if (Z && Z.t === q) { Z.h = Math.max(Z.h, b.h); Z.l = Math.min(Z.l, b.l); Z.c = b.c; Z.fin = b.t; } else M5.push({ t: q, o: b.o, h: b.h, l: b.l, c: b.c, fin: b.t }); }
+        const clos = M5.filter(c => c.fin >= c.t + 4 * 6e4); let rj = null, conf = null;
+        for (const c of clos) { if (rj && c.t > rj.t && (dir > 0 ? c.c > rj.h : c.c < rj.l)) { conf = c; break; } if (!rj && (dir > 0 ? c.l <= z.hi && c.c > z.hi && c.c > c.o : c.h >= z.lo && c.c < z.lo && c.c < c.o)) rj = c; }
+        if (!conf || last.t - conf.fin > 3 * 6e4) continue; /* confirmation trop ancienne : on ne court pas après le prix */
+        const ex = M1.slice(iT).filter(b => b.t <= conf.fin).reduce((a, b) => dir > 0 ? Math.min(a, b.l) : Math.max(a, b.h), dir > 0 ? Infinity : -Infinity);
+        let sl = ex - dir * Math.max(0.5 * rng, 0.05 * Math.abs(conf.c - zStop)); if (dir > 0 ? sl < zStop : sl > zStop) sl = zStop;
+        const dist = Math.abs(last.c - sl); if (!(dist > 0) || (dir > 0 ? last.c <= sl : last.c >= sl)) continue;
+        w.fait = now; await passer(w.paire, dir, dist, `NOTRE règle sur l'actif annoncé (signal ${w.origine} du canal) : ${z.type} ${z.tf} ${z.lo.toFixed(dec(w.paire))}–${z.hi.toFixed(dec(w.paire))} touchée, rejet M5 confirmé, stop resserré`, 'propre');
+        sauver('surveillance'); break;
+      }
+    } catch (e) { CTS = null; console.error('[alpha] surveillance', e.message.slice(0, 80)); }
+  }
 }
 async function taux(dev) { try { const p = await CAP.marche(dev + 'USD'); return (p.bid + p.offer) / 2; } catch (e) { try { const p = await CAP.marche('USD' + dev); return 2 / (p.bid + p.offer); } catch (e2) { return 1; } } }
 const kzAvant30 = t => { const E = require('../engine.js'), a = E.killzones(t), b = E.killzones(t + 30 * 6e4); return b.londres && !a.londres ? 'Londres' : b.us && !a.us ? 'New York' : null; }; /* 16/12 : 30 min avant une kill zone */
@@ -88,7 +129,7 @@ async function gerer() {
   if (ETAT.canal && typeof ETAT.canal[1] !== 'string') { delete ETAT.canal; sauver('cache canal réinitialisé'); }
   while (Date.now() - DEBUT < DUREE) {
     try {
-      await gerer();
+      await gerer(); await surveiller();
       let L = []; try { const R = JSON.parse(execFileSync('python3', [path.join(__dirname, 'lire.py'), String(ETAT.dernier || 0), ...(ETAT.canal || [])].map(String), { encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'], timeout: 60000 }));
         if (R.canal) ETAT.canal = R.canal.map(String); L = R.messages || []; if (R.erreur) { console.error('[alpha] lecture Telegram :', R.erreur); if (R.erreur === 'ChannelInvalidError') delete ETAT.canal; } } catch (e) { L = []; }
       if (Array.isArray(L) && L.length) { L.sort((a, b) => a.id - b.id);

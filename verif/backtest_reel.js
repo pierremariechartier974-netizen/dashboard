@@ -84,9 +84,9 @@ for (const [sym, X] of Object.entries(D.symboles)) {
     const debut = W.findIndex(b => b.t >= t - 5 * 6e4 && dansZone(b)); if (debut < 0) { refus('prix pas venu dans la zone'); continue; }
     let fin = W.length; for (let k = debut; k < W.length; k++) if (dir > 0 ? W[k].c < c.sl : W[k].c > c.sl) { fin = k; break; } /* invalidation : clôture au-delà du stop */
     /* rejet M15 confirmé à partir de l'index « depuis » ; renvoie l'index M1 de clôture de la bougie de confirmation */
-    const confirme = depuis => { const M = []; for (let k = Math.max(0, depuis - 15); k < fin; k++) { const b = W[k], q = Math.floor(b.t / 9e5) * 9e5, Z = M[M.length - 1];
+    const confirme = (depuis, P = 9e5) => { const M = []; for (let k = Math.max(0, depuis - 15); k < fin; k++) { const b = W[k], q = Math.floor(b.t / P) * P, Z = M[M.length - 1];
         if (Z && Z.t === q) { Z.h = Math.max(Z.h, b.h); Z.l = Math.min(Z.l, b.l); Z.c = b.c; Z.k = k; } else M.push({ t: q, o: b.o, h: b.h, l: b.l, c: b.c, k }); }
-      let rj = null; for (const m of M) { if (m.k < depuis || m.t + 9e5 - 6e4 > W[m.k].t) continue; /* bougie M15 complète et close après « depuis » */
+      let rj = null; for (const m of M) { if (m.k < depuis || m.t + P - 6e4 > W[m.k].t) continue; /* bougie complète et close après « depuis » */
         if (rj && m.t > rj.t && (dir > 0 ? m.c > rj.h : m.c < rj.l)) return m.k;
         if (!rj && (dir > 0 ? m.l <= z.hi && m.c > z.hi && m.c > m.o : m.h >= z.lo && m.c < z.lo && m.c < m.o)) rj = m; }
       return -1; };
@@ -100,10 +100,14 @@ for (const [sym, X] of Object.entries(D.symboles)) {
     const tol = 0.15 * (z.hi - z.lo), FIBS = {}; for (const [nomTF, B] of Object.entries(FTF)) { const ms = { M5: 3e5, M15: 9e5, M30: 18e5, H1: 36e5 }[nomTF], lv = fib786(B, W[debut].t, dir, ms); if (lv != null && lv >= z.lo - tol && lv <= z.hi + tol) FIBS[nomTF] = lv; }
     const FL = Object.values(FIBS), fibLv = FL.length ? Math.min(Math.max(FL.reduce((a, b) => a + b, 0) / FL.length, z.lo), z.hi) : null;
     for (const EN of ENTREES) {
-    const declenche = EN === 'rejet' ? rejet : confirme, rf = m => refus(ENTREES.length > 1 ? `${EN} : ${m}` : m);
+    const declenche = EN === 'rejet' ? rejet : EN === 'confirme5a' ? (d => confirme(d, 3e5)) : confirme, rf = m => refus(ENTREES.length > 1 ? `${EN} : ${m}` : m);
     if (EN === 'fib' && fibLv == null) { rf('pas de 0,786 dans la zone'); continue; }
     let kE = EN === 'contact' ? debut : EN === 'fib' ? W.findIndex((b, k) => k >= debut && k < fin && (dir > 0 ? b.l <= fibLv : b.h >= fibLv)) : declenche(debut); if (kE < 0) { rf('pas de déclenchement'); continue; }
     let sl = EN === 'contact' || EN === 'fib' ? (dir > 0 ? z.lo : z.hi) - dir * 0.1 * (z.hi - z.lo) : c.sl, note = [];
+    /* 19/12 : M5 confirmé + stop resserré (comme la veille) : au-delà de l'extrême atteint dans la zone, + max(½ range M1 médian, 5 % du risque de zone), jamais au-delà du stop de zone */
+    if (EN === 'confirme5a') { let ex = null; for (let k = debut; k <= kE; k++) ex = ex == null ? (dir > 0 ? W[k].l : W[k].h) : (dir > 0 ? Math.min(ex, W[k].l) : Math.max(ex, W[k].h));
+      const rg = W.slice(Math.max(0, kE - 30), kE).map(b => b.h - b.l).sort((a, b) => a - b), rng = rg[rg.length >> 1] || 0, ns = ex - dir * Math.max(rng * 0.5, Math.abs(W[kE].c - c.sl) * 0.05);
+      if (dir > 0 ? ns > sl : ns < sl) sl = ns; }
     /* liquidité non prise collée au stop (mode « attendre le sweep ») */
     const atr = sd.atr || 0, recent = W.slice(Math.max(0, kE - 120), kE + 1);
     const pool = atr ? (sd.liq || []).filter(q => { const dd = dir > 0 ? sl - q.p : q.p - sl; return dd >= -0.3 * atr && dd <= 0.5 * atr && !recent.some(b => dir > 0 ? b.l < q.p : b.h > q.p); }).sort((a, b) => Math.abs(a.p - sl) - Math.abs(b.p - sl))[0] : null;

@@ -167,12 +167,12 @@ function rejetM15(B, from, deja) {
 /* rejet M15 CONFIRMÉ (règle du 15/12 après-midi, étude 12 mois × 3 échantillons : +0,19R/trade hors Asie, positif sur les 3) :
    1re bougie M15 qui touche la zone et clôture de nouveau hors de la zone dans le sens du trade, puis une bougie M15 suivante
    qui clôture au-delà de l'extrême de cette bougie de rejet (au-dessus de son plus haut pour un achat). Entrée au marché, stop zone. */
-function confirmeM15(B, from) {
+function confirmeM15(B, from, n = 15) { /* 19/12 : unité paramétrable (M5 depuis le 19/12, décision de Pierre) */
   const Z = S.zone || ideal0(); if (!Z) return null;
-  const last = B[B.length - 1].t, M = resample(B.slice(Math.max(0, from - 15)), 15).filter(c => c.t + 15 * 6e4 <= last + 6e4);
+  const last = B[B.length - 1].t, M = resample(B.slice(Math.max(0, from - n)), n).filter(c => c.t + n * 6e4 <= last + 6e4);
   let rj = null;
-  for (const c of M) { if (c.t + 15 * 6e4 <= B[from].t) continue;
-    if (rj && c.t > rj.t && (dir > 0 ? c.c > rj.h : c.c < rj.l)) { const iC = B.findIndex(b => b.t >= c.t + 14 * 6e4); if (iC < 0) return null;
+  for (const c of M) { if (c.t + n * 6e4 <= B[from].t) continue;
+    if (rj && c.t > rj.t && (dir > 0 ? c.c > rj.h : c.c < rj.l)) { const iC = B.findIndex(b => b.t >= c.t + (n - 1) * 6e4); if (iC < 0) return null;
       let ex = null; for (let i = from; i <= iC; i++) ex = ex == null ? (dir < 0 ? B[i].h : B[i].l) : (dir < 0 ? Math.max(ex, B[i].h) : Math.min(ex, B[i].l));
       return { t15: c.t, iC, close: c.c, ext: ex, rejet: rj.t }; }
     const touche = dir < 0 ? c.h >= Z[0] : c.l <= Z[1], rejette = dir < 0 ? c.c < Z[0] && c.c < c.o : c.c > Z[1] && c.c > c.o;
@@ -189,7 +189,8 @@ function ideal0() { return null; }
   let inZone = -1, said = false, last = 0, k = 0, parti = false, POOLWAIT = null, attFvg = false, PB = null, PBfait = 0, CONFfait = 0;
   /* mode d'entrée (signals/rules.json → entree) : « rejet_m15 » = rejet M15 + ordre limite (pullback) ; « choch_m1 » = ancien mode CHoCH M1 (+ FVG M5 en mode qualité) */
   let ENTREE = { mode: 'rejet_m15', pullback: 0.5, stop: 'zone', validite_min: 60 }; try { ENTREE = { ...ENTREE, ...(JSON.parse(fs.readFileSync(path.join('signals', 'rules.json'), 'utf8')).entree || {}) }; } catch (e) { }
-  if (process.env.VERIF_ENTREE) ENTREE.mode = process.env.VERIF_ENTREE; /* contrôle automatique uniquement */
+  if (process.env.VERIF_ENTREE) ENTREE.mode = process.env.VERIF_ENTREE; if (process.env.VERIF_STOP) ENTREE.stop = process.env.VERIF_STOP; /* contrôle automatique uniquement */
+  const TFC = ENTREE.mode === 'rejet_m5_confirme' ? 5 : 15; /* unité de la confirmation */
   /* IV : signals/iv.json (verif/iv_fetch.py, rafraîchi par la boucle) ; régime haut si dernière IV > 1,15 × médiane des 90 jours précédents */
   const ivHaute = sym => { try { const L = JSON.parse(fs.readFileSync(path.join('signals', 'iv.json'), 'utf8'))[sym]; if (!L || L.length < 30) return null;
     const [t, iv] = L[L.length - 1]; if (Date.now() - t > 4 * 864e5) return null; const H = L.filter(x => x[0] < t && x[0] > t - 90 * 864e5).map(x => x[1]).sort((a, b) => a - b); if (H.length < 20) return null;
@@ -211,14 +212,14 @@ function ideal0() { return null; }
       /* gestion de la liquidité collée au stop (choisie par le backtest) : en mode « attendre le sweep », pas de signal tant que la liquidité n'est pas prise */
       const sweepOk = !POOLWAIT || B.slice(inZone).some(b => dir > 0 ? b.l < POOLWAIT.p : b.h > POOLWAIT.p);
       let c1 = null;
-      if (ENTREE.mode === 'rejet_m15_confirme' && S.zone) {
+      if ((ENTREE.mode === 'rejet_m15_confirme' || ENTREE.mode === 'rejet_m5_confirme') && S.zone) {
         /* liquidité collée au stop en mode « attendre le sweep » : on attend le balayage puis une NOUVELLE confirmation M15 après celui-ci */
         const debC = POOLWAIT ? Math.max(inZone, B.findIndex(b => dir > 0 ? b.l < POOLWAIT.p : b.h > POOLWAIT.p)) : inZone;
-        if (sweepOk && (!CONFfait || CONFfait <= debC)) { const r = confirmeM15(B, debC); if (r) { CONFfait = debC + 1;
+        if (sweepOk && (!CONFfait || CONFfait <= debC)) { const r = confirmeM15(B, debC, TFC); if (r) { CONFfait = debC + 1;
             const age = (B[B.length - 1].t - B[r.iC].t) / 6e4, ecart = Math.abs(B[B.length - 1].c - r.close), R1 = Math.abs(r.close - S.stop);
-            console.error(`[veille] rejet M15 (${new Date(r.rejet).toISOString().slice(11, 16)} UTC) confirmé par la M15 de ${new Date(r.t15).toISOString().slice(11, 16)} UTC (il y a ${age} min)`);
+            console.error(`[veille] rejet M${TFC} (${new Date(r.rejet).toISOString().slice(11, 16)} UTC) confirmé par la M${TFC} de ${new Date(r.t15).toISOString().slice(11, 16)} UTC (il y a ${age} min)`);
             if (age <= 3 || ecart <= 0.3 * R1) c1 = { i: B.length - 1, extreme: r.ext, conf: true };
-            else await tg(`👀 ${nm} ${S.sens} : rejet M15 confirmé à ${new Date(r.t15 + 9e5).toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit', timeZone: 'Indian/Reunion' })} mais le prix est déjà loin de la clôture de confirmation (${fmt(r.close)}). Le bot ne court pas après le prix.` + planManuel(B[B.length - 1].c, S.stop, dir)); } }
+            else await tg(`👀 ${nm} ${S.sens} : rejet M${TFC} confirmé à ${new Date(r.t15 + TFC * 6e4).toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit', timeZone: 'Indian/Reunion' })} mais le prix est déjà loin de la clôture de confirmation (${fmt(r.close)}). Le bot ne court pas après le prix.` + planManuel(B[B.length - 1].c, S.stop, dir)); } }
       } else if (ENTREE.mode === 'rejet_m15' && S.zone) {
         if (!PB && sweepOk) { const r = rejetM15(B, inZone, PBfait); if (r) { const lim = r.ext + (r.close - r.ext) * ENTREE.pullback;
             PB = { ...r, lim, expire: r.t15 + 15 * 6e4 + ENTREE.validite_min * 6e4, alerte: false };
@@ -355,7 +356,7 @@ function ideal0() { return null; }
           try { const FF = path.join('signals', 'zones_forcees.json'), LF = JSON.parse(fs.readFileSync(FF, 'utf8')); for (const f of LF) if (f.symbole === FORCE.symbole && f.depuis === FORCE.depuis) f.utilisee = Date.now(); fs.writeFileSync(FF, JSON.stringify(LF, null, 1)); } catch (err) { } }
         if (OBST_TEST) await tg(`🧪 TEST OBSTACLE (démo « Account » uniquement) · ${nm} ${S.sens} : ${OBST_TEST.n} à ${fmt(OBST_TEST.p)} se trouve avant 2R (${rr(OBST_TEST.p).toFixed(1).replace('.', ',')}R). Le trade est pris sur la démo pour mesurer l'impact, PAS sur Alpine. TP1 (50 %) à ${String(TP1_R).replace('.', ',')}R = ${fmt(e + dir * TP1_R * risk)}${rr(OBST_TEST.p) >= 1.2 ? ', juste avant l\'obstacle' : ' (fixe, obstacle trop proche)'}, puis break-even. Ne le prends pas à la main sur ton compte financé.`);
         await tg([`${dir > 0 ? '🟢🟢 BUY NOW' : '🔴🔴 SELL NOW'} · ${S.symbole} · ${lotBase ? lotBase.toFixed(lotBase < 1 ? 3 : 2) + ' lot' : ''}${CONTRE ? ' · ⚠️ CONTRE-TENDANCE' : ''}`,
-          `${nm} : ${dir > 0 ? 'ACHÈTE' : 'VENDS'} MAINTENANT à ≈ ${fmt(e)} · stop ${fmt(sl)}${lotBase ? ` (taille pour Alpine 5 000 $, ${String(RF.facteur).replace('.', ',')} % de risque)` : ''}`, c1.conf ? 'Confirmé en M15 (rejet de la zone puis clôture au-delà)' : 'Confirmé en M1', '',
+          `${nm} : ${dir > 0 ? 'ACHÈTE' : 'VENDS'} MAINTENANT à ≈ ${fmt(e)} · stop ${fmt(sl)}${lotBase ? ` (taille pour Alpine 5 000 $, ${String(RF.facteur).replace('.', ',')} % de risque)` : ''}`, c1.conf ? `Confirmé en M${TFC} (rejet de la zone puis clôture au-delà)${ENTREE.stop === 'affine' ? ' · stop resserré au-delà du plus haut / bas atteint dans la zone' : ''}` : 'Confirmé en M1', '',
           `Entrée ≈ ${fmt(e)}`, `Stop ${fmt(sl)} (écart ${fmt(risk)})`,
           /* 16/12 (Pierre) : DAX retiré des ordres du bot sur Alpine (lot 0,1 à 0,2 trop gros) ; il le prend à la main, petite taille, TP à 2R */
           ...(S.symbole === 'GER40' ? [`👤 DAX sur Alpine EN MANUEL (le bot ne passe pas l'ordre) : TP à 2R = ${fmt(e + dir * 2 * risk)} · stop ${fmt(sl)} · risque ≈ ${(risk * 0.1 * (S.eurusd || 1.08)).toFixed(0)} $ par 0,01 lot (${(risk * 0.1 * (S.eurusd || 1.08) / 50).toFixed(2).replace('.', ',')} % du compte par 0,01 lot)`] : []),
