@@ -11,8 +11,8 @@ const iso = t => new Date(t).toISOString().slice(0, 19);
   const R = { source: 'Capital.com', symboles: {} };
   for (const sym of (process.env.ACTIFS || 'SPX500').split(',').filter(Boolean)) {
     const epic = EPIC[sym] || sym, fin = Date.now(), B = new Map(), SP = {}; let vides = 0;
-    for (let a = fin; a > fin - JOURS * 864e5; a -= 1000 * 6e4) { const de = a - 1000 * 6e4; let j = null;
-      for (let essai = 0; essai < 4 && !j; essai++) { try { j = await CAP.api('GET', `/api/v1/prices/${epic}?resolution=MINUTE&max=1000&from=${iso(de)}&to=${iso(a)}`); } catch (e) { if (/404|400/.test(e.message)) { j = { prices: [] }; break; } await sleep(2000 * (essai + 1)); } }
+    let err = 0; for (let a = fin; a > fin - JOURS * 864e5; a -= 900 * 6e4) { const de = a - 900 * 6e4; let j = null;
+      for (let essai = 0; essai < 4 && !j; essai++) { try { j = await CAP.api('GET', `/api/v1/prices/${epic}?resolution=MINUTE&max=1000&from=${iso(de)}&to=${iso(a)}`); } catch (e) { if (err++ < 5) console.error(sym, iso(de), e.message); if (/404|400/.test(e.message)) { j = { prices: [] }; break; } await sleep(2000 * (essai + 1)); } }
       const P = (j && j.prices) || [];
       if (!P.length) { if (++vides > 30) { console.error(`${sym} : plus de données avant ${iso(a)}`); break; } } else vides = 0; /* 30 tranches vides (~3 semaines) = fin de l'historique */
       for (const p of P) { const t = Date.parse(p.snapshotTimeUTC + 'Z'); B.set(t, [t, p.openPrice.bid, p.highPrice.bid, p.lowPrice.bid, p.closePrice.bid, p.lastTradedVolume || 1]);
