@@ -1,0 +1,43 @@
+name: Variantes 2 ans — 3 étoiles, zones M30/M15, Asie (entrée M15)
+on: workflow_dispatch
+permissions: { contents: write, actions: read }
+jobs:
+  e:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    strategy:
+      fail-fast: false
+      matrix: { actif: [XAUUSD, EURUSD, GER40, BTCUSD], dec: [0, 1, 2] }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -r requirements.txt
+      - env:
+          CTRADER_CLIENT_ID: ${{ secrets.CTRADER_CLIENT_ID }}
+          CTRADER_CLIENT_SECRET: ${{ secrets.CTRADER_CLIENT_SECRET }}
+          CTRADER_ACCESS_TOKEN: ${{ secrets.CTRADER_ACCESS_TOKEN }}
+          CTRADER_REFRESH_TOKEN: ${{ secrets.CTRADER_REFRESH_TOKEN }}
+          JOURS: "730"
+          ACTIFS: ${{ matrix.actif }}
+        run: sleep $(( (${{ strategy.job-index }}) * 25 )); node verif/ct_donnees.js "" /tmp/ct.json
+      - run: python verif/iv_fetch.py /tmp/iv.json || echo '{}' > /tmp/iv.json
+      - env: { DEC: "${{ matrix.dec }}", AVEC_ASIE: "1", ENTREES: "confirme", ETOILES_MIN: "3", ZONES_LTF: "M30,M15" }
+        run: node --max-old-space-size=6500 verif/backtest_reel.js /tmp/ct.json /tmp/iv.json && gzip -c /tmp/reel.json > /tmp/r.json.gz
+      - uses: actions/upload-artifact@v4
+        with: { name: "r-${{ matrix.actif }}-${{ matrix.dec }}", path: /tmp/r.json.gz, retention-days: 7 }
+  rassembler:
+    needs: e
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { path: /tmp/art }
+      - run: |
+          git config user.name scanner-sdo && git config user.email scanner-sdo@users.noreply.github.com
+          tar -C /tmp/art -cf /tmp/art.tar .
+          git checkout -q --orphan backtest-variantes15 && git rm -rq --cached . && cp /tmp/art.tar art.tar
+          git add art.tar && git commit -qm "backtest conditions réelles" && git push -qf origin backtest-variantes15
