@@ -7,7 +7,7 @@ jobs:
     timeout-minutes: 330
     strategy:
       fail-fast: false
-      matrix: { actif: [XAUUSD, GER40, SPX500, EURUSD, BTCUSD] }
+      matrix: { actif: [SPX500, NAS100, US30, XAGUSD, GBPUSD, USDJPY, ETHUSD, AUDUSD] }
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
