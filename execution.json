@@ -2,7 +2,7 @@
  "actif": true,
  "compte_id": null,
  "capital_compte_id": "334380963688952094",
- "_capital_comptes": "Capital.com démo : « Account » 334380963688952094 = bot principal ; « Test Olinvest » 334673768789389598 = module intraday Olinvest (voir intraday_olinvest) ; « Test ordre limit » 334713845129228574 = module ordre limite au bord de la zone (voir limite_bord) ; « Test indicateur » 334751129740325150 = module indicateur VWAP (voir indicateur_vwap) ; « Test alpha market » 334752413935546654 = module Alpha Markets inversé (voir alpha_inverse)",
+ "_capital_comptes": "Capital.com démo : « Account » 334380963688952094 = bot principal ; « Test Olinvest » 334673768789389598 = module intraday Olinvest (voir intraday_olinvest) ; « Test ordre limit » 334713845129228574 = module ordre limite au bord de la zone (voir limite_bord) ; « Test indicateur » 334751129740325150 = module indicateur VWAP (voir indicateur_vwap) ; « Test alpha market » 334752413935546654 = module Alpha Markets inversé (voir alpha_inverse) ; « Test Sniper » 334904030576062750 = module scalping « Entrée sniper » (voir sniper)",
  "compte_reel": false,
  "demo_seulement": true,
  "risque_pct": 1,
@@ -225,7 +225,7 @@
  "_comptes_test": "19/12 (Pierre) : test des associations pour les futurs challenges Upcomers Horizon 50K (objectif +9 %, perte jour 3 %, perte max 6 % fixe) : entrée confirmée 1 % + ordre limite 0,25 %, gestion olv3, tampon 1/3, toutes les règles du compte principal",
  "sniper": {
   "actif": true,
-  "capital_compte_id": "",
+  "capital_compte_id": "334904030576062750",
   "actifs": [
    "XAUUSD",
    "GER40",
