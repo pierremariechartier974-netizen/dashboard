@@ -1,12 +1,12 @@
 {
- "le": 1797672063804,
+ "le": 1797674782590,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "élevé",
-   "pic_couverture": 2.08,
+   "pic_couverture": 2.14,
    "reference": "7 j",
-   "titres_6h": 34,
+   "titres_6h": 35,
    "titres_24h": 100,
    "escalade": 33,
    "apaisement": 1,
@@ -14,24 +14,24 @@
    "sens_probable": 1,
    "titres": [
     {
+     "titre": "Iran Navy says two oil tankers accused of violations at Hormuz strait - Myanmar International TV",
+     "source": "Myanmar International TV",
+     "date": "Sat, 19 Dec 2026 09:52:37 GMT"
+    },
+    {
      "titre": "Oil prices post 5 per cent weekly gain as Iran escalates Hormuz attacks - The National",
      "source": "The National",
      "date": "Sat, 19 Dec 2026 09:14:50 GMT"
     },
     {
+     "titre": "Two oil tankers catch fire in Strait of Hormuz: Iranian navy - The New Region",
+     "source": "The New Region",
+     "date": "Sat, 19 Dec 2026 09:13:49 GMT"
+    },
+    {
      "titre": "Two oil tankers explode in Strait of Hormuz - وكالة سبأ",
      "source": "وكالة سبأ",
      "date": "Sat, 19 Dec 2026 09:04:44 GMT"
-    },
-    {
-     "titre": "Two oil tankers catch fire in Strait of Hormuz: Iranian navy - The New Region",
-     "source": "The New Region",
-     "date": "Sat, 19 Dec 2026 09:03:19 GMT"
-    },
-    {
-     "titre": "Fire breaks out on second oil tanker in Strait of Hormuz - وكالة سبأ",
-     "source": "وكالة سبأ",
-     "date": "Sat, 19 Dec 2026 08:54:30 GMT"
     }
    ],
    "source": "Google News"
@@ -39,13 +39,13 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.03,
+   "pic_couverture": 0.91,
    "reference": "7 j",
-   "titres_6h": 9,
+   "titres_6h": 8,
    "titres_24h": 55,
-   "escalade": 14,
+   "escalade": 15,
    "apaisement": 0,
-   "ton": 0.64,
+   "ton": 0.65,
    "sens_probable": 0,
    "titres": [
     {
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.68,
+   "pic_couverture": 0.71,
    "reference": "7 j",
-   "titres_6h": 23,
-   "titres_24h": 90,
+   "titres_6h": 24,
+   "titres_24h": 89,
    "escalade": 32,
-   "apaisement": 9,
-   "ton": 0.5,
+   "apaisement": 7,
+   "ton": 0.54,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "EA on TVP World: Ukraine - After Epstein Vote, Will Congress Challenge Trump's Alliance with Putin? - EA WorldView",
-     "source": "EA WorldView",
-     "date": "Sat, 19 Dec 2026 08:35:53 GMT"
+     "titre": "How Black Sea NATO Members Are Being Pulled Deeper into the Ukraine War - Modern Diplomacy",
+     "source": "Modern Diplomacy",
+     "date": "Sat, 19 Dec 2026 09:49:34 GMT"
     },
     {
-     "titre": "In Ukraine, raving to survive the war - France 24",
-     "source": "France 24",
-     "date": "Sat, 19 Dec 2026 08:33:13 GMT"
+     "titre": "Russian state-backed blockbuster glorifies tsar praised by Putin for war of conquest - The Straits Times",
+     "source": "The Straits Times",
+     "date": "Sat, 19 Dec 2026 09:43:00 GMT"
     },
     {
-     "titre": "At China summit, Trump calls Putin 'my friend' amid Ukraine war - ABC News - Breaking News, Latest News and Videos",
-     "source": "ABC News - Breaking News, Latest News and Videos",
-     "date": "Sat, 19 Dec 2026 08:24:03 GMT"
+     "titre": "Prepare for possibility of war, top NATO official warns companies across alliance - Sky News",
+     "source": "Sky News",
+     "date": "Sat, 19 Dec 2026 09:42:03 GMT"
     },
     {
-     "titre": "Foreign Affairs Council: Press remarks by High Representative Kaja Kallas upon arrival - EEAS",
-     "source": "EEAS",
-     "date": "Sat, 19 Dec 2026 08:22:27 GMT"
+     "titre": "EU bans transactions with KuCoin Global under its 22nd Russia sanctions package - Startup Fortune",
+     "source": "Startup Fortune",
+     "date": "Sat, 19 Dec 2026 09:37:40 GMT"
     }
    ],
    "source": "Google News"
@@ -112,10 +112,10 @@
    "pic_couverture": 0.88,
    "reference": "7 j",
    "titres_6h": 9,
-   "titres_24h": 55,
-   "escalade": 4,
+   "titres_24h": 58,
+   "escalade": 5,
    "apaisement": 0,
-   "ton": 0.27,
+   "ton": 0.29,
    "sens_probable": 0,
    "titres": [
     {
@@ -144,29 +144,55 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 0.5,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 12,
+   "titres_24h": 100,
+   "escalade": 8,
+   "apaisement": 3,
+   "ton": 0.14,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Data Stolen in a Hack? 5 Steps From BBC News - shattered.io",
+     "source": "shattered.io",
+     "date": "Sat, 19 Dec 2026 08:48:13 GMT"
+    },
+    {
+     "titre": "EU cuts off Kyrgyzstan’s crypto sector and bans KuCoin in 22nd Russia sanctions package - Cryptonews",
+     "source": "Cryptonews",
+     "date": "Sat, 19 Dec 2026 08:12:11 GMT"
+    },
+    {
+     "titre": "Crypto Hacks Surge to Record $10B in 2026, North Korea Behind 86% of Losses - CoinCodex",
+     "source": "CoinCodex",
+     "date": "Sat, 19 Dec 2026 08:07:00 GMT"
+    },
+    {
+     "titre": "Longer and Still Painful: Why XRP’s 518-Day Bear Market May Not Be Over Yet - CryptoRank",
+     "source": "CryptoRank",
+     "date": "Sat, 19 Dec 2026 08:05:15 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.61,
+   "pic_couverture": 0.85,
    "reference": "7 j",
-   "titres_6h": 5,
-   "titres_24h": 45,
+   "titres_6h": 7,
+   "titres_24h": 39,
    "escalade": 13,
-   "apaisement": 2,
-   "ton": 0.65,
+   "apaisement": 1,
+   "ton": 0.71,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "China to extend anti-dumping duties on synthetic rubber from US, EU, South Korea - South China Morning Post",
+     "source": "South China Morning Post",
+     "date": "Sat, 19 Dec 2026 09:30:53 GMT"
+    },
     {
      "titre": "China extends tariffs of up to 222% on rubber imports from U.S., EU and South Korea - Traders Union",
      "source": "Traders Union",
@@ -178,14 +204,9 @@
      "date": "Sat, 19 Dec 2026 08:21:00 GMT"
     },
     {
-     "titre": "US expands Cuba sanctions to a London bank and Chinese solar-panel distributors - www.razonysaber.com",
-     "source": "www.razonysaber.com",
-     "date": "Sat, 19 Dec 2026 05:19:31 GMT"
-    },
-    {
-     "titre": "US Widens Iran Oil Crackdown To Seven Countries, Sanctions 2 Indian Firms And 3 Executives - ABP Live English",
-     "source": "ABP Live English",
-     "date": "Sat, 19 Dec 2026 04:31:27 GMT"
+     "titre": "US sanctions firms in India, 6 other nations over Iran oil trade: What it means - Zee Business",
+     "source": "Zee Business",
+     "date": "Sat, 19 Dec 2026 07:20:56 GMT"
     }
    ],
    "source": "Google News"
@@ -193,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797067857008,
-    "c6": 9
-   },
    {
     "t": 1797070555080,
     "c6": 10
@@ -1136,13 +1153,13 @@
    {
     "t": 1797672063804,
     "c6": 34
+   },
+   {
+    "t": 1797674782590,
+    "c6": 35
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797067857008,
-    "c6": 0
-   },
    {
     "t": 1797070555080,
     "c6": 3
@@ -2082,13 +2099,13 @@
    {
     "t": 1797672063804,
     "c6": 9
+   },
+   {
+    "t": 1797674782590,
+    "c6": 8
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797067857008,
-    "c6": 22
-   },
    {
     "t": 1797070555080,
     "c6": 20
@@ -3028,13 +3045,13 @@
    {
     "t": 1797672063804,
     "c6": 23
+   },
+   {
+    "t": 1797674782590,
+    "c6": 24
    }
   ],
   "GER40": [
-   {
-    "t": 1797067857008,
-    "c6": 6
-   },
    {
     "t": 1797070555080,
     "c6": 5
@@ -3974,13 +3991,13 @@
    {
     "t": 1797672063804,
     "c6": 9
+   },
+   {
+    "t": 1797674782590,
+    "c6": 9
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797067857008,
-    "c6": 12
-   },
    {
     "t": 1797070555080,
     "c6": 12
@@ -4920,13 +4937,13 @@
    {
     "t": 1797672063804,
     "c6": 0
+   },
+   {
+    "t": 1797674782590,
+    "c6": 12
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797067857008,
-    "c6": 4
-   },
    {
     "t": 1797070555080,
     "c6": 5
@@ -5866,6 +5883,10 @@
    {
     "t": 1797672063804,
     "c6": 5
+   },
+   {
+    "t": 1797674782590,
+    "c6": 7
    }
   ]
  }
