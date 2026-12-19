@@ -22,7 +22,7 @@ const devises = sym => ({ EURUSD: ['USD', 'EUR'], GER40: ['EUR', 'USD'] })[sym] 
 function gerer(B, e, sl, R, dir, C, mode, coupe, nMax = 864) {
   const n = Math.min(B.length, nMax); let reste = 1, acq = 0, tp1 = false, k = 0, et2 = false, k2 = 0;
   /* variantes demandées le 15/12 : « olvX » = 20 % à 1R + BE, 50 % à XR (stop à X−1 R), le reste suit les cibles au-delà ; « 1R50 » / « 1R25 » / « 1R20 » = TP1 à 1R + BE puis le reste suit */
-  const OLV = /^olv(\d)$/.exec(mode), V1 = /^1R(\d\d)$/.exec(mode);
+  const OLV = /^olv(\d)$/.exec(mode), V1 = /^1R(\d\d)$/.exec(mode), VB = /^p(\d\d)be(\d+)$/.exec(mode); /* 19/12 : « p25be15 » = 25 % à 1R, BE seulement à 1,5R, le reste suit les cibles */
   if (OLV) { const tp2 = +OLV[1], Co = C.filter(p => (p - e) * dir > tp2 * R);
     for (let i = 0; i < n; i++) { const b = B[i];
       if (i === coupe) return { r: acq + reste * (b.o - e) * dir / R, i, sortie: 'annonce' };
@@ -32,7 +32,7 @@ function gerer(B, e, sl, R, dir, C, mode, coupe, nMax = 864) {
       if (tp1 && !et2 && fav >= tp2) { acq += 0.5 * tp2; reste -= 0.5; et2 = true; const nv = e + dir * (tp2 - 1) * R; if ((nv - sl) * dir > 0) sl = nv; }
       if (et2) while (k2 < Co.length && (dir > 0 ? b.h >= Co[k2] : b.l <= Co[k2])) { const nv = k2 === 0 ? e + dir * tp2 * R : Co[k2 - 1]; if ((nv - sl) * dir > 0) sl = nv; k2++; } }
     return n ? { r: acq + reste * (B[n - 1].c - e) * dir / R, i: n - 1, sortie: 'fin' } : null; }
-  const P = V1 ? { be: 1, r1: 1, p1: +V1[1] / 100 } : mode === 'petrole' ? { be: 1, r1: 1, p1: 0.5 } : mode === 'iv' ? { be: 1, r1: 0, p1: 0, fin: 3 } : mode === 'contre' ? { be: 1, r1: 1, p1: 0.5, cible: C[0] != null ? C[0] : e + dir * 2 * R } : { be: RULES.be_r || 1.5, r1: RULES.tp1_r || 2, p1: RULES.tp1_part ?? 0.25 };
+  const P = VB ? { be: +VB[2] / (VB[2].length > 1 ? 10 : 1), r1: 1, p1: +VB[1] / 100 } : V1 ? { be: 1, r1: 1, p1: +V1[1] / 100 } : mode === 'petrole' ? { be: 1, r1: 1, p1: 0.5 } : mode === 'iv' ? { be: 1, r1: 0, p1: 0, fin: 3 } : mode === 'contre' ? { be: 1, r1: 1, p1: 0.5, cible: C[0] != null ? C[0] : e + dir * 2 * R } : { be: RULES.be_r || 1.5, r1: RULES.tp1_r || 2, p1: RULES.tp1_part ?? 0.25 };
   for (let i = 0; i < n; i++) { const b = B[i];
     if (i === coupe) return { r: acq + reste * (b.o - e) * dir / R, i, sortie: 'annonce' };
     if (dir > 0 ? b.l <= sl : b.h >= sl) return { r: acq + reste * (sl - e) * dir / R, i, sortie: 'stop' };
@@ -128,6 +128,7 @@ for (const [sym, X] of Object.entries(D.symboles)) {
     if (FB.hit && atr) { const L = FB.hit, Rf = L.hi - L.lo, ratio = sym === 'XAUUSD' ? 0.764 : 0.886, f = dir > 0 ? L.hi - ratio * Rf : L.lo + ratio * Rf;
       if ((dir > 0 ? sl > f - 0.1 * atr : sl < f + 0.1 * atr) && (dir > 0 ? f < e : f > e)) { const nsl = f - dir * 0.1 * atr, nr = Math.abs(e - nsl), loin = Math.max(0, ...(c.cibles || []).map(x => (x.p - e) * dir));
         if (loin >= 2 * nr) { sl = nsl; note.push('stop Fibonacci'); } } }
+    if (process.env.STOP_X && +process.env.STOP_X !== 1) { sl = e - dir * Math.abs(e - sl) * +process.env.STOP_X; note.push(`stop ×${process.env.STOP_X}`); } /* 19/12 : stop élargi, lot réduit (même risque) */
     const R = Math.abs(e - sl); if (!(R > 0) || (dir > 0 ? e <= sl : e >= sl)) { rf('stop incohérent'); continue; }
     /* filtres au moment de l'entrée */
     const h = new Date(tE).getUTCHours(), SA = ENT.sans_asie_utc;
@@ -157,7 +158,7 @@ for (const [sym, X] of Object.entries(D.symboles)) {
           else if (!rjz && opp.some(z => dir > 0 ? c.h >= z.lo && c.c < z.lo && c.c < c.o : c.l <= z.hi && c.c > z.hi && c.c > c.o)) rjz = c; } } }
     for (const [cle, ix] of Object.entries(SORT)) for (const [mode, nom] of [[base, 'normale'], ['olv3', 'olv3']]) { const cp = coupe >= 0 && ix >= 0 ? Math.min(coupe, ix) : ix >= 0 ? ix : coupe;
       const g = gerer(fut, e, sl, R, dir, C, mode, cp); if (g) G[`${nom}_${cle}_alp`] = { r: +(g.r - cout).toFixed(3), fin: fut[g.i].t + 3e5, sortie: g.sortie === 'annonce' && cp === ix && ix >= 0 ? 'retournement' : g.sortie }; }
-    for (const mode of ['olv3', 'olv5', '1R50', '1R25', '1R20']) for (const [suf, cp] of [['', -1], ['_alp', coupe]]) { const g = gerer(fut, e, sl, R, dir, C, mode, cp); if (g) G[mode + suf] = { r: +(g.r - cout).toFixed(3), fin: fut[g.i].t + 3e5, sortie: g.sortie }; }
+    for (const mode of ['olv3', 'olv5', '1R50', '1R25', '1R20', 'p25be15', 'p25be2', 'p20be15']) for (const [suf, cp] of [['', -1], ['_alp', coupe]]) { const g = gerer(fut, e, sl, R, dir, C, mode, cp); if (g) G[mode + suf] = { r: +(g.r - cout).toFixed(3), fin: fut[g.i].t + 3e5, sortie: g.sortie }; }
     for (const [suf, cp] of [['', -1], ['_alp', coupe]]) { const g = gerer(fut, e, sl, R, dir, C, base, cp, 1440); if (g) G['normale120' + suf] = { r: +(g.r - cout).toFixed(3), fin: fut[g.i].t + 3e5, sortie: g.sortie }; }
     if (!G.normale) continue;
     T.push({ sym, dec: DEC, en: EN, et, ztf: c.zone.tf, asie: Array.isArray(SA) && h >= SA[0] && h < SA[1], obst: !!c.f.obst_majeur_2r, fib: Object.keys(FIBS), t: tE, dir, e, sl, R, risque: raisons.length ? 0.5 : 1, raisons, contre, iv, note, cout: +cout.toFixed(3), delai: (tE - W[debut].t) / 6e4, G });
