@@ -1,22 +1,27 @@
 {
- "le": 1797709399515,
+ "le": 1797711967224,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 1.11,
+   "pic_couverture": 0.94,
    "reference": "7 j",
-   "titres_6h": 19,
-   "titres_24h": 98,
-   "escalade": 30,
-   "apaisement": 5,
+   "titres_6h": 16,
+   "titres_24h": 99,
+   "escalade": 23,
+   "apaisement": 4,
    "ton": 0.47,
    "sens_probable": 0,
    "titres": [
     {
+     "titre": "Two more oil tankers rocked by explosions in Hormuz | Middle East News - Yeni Safak English",
+     "source": "Yeni Safak English",
+     "date": "Sat, 19 Dec 2026 20:12:04 GMT"
+    },
+    {
      "titre": "Iran's IRGC warns of \"greater seriousness\" against vessels involved in STS oil transfer in Hormuz Strait - Macau Business",
      "source": "Macau Business",
-     "date": "Sat, 19 Dec 2026 19:43:06 GMT"
+     "date": "Sat, 19 Dec 2026 19:42:54 GMT"
     },
     {
      "titre": "Iran's Revolutionary Guard Claims 4 Oil Tankers Exploded in Strait of Hormuz Within a Day - news.sbs.co.kr",
@@ -27,11 +32,6 @@
      "titre": "Defense Forces soldiers once again strike Ilsky Oil Refinery—one of largest in southern russia—General Staff of Armed Forces of Ukraine - Ukranews",
      "source": "Ukranews",
      "date": "Sat, 19 Dec 2026 18:30:08 GMT"
-    },
-    {
-     "titre": "Iran: Two more oil tankers explode in Hormuz - Breakingthenews.net",
-     "source": "Breakingthenews.net",
-     "date": "Sat, 19 Dec 2026 18:07:00 GMT"
     }
    ],
    "source": "Google News"
@@ -39,13 +39,13 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.91,
+   "pic_couverture": 0.79,
    "reference": "7 j",
-   "titres_6h": 8,
-   "titres_24h": 48,
-   "escalade": 10,
+   "titres_6h": 7,
+   "titres_24h": 49,
+   "escalade": 8,
    "apaisement": 1,
-   "ton": 0.38,
+   "ton": 0.37,
    "sens_probable": 0,
    "titres": [
     {
@@ -59,14 +59,14 @@
      "date": "Sat, 19 Dec 2026 18:40:31 GMT"
     },
     {
-     "titre": "Chris Coons to lead Senate probe into Donald Trump's Iran war decision - The Business Standard",
-     "source": "The Business Standard",
-     "date": "Sat, 19 Dec 2026 17:00:00 GMT"
+     "titre": "Why was Togoland divided between Britain and France after World War I? - Britannica",
+     "source": "Britannica",
+     "date": "Sat, 19 Dec 2026 17:24:26 GMT"
     },
     {
-     "titre": "2026 ends and 2027 begins with America on an economic and geopolitical precipice - Orange County Register",
-     "source": "Orange County Register",
-     "date": "Sat, 19 Dec 2026 15:00:49 GMT"
+     "titre": "Dominic Fritz accuses Russia of intimidation and calls for the recovery of Romania’s Treasure - Informat.ro",
+     "source": "Informat.ro",
+     "date": "Sat, 19 Dec 2026 17:16:47 GMT"
     }
    ],
    "source": "Google News"
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.18,
+   "pic_couverture": 1.12,
    "reference": "7 j",
-   "titres_6h": 40,
+   "titres_6h": 38,
    "titres_24h": 94,
-   "escalade": 45,
+   "escalade": 42,
    "apaisement": 5,
-   "ton": 0.54,
+   "ton": 0.52,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Why Is There So Much Russia-Ukraine War Footage? The Economy Behind Battlefield Videos - DefenceXP",
+     "source": "DefenceXP",
+     "date": "Sat, 19 Dec 2026 20:03:20 GMT"
+    },
+    {
+     "titre": "Foreign Affairs Council: Press remarks by High Representative Kaja Kallas upon arrival - EEAS",
+     "source": "EEAS",
+     "date": "Sat, 19 Dec 2026 19:24:54 GMT"
+    },
+    {
+     "titre": "Scrolling for Love as the Missiles Fall in Ukraine - The New York Times",
+     "source": "The New York Times",
+     "date": "Sat, 19 Dec 2026 18:56:46 GMT"
+    },
     {
      "titre": "Japan throws Ukraine $3.5B lifeline as Russia pounds its cities - New York Post",
      "source": "New York Post",
      "date": "Sat, 19 Dec 2026 18:55:00 GMT"
-    },
-    {
-     "titre": "EU Condemns Russian Drone Attacks on Merchant Ships in Romanian Waters - Kurdistan24",
-     "source": "Kurdistan24",
-     "date": "Sat, 19 Dec 2026 18:52:00 GMT"
-    },
-    {
-     "titre": "The Red Cross said that there had not been this many missing people since World War II as there are in Ukraine - Українські Національні Новини (УНН)",
-     "source": "Українські Національні Новини (УНН)",
-     "date": "Sat, 19 Dec 2026 18:42:13 GMT"
-    },
-    {
-     "titre": "Why Is There So Much Russia-Ukraine War Footage? The Economy Behind Battlefield Videos - DefenceXP",
-     "source": "DefenceXP",
-     "date": "Sat, 19 Dec 2026 18:32:12 GMT"
     }
    ],
    "source": "Google News"
@@ -109,11 +109,11 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 1.4,
+   "pic_couverture": 1.5,
    "reference": "7 j",
-   "titres_6h": 14,
+   "titres_6h": 15,
    "titres_24h": 54,
-   "escalade": 16,
+   "escalade": 15,
    "apaisement": 1,
    "ton": 0.44,
    "sens_probable": 0,
@@ -124,6 +124,11 @@
      "date": "Sat, 19 Dec 2026 18:55:00 GMT"
     },
     {
+     "titre": "PERSPECTIVE: Iran War Risks Fracturing Saudi-Russia Oil Pact: Bousso - EnergyNow",
+     "source": "EnergyNow",
+     "date": "Sat, 19 Dec 2026 18:23:32 GMT"
+    },
+    {
      "titre": "G20 Summit: war, economic crisis divisions - The Financial Express",
      "source": "The Financial Express",
      "date": "Sat, 19 Dec 2026 18:08:32 GMT"
@@ -132,11 +137,6 @@
      "titre": "Geopolitics fuels global commodity shocks - Arab News",
      "source": "Arab News",
      "date": "Sat, 19 Dec 2026 17:56:14 GMT"
-    },
-    {
-     "titre": "Europe in Crisis in 2027: From the Russian Threat to the Rise of the Far Right - وكالة صدى نيوز",
-     "source": "وكالة صدى نيوز",
-     "date": "Sat, 19 Dec 2026 17:42:34 GMT"
     }
    ],
    "source": "Google News"
@@ -144,13 +144,13 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.0,
+   "pic_couverture": 0.84,
    "reference": "7 j",
-   "titres_6h": 24,
+   "titres_6h": 20,
    "titres_24h": 99,
-   "escalade": 10,
+   "escalade": 8,
    "apaisement": 0,
-   "ton": 0.22,
+   "ton": 0.2,
    "sens_probable": 0,
    "titres": [
     {
@@ -179,15 +179,25 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.12,
+   "pic_couverture": 0.36,
    "reference": "7 j",
-   "titres_6h": 1,
-   "titres_24h": 42,
-   "escalade": 8,
-   "apaisement": 1,
+   "titres_6h": 3,
+   "titres_24h": 43,
+   "escalade": 7,
+   "apaisement": 0,
    "ton": 0.58,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Chinese Embassy in Cuba: “Sunlight cannot be blockaded” - Friends of Socialist China",
+     "source": "Friends of Socialist China",
+     "date": "Sat, 19 Dec 2026 20:06:11 GMT"
+    },
+    {
+     "titre": "Australia hit by a Mexican wave of drugs and death - Gold Coast Bulletin",
+     "source": "Gold Coast Bulletin",
+     "date": "Sat, 19 Dec 2026 18:04:30 GMT"
+    },
     {
      "titre": "China Challenges U.S. Sanctions on Joint Venture in Cuba - CubaHeadlines",
      "source": "CubaHeadlines",
@@ -197,16 +207,6 @@
      "titre": "Taiwan to investigate AI chip suppliers after U.S. expands sanctions - Traders Union",
      "source": "Traders Union",
      "date": "Sat, 19 Dec 2026 13:24:53 GMT"
-    },
-    {
-     "titre": "China-Bound Tankers Carrying Venezuelan Oil Make Sudden U-Turn, Clouding Beijing's Return to Post-Maduro Crude - International Business Times Australia",
-     "source": "International Business Times Australia",
-     "date": "Sat, 19 Dec 2026 12:41:47 GMT"
-    },
-    {
-     "titre": "China issues a warning to Washington over sanctions against joint venture in Cuba - CiberCuba",
-     "source": "CiberCuba",
-     "date": "Sat, 19 Dec 2026 12:30:22 GMT"
     }
    ],
    "source": "Google News"
@@ -214,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797106259485,
-    "c6": 18
-   },
    {
     "t": 1797108959137,
     "c6": 15
@@ -1161,13 +1157,13 @@
    {
     "t": 1797709399515,
     "c6": 19
+   },
+   {
+    "t": 1797711967224,
+    "c6": 16
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797106259485,
-    "c6": 7
-   },
    {
     "t": 1797108959137,
     "c6": 5
@@ -2111,13 +2107,13 @@
    {
     "t": 1797709399515,
     "c6": 8
+   },
+   {
+    "t": 1797711967224,
+    "c6": 7
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797106259485,
-    "c6": 28
-   },
    {
     "t": 1797108959137,
     "c6": 29
@@ -3061,13 +3057,13 @@
    {
     "t": 1797709399515,
     "c6": 40
+   },
+   {
+    "t": 1797711967224,
+    "c6": 38
    }
   ],
   "GER40": [
-   {
-    "t": 1797106259485,
-    "c6": 14
-   },
    {
     "t": 1797108959137,
     "c6": 14
@@ -4011,13 +4007,13 @@
    {
     "t": 1797709399515,
     "c6": 14
+   },
+   {
+    "t": 1797711967224,
+    "c6": 15
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797106259485,
-    "c6": 20
-   },
    {
     "t": 1797108959137,
     "c6": 20
@@ -4961,13 +4957,13 @@
    {
     "t": 1797709399515,
     "c6": 24
+   },
+   {
+    "t": 1797711967224,
+    "c6": 20
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797106259485,
-    "c6": 6
-   },
    {
     "t": 1797108959137,
     "c6": 4
@@ -5911,6 +5907,10 @@
    {
     "t": 1797709399515,
     "c6": 1
+   },
+   {
+    "t": 1797711967224,
+    "c6": 3
    }
   ]
  }
