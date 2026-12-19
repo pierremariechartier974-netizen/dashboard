@@ -126,10 +126,11 @@
    "XAUUSD",
    "EURUSD",
    "GER40",
-   "BTCUSD",
-   "USOIL"
+   "BTCUSD"
   ],
-  "_note": "15/12 : test de l'entrée « ordre limite au bord de la zone » sur la démo Capital.com « Test ordre limit » uniquement (module limite/limite_live.js) ; aucun lien avec Alpine ni le compte « Account »"
+  "_note": "15/12 : test de l'entrée « ordre limite au bord de la zone » sur la démo Capital.com « Test ordre limit » uniquement (module limite/limite_live.js) ; aucun lien avec Alpine ni le compte « Account »",
+  "sans_iv_haute": true,
+  "_19_12": "bilan du 19/12 : trades à volatilité implicite haute coupés (−5,8R sur 7 trades en live, −0,01R/trade sur 354 contacts en 2 ans) ; pétrole retiré (−0,11R/trade sur 523 contacts en 2 ans)"
  },
  "manuelles_alertes": "minimal",
  "_manuelles_alertes": "16/12 (Pierre) : positions manuelles = un seul message au passage de +1R ; restent les alertes de sécurité (sans stop / stop de secours, perte du jour proche de la limite). Mettre 'complet' pour revenir à toutes les alertes.",

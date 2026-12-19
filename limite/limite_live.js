@@ -62,6 +62,7 @@ async function examiner(Z, now) {
   if (V.htf_contre && RULES.contre_tendance === false) return fini('contre-tendance coupée');
   const raisons = []; if (V.htf_contre) raisons.push('contre H4'); if (V.ema200_h1_aligne === 0) raisons.push('contre EMA200 H1'); if (V.flux_contre) raisons.push('flux contre'); if (inverse) raisons.push('trade inverse ouvert');
   const contre = !!V.htf_contre || inverse, iv = !contre && ['XAUUSD', 'BTCUSD', 'USOIL'].includes(sym) && ivHaute(sym);
+  if (iv && C.sans_iv_haute !== false) return fini('volatilité implicite haute : aucun avantage sur 2 ans (−0,01R/trade sur 354 contacts)'); /* 19/12 : bilan hebdo + backtest 2 ans */
   const acc = await CAP.compte(); if (!CAP.estDemo() || String(acc.id) !== String(C.capital_compte_id)) { await tg(`⛔ Refus : le compte actif n'est pas « Test ordre limit » (${acc.id}). Aucun ordre.`); return fini('mauvais compte'); }
   const facteur = raisons.length ? 0.5 : 1, risque = acc.solde * (C.risque_pct || 1) / 100 * facteur;
   /* limite du jour : pertes clôturées du jour + risque ouvert (trades pas encore au BE) + ce trade */
