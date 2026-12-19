@@ -189,6 +189,7 @@ function ideal0() { return null; }
   let inZone = -1, said = false, last = 0, k = 0, parti = false, POOLWAIT = null, attFvg = false, PB = null, PBfait = 0, CONFfait = 0;
   /* mode d'entrée (signals/rules.json → entree) : « rejet_m15 » = rejet M15 + ordre limite (pullback) ; « choch_m1 » = ancien mode CHoCH M1 (+ FVG M5 en mode qualité) */
   let ENTREE = { mode: 'rejet_m15', pullback: 0.5, stop: 'zone', validite_min: 60 }; try { ENTREE = { ...ENTREE, ...(JSON.parse(fs.readFileSync(path.join('signals', 'rules.json'), 'utf8')).entree || {}) }; } catch (e) { }
+  if (ENTREE.par_actif && ENTREE.par_actif[S.symbole]) ENTREE = { ...ENTREE, ...ENTREE.par_actif[S.symbole] }; /* 19/12 : exception par actif (BTC en M5) */
   if (process.env.VERIF_ENTREE) ENTREE.mode = process.env.VERIF_ENTREE; if (process.env.VERIF_STOP) ENTREE.stop = process.env.VERIF_STOP; /* contrôle automatique uniquement */
   const TFC = ENTREE.mode === 'rejet_m5_confirme' ? 5 : 15; /* unité de la confirmation */
   /* IV : signals/iv.json (verif/iv_fetch.py, rafraîchi par la boucle) ; régime haut si dernière IV > 1,15 × médiane des 90 jours précédents */

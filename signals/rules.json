@@ -454,8 +454,8 @@
   }
  },
  "entree": {
-  "mode": "rejet_m5_confirme",
-  "stop": "affine",
+  "mode": "rejet_m15_confirme",
+  "stop": "zone",
   "sans_asie_utc": [
    0,
    7
@@ -469,7 +469,13 @@
   ],
   "asie_autorisee_depuis": "2026-12-15",
   "note_asie": "15/12 : session asiatique rouverte pour l'or et l'EUR/USD (backtest 2 ans conditions réelles : Asie +0,31R/trade, or +0,21R, EUR/USD +1,47R sur peu de trades ; DAX négatif, BTC négatif en 2026). Garde-fou : refermer si les trades d'Asie font moins de 0R après 15 trades.",
-  "_19_12": "19/12 (Pierre) : rejet M5 confirmé + stop resserré (au-delà de l'extrême atteint dans la zone) sur tous les comptes du bot, Alpine compris ; étude 12 mois × 3 découpages : +0,33R/trade (contre +0,19R en M15 stop zone), creux identique, positif sur les deux semestres ; validation 2 ans en conditions réelles en cours"
+  "_19_12": "19/12 : M5 confirmé + stop resserré essayé sur tous les actifs puis retiré (backtest 2 ans conditions réelles : Alpine +26,8R contre +32,5R en M15, creux plus profond) ; gardé pour le BTC seul (+26,7R contre +14R), décision de Pierre",
+  "par_actif": {
+   "BTCUSD": {
+    "mode": "rejet_m5_confirme",
+    "stop": "affine"
+   }
+  }
  },
  "obstacle_test_demo": true,
  "_obstacle_test_demo": "15/12 (demande de Pierre) : trades avec obstacle majeur avant 2R pris sur la démo « Account » seulement (jamais Alpine) pour mesurer l'impact ; bilan chaque samedi",
