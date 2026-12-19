@@ -1,32 +1,58 @@
 {
- "le": 1797697873726,
+ "le": 1797700581263,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 0.95,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 16,
+   "titres_24h": 99,
+   "escalade": 28,
+   "apaisement": 4,
+   "ton": 0.47,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "2 more oil tankers rocked by explosions in eastern Strait of Hormuz: Iran - Anadolu Ajansı",
+     "source": "Anadolu Ajansı",
+     "date": "Sat, 19 Dec 2026 17:15:32 GMT"
+    },
+    {
+     "titre": "Iran’s missiles and drones, not mines, disrupt oil shipments through Hormuz - Iran International",
+     "source": "Iran International",
+     "date": "Sat, 19 Dec 2026 16:54:10 GMT"
+    },
+    {
+     "titre": "Hormuz tensions threaten alternative oil shipments - Daily Observer",
+     "source": "Daily Observer",
+     "date": "Sat, 19 Dec 2026 16:41:07 GMT"
+    },
+    {
+     "titre": "Four tankers on fire in Strait of Hormuz after explosions: Report - Deccan Herald",
+     "source": "Deccan Herald",
+     "date": "Sat, 19 Dec 2026 16:40:28 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.24,
+   "pic_couverture": 1.02,
    "reference": "7 j",
-   "titres_6h": 11,
-   "titres_24h": 50,
-   "escalade": 10,
+   "titres_6h": 9,
+   "titres_24h": 47,
+   "escalade": 12,
    "apaisement": 1,
-   "ton": 0.38,
+   "ton": 0.48,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Chris Coons to lead Senate probe into Donald Trump's Iran war decision - The Business Standard",
+     "source": "The Business Standard",
+     "date": "Sat, 19 Dec 2026 17:00:00 GMT"
+    },
     {
      "titre": "Over 50 mobile phones, gold jewellery stolen at Azhari’s mahfil in Jamalpur - Daily Times Of Bangladesh",
      "source": "Daily Times Of Bangladesh",
@@ -41,11 +67,6 @@
      "titre": "Government prepares to end fuel subsidies as relief scheme expires on December 20 - Aaj English TV",
      "source": "Aaj English TV",
      "date": "Sat, 19 Dec 2026 14:37:01 GMT"
-    },
-    {
-     "titre": "The 124-year-old coin from South Africa worth R1.4 million - BusinessTech",
-     "source": "BusinessTech",
-     "date": "Sat, 19 Dec 2026 14:02:06 GMT"
     }
    ],
    "source": "Google News"
@@ -53,48 +74,27 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.2,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 41,
-   "titres_24h": 94,
-   "escalade": 48,
-   "apaisement": 6,
-   "ton": 0.6,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "The US should do more to protect Ukraine's energy system - The Kyiv Independent",
-     "source": "The Kyiv Independent",
-     "date": "Sat, 19 Dec 2026 16:18:52 GMT"
-    },
-    {
-     "titre": "Japan Pledges Additional $3.5 Billion to Strengthen Ukraine’s Financial Resilience - UNITED24 Media",
-     "source": "UNITED24 Media",
-     "date": "Sat, 19 Dec 2026 15:59:42 GMT"
-    },
-    {
-     "titre": "Romania accuses Russia over Black Sea drone attacks on ships - France 24",
-     "source": "France 24",
-     "date": "Sat, 19 Dec 2026 15:57:35 GMT"
-    },
-    {
-     "titre": "2026 in photos. The defining images of the year in Ukraine and around the world - The New Voice of Ukraine",
-     "source": "The New Voice of Ukraine",
-     "date": "Sat, 19 Dec 2026 15:40:38 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 1.59,
+   "pic_couverture": 1.29,
    "reference": "7 j",
-   "titres_6h": 16,
-   "titres_24h": 52,
-   "escalade": 13,
+   "titres_6h": 13,
+   "titres_24h": 56,
+   "escalade": 14,
    "apaisement": 1,
-   "ton": 0.41,
+   "ton": 0.43,
    "sens_probable": 0,
    "titres": [
     {
@@ -123,34 +123,34 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.37,
+   "pic_couverture": 0.46,
    "reference": "7 j",
-   "titres_6h": 9,
+   "titres_6h": 11,
    "titres_24h": 99,
    "escalade": 12,
    "apaisement": 1,
-   "ton": 0.26,
+   "ton": 0.28,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Bitcoin ETF Forecast: How Much Could Spot Bitcoin ETFs Hold by 2030? - Benzinga",
-     "source": "Benzinga",
+     "titre": "Bitcoin Eyes $50K as Bullish Pattern Emerges: Here’s What Traders Need to Watch - Cryptonews.net",
+     "source": "Cryptonews.net",
+     "date": "Sat, 19 Dec 2026 16:33:29 GMT"
+    },
+    {
+     "titre": "Dario Amodei says Anthropic’s terms of service ban abusive treatment of Claude - Crypto Briefing",
+     "source": "Crypto Briefing",
+     "date": "Sat, 19 Dec 2026 16:14:09 GMT"
+    },
+    {
+     "titre": "Bitcoin ETF Forecast: How Much Could Spot Bitcoin ETFs Hold by 2030? - Yahoo Finance",
+     "source": "Yahoo Finance",
      "date": "Sat, 19 Dec 2026 15:30:05 GMT"
     },
     {
-     "titre": "Bitcoin’s Weekend Price Rally Above $47K Masks Mounting Christmas Selling Pressure - Bitcoin News",
-     "source": "Bitcoin News",
-     "date": "Sat, 19 Dec 2026 14:38:41 GMT"
-    },
-    {
-     "titre": "Traders Are Shorting 51 Million Shares of BlackRock's Bitcoin ETF. What's Driving the Selling? - 24/7 Wall St.",
+     "titre": "Ethereum Soars 9% While XRP Climbs 5%. Could Renewed ETF Demand Help Ethereum Keep Outperforming XRP? - 24/7 Wall St.",
      "source": "24/7 Wall St.",
-     "date": "Sat, 19 Dec 2026 14:33:00 GMT"
-    },
-    {
-     "titre": "Binance Restricts Transactions With 16 Crypto Providers Under EU Sanctions | CryptoQuorum - Howl.link",
-     "source": "Howl.link",
-     "date": "Sat, 19 Dec 2026 14:15:48 GMT"
+     "date": "Sat, 19 Dec 2026 15:19:00 GMT"
     }
    ],
    "source": "Google News"
@@ -161,10 +161,10 @@
    "pic_couverture": 0.48,
    "reference": "7 j",
    "titres_6h": 4,
-   "titres_24h": 34,
-   "escalade": 10,
+   "titres_24h": 35,
+   "escalade": 7,
    "apaisement": 1,
-   "ton": 0.64,
+   "ton": 0.55,
    "sens_probable": 0,
    "titres": [
     {
@@ -178,14 +178,14 @@
      "date": "Sat, 19 Dec 2026 12:41:47 GMT"
     },
     {
+     "titre": "China wants the world to use more yuan - Dailyhunt",
+     "source": "Dailyhunt",
+     "date": "Sat, 19 Dec 2026 12:07:27 GMT"
+    },
+    {
      "titre": "China Keeps EPDM Rubber Tariffs Through 2031, U.S. Levies Top 214% - BigGo Finance",
      "source": "BigGo Finance",
      "date": "Sat, 19 Dec 2026 11:25:00 GMT"
-    },
-    {
-     "titre": "China wants the world to use more yuan - Dailyhunt",
-     "source": "Dailyhunt",
-     "date": "Sat, 19 Dec 2026 11:07:26 GMT"
     }
    ],
    "source": "Google News"
@@ -193,10 +193,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797095459627,
-    "c6": 16
-   },
    {
     "t": 1797098156309,
     "c6": 20
@@ -1136,13 +1132,13 @@
    {
     "t": 1797697873726,
     "c6": 0
+   },
+   {
+    "t": 1797700581263,
+    "c6": 16
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797095459627,
-    "c6": 9
-   },
    {
     "t": 1797098156309,
     "c6": 9
@@ -2082,13 +2078,13 @@
    {
     "t": 1797697873726,
     "c6": 11
+   },
+   {
+    "t": 1797700581263,
+    "c6": 9
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797095459627,
-    "c6": 30
-   },
    {
     "t": 1797098156309,
     "c6": 34
@@ -3028,13 +3024,13 @@
    {
     "t": 1797697873726,
     "c6": 41
+   },
+   {
+    "t": 1797700581263,
+    "c6": 0
    }
   ],
   "GER40": [
-   {
-    "t": 1797095459627,
-    "c6": 13
-   },
    {
     "t": 1797098156309,
     "c6": 12
@@ -3974,13 +3970,13 @@
    {
     "t": 1797697873726,
     "c6": 16
+   },
+   {
+    "t": 1797700581263,
+    "c6": 13
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797095459627,
-    "c6": 19
-   },
    {
     "t": 1797098156309,
     "c6": 22
@@ -4920,13 +4916,13 @@
    {
     "t": 1797697873726,
     "c6": 9
+   },
+   {
+    "t": 1797700581263,
+    "c6": 11
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797095459627,
-    "c6": 3
-   },
    {
     "t": 1797098156309,
     "c6": 2
@@ -5865,6 +5861,10 @@
    },
    {
     "t": 1797697873726,
+    "c6": 4
+   },
+   {
+    "t": 1797700581263,
     "c6": 4
    }
   ]
