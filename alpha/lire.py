@@ -11,8 +11,8 @@ async def main(dernier, cid, h):
         if peer is None:
             for d in await c.get_dialogs(limit=300):
                 if (d.is_channel or d.is_group) and "alpha markets vip" in (d.name or "").lower():
-                    e = d.input_entity; peer = e; out["canal"] = [e.channel_id, e.access_hash]; break
-        else: out["canal"] = [cid, h]
+                    e = d.input_entity; peer = e; out["canal"] = [str(e.channel_id), str(e.access_hash)]; break
+        else: out["canal"] = [str(cid), str(h)]
         if peer is not None:
             async for m in c.iter_messages(peer, limit=20, min_id=dernier):
                 out["messages"].append({"id": m.id, "t": int(m.date.timestamp() * 1000), "texte": m.message or ""})

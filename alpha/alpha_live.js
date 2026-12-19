@@ -84,14 +84,16 @@ async function gerer() {
   const acc = await CAP.compte(); console.log(`[alpha] démo ${CAP.estDemo()} · compte attendu ${String(acc.id) === String(C.capital_compte_id) ? 'oui' : 'NON'}`);
   if (String(acc.id) !== String(C.capital_compte_id) || !CAP.estDemo()) { await tg(`⛔ Démarrage refusé : compte actif ${acc.id}.`); return; }
   if (!ETAT.annonce) { ETAT.annonce = Date.now(); await tg(`Module démarré sur « Test alpha market » (solde ${acc.solde.toFixed(0)} $).\nÀ chaque signal du canal : si leur entrée tombe dans une zone SDO contraire, on prend l'INVERSE au marché, stop ${C.stop_pips} pips, TP 2R, risque ${C.risque_pct} %.`); sauver('démarrage'); }
+  /* 19/12 : le hachage du canal (entier 64 bits) perdait sa précision en passant par JSON → ChannelInvalidError à chaque lecture. Il est maintenant gardé en texte ; l'ancien cache est jeté. */
+  if (ETAT.canal && typeof ETAT.canal[1] !== 'string') { delete ETAT.canal; sauver('cache canal réinitialisé'); }
   while (Date.now() - DEBUT < DUREE) {
     try {
       await gerer();
       let L = []; try { const R = JSON.parse(execFileSync('python3', [path.join(__dirname, 'lire.py'), String(ETAT.dernier || 0), ...(ETAT.canal || [])].map(String), { encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'], timeout: 60000 }));
-        if (R.canal) ETAT.canal = R.canal; L = R.messages || []; if (R.erreur) console.error('[alpha] lecture Telegram :', R.erreur); } catch (e) { L = []; }
+        if (R.canal) ETAT.canal = R.canal.map(String); L = R.messages || []; if (R.erreur) { console.error('[alpha] lecture Telegram :', R.erreur); if (R.erreur === 'ChannelInvalidError') delete ETAT.canal; } } catch (e) { L = []; }
       if (Array.isArray(L) && L.length) { L.sort((a, b) => a.id - b.id);
         if (!ETAT.dernier) { ETAT.dernier = L[L.length - 1].id; sauver('point de départ'); } /* premier passage : on part du dernier message, sans rejouer l'historique */
-        else for (const m of L) { if (m.id <= ETAT.dernier) continue; ETAT.dernier = m.id; try { await traiter(m); } catch (e) { console.error('[alpha] erreur de traitement'); } sauver('lecture'); } }
+        else for (const m of L) { if (m.id <= ETAT.dernier) continue; ETAT.dernier = m.id; if (Date.now() - m.t > 30 * 6e4) continue; /* jamais de trade sur un signal de plus de 30 min (rattrapage après une panne) */ try { await traiter(m); } catch (e) { console.error('[alpha] erreur de traitement'); } sauver('lecture'); } }
     } catch (e) { console.error('[alpha] boucle', e.message.slice(0, 80)); }
     await sleep(60000);
   }
