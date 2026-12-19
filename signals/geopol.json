@@ -1,37 +1,37 @@
 {
- "le": 1797661272846,
+ "le": 1797663967341,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.93,
+   "pic_couverture": 1.23,
    "reference": "7 j",
-   "titres_6h": 15,
-   "titres_24h": 98,
-   "escalade": 28,
+   "titres_6h": 20,
+   "titres_24h": 99,
+   "escalade": 30,
    "apaisement": 0,
-   "ton": 0.65,
+   "ton": 0.64,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Iran expands attacks beyond the Strait of Hormuz, threatening to choke oil supplies - CNN",
-     "source": "CNN",
-     "date": "Sat, 19 Dec 2026 05:01:21 GMT"
+     "titre": "US sanctions Tuticorin shipping firm over Iranian Oil Trade - News Today",
+     "source": "News Today",
+     "date": "Sat, 19 Dec 2026 06:52:09 GMT"
     },
     {
-     "titre": "Yet another violating oil tanker catches fire in east Hormuz - Mehr News Agency",
+     "titre": "Iran war threatens Gulf recovery as U.S. tightens oil sanctions - Investing.com",
+     "source": "Investing.com",
+     "date": "Sat, 19 Dec 2026 06:46:12 GMT"
+    },
+    {
+     "titre": "Oil Tanker Catches Fire After Striking Mine East of Strait of Hormuz, Iran’s Navy Says: how 11 outlets framed it - NewsCord",
+     "source": "NewsCord",
+     "date": "Sat, 19 Dec 2026 06:21:00 GMT"
+    },
+    {
+     "titre": "2nd non-compliant tanker explodes in east of Hormuz Strait - Mehr News Agency",
      "source": "Mehr News Agency",
-     "date": "Sat, 19 Dec 2026 04:48:00 GMT"
-    },
-    {
-     "titre": "US sanctions India-based firms over Iranian oil trade in major sweep across 7 countries - Moneycontrol.com",
-     "source": "Moneycontrol.com",
-     "date": "Sat, 19 Dec 2026 04:28:37 GMT"
-    },
-    {
-     "titre": "US sanctions two Indian firms over Iranian oil trade: Shipping agency and customs broker accused of facilit... - Bhaskar English",
-     "source": "Bhaskar English",
-     "date": "Sat, 19 Dec 2026 04:20:58 GMT"
+     "date": "Sat, 19 Dec 2026 06:14:00 GMT"
     }
    ],
    "source": "Google News"
@@ -39,48 +39,69 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 0.93,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
+   "titres_6h": 8,
+   "titres_24h": 56,
+   "escalade": 9,
    "apaisement": 0,
-   "ton": 0.0,
+   "ton": 0.56,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "The small South African town that produced its own currency made of 90% gold - Daily Investor",
+     "source": "Daily Investor",
+     "date": "Sat, 19 Dec 2026 05:00:00 GMT"
+    },
+    {
+     "titre": "Gold Rate Today, December 19: Check 18, 22 and 24 carat gold prices in Chennai, Mumbai, Delhi, Kolkata and other cities - The Indian Express",
+     "source": "The Indian Express",
+     "date": "Sat, 19 Dec 2026 04:53:42 GMT"
+    },
+    {
+     "titre": "China is expanding yuan payment, lending and in... - Pluang",
+     "source": "Pluang",
+     "date": "Sat, 19 Dec 2026 04:07:13 GMT"
+    },
+    {
+     "titre": "China exploits geopolitical turmoil to boost yuan use - IDNFinancials",
+     "source": "IDNFinancials",
+     "date": "Sat, 19 Dec 2026 04:00:00 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.5,
+   "pic_couverture": 0.53,
    "reference": "7 j",
-   "titres_6h": 17,
-   "titres_24h": 87,
-   "escalade": 31,
-   "apaisement": 6,
-   "ton": 0.54,
+   "titres_6h": 18,
+   "titres_24h": 88,
+   "escalade": 30,
+   "apaisement": 5,
+   "ton": 0.57,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Russia, Ukraine overnight strikes kill 1, injure 16 - Anadolu Ajansı",
+     "source": "Anadolu Ajansı",
+     "date": "Sat, 19 Dec 2026 07:00:13 GMT"
+    },
+    {
+     "titre": "Foreign Affairs Council: Press remarks by High Representative Kaja Kallas upon arrival - EEAS",
+     "source": "EEAS",
+     "date": "Sat, 19 Dec 2026 06:09:01 GMT"
+    },
     {
      "titre": "Smoke seen near aviation plant in Russia's Rostov Oblast amid Ukrainian attack - The Kyiv Independent",
      "source": "The Kyiv Independent",
      "date": "Sat, 19 Dec 2026 05:50:47 GMT"
     },
     {
-     "titre": "Russian drones have turned this Ukrainian city into a kill zone for its few remaining residents - The Herald Journal",
-     "source": "The Herald Journal",
-     "date": "Sat, 19 Dec 2026 05:01:07 GMT"
-    },
-    {
-     "titre": "Europe-Russia relations are on a knife edge. Spy agencies disagree on what could happen next - The Guardian",
-     "source": "The Guardian",
-     "date": "Sat, 19 Dec 2026 05:00:00 GMT"
-    },
-    {
-     "titre": "Russian losses in the war with Ukraine. Mediazona count, updated - Mediazona",
-     "source": "Mediazona",
-     "date": "Sat, 19 Dec 2026 04:53:56 GMT"
+     "titre": "Putin Pours Record Sums Into War as Russia’s Economy Sputters, Testing Trump’s Peace Push - The Cipher Brief",
+     "source": "The Cipher Brief",
+     "date": "Sat, 19 Dec 2026 05:25:55 GMT"
     }
    ],
    "source": "Google News"
@@ -91,10 +112,10 @@
    "pic_couverture": 0.29,
    "reference": "7 j",
    "titres_6h": 3,
-   "titres_24h": 56,
-   "escalade": 5,
+   "titres_24h": 54,
+   "escalade": 4,
    "apaisement": 1,
-   "ton": 0.24,
+   "ton": 0.23,
    "sens_probable": 0,
    "titres": [
     {
@@ -108,9 +129,9 @@
      "date": "Sat, 19 Dec 2026 03:59:52 GMT"
     },
     {
-     "titre": "Ukrainian soldiers freeze sperm so partners can have children - Radio Moldova",
-     "source": "Radio Moldova",
-     "date": "Sat, 19 Dec 2026 03:11:15 GMT"
+     "titre": "Iran fuel crisis deepens amid war and sanctions - DW.com",
+     "source": "DW.com",
+     "date": "Sat, 19 Dec 2026 03:45:16 GMT"
     },
     {
      "titre": "CHARTED: The Energy Mix of the World’s 10 Largest Economies – Visual Capitalist - EnergyNow.com",
@@ -123,15 +144,20 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.42,
+   "pic_couverture": 0.46,
    "reference": "7 j",
-   "titres_6h": 10,
+   "titres_6h": 11,
    "titres_24h": 100,
    "escalade": 11,
-   "apaisement": 4,
-   "ton": 0.16,
+   "apaisement": 5,
+   "ton": 0.14,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Crypto ETFs lose $842.6M as Bitcoin outflows resume - Crypto News",
+     "source": "Crypto News",
+     "date": "Sat, 19 Dec 2026 06:50:00 GMT"
+    },
     {
      "titre": "Bitcoin rebounds, SEC clarifies DeFi rules, Bullish clears $4.2B deal | Weekly recap - Crypto News",
      "source": "Crypto News",
@@ -146,11 +172,6 @@
      "titre": "Patrick Boyle: Binance hack showed crypto is exactly like the bank it claims not to be - Investment Week",
      "source": "Investment Week",
      "date": "Sat, 19 Dec 2026 04:09:07 GMT"
-    },
-    {
-     "titre": "SEC News: 20-Year-Old Trading Rules Scrapped, What’s Next? - CryptoRank",
-     "source": "CryptoRank",
-     "date": "Sat, 19 Dec 2026 03:31:34 GMT"
     }
    ],
    "source": "Google News"
@@ -158,13 +179,13 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 1.49,
+   "pic_couverture": 1.23,
    "reference": "7 j",
-   "titres_6h": 12,
-   "titres_24h": 39,
-   "escalade": 15,
-   "apaisement": 1,
-   "ton": 0.78,
+   "titres_6h": 10,
+   "titres_24h": 37,
+   "escalade": 13,
+   "apaisement": 2,
+   "ton": 0.65,
    "sens_probable": 0,
    "titres": [
     {
@@ -193,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797057060792,
-    "c6": 0
-   },
    {
     "t": 1797059759888,
     "c6": 7
@@ -1136,13 +1153,13 @@
    {
     "t": 1797661272846,
     "c6": 15
+   },
+   {
+    "t": 1797663967341,
+    "c6": 20
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797057060792,
-    "c6": 0
-   },
    {
     "t": 1797059759888,
     "c6": 0
@@ -2082,13 +2099,13 @@
    {
     "t": 1797661272846,
     "c6": 0
+   },
+   {
+    "t": 1797663967341,
+    "c6": 8
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797057060792,
-    "c6": 0
-   },
    {
     "t": 1797059759888,
     "c6": 17
@@ -3028,13 +3045,13 @@
    {
     "t": 1797661272846,
     "c6": 17
+   },
+   {
+    "t": 1797663967341,
+    "c6": 18
    }
   ],
   "GER40": [
-   {
-    "t": 1797057060792,
-    "c6": 0
-   },
    {
     "t": 1797059759888,
     "c6": 5
@@ -3974,13 +3991,13 @@
    {
     "t": 1797661272846,
     "c6": 3
+   },
+   {
+    "t": 1797663967341,
+    "c6": 3
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797057060792,
-    "c6": 0
-   },
    {
     "t": 1797059759888,
     "c6": 0
@@ -4920,13 +4937,13 @@
    {
     "t": 1797661272846,
     "c6": 10
+   },
+   {
+    "t": 1797663967341,
+    "c6": 11
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797057060792,
-    "c6": 0
-   },
    {
     "t": 1797059759888,
     "c6": 0
@@ -5866,6 +5883,10 @@
    {
     "t": 1797661272846,
     "c6": 12
+   },
+   {
+    "t": 1797663967341,
+    "c6": 10
    }
   ]
  }
