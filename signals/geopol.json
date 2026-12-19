@@ -1,37 +1,37 @@
 {
- "le": 1797674782590,
+ "le": 1797676671611,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "élevé",
-   "pic_couverture": 2.14,
+   "pic_couverture": 2.19,
    "reference": "7 j",
-   "titres_6h": 35,
+   "titres_6h": 36,
    "titres_24h": 100,
-   "escalade": 33,
-   "apaisement": 1,
+   "escalade": 31,
+   "apaisement": 2,
    "ton": 0.53,
    "sens_probable": 1,
    "titres": [
     {
+     "titre": "Irans expanding strikes threaten oil shipments as Hormuz security crisis deepens - Daily Excelsior",
+     "source": "Daily Excelsior",
+     "date": "Sat, 19 Dec 2026 10:17:33 GMT"
+    },
+    {
+     "titre": "US Treasury lifts sanctions on six companies and nine oil tankers - 联合早报",
+     "source": "联合早报",
+     "date": "Sat, 19 Dec 2026 10:14:07 GMT"
+    },
+    {
+     "titre": "IRGC: Two 'violating' oil tankers exploded in Hormuz - AzerNews",
+     "source": "AzerNews",
+     "date": "Sat, 19 Dec 2026 10:10:00 GMT"
+    },
+    {
      "titre": "Iran Navy says two oil tankers accused of violations at Hormuz strait - Myanmar International TV",
      "source": "Myanmar International TV",
      "date": "Sat, 19 Dec 2026 09:52:37 GMT"
-    },
-    {
-     "titre": "Oil prices post 5 per cent weekly gain as Iran escalates Hormuz attacks - The National",
-     "source": "The National",
-     "date": "Sat, 19 Dec 2026 09:14:50 GMT"
-    },
-    {
-     "titre": "Two oil tankers catch fire in Strait of Hormuz: Iranian navy - The New Region",
-     "source": "The New Region",
-     "date": "Sat, 19 Dec 2026 09:13:49 GMT"
-    },
-    {
-     "titre": "Two oil tankers explode in Strait of Hormuz - وكالة سبأ",
-     "source": "وكالة سبأ",
-     "date": "Sat, 19 Dec 2026 09:04:44 GMT"
     }
    ],
    "source": "Google News"
@@ -39,13 +39,13 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.91,
+   "pic_couverture": 0.79,
    "reference": "7 j",
-   "titres_6h": 8,
-   "titres_24h": 55,
-   "escalade": 15,
-   "apaisement": 0,
-   "ton": 0.65,
+   "titres_6h": 7,
+   "titres_24h": 54,
+   "escalade": 13,
+   "apaisement": 1,
+   "ton": 0.57,
    "sens_probable": 0,
    "titres": [
     {
@@ -59,14 +59,14 @@
      "date": "Sat, 19 Dec 2026 08:37:07 GMT"
     },
     {
+     "titre": "ARC Raiders Turbine Farming Guide: Get More Turbine Compressors in Ceasefire - MMOexp",
+     "source": "MMOexp",
+     "date": "Sat, 19 Dec 2026 08:32:37 GMT"
+    },
+    {
      "titre": "Amid the rubble, Gaza’s ‘red gold’ strawberries grow again - Al Jazeera",
      "source": "Al Jazeera",
      "date": "Sat, 19 Dec 2026 08:17:13 GMT"
-    },
-    {
-     "titre": "Can the US challenge Russia’s nuclear dominance in Central Asia? - Latest news from Azerbaijan",
-     "source": "Latest news from Azerbaijan",
-     "date": "Sat, 19 Dec 2026 07:08:10 GMT"
     }
    ],
    "source": "Google News"
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.71,
+   "pic_couverture": 0.82,
    "reference": "7 j",
-   "titres_6h": 24,
-   "titres_24h": 89,
-   "escalade": 32,
-   "apaisement": 7,
-   "ton": 0.54,
+   "titres_6h": 28,
+   "titres_24h": 91,
+   "escalade": 36,
+   "apaisement": 5,
+   "ton": 0.62,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "How Black Sea NATO Members Are Being Pulled Deeper into the Ukraine War - Modern Diplomacy",
-     "source": "Modern Diplomacy",
-     "date": "Sat, 19 Dec 2026 09:49:34 GMT"
+     "titre": "Binance Blocks KuCoin Transactions Following EU Russia Sanctions - FinanceFeeds",
+     "source": "FinanceFeeds",
+     "date": "Sat, 19 Dec 2026 10:29:03 GMT"
     },
     {
-     "titre": "Russian state-backed blockbuster glorifies tsar praised by Putin for war of conquest - The Straits Times",
-     "source": "The Straits Times",
-     "date": "Sat, 19 Dec 2026 09:43:00 GMT"
+     "titre": "Five-time world champion killed in Ukraine war - TodayPress.tv",
+     "source": "TodayPress.tv",
+     "date": "Sat, 19 Dec 2026 10:25:03 GMT"
     },
     {
-     "titre": "Prepare for possibility of war, top NATO official warns companies across alliance - Sky News",
-     "source": "Sky News",
-     "date": "Sat, 19 Dec 2026 09:42:03 GMT"
+     "titre": "Binance Halts KuCoin Transactions Under New EU Sanctions on Russia - CryptoRank",
+     "source": "CryptoRank",
+     "date": "Sat, 19 Dec 2026 10:18:24 GMT"
     },
     {
-     "titre": "EU bans transactions with KuCoin Global under its 22nd Russia sanctions package - Startup Fortune",
-     "source": "Startup Fortune",
-     "date": "Sat, 19 Dec 2026 09:37:40 GMT"
+     "titre": "Russian attacks kill 8, injure at least 39 across Ukraine over past day as Russia deploys attack helicopter against civilians - The Kyiv Independent",
+     "source": "The Kyiv Independent",
+     "date": "Sat, 19 Dec 2026 10:06:48 GMT"
     }
    ],
    "source": "Google News"
@@ -109,15 +109,25 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.88,
+   "pic_couverture": 1.07,
    "reference": "7 j",
-   "titres_6h": 9,
+   "titres_6h": 11,
    "titres_24h": 58,
-   "escalade": 5,
+   "escalade": 6,
    "apaisement": 0,
-   "ton": 0.29,
+   "ton": 0.43,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Five-time world champion killed in Ukraine war - TodayPress.tv",
+     "source": "TodayPress.tv",
+     "date": "Sat, 19 Dec 2026 10:25:03 GMT"
+    },
+    {
+     "titre": "Japan to Provide Ukraine With $3.5B in Additional Budget Support via World Bank - Kyiv Post",
+     "source": "Kyiv Post",
+     "date": "Sat, 19 Dec 2026 10:04:05 GMT"
+    },
     {
      "titre": "Nuclear War Is Closer Than the World Thinks - Modern Ghana",
      "source": "Modern Ghana",
@@ -127,16 +137,6 @@
      "titre": "One of Russia’s largest military helicopter plants hit – VIDEO - TodayPress.tv",
      "source": "TodayPress.tv",
      "date": "Sat, 19 Dec 2026 08:35:10 GMT"
-    },
-    {
-     "titre": "No fuel shortage, but a $38 billion bill: How India weathered the Hormuz crisis - Mathrubhumi English",
-     "source": "Mathrubhumi English",
-     "date": "Sat, 19 Dec 2026 08:13:40 GMT"
-    },
-    {
-     "titre": "Manpower crisis in the Russian army - TodayPress.tv",
-     "source": "TodayPress.tv",
-     "date": "Sat, 19 Dec 2026 07:40:08 GMT"
     }
    ],
    "source": "Google News"
@@ -144,34 +144,34 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.5,
+   "pic_couverture": 0.86,
    "reference": "7 j",
-   "titres_6h": 12,
+   "titres_6h": 21,
    "titres_24h": 100,
-   "escalade": 8,
+   "escalade": 11,
    "apaisement": 3,
-   "ton": 0.14,
+   "ton": 0.18,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Data Stolen in a Hack? 5 Steps From BBC News - shattered.io",
-     "source": "shattered.io",
-     "date": "Sat, 19 Dec 2026 08:48:13 GMT"
+     "titre": "Citi crypto forecast 2027: Bitcoin, Ethereum and ETF inflow outlook - Invezz",
+     "source": "Invezz",
+     "date": "Sat, 19 Dec 2026 10:26:37 GMT"
     },
     {
-     "titre": "EU cuts off Kyrgyzstan’s crypto sector and bans KuCoin in 22nd Russia sanctions package - Cryptonews",
-     "source": "Cryptonews",
-     "date": "Sat, 19 Dec 2026 08:12:11 GMT"
-    },
-    {
-     "titre": "Crypto Hacks Surge to Record $10B in 2026, North Korea Behind 86% of Losses - CoinCodex",
-     "source": "CoinCodex",
-     "date": "Sat, 19 Dec 2026 08:07:00 GMT"
-    },
-    {
-     "titre": "Longer and Still Painful: Why XRP’s 518-Day Bear Market May Not Be Over Yet - CryptoRank",
+     "titre": "VanEck Identifies Bitcoin's Next Major Catalyst for January 2027 - CryptoRank",
      "source": "CryptoRank",
-     "date": "Sat, 19 Dec 2026 08:05:15 GMT"
+     "date": "Sat, 19 Dec 2026 10:20:22 GMT"
+    },
+    {
+     "titre": "World Liberty Financial to Pay $36K in Justin Sun’s Legal Costs - CryptoRank",
+     "source": "CryptoRank",
+     "date": "Sat, 19 Dec 2026 10:20:22 GMT"
+    },
+    {
+     "titre": "Binance Halts KuCoin Transactions Under New EU Sanctions on Russia - CryptoRank",
+     "source": "CryptoRank",
+     "date": "Sat, 19 Dec 2026 10:18:24 GMT"
     }
    ],
    "source": "Google News"
@@ -179,10 +179,10 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.85,
+   "pic_couverture": 0.61,
    "reference": "7 j",
-   "titres_6h": 7,
-   "titres_24h": 39,
+   "titres_6h": 5,
+   "titres_24h": 40,
    "escalade": 13,
    "apaisement": 1,
    "ton": 0.71,
@@ -214,14 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797070555080,
-    "c6": 10
-   },
-   {
-    "t": 1797071428159,
-    "c6": 12
-   },
    {
     "t": 1797073857800,
     "c6": 0
@@ -1157,17 +1149,13 @@
    {
     "t": 1797674782590,
     "c6": 35
+   },
+   {
+    "t": 1797676671611,
+    "c6": 36
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797070555080,
-    "c6": 3
-   },
-   {
-    "t": 1797071428159,
-    "c6": 4
-   },
    {
     "t": 1797073857800,
     "c6": 5
@@ -2103,17 +2091,13 @@
    {
     "t": 1797674782590,
     "c6": 8
+   },
+   {
+    "t": 1797676671611,
+    "c6": 7
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797070555080,
-    "c6": 20
-   },
-   {
-    "t": 1797071428159,
-    "c6": 24
-   },
    {
     "t": 1797073857800,
     "c6": 29
@@ -3049,17 +3033,13 @@
    {
     "t": 1797674782590,
     "c6": 24
+   },
+   {
+    "t": 1797676671611,
+    "c6": 28
    }
   ],
   "GER40": [
-   {
-    "t": 1797070555080,
-    "c6": 5
-   },
-   {
-    "t": 1797071428159,
-    "c6": 6
-   },
    {
     "t": 1797073857800,
     "c6": 8
@@ -3995,17 +3975,13 @@
    {
     "t": 1797674782590,
     "c6": 9
+   },
+   {
+    "t": 1797676671611,
+    "c6": 11
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797070555080,
-    "c6": 12
-   },
-   {
-    "t": 1797071428159,
-    "c6": 12
-   },
    {
     "t": 1797073857800,
     "c6": 0
@@ -4941,17 +4917,13 @@
    {
     "t": 1797674782590,
     "c6": 12
+   },
+   {
+    "t": 1797676671611,
+    "c6": 21
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797070555080,
-    "c6": 5
-   },
-   {
-    "t": 1797071428159,
-    "c6": 5
-   },
    {
     "t": 1797073857800,
     "c6": 6
@@ -5887,6 +5859,10 @@
    {
     "t": 1797674782590,
     "c6": 7
+   },
+   {
+    "t": 1797676671611,
+    "c6": 5
    }
   ]
  }
