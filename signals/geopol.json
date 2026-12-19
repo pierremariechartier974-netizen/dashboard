@@ -1,37 +1,37 @@
 {
- "le": 1797643287017,
+ "le": 1797645959565,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.92,
+   "pic_couverture": 1.17,
    "reference": "7 j",
-   "titres_6h": 15,
-   "titres_24h": 97,
-   "escalade": 23,
-   "apaisement": 2,
-   "ton": 0.62,
+   "titres_6h": 19,
+   "titres_24h": 98,
+   "escalade": 26,
+   "apaisement": 3,
+   "ton": 0.56,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "US targets India-based firms in major Iran oil sanctions sweep across seven countries - The Times of India",
+     "source": "The Times of India",
+     "date": "Sat, 19 Dec 2026 01:38:00 GMT"
+    },
+    {
+     "titre": "US Sanctions Indian Firms, Global Entities Over Iranian Oil Trade - Deccan Chronicle",
+     "source": "Deccan Chronicle",
+     "date": "Sat, 19 Dec 2026 01:34:27 GMT"
+    },
     {
      "titre": "US sanctions firms in India, China, UAE and Pakistan over Iranian oil trade - ANI News",
      "source": "ANI News",
      "date": "Sat, 19 Dec 2026 01:16:00 GMT"
     },
     {
-     "titre": "Major Russian Oil Refinery Ablaze After Reported Drone Strike - Kyiv Post",
-     "source": "Kyiv Post",
-     "date": "Sat, 19 Dec 2026 00:08:31 GMT"
-    },
-    {
-     "titre": "With a new wave of attacks in Hormuz, insuring tankers in the Gulf just got more expensive - The Business Times",
-     "source": "The Business Times",
-     "date": "Fri, 18 Dec 2026 23:00:00 GMT"
-    },
-    {
-     "titre": "Missiles Targeting Saudi Oil Refineries Shot Down, Sources Say - EnergyNow.com",
-     "source": "EnergyNow.com",
-     "date": "Fri, 18 Dec 2026 22:23:49 GMT"
+     "titre": "Tanker attacks put the risk premium back into crude - Daily Voice Of Asia",
+     "source": "Daily Voice Of Asia",
+     "date": "Sat, 19 Dec 2026 00:38:02 GMT"
     }
    ],
    "source": "Google News"
@@ -42,12 +42,17 @@
    "pic_couverture": 0.81,
    "reference": "7 j",
    "titres_6h": 7,
-   "titres_24h": 55,
-   "escalade": 12,
+   "titres_24h": 56,
+   "escalade": 14,
    "apaisement": 1,
-   "ton": 0.52,
+   "ton": 0.62,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "China's Shadow War: Where Cybercrime, Espionage And Geopolitical Ambitions Converge - Analysis - Eurasia Review",
+     "source": "Eurasia Review",
+     "date": "Sat, 19 Dec 2026 01:58:40 GMT"
+    },
     {
      "titre": "Sabarimala gold theft: Govt sanctions prosecution of former Devaswom Board office-bearers - Onmanorama",
      "source": "Onmanorama",
@@ -62,11 +67,6 @@
      "titre": "Memories of 1971: 5 artistes dissect their favourite Liberation War films - The Daily Star",
      "source": "The Daily Star",
      "date": "Fri, 18 Dec 2026 23:06:50 GMT"
-    },
-    {
-     "titre": "Gold Forecast: Gold Loses $3500 as Tariff Fears and Inflation Revive Rate Concerns - Forex.com",
-     "source": "Forex.com",
-     "date": "Fri, 18 Dec 2026 22:34:23 GMT"
     }
    ],
    "source": "Google News"
@@ -74,15 +74,20 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.99,
+   "pic_couverture": 0.84,
    "reference": "7 j",
-   "titres_6h": 33,
-   "titres_24h": 88,
-   "escalade": 46,
-   "apaisement": 10,
-   "ton": 0.54,
+   "titres_6h": 28,
+   "titres_24h": 89,
+   "escalade": 42,
+   "apaisement": 8,
+   "ton": 0.55,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "China Criticises EU's New Russia Sanctions, Says Unilateral Measures Violate International Law - The Times of India",
+     "source": "The Times of India",
+     "date": "Sat, 19 Dec 2026 00:48:02 GMT"
+    },
     {
      "titre": "EU adopts 22nd Russia sanctions package as truce terms widen - Daily Voice Of Asia",
      "source": "Daily Voice Of Asia",
@@ -97,11 +102,6 @@
      "titre": "Russia Accuses Ukraine of Black Sea Escalation - U.S. News & World Report",
      "source": "U.S. News & World Report",
      "date": "Sat, 19 Dec 2026 00:26:07 GMT"
-    },
-    {
-     "titre": "Drones strike 3 ships off Romania's Black Sea coast - The Kyiv Independent",
-     "source": "The Kyiv Independent",
-     "date": "Sat, 19 Dec 2026 00:18:07 GMT"
     }
    ],
    "source": "Google News"
@@ -109,69 +109,48 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.4,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 4,
-   "titres_24h": 57,
-   "escalade": 7,
-   "apaisement": 3,
-   "ton": 0.14,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Putin will 'weaponise' cost of living crisis & make UK food prices soar - The Irish Sun",
-     "source": "The Irish Sun",
-     "date": "Fri, 18 Dec 2026 22:11:06 GMT"
-    },
-    {
-     "titre": "ECB Raises Interest Rates for Third Consecutive Time Amid Rising Energy Prices - SFG Media",
-     "source": "SFG Media",
-     "date": "Fri, 18 Dec 2026 21:01:50 GMT"
-    },
-    {
-     "titre": "Arakhamia answers whether there is a deadlock in peace talks - LIGA.net",
-     "source": "LIGA.net",
-     "date": "Fri, 18 Dec 2026 19:38:00 GMT"
-    },
-    {
-     "titre": "World War III fears rise as Ukraine and Iran conflicts connect, pulling in China and Europe - Bankingnews",
-     "source": "Bankingnews",
-     "date": "Fri, 18 Dec 2026 19:36:41 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.99,
+   "pic_couverture": 1.03,
    "reference": "7 j",
-   "titres_6h": 23,
+   "titres_6h": 24,
    "titres_24h": 98,
    "escalade": 15,
    "apaisement": 1,
-   "ton": 0.23,
+   "ton": 0.25,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Bitcoin Cash Price Falls Nearly 6% as Derivatives Traders Turn Bearish - CryptoRank",
+     "source": "CryptoRank",
+     "date": "Sat, 19 Dec 2026 01:46:17 GMT"
+    },
+    {
+     "titre": "Stablecoin News: Justin Sun Urges Holders to Dump USD1 Over Malicious Software Risks - CryptoRank",
+     "source": "CryptoRank",
+     "date": "Sat, 19 Dec 2026 01:44:37 GMT"
+    },
+    {
+     "titre": "Prediction: Could Bitcoin Ever Deliver Another 10-Fold Gain? - 24/7 Wall St.",
+     "source": "24/7 Wall St.",
+     "date": "Sat, 19 Dec 2026 01:29:00 GMT"
+    },
     {
      "titre": "SEC Staff No-Action Letter Addresses Bullish’s Digital Share Bridge - WEEX",
      "source": "WEEX",
      "date": "Sat, 19 Dec 2026 00:59:27 GMT"
-    },
-    {
-     "titre": "The Mystery Firm Behind a Record $6.3 Billion Heist at Binance - Bloomberg",
-     "source": "Bloomberg",
-     "date": "Sat, 19 Dec 2026 00:20:00 GMT"
-    },
-    {
-     "titre": "XRP Treasury Strategy Evolves as Evernorth Begins Generating Yield - CryptoRank",
-     "source": "CryptoRank",
-     "date": "Sat, 19 Dec 2026 00:05:59 GMT"
-    },
-    {
-     "titre": "Starknet Price Prediction: Can STRK Rally Toward $2.65? - CryptoRank",
-     "source": "CryptoRank",
-     "date": "Sat, 19 Dec 2026 00:05:39 GMT"
     }
    ],
    "source": "Google News"
@@ -179,19 +158,19 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.86,
+   "pic_couverture": 0.74,
    "reference": "7 j",
-   "titres_6h": 7,
+   "titres_6h": 6,
    "titres_24h": 45,
    "escalade": 12,
    "apaisement": 1,
-   "ton": 0.69,
+   "ton": 0.73,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "US sanctions firms in India, China, UAE and Pakistan over Iranian oil trade - ANI News",
-     "source": "ANI News",
-     "date": "Sat, 19 Dec 2026 01:16:00 GMT"
+     "titre": "US targets India-based firms in major Iran oil sanctions sweep across seven countries - The Times of India",
+     "source": "The Times of India",
+     "date": "Sat, 19 Dec 2026 01:38:00 GMT"
     },
     {
      "titre": "China Criticises EU's New Russia Sanctions, Says Unilateral Measures Violate International Law - The Times of India",
@@ -214,10 +193,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797040851276,
-    "c6": 15
-   },
    {
     "t": 1797043555290,
     "c6": 18
@@ -1153,13 +1128,13 @@
    {
     "t": 1797643287017,
     "c6": 15
+   },
+   {
+    "t": 1797645959565,
+    "c6": 19
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797040851276,
-    "c6": 4
-   },
    {
     "t": 1797043555290,
     "c6": 4
@@ -2095,13 +2070,13 @@
    {
     "t": 1797643287017,
     "c6": 7
+   },
+   {
+    "t": 1797645959565,
+    "c6": 7
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797040851276,
-    "c6": 24
-   },
    {
     "t": 1797043555290,
     "c6": 25
@@ -3037,13 +3012,13 @@
    {
     "t": 1797643287017,
     "c6": 33
+   },
+   {
+    "t": 1797645959565,
+    "c6": 28
    }
   ],
   "GER40": [
-   {
-    "t": 1797040851276,
-    "c6": 6
-   },
    {
     "t": 1797043555290,
     "c6": 6
@@ -3979,13 +3954,13 @@
    {
     "t": 1797643287017,
     "c6": 4
+   },
+   {
+    "t": 1797645959565,
+    "c6": 0
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797040851276,
-    "c6": 9
-   },
    {
     "t": 1797043555290,
     "c6": 10
@@ -4921,13 +4896,13 @@
    {
     "t": 1797643287017,
     "c6": 23
+   },
+   {
+    "t": 1797645959565,
+    "c6": 24
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797040851276,
-    "c6": 5
-   },
    {
     "t": 1797043555290,
     "c6": 7
@@ -5863,6 +5838,10 @@
    {
     "t": 1797643287017,
     "c6": 7
+   },
+   {
+    "t": 1797645959565,
+    "c6": 6
    }
   ]
  }
