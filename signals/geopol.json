@@ -1,22 +1,27 @@
 {
- "le": 1797648684088,
+ "le": 1797651370730,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 1.11,
+   "pic_couverture": 1.17,
    "reference": "7 j",
-   "titres_6h": 18,
+   "titres_6h": 19,
    "titres_24h": 97,
-   "escalade": 30,
-   "apaisement": 1,
-   "ton": 0.71,
+   "escalade": 29,
+   "apaisement": 2,
+   "ton": 0.61,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "US Sanctions 2 Indian Firms, 3 Executives Over Iran Oil Trade In Major Seven-Country Crackdown - News18",
-     "source": "News18",
-     "date": "Sat, 19 Dec 2026 02:43:51 GMT"
+     "titre": "EXPLAINED | US sanctions two Indian firms over Iranian oil trade. How can Washington punish businesses in India? - Open Magazine",
+     "source": "Open Magazine",
+     "date": "Sat, 19 Dec 2026 03:22:02 GMT"
+    },
+    {
+     "titre": "Iranian oil trade: US sanctions firms in India, China, UAE, Pak - Rediff.com",
+     "source": "Rediff.com",
+     "date": "Sat, 19 Dec 2026 02:45:25 GMT"
     },
     {
      "titre": "Iran says two oil tankers hit naval mines in Strait of Hormuz - Mathrubhumi English",
@@ -27,11 +32,6 @@
      "titre": "US sanctions firms in China, India, UAE, Pakistan over Iranian oil trade - Daily Finland",
      "source": "Daily Finland",
      "date": "Sat, 19 Dec 2026 02:14:44 GMT"
-    },
-    {
-     "titre": "Iran Uses Gold as Alternative Payment Amid US Sanctions - Ratopati",
-     "source": "Ratopati",
-     "date": "Sat, 19 Dec 2026 02:07:36 GMT"
     }
    ],
    "source": "Google News"
@@ -39,13 +39,13 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.04,
+   "pic_couverture": 0.93,
    "reference": "7 j",
-   "titres_6h": 9,
+   "titres_6h": 8,
    "titres_24h": 55,
-   "escalade": 15,
-   "apaisement": 1,
-   "ton": 0.64,
+   "escalade": 11,
+   "apaisement": 0,
+   "ton": 0.61,
    "sens_probable": 0,
    "titres": [
     {
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.77,
+   "pic_couverture": 0.78,
    "reference": "7 j",
    "titres_6h": 26,
    "titres_24h": 87,
-   "escalade": 39,
-   "apaisement": 8,
-   "ton": 0.54,
+   "escalade": 37,
+   "apaisement": 10,
+   "ton": 0.48,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Russian losses in the war with Ukraine. Mediazona count, updated - Mediazona",
-     "source": "Mediazona",
-     "date": "Sat, 19 Dec 2026 02:17:43 GMT"
+     "titre": "Prepare for possibility of war, NATO warns industries - Sky News",
+     "source": "Sky News",
+     "date": "Sat, 19 Dec 2026 03:15:53 GMT"
     },
     {
-     "titre": "Ukraine war briefing: Zelenskyy says upcoming truces with Russia offer ‘good chance’ for longer ceasefire - The Guardian",
-     "source": "The Guardian",
-     "date": "Sat, 19 Dec 2026 02:08:00 GMT"
+     "titre": "Binance Cuts Off KuCoin Transfers as EU's 22nd Russia Sanctions Take Effect - BigGo Finance",
+     "source": "BigGo Finance",
+     "date": "Sat, 19 Dec 2026 03:05:00 GMT"
     },
     {
-     "titre": "China Criticises EU's New Russia Sanctions, Says Unilateral Measures Violate International Law - The Times of India",
+     "titre": "Zelenskyy announces three-phase ceasefire plan, starting December 24 - The Tribune",
+     "source": "The Tribune",
+     "date": "Sat, 19 Dec 2026 02:58:02 GMT"
+    },
+    {
+     "titre": "After Trump talks, Zelenskyy pushes to extend 'holiday truce' with Russia beyond Jan 8; what's the 3-phas - The Times of India",
      "source": "The Times of India",
-     "date": "Sat, 19 Dec 2026 00:48:02 GMT"
-    },
-    {
-     "titre": "EU adopts 22nd Russia sanctions package as truce terms widen - Daily Voice Of Asia",
-     "source": "Daily Voice Of Asia",
-     "date": "Sat, 19 Dec 2026 00:38:49 GMT"
+     "date": "Sat, 19 Dec 2026 02:25:00 GMT"
     }
    ],
    "source": "Google News"
@@ -109,13 +109,13 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.39,
+   "pic_couverture": 0.3,
    "reference": "7 j",
-   "titres_6h": 4,
-   "titres_24h": 55,
-   "escalade": 8,
-   "apaisement": 1,
-   "ton": 0.27,
+   "titres_6h": 3,
+   "titres_24h": 57,
+   "escalade": 7,
+   "apaisement": 2,
+   "ton": 0.2,
    "sens_probable": 0,
    "titres": [
     {
@@ -134,9 +134,9 @@
      "date": "Fri, 18 Dec 2026 21:46:30 GMT"
     },
     {
-     "titre": "ECB Raises Interest Rates for Third Consecutive Time Amid Rising Energy Prices - SFG Media",
-     "source": "SFG Media",
-     "date": "Fri, 18 Dec 2026 21:01:50 GMT"
+     "titre": "Ukraine Seeks Funding for State Grain Fleet as 3 Ships Hit by Drones Off Romania - Kyiv Post",
+     "source": "Kyiv Post",
+     "date": "Fri, 18 Dec 2026 21:08:16 GMT"
     }
    ],
    "source": "Google News"
@@ -144,15 +144,20 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.1,
+   "pic_couverture": 1.06,
    "reference": "7 j",
-   "titres_6h": 26,
-   "titres_24h": 98,
-   "escalade": 13,
+   "titres_6h": 25,
+   "titres_24h": 99,
+   "escalade": 12,
    "apaisement": 2,
-   "ton": 0.19,
+   "ton": 0.18,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "SEC News: 20-Year-Old Trading Rules Scrapped, What’s Next? - CryptoRank",
+     "source": "CryptoRank",
+     "date": "Sat, 19 Dec 2026 03:31:34 GMT"
+    },
     {
      "titre": "Bitcoin clings to $44,000 as altcoin rebound fizzles; ETF outflows hit $8.2 billion - BigGo Finance",
      "source": "BigGo Finance",
@@ -167,11 +172,6 @@
      "titre": "Stablecoin News: Justin Sun Urges Holders to Dump USD1 Over Malicious Software Risks - CryptoRank",
      "source": "CryptoRank",
      "date": "Sat, 19 Dec 2026 01:44:37 GMT"
-    },
-    {
-     "titre": "Prediction: Could Bitcoin Ever Deliver Another 10-Fold Gain? - 24/7 Wall St.",
-     "source": "24/7 Wall St.",
-     "date": "Sat, 19 Dec 2026 01:29:00 GMT"
     }
    ],
    "source": "Google News"
@@ -179,15 +179,20 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.99,
+   "pic_couverture": 1.0,
    "reference": "7 j",
    "titres_6h": 8,
-   "titres_24h": 43,
+   "titres_24h": 41,
    "escalade": 15,
    "apaisement": 1,
-   "ton": 0.78,
+   "ton": 0.82,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Iranian oil trade: US sanctions firms in India, China, UAE, Pak - Rediff.com",
+     "source": "Rediff.com",
+     "date": "Sat, 19 Dec 2026 02:45:25 GMT"
+    },
     {
      "titre": "US sanctions firms in India, China, UAE over Iranian oil - NewsBytes",
      "source": "NewsBytes",
@@ -202,11 +207,6 @@
      "titre": "US sanctions two Indian companies, three executives over Iran oil trade - Business Standard",
      "source": "Business Standard",
      "date": "Sat, 19 Dec 2026 02:13:27 GMT"
-    },
-    {
-     "titre": "Iran Uses Gold as Alternative Payment Amid US Sanctions - Ratopati",
-     "source": "Ratopati",
-     "date": "Sat, 19 Dec 2026 02:07:36 GMT"
     }
    ],
    "source": "Google News"
@@ -214,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797046257311,
-    "c6": 18
-   },
    {
     "t": 1797048953182,
     "c6": 13
@@ -1153,13 +1149,13 @@
    {
     "t": 1797648684088,
     "c6": 18
+   },
+   {
+    "t": 1797651370730,
+    "c6": 19
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797046257311,
-    "c6": 4
-   },
    {
     "t": 1797048953182,
     "c6": 3
@@ -2095,13 +2091,13 @@
    {
     "t": 1797648684088,
     "c6": 9
+   },
+   {
+    "t": 1797651370730,
+    "c6": 8
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797046257311,
-    "c6": 24
-   },
    {
     "t": 1797048953182,
     "c6": 20
@@ -3037,13 +3033,13 @@
    {
     "t": 1797648684088,
     "c6": 26
+   },
+   {
+    "t": 1797651370730,
+    "c6": 26
    }
   ],
   "GER40": [
-   {
-    "t": 1797046257311,
-    "c6": 6
-   },
    {
     "t": 1797048953182,
     "c6": 6
@@ -3979,13 +3975,13 @@
    {
     "t": 1797648684088,
     "c6": 4
+   },
+   {
+    "t": 1797651370730,
+    "c6": 3
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797046257311,
-    "c6": 7
-   },
    {
     "t": 1797048953182,
     "c6": 6
@@ -4921,13 +4917,13 @@
    {
     "t": 1797648684088,
     "c6": 26
+   },
+   {
+    "t": 1797651370730,
+    "c6": 25
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797046257311,
-    "c6": 5
-   },
    {
     "t": 1797048953182,
     "c6": 3
@@ -5862,6 +5858,10 @@
    },
    {
     "t": 1797648684088,
+    "c6": 8
+   },
+   {
+    "t": 1797651370730,
     "c6": 8
    }
   ]
