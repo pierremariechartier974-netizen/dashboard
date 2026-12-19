@@ -1,18 +1,39 @@
 {
- "le": 1797717376297,
+ "le": 1797720059111,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 0.65,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 11,
+   "titres_24h": 98,
+   "escalade": 18,
+   "apaisement": 3,
+   "ton": 0.5,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Two more oil tankers rocked by explosions in Hormuz | Middle East News - Yeni Safak English",
+     "source": "Yeni Safak English",
+     "date": "Sat, 19 Dec 2026 20:12:04 GMT"
+    },
+    {
+     "titre": "Iran's IRGC warns of \"greater seriousness\" against vessels involved in STS oil transfer in Hormuz Strait - Macau Business",
+     "source": "Macau Business",
+     "date": "Sat, 19 Dec 2026 19:42:54 GMT"
+    },
+    {
+     "titre": "Iran's Revolutionary Guard Claims 4 Oil Tankers Exploded in Strait of Hormuz Within a Day - news.sbs.co.kr",
+     "source": "news.sbs.co.kr",
+     "date": "Sat, 19 Dec 2026 19:14:24 GMT"
+    },
+    {
+     "titre": "Defense Forces soldiers once again strike Ilsky Oil Refinery—one of largest in southern russia—General Staff of Armed Forces of Ukraine - Ukranews",
+     "source": "Ukranews",
+     "date": "Sat, 19 Dec 2026 18:30:08 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "XAUUSD": {
@@ -32,66 +53,146 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 0.93,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 32,
+   "titres_24h": 94,
+   "escalade": 41,
+   "apaisement": 4,
+   "ton": 0.55,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Serpens Center’s Nov. Defense Tech Monthly Shows Ukraine’s Drone Supply Gap - Small Wars Journal",
+     "source": "Small Wars Journal",
+     "date": "Sat, 19 Dec 2026 21:57:41 GMT"
+    },
+    {
+     "titre": "Germany Mandates Reserve Training for Ages Up to 65 - 조선일보",
+     "source": "조선일보",
+     "date": "Sat, 19 Dec 2026 21:55:24 GMT"
+    },
+    {
+     "titre": "Ukrainians who flee Russia's war sometimes end up exploited at work abroad, mostly in EU, Ukraine's police say. Poland, Lithuania, and Finland come up most - Euromaidan Press",
+     "source": "Euromaidan Press",
+     "date": "Sat, 19 Dec 2026 21:53:17 GMT"
+    },
+    {
+     "titre": "Ukraine wants to return 2,000 civilians imprisoned by Russia, ombudsman says - The Kyiv Independent",
+     "source": "The Kyiv Independent",
+     "date": "Sat, 19 Dec 2026 21:50:34 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 1.1,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 11,
+   "titres_24h": 49,
+   "escalade": 15,
+   "apaisement": 1,
+   "ton": 0.45,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Rep. Tlaib Blasts Trump Administration For Ending Sudanese Immigrants’ Protected Status Amid Ongoing Civil War — Says Claiming It Is “Safe To Return” Is “Despicable” As War Has Killed Over 150,000, Displaced Millions And Created World’s Largest Hung - NewsBreak: Local News & Alerts",
+     "source": "NewsBreak: Local News & Alerts",
+     "date": "Sat, 19 Dec 2026 22:00:03 GMT"
+    },
+    {
+     "titre": "Israel launches multiple airstrikes on residential area in Nuseirat refugee camp, central Gaza - Anadolu Ajansı",
+     "source": "Anadolu Ajansı",
+     "date": "Sat, 19 Dec 2026 20:33:12 GMT"
+    },
+    {
+     "titre": "Iran War Could Usher in a New Energy World Order - The New York Times",
+     "source": "The New York Times",
+     "date": "Sat, 19 Dec 2026 20:26:52 GMT"
+    },
+    {
+     "titre": "NYT: The US holds Russia responsible for the explosions at the Serbian factory - LIGA.net",
+     "source": "LIGA.net",
+     "date": "Sat, 19 Dec 2026 19:58:00 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 0.8,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
+   "titres_6h": 19,
+   "titres_24h": 100,
+   "escalade": 3,
    "apaisement": 0,
-   "ton": 0.0,
+   "ton": 0.1,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Bitcoin Buy Wall Amid ETF Outflows - Briefs Finance",
+     "source": "Briefs Finance",
+     "date": "Sat, 19 Dec 2026 21:00:00 GMT"
+    },
+    {
+     "titre": "Japan's FY2027 Tax Outline Bars Crypto ETFs From NISA Growth Quota - BigGo Finance",
+     "source": "BigGo Finance",
+     "date": "Sat, 19 Dec 2026 20:35:00 GMT"
+    },
+    {
+     "titre": "Bitcoin ETF: An Unprecedented Financial Hemorrhage in 2026 - Cointribune",
+     "source": "Cointribune",
+     "date": "Sat, 19 Dec 2026 20:35:00 GMT"
+    },
+    {
+     "titre": "Bitcoin jumps toward $47,000 as a short squeeze hits while fear stays extreme - Startup Fortune",
+     "source": "Startup Fortune",
+     "date": "Sat, 19 Dec 2026 19:39:40 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 0.59,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
+   "titres_6h": 5,
+   "titres_24h": 44,
+   "escalade": 6,
    "apaisement": 0,
-   "ton": 0.0,
+   "ton": 0.67,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "US Treasury Removes Sanctions on Six Companies and Nine Tankers: What the Decision Could Mean for Washington-Beijing Trade Relations - Business Upturn",
+     "source": "Business Upturn",
+     "date": "Sat, 19 Dec 2026 21:32:55 GMT"
+    },
+    {
+     "titre": "Iran relies on gold for trade amid US sanctions - Chosunbiz",
+     "source": "Chosunbiz",
+     "date": "Sat, 19 Dec 2026 21:00:00 GMT"
+    },
+    {
+     "titre": "Chinese Embassy in Cuba: “Sunlight cannot be blockaded” - Friends of Socialist China",
+     "source": "Friends of Socialist China",
+     "date": "Sat, 19 Dec 2026 20:06:11 GMT"
+    },
+    {
+     "titre": "Australia hit by a Mexican wave of drugs and death - Gold Coast Bulletin",
+     "source": "Gold Coast Bulletin",
+     "date": "Sat, 19 Dec 2026 18:04:30 GMT"
+    }
+   ],
    "source": "Google News"
   }
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797114353185,
-    "c6": 14
-   },
    {
     "t": 1797117055696,
     "c6": 13
@@ -1035,13 +1136,13 @@
    {
     "t": 1797717376297,
     "c6": 0
+   },
+   {
+    "t": 1797720059111,
+    "c6": 11
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797114353185,
-    "c6": 9
-   },
    {
     "t": 1797117055696,
     "c6": 8
@@ -1985,13 +2086,13 @@
    {
     "t": 1797717376297,
     "c6": 0
+   },
+   {
+    "t": 1797720059111,
+    "c6": 0
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797114353185,
-    "c6": 28
-   },
    {
     "t": 1797117055696,
     "c6": 33
@@ -2935,13 +3036,13 @@
    {
     "t": 1797717376297,
     "c6": 0
+   },
+   {
+    "t": 1797720059111,
+    "c6": 32
    }
   ],
   "GER40": [
-   {
-    "t": 1797114353185,
-    "c6": 15
-   },
    {
     "t": 1797117055696,
     "c6": 13
@@ -3885,13 +3986,13 @@
    {
     "t": 1797717376297,
     "c6": 0
+   },
+   {
+    "t": 1797720059111,
+    "c6": 11
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797114353185,
-    "c6": 15
-   },
    {
     "t": 1797117055696,
     "c6": 11
@@ -4835,13 +4936,13 @@
    {
     "t": 1797717376297,
     "c6": 0
+   },
+   {
+    "t": 1797720059111,
+    "c6": 19
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797114353185,
-    "c6": 3
-   },
    {
     "t": 1797117055696,
     "c6": 4
@@ -5785,6 +5886,10 @@
    {
     "t": 1797717376297,
     "c6": 0
+   },
+   {
+    "t": 1797720059111,
+    "c6": 5
    }
   ]
  }
