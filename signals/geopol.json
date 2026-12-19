@@ -1,18 +1,23 @@
 {
- "le": 1797708671268,
+ "le": 1797709399515,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.99,
+   "pic_couverture": 1.11,
    "reference": "7 j",
-   "titres_6h": 17,
-   "titres_24h": 99,
-   "escalade": 26,
+   "titres_6h": 19,
+   "titres_24h": 98,
+   "escalade": 30,
    "apaisement": 5,
    "ton": 0.47,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Iran's IRGC warns of \"greater seriousness\" against vessels involved in STS oil transfer in Hormuz Strait - Macau Business",
+     "source": "Macau Business",
+     "date": "Sat, 19 Dec 2026 19:43:06 GMT"
+    },
     {
      "titre": "Iran's Revolutionary Guard Claims 4 Oil Tankers Exploded in Strait of Hormuz Within a Day - news.sbs.co.kr",
      "source": "news.sbs.co.kr",
@@ -27,11 +32,6 @@
      "titre": "Iran: Two more oil tankers explode in Hormuz - Breakingthenews.net",
      "source": "Breakingthenews.net",
      "date": "Sat, 19 Dec 2026 18:07:00 GMT"
-    },
-    {
-     "titre": "In Cuba, solar power drive picks up in face of crippling US oil blockade - Kuwait Times",
-     "source": "Kuwait Times",
-     "date": "Sat, 19 Dec 2026 18:05:34 GMT"
     }
    ],
    "source": "Google News"
@@ -39,27 +39,48 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 0.91,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 8,
+   "titres_24h": 48,
+   "escalade": 10,
+   "apaisement": 1,
+   "ton": 0.38,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Gold Beat Treasuries on Price. At $3,450, the Crown Slips - Modern Diplomacy",
+     "source": "Modern Diplomacy",
+     "date": "Sat, 19 Dec 2026 19:25:44 GMT"
+    },
+    {
+     "titre": "Central bank gold reserves: sanctions risk and the dollar - CEO Magazyn",
+     "source": "CEO Magazyn",
+     "date": "Sat, 19 Dec 2026 18:40:31 GMT"
+    },
+    {
+     "titre": "Chris Coons to lead Senate probe into Donald Trump's Iran war decision - The Business Standard",
+     "source": "The Business Standard",
+     "date": "Sat, 19 Dec 2026 17:00:00 GMT"
+    },
+    {
+     "titre": "2026 ends and 2027 begins with America on an economic and geopolitical precipice - Orange County Register",
+     "source": "Orange County Register",
+     "date": "Sat, 19 Dec 2026 15:00:49 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.17,
+   "pic_couverture": 1.18,
    "reference": "7 j",
    "titres_6h": 40,
    "titres_24h": 94,
    "escalade": 45,
-   "apaisement": 4,
-   "ton": 0.56,
+   "apaisement": 5,
+   "ton": 0.54,
    "sens_probable": 0,
    "titres": [
     {
@@ -78,9 +99,9 @@
      "date": "Sat, 19 Dec 2026 18:42:13 GMT"
     },
     {
-     "titre": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions - The New York Times",
-     "source": "The New York Times",
-     "date": "Sat, 19 Dec 2026 18:39:05 GMT"
+     "titre": "Why Is There So Much Russia-Ukraine War Footage? The Economy Behind Battlefield Videos - DefenceXP",
+     "source": "DefenceXP",
+     "date": "Sat, 19 Dec 2026 18:32:12 GMT"
     }
    ],
    "source": "Google News"
@@ -88,15 +109,36 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 1.4,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 14,
+   "titres_24h": 54,
+   "escalade": 16,
+   "apaisement": 1,
+   "ton": 0.44,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Japan throws Ukraine $3.5B lifeline as Russia pounds its cities - New York Post",
+     "source": "New York Post",
+     "date": "Sat, 19 Dec 2026 18:55:00 GMT"
+    },
+    {
+     "titre": "G20 Summit: war, economic crisis divisions - The Financial Express",
+     "source": "The Financial Express",
+     "date": "Sat, 19 Dec 2026 18:08:32 GMT"
+    },
+    {
+     "titre": "Geopolitics fuels global commodity shocks - Arab News",
+     "source": "Arab News",
+     "date": "Sat, 19 Dec 2026 17:56:14 GMT"
+    },
+    {
+     "titre": "Europe in Crisis in 2027: From the Russian Threat to the Rise of the Far Right - وكالة صدى نيوز",
+     "source": "وكالة صدى نيوز",
+     "date": "Sat, 19 Dec 2026 17:42:34 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "BTCUSD": {
@@ -106,11 +148,21 @@
    "reference": "7 j",
    "titres_6h": 24,
    "titres_24h": 99,
-   "escalade": 11,
+   "escalade": 10,
    "apaisement": 0,
-   "ton": 0.23,
+   "ton": 0.22,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Bitcoin jumps toward $47,000 as a short squeeze hits while fear stays extreme - Startup Fortune",
+     "source": "Startup Fortune",
+     "date": "Sat, 19 Dec 2026 19:39:40 GMT"
+    },
+    {
+     "titre": "Japan could allow Bitcoin ETFs and still leave them out of NISA’s growth allowance - CryptoSlate",
+     "source": "CryptoSlate",
+     "date": "Sat, 19 Dec 2026 19:30:12 GMT"
+    },
     {
      "titre": "Morgan Stanley’s Bitcoin ETF added 57 BTC worth... - Pluang",
      "source": "Pluang",
@@ -120,16 +172,6 @@
      "titre": "Morgan Stanley’s Bitcoin ETF Adds 57 BTC Amid Market Turmoil - Cointribune",
      "source": "Cointribune",
      "date": "Sat, 19 Dec 2026 19:05:00 GMT"
-    },
-    {
-     "titre": "Bitcoin fell 2.58% over the week while the Nasd... - Pluang",
-     "source": "Pluang",
-     "date": "Sat, 19 Dec 2026 18:56:31 GMT"
-    },
-    {
-     "titre": "Why Is Crypto Going Up Today? Bitcoin Nears $47K - Bitcoin Foundation",
-     "source": "Bitcoin Foundation",
-     "date": "Sat, 19 Dec 2026 18:51:58 GMT"
     }
    ],
    "source": "Google News"
@@ -140,10 +182,10 @@
    "pic_couverture": 0.12,
    "reference": "7 j",
    "titres_6h": 1,
-   "titres_24h": 38,
-   "escalade": 7,
+   "titres_24h": 42,
+   "escalade": 8,
    "apaisement": 1,
-   "ton": 0.55,
+   "ton": 0.58,
    "sens_probable": 0,
    "titres": [
     {
@@ -1115,6 +1157,10 @@
    {
     "t": 1797708671268,
     "c6": 17
+   },
+   {
+    "t": 1797709399515,
+    "c6": 19
    }
   ],
   "XAUUSD": [
@@ -2061,6 +2107,10 @@
    {
     "t": 1797708671268,
     "c6": 0
+   },
+   {
+    "t": 1797709399515,
+    "c6": 8
    }
   ],
   "EURUSD": [
@@ -3006,6 +3056,10 @@
    },
    {
     "t": 1797708671268,
+    "c6": 40
+   },
+   {
+    "t": 1797709399515,
     "c6": 40
    }
   ],
@@ -3953,6 +4007,10 @@
    {
     "t": 1797708671268,
     "c6": 0
+   },
+   {
+    "t": 1797709399515,
+    "c6": 14
    }
   ],
   "BTCUSD": [
@@ -4899,6 +4957,10 @@
    {
     "t": 1797708671268,
     "c6": 24
+   },
+   {
+    "t": 1797709399515,
+    "c6": 24
    }
   ],
   "AUDUSD": [
@@ -5844,6 +5906,10 @@
    },
    {
     "t": 1797708671268,
+    "c6": 1
+   },
+   {
+    "t": 1797709399515,
     "c6": 1
    }
   ]
