@@ -1,8 +1,13 @@
 /* Exécution automatique des signaux (Capital.com démo ou cTrader), avec garde-fous.
    Configuration : execution.json (à la racine). Journal : signals/executions.json. */
 const fs = require('fs'), path = require('path'), CT = require('./ctrader.js');
-const CONF = JSON.parse(fs.readFileSync(path.join(__dirname, 'execution.json'), 'utf8'));
-const LOG = path.join('signals', 'executions.json');
+const CONF0 = JSON.parse(fs.readFileSync(path.join(__dirname, 'execution.json'), 'utf8'));
+/* 19/12 : comptes de test par association d'actifs (execution.json → comptes_test), choisis par EXEC_PROFIL (un processus par compte) */
+const PROFIL = process.env.EXEC_PROFIL ? (CONF0.comptes_test || []).find(p => p.nom === process.env.EXEC_PROFIL) : null;
+if (process.env.EXEC_PROFIL && !PROFIL) throw new Error(`profil ${process.env.EXEC_PROFIL} absent de execution.json`);
+if (PROFIL) process.env.CAPITAL_ACCOUNT_ID = PROFIL.compte;
+const CONF = PROFIL ? { ...CONF0, ...PROFIL.conf, capital_compte_id: PROFIL.compte, profil: PROFIL.nom } : CONF0;
+const LOG = PROFIL ? path.join('signals', `executions_${PROFIL.nom}.json`) : path.join('signals', 'executions.json');
 const readJ = (f, d) => { try { return JSON.parse(fs.readFileSync(f, 'utf8')); } catch (e) { return d; } };
 const jour = t => new Intl.DateTimeFormat('en-CA', { timeZone: 'Indian/Reunion' }).format(t);
 const CAPX = require('./capital_exec.js'), CAPITAL = CONF.broker === 'capital';
@@ -64,7 +69,13 @@ async function executeCapital(sig, plan, now) {
     let couv = false; try { couv = !!(await CAPX.api('GET', '/api/v1/accounts/preferences')).hedgingMode; if (!couv) { await CAPX.api('PUT', '/api/v1/accounts/preferences', { hedgingMode: true }); couv = !!(await CAPX.api('GET', '/api/v1/accounts/preferences')).hedgingMode; } } catch (e) { console.error('[démo] mode couverture', e.message); }
     if (!couv) return { ok: false, msg: `position ${opp.position.direction === 'SELL' ? 'VENTE' : 'ACHAT'} déjà ouverte sur ${sig.epic} et mode couverture impossible à activer : l'ordre la fermerait, ordre non passé` };
   }
-  const acc = await CAPX.compte(), dir = sig.sens === 'ACHAT' ? 1 : -1, risque = acc.solde * CONF.risque_pct / 100 * (sig.risque_facteur || 1), eurusd = sig.eurusd || 1.08;
+  const acc = await CAPX.compte(), dir = sig.sens === 'ACHAT' ? 1 : -1, eurusd = sig.eurusd || 1.08; let risque = acc.solde * CONF.risque_pct / 100 * (sig.risque_facteur || 1);
+  if (PROFIL && String(acc.id) !== String(PROFIL.compte)) return { ok: false, msg: `compte actif ${acc.id} différent du compte du profil ${PROFIL.nom} : aucun ordre` };
+  /* règles du challenge simulées : plancher fixe (solde de départ − perte max), risque ≤ 1/tampon de la marge restante ; gestion olv3 */
+  if (PROFIL && CONF.solde_depart) { const plancher = CONF.solde_depart * (1 - (CONF.perte_max_pct || 6) / 100), marge = acc.solde - plancher;
+    if (marge <= 0) return { ok: false, msg: `plancher du challenge atteint (${plancher.toFixed(0)} $)` };
+    risque = Math.min(risque, marge / (CONF.tampon_pertes || 3)); }
+  if (PROFIL && CONF.gestion === 'olv3' && !sig.contre_trade && !sig.iv_haute) sig = { ...sig, tp1_r: 1, tp1_part: 0.2, tp2_r: 3, tp2_part: 0.5 };
   const d = ({ EURUSD: 5, AUDUSD: 5, BTCUSD: 0, GER40: 1 })[sig.symbole] ?? 2, tick = Math.pow(10, -d);
   let stop = plan.sl, notes = [], c = null, T = null, px = null, R = null, tp = null, fx = 1, spr = 0;
   /* jusqu'à 4 essais : si Capital.com impose une distance minimale de stop ou de TP (stop garanti notamment), on élargit le stop
@@ -183,4 +194,4 @@ async function fermerPosition(cle, depuis) {
   rec.ferme = true; fs.writeFileSync(LOG, JSON.stringify(ex, null, 1)); return n;
 }
 
-module.exports = { deplacerStop, fermerPosition, CONF, ready, guards, execute, breakEven };
+module.exports = { deplacerStop, fermerPosition, CONF, ready, guards, execute, breakEven, LOG, PROFIL, CAPX };

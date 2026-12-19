@@ -100,7 +100,8 @@ async function examiner(Z, now) {
   sauver(`entrée ${sym} ${Z.sens}`);
   /* 19/12 (Pierre) : même entrée sur les comptes principaux (démo « Account » : or, BTC ; Alpine : or) à 0,25 % de risque */
   const VP = C.vers_principal || {};
-  if (VP.actif && ([...(VP.demo || []), ...(VP.alpine || [])]).includes(sym) && !process.env.SIMULATION) {
+  const LT = (JSON.parse(fs.readFileSync('execution.json', 'utf8')).comptes_test || []).flatMap(P => P.limite || []);
+  if (VP.actif && ([...(VP.demo || []), ...(VP.alpine || []), ...LT]).includes(sym) && !process.env.SIMULATION) {
     const SIG = { cle: Z.cle, t: now, symbole: sym, sens: Z.sens, entree: +e.toFixed(DEC[sym] ?? 2), stop: +stop.toFixed(DEC[sym] ?? 2), zone: Z.zone, epic: Z.epic, eurusd: Z.eurusd, etoiles: Z.etoiles, variables: Z.variables, obstacles: Z.obstacles, dec: DEC[sym] ?? 2, risque_facteur: (VP.risque_pct || 0.25) * facteur };
     await new Promise(res => require('child_process').execFile('node', [path.join(__dirname, 'vers_principal.js')], { env: { ...process.env, SIG_LIMITE: JSON.stringify(SIG) }, timeout: 180000 }, (err, out, errout) => { if (err) console.error('[limite] vers comptes principaux :', (errout || err.message).slice(0, 200)); res(); }));
   }

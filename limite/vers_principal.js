@@ -39,7 +39,7 @@ function construire(S) {
 }
 function publier(msg) {
   if (!process.env.GITHUB_ACTIONS) return;
-  try { execSync(`git add signals/confirmes signals/executions.json signals/executions_ct.json signals/comptes_etat.json 2>/dev/null; (git diff --cached --quiet || git commit -q -m "Ordre limite → comptes principaux : ${msg}") && for i in 1 2 3 4; do git pull -q --rebase --autostash -X theirs && git push -q && break; git rebase --abort 2>/dev/null || true; sleep 4; done`, { stdio: 'ignore', shell: '/bin/bash', timeout: 90000 }); } catch (e) { }
+  try { execSync(`git add signals/confirmes signals/executions.json signals/executions_ct.json signals/comptes_etat.json signals/executions_*.json 2>/dev/null; (git diff --cached --quiet || git commit -q -m "Ordre limite → comptes principaux : ${msg}") && for i in 1 2 3 4; do git pull -q --rebase --autostash -X theirs && git push -q && break; git rebase --abort 2>/dev/null || true; sleep 4; done`, { stdio: 'ignore', shell: '/bin/bash', timeout: 90000 }); } catch (e) { }
 }
 (async () => {
   const S = JSON.parse(process.env.SIG_LIMITE || '{}'); if (!S.symbole) return;
@@ -48,6 +48,9 @@ function publier(msg) {
   const { rec, plan } = construire(S), lignes = [];
   if ((VP.demo || []).includes(S.symbole)) try { const EX = require('../executor.js'); if (EX.CONF.actif) { const r = await EX.execute(rec, plan); lignes.push(`${r.ok ? '✅' : '⏸️'} démo « Account » : ${r.msg}`); } } catch (e) { lignes.push(`⚠️ démo « Account » : ${e.message}`); }
   if ((VP.alpine || []).includes(S.symbole)) try { const CTX = require('../ctrader_comptes.js'); if (CTX.pret()) lignes.push(...await CTX.executer(rec, plan)); } catch (e) { lignes.push(`⚠️ Alpine : ${e.message}`); }
+  for (const P of (EXE.comptes_test || []).filter(P => (P.limite || []).includes(S.symbole))) {
+    const o = await new Promise(res => require('child_process').execFile('node', [path.join(__dirname, '..', 'comptes', 'test_executer.js')], { env: { ...process.env, EXEC_PROFIL: P.nom, SIG: JSON.stringify(rec), PLAN: JSON.stringify(plan) }, timeout: 120000 }, (err, out) => res(out || (err ? `⚠️ ${P.libelle} : ${err.message.slice(0, 100)}` : ''))));
+    if (o) lignes.push(o); }
   /* le trade n'est suivi par le scan que si au moins un compte l'a réellement pris */
   if (lignes.some(l => l.startsWith('✅'))) try { fs.mkdirSync(path.join('signals', 'confirmes'), { recursive: true }); fs.writeFileSync(path.join('signals', 'confirmes', String(rec.cle).replace(/[^A-Za-z0-9._-]+/g, '_') + '_' + rec.t + '.json'), JSON.stringify(rec, null, 1)); } catch (e) { }
   await tg(`🎯 Ordre limite ${nm} à ${S.entree} · stop ${S.stop} · ${String(S.risque_facteur).replace('.', ',')} % de risque\n` + (lignes.length ? lignes.join('\n') : 'aucun compte principal concerné'));

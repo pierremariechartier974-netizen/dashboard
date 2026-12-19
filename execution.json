@@ -172,5 +172,52 @@
   "stop_pips": 30,
   "tp_r": 2,
   "_note": "16/12 : inverse des signaux Alpha Markets VIP quand leur entrée tombe dans une zone SDO contraire (étude 2025-2026 : +0,16R/trade sur 263 signaux) ; démo « Test alpha market » uniquement ; contenu du canal jamais en clair"
- }
+ },
+ "comptes_test": [
+  {
+   "nom": "or_dax",
+   "libelle": "Test OR DAX",
+   "compte": "334895509360947486",
+   "conf": {
+    "risque_pct": 1,
+    "perte_max_jour_pct": 3,
+    "perte_max_pct": 6,
+    "solde_depart": 50000,
+    "tampon_pertes": 3,
+    "gestion": "olv3",
+    "max_trades_jour": 10,
+    "actifs_autorises": [
+     "XAUUSD",
+     "GER40"
+    ]
+   },
+   "limite": [
+    "XAUUSD",
+    "GER40"
+   ]
+  },
+  {
+   "nom": "eur_btc",
+   "libelle": "Test EUR BTC",
+   "compte": "334895517950882078",
+   "conf": {
+    "risque_pct": 1,
+    "perte_max_jour_pct": 3,
+    "perte_max_pct": 6,
+    "solde_depart": 50000,
+    "tampon_pertes": 3,
+    "gestion": "olv3",
+    "max_trades_jour": 10,
+    "actifs_autorises": [
+     "EURUSD",
+     "BTCUSD"
+    ]
+   },
+   "limite": [
+    "EURUSD",
+    "BTCUSD"
+   ]
+  }
+ ],
+ "_comptes_test": "19/12 (Pierre) : test des associations pour les futurs challenges Upcomers Horizon 50K (objectif +9 %, perte jour 3 %, perte max 6 % fixe) : entrée confirmée 1 % + ordre limite 0,25 %, gestion olv3, tampon 1/3, toutes les règles du compte principal"
 }
