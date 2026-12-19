@@ -1,18 +1,28 @@
 {
- "le": 1797681977444,
+ "le": 1797684658790,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "élevé",
-   "pic_couverture": 2.3,
+   "pic_couverture": 2.18,
    "reference": "7 j",
-   "titres_6h": 38,
+   "titres_6h": 36,
    "titres_24h": 100,
-   "escalade": 29,
+   "escalade": 28,
    "apaisement": 1,
-   "ton": 0.55,
+   "ton": 0.53,
    "sens_probable": 1,
    "titres": [
+    {
+     "titre": "Iran’s IRGC says two more oil tankers hit mines in Hormuz - Rudaw",
+     "source": "Rudaw",
+     "date": "Sat, 19 Dec 2026 12:39:57 GMT"
+    },
+    {
+     "titre": "Iran says 2 oil tankers explode in Strait of Hormuz - United News of Bangladesh",
+     "source": "United News of Bangladesh",
+     "date": "Sat, 19 Dec 2026 12:15:53 GMT"
+    },
     {
      "titre": "2 oil tankers catch fire in Strait of Hormuz, says IRGC - Daily Observer",
      "source": "Daily Observer",
@@ -22,16 +32,6 @@
      "titre": "US Imposes New Sanctions Targeting Iranian Oil Trade... - Jordan News",
      "source": "Jordan News",
      "date": "Sat, 19 Dec 2026 11:05:25 GMT"
-    },
-    {
-     "titre": "In Cuba, solar power drive accelerates in face of US oil blockade - Times of Suriname",
-     "source": "Times of Suriname",
-     "date": "Sat, 19 Dec 2026 11:01:51 GMT"
-    },
-    {
-     "titre": "Iran Opens Oil Export Routes Amid Blockade - WANA News Agency",
-     "source": "WANA News Agency",
-     "date": "Sat, 19 Dec 2026 10:48:13 GMT"
     }
    ],
    "source": "Google News"
@@ -42,10 +42,10 @@
    "pic_couverture": 1.13,
    "reference": "7 j",
    "titres_6h": 10,
-   "titres_24h": 53,
-   "escalade": 11,
+   "titres_24h": 55,
+   "escalade": 8,
    "apaisement": 1,
-   "ton": 0.43,
+   "ton": 0.32,
    "sens_probable": 0,
    "titres": [
     {
@@ -59,14 +59,14 @@
      "date": "Sat, 19 Dec 2026 10:43:20 GMT"
     },
     {
+     "titre": "Iran's Sarkhosh, Gharahgozlou Reach Round of 16 at World 6-Red Snooker - نورنیوز",
+     "source": "نورنیوز",
+     "date": "Sat, 19 Dec 2026 10:20:00 GMT"
+    },
+    {
      "titre": "Iran’s Gold Imports Exceed $18 Billion - WANA News Agency",
      "source": "WANA News Agency",
      "date": "Sat, 19 Dec 2026 08:41:50 GMT"
-    },
-    {
-     "titre": "US issues Iran-related sanctions targeting petroleum and petrochemical products trade - Hiru News",
-     "source": "Hiru News",
-     "date": "Sat, 19 Dec 2026 08:37:07 GMT"
     }
    ],
    "source": "Google News"
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.94,
+   "pic_couverture": 1.2,
    "reference": "7 j",
-   "titres_6h": 32,
-   "titres_24h": 89,
-   "escalade": 35,
-   "apaisement": 5,
-   "ton": 0.64,
+   "titres_6h": 41,
+   "titres_24h": 93,
+   "escalade": 38,
+   "apaisement": 7,
+   "ton": 0.56,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Defending Europe: NATO, Russia, and the Rise of the Far Right - Time Magazine",
-     "source": "Time Magazine",
-     "date": "Sat, 19 Dec 2026 12:00:03 GMT"
+     "titre": "Japan pledges $3.5 billion World Bank 2027 budget support to Ukraine, Zelensky says - The Kyiv Independent",
+     "source": "The Kyiv Independent",
+     "date": "Sat, 19 Dec 2026 12:33:41 GMT"
     },
     {
-     "titre": "Attack on vessels near Romania proves that Russia does not want peace, - Sybiha - Цензор.НЕТ",
-     "source": "Цензор.НЕТ",
-     "date": "Sat, 19 Dec 2026 11:51:00 GMT"
+     "titre": "Russia Cuts Tank and Weapons Spending by $18 Billion as Soviet Armor Reserves Dwindle - UNITED24 Media",
+     "source": "UNITED24 Media",
+     "date": "Sat, 19 Dec 2026 12:25:19 GMT"
     },
     {
-     "titre": "Foreign fighters in the Russia-Ukraine war: Colombian soldiers train in Ukraine - Modern Ghana",
-     "source": "Modern Ghana",
-     "date": "Sat, 19 Dec 2026 11:20:00 GMT"
+     "titre": "Türkiye brings Europe and Middle East together in Berlin talks on Ukraine, Gaza and Iran - TRT World",
+     "source": "TRT World",
+     "date": "Sat, 19 Dec 2026 12:23:50 GMT"
     },
     {
-     "titre": "1760 Days of russia-Ukraine War – russian Casualties in Ukraine - Defense Express",
-     "source": "Defense Express",
-     "date": "Sat, 19 Dec 2026 11:15:18 GMT"
+     "titre": "Christmas in War-Torn Ukraine: A Prayer for Peace – Alexander Khara Speaks to TNH - The National Herald",
+     "source": "The National Herald",
+     "date": "Sat, 19 Dec 2026 12:19:02 GMT"
     }
    ],
    "source": "Google News"
@@ -109,34 +109,34 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 1.57,
+   "pic_couverture": 1.67,
    "reference": "7 j",
-   "titres_6h": 16,
-   "titres_24h": 56,
-   "escalade": 11,
+   "titres_6h": 17,
+   "titres_24h": 55,
+   "escalade": 10,
    "apaisement": 1,
-   "ton": 0.48,
+   "ton": 0.41,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Business confidence in Belgium stands at four-year low - The Brussels Times",
+     "source": "The Brussels Times",
+     "date": "Sat, 19 Dec 2026 12:29:37 GMT"
+    },
+    {
+     "titre": "From Ukraine to Budapest: Tales of Fear, Flight and Refuge - BBJ - Budapest Business Journal",
+     "source": "BBJ - Budapest Business Journal",
+     "date": "Sat, 19 Dec 2026 12:25:00 GMT"
+    },
+    {
+     "titre": "Iran halts gas exports to Iraq - TodayPress.tv",
+     "source": "TodayPress.tv",
+     "date": "Sat, 19 Dec 2026 12:07:00 GMT"
+    },
     {
      "titre": "A Succession Crisis at the UN - The Atlantic",
      "source": "The Atlantic",
      "date": "Sat, 19 Dec 2026 12:00:00 GMT"
-    },
-    {
-     "titre": "Crisis in Ukraine and US militaries: Sperm freezing, suicides over Iran, and Polymarket scandal - bankingnews.gr",
-     "source": "bankingnews.gr",
-     "date": "Sat, 19 Dec 2026 11:05:55 GMT"
-    },
-    {
-     "titre": "Ukraine war, Iran talks, Gaza discussed at R4 and E4 meetings: Turkish foreign minister - Anadolu Ajansı",
-     "source": "Anadolu Ajansı",
-     "date": "Sat, 19 Dec 2026 11:05:50 GMT"
-    },
-    {
-     "titre": "Five-time world champion killed in Ukraine war - TodayPress.tv",
-     "source": "TodayPress.tv",
-     "date": "Sat, 19 Dec 2026 10:25:03 GMT"
     }
    ],
    "source": "Google News"
@@ -144,15 +144,25 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.86,
+   "pic_couverture": 0.82,
    "reference": "7 j",
-   "titres_6h": 21,
+   "titres_6h": 20,
    "titres_24h": 100,
-   "escalade": 11,
+   "escalade": 9,
    "apaisement": 2,
-   "ton": 0.23,
+   "ton": 0.18,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "XRP price at risk as ETF outflows surge and XRP Ledger activity deteriorates - Cryptonews.net",
+     "source": "Cryptonews.net",
+     "date": "Sat, 19 Dec 2026 12:32:57 GMT"
+    },
+    {
+     "titre": "某新钱包从BitGo接收1.85万枚ETH，约合2756万美元 - CryptoRank",
+     "source": "CryptoRank",
+     "date": "Sat, 19 Dec 2026 10:40:28 GMT"
+    },
     {
      "titre": "Citi crypto forecast 2027: Bitcoin, Ethereum and ETF inflow outlook - Invezz",
      "source": "Invezz",
@@ -162,16 +172,6 @@
      "titre": "VanEck Identifies Bitcoin's Next Major Catalyst for January 2027 - CryptoRank",
      "source": "CryptoRank",
      "date": "Sat, 19 Dec 2026 10:20:22 GMT"
-    },
-    {
-     "titre": "World Liberty Financial to Pay $36K in Justin Sun’s Legal Costs - CryptoRank",
-     "source": "CryptoRank",
-     "date": "Sat, 19 Dec 2026 10:20:22 GMT"
-    },
-    {
-     "titre": "Binance Halts KuCoin Transactions Under New EU Sanctions on Russia - CryptoRank",
-     "source": "CryptoRank",
-     "date": "Sat, 19 Dec 2026 10:18:24 GMT"
     }
    ],
    "source": "Google News"
@@ -179,15 +179,20 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.84,
+   "pic_couverture": 0.96,
    "reference": "7 j",
-   "titres_6h": 7,
+   "titres_6h": 8,
    "titres_24h": 38,
-   "escalade": 14,
+   "escalade": 15,
    "apaisement": 1,
-   "ton": 0.72,
+   "ton": 0.74,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Embassy of China issues statement regarding sanctions imposed on a Sino-Cuban joint venture - CiberCuba",
+     "source": "CiberCuba",
+     "date": "Sat, 19 Dec 2026 12:30:22 GMT"
+    },
     {
      "titre": "China Keeps EPDM Rubber Tariffs Through 2031, U.S. Levies Top 214% - BigGo Finance",
      "source": "BigGo Finance",
@@ -199,14 +204,9 @@
      "date": "Sat, 19 Dec 2026 11:07:26 GMT"
     },
     {
-     "titre": "China extends anti-dumping tariffs on synthetic rubber from S. Korea, US, EU for 5 more years - 헤럴드경제",
-     "source": "헤럴드경제",
-     "date": "Sat, 19 Dec 2026 10:18:19 GMT"
-    },
-    {
-     "titre": "China to extend anti-dumping duties on synthetic rubber from US, EU, South Korea - South China Morning Post",
-     "source": "South China Morning Post",
-     "date": "Sat, 19 Dec 2026 09:30:53 GMT"
+     "titre": "Major economies balk at new US tariffs over 'unfair' trade - AFP.com",
+     "source": "AFP.com",
+     "date": "Sat, 19 Dec 2026 10:27:11 GMT"
     }
    ],
    "source": "Google News"
@@ -214,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797079260020,
-    "c6": 13
-   },
    {
     "t": 1797081966243,
     "c6": 13
@@ -1153,13 +1149,13 @@
    {
     "t": 1797681977444,
     "c6": 38
+   },
+   {
+    "t": 1797684658790,
+    "c6": 36
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797079260020,
-    "c6": 4
-   },
    {
     "t": 1797081966243,
     "c6": 4
@@ -2095,13 +2091,13 @@
    {
     "t": 1797681977444,
     "c6": 10
+   },
+   {
+    "t": 1797684658790,
+    "c6": 10
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797079260020,
-    "c6": 0
-   },
    {
     "t": 1797081966243,
     "c6": 33
@@ -3037,13 +3033,13 @@
    {
     "t": 1797681977444,
     "c6": 32
+   },
+   {
+    "t": 1797684658790,
+    "c6": 41
    }
   ],
   "GER40": [
-   {
-    "t": 1797079260020,
-    "c6": 9
-   },
    {
     "t": 1797081966243,
     "c6": 12
@@ -3979,13 +3975,13 @@
    {
     "t": 1797681977444,
     "c6": 16
+   },
+   {
+    "t": 1797684658790,
+    "c6": 17
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797079260020,
-    "c6": 19
-   },
    {
     "t": 1797081966243,
     "c6": 20
@@ -4921,13 +4917,13 @@
    {
     "t": 1797681977444,
     "c6": 21
+   },
+   {
+    "t": 1797684658790,
+    "c6": 20
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797079260020,
-    "c6": 6
-   },
    {
     "t": 1797081966243,
     "c6": 0
@@ -5863,6 +5859,10 @@
    {
     "t": 1797681977444,
     "c6": 7
+   },
+   {
+    "t": 1797684658790,
+    "c6": 8
    }
   ]
  }
