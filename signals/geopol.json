@@ -1,16 +1,16 @@
 {
- "le": 1797720059111,
+ "le": 1797720971116,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.65,
+   "pic_couverture": 0.53,
    "reference": "7 j",
-   "titres_6h": 11,
+   "titres_6h": 9,
    "titres_24h": 98,
    "escalade": 18,
-   "apaisement": 3,
-   "ton": 0.5,
+   "apaisement": 4,
+   "ton": 0.47,
    "sens_probable": 0,
    "titres": [
     {
@@ -24,14 +24,14 @@
      "date": "Sat, 19 Dec 2026 19:42:54 GMT"
     },
     {
+     "titre": "US Lifts Sanctions on 6 Companies, 9 Oil Tankers Accused of Smuggling Iranian Crude - Sada Elbalad English",
+     "source": "Sada Elbalad English",
+     "date": "Sat, 19 Dec 2026 19:38:31 GMT"
+    },
+    {
      "titre": "Iran's Revolutionary Guard Claims 4 Oil Tankers Exploded in Strait of Hormuz Within a Day - news.sbs.co.kr",
      "source": "news.sbs.co.kr",
      "date": "Sat, 19 Dec 2026 19:14:24 GMT"
-    },
-    {
-     "titre": "Defense Forces soldiers once again strike Ilsky Oil Refinery—one of largest in southern russia—General Staff of Armed Forces of Ukraine - Ukranews",
-     "source": "Ukranews",
-     "date": "Sat, 19 Dec 2026 18:30:08 GMT"
     }
    ],
    "source": "Google News"
@@ -39,15 +39,36 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 0.9,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 8,
+   "titres_24h": 48,
+   "escalade": 7,
+   "apaisement": 1,
+   "ton": 0.4,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Trump's decision to start Iran war to be probed by Senate Democrats (CL1:COM) - Seeking Alpha",
+     "source": "Seeking Alpha",
+     "date": "Sat, 19 Dec 2026 22:14:48 GMT"
+    },
+    {
+     "titre": "US Caps Tariffs on Indonesian Exports at 18% in New Deal - JournalArta",
+     "source": "JournalArta",
+     "date": "Sat, 19 Dec 2026 21:55:26 GMT"
+    },
+    {
+     "titre": "Ukrainian boxer Oleksandr Khyzhniak defended his WBA Gold International title - Українські Національні Новини (УНН)",
+     "source": "Українські Національні Новини (УНН)",
+     "date": "Sat, 19 Dec 2026 21:08:56 GMT"
+    },
+    {
+     "titre": "Iran relies on gold for trade amid US sanctions - Chosunbiz",
+     "source": "Chosunbiz",
+     "date": "Sat, 19 Dec 2026 21:00:00 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "EURUSD": {
@@ -56,10 +77,10 @@
    "pic_couverture": 0.93,
    "reference": "7 j",
    "titres_6h": 32,
-   "titres_24h": 94,
-   "escalade": 41,
+   "titres_24h": 96,
+   "escalade": 42,
    "apaisement": 4,
-   "ton": 0.55,
+   "ton": 0.56,
    "sens_probable": 0,
    "titres": [
     {
@@ -88,19 +109,24 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 1.1,
+   "pic_couverture": 1.2,
    "reference": "7 j",
-   "titres_6h": 11,
-   "titres_24h": 49,
+   "titres_6h": 12,
+   "titres_24h": 50,
    "escalade": 15,
    "apaisement": 1,
-   "ton": 0.45,
+   "ton": 0.44,
    "sens_probable": 0,
    "titres": [
     {
      "titre": "Rep. Tlaib Blasts Trump Administration For Ending Sudanese Immigrants’ Protected Status Amid Ongoing Civil War — Says Claiming It Is “Safe To Return” Is “Despicable” As War Has Killed Over 150,000, Displaced Millions And Created World’s Largest Hung - NewsBreak: Local News & Alerts",
      "source": "NewsBreak: Local News & Alerts",
      "date": "Sat, 19 Dec 2026 22:00:03 GMT"
+    },
+    {
+     "titre": "Europe warns of the risk of a confrontation with Russia, amid sabotage and fears that Moscow is testing NATO members’ solidarity (The Guardian) - Informat.ro",
+     "source": "Informat.ro",
+     "date": "Sat, 19 Dec 2026 20:39:14 GMT"
     },
     {
      "titre": "Israel launches multiple airstrikes on residential area in Nuseirat refugee camp, central Gaza - Anadolu Ajansı",
@@ -111,11 +137,6 @@
      "titre": "Iran War Could Usher in a New Energy World Order - The New York Times",
      "source": "The New York Times",
      "date": "Sat, 19 Dec 2026 20:26:52 GMT"
-    },
-    {
-     "titre": "NYT: The US holds Russia responsible for the explosions at the Serbian factory - LIGA.net",
-     "source": "LIGA.net",
-     "date": "Sat, 19 Dec 2026 19:58:00 GMT"
     }
    ],
    "source": "Google News"
@@ -133,6 +154,11 @@
    "sens_probable": 0,
    "titres": [
     {
+     "titre": "Bitcoin enters 2027 facing ETF outflows and hig... - Pluang",
+     "source": "Pluang",
+     "date": "Sat, 19 Dec 2026 22:45:51 GMT"
+    },
+    {
      "titre": "Bitcoin Buy Wall Amid ETF Outflows - Briefs Finance",
      "source": "Briefs Finance",
      "date": "Sat, 19 Dec 2026 21:00:00 GMT"
@@ -146,11 +172,6 @@
      "titre": "Bitcoin ETF: An Unprecedented Financial Hemorrhage in 2026 - Cointribune",
      "source": "Cointribune",
      "date": "Sat, 19 Dec 2026 20:35:00 GMT"
-    },
-    {
-     "titre": "Bitcoin jumps toward $47,000 as a short squeeze hits while fear stays extreme - Startup Fortune",
-     "source": "Startup Fortune",
-     "date": "Sat, 19 Dec 2026 19:39:40 GMT"
     }
    ],
    "source": "Google News"
@@ -1140,6 +1161,10 @@
    {
     "t": 1797720059111,
     "c6": 11
+   },
+   {
+    "t": 1797720971116,
+    "c6": 9
    }
   ],
   "XAUUSD": [
@@ -2090,6 +2115,10 @@
    {
     "t": 1797720059111,
     "c6": 0
+   },
+   {
+    "t": 1797720971116,
+    "c6": 8
    }
   ],
   "EURUSD": [
@@ -3039,6 +3068,10 @@
    },
    {
     "t": 1797720059111,
+    "c6": 32
+   },
+   {
+    "t": 1797720971116,
     "c6": 32
    }
   ],
@@ -3990,6 +4023,10 @@
    {
     "t": 1797720059111,
     "c6": 11
+   },
+   {
+    "t": 1797720971116,
+    "c6": 12
    }
   ],
   "BTCUSD": [
@@ -4940,6 +4977,10 @@
    {
     "t": 1797720059111,
     "c6": 19
+   },
+   {
+    "t": 1797720971116,
+    "c6": 19
    }
   ],
   "AUDUSD": [
@@ -5889,6 +5930,10 @@
    },
    {
     "t": 1797720059111,
+    "c6": 5
+   },
+   {
+    "t": 1797720971116,
     "c6": 5
    }
   ]
