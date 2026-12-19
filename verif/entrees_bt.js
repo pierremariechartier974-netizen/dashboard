@@ -13,7 +13,7 @@ const D = JSON.parse(fs.readFileSync(process.argv[2], 'utf8'));
 const RULES = (() => { try { return JSON.parse(fs.readFileSync('signals/rules.json', 'utf8')); } catch (e) { return {}; } })(), CUR = RULES.conditions || ENGINE.DEFAULT_RULES;
 const JOUR = 864e5, hourR = t => (new Date(t).getUTCHours() + 4) % 24, CAP0 = 50000;
 const agr = (B, ms) => { const o = []; for (const b of B) { const k = Math.floor(b.t / ms) * ms, Z = o[o.length - 1]; if (Z && Z.t === k) { Z.h = Math.max(Z.h, b.h); Z.l = Math.min(Z.l, b.l); Z.c = b.c; } else o.push({ t: k, o: b.o, h: b.h, l: b.l, c: b.c }); } return o; };
-const TFS = process.env.NOUVELLES === '4' ? { M1: 1, M5: 5, M10: 10, M15: 15 } : ['2', '3'].includes(process.env.NOUVELLES) ? { M1: 1, M3: 3, M5: 5, M15: 15, H1: 60 } : { M1: 1, M3: 3, M5: 5, M15: 15 };
+const TFS = process.env.NOUVELLES === '4' ? { M1: 1, M3: 3, M5: 5, M10: 10, M15: 15 } : ['2', '3'].includes(process.env.NOUVELLES) ? { M1: 1, M3: 3, M5: 5, M15: 15, H1: 60 } : { M1: 1, M3: 3, M5: 5, M15: 15 };
 const T = [];
 for (const [sym, X] of Object.entries(D.symboles)) {
   const m1 = X.m1.map(x => ({ t: x[0], o: x[1], h: x[2], l: x[3], c: x[4] })), m5 = agr(m1, 3e5), h1all = agr(m1, 36e5);
@@ -80,8 +80,8 @@ for (const [sym, X] of Object.entries(D.symboles)) {
         prev = b; }
       trig['contact (limite bord de zone)'] = { tk: W[debut].t, ext: dir > 0 ? z.hi : z.lo, contact: true };
     }
-    /* 19/12 (Pierre) : rejet confirmé (bougie de rejet puis bougie suivante qui clôture au-delà) en M5, M10 et M15 */
-    if (process.env.NOUVELLES === '4') for (const [nomTF, n] of [['M5', 5], ['M10', 10], ['M15', 15]]) {
+    /* 19/12 (Pierre) : rejet confirmé (bougie de rejet puis bougie suivante qui clôture au-delà) en M1, M3, M5, M10 et M15 */
+    if (process.env.NOUVELLES === '4') for (const [nomTF, n] of [['M1', 1], ['M3', 3], ['M5', 5], ['M10', 10], ['M15', 15]]) {
       const B = tfB[nomTF], ms = n * 6e4; let ext = dir > 0 ? Infinity : -Infinity, touche = false, rj = null;
       for (let q = 1; q < B.length; q++) { const b = B[q], fa = b.t + ms - 6e4; if (b.t + ms <= tDeb) continue; if (fa > tFin) break;
         if (dansZone(b)) { touche = true; ext = dir > 0 ? Math.min(ext, b.l) : Math.max(ext, b.h); }
@@ -104,7 +104,7 @@ for (const [sym, X] of Object.entries(D.symboles)) {
       if (AFF && !NOUV && !['rejet M15', 'CHoCH M1', 'actuel (CHoCH M1 + FVG M5)'].includes(nom)) continue;
       if (NOUV && process.env.NOUVELLES === '1' && !['rejet M15', 'rejet M15 fort', 'englobante M15', 'rejet M15 confirmé', 'contact (limite bord de zone)'].includes(nom)) continue;
       if (process.env.NOUVELLES === '3' && !['actuel (CHoCH M1 + FVG M5)', 'rejet M15', 'rejet M15 confirmé', 'rejet M15 + CHoCH M5', 'rejet M15 + CHoCH M3', 'confirmé M15 + CHoCH M1', 'confirmé M15 + CHoCH M5', 'rejet H1 + confirmé M15', 'confirmé M15 + H1 dans le sens'].includes(nom)) continue;
-      if (process.env.NOUVELLES === '4' && !['rejet M5 confirmé', 'rejet M10 confirmé', 'rejet M15 confirmé', 'rejet M5', 'rejet M10', 'rejet M15'].includes(nom)) continue;
+      if (process.env.NOUVELLES === '4' && !['M1', 'M3', 'M5', 'M10', 'M15'].some(tf => nom === `rejet ${tf}` || nom === `rejet ${tf} confirmé`) && !['rejet M15 + CHoCH M1', 'rejet M15 + CHoCH M3'].includes(nom)) continue;
       if (process.env.NOUVELLES === '2' && !['rejet M15 confirmé', 'rejet M15 + CHoCH M5', 'rejet M15 + CHoCH M3', 'rejet M15 + CHoCH M1', 'confirmé M15 + CHoCH M1', 'confirmé M15 + CHoCH M5', 'rejet H1', 'rejet H1 + confirmé M15', 'confirmé M15 + H1 dans le sens'].includes(nom)) continue;
       const k = i1(tr.tk); if (!m1[k]) continue;
       const MODES = AFF ? ['marché', 'pullback 50'] : ['marché', 'pullback'];
