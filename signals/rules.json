@@ -16,7 +16,7 @@
    "libelle": "pas de : Zone vue en H1 et H4"
   }
  ],
- "mis_a_jour_le": "2026-12-13T08:12:37.242Z",
+ "mis_a_jour_le": "2026-12-19T19:46:48.742Z",
  "version_variables": 10,
  "gestion_liquidite": "attendre_sweep",
  "gestion_sortie": "suivi",
@@ -436,6 +436,30 @@
     "r_moyen": -0.122,
     "r_total": -9.38,
     "stops": 46
+   },
+   "motif": "refusées : pas assez meilleures sur la période de test"
+  },
+  {
+   "date": "2026-12-19",
+   "proposees": [
+    "Prix du bon côté de l'EMA200 H1 requis",
+    "pas de : Liquidité non prise collée au stop",
+    "pas de : Divergence RSI M5"
+   ],
+   "adoptees": false,
+   "test_actuelles": {
+    "n": 67,
+    "reussite": 0.254,
+    "r_moyen": -0.038,
+    "r_total": -2.56,
+    "stops": 36
+   },
+   "test_proposees": {
+    "n": 69,
+    "reussite": 0.261,
+    "r_moyen": -0.067,
+    "r_total": -4.64,
+    "stops": 39
    },
    "motif": "refusées : pas assez meilleures sur la période de test"
   }
