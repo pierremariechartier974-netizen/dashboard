@@ -1,97 +1,219 @@
 {
- "le": 1797687367481,
+ "le": 1797689795258,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 1.69,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 28,
+   "titres_24h": 99,
+   "escalade": 29,
+   "apaisement": 1,
+   "ton": 0.53,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "General Staff Confirms Strike on Russia’s Ilsky Oil Refinery in Krasnodar Krai - Kyiv Post",
+     "source": "Kyiv Post",
+     "date": "Sat, 19 Dec 2026 13:42:00 GMT"
+    },
+    {
+     "titre": "With little progress made against U.S. blockade, Iran escalates attacks - The Washington Post",
+     "source": "The Washington Post",
+     "date": "Sat, 19 Dec 2026 13:36:58 GMT"
+    },
+    {
+     "titre": "Cuba's solar power drive gains momentum amid US oil blockade - GhanaWeb",
+     "source": "GhanaWeb",
+     "date": "Sat, 19 Dec 2026 13:18:28 GMT"
+    },
+    {
+     "titre": "Two oil tankers burning in Strait of Hormuz after hitting mines, says Iran's IRGC - Report.az",
+     "source": "Report.az",
+     "date": "Sat, 19 Dec 2026 13:12:10 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 1.36,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 12,
+   "titres_24h": 53,
+   "escalade": 6,
+   "apaisement": 1,
+   "ton": 0.23,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "The 124-year-old coin from South Africa worth R1.4 million - BusinessTech",
+     "source": "BusinessTech",
+     "date": "Sat, 19 Dec 2026 14:01:55 GMT"
+    },
+    {
+     "titre": "Countries split over public and private funding for small nuclear reac… - Rich Picks Daily",
+     "source": "Rich Picks Daily",
+     "date": "Sat, 19 Dec 2026 14:00:00 GMT"
+    },
+    {
+     "titre": "Gold prices rise in global and local markets - Aaj English TV",
+     "source": "Aaj English TV",
+     "date": "Sat, 19 Dec 2026 12:27:25 GMT"
+    },
+    {
+     "titre": "Gold price rises to Rs388,236 per tola in Pakistan - UrduPoint",
+     "source": "UrduPoint",
+     "date": "Sat, 19 Dec 2026 11:55:05 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 1.11,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 38,
+   "titres_24h": 92,
+   "escalade": 41,
+   "apaisement": 6,
+   "ton": 0.61,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Romania accuses Russia over Black Sea drone attacks on ships - Arab News",
+     "source": "Arab News",
+     "date": "Sat, 19 Dec 2026 13:37:24 GMT"
+    },
+    {
+     "titre": "Russia kills one, injures three in attacks on Ukraine’s Zaporizhzhia - Al Jazeera",
+     "source": "Al Jazeera",
+     "date": "Sat, 19 Dec 2026 13:27:04 GMT"
+    },
+    {
+     "titre": "Foreign Affairs Council: Press remarks by High Representative Kaja Kallas upon arrival - EEAS",
+     "source": "EEAS",
+     "date": "Sat, 19 Dec 2026 13:26:31 GMT"
+    },
+    {
+     "titre": "Europe Faces Cold War-Era Risk of Conflict With Russia Amid Misreading and Sabotage - Kyiv Post",
+     "source": "Kyiv Post",
+     "date": "Sat, 19 Dec 2026 13:21:00 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 1.58,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 16,
+   "titres_24h": 56,
+   "escalade": 12,
+   "apaisement": 1,
+   "ton": 0.46,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Belgium's crisis threatens Ukraine funding and stalls frozen Russian assets decision - Bankingnews",
+     "source": "Bankingnews",
+     "date": "Sat, 19 Dec 2026 13:22:16 GMT"
+    },
+    {
+     "titre": "Ships carrying 10 Azerbaijanis hit by drones – Captain missing - TodayPress.tv",
+     "source": "TodayPress.tv",
+     "date": "Sat, 19 Dec 2026 13:21:39 GMT"
+    },
+    {
+     "titre": "Iran halts gas exports to Iraq - TodayPress.tv",
+     "source": "TodayPress.tv",
+     "date": "Sat, 19 Dec 2026 13:09:02 GMT"
+    },
+    {
+     "titre": "Business confidence in Belgium stands at four-year low - The Brussels Times",
+     "source": "The Brussels Times",
+     "date": "Sat, 19 Dec 2026 12:29:37 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 0.58,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 14,
+   "titres_24h": 100,
+   "escalade": 7,
+   "apaisement": 1,
+   "ton": 0.19,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "XRP price at risk as ETF outflows surge and XRP Ledger activity deteriorates - Cryptonews.net",
+     "source": "Cryptonews.net",
+     "date": "Sat, 19 Dec 2026 12:32:57 GMT"
+    },
+    {
+     "titre": "Crypto Bitcoin / US Dollar BTC/USD Chart 5 Minutes - Finviz",
+     "source": "Finviz",
+     "date": "Sat, 19 Dec 2026 11:22:32 GMT"
+    },
+    {
+     "titre": "数据：新创建地址从 BitGo 收到 1.85 万枚 ETH，价值 2756 万美元 - CryptoRank",
+     "source": "CryptoRank",
+     "date": "Sat, 19 Dec 2026 10:40:29 GMT"
+    },
+    {
+     "titre": "Citi crypto forecast 2027: Bitcoin, Ethereum and ETF inflow outlook - Invezz",
+     "source": "Invezz",
+     "date": "Sat, 19 Dec 2026 10:26:37 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 0.95,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 8,
+   "titres_24h": 37,
+   "escalade": 13,
+   "apaisement": 1,
+   "ton": 0.71,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "China issues a warning to Washington over sanctions against a joint venture in Cuba - CiberCuba",
+     "source": "CiberCuba",
+     "date": "Sat, 19 Dec 2026 12:30:22 GMT"
+    },
+    {
+     "titre": "China Keeps EPDM Rubber Tariffs Through 2031, U.S. Levies Top 214% - BigGo Finance",
+     "source": "BigGo Finance",
+     "date": "Sat, 19 Dec 2026 11:25:00 GMT"
+    },
+    {
+     "titre": "China wants the world to use more yuan - Dailyhunt",
+     "source": "Dailyhunt",
+     "date": "Sat, 19 Dec 2026 11:07:26 GMT"
+    },
+    {
+     "titre": "Major economies balk at new US tariffs over 'unfair' trade - AFP.com",
+     "source": "AFP.com",
+     "date": "Sat, 19 Dec 2026 10:27:11 GMT"
+    }
+   ],
    "source": "Google News"
   }
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797084679248,
-    "c6": 13
-   },
    {
     "t": 1797087359854,
     "c6": 15
@@ -1027,13 +1149,13 @@
    {
     "t": 1797687367481,
     "c6": 0
+   },
+   {
+    "t": 1797689795258,
+    "c6": 28
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797084679248,
-    "c6": 6
-   },
    {
     "t": 1797087359854,
     "c6": 7
@@ -1969,13 +2091,13 @@
    {
     "t": 1797687367481,
     "c6": 0
+   },
+   {
+    "t": 1797689795258,
+    "c6": 12
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797084679248,
-    "c6": 29
-   },
    {
     "t": 1797087359854,
     "c6": 0
@@ -2911,13 +3033,13 @@
    {
     "t": 1797687367481,
     "c6": 0
+   },
+   {
+    "t": 1797689795258,
+    "c6": 38
    }
   ],
   "GER40": [
-   {
-    "t": 1797084679248,
-    "c6": 11
-   },
    {
     "t": 1797087359854,
     "c6": 10
@@ -3853,13 +3975,13 @@
    {
     "t": 1797687367481,
     "c6": 0
+   },
+   {
+    "t": 1797689795258,
+    "c6": 16
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797084679248,
-    "c6": 20
-   },
    {
     "t": 1797087359854,
     "c6": 18
@@ -4795,13 +4917,13 @@
    {
     "t": 1797687367481,
     "c6": 0
+   },
+   {
+    "t": 1797689795258,
+    "c6": 14
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797084679248,
-    "c6": 3
-   },
    {
     "t": 1797087359854,
     "c6": 4
@@ -5737,6 +5859,10 @@
    {
     "t": 1797687367481,
     "c6": 0
+   },
+   {
+    "t": 1797689795258,
+    "c6": 8
    }
   ]
  }
