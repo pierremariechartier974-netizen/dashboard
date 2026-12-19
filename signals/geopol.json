@@ -1,16 +1,16 @@
 {
- "le": 1797711967224,
+ "le": 1797714669548,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.94,
+   "pic_couverture": 0.76,
    "reference": "7 j",
-   "titres_6h": 16,
+   "titres_6h": 13,
    "titres_24h": 99,
-   "escalade": 23,
+   "escalade": 20,
    "apaisement": 4,
-   "ton": 0.47,
+   "ton": 0.5,
    "sens_probable": 0,
    "titres": [
     {
@@ -39,24 +39,24 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.79,
+   "pic_couverture": 0.45,
    "reference": "7 j",
-   "titres_6h": 7,
-   "titres_24h": 49,
+   "titres_6h": 4,
+   "titres_24h": 46,
    "escalade": 8,
-   "apaisement": 1,
-   "ton": 0.37,
+   "apaisement": 0,
+   "ton": 0.5,
    "sens_probable": 0,
    "titres": [
-    {
-     "titre": "Gold Beat Treasuries on Price. At $3,450, the Crown Slips - Modern Diplomacy",
-     "source": "Modern Diplomacy",
-     "date": "Sat, 19 Dec 2026 19:25:44 GMT"
-    },
     {
      "titre": "Central bank gold reserves: sanctions risk and the dollar - CEO Magazyn",
      "source": "CEO Magazyn",
      "date": "Sat, 19 Dec 2026 18:40:31 GMT"
+    },
+    {
+     "titre": "Geopolitics fuels global commodity shocks - Arab News",
+     "source": "Arab News",
+     "date": "Sat, 19 Dec 2026 17:56:14 GMT"
     },
     {
      "titre": "Why was Togoland divided between Britain and France after World War I? - Britannica",
@@ -64,9 +64,9 @@
      "date": "Sat, 19 Dec 2026 17:24:26 GMT"
     },
     {
-     "titre": "Dominic Fritz accuses Russia of intimidation and calls for the recovery of Romania’s Treasure - Informat.ro",
-     "source": "Informat.ro",
-     "date": "Sat, 19 Dec 2026 17:16:47 GMT"
+     "titre": "Diane Francis: Serbia Was Mass Casualty Attack, Europe at War - Newsmax",
+     "source": "Newsmax",
+     "date": "Sat, 19 Dec 2026 15:30:00 GMT"
     }
    ],
    "source": "Google News"
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.12,
+   "pic_couverture": 1.06,
    "reference": "7 j",
-   "titres_6h": 38,
-   "titres_24h": 94,
-   "escalade": 42,
+   "titres_6h": 36,
+   "titres_24h": 93,
+   "escalade": 41,
    "apaisement": 5,
-   "ton": 0.52,
+   "ton": 0.51,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Why Is There So Much Russia-Ukraine War Footage? The Economy Behind Battlefield Videos - DefenceXP",
-     "source": "DefenceXP",
-     "date": "Sat, 19 Dec 2026 20:03:20 GMT"
+     "titre": "Kyiv's 16-meter Christmas tree glows on, with its own generator, as Ukrainians seek festive cheer - DW.com",
+     "source": "DW.com",
+     "date": "Sat, 19 Dec 2026 20:49:02 GMT"
     },
     {
-     "titre": "Foreign Affairs Council: Press remarks by High Representative Kaja Kallas upon arrival - EEAS",
-     "source": "EEAS",
-     "date": "Sat, 19 Dec 2026 19:24:54 GMT"
+     "titre": "Russia Ukraine War - Bluefield Daily Telegraph",
+     "source": "Bluefield Daily Telegraph",
+     "date": "Sat, 19 Dec 2026 20:41:43 GMT"
     },
     {
-     "titre": "Scrolling for Love as the Missiles Fall in Ukraine - The New York Times",
-     "source": "The New York Times",
-     "date": "Sat, 19 Dec 2026 18:56:46 GMT"
+     "titre": "DW News. . Romania and the EU have blamed Russia after three commercial vessels were hit in the Black Sea. In a post on X, French President Emmanuel Macron called it another escalation by Moscow. #dwnews - Facebook",
+     "source": "Facebook",
+     "date": "Sat, 19 Dec 2026 20:35:06 GMT"
     },
     {
-     "titre": "Japan throws Ukraine $3.5B lifeline as Russia pounds its cities - New York Post",
-     "source": "New York Post",
-     "date": "Sat, 19 Dec 2026 18:55:00 GMT"
+     "titre": "EU Leaders Advance Ukraine’s Accession Process After G20 Exclusion: 6 outlets compared - NewsCord",
+     "source": "NewsCord",
+     "date": "Sat, 19 Dec 2026 20:28:36 GMT"
     }
    ],
    "source": "Google News"
@@ -109,15 +109,20 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 1.5,
+   "pic_couverture": 1.21,
    "reference": "7 j",
-   "titres_6h": 15,
-   "titres_24h": 54,
+   "titres_6h": 12,
+   "titres_24h": 52,
    "escalade": 15,
    "apaisement": 1,
    "ton": 0.44,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Will Russia attack Europe? What intelligence services say about possible scenarios - vijesti.me",
+     "source": "vijesti.me",
+     "date": "Sat, 19 Dec 2026 19:56:46 GMT"
+    },
     {
      "titre": "Japan throws Ukraine $3.5B lifeline as Russia pounds its cities - New York Post",
      "source": "New York Post",
@@ -132,11 +137,6 @@
      "titre": "G20 Summit: war, economic crisis divisions - The Financial Express",
      "source": "The Financial Express",
      "date": "Sat, 19 Dec 2026 18:08:32 GMT"
-    },
-    {
-     "titre": "Geopolitics fuels global commodity shocks - Arab News",
-     "source": "Arab News",
-     "date": "Sat, 19 Dec 2026 17:56:14 GMT"
     }
    ],
    "source": "Google News"
@@ -144,15 +144,25 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.84,
+   "pic_couverture": 0.96,
    "reference": "7 j",
-   "titres_6h": 20,
+   "titres_6h": 23,
    "titres_24h": 99,
    "escalade": 8,
    "apaisement": 0,
-   "ton": 0.2,
+   "ton": 0.18,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Bitcoin Buy Wall Amid ETF Outflows - Briefs Finance",
+     "source": "Briefs Finance",
+     "date": "Sat, 19 Dec 2026 21:00:00 GMT"
+    },
+    {
+     "titre": "Japan's FY2027 Tax Outline Bars Crypto ETFs From NISA Growth Quota - BigGo Finance",
+     "source": "BigGo Finance",
+     "date": "Sat, 19 Dec 2026 20:35:00 GMT"
+    },
     {
      "titre": "Bitcoin jumps toward $47,000 as a short squeeze hits while fear stays extreme - Startup Fortune",
      "source": "Startup Fortune",
@@ -162,16 +172,6 @@
      "titre": "Japan could allow Bitcoin ETFs and still leave them out of NISA’s growth allowance - CryptoSlate",
      "source": "CryptoSlate",
      "date": "Sat, 19 Dec 2026 19:30:12 GMT"
-    },
-    {
-     "titre": "Morgan Stanley’s Bitcoin ETF added 57 BTC worth... - Pluang",
-     "source": "Pluang",
-     "date": "Sat, 19 Dec 2026 19:25:13 GMT"
-    },
-    {
-     "titre": "Morgan Stanley’s Bitcoin ETF Adds 57 BTC Amid Market Turmoil - Cointribune",
-     "source": "Cointribune",
-     "date": "Sat, 19 Dec 2026 19:05:00 GMT"
     }
    ],
    "source": "Google News"
@@ -182,7 +182,7 @@
    "pic_couverture": 0.36,
    "reference": "7 j",
    "titres_6h": 3,
-   "titres_24h": 43,
+   "titres_24h": 44,
    "escalade": 7,
    "apaisement": 0,
    "ton": 0.58,
@@ -214,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797108959137,
-    "c6": 15
-   },
    {
     "t": 1797111657748,
     "c6": 16
@@ -1161,13 +1157,13 @@
    {
     "t": 1797711967224,
     "c6": 16
+   },
+   {
+    "t": 1797714669548,
+    "c6": 13
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797108959137,
-    "c6": 5
-   },
    {
     "t": 1797111657748,
     "c6": 4
@@ -2111,13 +2107,13 @@
    {
     "t": 1797711967224,
     "c6": 7
+   },
+   {
+    "t": 1797714669548,
+    "c6": 4
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797108959137,
-    "c6": 29
-   },
    {
     "t": 1797111657748,
     "c6": 29
@@ -3061,13 +3057,13 @@
    {
     "t": 1797711967224,
     "c6": 38
+   },
+   {
+    "t": 1797714669548,
+    "c6": 36
    }
   ],
   "GER40": [
-   {
-    "t": 1797108959137,
-    "c6": 14
-   },
    {
     "t": 1797111657748,
     "c6": 15
@@ -4011,13 +4007,13 @@
    {
     "t": 1797711967224,
     "c6": 15
+   },
+   {
+    "t": 1797714669548,
+    "c6": 12
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797108959137,
-    "c6": 20
-   },
    {
     "t": 1797111657748,
     "c6": 16
@@ -4961,13 +4957,13 @@
    {
     "t": 1797711967224,
     "c6": 20
+   },
+   {
+    "t": 1797714669548,
+    "c6": 23
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797108959137,
-    "c6": 4
-   },
    {
     "t": 1797111657748,
     "c6": 3
@@ -5910,6 +5906,10 @@
    },
    {
     "t": 1797711967224,
+    "c6": 3
+   },
+   {
+    "t": 1797714669548,
     "c6": 3
    }
   ]
