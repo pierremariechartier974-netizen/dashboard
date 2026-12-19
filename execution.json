@@ -130,7 +130,19 @@
   ],
   "_note": "15/12 : test de l'entrée « ordre limite au bord de la zone » sur la démo Capital.com « Test ordre limit » uniquement (module limite/limite_live.js) ; aucun lien avec Alpine ni le compte « Account »",
   "sans_iv_haute": true,
-  "_19_12": "bilan du 19/12 : trades à volatilité implicite haute coupés (−5,8R sur 7 trades en live, −0,01R/trade sur 354 contacts en 2 ans) ; pétrole retiré (−0,11R/trade sur 523 contacts en 2 ans)"
+  "_19_12": "bilan du 19/12 : trades à volatilité implicite haute coupés (−5,8R sur 7 trades en live, −0,01R/trade sur 354 contacts en 2 ans) ; pétrole retiré (−0,11R/trade sur 523 contacts en 2 ans)",
+  "vers_principal": {
+   "actif": true,
+   "demo": [
+    "XAUUSD",
+    "BTCUSD"
+   ],
+   "alpine": [
+    "XAUUSD"
+   ],
+   "risque_pct": 0.25,
+   "_note": "19/12 (Pierre) : entrée « ordre limite au bord de la zone » ajoutée sur la démo « Account » (or, BTC) et Alpine (or) à 0,25 % ; backtest 2 ans : Account +116 % → +174 % (creux −20 % → −22 %), Alpine +25 % → +40 % ; 2R minimum conservé"
+  }
  },
  "manuelles_alertes": "minimal",
  "_manuelles_alertes": "16/12 (Pierre) : positions manuelles = un seul message au passage de +1R ; restent les alertes de sécurité (sans stop / stop de secours, perte du jour proche de la limite). Mettre 'complet' pour revenir à toutes les alertes.",

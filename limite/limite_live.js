@@ -98,6 +98,12 @@ async function examiner(Z, now) {
   const G = tr.gestion === 'contre' ? `50 % à 1R (${fmt(e + dir * tr.R, sym)}) + break-even, reste à ${fmt(CIB[0], sym)}` : tr.gestion === 'iv' ? `volatilité implicite haute : break-even à 1R, tout à 3R (${fmt(e + dir * 3 * tr.R, sym)})` : `25 % à 2R (${fmt(e + dir * 2 * tr.R, sym)}), break-even à 1,5R, le reste suit les cibles : ${CIB.map(p => fmt(p, sym)).join(' · ')}`;
   await tg(`${dir > 0 ? '🔵 ACHAT' : '🔴 VENTE'} ${sym} à ${fmt(e, sym)} (${heureR(now)}) — contact avec la zone ${fmt(Z.zone[0], sym)}–${fmt(Z.zone[1], sym)} ${Z.etoiles ? '★'.repeat(Z.etoiles) : ''}\n⛔ Stop ${fmt(stop, sym)} (derrière toute la zone) · risque ${risque.toFixed(0)} $ (${facteur} %${raisons.length ? ' : ' + raisons.join(', ') : ''})\n${G}`);
   sauver(`entrée ${sym} ${Z.sens}`);
+  /* 19/12 (Pierre) : même entrée sur les comptes principaux (démo « Account » : or, BTC ; Alpine : or) à 0,25 % de risque */
+  const VP = C.vers_principal || {};
+  if (VP.actif && ([...(VP.demo || []), ...(VP.alpine || [])]).includes(sym) && !process.env.SIMULATION) {
+    const SIG = { cle: Z.cle, t: now, symbole: sym, sens: Z.sens, entree: +e.toFixed(DEC[sym] ?? 2), stop: +stop.toFixed(DEC[sym] ?? 2), zone: Z.zone, epic: Z.epic, eurusd: Z.eurusd, etoiles: Z.etoiles, variables: Z.variables, obstacles: Z.obstacles, dec: DEC[sym] ?? 2, risque_facteur: (VP.risque_pct || 0.25) * facteur };
+    await new Promise(res => require('child_process').execFile('node', [path.join(__dirname, 'vers_principal.js')], { env: { ...process.env, SIG_LIMITE: JSON.stringify(SIG) }, timeout: 180000 }, (err, out, errout) => { if (err) console.error('[limite] vers comptes principaux :', (errout || err.message).slice(0, 200)); res(); }));
+  }
   return tr;
 }
 
