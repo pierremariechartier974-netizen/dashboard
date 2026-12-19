@@ -1,16 +1,16 @@
 {
- "le": 1797700581263,
+ "le": 1797703275184,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.95,
+   "pic_couverture": 0.94,
    "reference": "7 j",
    "titres_6h": 16,
    "titres_24h": 99,
-   "escalade": 28,
+   "escalade": 30,
    "apaisement": 4,
-   "ton": 0.47,
+   "ton": 0.5,
    "sens_probable": 0,
    "titres": [
     {
@@ -39,13 +39,13 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.02,
+   "pic_couverture": 0.91,
    "reference": "7 j",
-   "titres_6h": 9,
+   "titres_6h": 8,
    "titres_24h": 47,
-   "escalade": 12,
+   "escalade": 10,
    "apaisement": 1,
-   "ton": 0.48,
+   "ton": 0.43,
    "sens_probable": 0,
    "titres": [
     {
@@ -88,15 +88,25 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 1.29,
+   "pic_couverture": 1.5,
    "reference": "7 j",
-   "titres_6h": 13,
-   "titres_24h": 56,
-   "escalade": 14,
+   "titres_6h": 15,
+   "titres_24h": 54,
+   "escalade": 13,
    "apaisement": 1,
-   "ton": 0.43,
+   "ton": 0.4,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Geopolitics fuels global commodity shocks - Arab News",
+     "source": "Arab News",
+     "date": "Sat, 19 Dec 2026 17:56:14 GMT"
+    },
+    {
+     "titre": "Zaluzhnyi Submits Resignation as Ukraine Ambassador to UK - Demokratis.co.id",
+     "source": "Demokratis.co.id",
+     "date": "Sat, 19 Dec 2026 17:17:00 GMT"
+    },
     {
      "titre": "The US should do more to protect Ukraine's energy system - The Kyiv Independent",
      "source": "The Kyiv Independent",
@@ -106,16 +116,6 @@
      "titre": "Nightmare winter: 26% energy hike hits Europe as Iran war and Hormuz crisis boomerang - Bankingnews",
      "source": "Bankingnews",
      "date": "Sat, 19 Dec 2026 15:51:11 GMT"
-    },
-    {
-     "titre": "Putin will 'weaponise' cost of living crisis & make UK food prices soar - The Irish Sun",
-     "source": "The Irish Sun",
-     "date": "Sat, 19 Dec 2026 14:47:36 GMT"
-    },
-    {
-     "titre": "Admission from Brussels: The European Union could fall apart! - TodayPress.tv",
-     "source": "TodayPress.tv",
-     "date": "Sat, 19 Dec 2026 14:33:30 GMT"
     }
    ],
    "source": "Google News"
@@ -123,48 +123,27 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.46,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 11,
-   "titres_24h": 99,
-   "escalade": 12,
-   "apaisement": 1,
-   "ton": 0.28,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Bitcoin Eyes $50K as Bullish Pattern Emerges: Here’s What Traders Need to Watch - Cryptonews.net",
-     "source": "Cryptonews.net",
-     "date": "Sat, 19 Dec 2026 16:33:29 GMT"
-    },
-    {
-     "titre": "Dario Amodei says Anthropic’s terms of service ban abusive treatment of Claude - Crypto Briefing",
-     "source": "Crypto Briefing",
-     "date": "Sat, 19 Dec 2026 16:14:09 GMT"
-    },
-    {
-     "titre": "Bitcoin ETF Forecast: How Much Could Spot Bitcoin ETFs Hold by 2030? - Yahoo Finance",
-     "source": "Yahoo Finance",
-     "date": "Sat, 19 Dec 2026 15:30:05 GMT"
-    },
-    {
-     "titre": "Ethereum Soars 9% While XRP Climbs 5%. Could Renewed ETF Demand Help Ethereum Keep Outperforming XRP? - 24/7 Wall St.",
-     "source": "24/7 Wall St.",
-     "date": "Sat, 19 Dec 2026 15:19:00 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.48,
+   "pic_couverture": 0.36,
    "reference": "7 j",
-   "titres_6h": 4,
-   "titres_24h": 35,
-   "escalade": 7,
+   "titres_6h": 3,
+   "titres_24h": 34,
+   "escalade": 6,
    "apaisement": 1,
-   "ton": 0.55,
+   "ton": 0.5,
    "sens_probable": 0,
    "titres": [
     {
@@ -193,10 +172,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797098156309,
-    "c6": 20
-   },
    {
     "t": 1797100855573,
     "c6": 22
@@ -1136,13 +1111,13 @@
    {
     "t": 1797700581263,
     "c6": 16
+   },
+   {
+    "t": 1797703275184,
+    "c6": 16
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797098156309,
-    "c6": 9
-   },
    {
     "t": 1797100855573,
     "c6": 9
@@ -2082,13 +2057,13 @@
    {
     "t": 1797700581263,
     "c6": 9
+   },
+   {
+    "t": 1797703275184,
+    "c6": 8
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797098156309,
-    "c6": 34
-   },
    {
     "t": 1797100855573,
     "c6": 33
@@ -3028,13 +3003,13 @@
    {
     "t": 1797700581263,
     "c6": 0
+   },
+   {
+    "t": 1797703275184,
+    "c6": 0
    }
   ],
   "GER40": [
-   {
-    "t": 1797098156309,
-    "c6": 12
-   },
    {
     "t": 1797100855573,
     "c6": 13
@@ -3974,13 +3949,13 @@
    {
     "t": 1797700581263,
     "c6": 13
+   },
+   {
+    "t": 1797703275184,
+    "c6": 15
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797098156309,
-    "c6": 22
-   },
    {
     "t": 1797100855573,
     "c6": 26
@@ -4920,13 +4895,13 @@
    {
     "t": 1797700581263,
     "c6": 11
+   },
+   {
+    "t": 1797703275184,
+    "c6": 0
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797098156309,
-    "c6": 2
-   },
    {
     "t": 1797100855573,
     "c6": 4
@@ -5866,6 +5841,10 @@
    {
     "t": 1797700581263,
     "c6": 4
+   },
+   {
+    "t": 1797703275184,
+    "c6": 3
    }
   ]
  }
