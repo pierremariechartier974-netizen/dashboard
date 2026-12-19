@@ -67,17 +67,23 @@ for (const [sym, X] of Object.entries(D.symboles)) {
     const t = m5[i].t + 3e5; if (m5[i].t - m5[i - 24].t > 3 * 36e5) continue;
     let k = hIdx; while (k < h1all.length && h1all[k].t + 36e5 <= t) k++;
     if (k !== hIdx || !sd) { hIdx = k; if (hIdx < 300) continue; const h1 = h1all.slice(Math.max(0, hIdx - 1000), hIdx), h4 = SDO.resample(h1, 4);
-      sd = SDO.analyze(h1, m5[i].c); b4 = ENGINE.lastBOS(h4, 2); b1 = ENGINE.lastBOS(h1, 3); ind = ENGINE.htf(h1, h4); }
+      sd = SDO.analyze(h1, m5[i].c); b4 = ENGINE.lastBOS(h4, 2); b1 = ENGINE.lastBOS(h1, 3); ind = ENGINE.htf(h1, h4);
+      /* 19/12 (Pierre) : zones M30 / M15 en plus (ZONES_LTF=M30,M15) — fraîches ou non, 3 de chaque côté au plus, dans 4 ATR jour */
+      if (sd && process.env.ZONES_LTF) { const px = m5[i].c, rg = 4 * (sd.atrD || 0);
+        for (const tf of process.env.ZONES_LTF.split(',')) { const B = FTF[tf]; if (!B) continue; const jj = avant(B, t - (tf === 'M30' ? 18e5 : 9e5) + 1); const Bs = B.slice(Math.max(0, jj - 600), jj); if (Bs.length < 120) continue;
+          const zs = SDO.detect(Bs, tf, 2).zones.map(z => ({ ...z, q: 0.5 + (z.fresh ? 1 : 0) + (z.fvg ? 1 : 0) }));
+          const dem = zs.filter(z => z.type === 'demand' && z.lo < px && px - z.hi < rg).sort((a, b) => b.hi - a.hi).slice(0, 3), sup = zs.filter(z => z.type === 'supply' && z.hi > px && z.lo - px < rg).sort((a, b) => a.lo - b.lo).slice(0, 3);
+          for (const z of [...dem, ...sup]) if (!sd.zones.some(k => k.type === z.type && z.lo <= k.hi && z.hi >= k.lo)) sd.zones.push(z); } } }
     if (!sd) continue;
     const r = ENGINE.findSetups(m5.slice(i - 59, i + 1), sd, { bias4: b4, bias1: b1, mb: 0, walls: [], minRR: 2, hourReunion: hourR(t), ind, rules: CUR, garderObstacles: true, sym, corr: {}, flux: null, m5long: m5.slice(Math.max(0, i - 863), i + 1) });
     for (const c of r.cands) {
       const key = c.dir + '|' + c.zone.lo.toFixed(5); if (lastKey[key] && t - lastKey[key] < 6 * 36e5) continue; lastKey[key] = t;
-      if (!c.base || ENGINE.etoiles(c.f).n < 4) continue;
+      if (!c.base || ENGINE.etoiles(c.f).n < +(process.env.ETOILES_MIN || 4)) continue;
       if (c.f.obst_majeur_2r && !process.env.AVEC_OBSTACLE) { refus('obstacle majeur avant 2R'); continue; }
-      setups.push({ t, c, sd });
+      setups.push({ t, c, sd, et: ENGINE.etoiles(c.f).n });
     }
   }
-  for (const { t, c, sd } of setups) {
+  for (const { t, c, sd, et } of setups) {
     const dir = c.dir, z = c.zone, j0 = i1(t - 30 * 6e4), j1 = Math.min(m1.length, i1(t) + 340);
     if (j1 - j0 < 60) continue;
     const W = m1.slice(j0, j1), dansZone = b => dir > 0 ? b.l <= z.hi : b.h >= z.lo;
@@ -154,7 +160,7 @@ for (const [sym, X] of Object.entries(D.symboles)) {
     for (const mode of ['olv3', 'olv5', '1R50', '1R25', '1R20']) for (const [suf, cp] of [['', -1], ['_alp', coupe]]) { const g = gerer(fut, e, sl, R, dir, C, mode, cp); if (g) G[mode + suf] = { r: +(g.r - cout).toFixed(3), fin: fut[g.i].t + 3e5, sortie: g.sortie }; }
     for (const [suf, cp] of [['', -1], ['_alp', coupe]]) { const g = gerer(fut, e, sl, R, dir, C, base, cp, 1440); if (g) G['normale120' + suf] = { r: +(g.r - cout).toFixed(3), fin: fut[g.i].t + 3e5, sortie: g.sortie }; }
     if (!G.normale) continue;
-    T.push({ sym, dec: DEC, en: EN, asie: Array.isArray(SA) && h >= SA[0] && h < SA[1], obst: !!c.f.obst_majeur_2r, fib: Object.keys(FIBS), t: tE, dir, e, sl, R, risque: raisons.length ? 0.5 : 1, raisons, contre, iv, note, cout: +cout.toFixed(3), delai: (tE - W[debut].t) / 6e4, G });
+    T.push({ sym, dec: DEC, en: EN, et, ztf: c.zone.tf, asie: Array.isArray(SA) && h >= SA[0] && h < SA[1], obst: !!c.f.obst_majeur_2r, fib: Object.keys(FIBS), t: tE, dir, e, sl, R, risque: raisons.length ? 0.5 : 1, raisons, contre, iv, note, cout: +cout.toFixed(3), delai: (tE - W[debut].t) / 6e4, G });
     }
   }
   console.error(`${sym} : ${setups.length} setups 4-5★ · ${T.filter(x => x.sym === sym).length} trades`);

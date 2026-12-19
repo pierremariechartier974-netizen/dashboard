@@ -142,6 +142,6 @@ var SDO = (function () {
     var sup = kept.filter(function (z) { return z.type === 'supply' && z.hi > price && z.lo - price < range; }).sort(function (a, b) { return a.lo - b.lo; }).slice(0, 3);
     return { atr: H1.atr, atrD: atrD, zones: sup.concat(dem), liq: liquidity(h1, H1.atr), fib: fib };
   }
-  return { analyze: analyze, resample: resample };
+  return { analyze: analyze, resample: resample, detect: detect };
 })();
 if (typeof module !== 'undefined') module.exports = SDO;
