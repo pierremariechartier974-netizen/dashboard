@@ -222,5 +222,23 @@
    ]
   }
  ],
- "_comptes_test": "19/12 (Pierre) : test des associations pour les futurs challenges Upcomers Horizon 50K (objectif +9 %, perte jour 3 %, perte max 6 % fixe) : entrée confirmée 1 % + ordre limite 0,25 %, gestion olv3, tampon 1/3, toutes les règles du compte principal"
+ "_comptes_test": "19/12 (Pierre) : test des associations pour les futurs challenges Upcomers Horizon 50K (objectif +9 %, perte jour 3 %, perte max 6 % fixe) : entrée confirmée 1 % + ordre limite 0,25 %, gestion olv3, tampon 1/3, toutes les règles du compte principal",
+ "sniper": {
+  "actif": true,
+  "capital_compte_id": "",
+  "actifs": [
+   "XAUUSD",
+   "GER40",
+   "BTCUSD"
+  ],
+  "risque_pct": 0.25,
+  "perte_max_jour_pct": 2.5,
+  "tp_r": {
+   "XAUUSD": 2,
+   "GER40": 3,
+   "BTCUSD": 3
+  },
+  "_note": "19/12 (Pierre) : test démo de la stratégie de scalping « Entrée sniper » (vidéo) sur un compte Capital.com dédié « Test sniper » ; EUR/USD exclu (trop lent pour le scalping, frais = 0,2R par trade) ; le module ne passe aucun ordre tant que capital_compte_id est vide",
+  "_backtest": "19/12 (2 ans, conditions réelles Alpine, version vidéo) : BTC +57R (214 trades, 3R), DAX +25R (222 trades, 3R), or +11R à 2R (278 trades) mais −7R à 3R ; creux 15-21R par actif → risque 0,25 % ; sans break-even ni sécurisation avant kill zone (non testés)"
+ }
 }
