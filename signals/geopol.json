@@ -1,18 +1,28 @@
 {
- "le": 1797654072116,
+ "le": 1797656077247,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 1.05,
+   "pic_couverture": 1.11,
    "reference": "7 j",
-   "titres_6h": 17,
-   "titres_24h": 98,
-   "escalade": 27,
-   "apaisement": 1,
-   "ton": 0.63,
+   "titres_6h": 18,
+   "titres_24h": 99,
+   "escalade": 29,
+   "apaisement": 3,
+   "ton": 0.57,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Yet another violating oil tanker catches fire in east Hormuz - Mehr News Agency",
+     "source": "Mehr News Agency",
+     "date": "Sat, 19 Dec 2026 04:48:00 GMT"
+    },
+    {
+     "titre": "US sanctions India-based firms over Iranian oil trade in major sweep across 7 countries - Moneycontrol.com",
+     "source": "Moneycontrol.com",
+     "date": "Sat, 19 Dec 2026 04:28:37 GMT"
+    },
     {
      "titre": "US expands sanctions on Iran's oil and petrochemical trade - IranOilGas",
      "source": "IranOilGas",
@@ -22,16 +32,6 @@
      "titre": "US sanctions two Indian firms, three executives over Iran oil trade - Rediff.com",
      "source": "Rediff.com",
      "date": "Sat, 19 Dec 2026 04:11:03 GMT"
-    },
-    {
-     "titre": "Iran 'Traps' US Navy In Hormuz; 'Hostile' Oil Ship Rocked By Massive Explosion After Hitting Mines - The Times of India",
-     "source": "The Times of India",
-     "date": "Sat, 19 Dec 2026 03:40:02 GMT"
-    },
-    {
-     "titre": "Iran says two oil tankers caught fire after hitting naval mines in Hormuz Strait - Mid-Day",
-     "source": "Mid-Day",
-     "date": "Sat, 19 Dec 2026 03:33:00 GMT"
     }
    ],
    "source": "Google News"
@@ -39,13 +39,13 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.04,
+   "pic_couverture": 0.93,
    "reference": "7 j",
-   "titres_6h": 9,
-   "titres_24h": 55,
-   "escalade": 10,
+   "titres_6h": 8,
+   "titres_24h": 53,
+   "escalade": 9,
    "apaisement": 0,
-   "ton": 0.77,
+   "ton": 0.75,
    "sens_probable": 0,
    "titres": [
     {
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.75,
+   "pic_couverture": 0.74,
    "reference": "7 j",
    "titres_6h": 25,
-   "titres_24h": 86,
-   "escalade": 36,
-   "apaisement": 9,
+   "titres_24h": 88,
+   "escalade": 35,
+   "apaisement": 8,
    "ton": 0.5,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Foreign Affairs Council: Press remarks by High Representative Kaja Kallas upon arrival - EEAS",
-     "source": "EEAS",
-     "date": "Sat, 19 Dec 2026 03:24:10 GMT"
+     "titre": "Russian losses in the war with Ukraine. Mediazona count, updated - Mediazona",
+     "source": "Mediazona",
+     "date": "Sat, 19 Dec 2026 04:53:56 GMT"
+    },
+    {
+     "titre": "Russia Brings Its Black Sea War to NATO’s Doorstep - Kyiv Post",
+     "source": "Kyiv Post",
+     "date": "Sat, 19 Dec 2026 04:42:37 GMT"
+    },
+    {
+     "titre": "Editorial: Trump is on wrong side - Toledo Blade",
+     "source": "Toledo Blade",
+     "date": "Sat, 19 Dec 2026 04:42:10 GMT"
     },
     {
      "titre": "Prepare for possibility of war, NATO warns industries - Sky News",
      "source": "Sky News",
-     "date": "Sat, 19 Dec 2026 03:15:53 GMT"
-    },
-    {
-     "titre": "Video | Zelensky Outlines Three-Phase Ukraine Ceasefire Plan After Talks With Donald Trump - NDTV",
-     "source": "NDTV",
-     "date": "Sat, 19 Dec 2026 03:15:09 GMT"
-    },
-    {
-     "titre": "Binance Cuts Off KuCoin Transfers as EU's 22nd Russia Sanctions Take Effect - BigGo Finance",
-     "source": "BigGo Finance",
-     "date": "Sat, 19 Dec 2026 03:05:00 GMT"
+     "date": "Sat, 19 Dec 2026 04:38:42 GMT"
     }
    ],
    "source": "Google News"
@@ -109,13 +109,13 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.2,
+   "pic_couverture": 0.1,
    "reference": "7 j",
-   "titres_6h": 2,
-   "titres_24h": 57,
+   "titres_6h": 1,
+   "titres_24h": 56,
    "escalade": 6,
    "apaisement": 2,
-   "ton": 0.17,
+   "ton": 0.19,
    "sens_probable": 0,
    "titres": [
     {
@@ -144,13 +144,13 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.84,
+   "pic_couverture": 0.8,
    "reference": "7 j",
-   "titres_6h": 20,
+   "titres_6h": 19,
    "titres_24h": 99,
    "escalade": 11,
-   "apaisement": 2,
-   "ton": 0.2,
+   "apaisement": 3,
+   "ton": 0.18,
    "sens_probable": 0,
    "titres": [
     {
@@ -179,34 +179,34 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 1.12,
+   "pic_couverture": 1.5,
    "reference": "7 j",
-   "titres_6h": 9,
-   "titres_24h": 39,
-   "escalade": 13,
+   "titres_6h": 12,
+   "titres_24h": 40,
+   "escalade": 15,
    "apaisement": 2,
-   "ton": 0.69,
+   "ton": 0.72,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "US Widens Iran Oil Crackdown To Seven Countries, Sanctions 2 Indian Firms And 3 Executives - ABP Live English",
+     "source": "ABP Live English",
+     "date": "Sat, 19 Dec 2026 04:31:27 GMT"
+    },
+    {
+     "titre": "US sanctions India-based firms over Iranian oil trade in major sweep across 7 countries - Moneycontrol.com",
+     "source": "Moneycontrol.com",
+     "date": "Sat, 19 Dec 2026 04:28:37 GMT"
+    },
     {
      "titre": "Why has US sanctioned Indian firms over Iran's oil trade? Here's what they are accused of - DNA India",
      "source": "DNA India",
      "date": "Sat, 19 Dec 2026 03:11:00 GMT"
     },
     {
-     "titre": "US sanctions firms in India, China, UAE over Iranian oil - NewsBytes",
-     "source": "NewsBytes",
-     "date": "Sat, 19 Dec 2026 02:32:51 GMT"
-    },
-    {
-     "titre": "Trump Says U.S. Has 'Certain Demands' for China Regarding Trade Truce Extension - news.sbs.co.kr",
-     "source": "news.sbs.co.kr",
-     "date": "Sat, 19 Dec 2026 02:16:04 GMT"
-    },
-    {
-     "titre": "US sanctions firms in China, India, UAE, Pakistan over Iranian oil trade - Daily Finland",
-     "source": "Daily Finland",
-     "date": "Sat, 19 Dec 2026 02:14:44 GMT"
+     "titre": "Iranian oil trade: US sanctions firms in India, China, UAE, Pak - Rediff.com",
+     "source": "Rediff.com",
+     "date": "Sat, 19 Dec 2026 02:45:25 GMT"
     }
    ],
    "source": "Google News"
@@ -1153,6 +1153,10 @@
    {
     "t": 1797654072116,
     "c6": 17
+   },
+   {
+    "t": 1797656077247,
+    "c6": 18
    }
   ],
   "XAUUSD": [
@@ -2095,6 +2099,10 @@
    {
     "t": 1797654072116,
     "c6": 9
+   },
+   {
+    "t": 1797656077247,
+    "c6": 8
    }
   ],
   "EURUSD": [
@@ -3036,6 +3044,10 @@
    },
    {
     "t": 1797654072116,
+    "c6": 25
+   },
+   {
+    "t": 1797656077247,
     "c6": 25
    }
   ],
@@ -3979,6 +3991,10 @@
    {
     "t": 1797654072116,
     "c6": 2
+   },
+   {
+    "t": 1797656077247,
+    "c6": 1
    }
   ],
   "BTCUSD": [
@@ -4921,6 +4937,10 @@
    {
     "t": 1797654072116,
     "c6": 20
+   },
+   {
+    "t": 1797656077247,
+    "c6": 19
    }
   ],
   "AUDUSD": [
@@ -5863,6 +5883,10 @@
    {
     "t": 1797654072116,
     "c6": 9
+   },
+   {
+    "t": 1797656077247,
+    "c6": 12
    }
   ]
  }
