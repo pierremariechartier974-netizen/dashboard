@@ -57,6 +57,8 @@ async function executerCompte(A, sig, plan, now) {
     /* gestion propre au compte (15/12, Alpine) : 20 % à 1R + break-even, 50 % à 3R puis stop à +2R, le reste suit les cibles ;
        pas pour la contre-tendance ni la volatilité implicite haute, qui gardent leur gestion */
     if (A.gestion === 'olv3' && !sig.contre_trade && !sig.iv_haute) sig = { ...sig, tp1_r: 1, tp1_part: 0.2, tp2_r: 3, tp2_part: 0.5, gestion_compte: 'olv3' };
+    /* 19/12 (Pierre, après le backtest 2 ans Alpine : +55R contre +35R en olv3) : « 1R25 » = 25 % fermés à 1R + break-even, le reste suit les cibles, plus de 50 % à 3R */
+    if (A.gestion === '1R25' && !sig.contre_trade && !sig.iv_haute) sig = { ...sig, tp1_r: 1, tp1_part: 0.25, tp2_r: undefined, tp2_part: undefined, gestion_compte: '1R25' };
     const conv = /EUR$/.test(sym.symbolName) || sig.symbole === 'GER40' ? (sig.eurusd || 1.08) : 1;
     const dist = Math.abs(plan.e - plan.sl); let risquePct = Math.min(A.risque_pct * (sig.risque_facteur || 1), A.max_risque_trade_pct || 99), risque = solde * risquePct / 100;
     /* limites de perte : perte du jour + risque déjà ouvert + ce trade ; perte maximale (fixe ou suiveuse) */
@@ -144,7 +146,7 @@ async function controles(annonces, CURS, now = Date.now()) {
     let c; try {
       c = await CT.session(A.compte, false); const tr = await CT.trader(c, A.compte); suivreSolde(A, tr.balance, now);
       /* gestion « olv3 » du compte : la position TP1 (1R) fermée par son TP → stop au break-even ; la position TP2 (3R) fermée → stop à +2R */
-      const mesRecs = L.filter(r => String(r.compte) === String(A.compte) && !r.ferme && r.gestion_compte === 'olv3');
+      const mesRecs = L.filter(r => String(r.compte) === String(A.compte) && !r.ferme && ['olv3', '1R25'].includes(r.gestion_compte));
       if (mesRecs.length) { const P = await CT.positions(c, A.compte);
         for (const rec of mesRecs) { const vivantes = P.filter(p => p.tradeData.label === rec.label); if (!vivantes.length) { rec.ferme = true; continue; }
           const ids = new Set(vivantes.map(p => String(p.positionId))), dir = rec.sens === 'ACHAT' ? 1 : -1, R = Math.abs(rec.entree - rec.stop);
@@ -152,15 +154,16 @@ async function controles(annonces, CURS, now = Date.now()) {
           /* 16/12 : quand le volume est trop petit pour découper les positions (or avec un stop large : 0,02-0,03 lot), la gestion se fait au prix :
              +1R → on ferme 20 % si le volume le permet et stop au break-even ; +3R → on ferme 50 % si possible et stop à +2R */
           const aTP1 = rec.legs.some(l => l.role === 'tp1' && l.positionId), aTP2 = rec.legs.some(l => l.role === 'tp2' && l.positionId);
-          if (!aTP1 || !aTP2) { try { const B = await CT.trendbars(c, A.compte, rec.symbolId, 1, Math.max(rec.t, Date.now() - 3 * 864e5), Date.now());
+          if (!aTP1 || (!aTP2 && rec.gestion_compte === 'olv3')) { try { const B = await CT.trendbars(c, A.compte, rec.symbolId, 1, Math.max(rec.t, Date.now() - 3 * 864e5), Date.now());
               for (const b of B) rec.max_fav = Math.max(rec.max_fav || 0, dir * ((dir > 0 ? b.h : b.l) - rec.entree) / R); } catch (e) { console.error('[cTrader] prix olv3', e.message); } }
           const fav = rec.max_fav || 0, v0 = rec.legs.reduce((a, l) => a + (l.volume || 0), 0);
           const partiel = async (part, cle) => { if (rec[cle]) return; rec[cle] = true; try { const sy = await CT.findSymbol(c, A.compte, [rec.symbole_ct]), min = +sy.minVolume || 100, step = +sy.stepVolume || 100;
               const p = vivantes.slice().sort((a, b) => +b.tradeData.volume - +a.tradeData.volume)[0], v = Math.floor(v0 * part / step) * step;
               if (p && v >= min && +p.tradeData.volume - v >= min) { await CT.closePosition(c, A.compte, p.positionId, v); out.push(`${A.nom} : ${rec.symbole} ${Math.round(part * 100)} % fermés (${(v / 100).toLocaleString('fr-FR')} unités)`); } } catch (e) { console.error('[cTrader] fermeture partielle', e.message); } };
-          if (!aTP1 && fav >= 1) await partiel(0.2, 'olv_p1');
-          if (!aTP2 && fav >= 3) await partiel(0.5, 'olv_p2');
-          const e1 = parti('tp1') || (!aTP1 && fav >= 1), e2 = parti('tp2') || (!aTP2 && fav >= 3);
+          const g25 = rec.gestion_compte === '1R25';
+          if (!aTP1 && fav >= 1) await partiel(g25 ? 0.25 : 0.2, 'olv_p1');
+          if (!g25 && !aTP2 && fav >= 3) await partiel(0.5, 'olv_p2');
+          const e1 = parti('tp1') || (!aTP1 && fav >= 1), e2 = !g25 && (parti('tp2') || (!aTP2 && fav >= 3));
           const niveau = e2 ? rec.entree + dir * 2 * R : e1 ? rec.entree : null;
           if (niveau == null || (rec.stop_compte != null && dir * (niveau - rec.stop_compte) <= 0)) continue;
           for (const p of vivantes) if (p.stopLoss == null || dir * (niveau - p.stopLoss) > 0) { try { await CT.amendSL(c, A.compte, p.positionId, +niveau.toFixed(5), p.takeProfit); } catch (e) { console.error('[cTrader] gestion olv3', e.message); } }
