@@ -1,14 +1,14 @@
 {
- "le": 1797695170695,
+ "le": 1797695359618,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 1.37,
+   "pic_couverture": 0.96,
    "reference": "7 j",
-   "titres_6h": 23,
-   "titres_24h": 97,
-   "escalade": 38,
+   "titres_6h": 16,
+   "titres_24h": 99,
+   "escalade": 29,
    "apaisement": 4,
    "ton": 0.5,
    "sens_probable": 0,
@@ -19,19 +19,19 @@
      "date": "Sat, 19 Dec 2026 15:38:06 GMT"
     },
     {
-     "titre": "Two oil tankers explode in Strait of Hormuz, Iran warns ships - Daijiworld",
-     "source": "Daijiworld",
-     "date": "Sat, 19 Dec 2026 14:53:02 GMT"
-    },
-    {
      "titre": "US Lifts Sanctions On Six Companies, Nine Tankers Linked To Iranian Oil - The Whistler Newspaper",
      "source": "The Whistler Newspaper",
      "date": "Sat, 19 Dec 2026 14:51:23 GMT"
     },
     {
-     "titre": "Ukraine strikes one of Russia's largest oil refineries, sparking massive fires - RBC-Ukraine",
-     "source": "RBC-Ukraine",
-     "date": "Sat, 19 Dec 2026 14:35:30 GMT"
+     "titre": "With little progress made against U.S. blockade, Iran escalates attacks - The Washington Post",
+     "source": "The Washington Post",
+     "date": "Sat, 19 Dec 2026 14:32:00 GMT"
+    },
+    {
+     "titre": "The US got oil flowing through Hormuz again. Then Iran changed tactics - Ynetnews",
+     "source": "Ynetnews",
+     "date": "Sat, 19 Dec 2026 14:15:59 GMT"
     }
    ],
    "source": "Google News"
@@ -42,21 +42,16 @@
    "pic_couverture": 1.13,
    "reference": "7 j",
    "titres_6h": 10,
-   "titres_24h": 51,
-   "escalade": 8,
+   "titres_24h": 54,
+   "escalade": 9,
    "apaisement": 1,
-   "ton": 0.28,
+   "ton": 0.31,
    "sens_probable": 0,
    "titres": [
     {
      "titre": "2026 ends and 2027 begins with America on an economic and geopolitical precipice - Orange County Register",
      "source": "Orange County Register",
      "date": "Sat, 19 Dec 2026 15:00:49 GMT"
-    },
-    {
-     "titre": "Government prepares to end fuel subsidies as relief scheme expires on December 20 - Aaj English TV",
-     "source": "Aaj English TV",
-     "date": "Sat, 19 Dec 2026 14:37:01 GMT"
     },
     {
      "titre": "The 124-year-old coin from South Africa worth R1.4 million - BusinessTech",
@@ -67,6 +62,11 @@
      "titre": "Countries split over public and private funding for small nuclear reac… - Rich Picks Daily",
      "source": "Rich Picks Daily",
      "date": "Sat, 19 Dec 2026 14:00:00 GMT"
+    },
+    {
+     "titre": "Iran Quietly Imports 65 Tons of Gold Worth $5.8 Billion to Evade U.S. Sanctions - BigGo Finance",
+     "source": "BigGo Finance",
+     "date": "Sat, 19 Dec 2026 13:55:00 GMT"
     }
    ],
    "source": "Google News"
@@ -74,13 +74,13 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.29,
+   "pic_couverture": 1.2,
    "reference": "7 j",
-   "titres_6h": 44,
-   "titres_24h": 92,
-   "escalade": 48,
+   "titres_6h": 41,
+   "titres_24h": 91,
+   "escalade": 46,
    "apaisement": 6,
-   "ton": 0.64,
+   "ton": 0.62,
    "sens_probable": 0,
    "titres": [
     {
@@ -109,20 +109,15 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 1.69,
+   "pic_couverture": 1.59,
    "reference": "7 j",
-   "titres_6h": 17,
-   "titres_24h": 52,
+   "titres_6h": 16,
+   "titres_24h": 54,
    "escalade": 12,
    "apaisement": 1,
    "ton": 0.42,
    "sens_probable": 0,
    "titres": [
-    {
-     "titre": "Putin will 'weaponise' cost of living crisis & make UK food prices soar - The Irish Sun",
-     "source": "The Irish Sun",
-     "date": "Sat, 19 Dec 2026 14:47:36 GMT"
-    },
     {
      "titre": "Admission from Brussels: The European Union could fall apart! - TodayPress.tv",
      "source": "TodayPress.tv",
@@ -137,6 +132,11 @@
      "titre": "Ships carrying 10 Azerbaijanis hit by drones – Captain missing - TodayPress.tv",
      "source": "TodayPress.tv",
      "date": "Sat, 19 Dec 2026 13:21:39 GMT"
+    },
+    {
+     "titre": "Europe Faces Cold War-Era Risk of Conflict With Russia – The Guardian - Kyiv Post",
+     "source": "Kyiv Post",
+     "date": "Sat, 19 Dec 2026 13:21:00 GMT"
     }
    ],
    "source": "Google News"
@@ -150,7 +150,7 @@
    "titres_24h": 99,
    "escalade": 11,
    "apaisement": 1,
-   "ton": 0.27,
+   "ton": 0.25,
    "sens_probable": 0,
    "titres": [
     {
@@ -179,19 +179,24 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.6,
+   "pic_couverture": 0.72,
    "reference": "7 j",
-   "titres_6h": 5,
-   "titres_24h": 35,
+   "titres_6h": 6,
+   "titres_24h": 36,
    "escalade": 11,
    "apaisement": 1,
-   "ton": 0.71,
+   "ton": 0.67,
    "sens_probable": 0,
    "titres": [
     {
      "titre": "China issues a warning to Washington over sanctions against joint venture in Cuba - CiberCuba",
      "source": "CiberCuba",
      "date": "Sat, 19 Dec 2026 15:01:01 GMT"
+    },
+    {
+     "titre": "China-Bound Tankers Carrying Venezuelan Oil Make Sudden U-Turn, Clouding Beijing's Return to Post-Maduro Crude - International Business Times Australia",
+     "source": "International Business Times Australia",
+     "date": "Sat, 19 Dec 2026 12:41:47 GMT"
     },
     {
      "titre": "China Keeps EPDM Rubber Tariffs Through 2031, U.S. Levies Top 214% - BigGo Finance",
@@ -202,11 +207,6 @@
      "titre": "China wants the world to use more yuan - Dailyhunt",
      "source": "Dailyhunt",
      "date": "Sat, 19 Dec 2026 11:07:26 GMT"
-    },
-    {
-     "titre": "Major economies balk at new US tariffs over 'unfair' trade - AFP.com",
-     "source": "AFP.com",
-     "date": "Sat, 19 Dec 2026 10:27:11 GMT"
     }
    ],
    "source": "Google News"
@@ -1153,6 +1153,10 @@
    {
     "t": 1797695170695,
     "c6": 23
+   },
+   {
+    "t": 1797695359618,
+    "c6": 16
    }
   ],
   "XAUUSD": [
@@ -2094,6 +2098,10 @@
    },
    {
     "t": 1797695170695,
+    "c6": 10
+   },
+   {
+    "t": 1797695359618,
     "c6": 10
    }
   ],
@@ -3037,6 +3045,10 @@
    {
     "t": 1797695170695,
     "c6": 44
+   },
+   {
+    "t": 1797695359618,
+    "c6": 41
    }
   ],
   "GER40": [
@@ -3979,6 +3991,10 @@
    {
     "t": 1797695170695,
     "c6": 17
+   },
+   {
+    "t": 1797695359618,
+    "c6": 16
    }
   ],
   "BTCUSD": [
@@ -4920,6 +4936,10 @@
    },
    {
     "t": 1797695170695,
+    "c6": 17
+   },
+   {
+    "t": 1797695359618,
     "c6": 17
    }
   ],
@@ -5863,6 +5883,10 @@
    {
     "t": 1797695170695,
     "c6": 5
+   },
+   {
+    "t": 1797695359618,
+    "c6": 6
    }
   ]
  }
