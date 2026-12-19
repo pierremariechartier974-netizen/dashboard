@@ -154,8 +154,13 @@
    "XAUUSD",
    "GER40",
    "EURUSD",
-   "BTCUSD"
+   "BTCUSD",
+   "USDJPY"
   ],
+  "vpin_min_par_actif": {
+   "USDJPY": 0.7
+  },
+  "_usdjpy": "19/12 (Pierre) : USD/JPY ajouté en test (backtest 2 ans, flux toxique ≥ 70e centile : 99 trades, +16,9R, +3R puis +14R ; à 80 % : 1re année négative) ; réglage choisi après coup, à surveiller",
   "risque_pct": 1,
   "perte_max_jour_pct": 2.5,
   "gestion": {

@@ -17,7 +17,7 @@ const ETAT_F = path.join('signals', 'vwap_etat.json'), JOURNAL_F = path.join('si
 const lire = (f, d) => { try { return JSON.parse(fs.readFileSync(f, 'utf8')); } catch (e) { return d; } };
 const ETAT = lire(ETAT_F, { ouverts: [], cool: {} }), JOURNAL = lire(JOURNAL_F, []);
 const DUREE = +(process.env.DUREE_MIN || 340) * 6e4, DEBUT = Date.now(), sleep = ms => new Promise(r => setTimeout(r, ms));
-const EPIC = { XAUUSD: 'GOLD', GER40: 'DE40', EURUSD: 'EURUSD', BTCUSD: 'BTCUSD' }, DEC = { XAUUSD: 2, GER40: 1, EURUSD: 5, BTCUSD: 0 };
+const EPIC = { XAUUSD: 'GOLD', GER40: 'DE40', EURUSD: 'EURUSD', BTCUSD: 'BTCUSD', USDJPY: 'USDJPY' }, DEC = { XAUUSD: 2, GER40: 1, EURUSD: 5, BTCUSD: 0, USDJPY: 3 };
 const fmt = (x, s) => (+x).toFixed(DEC[s] ?? 2), heureR = t => new Date(t).toLocaleTimeString('fr-FR', { timeZone: 'Indian/Reunion', hour: '2-digit', minute: '2-digit' });
 const jourR = t => Math.floor((t + 4 * 36e5) / 864e5);
 async function tg(text) {
@@ -46,7 +46,7 @@ function profil(B) { let hi = -Infinity, lo = Infinity; for (const b of B) { hi 
 const DATA = {};
 /* 16/12 (idée de Pierre) : bougies M1 lues sur cTrader (compte Alpine, LECTURE SEULE, aucun ordre) — mêmes prix et mêmes volumes que le backtest ;
    repli sur Capital.com si cTrader ne répond pas. Les niveaux sont ensuite décalés de l'écart de prix Alpine → Capital.com au moment de l'ordre. */
-let CT = null, CTS = null, CTSYM = {}; const CT_NOMS = { XAUUSD: ['XAUUSD', 'GOLD'], GER40: ['DAXEUR', 'GER40', 'DE40'], EURUSD: ['EURUSD'], BTCUSD: ['BTCUSD'] };
+let CT = null, CTS = null, CTSYM = {}; const CT_NOMS = { XAUUSD: ['XAUUSD', 'GOLD'], GER40: ['DAXEUR', 'GER40', 'DE40'], EURUSD: ['EURUSD'], BTCUSD: ['BTCUSD'], USDJPY: ['USDJPY'] };
 const CT_COMPTE = (() => { try { return JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'execution.json'), 'utf8')).comptes_ctrader[0].compte; } catch (e) { return null; } })();
 async function m1ct(sym, de, a) {
   if (!process.env.CTRADER_CLIENT_ID || !CT_COMPTE) return null;
@@ -87,7 +87,8 @@ async function examiner(sym, now) {
     const ext = dir < 0 ? c.h : c.l, niv = Object.entries(NIV).filter(([n, x]) => Math.abs(x - ext) <= 0.25 * c.sg || (dir < 0 ? x > c.c && x <= ext + 0.25 * c.sg : x < c.c && x >= ext - 0.25 * c.sg)).map(([n]) => n);
     const nm = `${sym} ${dir < 0 ? 'VENTE' : 'ACHAT'}`;
     if (!niv.length) { console.log(`[vwap] ${nm} 3e bande sans niveau de la veille : écarté`); continue; }
-    if (!(rang >= 0.8)) { console.log(`[vwap] ${nm} 3e bande + ${niv[0]} mais VPIN au ${Math.round((rang || 0) * 100)}e centile : écarté`); continue; }
+    const vmin = (C.vpin_min_par_actif || {})[sym] ?? 0.8; /* 19/12 : USD/JPY à 0,7 (backtest 2 ans : +16,9R sur 99 trades, positif les deux années) */
+    if (!(rang >= vmin)) { console.log(`[vwap] ${nm} 3e bande + ${niv[0]} mais VPIN au ${Math.round((rang || 0) * 100)}e centile : écarté`); continue; }
     await entrer(sym, dir, c, ext, niv, rang, now);
   }
 }
@@ -108,7 +109,7 @@ async function entrer(sym, dir, c, ext, niv, rang, now) {
     R = Math.abs(px - stop); const bons = [bande(2), bande(1), c.vw + off].filter(x => dir * (x - px) > 0); /* cibles du bon côté seulement */
     if (!bons.length) { console.log('[vwap] prix déjà au-delà du VWAP : écarté'); return; }
     t1 = cible(G.tp1, R) ?? bons[0]; t2 = cible(G.tp2, R) ?? (bons[1] ?? bons[0]); if (dir * (t2 - t1) < 0) t2 = t1;
-    const T0 = await CAP.taille(epic, risque, 1, 1), fx = T0.devise === 'EUR' && acc.devise === 'USD' ? 1.08 : 1; T = await CAP.taille(epic, risque, R, fx);
+    const T0 = await CAP.taille(epic, risque, 1, 1), fx = T0.devise === 'EUR' && acc.devise === 'USD' ? 1.08 : T0.devise === 'JPY' && acc.devise === 'USD' ? 1 / px : 1; /* JPY : 1 yen = 1/cours en dollars */ T = await CAP.taille(epic, risque, R, fx);
     if (!(T.taille >= T.min)) { await tg(`⚠️ ${sym} : taille trop petite (${T.taille}).`); return; }
     const pas = T.step || T.min, arr = x => +(Math.floor(x / pas + 1e-9) * pas).toFixed(6), a1 = arr(T.taille / 2), a2 = +(T.taille - a1).toFixed(6);
     const legs = a1 >= T.min && a2 >= T.min ? [[a1, t1, 'TP1'], [a2, t2, 'TP2']] : [[T.taille, t2, 'TP2']], d = DEC[sym] ?? 2; jambes = []; let reessai = false;
