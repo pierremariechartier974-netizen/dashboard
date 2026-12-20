@@ -1,23 +1,18 @@
 {
- "le": 1797729067495,
+ "le": 1797731253880,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.41,
+   "pic_couverture": 0.17,
    "reference": "7 j",
-   "titres_6h": 7,
+   "titres_6h": 3,
    "titres_24h": 97,
-   "escalade": 17,
+   "escalade": 16,
    "apaisement": 3,
-   "ton": 0.52,
+   "ton": 0.57,
    "sens_probable": 0,
    "titres": [
-    {
-     "titre": "Two More Oil Tankers Reportedly Catch Fire In Strait Of Hormuz, IRGC Claims - The Times of India",
-     "source": "The Times of India",
-     "date": "Sun, 20 Dec 2026 01:00:02 GMT"
-    },
     {
      "titre": "Ukraine's forces strike one of Russia's largest oil refineries in the south – Rubryka - Rubryka",
      "source": "Rubryka",
@@ -32,6 +27,11 @@
      "titre": "Two more oil tankers rocked by explosions in Hormuz | Middle East News - Yeni Safak English",
      "source": "Yeni Safak English",
      "date": "Sat, 19 Dec 2026 20:12:04 GMT"
+    },
+    {
+     "titre": "Iran's IRGC warns of \"greater seriousness\" against vessels involved in STS oil transfer in Hormuz Strait - Macau Business",
+     "source": "Macau Business",
+     "date": "Sat, 19 Dec 2026 19:42:54 GMT"
     }
    ],
    "source": "Google News"
@@ -39,13 +39,13 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.9,
+   "pic_couverture": 0.79,
    "reference": "7 j",
-   "titres_6h": 8,
-   "titres_24h": 42,
-   "escalade": 9,
+   "titres_6h": 7,
+   "titres_24h": 41,
+   "escalade": 8,
    "apaisement": 1,
-   "ton": 0.47,
+   "ton": 0.44,
    "sens_probable": 0,
    "titres": [
     {
@@ -74,29 +74,55 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 0.91,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 31,
+   "titres_24h": 97,
+   "escalade": 40,
+   "apaisement": 2,
+   "ton": 0.6,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "“Offered a job, not a war”: South-East Asians duped into Russia’s fight - sightmagazine.com.au",
+     "source": "sightmagazine.com.au",
+     "date": "Sun, 20 Dec 2026 01:39:33 GMT"
+    },
+    {
+     "titre": "‘US is not going to leave NATO, but it has reduced commitments’ - The News Pakistan",
+     "source": "The News Pakistan",
+     "date": "Sun, 20 Dec 2026 01:12:18 GMT"
+    },
+    {
+     "titre": "Binance and Bybit block KuCoin transactions after EU’s 22nd Russia sanctions package - Crypto Briefing",
+     "source": "Crypto Briefing",
+     "date": "Sun, 20 Dec 2026 00:53:44 GMT"
+    },
+    {
+     "titre": "Why Is There So Much Russia-Ukraine War Footage? The Economy Behind Battlefield Videos - DefenceXP",
+     "source": "DefenceXP",
+     "date": "Sun, 20 Dec 2026 00:33:20 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.5,
+   "pic_couverture": 0.6,
    "reference": "7 j",
-   "titres_6h": 5,
-   "titres_24h": 47,
-   "escalade": 9,
+   "titres_6h": 6,
+   "titres_24h": 48,
+   "escalade": 7,
    "apaisement": 0,
-   "ton": 0.39,
+   "ton": 0.35,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Energy Crisis Looms For Central Asia - Eurasia Review",
+     "source": "Eurasia Review",
+     "date": "Sun, 20 Dec 2026 01:33:04 GMT"
+    },
     {
      "titre": "Germany May Need 50 New Power Plants to Keep the Lights On - Yahoo Finance",
      "source": "Yahoo Finance",
@@ -111,11 +137,6 @@
      "titre": "Iran War Could Usher in a New Energy World Order - The New York Times",
      "source": "The New York Times",
      "date": "Sat, 19 Dec 2026 20:26:52 GMT"
-    },
-    {
-     "titre": "NYT: The US considers Russia responsible for the explosions at the Serbian factory - LIGA.net",
-     "source": "LIGA.net",
-     "date": "Sat, 19 Dec 2026 19:58:00 GMT"
     }
    ],
    "source": "Google News"
@@ -123,15 +144,20 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.54,
+   "pic_couverture": 0.42,
    "reference": "7 j",
-   "titres_6h": 13,
+   "titres_6h": 10,
    "titres_24h": 98,
-   "escalade": 4,
+   "escalade": 5,
    "apaisement": 0,
-   "ton": 0.11,
+   "ton": 0.13,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Gala Games hack: owner key mints 3.5bn GALA - CryptoTicker.io",
+     "source": "CryptoTicker.io",
+     "date": "Sun, 20 Dec 2026 01:13:46 GMT"
+    },
     {
      "titre": "Binance and Bybit block KuCoin transactions after EU’s 22nd Russia sanctions package - Crypto Briefing",
      "source": "Crypto Briefing",
@@ -146,11 +172,6 @@
      "titre": "Bitcoin enters 2027 facing ETF outflows and hig... - Pluang",
      "source": "Pluang",
      "date": "Sat, 19 Dec 2026 22:45:51 GMT"
-    },
-    {
-     "titre": "Bitcoin price forecast: AI security risks, ETF outflows and Fed threaten recovery - www.equiti.com",
-     "source": "www.equiti.com",
-     "date": "Sat, 19 Dec 2026 21:07:33 GMT"
     }
    ],
    "source": "Google News"
@@ -158,13 +179,13 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.59,
+   "pic_couverture": 0.84,
    "reference": "7 j",
-   "titres_6h": 5,
-   "titres_24h": 45,
+   "titres_6h": 7,
+   "titres_24h": 48,
    "escalade": 5,
    "apaisement": 0,
-   "ton": 0.62,
+   "ton": 0.56,
    "sens_probable": 0,
    "titres": [
     {
@@ -173,19 +194,19 @@
      "date": "Sun, 20 Dec 2026 01:07:56 GMT"
     },
     {
+     "titre": "U.S. Democratic senator introduces bill to end China's trade status ahead of Trump-Xi meeting - 朝日新聞",
+     "source": "朝日新聞",
+     "date": "Sun, 20 Dec 2026 00:36:57 GMT"
+    },
+    {
+     "titre": "Iran urges BRICS to move beyond statements, proposes 5-point plan against unilateral sanctions - Lokmat Times",
+     "source": "Lokmat Times",
+     "date": "Sat, 19 Dec 2026 23:37:30 GMT"
+    },
+    {
      "titre": "US-China Auto Trade War: How Washington's Chinese Car Ban Could Reshape Global Markets - Modern Diplomacy",
      "source": "Modern Diplomacy",
      "date": "Sat, 19 Dec 2026 23:00:39 GMT"
-    },
-    {
-     "titre": "US Treasury Removes Sanctions on Six Companies and Nine Tankers: What the Decision Could Mean for Washington-Beijing Trade Relations - Business Upturn",
-     "source": "Business Upturn",
-     "date": "Sat, 19 Dec 2026 21:32:55 GMT"
-    },
-    {
-     "titre": "Iran relies on gold for trade amid US sanctions - Chosunbiz",
-     "source": "Chosunbiz",
-     "date": "Sat, 19 Dec 2026 21:00:00 GMT"
     }
    ],
    "source": "Google News"
@@ -193,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797125159756,
-    "c6": 6
-   },
    {
     "t": 1797127868351,
     "c6": 4
@@ -1144,13 +1161,13 @@
    {
     "t": 1797729067495,
     "c6": 7
+   },
+   {
+    "t": 1797731253880,
+    "c6": 3
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797125159756,
-    "c6": 5
-   },
    {
     "t": 1797127868351,
     "c6": 6
@@ -2098,13 +2115,13 @@
    {
     "t": 1797729067495,
     "c6": 8
+   },
+   {
+    "t": 1797731253880,
+    "c6": 7
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797125159756,
-    "c6": 19
-   },
    {
     "t": 1797127868351,
     "c6": 22
@@ -3052,13 +3069,13 @@
    {
     "t": 1797729067495,
     "c6": 0
+   },
+   {
+    "t": 1797731253880,
+    "c6": 31
    }
   ],
   "GER40": [
-   {
-    "t": 1797125159756,
-    "c6": 8
-   },
    {
     "t": 1797127868351,
     "c6": 8
@@ -4006,13 +4023,13 @@
    {
     "t": 1797729067495,
     "c6": 5
+   },
+   {
+    "t": 1797731253880,
+    "c6": 6
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797125159756,
-    "c6": 13
-   },
    {
     "t": 1797127868351,
     "c6": 8
@@ -4960,13 +4977,13 @@
    {
     "t": 1797729067495,
     "c6": 13
+   },
+   {
+    "t": 1797731253880,
+    "c6": 10
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797125159756,
-    "c6": 5
-   },
    {
     "t": 1797127868351,
     "c6": 10
@@ -5914,6 +5931,10 @@
    {
     "t": 1797729067495,
     "c6": 5
+   },
+   {
+    "t": 1797731253880,
+    "c6": 7
    }
   ]
  }
