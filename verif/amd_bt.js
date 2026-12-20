@@ -21,11 +21,11 @@ for (const [sym, X] of Object.entries(D.symboles)) {
   /* ORB 5 min (vidéo « scalping M5 sur l'open de New York ») : range = bougie M5 de 15 h 30 ; clôture M1 hors du range (avant 17 h) ;
      R1 (cassure + retest, le modèle « 80 % ») : retour toucher le bord dans les 30 min → entrée au bord, stop de l'autre côté du range, TP 2R ;
      R2 (déplacement) : FVG M1 dans le sens de la cassure (bas de la 3e > haut de la 1re) → entrée à la clôture de la 3e, même stop, TP 2R. Fermeture 21 h 45. */
-  function orb5(j, P) {
-    const R0 = tranche(P(15.5), P(15.5 + 5 / 60)); if (R0.length < 4) return;
-    const hi = Math.max(...R0.map(b => b.h)), lo = Math.min(...R0.map(b => b.l)), fin = P(21.75);
-    let i = idx1(P(15.5 + 5 / 60)), ic = -1, dir = 0;
-    for (; i < m1.length && m1[i].t < P(17); i++) { if (m1[i].c > hi) { dir = 1; ic = i; break; } if (m1[i].c < lo) { dir = -1; ic = i; break; } }
+  function orb5(j, P, H0 = 15.5, suf = '') {
+    const R0 = tranche(P(H0), P(H0 + 5 / 60)); if (R0.length < 4) return;
+    const hi = Math.max(...R0.map(b => b.h)), lo = Math.min(...R0.map(b => b.l)), fin = P(H0 + 6.25);
+    let i = idx1(P(H0 + 5 / 60)), ic = -1, dir = 0;
+    for (; i < m1.length && m1[i].t < P(H0 + 1.5); i++) { if (m1[i].c > hi) { dir = 1; ic = i; break; } if (m1[i].c < lo) { dir = -1; ic = i; break; } }
     if (ic < 0) return;
     const E = {};
     for (let k = ic + 1; k < m1.length && m1[k].t < m1[ic].t + 30 * 6e4; k++) if (dir > 0 ? m1[k].l <= hi : m1[k].h >= lo) { E.R1 = { t: m1[k].t, e: dir > 0 ? hi : lo }; break; }
@@ -34,13 +34,13 @@ for (const [sym, X] of Object.entries(D.symboles)) {
       const cout = ((spH[new Date(X.t).getUTCHours()] ?? spMed) + comm) / R, tp = X.e + dir * 2 * R; let r = null, k = idx1(X.t);
       for (; k < m1.length && m1[k].t < fin; k++) { const b = m1[k]; if (dir > 0 ? b.l <= sl : b.h >= sl) { r = -1; break; } if (dir > 0 ? b.h >= tp : b.l <= tp) { r = 2; break; } }
       if (r == null) r = (m1[Math.max(idx1(X.t), k - 1)].c - X.e) * dir / R;
-      OUT.push({ sym, t: X.t, mod: 'ORB5_' + mod, dir, R, cout: +cout.toFixed(3), be: +(r - cout).toFixed(3), sans_be: +(r - cout).toFixed(3) }); }
+      OUT.push({ sym, t: X.t, mod: 'ORB5_' + mod + suf, dir, R, cout: +cout.toFixed(3), be: +(r - cout).toFixed(3), sans_be: +(r - cout).toFixed(3) }); }
   }
   const jours = [...new Set(m1.map(b => { const d = new Date(b.t + (dst(b.t) ? 2 : 1) * 36e5); return Date.UTC(d.getUTCFullYear(), d.getUTCMonth(), d.getUTCDate()); }))];
   for (const j of jours) {
     const wd = new Date(j).getUTCDay(); if (wd === 0 || wd === 6) continue;
     const off = (dst(j + 12 * 36e5) ? 2 : 1) * 36e5, P = h => j + h * 36e5 - off; /* heure de Paris → UTC */
-    orb5(j, P);
+    orb5(j, P); orb5(j, P, 9, '_Londres');
     const A = tranche(P(1), P(8)), L = tranche(P(8), P(15.5)); if (A.length < 200 || L.length < 200) continue;
     const ah = Math.max(...A.map(b => b.h)), al = Math.min(...A.map(b => b.l)), H = ah - al; if (!(H > 0)) continue;
     const prev = d1.filter(b => b.t < P(1) - 6 * 36e5).slice(-10); if (prev.length < 10) continue;

@@ -256,10 +256,22 @@
   "capital_compte_id": "334921545452695838",
   "actifs": [
    "BTCUSD",
-   "GER40"
+   "GER40",
+   "XAUUSD"
   ],
   "risque_pct": 0.25,
   "perte_max_jour_pct": 2.5,
-  "_note": "20/12 (Pierre) : test démo de l'ORB 5 min (vidéo YouTube Olinvest « scalping M5 sur l'open de New York », entrée sur déplacement) sur le compte Capital.com « Test ORB » ; backtest 2 ans Alpine : BTC +71R (448 trades, +28R puis +43R), DAX +39R (406 trades, +38,6R puis +0,5R) ; or (+17R, 1re année perdante) et EUR/USD (−15R) exclus"
+  "_note": "20/12 (Pierre) : test démo de l'ORB 5 min (vidéo YouTube Olinvest « scalping M5 sur l'open de New York », entrée sur déplacement) sur le compte Capital.com « Test ORB » ; backtest 2 ans Alpine : BTC +71R (448 trades, +28R puis +43R), DAX +39R (406 trades, +38,6R puis +0,5R) ; or (+17R, 1re année perdante) et EUR/USD (−15R) exclus",
+  "sessions": [
+   {
+    "nom": "Londres",
+    "h": 9
+   },
+   {
+    "nom": "New York",
+    "h": 15.5
+   }
+  ],
+  "_ajout": "20/12 (Pierre) : or ajouté (backtest New York +17R / 411 trades mais 1re année −14R) et séance de Londres (ouverture 9 h Paris) sur les 3 actifs — Londres non backtestée au moment de l'ajout, test démo"
  }
 }

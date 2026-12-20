@@ -7,6 +7,7 @@
    de la 3e bougie ; stop de l'autre côté du range ; TP 2R ; fermeture à 21 h 45 Paris. Un seul essai par actif et par jour.
    Risque 0,25 % ; limite du jour −2,5 % (pertes + risque ouvert). Pas de break-even ni de sécurisation avant kill zone (non testés).
    Bougies lues sur cTrader (Alpine, lecture seule) comme le backtest ; niveaux décalés de l'écart Alpine → Capital.com à l'ordre.
+   20/12 (Pierre) : or ajouté et séance de Londres (9 h Paris) ajoutée sur les 3 actifs, en test (Londres non validée en backtest au moment de l'ajout).
    Usage : node orb/orb_live.js (boucle ~5 h 40). */
 const fs = require('fs'), path = require('path'), { execSync } = require('child_process'), SDO = require('../sdo.js');
 const C = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'execution.json'), 'utf8')).orb || {};
@@ -20,20 +21,20 @@ const jourR = t => Math.floor((t + 4 * 36e5) / 864e5);
 const dstP = t => { const y = new Date(t).getUTCFullYear(); return t >= Date.UTC(y, 2, 31 - new Date(Date.UTC(y, 2, 31)).getUTCDay(), 1) && t < Date.UTC(y, 9, 31 - new Date(Date.UTC(y, 9, 31)).getUTCDay(), 1); };
 
 /* S = état par actif { jour, fait, dir, ict } ; m1 = bougies M1 closes ; appelée à chaque nouvelle M1 close. */
-function pas(sym, S, m1) {
+function pas(sym, S, m1, H0 = 15.5, nomS = 'New York') {
   const n = m1.length; if (n < 30) return [];
   const last = m1[n - 1], d = new Date(last.t + (dstP(last.t) ? 2 : 1) * 36e5), j = Date.UTC(d.getUTCFullYear(), d.getUTCMonth(), d.getUTCDate());
   const wd = new Date(j).getUTCDay(); if (wd === 0 || wd === 6) return [];
   const off = (dstP(j + 12 * 36e5) ? 2 : 1) * 36e5, P = h => j + h * 36e5 - off;
   if (S.jour !== j) { S.jour = j; S.fait = false; S.dir = 0; S.ict = null; }
-  if (S.fait || last.t < P(15.5 + 5 / 60)) return [];
-  const R0 = m1.filter(b => b.t >= P(15.5) && b.t < P(15.5 + 5 / 60)); if (R0.length < 4) { S.fait = true; return []; }
+  if (S.fait || last.t < P(H0 + 5 / 60)) return [];
+  const R0 = m1.filter(b => b.t >= P(H0) && b.t < P(H0 + 5 / 60)); if (R0.length < 4) { S.fait = true; return []; }
   const hi = Math.max(...R0.map(b => b.h)), lo = Math.min(...R0.map(b => b.l));
   if (!S.dir) {
-    const B = m1.filter(b => b.t >= P(15.5 + 5 / 60) && b.t < P(17));
+    const B = m1.filter(b => b.t >= P(H0 + 5 / 60) && b.t < P(H0 + 1.5));
     const c = B.find(b => b.c > hi || b.c < lo);
-    if (!c) { if (last.t >= P(17) - 6e4) S.fait = true; return []; }
-    S.dir = c.c > hi ? 1 : -1; S.ict = c.t; console.log(`[orb] ${sym} cassure ${S.dir > 0 ? 'haussière' : 'baissière'} du range ${hi} / ${lo}`);
+    if (!c) { if (last.t >= P(H0 + 1.5) - 6e4) S.fait = true; return []; }
+    S.dir = c.c > hi ? 1 : -1; S.ict = c.t; console.log(`[orb] ${sym} ${nomS} : cassure ${S.dir > 0 ? 'haussière' : 'baissière'} du range ${hi} / ${lo}`);
   }
   const dir = S.dir, ic = m1.findIndex(b => b.t === S.ict); if (ic < 0) { S.fait = true; return []; }
   /* FVG dont la 3e bougie est la dernière close (ou la cassure elle-même, si elle vient de clôturer) */
@@ -42,9 +43,9 @@ function pas(sym, S, m1) {
     if (k < n - 1 && !(k <= ic && ic === n - 1)) continue; /* déjà passé : pas de rattrapage */
     S.fait = true;
     const e = last.c, sl = dir > 0 ? lo : hi, R = Math.abs(e - sl); if (!(R > 0) || (sl - e) * dir >= 0) return [];
-    return [{ sym, t: last.t, dir, e, sl, R, tp: 2, fin: P(21.75), conf: `cassure du range de 15 h 30 (${fmt(hi, sym)} / ${fmt(lo, sym)}) avec déplacement (FVG M1)` }];
+    return [{ sym, t: last.t, dir, e, sl, R, tp: 2, fin: P(H0 + 6.25), conf: `${nomS} : cassure du range de ${String(H0).replace('.5', ' h 30').replace(/^(\d+)$/, '$1 h')} (${fmt(hi, sym)} / ${fmt(lo, sym)}) avec déplacement (FVG M1)` }];
   }
-  if (n - 1 >= ic + 3) { S.fait = true; console.log(`[orb] ${sym} pas de déplacement après la cassure : pas de trade`); }
+  if (n - 1 >= ic + 3) { S.fait = true; console.log(`[orb] ${sym} ${nomS} : pas de déplacement après la cassure : pas de trade`); }
   return [];
 }
 
@@ -103,7 +104,7 @@ async function gerer(now) {
   for (const tr of [...ETAT.ouverts]) {
     const mk = await CAP.marche(tr.epic), prix = tr.dir > 0 ? mk.bid : mk.offer; let sortie = null, pourquoi = '';
     if (!vivants.has(tr.dealId)) { sortie = tr.dir * (prix - tr.tp) >= -0.3 * tr.R ? tr.tp : tr.sl; pourquoi = sortie === tr.tp ? 'objectif atteint' : 'stop touché'; }
-    else if (now >= tr.fin) { try { await CAP.fermer(tr.dealId); sortie = prix; pourquoi = 'fermeture de fin de séance (21 h 45 Paris)'; } catch (e) { console.error('[orb] fermeture', e.message); } }
+    else if (now >= tr.fin) { try { await CAP.fermer(tr.dealId); sortie = prix; pourquoi = 'fermeture de fin de séance (6 h 15 après l\'ouverture)'; } catch (e) { console.error('[orb] fermeture', e.message); } }
     if (sortie == null) continue;
     const r = tr.dir * (sortie - tr.e) / tr.R; JOURNAL.push({ ...tr, clos: now, sortie, r: +r.toFixed(2), usd: +(r * tr.risque).toFixed(2) }); ETAT.ouverts = ETAT.ouverts.filter(x => x !== tr);
     let solde = ''; try { solde = ` · solde ${(await CAP.compte()).solde.toFixed(0)} $`; } catch (e) { }
@@ -119,7 +120,7 @@ async function gerer(now) {
   if (!CAP.ready()) { console.log('secrets Capital.com manquants'); return; }
   const acc = await CAP.compte(); console.log(`[orb] compte ${acc.id} · solde ${acc.solde} · démo ${CAP.estDemo()}`);
   if (String(acc.id) !== String(C.capital_compte_id) || !CAP.estDemo()) { await tg(`⛔ Démarrage refusé : compte actif ${acc.id}, attendu « Test ORB » ${C.capital_compte_id}.`); return; }
-  if (!ETAT.annonce_demarrage) { ETAT.annonce_demarrage = Date.now(); await tg(`Module démarré (solde ${acc.solde.toFixed(0)} $).\n${C.actifs.join(', ')} · range de la bougie M5 de 15 h 30 (Paris), cassure en M1 avec déplacement (FVG) · stop de l'autre côté du range · TP 2R · risque ${C.risque_pct} % · fermeture 21 h 45.`); sauver('démarrage'); }
+  if (!ETAT.annonce_demarrage) { ETAT.annonce_demarrage = Date.now(); await tg(`Module démarré (solde ${acc.solde.toFixed(0)} $).\n${C.actifs.join(', ')} · range de la 1re bougie M5 de chaque séance (${(C.sessions || []).map(x => x.nom + ' ' + x.h + ' h').join(', ')}, heure de Paris), cassure en M1 avec déplacement (FVG) · stop de l'autre côté du range · TP 2R · risque ${C.risque_pct} % · fermeture 6 h 15 après l'ouverture.`); sauver('démarrage'); }
   let derniere = 0;
   while (Date.now() - DEBUT < DUREE) {
     const now = Date.now();
@@ -127,8 +128,8 @@ async function gerer(now) {
       await gerer(now);
       const m = Math.floor(now / 6e4) * 6e4; /* une analyse par bougie M1 close, 8 s après la clôture */
       if (m !== derniere && now - m >= 8e3) { derniere = m;
-        for (const sym of C.actifs) { try { const D = await charger(sym, now); if (!D) continue; const S = ETAT.S[sym] = ETAT.S[sym] || {};
-            for (const s of pas(sym, S, D.B)) await entrer(s, now); } catch (e) { console.error('[orb]', sym, e.message); } } }
+        for (const sym of C.actifs) { try { const D = await charger(sym, now); if (!D) continue; for (const se of (C.sessions || [{ nom: 'New York', h: 15.5 }])) { const S = ETAT.S[sym + '|' + se.nom] = ETAT.S[sym + '|' + se.nom] || {};
+            for (const s of pas(sym, S, D.B, se.h, se.nom)) await entrer(s, now); } } catch (e) { console.error('[orb]', sym, e.message); } } }
     } catch (e) { console.error('[orb]', e.message); }
     await sleep(5000);
   }
