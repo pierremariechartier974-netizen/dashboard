@@ -1,27 +1,22 @@
 {
- "le": 1797797769201,
+ "le": 1797800478687,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 1.22,
+   "pic_couverture": 0.98,
    "reference": "7 j",
-   "titres_6h": 21,
-   "titres_24h": 79,
-   "escalade": 29,
-   "apaisement": 5,
-   "ton": 0.49,
+   "titres_6h": 17,
+   "titres_24h": 76,
+   "escalade": 23,
+   "apaisement": 2,
+   "ton": 0.5,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Drone Strike Hits Oil Tanker In Iraqi Waters; Second Vessel Also Affected - The Times of India",
-     "source": "The Times of India",
-     "date": "Sun, 20 Dec 2026 20:03:02 GMT"
-    },
-    {
-     "titre": "Rubio says Hormuz energy flows back to 80%, with only Iranian oil blocked - Social News XYZ",
-     "source": "Social News XYZ",
-     "date": "Sun, 20 Dec 2026 19:41:15 GMT"
+     "titre": "Who is Iran’s new oil minister, Hamid Bovard? - Al Jazeera",
+     "source": "Al Jazeera",
+     "date": "Sun, 20 Dec 2026 20:19:28 GMT"
     },
     {
      "titre": "Hormuz shipping risks test India’s oil supply routes - https://www.newsage.in/",
@@ -32,76 +27,60 @@
      "titre": "Iran reports explosions on two oil tankers in Strait of Hormuz - Apa.az",
      "source": "Apa.az",
      "date": "Sun, 20 Dec 2026 18:08:00 GMT"
+    },
+    {
+     "titre": "Drone strike halts oil pumping in Basra as IRGC reports tanker blasts in the Strait of Hormuz - Euronews.com",
+     "source": "Euronews.com",
+     "date": "Sun, 20 Dec 2026 18:04:32 GMT"
     }
    ],
    "source": "Google News"
   },
   "XAUUSD": {
    "nom": "Or",
-   "niveau": "élevé",
-   "pic_couverture": 2.16,
+   "niveau": "normal",
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 18,
-   "titres_24h": 55,
-   "escalade": 12,
-   "apaisement": 2,
-   "ton": 0.31,
-   "sens_probable": 1,
-   "titres": [
-    {
-     "titre": "Paralympic champion Maksym Popov killed in Russian strike on Zaporizhzhia - UkrMedia News",
-     "source": "UkrMedia News",
-     "date": "Sun, 20 Dec 2026 18:40:38 GMT"
-    },
-    {
-     "titre": "Opinion: Trump vies for a gold medal in wasteful spending - The Gazette",
-     "source": "The Gazette",
-     "date": "Sun, 20 Dec 2026 18:31:00 GMT"
-    },
-    {
-     "titre": "3 UK Stocks Linked to the £271.7b Nuclear Cleanup Bill: Costain, Babcock, Renew - JournalArta",
-     "source": "JournalArta",
-     "date": "Sun, 20 Dec 2026 18:27:52 GMT"
-    },
-    {
-     "titre": "China’s coal imports from Australia and Russia fall in November from recent highs - Mining.com",
-     "source": "Mining.com",
-     "date": "Sun, 20 Dec 2026 18:14:45 GMT"
-    }
-   ],
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
+   "sens_probable": 0,
+   "titres": [],
    "source": "Google News"
   },
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.18,
+   "pic_couverture": 1.24,
    "reference": "7 j",
-   "titres_6h": 40,
-   "titres_24h": 89,
-   "escalade": 47,
-   "apaisement": 13,
-   "ton": 0.45,
+   "titres_6h": 42,
+   "titres_24h": 90,
+   "escalade": 45,
+   "apaisement": 15,
+   "ton": 0.41,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Trump LEAKS Ukraine War Secrets To Putin? NATO Allies BLOCK Intel From U.S. In Huge Revolt - The Times of India",
-     "source": "The Times of India",
-     "date": "Sun, 20 Dec 2026 20:04:02 GMT"
+     "titre": "U.S. Senate fails to pass national defense bill, stalling Ukraine funding - The Kyiv Independent",
+     "source": "The Kyiv Independent",
+     "date": "Sun, 20 Dec 2026 20:48:04 GMT"
     },
     {
-     "titre": "Ukraine says new strikes on Crimean Bridge fully halt transport - DW.com",
-     "source": "DW.com",
-     "date": "Sun, 20 Dec 2026 19:22:22 GMT"
+     "titre": "Russia kills 4 in Ukraine as Kyiv attacks Crimea’s Kerch Bridge - South China Morning Post",
+     "source": "South China Morning Post",
+     "date": "Sun, 20 Dec 2026 20:36:16 GMT"
     },
     {
-     "titre": "Ukrainian ambassador to UK resigns amid crisis of Zelensky regime - World Socialist Web Site",
-     "source": "World Socialist Web Site",
-     "date": "Sun, 20 Dec 2026 19:15:30 GMT"
+     "titre": "Ukraine attempted 1st ballistic missile attack on Moscow, says Russian military official - Anadolu Ajansı",
+     "source": "Anadolu Ajansı",
+     "date": "Sun, 20 Dec 2026 20:21:08 GMT"
     },
     {
-     "titre": "Pope Leo calls for Ukraine war truce in his annual Christmas address - News24",
-     "source": "News24",
-     "date": "Sun, 20 Dec 2026 18:45:07 GMT"
+     "titre": "Ukraine's scam call empire thrives amid war and graft: report - The Standard (HK)",
+     "source": "The Standard (HK)",
+     "date": "Sun, 20 Dec 2026 20:16:45 GMT"
     }
    ],
    "source": "Google News"
@@ -112,12 +91,17 @@
    "pic_couverture": 1.58,
    "reference": "7 j",
    "titres_6h": 15,
-   "titres_24h": 55,
-   "escalade": 5,
+   "titres_24h": 53,
+   "escalade": 6,
    "apaisement": 2,
-   "ton": 0.11,
+   "ton": 0.16,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Europe hides Ukraine strike plans from US as Russia threatens NATO factories over Crimea - Bankingnews",
+     "source": "Bankingnews",
+     "date": "Sun, 20 Dec 2026 19:29:03 GMT"
+    },
     {
      "titre": "Biden says world faces nuclear 'Armageddon' as Putin 'isn't joking' about attack - The Sun",
      "source": "The Sun",
@@ -127,11 +111,6 @@
      "titre": "Ukrainian ambassador to UK resigns amid crisis of Zelensky regime - World Socialist Web Site",
      "source": "World Socialist Web Site",
      "date": "Sun, 20 Dec 2026 19:15:30 GMT"
-    },
-    {
-     "titre": "Lifting housing sector out of a slump - The Financial Express",
-     "source": "The Financial Express",
-     "date": "Sun, 20 Dec 2026 18:24:35 GMT"
     },
     {
      "titre": "WSJ: European intelligence agencies are keeping plans for Ukrainian strikes secret from the U.S - LIGA.net",
@@ -158,15 +137,20 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 1.19,
+   "pic_couverture": 1.08,
    "reference": "7 j",
-   "titres_6h": 10,
+   "titres_6h": 9,
    "titres_24h": 62,
-   "escalade": 15,
-   "apaisement": 3,
-   "ton": 0.38,
+   "escalade": 13,
+   "apaisement": 2,
+   "ton": 0.39,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Lutnick Wants Kill Switch in AI Chips Bound for China - TechnoSports Media Group",
+     "source": "TechnoSports Media Group",
+     "date": "Sun, 20 Dec 2026 20:54:53 GMT"
+    },
     {
      "titre": "EU, UK set to delay post-Brexit EV trade deal, averting January tariff hit - Automotive News",
      "source": "Automotive News",
@@ -181,11 +165,6 @@
      "titre": "Cyber Attacks Australia: Home Affairs Hit. Who Is Responsible, and How Can Canberra Respond? - Diplomacy and Law",
      "source": "Diplomacy and Law",
      "date": "Sun, 20 Dec 2026 19:04:51 GMT"
-    },
-    {
-     "titre": "National security analyst examines Iran’s efforts to evade sanctions - WJLA",
-     "source": "WJLA",
-     "date": "Sun, 20 Dec 2026 18:55:11 GMT"
     }
    ],
    "source": "Google News"
@@ -193,10 +172,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797195364341,
-    "c6": 8
-   },
    {
     "t": 1797198067154,
     "c6": 8
@@ -1140,13 +1115,13 @@
    {
     "t": 1797797769201,
     "c6": 21
+   },
+   {
+    "t": 1797800478687,
+    "c6": 17
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797195364341,
-    "c6": 18
-   },
    {
     "t": 1797198067154,
     "c6": 0
@@ -2090,13 +2065,13 @@
    {
     "t": 1797797769201,
     "c6": 18
+   },
+   {
+    "t": 1797800478687,
+    "c6": 0
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797195364341,
-    "c6": 20
-   },
    {
     "t": 1797198067154,
     "c6": 21
@@ -3040,13 +3015,13 @@
    {
     "t": 1797797769201,
     "c6": 40
+   },
+   {
+    "t": 1797800478687,
+    "c6": 42
    }
   ],
   "GER40": [
-   {
-    "t": 1797195364341,
-    "c6": 11
-   },
    {
     "t": 1797198067154,
     "c6": 11
@@ -3990,13 +3965,13 @@
    {
     "t": 1797797769201,
     "c6": 15
+   },
+   {
+    "t": 1797800478687,
+    "c6": 15
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797195364341,
-    "c6": 18
-   },
    {
     "t": 1797198067154,
     "c6": 17
@@ -4940,13 +4915,13 @@
    {
     "t": 1797797769201,
     "c6": 0
+   },
+   {
+    "t": 1797800478687,
+    "c6": 0
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797195364341,
-    "c6": 7
-   },
    {
     "t": 1797198067154,
     "c6": 7
@@ -5890,6 +5865,10 @@
    {
     "t": 1797797769201,
     "c6": 10
+   },
+   {
+    "t": 1797800478687,
+    "c6": 9
    }
   ]
  }
