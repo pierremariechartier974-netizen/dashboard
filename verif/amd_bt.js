@@ -8,14 +8,14 @@
      trade seulement si l'objectif est à ≥ 1,5R ; break-even à 1R (variante sans BE notée aussi) ; fermeture à 21 h 45 Paris.
    Usage : SERRE=0.5 node verif/amd_bt.js /tmp/ct.json → /tmp/amd.json */
 const fs = require('fs');
-const D = JSON.parse(fs.readFileSync(process.argv[2], 'utf8')), SERRE = +(process.env.SERRE || 0.5), OUT = [];
+const D = JSON.parse(fs.readFileSync(process.argv[2], 'utf8')), SERRE = +(process.env.SERRE || 0.5), OUT = [], BOX = {};
 const agr = (B, ms, dec = 0) => { const o = []; for (const b of B) { const k = Math.floor((b.t + dec) / ms) * ms - dec, Z = o[o.length - 1]; if (Z && Z.t === k) { Z.h = Math.max(Z.h, b.h); Z.l = Math.min(Z.l, b.l); Z.c = b.c; } else o.push({ t: k, o: b.o, h: b.h, l: b.l, c: b.c }); } return o; };
 const dst = t => { const y = new Date(t).getUTCFullYear(); return t >= Date.UTC(y, 2, 31 - new Date(Date.UTC(y, 2, 31)).getUTCDay(), 1) && t < Date.UTC(y, 9, 31 - new Date(Date.UTC(y, 9, 31)).getUTCDay(), 1); };
 for (const [sym, X] of Object.entries(D.symboles)) {
   const m1 = X.m1.map(x => ({ t: x[0], o: x[1], h: x[2], l: x[3], c: x[4] })), spH = X.spread || {}, info = X.info || {};
   const spV = Object.values(spH).sort((a, b) => a - b), spMed = spV.length ? spV[spV.length >> 1] : 0;
   const comm = info.preciseTradingCommissionRate ? 2 * info.preciseTradingCommissionRate / 1e8 / (info.lot || 1) : 0;
-  const d1 = agr(m1, 864e5, 2 * 36e5);
+  const d1 = agr(m1, 864e5, 2 * 36e5); BOX[sym] = d1.map(b => [b.t, b.h, b.l]); /* « box » du jour = plus haut / plus bas de la veille (vidéo Box Theory) */
   const idx1 = t => { let a = 0, z = m1.length; while (a < z) { const m = (a + z) >> 1; if (m1[m].t < t) a = m + 1; else z = m; } return a; };
   const tranche = (a, b) => m1.slice(idx1(a), idx1(b));
   /* ORB 5 min (vidéo « scalping M5 sur l'open de New York ») : range = bougie M5 de 15 h 30 ; clôture M1 hors du range (avant 17 h) ;
@@ -70,4 +70,4 @@ for (const [sym, X] of Object.entries(D.symboles)) {
   }
   console.error(`${sym} : ${OUT.filter(x => x.sym === sym).length} trades`);
 }
-fs.writeFileSync('/tmp/amd.json', JSON.stringify(OUT));
+fs.writeFileSync('/tmp/amd.json', JSON.stringify({ trades: OUT, box: BOX }));
