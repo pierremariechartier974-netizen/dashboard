@@ -1,37 +1,37 @@
 {
- "le": 1797807659828,
+ "le": 1797810402765,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.86,
+   "pic_couverture": 0.8,
    "reference": "7 j",
-   "titres_6h": 15,
-   "titres_24h": 78,
-   "escalade": 23,
+   "titres_6h": 14,
+   "titres_24h": 81,
+   "escalade": 17,
    "apaisement": 2,
-   "ton": 0.53,
+   "ton": 0.41,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Today's fuel prices (December 21): World oil prices are likely to rise. - Vietnam.vn",
+     "source": "Vietnam.vn",
+     "date": "Sun, 20 Dec 2026 23:36:47 GMT"
+    },
     {
      "titre": "Oil Tankers Hit By Drone In Iraq's Basra As Ship Attacks Intensify Near Strait Of Hormuz - Times Now",
      "source": "Times Now",
      "date": "Sun, 20 Dec 2026 22:48:44 GMT"
     },
     {
-     "titre": "Four oil tankers hit by explosions in Strait of Hormuz, Iran says - Qazinform",
-     "source": "Qazinform",
-     "date": "Sun, 20 Dec 2026 21:23:55 GMT"
+     "titre": "How the Hormuz Crisis Is Redrawing India's Energy Map - Crude Oil Prices Today | OilPrice.com",
+     "source": "Crude Oil Prices Today | OilPrice.com",
+     "date": "Sun, 20 Dec 2026 22:00:00 GMT"
     },
     {
-     "titre": "Who is Iran’s new oil minister, Hamid Bovard? - Al Jazeera",
-     "source": "Al Jazeera",
-     "date": "Sun, 20 Dec 2026 20:28:58 GMT"
-    },
-    {
-     "titre": "Drone Strike Hits Oil Tanker In Iraqi Waters; Second Vessel Also Affected - The Times of India",
-     "source": "The Times of India",
-     "date": "Sun, 20 Dec 2026 20:03:02 GMT"
+     "titre": "Iranian army says another oil tanker caught fire after striking naval mine east of Strait of Hormuz - Anadolu Ajansı",
+     "source": "Anadolu Ajansı",
+     "date": "Sun, 20 Dec 2026 21:36:25 GMT"
     }
    ],
    "source": "Google News"
@@ -42,10 +42,10 @@
    "pic_couverture": 1.2,
    "reference": "7 j",
    "titres_6h": 10,
-   "titres_24h": 56,
-   "escalade": 9,
-   "apaisement": 2,
-   "ton": 0.23,
+   "titres_24h": 57,
+   "escalade": 10,
+   "apaisement": 1,
+   "ton": 0.3,
    "sens_probable": 0,
    "titres": [
     {
@@ -74,13 +74,13 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.79,
+   "pic_couverture": 0.67,
    "reference": "7 j",
-   "titres_6h": 27,
+   "titres_6h": 23,
    "titres_24h": 91,
    "escalade": 42,
-   "apaisement": 13,
-   "ton": 0.42,
+   "apaisement": 11,
+   "ton": 0.48,
    "sens_probable": 0,
    "titres": [
     {
@@ -94,14 +94,14 @@
      "date": "Sun, 20 Dec 2026 21:32:00 GMT"
     },
     {
+     "titre": "NATO jets scrambled after Putin blitz as Kremlin downplays hopes of talks - The Sun",
+     "source": "The Sun",
+     "date": "Sun, 20 Dec 2026 21:08:00 GMT"
+    },
+    {
      "titre": "U.S. Senate fails to pass national defense bill, stalling Ukraine funding - The Kyiv Independent",
      "source": "The Kyiv Independent",
      "date": "Sun, 20 Dec 2026 20:48:04 GMT"
-    },
-    {
-     "titre": "Russia kills 4 in Ukraine as Kyiv attacks Crimea’s Kerch Bridge - South China Morning Post",
-     "source": "South China Morning Post",
-     "date": "Sun, 20 Dec 2026 20:36:16 GMT"
     }
    ],
    "source": "Google News"
@@ -109,33 +109,59 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 1.06,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 10,
+   "titres_24h": 55,
+   "escalade": 6,
+   "apaisement": 2,
+   "ton": 0.17,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Europe’s economic crisis: beyond the numbers, the question of the model - Nuovo Giornale Nazionale",
+     "source": "Nuovo Giornale Nazionale",
+     "date": "Sun, 20 Dec 2026 23:21:05 GMT"
+    },
+    {
+     "titre": "European Parliament Report Warns EU Could Collapse by 2040 - 조선일보",
+     "source": "조선일보",
+     "date": "Sun, 20 Dec 2026 22:54:17 GMT"
+    },
+    {
+     "titre": "Jay in Kyiv (@jayinkyiv): \"Russia's fuel crisis has now spread to diesel, the foundation of the Russian economy.\" - Substack",
+     "source": "Substack",
+     "date": "Sun, 20 Dec 2026 21:20:16 GMT"
+    },
+    {
+     "titre": "Iran Closes Government Offices Nationwide Tuesday to Conserve Energy - ClashReport",
+     "source": "ClashReport",
+     "date": "Sun, 20 Dec 2026 20:51:00 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.86,
+   "pic_couverture": 1.24,
    "reference": "7 j",
-   "titres_6h": 20,
-   "titres_24h": 93,
-   "escalade": 8,
-   "apaisement": 2,
-   "ton": 0.12,
+   "titres_6h": 29,
+   "titres_24h": 97,
+   "escalade": 11,
+   "apaisement": 0,
+   "ton": 0.19,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Top Weekly Crypto News: XRP Heads to Italy’s Main Stock Exchange, Trezor Data Leak Exposes 114,133 Customers, Zcash Activates Post-Quantum Upgrade - Cryptonews.net",
-     "source": "Cryptonews.net",
-     "date": "Sun, 20 Dec 2026 22:49:35 GMT"
+     "titre": "Arizona Revives Bill to Allow Up to 10% of Public Funds to Be Invested in Bitcoin - bloomingbit",
+     "source": "bloomingbit",
+     "date": "Sun, 20 Dec 2026 23:18:49 GMT"
+    },
+    {
+     "titre": "Polymarket Gives XRP Price Just 14% Odds of Hitting $2 Before 2028 - Bitcoin News",
+     "source": "Bitcoin News",
+     "date": "Sun, 20 Dec 2026 23:10:55 GMT"
     },
     {
      "titre": "U.S. Senate confirms SEC, CFTC nominees who will have say over crypto rules - CoinDesk",
@@ -146,11 +172,6 @@
      "titre": "US Senate Confirms 4 SEC, CFTC Commissioners, Advancing Crypto and Prediction-Market Rulemaking - bloomingbit",
      "source": "bloomingbit",
      "date": "Sun, 20 Dec 2026 22:17:43 GMT"
-    },
-    {
-     "titre": "Senate confirms two SEC and two CFTC commissioners, restoring Democratic seats - Crypto Briefing",
-     "source": "Crypto Briefing",
-     "date": "Sun, 20 Dec 2026 22:05:16 GMT"
     }
    ],
    "source": "Google News"
@@ -158,34 +179,34 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 1.07,
+   "pic_couverture": 0.83,
    "reference": "7 j",
-   "titres_6h": 9,
-   "titres_24h": 61,
+   "titres_6h": 7,
+   "titres_24h": 62,
    "escalade": 7,
-   "apaisement": 2,
-   "ton": 0.22,
+   "apaisement": 4,
+   "ton": 0.15,
    "sens_probable": 0,
    "titres": [
-    {
-     "titre": "Opinion | 2026 has exposed America as a giant with feet of clay - South China Morning Post",
-     "source": "South China Morning Post",
-     "date": "Sun, 20 Dec 2026 21:30:05 GMT"
-    },
     {
      "titre": "Behind China's renewed push to turn geopolitical turmoil into yuan gains - Japan Today",
      "source": "Japan Today",
      "date": "Sun, 20 Dec 2026 21:00:00 GMT"
     },
     {
-     "titre": "Lutnick Wants Kill Switch in AI Chips Bound for China - TechnoSports Media Group",
-     "source": "TechnoSports Media Group",
-     "date": "Sun, 20 Dec 2026 20:54:53 GMT"
+     "titre": "U.S. Adds Korean Semiconductor Distributor to Export Control List - 조선일보",
+     "source": "조선일보",
+     "date": "Sun, 20 Dec 2026 20:53:01 GMT"
     },
     {
      "titre": "EU, UK set to delay post-Brexit EV trade deal, averting January tariff hit - Automotive News",
      "source": "Automotive News",
      "date": "Sun, 20 Dec 2026 20:07:00 GMT"
+    },
+    {
+     "titre": "Donald Trump - Latest news, photos and analysis of the former US President - The Mirror - Page 219 - The Mirror",
+     "source": "The Mirror",
+     "date": "Sun, 20 Dec 2026 20:03:43 GMT"
     }
    ],
    "source": "Google News"
@@ -193,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797203464138,
-    "c6": 0
-   },
    {
     "t": 1797206178860,
     "c6": 3
@@ -1144,13 +1161,13 @@
    {
     "t": 1797807659828,
     "c6": 15
+   },
+   {
+    "t": 1797810402765,
+    "c6": 14
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797203464138,
-    "c6": 13
-   },
    {
     "t": 1797206178860,
     "c6": 10
@@ -2098,13 +2115,13 @@
    {
     "t": 1797807659828,
     "c6": 10
+   },
+   {
+    "t": 1797810402765,
+    "c6": 10
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797203464138,
-    "c6": 25
-   },
    {
     "t": 1797206178860,
     "c6": 24
@@ -3052,13 +3069,13 @@
    {
     "t": 1797807659828,
     "c6": 27
+   },
+   {
+    "t": 1797810402765,
+    "c6": 23
    }
   ],
   "GER40": [
-   {
-    "t": 1797203464138,
-    "c6": 12
-   },
    {
     "t": 1797206178860,
     "c6": 10
@@ -4006,13 +4023,13 @@
    {
     "t": 1797807659828,
     "c6": 0
+   },
+   {
+    "t": 1797810402765,
+    "c6": 10
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797203464138,
-    "c6": 15
-   },
    {
     "t": 1797206178860,
     "c6": 14
@@ -4960,13 +4977,13 @@
    {
     "t": 1797807659828,
     "c6": 20
+   },
+   {
+    "t": 1797810402765,
+    "c6": 29
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797203464138,
-    "c6": 9
-   },
    {
     "t": 1797206178860,
     "c6": 7
@@ -5914,6 +5931,10 @@
    {
     "t": 1797807659828,
     "c6": 9
+   },
+   {
+    "t": 1797810402765,
+    "c6": 7
    }
   ]
  }
