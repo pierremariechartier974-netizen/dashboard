@@ -1,5 +1,5 @@
 {
- "le": 1797726365614,
+ "le": 1797729067495,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
@@ -8,11 +8,16 @@
    "reference": "7 j",
    "titres_6h": 7,
    "titres_24h": 97,
-   "escalade": 18,
+   "escalade": 17,
    "apaisement": 3,
    "ton": 0.52,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Two More Oil Tankers Reportedly Catch Fire In Strait Of Hormuz, IRGC Claims - The Times of India",
+     "source": "The Times of India",
+     "date": "Sun, 20 Dec 2026 01:00:02 GMT"
+    },
     {
      "titre": "Ukraine's forces strike one of Russia's largest oil refineries in the south – Rubryka - Rubryka",
      "source": "Rubryka",
@@ -27,11 +32,6 @@
      "titre": "Two more oil tankers rocked by explosions in Hormuz | Middle East News - Yeni Safak English",
      "source": "Yeni Safak English",
      "date": "Sat, 19 Dec 2026 20:12:04 GMT"
-    },
-    {
-     "titre": "Iran's IRGC warns of \"greater seriousness\" against vessels involved in STS oil transfer in Hormuz Strait - Macau Business",
-     "source": "Macau Business",
-     "date": "Sat, 19 Dec 2026 19:42:54 GMT"
     }
    ],
    "source": "Google News"
@@ -42,16 +42,21 @@
    "pic_couverture": 0.9,
    "reference": "7 j",
    "titres_6h": 8,
-   "titres_24h": 45,
-   "escalade": 8,
+   "titres_24h": 42,
+   "escalade": 9,
    "apaisement": 1,
-   "ton": 0.41,
+   "ton": 0.47,
    "sens_probable": 0,
    "titres": [
     {
+     "titre": "Gold More Than Tripled Since January 2016. $10,000 in Franco-Nevada, a Gold Company That Never Digs a Mine, Grew to About $60,000 - 24/7 Wall St.",
+     "source": "24/7 Wall St.",
+     "date": "Sun, 20 Dec 2026 00:13:00 GMT"
+    },
+    {
      "titre": "Ports, gold and power: Inside the UAE’s expanding role in Africa - Hiiraan Online",
      "source": "Hiiraan Online",
-     "date": "Sat, 19 Dec 2026 22:45:05 GMT"
+     "date": "Sat, 19 Dec 2026 23:02:02 GMT"
     },
     {
      "titre": "Trump's decision to start Iran war to be probed by Senate Democrats (CL1:COM) - Seeking Alpha",
@@ -62,11 +67,6 @@
      "titre": "US Caps Tariffs on Indonesian Exports at 18% in New Deal - JournalArta",
      "source": "JournalArta",
      "date": "Sat, 19 Dec 2026 21:55:26 GMT"
-    },
-    {
-     "titre": "Ukrainian boxer Oleksandr Khyzhniak defended his WBA Gold International title - Українські Національні Новини (УНН)",
-     "source": "Українські Національні Новини (УНН)",
-     "date": "Sat, 19 Dec 2026 21:08:56 GMT"
     }
    ],
    "source": "Google News"
@@ -74,69 +74,48 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.94,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 32,
-   "titres_24h": 96,
-   "escalade": 40,
-   "apaisement": 2,
-   "ton": 0.58,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Russia's 'everywhere war' includes over 400 incidents in Europe this year, think tank says - Fortune",
-     "source": "Fortune",
-     "date": "Sat, 19 Dec 2026 23:55:00 GMT"
-    },
-    {
-     "titre": "Metro Atlanta man helps Ukrainian prisoners return from Russia - FOX 5 Atlanta",
-     "source": "FOX 5 Atlanta",
-     "date": "Sat, 19 Dec 2026 23:32:16 GMT"
-    },
-    {
-     "titre": "NATO jets scrambled after Putin blitz as Kremlin downplays hopes of talks - The Sun",
-     "source": "The Sun",
-     "date": "Sat, 19 Dec 2026 23:26:00 GMT"
-    },
-    {
-     "titre": "Ukraine News Today: Breaking Updates & Live Coverage - December 20, 2026 from Kyiv Post - Kyiv Post",
-     "source": "Kyiv Post",
-     "date": "Sat, 19 Dec 2026 23:03:36 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.7,
+   "pic_couverture": 0.5,
    "reference": "7 j",
-   "titres_6h": 7,
-   "titres_24h": 50,
-   "escalade": 10,
+   "titres_6h": 5,
+   "titres_24h": 47,
+   "escalade": 9,
    "apaisement": 0,
-   "ton": 0.38,
+   "ton": 0.39,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Germany May Need 50 New Power Plants to Keep the Lights On - Yahoo Finance",
+     "source": "Yahoo Finance",
+     "date": "Sun, 20 Dec 2026 00:00:00 GMT"
+    },
     {
      "titre": "Rep. Tlaib Blasts Trump Administration For Ending Sudanese Immigrants’ Protected Status Amid Ongoing Civil War — Says Claiming It Is “Safe To Return” Is “Despicable” As War Has Killed Over 150,000, Displaced Millions And Created World’s Largest Hung - NewsBreak: Local News & Alerts",
      "source": "NewsBreak: Local News & Alerts",
      "date": "Sat, 19 Dec 2026 22:00:03 GMT"
     },
     {
-     "titre": "Kyiv's 16-meter Christmas tree glows on, with its own generator, as Ukrainians seek festive cheer - DW.com",
-     "source": "DW.com",
-     "date": "Sat, 19 Dec 2026 21:00:26 GMT"
-    },
-    {
-     "titre": "Europe warns of the risk of a confrontation with Russia, amid sabotage and fears that Moscow is testing NATO members’ solidarity (The Guardian) - Informat.ro",
-     "source": "Informat.ro",
-     "date": "Sat, 19 Dec 2026 20:39:14 GMT"
-    },
-    {
      "titre": "Iran War Could Usher in a New Energy World Order - The New York Times",
      "source": "The New York Times",
      "date": "Sat, 19 Dec 2026 20:26:52 GMT"
+    },
+    {
+     "titre": "NYT: The US considers Russia responsible for the explosions at the Serbian factory - LIGA.net",
+     "source": "LIGA.net",
+     "date": "Sat, 19 Dec 2026 19:58:00 GMT"
     }
    ],
    "source": "Google News"
@@ -144,15 +123,20 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.71,
+   "pic_couverture": 0.54,
    "reference": "7 j",
-   "titres_6h": 17,
-   "titres_24h": 99,
-   "escalade": 3,
+   "titres_6h": 13,
+   "titres_24h": 98,
+   "escalade": 4,
    "apaisement": 0,
-   "ton": 0.09,
+   "ton": 0.11,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Binance and Bybit block KuCoin transactions after EU’s 22nd Russia sanctions package - Crypto Briefing",
+     "source": "Crypto Briefing",
+     "date": "Sun, 20 Dec 2026 00:53:44 GMT"
+    },
     {
      "titre": "Grok Predicts Cardano ADA Rally to $4.75 by 2027 - Cryptonews",
      "source": "Cryptonews",
@@ -167,11 +151,6 @@
      "titre": "Bitcoin price forecast: AI security risks, ETF outflows and Fed threaten recovery - www.equiti.com",
      "source": "www.equiti.com",
      "date": "Sat, 19 Dec 2026 21:07:33 GMT"
-    },
-    {
-     "titre": "Bitcoin Buy Wall Amid ETF Outflows - Briefs Finance",
-     "source": "Briefs Finance",
-     "date": "Sat, 19 Dec 2026 21:00:00 GMT"
     }
    ],
    "source": "Google News"
@@ -179,15 +158,20 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.47,
+   "pic_couverture": 0.59,
    "reference": "7 j",
-   "titres_6h": 4,
-   "titres_24h": 44,
-   "escalade": 6,
+   "titres_6h": 5,
+   "titres_24h": 45,
+   "escalade": 5,
    "apaisement": 0,
-   "ton": 0.75,
+   "ton": 0.62,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "What will US-China relations be like in 2027? - Vietnam.vn",
+     "source": "Vietnam.vn",
+     "date": "Sun, 20 Dec 2026 01:07:56 GMT"
+    },
     {
      "titre": "US-China Auto Trade War: How Washington's Chinese Car Ban Could Reshape Global Markets - Modern Diplomacy",
      "source": "Modern Diplomacy",
@@ -202,11 +186,6 @@
      "titre": "Iran relies on gold for trade amid US sanctions - Chosunbiz",
      "source": "Chosunbiz",
      "date": "Sat, 19 Dec 2026 21:00:00 GMT"
-    },
-    {
-     "titre": "Chinese Embassy in Cuba: “Sunlight cannot be blockaded” - Friends of Socialist China",
-     "source": "Friends of Socialist China",
-     "date": "Sat, 19 Dec 2026 20:06:11 GMT"
     }
    ],
    "source": "Google News"
@@ -214,10 +193,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797122459269,
-    "c6": 6
-   },
    {
     "t": 1797125159756,
     "c6": 6
@@ -1165,13 +1140,13 @@
    {
     "t": 1797726365614,
     "c6": 7
+   },
+   {
+    "t": 1797729067495,
+    "c6": 7
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797122459269,
-    "c6": 6
-   },
    {
     "t": 1797125159756,
     "c6": 5
@@ -2119,13 +2094,13 @@
    {
     "t": 1797726365614,
     "c6": 8
+   },
+   {
+    "t": 1797729067495,
+    "c6": 8
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797122459269,
-    "c6": 21
-   },
    {
     "t": 1797125159756,
     "c6": 19
@@ -3073,13 +3048,13 @@
    {
     "t": 1797726365614,
     "c6": 32
+   },
+   {
+    "t": 1797729067495,
+    "c6": 0
    }
   ],
   "GER40": [
-   {
-    "t": 1797122459269,
-    "c6": 9
-   },
    {
     "t": 1797125159756,
     "c6": 8
@@ -4027,13 +4002,13 @@
    {
     "t": 1797726365614,
     "c6": 7
+   },
+   {
+    "t": 1797729067495,
+    "c6": 5
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797122459269,
-    "c6": 11
-   },
    {
     "t": 1797125159756,
     "c6": 13
@@ -4981,13 +4956,13 @@
    {
     "t": 1797726365614,
     "c6": 17
+   },
+   {
+    "t": 1797729067495,
+    "c6": 13
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797122459269,
-    "c6": 6
-   },
    {
     "t": 1797125159756,
     "c6": 5
@@ -5935,6 +5910,10 @@
    {
     "t": 1797726365614,
     "c6": 4
+   },
+   {
+    "t": 1797729067495,
+    "c6": 5
    }
   ]
  }
