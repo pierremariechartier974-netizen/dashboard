@@ -40,7 +40,7 @@ for (const [sym, X] of Object.entries(D.symboles)) {
   for (const j of jours) {
     const wd = new Date(j).getUTCDay(); if (wd === 0 || wd === 6) continue;
     const off = (dst(j + 12 * 36e5) ? 2 : 1) * 36e5, P = h => j + h * 36e5 - off; /* heure de Paris → UTC */
-    orb5(j, P); orb5(j, P, 9, '_Londres');
+    orb5(j, P); orb5(j, P, 9, '_Londres'); orb5(j, P, 1, '_Asie'); /* Asie : ouverture de Tokyo, 1 h Paris */
     const A = tranche(P(1), P(8)), L = tranche(P(8), P(15.5)); if (A.length < 200 || L.length < 200) continue;
     const ah = Math.max(...A.map(b => b.h)), al = Math.min(...A.map(b => b.l)), H = ah - al; if (!(H > 0)) continue;
     const prev = d1.filter(b => b.t < P(1) - 6 * 36e5).slice(-10); if (prev.length < 10) continue;
