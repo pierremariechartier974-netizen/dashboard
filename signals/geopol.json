@@ -1,16 +1,16 @@
 {
- "le": 1797792392447,
+ "le": 1797795072545,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 1.18,
+   "pic_couverture": 1.06,
    "reference": "7 j",
-   "titres_6h": 19,
-   "titres_24h": 82,
-   "escalade": 31,
-   "apaisement": 3,
-   "ton": 0.53,
+   "titres_6h": 18,
+   "titres_24h": 79,
+   "escalade": 32,
+   "apaisement": 5,
+   "ton": 0.52,
    "sens_probable": 0,
    "titres": [
     {
@@ -39,13 +39,13 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "élevé",
-   "pic_couverture": 2.17,
+   "pic_couverture": 2.05,
    "reference": "7 j",
-   "titres_6h": 18,
+   "titres_6h": 17,
    "titres_24h": 55,
-   "escalade": 15,
-   "apaisement": 3,
-   "ton": 0.35,
+   "escalade": 13,
+   "apaisement": 2,
+   "ton": 0.32,
    "sens_probable": 1,
    "titres": [
     {
@@ -74,19 +74,19 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.31,
+   "pic_couverture": 1.19,
    "reference": "7 j",
-   "titres_6h": 44,
-   "titres_24h": 87,
-   "escalade": 50,
-   "apaisement": 12,
+   "titres_6h": 40,
+   "titres_24h": 90,
+   "escalade": 49,
+   "apaisement": 11,
    "ton": 0.49,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "EU 22nd Sanctions Package Targets Russian Crypto Infrastructure And Seven Mining Firms - Crowdfund Insider",
-     "source": "Crowdfund Insider",
-     "date": "Sun, 20 Dec 2026 18:32:04 GMT"
+     "titre": "Ukrainian ambassador to UK resigns amid crisis of Zelensky regime - World Socialist Web Site",
+     "source": "World Socialist Web Site",
+     "date": "Sun, 20 Dec 2026 19:15:30 GMT"
     },
     {
      "titre": "Ukraine war latest: Ukraine claims destruction of Crimean Bridge rail line in overnight attack as blackout hits occupied peninsula - The Kyiv Independent",
@@ -94,49 +94,14 @@
      "date": "Sun, 20 Dec 2026 18:29:13 GMT"
     },
     {
-     "titre": "KuCoin Global Plans Legal Challenge Against EU Russia Sanctions Ban and Advises Users to Move Funds - Crowdfund Insider",
-     "source": "Crowdfund Insider",
-     "date": "Sun, 20 Dec 2026 18:10:18 GMT"
-    },
-    {
-     "titre": "Could NATO Have Stopped Russia’s War on Ukraine? - Modern Ghana",
-     "source": "Modern Ghana",
-     "date": "Sun, 20 Dec 2026 18:08:41 GMT"
-    }
-   ],
-   "source": "Google News"
-  },
-  "EURUSD": {
-   "nom": "EUR/USD",
-   "niveau": "normal",
-   "pic_couverture": 1.37,
-   "reference": "7 j",
-   "titres_6h": 46,
-   "titres_24h": 88,
-   "escalade": 49,
-   "apaisement": 13,
-   "ton": 0.46,
-   "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "EU 22nd Sanctions Package Targets Russian Crypto Infrastructure And Seven Mining Firms - Crowdfund Insider",
-     "source": "Crowdfund Insider",
-     "date": "Sun, 20 Dec 2026 18:32:04 GMT"
-    },
-    {
-     "titre": "Ukraine war latest: Ukraine claims destruction of Crimean Bridge rail line in overnight attack as blackout hits occupied peninsula - The Kyiv Independent",
-     "source": "The Kyiv Independent",
-     "date": "Sun, 20 Dec 2026 18:29:13 GMT"
+     "titre": "Rubio warns of growing threat of Ukraine war spilling over - AFP.com",
+     "source": "AFP.com",
+     "date": "Sun, 20 Dec 2026 18:27:53 GMT"
     },
     {
      "titre": "KuCoin Global Plans Legal Challenge Against EU Russia Sanctions Ban and Advises Users to Move Funds - Crowdfund Insider",
      "source": "Crowdfund Insider",
      "date": "Sun, 20 Dec 2026 18:10:18 GMT"
-    },
-    {
-     "titre": "Danish Intelligence Warns Of Growing Risk Of Escalation Between Russia And NATO In The Baltic Sea - uatv.ua",
-     "source": "uatv.ua",
-     "date": "Sun, 20 Dec 2026 18:01:00 GMT"
     }
    ],
    "source": "Google News"
@@ -144,15 +109,25 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 1.26,
+   "pic_couverture": 1.47,
    "reference": "7 j",
-   "titres_6h": 12,
-   "titres_24h": 53,
-   "escalade": 6,
-   "apaisement": 0,
-   "ton": 0.22,
+   "titres_6h": 14,
+   "titres_24h": 54,
+   "escalade": 4,
+   "apaisement": 2,
+   "ton": 0.07,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Ukrainian ambassador to UK resigns amid crisis of Zelensky regime - World Socialist Web Site",
+     "source": "World Socialist Web Site",
+     "date": "Sun, 20 Dec 2026 19:15:30 GMT"
+    },
+    {
+     "titre": "The \"electoral truce\" trap and Zaluzhny's resignation: why the power transition scenario plays into the Kremlin's hands - 24 Канал",
+     "source": "24 Канал",
+     "date": "Sun, 20 Dec 2026 18:00:00 GMT"
+    },
     {
      "titre": "Two years ago, Ukraine was desperately short of artillery shells. Now it makes half of them, and its own howitzers - Euromaidan Press",
      "source": "Euromaidan Press",
@@ -162,16 +137,6 @@
      "titre": "EWG: Pretty Resilient Overall To Gas And Macro, But Data-Centres Are A Swing Factor - Seeking Alpha",
      "source": "Seeking Alpha",
      "date": "Sun, 20 Dec 2026 17:15:44 GMT"
-    },
-    {
-     "titre": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea - Al Jazeera",
-     "source": "Al Jazeera",
-     "date": "Sun, 20 Dec 2026 16:56:51 GMT"
-    },
-    {
-     "titre": "A missed an opportunity to state the obvious - Morning Star | The People’s Daily | Morning Star",
-     "source": "Morning Star | The People’s Daily | Morning Star",
-     "date": "Sun, 20 Dec 2026 16:38:37 GMT"
     }
    ],
    "source": "Google News"
@@ -179,34 +144,34 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.81,
+   "pic_couverture": 0.73,
    "reference": "7 j",
-   "titres_6h": 19,
-   "titres_24h": 88,
-   "escalade": 10,
+   "titres_6h": 17,
+   "titres_24h": 85,
+   "escalade": 11,
    "apaisement": 1,
-   "ton": 0.26,
+   "ton": 0.27,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "XRP vs. Stocks: SEC Filing Reveals How a $26.7 Billion Asset Manager Treats Crypto - Coinpaper",
+     "source": "Coinpaper",
+     "date": "Sun, 20 Dec 2026 19:01:19 GMT"
+    },
     {
      "titre": "BitGo Beats Coinbase, Keeper of BlackRock's Bitcoin, by 0.8 Points - Yahoo Finance",
      "source": "Yahoo Finance",
      "date": "Sun, 20 Dec 2026 18:26:00 GMT"
     },
     {
+     "titre": "Binance and Bybit Restrict KuCoin Transactions After EU Russia Sanctions - Hokanews - Howl.link",
+     "source": "Howl.link",
+     "date": "Sun, 20 Dec 2026 18:17:00 GMT"
+    },
+    {
      "titre": "Bitcoin's Weekend Jitters Trace Back to Crowded Positioning, Not a Broken Network - AD HOC NEWS",
      "source": "AD HOC NEWS",
      "date": "Sun, 20 Dec 2026 16:22:26 GMT"
-    },
-    {
-     "titre": "Prediction: What Will Bitcoin Be Worth in 2027 After Wall Street’s Target Cuts? - 24/7 Wall St.",
-     "source": "24/7 Wall St.",
-     "date": "Sun, 20 Dec 2026 16:08:00 GMT"
-    },
-    {
-     "titre": "How Long Would It Take to Hack Bitcoin? Michael Saylor Reveals His Estimate - Coinpaper",
-     "source": "Coinpaper",
-     "date": "Sun, 20 Dec 2026 16:00:42 GMT"
     }
    ],
    "source": "Google News"
@@ -214,45 +179,20 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.85,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 7,
-   "titres_24h": 63,
-   "escalade": 16,
-   "apaisement": 2,
-   "ton": 0.42,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "US Senate passes chip export curbs after Nvidia scandal, risking China retaliation - The New Indian Express",
-     "source": "The New Indian Express",
-     "date": "Sun, 20 Dec 2026 18:15:04 GMT"
-    },
-    {
-     "titre": "China's year of strategic expansion: Technology, military power and global influence - Firstpost",
-     "source": "Firstpost",
-     "date": "Sun, 20 Dec 2026 17:39:42 GMT"
-    },
-    {
-     "titre": "China escalates election interference: researcher - Taipei Times",
-     "source": "Taipei Times",
-     "date": "Sun, 20 Dec 2026 16:00:00 GMT"
-    },
-    {
-     "titre": "U.S. Adds Korean Semiconductor Distributors to Export Control List - 조선일보",
-     "source": "조선일보",
-     "date": "Sun, 20 Dec 2026 15:35:28 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   }
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797189968053,
-    "c6": 12
-   },
    {
     "t": 1797192667304,
     "c6": 9
@@ -1196,13 +1136,13 @@
    {
     "t": 1797792392447,
     "c6": 19
+   },
+   {
+    "t": 1797795072545,
+    "c6": 18
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797189968053,
-    "c6": 19
-   },
    {
     "t": 1797192667304,
     "c6": 0
@@ -2146,13 +2086,13 @@
    {
     "t": 1797792392447,
     "c6": 18
+   },
+   {
+    "t": 1797795072545,
+    "c6": 17
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797189968053,
-    "c6": 23
-   },
    {
     "t": 1797192667304,
     "c6": 20
@@ -3096,13 +3036,13 @@
    {
     "t": 1797792392447,
     "c6": 44
+   },
+   {
+    "t": 1797795072545,
+    "c6": 40
    }
   ],
   "GER40": [
-   {
-    "t": 1797189968053,
-    "c6": 9
-   },
    {
     "t": 1797192667304,
     "c6": 11
@@ -4046,13 +3986,13 @@
    {
     "t": 1797792392447,
     "c6": 12
+   },
+   {
+    "t": 1797795072545,
+    "c6": 14
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797189968053,
-    "c6": 25
-   },
    {
     "t": 1797192667304,
     "c6": 22
@@ -4996,13 +4936,13 @@
    {
     "t": 1797792392447,
     "c6": 19
+   },
+   {
+    "t": 1797795072545,
+    "c6": 17
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797189968053,
-    "c6": 4
-   },
    {
     "t": 1797192667304,
     "c6": 6
@@ -5946,6 +5886,10 @@
    {
     "t": 1797792392447,
     "c6": 7
+   },
+   {
+    "t": 1797795072545,
+    "c6": 0
    }
   ]
  }
