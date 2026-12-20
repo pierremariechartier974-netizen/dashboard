@@ -1,37 +1,37 @@
 {
- "le": 1797755768831,
+ "le": 1797758470039,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.87,
+   "pic_couverture": 0.93,
    "reference": "7 j",
-   "titres_6h": 15,
-   "titres_24h": 86,
-   "escalade": 8,
+   "titres_6h": 16,
+   "titres_24h": 80,
+   "escalade": 10,
    "apaisement": 1,
-   "ton": 0.3,
+   "ton": 0.39,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "'Iran’s oil exports to continue via alternative routes despite sanctions': Pezeshkian - The New Indian Express",
+     "source": "The New Indian Express",
+     "date": "Sun, 20 Dec 2026 08:41:53 GMT"
+    },
+    {
+     "titre": "Iran says seeking new routes to export oil amid US naval blockade - Rudaw",
+     "source": "Rudaw",
+     "date": "Sun, 20 Dec 2026 08:40:11 GMT"
+    },
+    {
+     "titre": "Diaz Canel Warns US Attack Would Bring Hell to Cuba - BeritaJejaring.co.id",
+     "source": "BeritaJejaring.co.id",
+     "date": "Sun, 20 Dec 2026 08:35:45 GMT"
+    },
     {
      "titre": "Iranian lawmakers approve new oil minister - Gulf News",
      "source": "Gulf News",
      "date": "Sun, 20 Dec 2026 08:18:05 GMT"
-    },
-    {
-     "titre": "Iran issues threat over ship-to-ship oil transfers, in Strait of Hormuz escalation - The National",
-     "source": "The National",
-     "date": "Sun, 20 Dec 2026 08:06:19 GMT"
-    },
-    {
-     "titre": "Rubio says Strait of Hormuz oil flows are 80% back, leaving only Iranian crude blocked - Business Today",
-     "source": "Business Today",
-     "date": "Sun, 20 Dec 2026 08:04:57 GMT"
-    },
-    {
-     "titre": "Rubio: Iranian oil is the only oil not getting out through Hormuz - Kurdistan24",
-     "source": "Kurdistan24",
-     "date": "Sun, 20 Dec 2026 07:40:10 GMT"
     }
    ],
    "source": "Google News"
@@ -39,69 +39,48 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.03,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 9,
-   "titres_24h": 53,
-   "escalade": 9,
-   "apaisement": 1,
-   "ton": 0.4,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Volkswagen Faces Lower India Car Tariffs Under EU Deal - JournalArta",
-     "source": "JournalArta",
-     "date": "Sun, 20 Dec 2026 07:10:58 GMT"
-    },
-    {
-     "titre": "Gold Price Today $3,657: Only 3 of 13 Analysts See Gains - FinanceFeeds",
-     "source": "FinanceFeeds",
-     "date": "Sun, 20 Dec 2026 06:56:44 GMT"
-    },
-    {
-     "titre": "Iran uses gold to circumvent US sanctions - vijesti.me",
-     "source": "vijesti.me",
-     "date": "Sun, 20 Dec 2026 06:41:29 GMT"
-    },
-    {
-     "titre": "Foreign media on Kazakhstan: Kazakhstan at 35: Building a stronger economy and a strategic partnership with Europe; Kazakhstan, USA sign SMR agreements - Qazinform",
-     "source": "Qazinform",
-     "date": "Sun, 20 Dec 2026 06:29:17 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.79,
+   "pic_couverture": 0.85,
    "reference": "7 j",
-   "titres_6h": 27,
-   "titres_24h": 95,
-   "escalade": 30,
-   "apaisement": 7,
+   "titres_6h": 29,
+   "titres_24h": 93,
+   "escalade": 27,
+   "apaisement": 6,
    "ton": 0.48,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Russia reports fresh attack on Crimea bridge ahead of holiday ceasefire - Investing.com",
-     "source": "Investing.com",
-     "date": "Sun, 20 Dec 2026 08:22:22 GMT"
+     "titre": "'Prepare for war': NATO calls on major companies to get ready - RBC-Ukraine",
+     "source": "RBC-Ukraine",
+     "date": "Sun, 20 Dec 2026 09:09:23 GMT"
     },
     {
-     "titre": "General Staff: Russia has lost 1,696,624 troops in Ukraine since Feb. 24, 2022 - The Kyiv Independent",
-     "source": "The Kyiv Independent",
-     "date": "Sun, 20 Dec 2026 07:48:35 GMT"
+     "titre": "Russia says Crimean Bridge traffic suspended after another Ukrainian attack - Anadolu Ajansı",
+     "source": "Anadolu Ajansı",
+     "date": "Sun, 20 Dec 2026 08:52:31 GMT"
     },
     {
-     "titre": "Russian drones turn Ukrainian city into kill zone - France 24",
-     "source": "France 24",
-     "date": "Sun, 20 Dec 2026 07:46:17 GMT"
+     "titre": "Romania accuses Russia of attacks on ships, as F-16 shoots down drone in NATO airspace - CBS News",
+     "source": "CBS News",
+     "date": "Sun, 20 Dec 2026 08:42:31 GMT"
     },
     {
-     "titre": "Macron urges continuous ceasefire between Ukraine and Russia from Dec. 23 to Jan. 8 - UkrMedia News",
-     "source": "UkrMedia News",
-     "date": "Sun, 20 Dec 2026 07:40:11 GMT"
+     "titre": "Ukraine News Today: Breaking Updates & Live Coverage - December 20, 2026 from Kyiv Post - Kyiv Post",
+     "source": "Kyiv Post",
+     "date": "Sun, 20 Dec 2026 08:42:14 GMT"
     }
    ],
    "source": "Google News"
@@ -109,15 +88,20 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.89,
+   "pic_couverture": 1.1,
    "reference": "7 j",
-   "titres_6h": 9,
-   "titres_24h": 43,
-   "escalade": 5,
+   "titres_6h": 11,
+   "titres_24h": 42,
+   "escalade": 6,
    "apaisement": 1,
-   "ton": 0.31,
+   "ton": 0.33,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Analysis | From praising military aggression to claiming mediating role: How Germany’s diplomatic double standards were exposed - Pars Today",
+     "source": "Pars Today",
+     "date": "Sun, 20 Dec 2026 07:21:00 GMT"
+    },
     {
      "titre": "Will Russia Attack Europe? Intelligence Services’ Assessments Published - Zamin.uz",
      "source": "Zamin.uz",
@@ -129,14 +113,9 @@
      "date": "Sun, 20 Dec 2026 06:56:00 GMT"
     },
     {
-     "titre": "Putin will 'weaponise' cost of living crisis & make UK food prices soar - The Irish Sun",
-     "source": "The Irish Sun",
-     "date": "Sun, 20 Dec 2026 06:19:12 GMT"
-    },
-    {
-     "titre": "Has Trump set a date for an attack on Iran? The first target of the new year… - TodayPress.tv",
-     "source": "TodayPress.tv",
-     "date": "Sun, 20 Dec 2026 06:08:28 GMT"
+     "titre": "Putin Reminded Britain & France Of How Weak Their Nuclear Umbrellas Really Are - Howl.link",
+     "source": "Howl.link",
+     "date": "Sun, 20 Dec 2026 06:36:28 GMT"
     }
    ],
    "source": "Google News"
@@ -147,10 +126,10 @@
    "pic_couverture": 0.54,
    "reference": "7 j",
    "titres_6h": 13,
-   "titres_24h": 96,
+   "titres_24h": 95,
    "escalade": 12,
    "apaisement": 0,
-   "ton": 0.4,
+   "ton": 0.39,
    "sens_probable": 0,
    "titres": [
     {
@@ -169,9 +148,9 @@
      "date": "Sun, 20 Dec 2026 06:45:00 GMT"
     },
     {
-     "titre": "SEC Staff Will Not Sue Companies That Swap Shares for Tokens - Altcoin Buzz",
-     "source": "Altcoin Buzz",
-     "date": "Sun, 20 Dec 2026 06:35:52 GMT"
+     "titre": "XRP ETFs Record Their Worst Month. Will Price Drop Lower? - BeInCrypto",
+     "source": "BeInCrypto",
+     "date": "Sun, 20 Dec 2026 06:30:29 GMT"
     }
    ],
    "source": "Google News"
@@ -179,13 +158,13 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.86,
+   "pic_couverture": 0.99,
    "reference": "7 j",
-   "titres_6h": 7,
-   "titres_24h": 59,
-   "escalade": 12,
-   "apaisement": 2,
-   "ton": 0.48,
+   "titres_6h": 8,
+   "titres_24h": 55,
+   "escalade": 11,
+   "apaisement": 3,
+   "ton": 0.36,
    "sens_probable": 0,
    "titres": [
     {
@@ -194,19 +173,19 @@
      "date": "Sun, 20 Dec 2026 08:19:05 GMT"
     },
     {
-     "titre": "US sanctions 2 Indian firms for aiding Iran - Udayavani",
-     "source": "Udayavani",
-     "date": "Sun, 20 Dec 2026 06:49:12 GMT"
+     "titre": "Iranian lawmakers approve new oil minister - Gulf News",
+     "source": "Gulf News",
+     "date": "Sun, 20 Dec 2026 08:18:05 GMT"
     },
     {
-     "titre": "Iran uses gold to circumvent US sanctions - vijesti.me",
-     "source": "vijesti.me",
-     "date": "Sun, 20 Dec 2026 06:41:29 GMT"
+     "titre": "U.S. Sanctions Korean Semiconductor Distributors in Export Crackdown - 조선일보",
+     "source": "조선일보",
+     "date": "Sun, 20 Dec 2026 07:59:57 GMT"
     },
     {
-     "titre": "Schroeder quits Russian board after new EU sanctions - Daily Voice Of Asia",
-     "source": "Daily Voice Of Asia",
-     "date": "Sun, 20 Dec 2026 06:15:25 GMT"
+     "titre": "2 Indian companies, their 3 officials target of US’ Iran-related sanctions - The Hitavada",
+     "source": "The Hitavada",
+     "date": "Sun, 20 Dec 2026 06:59:27 GMT"
     }
    ],
    "source": "Google News"
@@ -214,10 +193,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797152155602,
-    "c6": 7
-   },
    {
     "t": 1797154857352,
     "c6": 14
@@ -1165,13 +1140,13 @@
    {
     "t": 1797755768831,
     "c6": 15
+   },
+   {
+    "t": 1797758470039,
+    "c6": 16
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797152155602,
-    "c6": 12
-   },
    {
     "t": 1797154857352,
     "c6": 10
@@ -2119,13 +2094,13 @@
    {
     "t": 1797755768831,
     "c6": 9
+   },
+   {
+    "t": 1797758470039,
+    "c6": 0
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797152155602,
-    "c6": 30
-   },
    {
     "t": 1797154857352,
     "c6": 32
@@ -3073,13 +3048,13 @@
    {
     "t": 1797755768831,
     "c6": 27
+   },
+   {
+    "t": 1797758470039,
+    "c6": 29
    }
   ],
   "GER40": [
-   {
-    "t": 1797152155602,
-    "c6": 15
-   },
    {
     "t": 1797154857352,
     "c6": 19
@@ -4027,13 +4002,13 @@
    {
     "t": 1797755768831,
     "c6": 9
+   },
+   {
+    "t": 1797758470039,
+    "c6": 11
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797152155602,
-    "c6": 18
-   },
    {
     "t": 1797154857352,
     "c6": 20
@@ -4981,13 +4956,13 @@
    {
     "t": 1797755768831,
     "c6": 13
+   },
+   {
+    "t": 1797758470039,
+    "c6": 13
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797152155602,
-    "c6": 10
-   },
    {
     "t": 1797154857352,
     "c6": 10
@@ -5935,6 +5910,10 @@
    {
     "t": 1797755768831,
     "c6": 7
+   },
+   {
+    "t": 1797758470039,
+    "c6": 8
    }
   ]
  }
