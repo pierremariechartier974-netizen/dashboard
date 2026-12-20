@@ -45,20 +45,21 @@ async def client():
 
 
 async def inventaire():
+    from telethon.tl.types import InputMessagesFilterVideo, InputMessagesFilterRoundVideo, InputMessagesFilterMusic, InputMessagesFilterVoice, InputMessagesFilterDocument
     c = await client(); res = []
     for d in await c.get_dialogs(limit=None):
         if not (d.is_channel or d.is_group):
             continue
-        nv = nt = 0; dur = 0.0
         try:
-            async for m in c.iter_messages(d, limit=None):
-                if est_media(m):
-                    nv += 1; dur += duree(m)
-                elif m.message and len(m.message) > 200:
-                    nt += 1
+            n = {}
+            for k, F in (("videos", InputMessagesFilterVideo), ("videos_rondes", InputMessagesFilterRoundVideo), ("audios", InputMessagesFilterMusic), ("vocaux", InputMessagesFilterVoice), ("documents", InputMessagesFilterDocument)):
+                n[k] = (await c.get_messages(d, limit=0, filter=F)).total
+            dur = 0.0
+            async for m in c.iter_messages(d, limit=None, filter=InputMessagesFilterVideo):
+                dur += duree(m) if getattr(m, "document", None) else 0
+            res.append({"nom": d.name, "id": d.id, **n, "heures_video": round(dur / 3600, 1), "messages": (await c.get_messages(d, limit=0)).total, "forum": bool(getattr(d.entity, "forum", False))})
         except Exception as e:  # noqa
-            res.append({"nom": d.name, "id": d.id, "erreur": type(e).__name__}); continue
-        res.append({"nom": d.name, "id": d.id, "videos": nv, "heures": round(dur / 3600, 1), "textes_longs": nt, "forum": bool(getattr(d.entity, "forum", False))})
+            res.append({"nom": d.name, "id": d.id, "erreur": type(e).__name__})
     await c.disconnect()
     chiffrer({"inventaire": res})
     print(f"[inventaire] {len(res)} canaux / groupes, {sum(r.get('videos', 0) for r in res)} vidéos au total", file=sys.stderr)
