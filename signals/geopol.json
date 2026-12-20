@@ -1,22 +1,27 @@
 {
- "le": 1797776441155,
+ "le": 1797778875347,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 1.66,
+   "pic_couverture": 1.54,
    "reference": "7 j",
-   "titres_6h": 28,
-   "titres_24h": 79,
-   "escalade": 27,
-   "apaisement": 2,
-   "ton": 0.53,
+   "titres_6h": 26,
+   "titres_24h": 81,
+   "escalade": 28,
+   "apaisement": 4,
+   "ton": 0.48,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "War in Ukraine: latest news. “Possible attack on an oil facility in Crimea, as well as on the bridge.” Zelensky: “Continuous shelling in Zaporizhzhia” - Il Sole 24 ORE",
-     "source": "Il Sole 24 ORE",
-     "date": "Sun, 20 Dec 2026 14:18:03 GMT"
+     "titre": "Iran approves new oil minister as US blockade chokes exports - Rudaw",
+     "source": "Rudaw",
+     "date": "Sun, 20 Dec 2026 14:30:48 GMT"
+    },
+    {
+     "titre": "Crude Oil Prices To Remain Volatile Amid West Asia Tensions, Strait Of Hormuz Risks - ABP Live English",
+     "source": "ABP Live English",
+     "date": "Sun, 20 Dec 2026 14:30:25 GMT"
     },
     {
      "titre": "The Middle East conflict - Two more oil tankers hit by explosions in the Strait of Hormuz, says IRGC - The Star",
@@ -27,11 +32,6 @@
      "titre": "Iran plans alternative oil export routes amid US sanctions - samaa tv",
      "source": "samaa tv",
      "date": "Sun, 20 Dec 2026 13:11:02 GMT"
-    },
-    {
-     "titre": "Middle East oil pipeline expansions will reduce dependence on Strait of Hormuz in 2027 - CNBC",
-     "source": "CNBC",
-     "date": "Sun, 20 Dec 2026 12:33:47 GMT"
     }
    ],
    "source": "Google News"
@@ -39,34 +39,34 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.4,
+   "pic_couverture": 1.76,
    "reference": "7 j",
-   "titres_6h": 12,
-   "titres_24h": 48,
-   "escalade": 8,
+   "titres_6h": 15,
+   "titres_24h": 53,
+   "escalade": 12,
    "apaisement": 4,
-   "ton": 0.17,
+   "ton": 0.28,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Iran Uses Gold Reserves to Counter US Economic Sanctions - Dailyhunt",
+     "titre": "Left School At 13, Graduated At 99: US World War II Veteran Finally Earns His Bachelor’s Degree: Watch Video - NDTV Profit",
+     "source": "NDTV Profit",
+     "date": "Sun, 20 Dec 2026 14:55:06 GMT"
+    },
+    {
+     "titre": "From calculated pressure to uncontrolled escalation - Tehran Times",
+     "source": "Tehran Times",
+     "date": "Sun, 20 Dec 2026 14:54:07 GMT"
+    },
+    {
+     "titre": "Sigma University Celebrated Its 2nd Convocation Ceremony 2026; 33 Gold Medalists Honoured in the Presence of Eminent National Dignitaries - Dailyhunt",
      "source": "Dailyhunt",
-     "date": "Sun, 20 Dec 2026 12:13:18 GMT"
+     "date": "Sun, 20 Dec 2026 12:41:31 GMT"
     },
     {
-     "titre": "GTA VI wins Best PS5 Game in PlayStation.Blog’s 2026 awards - jeu.video",
-     "source": "jeu.video",
-     "date": "Sun, 20 Dec 2026 12:12:05 GMT"
-    },
-    {
-     "titre": "Türkiye seeks to strengthen regional security through defence cooperation: Fidan - TRT World",
-     "source": "TRT World",
-     "date": "Sun, 20 Dec 2026 11:53:16 GMT"
-    },
-    {
-     "titre": "Is the American empire heading for suicide? - L'Unione Sarda",
-     "source": "L'Unione Sarda",
-     "date": "Sun, 20 Dec 2026 11:51:50 GMT"
+     "titre": "Tarique Rahman govt pursuing pro-Pakistan politics, erasing history of 1971 Liberation War: Taslima Nasri - The Times of India",
+     "source": "The Times of India",
+     "date": "Sun, 20 Dec 2026 12:38:00 GMT"
     }
    ],
    "source": "Google News"
@@ -74,48 +74,27 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.43,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 48,
-   "titres_24h": 90,
-   "escalade": 40,
-   "apaisement": 14,
-   "ton": 0.38,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Ukraine’s Flamingo Missiles Strike Crimean Bridge, Leaving Railway Arch Deformed - UNITED24 Media",
-     "source": "UNITED24 Media",
-     "date": "Sun, 20 Dec 2026 13:54:21 GMT"
-    },
-    {
-     "titre": "Russian attacks kill 4 in Ukraine while Kyiv struck Kerch Bridge for second time - New York Post",
-     "source": "New York Post",
-     "date": "Sun, 20 Dec 2026 13:47:00 GMT"
-    },
-    {
-     "titre": "Ukraine Forces Attack Crimea Bridge for the Second Time in Days - Bloomberg",
-     "source": "Bloomberg",
-     "date": "Sun, 20 Dec 2026 13:43:16 GMT"
-    },
-    {
-     "titre": "Pope Leo welcomes Christmas ceasefire in Ukraine - Crux: Covering all things Catholic",
-     "source": "Crux: Covering all things Catholic",
-     "date": "Sun, 20 Dec 2026 13:39:47 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 1.24,
+   "pic_couverture": 0.93,
    "reference": "7 j",
-   "titres_6h": 12,
+   "titres_6h": 9,
    "titres_24h": 47,
-   "escalade": 8,
-   "apaisement": 1,
-   "ton": 0.29,
+   "escalade": 10,
+   "apaisement": 2,
+   "ton": 0.32,
    "sens_probable": 0,
    "titres": [
     {
@@ -124,19 +103,19 @@
      "date": "Sun, 20 Dec 2026 13:24:49 GMT"
     },
     {
-     "titre": "Why theater nukes are back - DW.com",
-     "source": "DW.com",
-     "date": "Sun, 20 Dec 2026 13:19:53 GMT"
-    },
-    {
      "titre": "Two years ago, Ukraine was desperately short of artillery shells. Now it makes half of them, and its own howitzers - Euromaidan Press",
      "source": "Euromaidan Press",
      "date": "Sun, 20 Dec 2026 13:18:58 GMT"
     },
     {
-     "titre": "Russia’s shadow fleet laid bare: the flag games - Crisis Monitor",
-     "source": "Crisis Monitor",
-     "date": "Sun, 20 Dec 2026 12:52:19 GMT"
+     "titre": "\"Криза довіри\": Європа приховує від США дані про українські удари по Росії - Прямий",
+     "source": "Прямий",
+     "date": "Sun, 20 Dec 2026 13:11:52 GMT"
+    },
+    {
+     "titre": "Cuba grid collapse: The situation is growing more dire, experts say - ABC News - Breaking News, Latest News and Videos",
+     "source": "ABC News - Breaking News, Latest News and Videos",
+     "date": "Sun, 20 Dec 2026 11:59:46 GMT"
     }
    ],
    "source": "Google News"
@@ -144,34 +123,34 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.63,
+   "pic_couverture": 0.76,
    "reference": "7 j",
-   "titres_6h": 15,
-   "titres_24h": 89,
-   "escalade": 12,
+   "titres_6h": 18,
+   "titres_24h": 94,
+   "escalade": 10,
    "apaisement": 0,
-   "ton": 0.35,
+   "ton": 0.3,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Senate confirms SEC and CFTC commissioners as crypto, prediction markets oversight looms - The Block",
+     "source": "The Block",
+     "date": "Sun, 20 Dec 2026 14:53:00 GMT"
+    },
+    {
+     "titre": "Michael Saylor Hints at Strategy's 8th Straight Bitcoin Buy Before Christmas - Bitcoin News",
+     "source": "Bitcoin News",
+     "date": "Sun, 20 Dec 2026 14:38:50 GMT"
+    },
+    {
+     "titre": "Bitcoin rally driven by $503 million short squeeze as ETF outflows persist - News Karnataka",
+     "source": "News Karnataka",
+     "date": "Sun, 20 Dec 2026 14:35:37 GMT"
+    },
     {
      "titre": "BlackRock IBIT 2026: Bitcoin ETF down 47% under Larry Fink - CryptoTicker.io",
      "source": "CryptoTicker.io",
      "date": "Sun, 20 Dec 2026 14:15:51 GMT"
-    },
-    {
-     "titre": "New Leveraged XRP ETFs Could Arrive Before Christmas, SEC Filing Reveals - Coinpaper",
-     "source": "Coinpaper",
-     "date": "Sun, 20 Dec 2026 14:07:16 GMT"
-    },
-    {
-     "titre": "Gala Bridge Attack Mints 3.5 Billion GALA and Drains $1.82M - Altcoin Buzz",
-     "source": "Altcoin Buzz",
-     "date": "Sun, 20 Dec 2026 14:06:12 GMT"
-    },
-    {
-     "titre": "SEC Proposal Would Leave Bitcoin Outside SIPA Protection, Make Written Broker Agreements Key to Recovery - SSBCrack",
-     "source": "SSBCrack",
-     "date": "Sun, 20 Dec 2026 13:52:05 GMT"
     }
    ],
    "source": "Google News"
@@ -179,45 +158,20 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 1.74,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 14,
-   "titres_24h": 60,
-   "escalade": 12,
-   "apaisement": 3,
-   "ton": 0.33,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Why theater nukes are back - DW.com",
-     "source": "DW.com",
-     "date": "Sun, 20 Dec 2026 13:19:53 GMT"
-    },
-    {
-     "titre": "Trump, Xi to seek stability ahead of rockier 2027 - AFP.com",
-     "source": "AFP.com",
-     "date": "Sun, 20 Dec 2026 12:29:55 GMT"
-    },
-    {
-     "titre": "It's China, Stupid — Chrystia Freeland - https://unpublished.ca/",
-     "source": "https://unpublished.ca/",
-     "date": "Sun, 20 Dec 2026 12:14:41 GMT"
-    },
-    {
-     "titre": "Is the American empire heading for suicide? - L'Unione Sarda",
-     "source": "L'Unione Sarda",
-     "date": "Sun, 20 Dec 2026 11:51:50 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   }
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797173758402,
-    "c6": 20
-   },
    {
     "t": 1797176463789,
     "c6": 16
@@ -1165,13 +1119,13 @@
    {
     "t": 1797776441155,
     "c6": 28
+   },
+   {
+    "t": 1797778875347,
+    "c6": 26
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797173758402,
-    "c6": 17
-   },
    {
     "t": 1797176463789,
     "c6": 17
@@ -2119,13 +2073,13 @@
    {
     "t": 1797776441155,
     "c6": 12
+   },
+   {
+    "t": 1797778875347,
+    "c6": 15
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797173758402,
-    "c6": 43
-   },
    {
     "t": 1797176463789,
     "c6": 38
@@ -3073,13 +3027,13 @@
    {
     "t": 1797776441155,
     "c6": 48
+   },
+   {
+    "t": 1797778875347,
+    "c6": 0
    }
   ],
   "GER40": [
-   {
-    "t": 1797173758402,
-    "c6": 15
-   },
    {
     "t": 1797176463789,
     "c6": 14
@@ -4027,13 +3981,13 @@
    {
     "t": 1797776441155,
     "c6": 12
+   },
+   {
+    "t": 1797778875347,
+    "c6": 9
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797173758402,
-    "c6": 27
-   },
    {
     "t": 1797176463789,
     "c6": 26
@@ -4981,13 +4935,13 @@
    {
     "t": 1797776441155,
     "c6": 15
+   },
+   {
+    "t": 1797778875347,
+    "c6": 18
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797173758402,
-    "c6": 5
-   },
    {
     "t": 1797176463789,
     "c6": 4
@@ -5935,6 +5889,10 @@
    {
     "t": 1797776441155,
     "c6": 14
+   },
+   {
+    "t": 1797778875347,
+    "c6": 0
    }
   ]
  }
