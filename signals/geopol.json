@@ -1,37 +1,37 @@
 {
- "le": 1797753250240,
+ "le": 1797755768831,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.64,
+   "pic_couverture": 0.87,
    "reference": "7 j",
-   "titres_6h": 11,
-   "titres_24h": 84,
-   "escalade": 9,
-   "apaisement": 0,
-   "ton": 0.47,
+   "titres_6h": 15,
+   "titres_24h": 86,
+   "escalade": 8,
+   "apaisement": 1,
+   "ton": 0.3,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Crimea attack LIVE: Reports of strikes on bridge, oil depot and cement plant - Latest news from Azerbaijan",
-     "source": "Latest news from Azerbaijan",
-     "date": "Sun, 20 Dec 2026 07:35:10 GMT"
+     "titre": "Iranian lawmakers approve new oil minister - Gulf News",
+     "source": "Gulf News",
+     "date": "Sun, 20 Dec 2026 08:18:05 GMT"
     },
     {
-     "titre": "Strait of Hormuz: Rubio Says Energy Flows Recover to 80%, Iranian Oil Remains Blocked - Dynamite News",
-     "source": "Dynamite News",
-     "date": "Sun, 20 Dec 2026 06:47:53 GMT"
+     "titre": "Iran issues threat over ship-to-ship oil transfers, in Strait of Hormuz escalation - The National",
+     "source": "The National",
+     "date": "Sun, 20 Dec 2026 08:06:19 GMT"
     },
     {
-     "titre": "Iran Reports Oil Tanker Fires Following Naval Mine Explosions in Hormuz - Mena FN",
-     "source": "Mena FN",
-     "date": "Sun, 20 Dec 2026 06:37:41 GMT"
+     "titre": "Rubio says Strait of Hormuz oil flows are 80% back, leaving only Iranian crude blocked - Business Today",
+     "source": "Business Today",
+     "date": "Sun, 20 Dec 2026 08:04:57 GMT"
     },
     {
-     "titre": "Strait of Hormuz energy flows restored to 80%, only Iranian oil blocked from leaving Middle East: Marco Rubio - BusinessLine",
-     "source": "BusinessLine",
-     "date": "Sun, 20 Dec 2026 05:52:55 GMT"
+     "titre": "Rubio: Iranian oil is the only oil not getting out through Hormuz - Kurdistan24",
+     "source": "Kurdistan24",
+     "date": "Sun, 20 Dec 2026 07:40:10 GMT"
     }
    ],
    "source": "Google News"
@@ -42,10 +42,10 @@
    "pic_couverture": 1.03,
    "reference": "7 j",
    "titres_6h": 9,
-   "titres_24h": 50,
-   "escalade": 6,
+   "titres_24h": 53,
+   "escalade": 9,
    "apaisement": 1,
-   "ton": 0.29,
+   "ton": 0.4,
    "sens_probable": 0,
    "titres": [
     {
@@ -56,17 +56,17 @@
     {
      "titre": "Gold Price Today $3,657: Only 3 of 13 Analysts See Gains - FinanceFeeds",
      "source": "FinanceFeeds",
-     "date": "Sun, 20 Dec 2026 06:52:27 GMT"
+     "date": "Sun, 20 Dec 2026 06:56:44 GMT"
+    },
+    {
+     "titre": "Iran uses gold to circumvent US sanctions - vijesti.me",
+     "source": "vijesti.me",
+     "date": "Sun, 20 Dec 2026 06:41:29 GMT"
     },
     {
      "titre": "Foreign media on Kazakhstan: Kazakhstan at 35: Building a stronger economy and a strategic partnership with Europe; Kazakhstan, USA sign SMR agreements - Qazinform",
      "source": "Qazinform",
      "date": "Sun, 20 Dec 2026 06:29:17 GMT"
-    },
-    {
-     "titre": "US Warns Burkina Faso, Mali and Niger Over Growing Iran Alliance - ttybrandafrica",
-     "source": "ttybrandafrica",
-     "date": "Sun, 20 Dec 2026 05:33:51 GMT"
     }
    ],
    "source": "Google News"
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.67,
+   "pic_couverture": 0.79,
    "reference": "7 j",
-   "titres_6h": 23,
+   "titres_6h": 27,
    "titres_24h": 95,
    "escalade": 30,
-   "apaisement": 6,
-   "ton": 0.5,
+   "apaisement": 7,
+   "ton": 0.48,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Russia reports fresh attack on Crimea bridge ahead of holiday ceasefire - Investing.com",
+     "source": "Investing.com",
+     "date": "Sun, 20 Dec 2026 08:22:22 GMT"
+    },
+    {
+     "titre": "General Staff: Russia has lost 1,696,624 troops in Ukraine since Feb. 24, 2022 - The Kyiv Independent",
+     "source": "The Kyiv Independent",
+     "date": "Sun, 20 Dec 2026 07:48:35 GMT"
+    },
+    {
+     "titre": "Russian drones turn Ukrainian city into kill zone - France 24",
+     "source": "France 24",
+     "date": "Sun, 20 Dec 2026 07:46:17 GMT"
+    },
     {
      "titre": "Macron urges continuous ceasefire between Ukraine and Russia from Dec. 23 to Jan. 8 - UkrMedia News",
      "source": "UkrMedia News",
      "date": "Sun, 20 Dec 2026 07:40:11 GMT"
-    },
-    {
-     "titre": "Why Is There So Much Russia-Ukraine War Footage? The Economy Behind Battlefield Videos - DefenceXP",
-     "source": "DefenceXP",
-     "date": "Sun, 20 Dec 2026 07:26:23 GMT"
-    },
-    {
-     "titre": "1761 Days of russia-Ukraine War – russian Casualties In Ukraine - Defense Express",
-     "source": "Defense Express",
-     "date": "Sun, 20 Dec 2026 07:25:15 GMT"
-    },
-    {
-     "titre": "Ukraine News Today: Breaking Updates & Live Coverage - December 20, 2026 from Kyiv Post - Kyiv Post",
-     "source": "Kyiv Post",
-     "date": "Sun, 20 Dec 2026 07:23:06 GMT"
     }
    ],
    "source": "Google News"
@@ -109,13 +109,13 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.79,
+   "pic_couverture": 0.89,
    "reference": "7 j",
-   "titres_6h": 8,
-   "titres_24h": 44,
-   "escalade": 6,
+   "titres_6h": 9,
+   "titres_24h": 43,
+   "escalade": 5,
    "apaisement": 1,
-   "ton": 0.36,
+   "ton": 0.31,
    "sens_probable": 0,
    "titres": [
     {
@@ -144,15 +144,20 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.58,
+   "pic_couverture": 0.54,
    "reference": "7 j",
-   "titres_6h": 14,
+   "titres_6h": 13,
    "titres_24h": 96,
-   "escalade": 11,
+   "escalade": 12,
    "apaisement": 0,
-   "ton": 0.37,
+   "ton": 0.4,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Kyrgyzstan Seeks Review of EU Sanctions on Its Entire Crypto Sector - EU Today",
+     "source": "EU Today",
+     "date": "Sun, 20 Dec 2026 07:40:00 GMT"
+    },
     {
      "titre": "Hyperliquid joins Binance and Bybit in restricting KuCoin-related activity after EU sanctions - Crypto News",
      "source": "Crypto News",
@@ -164,14 +169,9 @@
      "date": "Sun, 20 Dec 2026 06:45:00 GMT"
     },
     {
-     "titre": "Bitcoin holds above $46k as ETF outflows and bearish 2027 forecasts weigh - Yahoo Finance",
-     "source": "Yahoo Finance",
-     "date": "Sun, 20 Dec 2026 06:18:00 GMT"
-    },
-    {
-     "titre": "Cryptohack Roundup: Binance Patches Trading Data Flaw - BankInfoSecurity",
-     "source": "BankInfoSecurity",
-     "date": "Sun, 20 Dec 2026 05:35:53 GMT"
+     "titre": "SEC Staff Will Not Sue Companies That Swap Shares for Tokens - Altcoin Buzz",
+     "source": "Altcoin Buzz",
+     "date": "Sun, 20 Dec 2026 06:35:52 GMT"
     }
    ],
    "source": "Google News"
@@ -182,31 +182,31 @@
    "pic_couverture": 0.86,
    "reference": "7 j",
    "titres_6h": 7,
-   "titres_24h": 58,
-   "escalade": 10,
+   "titres_24h": 59,
+   "escalade": 12,
    "apaisement": 2,
-   "ton": 0.4,
+   "ton": 0.48,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "US govt agrees to refund tariffs to smaller importers - chinadailyhk",
+     "source": "chinadailyhk",
+     "date": "Sun, 20 Dec 2026 08:19:05 GMT"
+    },
     {
      "titre": "US sanctions 2 Indian firms for aiding Iran - Udayavani",
      "source": "Udayavani",
      "date": "Sun, 20 Dec 2026 06:49:12 GMT"
     },
     {
+     "titre": "Iran uses gold to circumvent US sanctions - vijesti.me",
+     "source": "vijesti.me",
+     "date": "Sun, 20 Dec 2026 06:41:29 GMT"
+    },
+    {
      "titre": "Schroeder quits Russian board after new EU sanctions - Daily Voice Of Asia",
      "source": "Daily Voice Of Asia",
      "date": "Sun, 20 Dec 2026 06:15:25 GMT"
-    },
-    {
-     "titre": "U.S. Sanctions Korean Semiconductor Distributors Over AI Chip Circumvention - 조선일보",
-     "source": "조선일보",
-     "date": "Sun, 20 Dec 2026 04:38:07 GMT"
-    },
-    {
-     "titre": "Trump says will extend China trade truce - AFP.com",
-     "source": "AFP.com",
-     "date": "Sun, 20 Dec 2026 02:56:57 GMT"
     }
    ],
    "source": "Google News"
@@ -214,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797149461489,
-    "c6": 0
-   },
    {
     "t": 1797152155602,
     "c6": 7
@@ -1165,13 +1161,13 @@
    {
     "t": 1797753250240,
     "c6": 11
+   },
+   {
+    "t": 1797755768831,
+    "c6": 15
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797149461489,
-    "c6": 13
-   },
    {
     "t": 1797152155602,
     "c6": 12
@@ -2119,13 +2115,13 @@
    {
     "t": 1797753250240,
     "c6": 9
+   },
+   {
+    "t": 1797755768831,
+    "c6": 9
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797149461489,
-    "c6": 29
-   },
    {
     "t": 1797152155602,
     "c6": 30
@@ -3073,13 +3069,13 @@
    {
     "t": 1797753250240,
     "c6": 23
+   },
+   {
+    "t": 1797755768831,
+    "c6": 27
    }
   ],
   "GER40": [
-   {
-    "t": 1797149461489,
-    "c6": 14
-   },
    {
     "t": 1797152155602,
     "c6": 15
@@ -4027,13 +4023,13 @@
    {
     "t": 1797753250240,
     "c6": 8
+   },
+   {
+    "t": 1797755768831,
+    "c6": 9
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797149461489,
-    "c6": 16
-   },
    {
     "t": 1797152155602,
     "c6": 18
@@ -4981,13 +4977,13 @@
    {
     "t": 1797753250240,
     "c6": 14
+   },
+   {
+    "t": 1797755768831,
+    "c6": 13
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797149461489,
-    "c6": 9
-   },
    {
     "t": 1797152155602,
     "c6": 10
@@ -5934,6 +5930,10 @@
    },
    {
     "t": 1797753250240,
+    "c6": 7
+   },
+   {
+    "t": 1797755768831,
     "c6": 7
    }
   ]
