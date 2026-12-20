@@ -302,6 +302,16 @@ const ETAT_F = path.join(DIR, 'etat.json'), ETAT = fs.existsSync(ETAT_F) ? JSON.
 const jourR = t => new Intl.DateTimeFormat('en-CA', { timeZone: 'Indian/Reunion' }).format(t);
 const hhmm = t => { const p = new Intl.DateTimeFormat('en-GB', { timeZone: 'Indian/Reunion', hour: '2-digit', minute: '2-digit', hour12: false }).formatToParts(t); return (+p.find(x => x.type === 'hour').value % 24) * 60 + +p.find(x => x.type === 'minute').value; };
 const sdCache = {};
+/* 20/12 (Pierre, cours Olinvest) : biais du jour PDH/PDL, en information / confluence seulement (n'entre PAS dans la note : testé sur 2 ans, il annonce
+   l'objectif du jour 59-67 % du temps contre 31-35 % pour l'opposé, mais filtrer nos trades avec ferait perdre +23R). Jours coupés à 22 h UTC.
+   La veille prend le plus haut de l'avant-veille et clôture dessous → baissier ; au-dessus → haussier ; symétrique pour le plus bas ; sinon sens de la bougie de la veille. */
+function biaisJour(h1b, now) {
+  const D = []; for (const b of h1b) { const k = Math.floor((b.t + 2 * 36e5) / 864e5) * 864e5 - 2 * 36e5, Z = D[D.length - 1]; if (Z && Z.t === k) { Z.h = Math.max(Z.h, b.h); Z.l = Math.min(Z.l, b.l); Z.c = b.c; } else D.push({ t: k, o: b.o, h: b.h, l: b.l, c: b.c }); }
+  const auj = Math.floor((now + 2 * 36e5) / 864e5) * 864e5 - 2 * 36e5, P = D.filter(x => x.t < auj); if (P.length < 2) return null;
+  const p2 = P[P.length - 2], p = P[P.length - 1];
+  const b = p.h > p2.h && p.c < p2.h ? -1 : p.l < p2.l && p.c > p2.l ? 1 : p.h > p2.h ? 1 : p.l < p2.l ? -1 : (p.c >= p.o ? 1 : -1);
+  return { dir: b, cible: b > 0 ? p.h : p.l };
+}
 function sdFor(sym) { if (sym in sdCache) return sdCache[sym]; const A = IN.actifs[sym]; if (!A || !A.h1 || !A.m5 || A.m5.length < 2) return sdCache[sym] = null; const h1 = toBars(A.h1), P = A.m5[A.m5.length - 1][4]; return sdCache[sym] = { sd: SDO.analyze(h1, P), P, d: A.decimales }; }
 
 /* zones M15 opposées : obstacles MINEURS (backtest : +0,38 R avec une zone M15 avant 2R, contre +0,91 R sans ; −0,31 R pour un obstacle majeur H1/H4) */
@@ -435,11 +445,13 @@ function zoneAlerts(msgs, status) {
       const plus = [z.fresh ? 'zone fraîche' : `retestée ${z.touches}×`, z.fvg ? 'FVG' : null, z.multi ? 'vue en H1 et H4' : null,
         FB.hit ? (FB.ote ? 'OTE Fibonacci 61,8–78,6 %' : 'retracement Fibonacci 50–88,6 %') : null,
         [asie.AH, asie.AL].some(p => p && p >= z.lo - 0.25 * a && p <= z.hi + 0.25 * a) ? 'alignée sur le haut/bas asiatique' : null, gz ? 'confluence gamma' : null].filter(Boolean);
+      const BJ = (() => { try { return biaisJour(toBars(A.h1 || []), now); } catch (e) { return null; } })();
+      if (BJ && BJ.dir === dirZ) plus.push(`biais du jour ${dirZ > 0 ? 'haussier' : 'baissier'} (PDH/PDL, objectif ${fmt(BJ.cible, d)})`);
       if (TV) msgs.push(`📈 Ton alerte TradingView (« ${String(TV.texte || '').slice(0, 120)} ») : ✅ PERTINENTE${TV.sens && TV.sens !== sens ? ` — attention, tu parlais d'un ${TV.sens.toLowerCase()}, la zone donne un${sens === 'VENTE' ? 'e' : ''} ${sens.toLowerCase()}` : ''}. Détails ci-dessous, la veille M1 démarre.`);
       msgs.push([`📍 ${sym} · ${sens} · ${lots.toFixed(lots < 1 ? 3 : 2)} lot (si entrée à la zone) · DANS LA ZONE ${ETz.txt}${FZ.htf_contre ? ' · ⚠️ CONTRE-TENDANCE' : ''}`, `ATTENTE DE CONFIRMATION : ne rentre pas encore.`, ...canauxZone(sym, dirZ > 0 ? 'ACHAT' : 'VENTE').map(l => '📡 ' + l), ...(GEO[sym] && ['élevé', 'extrême'].includes(GEO[sym].niveau) ? [geoTxt(GEO[sym]) + (GEO[sym].sens_probable && GEO[sym].sens_probable * dirZ < 0 ? ' · CONTRE cette zone' : ''), geoTitre(GEO[sym])].filter(Boolean) : []), ...(FZ.htf_contre ? [`⚠️ Contre la structure H4 : trade plus risqué. Si confirmé : 0,5 % de risque, 50 % fermés à 1R + break-even, le reste à la 1re cible.`] : []), '',
         `${z.flip ? 'Zone flip ' + z.tf + ' (' + (sup ? 'résistance' : 'support') + ')' : (sup ? 'Supply ' : 'Demand ') + z.tf} ${fmt(z.lo, d)} – ${fmt(z.hi, d)}, prix ${fmt(P, d)}`,
         `Note ${ETz.n}/5 : ${ETz.raisons.join(', ')}`, plus.length ? 'Atouts : ' + plus.join(', ') : '', ...IMz.lignes.map(l => '◦ ' + l), ...(VPz ? [`◦ VPIN ${fmt(VPz.vpin, 2)} (${Math.round(VPz.pct * 100)}e percentile sur 3 j${VPz.pct >= 0.8 ? ', flux informé élevé' : ''}) · flux sur 1 h : ${VPz.desequilibre > 0.08 ? 'acheteurs agressifs dominants' : VPz.desequilibre < -0.08 ? 'vendeurs agressifs dominants' : 'équilibré'}`] : []),
-        bz * dirZ <= -0.35 ? 'Attention : contre le biais macro.' : '', '',
+        bz * dirZ <= -0.35 ? 'Attention : contre le biais macro.' : '', BJ && BJ.dir === -dirZ ? `◦ Biais du jour PDH/PDL ${BJ.dir > 0 ? 'haussier' : 'baissier'} (objectif ${fmt(BJ.cible, d)}) : contre ce trade — information seulement, la note n'en tient pas compte.` : '', '',
         `Je surveille la réaction en M5, M3 et M1 jusqu'à ${new Date(fin).toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit', timeZone: 'Indian/Reunion' }).replace(':', 'h')}.`,
         `Dès que c'est confirmé, tu reçois 🟢🟢 BUY NOW ou 🔴🔴 SELL NOW avec l'entrée, le stop, les TP et la taille.`,
         `Zone invalidée si clôture ${sup ? 'au-dessus de' : 'sous'} ${fmt(stop, d)}.`, '',
