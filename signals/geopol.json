@@ -1,65 +1,86 @@
 {
- "le": 1797800478687,
+ "le": 1797803169988,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.98,
+   "pic_couverture": 1.04,
    "reference": "7 j",
-   "titres_6h": 17,
-   "titres_24h": 76,
-   "escalade": 23,
+   "titres_6h": 18,
+   "titres_24h": 77,
+   "escalade": 20,
    "apaisement": 2,
-   "ton": 0.5,
+   "ton": 0.47,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Four oil tankers hit by explosions in Strait of Hormuz, Iran says - Qazinform",
+     "source": "Qazinform",
+     "date": "Sun, 20 Dec 2026 21:23:55 GMT"
+    },
     {
      "titre": "Who is Iran’s new oil minister, Hamid Bovard? - Al Jazeera",
      "source": "Al Jazeera",
      "date": "Sun, 20 Dec 2026 20:19:28 GMT"
     },
     {
+     "titre": "Rubio says Hormuz energy flows back to 80%, with only Iranian oil blocked - Social News XYZ",
+     "source": "Social News XYZ",
+     "date": "Sun, 20 Dec 2026 19:41:15 GMT"
+    },
+    {
      "titre": "Hormuz shipping risks test India’s oil supply routes - https://www.newsage.in/",
      "source": "https://www.newsage.in/",
      "date": "Sun, 20 Dec 2026 18:18:39 GMT"
-    },
-    {
-     "titre": "Iran reports explosions on two oil tankers in Strait of Hormuz - Apa.az",
-     "source": "Apa.az",
-     "date": "Sun, 20 Dec 2026 18:08:00 GMT"
-    },
-    {
-     "titre": "Drone strike halts oil pumping in Basra as IRGC reports tanker blasts in the Strait of Hormuz - Euronews.com",
-     "source": "Euronews.com",
-     "date": "Sun, 20 Dec 2026 18:04:32 GMT"
     }
    ],
    "source": "Google News"
   },
   "XAUUSD": {
    "nom": "Or",
-   "niveau": "normal",
-   "pic_couverture": 0.0,
+   "niveau": "élevé",
+   "pic_couverture": 2.03,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
-   "sens_probable": 0,
-   "titres": [],
+   "titres_6h": 17,
+   "titres_24h": 55,
+   "escalade": 11,
+   "apaisement": 1,
+   "ton": 0.29,
+   "sens_probable": 1,
+   "titres": [
+    {
+     "titre": "🇺🇸 Gold sank in 2008. It sank again in March 2020. Both times, it soared once the Fed pumped money into the system. Jeffrey Currie says gold's recent slide could be another sign of a liquidity crunch, and calls its risk/reward heading into 2027 \"quite high.\" @ - X",
+     "source": "X",
+     "date": "Sun, 20 Dec 2026 21:05:00 GMT"
+    },
+    {
+     "titre": "Behind China's renewed push to turn geopolitical turmoil into yuan gains - Japan Today",
+     "source": "Japan Today",
+     "date": "Sun, 20 Dec 2026 21:00:00 GMT"
+    },
+    {
+     "titre": "Saudi Coalition Claims Strike on Ras Isa Port | 12AM HEADLINES - Aaj English TV",
+     "source": "Aaj English TV",
+     "date": "Sun, 20 Dec 2026 19:37:05 GMT"
+    },
+    {
+     "titre": "Paralympic champion Maksym Popov killed in Russian strike on Zaporizhzhia - UkrMedia News",
+     "source": "UkrMedia News",
+     "date": "Sun, 20 Dec 2026 18:40:38 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.24,
+   "pic_couverture": 1.12,
    "reference": "7 j",
-   "titres_6h": 42,
+   "titres_6h": 38,
    "titres_24h": 90,
-   "escalade": 45,
-   "apaisement": 15,
-   "ton": 0.41,
+   "escalade": 43,
+   "apaisement": 13,
+   "ton": 0.42,
    "sens_probable": 0,
    "titres": [
     {
@@ -73,14 +94,14 @@
      "date": "Sun, 20 Dec 2026 20:36:16 GMT"
     },
     {
+     "titre": "Putin's army advances in Donbas as Wagner group assassins CAPTURE power plant - The Sun",
+     "source": "The Sun",
+     "date": "Sun, 20 Dec 2026 20:31:00 GMT"
+    },
+    {
      "titre": "Ukraine attempted 1st ballistic missile attack on Moscow, says Russian military official - Anadolu Ajansı",
      "source": "Anadolu Ajansı",
      "date": "Sun, 20 Dec 2026 20:21:08 GMT"
-    },
-    {
-     "titre": "Ukraine's scam call empire thrives amid war and graft: report - The Standard (HK)",
-     "source": "The Standard (HK)",
-     "date": "Sun, 20 Dec 2026 20:16:45 GMT"
     }
    ],
    "source": "Google News"
@@ -88,34 +109,34 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 1.58,
+   "pic_couverture": 1.69,
    "reference": "7 j",
-   "titres_6h": 15,
-   "titres_24h": 53,
-   "escalade": 6,
+   "titres_6h": 16,
+   "titres_24h": 54,
+   "escalade": 7,
    "apaisement": 2,
-   "ton": 0.16,
+   "ton": 0.19,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Europe hides Ukraine strike plans from US as Russia threatens NATO factories over Crimea - Bankingnews",
-     "source": "Bankingnews",
-     "date": "Sun, 20 Dec 2026 19:29:03 GMT"
+     "titre": "Jay in Kyiv (@jayinkyiv): \"Russia's fuel crisis has now spread to diesel, the foundation of the Russian economy.\" - Substack",
+     "source": "Substack",
+     "date": "Sun, 20 Dec 2026 21:20:16 GMT"
+    },
+    {
+     "titre": "Iran Closes Government Offices Nationwide Tuesday to Conserve Energy - ClashReport",
+     "source": "ClashReport",
+     "date": "Sun, 20 Dec 2026 20:51:00 GMT"
     },
     {
      "titre": "Biden says world faces nuclear 'Armageddon' as Putin 'isn't joking' about attack - The Sun",
      "source": "The Sun",
-     "date": "Sun, 20 Dec 2026 19:18:34 GMT"
+     "date": "Sun, 20 Dec 2026 20:02:49 GMT"
     },
     {
-     "titre": "Ukrainian ambassador to UK resigns amid crisis of Zelensky regime - World Socialist Web Site",
-     "source": "World Socialist Web Site",
-     "date": "Sun, 20 Dec 2026 19:15:30 GMT"
-    },
-    {
-     "titre": "WSJ: European intelligence agencies are keeping plans for Ukrainian strikes secret from the U.S - LIGA.net",
-     "source": "LIGA.net",
-     "date": "Sun, 20 Dec 2026 18:00:00 GMT"
+     "titre": "Europe hides Ukraine strike plans from US as Russia threatens NATO factories over Crimea - Bankingnews",
+     "source": "Bankingnews",
+     "date": "Sun, 20 Dec 2026 19:29:03 GMT"
     }
    ],
    "source": "Google News"
@@ -123,33 +144,54 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 0.77,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 18,
+   "titres_24h": 91,
+   "escalade": 7,
+   "apaisement": 2,
+   "ton": 0.12,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Bitcoin Has Had One of Its Worst Years Since 2022. Why Have These 2 Cryptos Held Up? - 24/7 Wall St.",
+     "source": "24/7 Wall St.",
+     "date": "Sun, 20 Dec 2026 21:32:00 GMT"
+    },
+    {
+     "titre": "1-to-1 backed products hold 98.8% of tokenized ETF market, Token Terminal data shows - Crypto Briefing",
+     "source": "Crypto Briefing",
+     "date": "Sun, 20 Dec 2026 20:33:08 GMT"
+    },
+    {
+     "titre": "Bullish's $4.2B Equiniti Deal Gets SEC Tokenization Relief - Altcoin Buzz",
+     "source": "Altcoin Buzz",
+     "date": "Sun, 20 Dec 2026 20:25:39 GMT"
+    },
+    {
+     "titre": "Ondo leads tokenized ETF market with $434.1 million market cap, Token Terminal data shows - Crypto Briefing",
+     "source": "Crypto Briefing",
+     "date": "Sun, 20 Dec 2026 20:23:39 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 1.08,
+   "pic_couverture": 0.96,
    "reference": "7 j",
-   "titres_6h": 9,
-   "titres_24h": 62,
-   "escalade": 13,
-   "apaisement": 2,
-   "ton": 0.39,
+   "titres_6h": 8,
+   "titres_24h": 61,
+   "escalade": 12,
+   "apaisement": 3,
+   "ton": 0.32,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Lutnick Wants Kill Switch in AI Chips Bound for China - TechnoSports Media Group",
-     "source": "TechnoSports Media Group",
-     "date": "Sun, 20 Dec 2026 20:54:53 GMT"
+     "titre": "Behind China's renewed push to turn geopolitical turmoil into yuan gains - Japan Today",
+     "source": "Japan Today",
+     "date": "Sun, 20 Dec 2026 21:00:00 GMT"
     },
     {
      "titre": "EU, UK set to delay post-Brexit EV trade deal, averting January tariff hit - Automotive News",
@@ -157,14 +199,14 @@
      "date": "Sun, 20 Dec 2026 20:07:00 GMT"
     },
     {
+     "titre": "Donald Trump - Latest news, photos and analysis of the former US President - The Mirror - Page 219 - The Mirror",
+     "source": "The Mirror",
+     "date": "Sun, 20 Dec 2026 20:03:43 GMT"
+    },
+    {
      "titre": "How to Win a Trade War: A friendly guide to an unfriendly world - Interest.co.nz",
      "source": "Interest.co.nz",
      "date": "Sun, 20 Dec 2026 20:00:00 GMT"
-    },
-    {
-     "titre": "Cyber Attacks Australia: Home Affairs Hit. Who Is Responsible, and How Can Canberra Respond? - Diplomacy and Law",
-     "source": "Diplomacy and Law",
-     "date": "Sun, 20 Dec 2026 19:04:51 GMT"
     }
    ],
    "source": "Google News"
@@ -172,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797198067154,
-    "c6": 8
-   },
    {
     "t": 1797200763792,
     "c6": 6
@@ -1119,13 +1157,13 @@
    {
     "t": 1797800478687,
     "c6": 17
+   },
+   {
+    "t": 1797803169988,
+    "c6": 18
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797198067154,
-    "c6": 0
-   },
    {
     "t": 1797200763792,
     "c6": 14
@@ -2069,13 +2107,13 @@
    {
     "t": 1797800478687,
     "c6": 0
+   },
+   {
+    "t": 1797803169988,
+    "c6": 17
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797198067154,
-    "c6": 21
-   },
    {
     "t": 1797200763792,
     "c6": 22
@@ -3019,13 +3057,13 @@
    {
     "t": 1797800478687,
     "c6": 42
+   },
+   {
+    "t": 1797803169988,
+    "c6": 38
    }
   ],
   "GER40": [
-   {
-    "t": 1797198067154,
-    "c6": 11
-   },
    {
     "t": 1797200763792,
     "c6": 10
@@ -3969,13 +4007,13 @@
    {
     "t": 1797800478687,
     "c6": 15
+   },
+   {
+    "t": 1797803169988,
+    "c6": 16
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797198067154,
-    "c6": 17
-   },
    {
     "t": 1797200763792,
     "c6": 14
@@ -4919,13 +4957,13 @@
    {
     "t": 1797800478687,
     "c6": 0
+   },
+   {
+    "t": 1797803169988,
+    "c6": 18
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797198067154,
-    "c6": 7
-   },
    {
     "t": 1797200763792,
     "c6": 0
@@ -5869,6 +5907,10 @@
    {
     "t": 1797800478687,
     "c6": 9
+   },
+   {
+    "t": 1797803169988,
+    "c6": 8
    }
   ]
  }
