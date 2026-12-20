@@ -1,16 +1,16 @@
 {
- "le": 1797752765250,
+ "le": 1797753250240,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.7,
+   "pic_couverture": 0.64,
    "reference": "7 j",
-   "titres_6h": 12,
-   "titres_24h": 87,
+   "titres_6h": 11,
+   "titres_24h": 84,
    "escalade": 9,
    "apaisement": 0,
-   "ton": 0.45,
+   "ton": 0.47,
    "sens_probable": 0,
    "titres": [
     {
@@ -29,9 +29,9 @@
      "date": "Sun, 20 Dec 2026 06:37:41 GMT"
     },
     {
-     "titre": "Violating oil tankers catch fire in Hormuz Strait; Iran’s IRGC Navy, Army Navy warn vessels against violating regulations - Pars Today",
-     "source": "Pars Today",
-     "date": "Sun, 20 Dec 2026 06:19:00 GMT"
+     "titre": "Strait of Hormuz energy flows restored to 80%, only Iranian oil blocked from leaving Middle East: Marco Rubio - BusinessLine",
+     "source": "BusinessLine",
+     "date": "Sun, 20 Dec 2026 05:52:55 GMT"
     }
    ],
    "source": "Google News"
@@ -39,7 +39,7 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.02,
+   "pic_couverture": 1.03,
    "reference": "7 j",
    "titres_6h": 9,
    "titres_24h": 50,
@@ -78,9 +78,9 @@
    "reference": "7 j",
    "titres_6h": 23,
    "titres_24h": 95,
-   "escalade": 31,
+   "escalade": 30,
    "apaisement": 6,
-   "ton": 0.51,
+   "ton": 0.5,
    "sens_probable": 0,
    "titres": [
     {
@@ -109,13 +109,13 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.89,
+   "pic_couverture": 0.79,
    "reference": "7 j",
-   "titres_6h": 9,
-   "titres_24h": 43,
+   "titres_6h": 8,
+   "titres_24h": 44,
    "escalade": 6,
    "apaisement": 1,
-   "ton": 0.33,
+   "ton": 0.36,
    "sens_probable": 0,
    "titres": [
     {
@@ -148,9 +148,9 @@
    "reference": "7 j",
    "titres_6h": 14,
    "titres_24h": 96,
-   "escalade": 10,
+   "escalade": 11,
    "apaisement": 0,
-   "ton": 0.34,
+   "ton": 0.37,
    "sens_probable": 0,
    "titres": [
     {
@@ -182,7 +182,7 @@
    "pic_couverture": 0.86,
    "reference": "7 j",
    "titres_6h": 7,
-   "titres_24h": 59,
+   "titres_24h": 58,
    "escalade": 10,
    "apaisement": 2,
    "ton": 0.4,
@@ -1161,6 +1161,10 @@
    {
     "t": 1797752765250,
     "c6": 12
+   },
+   {
+    "t": 1797753250240,
+    "c6": 11
    }
   ],
   "XAUUSD": [
@@ -2110,6 +2114,10 @@
    },
    {
     "t": 1797752765250,
+    "c6": 9
+   },
+   {
+    "t": 1797753250240,
     "c6": 9
    }
   ],
@@ -3061,6 +3069,10 @@
    {
     "t": 1797752765250,
     "c6": 23
+   },
+   {
+    "t": 1797753250240,
+    "c6": 23
    }
   ],
   "GER40": [
@@ -4011,6 +4023,10 @@
    {
     "t": 1797752765250,
     "c6": 9
+   },
+   {
+    "t": 1797753250240,
+    "c6": 8
    }
   ],
   "BTCUSD": [
@@ -4961,6 +4977,10 @@
    {
     "t": 1797752765250,
     "c6": 14
+   },
+   {
+    "t": 1797753250240,
+    "c6": 14
    }
   ],
   "AUDUSD": [
@@ -5910,6 +5930,10 @@
    },
    {
     "t": 1797752765250,
+    "c6": 7
+   },
+   {
+    "t": 1797753250240,
     "c6": 7
    }
   ]
