@@ -310,7 +310,8 @@ function biaisJour(h1b, now) {
   const auj = Math.floor((now + 2 * 36e5) / 864e5) * 864e5 - 2 * 36e5, P = D.filter(x => x.t < auj); if (P.length < 2) return null;
   const p2 = P[P.length - 2], p = P[P.length - 1];
   const b = p.h > p2.h && p.c < p2.h ? -1 : p.l < p2.l && p.c > p2.l ? 1 : p.h > p2.h ? 1 : p.l < p2.l ? -1 : (p.c >= p.o ? 1 : -1);
-  return { dir: b, cible: b > 0 ? p.h : p.l };
+  const P0 = h1b.length ? h1b[h1b.length - 1].c : null;
+  return { dir: b, cible: b > 0 ? p.h : p.l, box: P0 != null && p.h > p.l ? { p: (P0 - p.l) / (p.h - p.l), h: p.h, l: p.l } : null }; /* 20/12 : position du prix dans la « box » de la veille (vidéo Box Theory) */
 }
 function sdFor(sym) { if (sym in sdCache) return sdCache[sym]; const A = IN.actifs[sym]; if (!A || !A.h1 || !A.m5 || A.m5.length < 2) return sdCache[sym] = null; const h1 = toBars(A.h1), P = A.m5[A.m5.length - 1][4]; return sdCache[sym] = { sd: SDO.analyze(h1, P), P, d: A.decimales }; }
 
@@ -451,7 +452,7 @@ function zoneAlerts(msgs, status) {
       msgs.push([`📍 ${sym} · ${sens} · ${lots.toFixed(lots < 1 ? 3 : 2)} lot (si entrée à la zone) · DANS LA ZONE ${ETz.txt}${FZ.htf_contre ? ' · ⚠️ CONTRE-TENDANCE' : ''}`, `ATTENTE DE CONFIRMATION : ne rentre pas encore.`, ...canauxZone(sym, dirZ > 0 ? 'ACHAT' : 'VENTE').map(l => '📡 ' + l), ...(GEO[sym] && ['élevé', 'extrême'].includes(GEO[sym].niveau) ? [geoTxt(GEO[sym]) + (GEO[sym].sens_probable && GEO[sym].sens_probable * dirZ < 0 ? ' · CONTRE cette zone' : ''), geoTitre(GEO[sym])].filter(Boolean) : []), ...(FZ.htf_contre ? [`⚠️ Contre la structure H4 : trade plus risqué. Si confirmé : 0,5 % de risque, 50 % fermés à 1R + break-even, le reste à la 1re cible.`] : []), '',
         `${z.flip ? 'Zone flip ' + z.tf + ' (' + (sup ? 'résistance' : 'support') + ')' : (sup ? 'Supply ' : 'Demand ') + z.tf} ${fmt(z.lo, d)} – ${fmt(z.hi, d)}, prix ${fmt(P, d)}`,
         `Note ${ETz.n}/5 : ${ETz.raisons.join(', ')}`, plus.length ? 'Atouts : ' + plus.join(', ') : '', ...IMz.lignes.map(l => '◦ ' + l), ...(VPz ? [`◦ VPIN ${fmt(VPz.vpin, 2)} (${Math.round(VPz.pct * 100)}e percentile sur 3 j${VPz.pct >= 0.8 ? ', flux informé élevé' : ''}) · flux sur 1 h : ${VPz.desequilibre > 0.08 ? 'acheteurs agressifs dominants' : VPz.desequilibre < -0.08 ? 'vendeurs agressifs dominants' : 'équilibré'}`] : []),
-        bz * dirZ <= -0.35 ? 'Attention : contre le biais macro.' : '', BJ && BJ.dir === -dirZ ? `◦ Biais du jour PDH/PDL ${BJ.dir > 0 ? 'haussier' : 'baissier'} (objectif ${fmt(BJ.cible, d)}) : contre ce trade — information seulement, la note n'en tient pas compte.` : '', '',
+        bz * dirZ <= -0.35 ? 'Attention : contre le biais macro.' : '', BJ && BJ.box && (dirZ > 0 ? BJ.box.p >= 2 / 3 : BJ.box.p <= 1 / 3) ? `◦ Box de la veille : ${dirZ > 0 ? 'achat dans le tiers haut' : 'vente dans le tiers bas'} (${Math.round(BJ.box.p * 100)} %) — sur 2 ans ces trades n'ont rapporté que +0,07R en moyenne (contre +0,62R pour les autres) : information seulement.` : '', BJ && BJ.dir === -dirZ ? `◦ Biais du jour PDH/PDL ${BJ.dir > 0 ? 'haussier' : 'baissier'} (objectif ${fmt(BJ.cible, d)}) : contre ce trade — information seulement, la note n'en tient pas compte.` : '', '',
         `Je surveille la réaction en M5, M3 et M1 jusqu'à ${new Date(fin).toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit', timeZone: 'Indian/Reunion' }).replace(':', 'h')}.`,
         `Dès que c'est confirmé, tu reçois 🟢🟢 BUY NOW ou 🔴🔴 SELL NOW avec l'entrée, le stop, les TP et la taille.`,
         `Zone invalidée si clôture ${sup ? 'au-dessus de' : 'sous'} ${fmt(stop, d)}.`, '',
