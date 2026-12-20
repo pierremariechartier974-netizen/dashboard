@@ -1,30 +1,51 @@
 {
- "le": 1797736570785,
+ "le": 1797739273265,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 0.23,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 4,
+   "titres_24h": 97,
+   "escalade": 12,
+   "apaisement": 1,
+   "ton": 0.55,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Saudi Port Threat Puts Red Sea Shipping Costs in Focus - CEOWORLD magazine",
+     "source": "CEOWORLD magazine",
+     "date": "Sun, 20 Dec 2026 03:10:34 GMT"
+    },
+    {
+     "titre": "Two More Oil Tankers Reportedly Catch Fire In Strait Of Hormuz, IRGC Claims - The Times of India",
+     "source": "The Times of India",
+     "date": "Sun, 20 Dec 2026 01:00:02 GMT"
+    },
+    {
+     "titre": "India redraws its energy map beyond Hormuz - Qatar Tribune",
+     "source": "Qatar Tribune",
+     "date": "Sun, 20 Dec 2026 00:27:27 GMT"
+    },
+    {
+     "titre": "Ukraine's forces strike one of Russia's largest oil refineries in the south – Rubryka - Rubryka",
+     "source": "Rubryka",
+     "date": "Sun, 20 Dec 2026 00:20:47 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.56,
+   "pic_couverture": 0.45,
    "reference": "7 j",
-   "titres_6h": 5,
-   "titres_24h": 48,
-   "escalade": 8,
+   "titres_6h": 4,
+   "titres_24h": 45,
+   "escalade": 9,
    "apaisement": 1,
-   "ton": 0.47,
+   "ton": 0.57,
    "sens_probable": 0,
    "titres": [
     {
@@ -53,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.61,
+   "pic_couverture": 0.55,
    "reference": "7 j",
-   "titres_6h": 21,
-   "titres_24h": 98,
-   "escalade": 35,
+   "titres_6h": 19,
+   "titres_24h": 96,
+   "escalade": 30,
    "apaisement": 2,
-   "ton": 0.58,
+   "ton": 0.56,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Ukraine war briefing: Romania has ‘no doubt’ Russia is responsible for drone attacks in Black Sea - The Guardian",
-     "source": "The Guardian",
-     "date": "Sun, 20 Dec 2026 02:38:00 GMT"
+     "titre": "Ukrainians who flee Russia's war sometimes end up exploited at work abroad, mostly in EU, Ukraine's police say. Poland, Lithuania, and Finland come up most - Euromaidan Press",
+     "source": "Euromaidan Press",
+     "date": "Sun, 20 Dec 2026 03:45:00 GMT"
     },
     {
-     "titre": "Russia becomes KGB state - EJ Insight",
-     "source": "EJ Insight",
-     "date": "Sun, 20 Dec 2026 01:49:00 GMT"
+     "titre": "Hyperliquid Restricts Access for Wallets That Traded With KuCoin After EU Sanctions - bloomingbit",
+     "source": "bloomingbit",
+     "date": "Sun, 20 Dec 2026 03:42:53 GMT"
     },
     {
-     "titre": "“Offered a job, not a war”: South-East Asians duped into Russia’s fight - sightmagazine.com.au",
-     "source": "sightmagazine.com.au",
-     "date": "Sun, 20 Dec 2026 01:39:33 GMT"
+     "titre": "Why Is There So Much Russia-Ukraine War Footage? The Economy Behind Battlefield Videos - DefenceXP",
+     "source": "DefenceXP",
+     "date": "Sun, 20 Dec 2026 03:22:12 GMT"
     },
     {
-     "titre": "Foreign Affairs Council: Press remarks by High Representative Kaja Kallas upon arrival - EEAS",
-     "source": "EEAS",
-     "date": "Sun, 20 Dec 2026 01:27:01 GMT"
+     "titre": "EU Bans Transactions With 7 Russian Crypto Firms in New Sweep - Cryptonews.net",
+     "source": "Cryptonews.net",
+     "date": "Sun, 20 Dec 2026 03:19:30 GMT"
     }
    ],
    "source": "Google News"
@@ -88,43 +109,95 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 0.4,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
+   "titres_6h": 4,
+   "titres_24h": 44,
+   "escalade": 4,
    "apaisement": 0,
-   "ton": 0.0,
+   "ton": 0.29,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "With fossil fuel, US hits carbon-emission goal ahead of schedule, has energy prices below Europe - Just The News",
+     "source": "Just The News",
+     "date": "Sun, 20 Dec 2026 03:55:05 GMT"
+    },
+    {
+     "titre": "Energy Crisis Looms For Central Asia - Eurasia Review",
+     "source": "Eurasia Review",
+     "date": "Sun, 20 Dec 2026 01:33:04 GMT"
+    },
+    {
+     "titre": "India redraws its energy map beyond Hormuz - Qatar Tribune",
+     "source": "Qatar Tribune",
+     "date": "Sun, 20 Dec 2026 00:27:27 GMT"
+    },
+    {
+     "titre": "Germany May Need 50 New Power Plants to Keep the Lights On - Yahoo Finance",
+     "source": "Yahoo Finance",
+     "date": "Sun, 20 Dec 2026 00:00:00 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 0.54,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
+   "titres_6h": 13,
+   "titres_24h": 98,
+   "escalade": 8,
    "apaisement": 0,
-   "ton": 0.0,
+   "ton": 0.21,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Hyperliquid Restricts Access for Wallets That Traded With KuCoin After EU Sanctions - bloomingbit",
+     "source": "bloomingbit",
+     "date": "Sun, 20 Dec 2026 03:42:53 GMT"
+    },
+    {
+     "titre": "WisdomTree Opens the Door to Tokenized ETFs Following SEC Staff Relief - CryptoRank",
+     "source": "CryptoRank",
+     "date": "Sun, 20 Dec 2026 02:58:37 GMT"
+    },
+    {
+     "titre": "EU Bans Dealings With 7 Russian Digital-Asset Firms - bloomingbit",
+     "source": "bloomingbit",
+     "date": "Sun, 20 Dec 2026 02:49:12 GMT"
+    },
+    {
+     "titre": "EU Bans Transactions With Seven Russian Crypto Firms Under New Sanctions - www.tokenpost.com",
+     "source": "www.tokenpost.com",
+     "date": "Sun, 20 Dec 2026 02:33:00 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.6,
+   "pic_couverture": 0.73,
    "reference": "7 j",
-   "titres_6h": 5,
+   "titres_6h": 6,
    "titres_24h": 53,
-   "escalade": 6,
+   "escalade": 8,
    "apaisement": 1,
-   "ton": 0.42,
+   "ton": 0.47,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Russia and Iran discuss ways to respond to US sanctions. - Vietnam.vn",
+     "source": "Vietnam.vn",
+     "date": "Sun, 20 Dec 2026 02:21:54 GMT"
+    },
+    {
+     "titre": "US Treasury Removes Sanctions on Six Companies and Nine Tankers: What the Decision Could Mean for Washington-Beijing Trade Relations - Business Upturn",
+     "source": "Business Upturn",
+     "date": "Sun, 20 Dec 2026 01:09:33 GMT"
+    },
     {
      "titre": "What will US-China relations be like in 2027? - Vietnam.vn",
      "source": "Vietnam.vn",
@@ -134,16 +207,6 @@
      "titre": "U.S. Democratic senator introduces bill to end China's trade status ahead of Trump-Xi meeting - 朝日新聞",
      "source": "朝日新聞",
      "date": "Sun, 20 Dec 2026 00:36:57 GMT"
-    },
-    {
-     "titre": "Iran urges BRICS to move beyond statements, proposes 5-point plan against unilateral sanctions - Lokmat Times",
-     "source": "Lokmat Times",
-     "date": "Sat, 19 Dec 2026 23:37:30 GMT"
-    },
-    {
-     "titre": "US-China Auto Trade War: How Washington's Chinese Car Ban Could Reshape Global Markets - Modern Diplomacy",
-     "source": "Modern Diplomacy",
-     "date": "Sat, 19 Dec 2026 23:00:39 GMT"
     }
    ],
    "source": "Google News"
@@ -151,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797133260326,
-    "c6": 9
-   },
    {
     "t": 1797135963516,
     "c6": 9
@@ -1098,13 +1157,13 @@
    {
     "t": 1797736570785,
     "c6": 0
+   },
+   {
+    "t": 1797739273265,
+    "c6": 4
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797133260326,
-    "c6": 8
-   },
    {
     "t": 1797135963516,
     "c6": 8
@@ -2048,13 +2107,13 @@
    {
     "t": 1797736570785,
     "c6": 5
+   },
+   {
+    "t": 1797739273265,
+    "c6": 4
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797133260326,
-    "c6": 21
-   },
    {
     "t": 1797135963516,
     "c6": 0
@@ -2998,13 +3057,13 @@
    {
     "t": 1797736570785,
     "c6": 21
+   },
+   {
+    "t": 1797739273265,
+    "c6": 19
    }
   ],
   "GER40": [
-   {
-    "t": 1797133260326,
-    "c6": 6
-   },
    {
     "t": 1797135963516,
     "c6": 0
@@ -3948,13 +4007,13 @@
    {
     "t": 1797736570785,
     "c6": 0
+   },
+   {
+    "t": 1797739273265,
+    "c6": 4
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797133260326,
-    "c6": 11
-   },
    {
     "t": 1797135963516,
     "c6": 9
@@ -4898,13 +4957,13 @@
    {
     "t": 1797736570785,
     "c6": 0
+   },
+   {
+    "t": 1797739273265,
+    "c6": 13
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797133260326,
-    "c6": 9
-   },
    {
     "t": 1797135963516,
     "c6": 10
@@ -5848,6 +5907,10 @@
    {
     "t": 1797736570785,
     "c6": 5
+   },
+   {
+    "t": 1797739273265,
+    "c6": 6
    }
   ]
  }
