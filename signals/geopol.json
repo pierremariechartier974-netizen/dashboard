@@ -1,18 +1,23 @@
 {
- "le": 1797731253880,
+ "le": 1797733872947,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.17,
+   "pic_couverture": 0.12,
    "reference": "7 j",
-   "titres_6h": 3,
+   "titres_6h": 2,
    "titres_24h": 97,
-   "escalade": 16,
+   "escalade": 14,
    "apaisement": 3,
-   "ton": 0.57,
+   "ton": 0.52,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Two More Oil Tankers Reportedly Catch Fire In Strait Of Hormuz, IRGC Claims - The Times of India",
+     "source": "The Times of India",
+     "date": "Sun, 20 Dec 2026 01:00:02 GMT"
+    },
     {
      "titre": "Ukraine's forces strike one of Russia's largest oil refineries in the south – Rubryka - Rubryka",
      "source": "Rubryka",
@@ -27,11 +32,6 @@
      "titre": "Two more oil tankers rocked by explosions in Hormuz | Middle East News - Yeni Safak English",
      "source": "Yeni Safak English",
      "date": "Sat, 19 Dec 2026 20:12:04 GMT"
-    },
-    {
-     "titre": "Iran's IRGC warns of \"greater seriousness\" against vessels involved in STS oil transfer in Hormuz Strait - Macau Business",
-     "source": "Macau Business",
-     "date": "Sat, 19 Dec 2026 19:42:54 GMT"
     }
    ],
    "source": "Google News"
@@ -39,15 +39,20 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.79,
+   "pic_couverture": 0.9,
    "reference": "7 j",
-   "titres_6h": 7,
-   "titres_24h": 41,
+   "titres_6h": 8,
+   "titres_24h": 48,
    "escalade": 8,
    "apaisement": 1,
    "ton": 0.44,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Iran Imports 65 Tons of Gold Amid US Sanctions - Dailyhunt",
+     "source": "Dailyhunt",
+     "date": "Sun, 20 Dec 2026 02:27:46 GMT"
+    },
     {
      "titre": "Gold More Than Tripled Since January 2016. $10,000 in Franco-Nevada, a Gold Company That Never Digs a Mine, Grew to About $60,000 - 24/7 Wall St.",
      "source": "24/7 Wall St.",
@@ -57,11 +62,6 @@
      "titre": "Ports, gold and power: Inside the UAE’s expanding role in Africa - Hiiraan Online",
      "source": "Hiiraan Online",
      "date": "Sat, 19 Dec 2026 23:02:02 GMT"
-    },
-    {
-     "titre": "Trump's decision to start Iran war to be probed by Senate Democrats (CL1:COM) - Seeking Alpha",
-     "source": "Seeking Alpha",
-     "date": "Sat, 19 Dec 2026 22:14:48 GMT"
     },
     {
      "titre": "US Caps Tariffs on Indonesian Exports at 18% in New Deal - JournalArta",
@@ -74,54 +74,38 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.91,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 31,
-   "titres_24h": 97,
-   "escalade": 40,
-   "apaisement": 2,
-   "ton": 0.6,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "“Offered a job, not a war”: South-East Asians duped into Russia’s fight - sightmagazine.com.au",
-     "source": "sightmagazine.com.au",
-     "date": "Sun, 20 Dec 2026 01:39:33 GMT"
-    },
-    {
-     "titre": "‘US is not going to leave NATO, but it has reduced commitments’ - The News Pakistan",
-     "source": "The News Pakistan",
-     "date": "Sun, 20 Dec 2026 01:12:18 GMT"
-    },
-    {
-     "titre": "Binance and Bybit block KuCoin transactions after EU’s 22nd Russia sanctions package - Crypto Briefing",
-     "source": "Crypto Briefing",
-     "date": "Sun, 20 Dec 2026 00:53:44 GMT"
-    },
-    {
-     "titre": "Why Is There So Much Russia-Ukraine War Footage? The Economy Behind Battlefield Videos - DefenceXP",
-     "source": "DefenceXP",
-     "date": "Sun, 20 Dec 2026 00:33:20 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.6,
+   "pic_couverture": 0.4,
    "reference": "7 j",
-   "titres_6h": 6,
-   "titres_24h": 48,
+   "titres_6h": 4,
+   "titres_24h": 50,
    "escalade": 7,
    "apaisement": 0,
-   "ton": 0.35,
+   "ton": 0.33,
    "sens_probable": 0,
    "titres": [
     {
      "titre": "Energy Crisis Looms For Central Asia - Eurasia Review",
      "source": "Eurasia Review",
      "date": "Sun, 20 Dec 2026 01:33:04 GMT"
+    },
+    {
+     "titre": "India redraws its energy map beyond Hormuz - Qatar Tribune",
+     "source": "Qatar Tribune",
+     "date": "Sun, 20 Dec 2026 00:27:27 GMT"
     },
     {
      "titre": "Germany May Need 50 New Power Plants to Keep the Lights On - Yahoo Finance",
@@ -132,11 +116,6 @@
      "titre": "Rep. Tlaib Blasts Trump Administration For Ending Sudanese Immigrants’ Protected Status Amid Ongoing Civil War — Says Claiming It Is “Safe To Return” Is “Despicable” As War Has Killed Over 150,000, Displaced Millions And Created World’s Largest Hung - NewsBreak: Local News & Alerts",
      "source": "NewsBreak: Local News & Alerts",
      "date": "Sat, 19 Dec 2026 22:00:03 GMT"
-    },
-    {
-     "titre": "Iran War Could Usher in a New Energy World Order - The New York Times",
-     "source": "The New York Times",
-     "date": "Sat, 19 Dec 2026 20:26:52 GMT"
     }
    ],
    "source": "Google News"
@@ -144,24 +123,24 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.42,
+   "pic_couverture": 0.46,
    "reference": "7 j",
-   "titres_6h": 10,
+   "titres_6h": 11,
    "titres_24h": 98,
-   "escalade": 5,
+   "escalade": 4,
    "apaisement": 0,
-   "ton": 0.13,
+   "ton": 0.11,
    "sens_probable": 0,
    "titres": [
-    {
-     "titre": "Gala Games hack: owner key mints 3.5bn GALA - CryptoTicker.io",
-     "source": "CryptoTicker.io",
-     "date": "Sun, 20 Dec 2026 01:13:46 GMT"
-    },
     {
      "titre": "Binance and Bybit block KuCoin transactions after EU’s 22nd Russia sanctions package - Crypto Briefing",
      "source": "Crypto Briefing",
      "date": "Sun, 20 Dec 2026 00:53:44 GMT"
+    },
+    {
+     "titre": "iShares MSCI EAFE Tokenized ETF (Ondo) price today, EFAon to USD chart, marketcap and volume - CryptoSlate",
+     "source": "CryptoSlate",
+     "date": "Sat, 19 Dec 2026 23:17:24 GMT"
     },
     {
      "titre": "Grok Predicts Cardano ADA Rally to $4.75 by 2027 - Cryptonews",
@@ -169,9 +148,9 @@
      "date": "Sat, 19 Dec 2026 23:09:32 GMT"
     },
     {
-     "titre": "Bitcoin enters 2027 facing ETF outflows and hig... - Pluang",
-     "source": "Pluang",
-     "date": "Sat, 19 Dec 2026 22:45:51 GMT"
+     "titre": "Bitcoin: Theoretical attack of GPT-6.3 Astra – What about keys? - SecNews.gr",
+     "source": "SecNews.gr",
+     "date": "Sat, 19 Dec 2026 22:55:33 GMT"
     }
    ],
    "source": "Google News"
@@ -179,13 +158,13 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.84,
+   "pic_couverture": 0.72,
    "reference": "7 j",
-   "titres_6h": 7,
-   "titres_24h": 48,
+   "titres_6h": 6,
+   "titres_24h": 51,
    "escalade": 5,
    "apaisement": 0,
-   "ton": 0.56,
+   "ton": 0.45,
    "sens_probable": 0,
    "titres": [
     {
@@ -214,14 +193,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797127868351,
-    "c6": 4
-   },
-   {
-    "t": 1797128049767,
-    "c6": 4
-   },
    {
     "t": 1797130560133,
     "c6": 8
@@ -1165,17 +1136,13 @@
    {
     "t": 1797731253880,
     "c6": 3
+   },
+   {
+    "t": 1797733872947,
+    "c6": 2
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797127868351,
-    "c6": 6
-   },
-   {
-    "t": 1797128049767,
-    "c6": 4
-   },
    {
     "t": 1797130560133,
     "c6": 7
@@ -2119,17 +2086,13 @@
    {
     "t": 1797731253880,
     "c6": 7
+   },
+   {
+    "t": 1797733872947,
+    "c6": 8
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797127868351,
-    "c6": 22
-   },
-   {
-    "t": 1797128049767,
-    "c6": 23
-   },
    {
     "t": 1797130560133,
     "c6": 22
@@ -3073,17 +3036,13 @@
    {
     "t": 1797731253880,
     "c6": 31
+   },
+   {
+    "t": 1797733872947,
+    "c6": 0
    }
   ],
   "GER40": [
-   {
-    "t": 1797127868351,
-    "c6": 8
-   },
-   {
-    "t": 1797128049767,
-    "c6": 8
-   },
    {
     "t": 1797130560133,
     "c6": 6
@@ -4027,17 +3986,13 @@
    {
     "t": 1797731253880,
     "c6": 6
+   },
+   {
+    "t": 1797733872947,
+    "c6": 4
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797127868351,
-    "c6": 8
-   },
-   {
-    "t": 1797128049767,
-    "c6": 8
-   },
    {
     "t": 1797130560133,
     "c6": 9
@@ -4981,17 +4936,13 @@
    {
     "t": 1797731253880,
     "c6": 10
+   },
+   {
+    "t": 1797733872947,
+    "c6": 11
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797127868351,
-    "c6": 10
-   },
-   {
-    "t": 1797128049767,
-    "c6": 10
-   },
    {
     "t": 1797130560133,
     "c6": 8
@@ -5935,6 +5886,10 @@
    {
     "t": 1797731253880,
     "c6": 7
+   },
+   {
+    "t": 1797733872947,
+    "c6": 6
    }
   ]
  }
