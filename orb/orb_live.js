@@ -120,7 +120,7 @@ async function gerer(now) {
   if (!CAP.ready()) { console.log('secrets Capital.com manquants'); return; }
   const acc = await CAP.compte(); console.log(`[orb] compte ${acc.id} · solde ${acc.solde} · démo ${CAP.estDemo()}`);
   if (String(acc.id) !== String(C.capital_compte_id) || !CAP.estDemo()) { await tg(`⛔ Démarrage refusé : compte actif ${acc.id}, attendu « Test ORB » ${C.capital_compte_id}.`); return; }
-  if (!ETAT.annonce_demarrage) { ETAT.annonce_demarrage = Date.now(); await tg(`Module démarré (solde ${acc.solde.toFixed(0)} $).\n${C.actifs.join(', ')} · range de la 1re bougie M5 de chaque séance (${(C.sessions || []).map(x => x.nom + ' ' + x.h + ' h').join(', ')}, heure de Paris), cassure en M1 avec déplacement (FVG) · stop de l'autre côté du range · TP 2R · risque ${C.risque_pct} % · fermeture 6 h 15 après l'ouverture.`); sauver('démarrage'); }
+  if (!ETAT.annonce_demarrage) { ETAT.annonce_demarrage = Date.now(); await tg(`Module démarré (solde ${acc.solde.toFixed(0)} $).\n${C.actifs.join(', ')} · range de la 1re bougie M5 de chaque séance, heure de Paris (${C.actifs.map(a => a + ' : ' + ((C.sessions_par_actif || {})[a] || C.sessions || []).map(x => x.nom).join(' + ')).join(' ; ')}), cassure en M1 avec déplacement (FVG) · stop de l'autre côté du range · TP 2R · risque ${C.risque_pct} % · fermeture 6 h 15 après l'ouverture.`); sauver('démarrage'); }
   let derniere = 0;
   while (Date.now() - DEBUT < DUREE) {
     const now = Date.now();
@@ -128,7 +128,7 @@ async function gerer(now) {
       await gerer(now);
       const m = Math.floor(now / 6e4) * 6e4; /* une analyse par bougie M1 close, 8 s après la clôture */
       if (m !== derniere && now - m >= 8e3) { derniere = m;
-        for (const sym of C.actifs) { try { const D = await charger(sym, now); if (!D) continue; for (const se of (C.sessions || [{ nom: 'New York', h: 15.5 }])) { const S = ETAT.S[sym + '|' + se.nom] = ETAT.S[sym + '|' + se.nom] || {};
+        for (const sym of C.actifs) { try { const D = await charger(sym, now); if (!D) continue; for (const se of ((C.sessions_par_actif || {})[sym] || C.sessions || [{ nom: 'New York', h: 15.5 }])) { const S = ETAT.S[sym + '|' + se.nom] = ETAT.S[sym + '|' + se.nom] || {};
             for (const s of pas(sym, S, D.B, se.h, se.nom)) await entrer(s, now); } } catch (e) { console.error('[orb]', sym, e.message); } } }
     } catch (e) { console.error('[orb]', e.message); }
     await sleep(5000);

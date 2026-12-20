@@ -272,6 +272,43 @@
     "h": 15.5
    }
   ],
-  "_ajout": "20/12 (Pierre) : or ajouté (backtest New York +17R / 411 trades mais 1re année −14R) et séance de Londres (ouverture 9 h Paris) sur les 3 actifs — Londres non backtestée au moment de l'ajout, test démo"
+  "_ajout": "20/12 (Pierre) : or ajouté (backtest New York +17R / 411 trades mais 1re année −14R) et séance de Londres (ouverture 9 h Paris) sur les 3 actifs — Londres non backtestée au moment de l'ajout, test démo",
+  "sessions_par_actif": {
+   "BTCUSD": [
+    {
+     "nom": "Asie",
+     "h": 1
+    },
+    {
+     "nom": "Londres",
+     "h": 9
+    },
+    {
+     "nom": "New York",
+     "h": 15.5
+    }
+   ],
+   "XAUUSD": [
+    {
+     "nom": "Londres",
+     "h": 9
+    },
+    {
+     "nom": "New York",
+     "h": 15.5
+    }
+   ],
+   "GER40": [
+    {
+     "nom": "Londres",
+     "h": 9
+    },
+    {
+     "nom": "New York",
+     "h": 15.5
+    }
+   ]
+  },
+  "_sessions": "20/12 (Pierre, backtest 2 ans par séance) : BTC Asie +26R / Londres +59R / New York +71R ; or Londres +84R / New York +17R (Asie +7R non retenue) ; DAX Londres +20R (2e année −10R, gardée à la demande de Pierre : séance la plus légitime pour le DAX) / New York +39R (Asie −77R exclue)"
  }
 }
