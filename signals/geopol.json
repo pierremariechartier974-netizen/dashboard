@@ -1,37 +1,37 @@
 {
- "le": 1797771973365,
+ "le": 1797774676330,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
-   "niveau": "normal",
-   "pic_couverture": 1.59,
+   "niveau": "élevé",
+   "pic_couverture": 1.95,
    "reference": "7 j",
-   "titres_6h": 27,
-   "titres_24h": 78,
-   "escalade": 21,
+   "titres_6h": 33,
+   "titres_24h": 80,
+   "escalade": 26,
    "apaisement": 2,
-   "ton": 0.49,
-   "sens_probable": 0,
+   "ton": 0.52,
+   "sens_probable": 1,
    "titres": [
+    {
+     "titre": "The Middle East conflict - Two more oil tankers hit by explosions in the Strait of Hormuz, says IRGC - The Star",
+     "source": "The Star",
+     "date": "Sun, 20 Dec 2026 13:30:00 GMT"
+    },
+    {
+     "titre": "Iran plans alternative oil export routes amid US sanctions - samaa tv",
+     "source": "samaa tv",
+     "date": "Sun, 20 Dec 2026 13:11:02 GMT"
+    },
     {
      "titre": "War in Ukraine: latest news. “Possible attack on an oil facility in Crimea, as well as on the bridge.” Zelensky: “Continuous shelling in Zaporizhzhia” - Il Sole 24 ORE",
      "source": "Il Sole 24 ORE",
-     "date": "Sun, 20 Dec 2026 13:01:15 GMT"
+     "date": "Sun, 20 Dec 2026 12:50:37 GMT"
     },
     {
      "titre": "Middle East oil pipeline expansions will reduce dependence on Strait of Hormuz in 2027 - CNBC",
      "source": "CNBC",
      "date": "Sun, 20 Dec 2026 12:33:47 GMT"
-    },
-    {
-     "titre": "Iran’s new oil minister wins parliamentary confidence, vows to restore lost production capacity - Anadolu Ajansı",
-     "source": "Anadolu Ajansı",
-     "date": "Sun, 20 Dec 2026 12:28:23 GMT"
-    },
-    {
-     "titre": "Crude oil prices likely to remain volatile amid West Asia tensions, Hormuz risks - Firstpost",
-     "source": "Firstpost",
-     "date": "Sun, 20 Dec 2026 12:17:34 GMT"
     }
    ],
    "source": "Google News"
@@ -39,13 +39,13 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.51,
+   "pic_couverture": 1.28,
    "reference": "7 j",
-   "titres_6h": 13,
-   "titres_24h": 46,
-   "escalade": 8,
-   "apaisement": 2,
-   "ton": 0.26,
+   "titres_6h": 11,
+   "titres_24h": 48,
+   "escalade": 7,
+   "apaisement": 1,
+   "ton": 0.3,
    "sens_probable": 0,
    "titres": [
     {
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.4,
+   "pic_couverture": 1.34,
    "reference": "7 j",
-   "titres_6h": 47,
-   "titres_24h": 92,
-   "escalade": 33,
-   "apaisement": 12,
-   "ton": 0.33,
+   "titres_6h": 45,
+   "titres_24h": 93,
+   "escalade": 36,
+   "apaisement": 15,
+   "ton": 0.32,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Russian drones have turned this Ukrainian city into a kill zone for its few remaining residents - CP24",
-     "source": "CP24",
-     "date": "Sun, 20 Dec 2026 13:04:10 GMT"
+     "titre": "Pope Leo welcomes Christmas ceasefire in Ukraine - Crux: Covering all things Catholic",
+     "source": "Crux: Covering all things Catholic",
+     "date": "Sun, 20 Dec 2026 13:39:47 GMT"
     },
     {
-     "titre": "NATO Calls on Large Companies to Prepare for War - Tasnim",
-     "source": "Tasnim",
-     "date": "Sun, 20 Dec 2026 12:52:32 GMT"
+     "titre": "Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise - The Guardian",
+     "source": "The Guardian",
+     "date": "Sun, 20 Dec 2026 13:38:00 GMT"
     },
     {
-     "titre": "Ukraine’s Former Military Chief Zaluzhnyi Reportedly Eyes Presidential Run - UNITED24 Media",
-     "source": "UNITED24 Media",
-     "date": "Sun, 20 Dec 2026 12:40:27 GMT"
+     "titre": "Pope Leo XIV urges Russia, Ukraine to honour ceasefire deal - Gulf News",
+     "source": "Gulf News",
+     "date": "Sun, 20 Dec 2026 13:32:25 GMT"
     },
     {
-     "titre": "Kyrgyzstan bows to EU's crypto sanctions pressure, Ukraine says - The Kyiv Independent",
-     "source": "The Kyiv Independent",
-     "date": "Sun, 20 Dec 2026 12:20:02 GMT"
+     "titre": "2026 in Review: The Ukraine War’s Defining Moments - Modern Diplomacy",
+     "source": "Modern Diplomacy",
+     "date": "Sun, 20 Dec 2026 13:24:44 GMT"
     }
    ],
    "source": "Google News"
@@ -109,34 +109,34 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.82,
+   "pic_couverture": 1.13,
    "reference": "7 j",
-   "titres_6h": 8,
-   "titres_24h": 43,
-   "escalade": 7,
+   "titres_6h": 11,
+   "titres_24h": 47,
+   "escalade": 8,
    "apaisement": 1,
    "ton": 0.3,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Trump faces escalating oil crisis over Iran blocking Strait of Hormuz - ABC News - Breaking News, Latest News and Videos",
+     "titre": "Ukraine attacks Russian oil refinery and drone base - Qatar Tribune",
+     "source": "Qatar Tribune",
+     "date": "Sun, 20 Dec 2026 13:24:49 GMT"
+    },
+    {
+     "titre": "Two years ago, Ukraine was desperately short of artillery shells. Now it makes half of them, and its own howitzers - Euromaidan Press",
+     "source": "Euromaidan Press",
+     "date": "Sun, 20 Dec 2026 13:18:58 GMT"
+    },
+    {
+     "titre": "Russia’s shadow fleet laid bare: the flag games - Crisis Monitor",
+     "source": "Crisis Monitor",
+     "date": "Sun, 20 Dec 2026 12:52:19 GMT"
+    },
+    {
+     "titre": "Cuba grid collapse: The situation is growing more dire, experts say - ABC News - Breaking News, Latest News and Videos",
      "source": "ABC News - Breaking News, Latest News and Videos",
-     "date": "Sun, 20 Dec 2026 11:39:08 GMT"
-    },
-    {
-     "titre": "Crypto, bots & dead drops… Inside Putin’s frontline drugs crisis as troops get high on pills ordered to trenches by app - The Sun",
-     "source": "The Sun",
-     "date": "Sun, 20 Dec 2026 11:15:00 GMT"
-    },
-    {
-     "titre": "Türkiye seeks to strengthen regional security through defense cooperation: Foreign minister - Anadolu Ajansı",
-     "source": "Anadolu Ajansı",
-     "date": "Sun, 20 Dec 2026 11:07:13 GMT"
-    },
-    {
-     "titre": "EU energy import bill rises 36% despite lower volumes as US dominates LNG supply - CEO Magazyn",
-     "source": "CEO Magazyn",
-     "date": "Sun, 20 Dec 2026 10:36:58 GMT"
+     "date": "Sun, 20 Dec 2026 11:59:46 GMT"
     }
    ],
    "source": "Google News"
@@ -144,20 +144,15 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.59,
+   "pic_couverture": 0.46,
    "reference": "7 j",
-   "titres_6h": 14,
-   "titres_24h": 88,
-   "escalade": 13,
+   "titres_6h": 11,
+   "titres_24h": 85,
+   "escalade": 11,
    "apaisement": 0,
-   "ton": 0.36,
+   "ton": 0.33,
    "sens_probable": 0,
    "titres": [
-    {
-     "titre": "Bitcoin Price $46,600: Needs $47,601 for a Green Week - FinanceFeeds",
-     "source": "FinanceFeeds",
-     "date": "Sun, 20 Dec 2026 12:56:47 GMT"
-    },
     {
      "titre": "Kyrgyzstan bows to EU's crypto sanctions pressure, Ukraine says - The Kyiv Independent",
      "source": "The Kyiv Independent",
@@ -172,6 +167,11 @@
      "titre": "The SEC abolishes a 21-year-old rule that held back tokenized stocks - Cointribune",
      "source": "Cointribune",
      "date": "Sun, 20 Dec 2026 12:05:00 GMT"
+    },
+    {
+     "titre": "Key facts: Bitcoin ETFs drew $12.6M; weekly outflows hit $902M; Morgan Stanley added 57 BTC - TradingView",
+     "source": "TradingView",
+     "date": "Sun, 20 Dec 2026 12:00:00 GMT"
     }
    ],
    "source": "Google News"
@@ -179,15 +179,20 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "élevé",
-   "pic_couverture": 2.11,
+   "pic_couverture": 1.86,
    "reference": "7 j",
-   "titres_6h": 17,
-   "titres_24h": 62,
-   "escalade": 15,
+   "titres_6h": 15,
+   "titres_24h": 57,
+   "escalade": 11,
    "apaisement": 3,
-   "ton": 0.4,
+   "ton": 0.32,
    "sens_probable": -1,
    "titres": [
+    {
+     "titre": "It's China, Stupid — Chrystia Freeland - https://unpublished.ca/",
+     "source": "https://unpublished.ca/",
+     "date": "Sun, 20 Dec 2026 12:14:41 GMT"
+    },
     {
      "titre": "Is the American empire heading for suicide? - L'Unione Sarda",
      "source": "L'Unione Sarda",
@@ -202,11 +207,6 @@
      "titre": "Weekly Economic Recap: US Debt Warnings, Market Crash Fears and Global Trade Shifts - Benzinga",
      "source": "Benzinga",
      "date": "Sun, 20 Dec 2026 11:00:05 GMT"
-    },
-    {
-     "titre": "Peter Schiff's Debt Warning, Robert Kiyosaki's Crash Call and Trump's Tariffs Reshaping Alliances: This Week in Economy - TradingView",
-     "source": "TradingView",
-     "date": "Sun, 20 Dec 2026 11:00:05 GMT"
     }
    ],
    "source": "Google News"
@@ -214,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797168360380,
-    "c6": 21
-   },
    {
     "t": 1797171060957,
     "c6": 21
@@ -1165,13 +1161,13 @@
    {
     "t": 1797771973365,
     "c6": 27
+   },
+   {
+    "t": 1797774676330,
+    "c6": 33
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797168360380,
-    "c6": 13
-   },
    {
     "t": 1797171060957,
     "c6": 15
@@ -2119,13 +2115,13 @@
    {
     "t": 1797771973365,
     "c6": 13
+   },
+   {
+    "t": 1797774676330,
+    "c6": 11
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797168360380,
-    "c6": 46
-   },
    {
     "t": 1797171060957,
     "c6": 42
@@ -3073,13 +3069,13 @@
    {
     "t": 1797771973365,
     "c6": 47
+   },
+   {
+    "t": 1797774676330,
+    "c6": 45
    }
   ],
   "GER40": [
-   {
-    "t": 1797168360380,
-    "c6": 18
-   },
    {
     "t": 1797171060957,
     "c6": 14
@@ -4027,13 +4023,13 @@
    {
     "t": 1797771973365,
     "c6": 8
+   },
+   {
+    "t": 1797774676330,
+    "c6": 11
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797168360380,
-    "c6": 27
-   },
    {
     "t": 1797171060957,
     "c6": 26
@@ -4981,13 +4977,13 @@
    {
     "t": 1797771973365,
     "c6": 14
+   },
+   {
+    "t": 1797774676330,
+    "c6": 11
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797168360380,
-    "c6": 9
-   },
    {
     "t": 1797171060957,
     "c6": 8
@@ -5935,6 +5931,10 @@
    {
     "t": 1797771973365,
     "c6": 17
+   },
+   {
+    "t": 1797774676330,
+    "c6": 15
    }
   ]
  }
