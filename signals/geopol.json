@@ -1,18 +1,23 @@
 {
- "le": 1797723666228,
+ "le": 1797726365614,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.47,
+   "pic_couverture": 0.41,
    "reference": "7 j",
-   "titres_6h": 8,
+   "titres_6h": 7,
    "titres_24h": 97,
-   "escalade": 17,
+   "escalade": 18,
    "apaisement": 3,
-   "ton": 0.5,
+   "ton": 0.52,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Ukraine's forces strike one of Russia's largest oil refineries in the south – Rubryka - Rubryka",
+     "source": "Rubryka",
+     "date": "Sun, 20 Dec 2026 00:20:47 GMT"
+    },
     {
      "titre": "In Cuba, solar power drive accelerates in face of US oil blockade - AFP.com",
      "source": "AFP.com",
@@ -27,11 +32,6 @@
      "titre": "Iran's IRGC warns of \"greater seriousness\" against vessels involved in STS oil transfer in Hormuz Strait - Macau Business",
      "source": "Macau Business",
      "date": "Sat, 19 Dec 2026 19:42:54 GMT"
-    },
-    {
-     "titre": "Iran's Revolutionary Guard Claims 4 Oil Tankers Exploded in Strait of Hormuz Within a Day - news.sbs.co.kr",
-     "source": "news.sbs.co.kr",
-     "date": "Sat, 19 Dec 2026 19:14:24 GMT"
     }
    ],
    "source": "Google News"
@@ -39,15 +39,20 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.79,
+   "pic_couverture": 0.9,
    "reference": "7 j",
-   "titres_6h": 7,
-   "titres_24h": 48,
-   "escalade": 9,
+   "titres_6h": 8,
+   "titres_24h": 45,
+   "escalade": 8,
    "apaisement": 1,
-   "ton": 0.5,
+   "ton": 0.41,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Ports, gold and power: Inside the UAE’s expanding role in Africa - Hiiraan Online",
+     "source": "Hiiraan Online",
+     "date": "Sat, 19 Dec 2026 22:45:05 GMT"
+    },
     {
      "titre": "Trump's decision to start Iran war to be probed by Senate Democrats (CL1:COM) - Seeking Alpha",
      "source": "Seeking Alpha",
@@ -62,11 +67,6 @@
      "titre": "Ukrainian boxer Oleksandr Khyzhniak defended his WBA Gold International title - Українські Національні Новини (УНН)",
      "source": "Українські Національні Новини (УНН)",
      "date": "Sat, 19 Dec 2026 21:08:56 GMT"
-    },
-    {
-     "titre": "Coalition: Cruise Missile and Drone Launched by Houthi Militia Toward Riyadh Intercepted and Destroyed - سبق",
-     "source": "سبق",
-     "date": "Sat, 19 Dec 2026 21:08:09 GMT"
     }
    ],
    "source": "Google News"
@@ -74,27 +74,48 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 0.94,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 32,
+   "titres_24h": 96,
+   "escalade": 40,
+   "apaisement": 2,
+   "ton": 0.58,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Russia's 'everywhere war' includes over 400 incidents in Europe this year, think tank says - Fortune",
+     "source": "Fortune",
+     "date": "Sat, 19 Dec 2026 23:55:00 GMT"
+    },
+    {
+     "titre": "Metro Atlanta man helps Ukrainian prisoners return from Russia - FOX 5 Atlanta",
+     "source": "FOX 5 Atlanta",
+     "date": "Sat, 19 Dec 2026 23:32:16 GMT"
+    },
+    {
+     "titre": "NATO jets scrambled after Putin blitz as Kremlin downplays hopes of talks - The Sun",
+     "source": "The Sun",
+     "date": "Sat, 19 Dec 2026 23:26:00 GMT"
+    },
+    {
+     "titre": "Ukraine News Today: Breaking Updates & Live Coverage - December 20, 2026 from Kyiv Post - Kyiv Post",
+     "source": "Kyiv Post",
+     "date": "Sat, 19 Dec 2026 23:03:36 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.9,
+   "pic_couverture": 0.7,
    "reference": "7 j",
-   "titres_6h": 9,
+   "titres_6h": 7,
    "titres_24h": 50,
-   "escalade": 11,
+   "escalade": 10,
    "apaisement": 0,
-   "ton": 0.41,
+   "ton": 0.38,
    "sens_probable": 0,
    "titres": [
     {
@@ -103,19 +124,19 @@
      "date": "Sat, 19 Dec 2026 22:00:03 GMT"
     },
     {
+     "titre": "Kyiv's 16-meter Christmas tree glows on, with its own generator, as Ukrainians seek festive cheer - DW.com",
+     "source": "DW.com",
+     "date": "Sat, 19 Dec 2026 21:00:26 GMT"
+    },
+    {
+     "titre": "Europe warns of the risk of a confrontation with Russia, amid sabotage and fears that Moscow is testing NATO members’ solidarity (The Guardian) - Informat.ro",
+     "source": "Informat.ro",
+     "date": "Sat, 19 Dec 2026 20:39:14 GMT"
+    },
+    {
      "titre": "Iran War Could Usher in a New Energy World Order - The New York Times",
      "source": "The New York Times",
      "date": "Sat, 19 Dec 2026 20:26:52 GMT"
-    },
-    {
-     "titre": "NYT: The US considers Russia responsible for the explosions at the Serbian factory - LIGA.net",
-     "source": "LIGA.net",
-     "date": "Sat, 19 Dec 2026 19:58:00 GMT"
-    },
-    {
-     "titre": "Will Russia attack Europe? What intelligence services say about possible scenarios - vijesti.me",
-     "source": "vijesti.me",
-     "date": "Sat, 19 Dec 2026 19:56:47 GMT"
     }
    ],
    "source": "Google News"
@@ -123,13 +144,13 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.84,
+   "pic_couverture": 0.71,
    "reference": "7 j",
-   "titres_6h": 20,
+   "titres_6h": 17,
    "titres_24h": 99,
-   "escalade": 4,
+   "escalade": 3,
    "apaisement": 0,
-   "ton": 0.12,
+   "ton": 0.09,
    "sens_probable": 0,
    "titres": [
     {
@@ -158,24 +179,41 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 0.47,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
+   "titres_6h": 4,
+   "titres_24h": 44,
+   "escalade": 6,
    "apaisement": 0,
-   "ton": 0.0,
+   "ton": 0.75,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "US-China Auto Trade War: How Washington's Chinese Car Ban Could Reshape Global Markets - Modern Diplomacy",
+     "source": "Modern Diplomacy",
+     "date": "Sat, 19 Dec 2026 23:00:39 GMT"
+    },
+    {
+     "titre": "US Treasury Removes Sanctions on Six Companies and Nine Tankers: What the Decision Could Mean for Washington-Beijing Trade Relations - Business Upturn",
+     "source": "Business Upturn",
+     "date": "Sat, 19 Dec 2026 21:32:55 GMT"
+    },
+    {
+     "titre": "Iran relies on gold for trade amid US sanctions - Chosunbiz",
+     "source": "Chosunbiz",
+     "date": "Sat, 19 Dec 2026 21:00:00 GMT"
+    },
+    {
+     "titre": "Chinese Embassy in Cuba: “Sunlight cannot be blockaded” - Friends of Socialist China",
+     "source": "Friends of Socialist China",
+     "date": "Sat, 19 Dec 2026 20:06:11 GMT"
+    }
+   ],
    "source": "Google News"
   }
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797119767773,
-    "c6": 9
-   },
    {
     "t": 1797122459269,
     "c6": 6
@@ -1123,13 +1161,13 @@
    {
     "t": 1797723666228,
     "c6": 8
+   },
+   {
+    "t": 1797726365614,
+    "c6": 7
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797119767773,
-    "c6": 8
-   },
    {
     "t": 1797122459269,
     "c6": 6
@@ -2077,13 +2115,13 @@
    {
     "t": 1797723666228,
     "c6": 7
+   },
+   {
+    "t": 1797726365614,
+    "c6": 8
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797119767773,
-    "c6": 26
-   },
    {
     "t": 1797122459269,
     "c6": 21
@@ -3031,13 +3069,13 @@
    {
     "t": 1797723666228,
     "c6": 0
+   },
+   {
+    "t": 1797726365614,
+    "c6": 32
    }
   ],
   "GER40": [
-   {
-    "t": 1797119767773,
-    "c6": 12
-   },
    {
     "t": 1797122459269,
     "c6": 9
@@ -3985,13 +4023,13 @@
    {
     "t": 1797723666228,
     "c6": 9
+   },
+   {
+    "t": 1797726365614,
+    "c6": 7
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797119767773,
-    "c6": 11
-   },
    {
     "t": 1797122459269,
     "c6": 11
@@ -4939,13 +4977,13 @@
    {
     "t": 1797723666228,
     "c6": 20
+   },
+   {
+    "t": 1797726365614,
+    "c6": 17
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797119767773,
-    "c6": 5
-   },
    {
     "t": 1797122459269,
     "c6": 6
@@ -5893,6 +5931,10 @@
    {
     "t": 1797723666228,
     "c6": 0
+   },
+   {
+    "t": 1797726365614,
+    "c6": 4
    }
   ]
  }
