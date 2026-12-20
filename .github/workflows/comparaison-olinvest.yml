@@ -1,0 +1,35 @@
+name: Module Test Olinvest — bougies Alpine vs Capital.com (2 ans, or)
+on: workflow_dispatch
+permissions: { contents: write }
+jobs:
+  c:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - env:
+          CTRADER_CLIENT_ID: ${{ secrets.CTRADER_CLIENT_ID }}
+          CTRADER_CLIENT_SECRET: ${{ secrets.CTRADER_CLIENT_SECRET }}
+          CTRADER_ACCESS_TOKEN: ${{ secrets.CTRADER_ACCESS_TOKEN }}
+          CTRADER_REFRESH_TOKEN: ${{ secrets.CTRADER_REFRESH_TOKEN }}
+          JOURS: "730"
+          ACTIFS: XAUUSD
+          SANS_SPREAD: "1"
+        run: node verif/ct_donnees.js "" /tmp/alp.json
+      - env:
+          CAPITAL_API_KEY: ${{ secrets.CAPITAL_API_KEY }}
+          CAPITAL_IDENTIFIER: ${{ secrets.CAPITAL_IDENTIFIER }}
+          CAPITAL_API_PASSWORD: ${{ secrets.CAPITAL_API_PASSWORD }}
+          CAPITAL_ACCOUNT_ID: "334380963688952094"
+          JOURS: "730"
+          ACTIFS: XAUUSD
+        run: node verif/cap_donnees.js /tmp/cap.json
+      - run: |
+          mkdir -p /tmp/o
+          for v in A B C; do for s in alp cap; do VAR=$v node --max-old-space-size=6500 verif/olv_module_bt.js /tmp/$s.json /tmp/o/$s-$v.json; done; done
+      - run: |
+          git config user.name scanner-sdo && git config user.email scanner-sdo@users.noreply.github.com
+          tar -C /tmp/o -czf /tmp/o.tgz . && git checkout -q --orphan comparaison-olinvest && git rm -rq --cached . && cp /tmp/o.tgz o.tgz
+          git add o.tgz && git commit -qm "comparaison Olinvest" && git push -qf origin comparaison-olinvest
