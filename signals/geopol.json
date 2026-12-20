@@ -1,18 +1,28 @@
 {
- "le": 1797781574869,
+ "le": 1797784269922,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 1.13,
+   "pic_couverture": 1.19,
    "reference": "7 j",
-   "titres_6h": 19,
-   "titres_24h": 78,
+   "titres_6h": 20,
+   "titres_24h": 80,
    "escalade": 28,
    "apaisement": 3,
-   "ton": 0.53,
+   "ton": 0.54,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Drone attack hits two oil tankers in Iraq - Nacionale",
+     "source": "Nacionale",
+     "date": "Sun, 20 Dec 2026 16:05:28 GMT"
+    },
+    {
+     "titre": "Drones attack two oil tankers at Iraq's Basra ports - JFeed",
+     "source": "JFeed",
+     "date": "Sun, 20 Dec 2026 16:03:17 GMT"
+    },
     {
      "titre": "Drone strikes oil tanker in Iraqi waters, debris hits nearby vessel in latest maritime strike - Rudaw",
      "source": "Rudaw",
@@ -22,16 +32,6 @@
      "titre": "Iran approves new oil minister as US blockade chokes exports - Rudaw",
      "source": "Rudaw",
      "date": "Sun, 20 Dec 2026 14:30:48 GMT"
-    },
-    {
-     "titre": "Iran plans alternative oil export routes amid US sanctions - samaa tv",
-     "source": "samaa tv",
-     "date": "Sun, 20 Dec 2026 13:11:02 GMT"
-    },
-    {
-     "titre": "Live - Iran eyes alternative export routes as parliament confirms new oil minister - Iran International",
-     "source": "Iran International",
-     "date": "Sun, 20 Dec 2026 12:58:46 GMT"
     }
    ],
    "source": "Google News"
@@ -39,48 +39,69 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 1.78,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 15,
+   "titres_24h": 57,
+   "escalade": 11,
+   "apaisement": 3,
+   "ton": 0.26,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "The Dangerous Game of Debt Jenga - The Atlantic",
+     "source": "The Atlantic",
+     "date": "Sun, 20 Dec 2026 16:15:19 GMT"
+    },
+    {
+     "titre": "71 of the most stupid things Donald Trump has ever said - Indy100",
+     "source": "Indy100",
+     "date": "Sun, 20 Dec 2026 15:36:03 GMT"
+    },
+    {
+     "titre": "Trade Setup For Dec 21: Nifty Stuck In Tight Tug-Of-War Range; Can Bulls Hit 26,100? - NDTV Profit",
+     "source": "NDTV Profit",
+     "date": "Sun, 20 Dec 2026 15:15:45 GMT"
+    },
+    {
+     "titre": "Left School At 13, Graduated At 99: US World War II Veteran Finally Earns His Bachelor’s Degree: Watch Video - NDTV Profit",
+     "source": "NDTV Profit",
+     "date": "Sun, 20 Dec 2026 14:55:06 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.2,
+   "pic_couverture": 1.41,
    "reference": "7 j",
-   "titres_6h": 40,
-   "titres_24h": 87,
+   "titres_6h": 47,
+   "titres_24h": 88,
    "escalade": 46,
-   "apaisement": 17,
-   "ton": 0.39,
+   "apaisement": 16,
+   "ton": 0.38,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Russia Ukraine War - dailyrecordnews.com",
-     "source": "dailyrecordnews.com",
-     "date": "Sun, 20 Dec 2026 15:13:55 GMT"
+     "titre": "Pope welcomes Christmas ceasefire in Ukraine, Cuba prisoner release in pre-holiday address - Fox News",
+     "source": "Fox News",
+     "date": "Sun, 20 Dec 2026 16:11:40 GMT"
     },
     {
-     "titre": "Putin Loves Trump’s Latest Peace Gambit—and Europe Is Spooked - WSJ",
-     "source": "WSJ",
-     "date": "Sun, 20 Dec 2026 14:52:05 GMT"
+     "titre": "Russia 'tormenting' Zaporizhzhia as energy strikes mount, Zelensky says - The Kyiv Independent",
+     "source": "The Kyiv Independent",
+     "date": "Sun, 20 Dec 2026 16:11:13 GMT"
     },
     {
-     "titre": "Ukraine war briefing: Romania has ‘no doubt’ Russia is responsible for drone attacks in Black Sea - The Guardian",
-     "source": "The Guardian",
-     "date": "Sun, 20 Dec 2026 14:44:00 GMT"
+     "titre": "Russia’s Path to Escalation - Seva Gunitsky | Substack",
+     "source": "Seva Gunitsky | Substack",
+     "date": "Sun, 20 Dec 2026 16:00:47 GMT"
     },
     {
-     "titre": "Weekly Summary: EU Sanctions Target Kyrgyzstan’s Crypto Market, Russia Revises Taxes - ForkLog",
-     "source": "ForkLog",
-     "date": "Sun, 20 Dec 2026 14:32:52 GMT"
+     "titre": "Germany Bolsters Ukraine’s Air Shield With Another IRIS-T System, Zelenskyy Says - UNITED24 Media",
+     "source": "UNITED24 Media",
+     "date": "Sun, 20 Dec 2026 15:56:23 GMT"
     }
    ],
    "source": "Google News"
@@ -88,6 +109,76 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
+   "pic_couverture": 1.56,
+   "reference": "7 j",
+   "titres_6h": 15,
+   "titres_24h": 53,
+   "escalade": 8,
+   "apaisement": 1,
+   "ton": 0.23,
+   "sens_probable": 0,
+   "titres": [
+    {
+     "titre": "Meet the Dogs Battling Arizona’s Drinking Water Crisis - Newsweek",
+     "source": "Newsweek",
+     "date": "Sun, 20 Dec 2026 16:25:00 GMT"
+    },
+    {
+     "titre": "Pakistan's Solar Boom Is Shielding It From the Hormuz Crisis - Crude Oil Prices Today | OilPrice.com",
+     "source": "Crude Oil Prices Today | OilPrice.com",
+     "date": "Sun, 20 Dec 2026 16:00:00 GMT"
+    },
+    {
+     "titre": "Fuel prices, cost of living crisis drove protests in dozens of countries in 2026 – Carnegie - IntelliNews",
+     "source": "IntelliNews",
+     "date": "Sun, 20 Dec 2026 15:52:19 GMT"
+    },
+    {
+     "titre": "She was blamed for the crisis in Europe - GlobalInfo.az",
+     "source": "GlobalInfo.az",
+     "date": "Sun, 20 Dec 2026 15:26:23 GMT"
+    }
+   ],
+   "source": "Google News"
+  },
+  "BTCUSD": {
+   "nom": "BTC",
+   "niveau": "normal",
+   "pic_couverture": 0.93,
+   "reference": "7 j",
+   "titres_6h": 22,
+   "titres_24h": 96,
+   "escalade": 11,
+   "apaisement": 1,
+   "ton": 0.25,
+   "sens_probable": 0,
+   "titres": [
+    {
+     "titre": "Prediction: What Will Bitcoin Be Worth in 2027 After Wall Street’s Target Cuts? - 24/7 Wall St.",
+     "source": "24/7 Wall St.",
+     "date": "Sun, 20 Dec 2026 16:08:00 GMT"
+    },
+    {
+     "titre": "How Long Would It Take to Hack Bitcoin? Michael Saylor Reveals His Estimate - Coinpaper",
+     "source": "Coinpaper",
+     "date": "Sun, 20 Dec 2026 16:00:42 GMT"
+    },
+    {
+     "titre": "Bitcoin ETFs Turn Red Again, but Ethereum Funds Finally Break 11-Week Slump - CryptoPotato",
+     "source": "CryptoPotato",
+     "date": "Sun, 20 Dec 2026 15:58:00 GMT"
+    },
+    {
+     "titre": "BitMart liquidation: withdrawals frozen until court hearing - CryptoTicker.io",
+     "source": "CryptoTicker.io",
+     "date": "Sun, 20 Dec 2026 15:13:15 GMT"
+    }
+   ],
+   "source": "Google News"
+  },
+  "AUDUSD": {
+   "nom": "AUD/USD",
+   "niveau": "normal",
    "pic_couverture": 0.0,
    "reference": "7 j",
    "titres_6h": 0,
@@ -98,84 +189,10 @@
    "sens_probable": 0,
    "titres": [],
    "source": "Google News"
-  },
-  "BTCUSD": {
-   "nom": "BTC",
-   "niveau": "normal",
-   "pic_couverture": 0.85,
-   "reference": "7 j",
-   "titres_6h": 20,
-   "titres_24h": 94,
-   "escalade": 10,
-   "apaisement": 1,
-   "ton": 0.23,
-   "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "BitMart liquidation: withdrawals frozen until court hearing - CryptoTicker.io",
-     "source": "CryptoTicker.io",
-     "date": "Sun, 20 Dec 2026 15:13:15 GMT"
-    },
-    {
-     "titre": "Senate Approves Four SEC and CFTC Nominees for Crypto Oversight - www.tokenpost.com",
-     "source": "www.tokenpost.com",
-     "date": "Sun, 20 Dec 2026 15:06:27 GMT"
-    },
-    {
-     "titre": "Sharp Movements in Bitcoin on Sunday! First a Sudden Rise, Then a Sharp Drop - Bitcoin Sistemi",
-     "source": "Bitcoin Sistemi",
-     "date": "Sun, 20 Dec 2026 14:58:14 GMT"
-    },
-    {
-     "titre": "Senate confirms SEC and CFTC commissioners as crypto, prediction markets oversight looms - The Block",
-     "source": "The Block",
-     "date": "Sun, 20 Dec 2026 14:53:00 GMT"
-    }
-   ],
-   "source": "Google News"
-  },
-  "AUDUSD": {
-   "nom": "AUD/USD",
-   "niveau": "élevé",
-   "pic_couverture": 2.1,
-   "reference": "7 j",
-   "titres_6h": 17,
-   "titres_24h": 61,
-   "escalade": 16,
-   "apaisement": 2,
-   "ton": 0.5,
-   "sens_probable": -1,
-   "titres": [
-    {
-     "titre": "U.S. Adds Korean Semiconductor Distributors to Export Control List - 조선일보",
-     "source": "조선일보",
-     "date": "Sun, 20 Dec 2026 15:35:28 GMT"
-    },
-    {
-     "titre": "Weekly Summary: EU Sanctions Target Kyrgyzstan’s Crypto Market, Russia Revises Taxes - ForkLog",
-     "source": "ForkLog",
-     "date": "Sun, 20 Dec 2026 14:32:52 GMT"
-    },
-    {
-     "titre": "Cyber Attacks Australia: Home Affairs Hit. Who Is Responsible, and How Can Canberra Respond? - Diplomacy and Law",
-     "source": "Diplomacy and Law",
-     "date": "Sun, 20 Dec 2026 13:04:51 GMT"
-    },
-    {
-     "titre": "Why theater nukes are back - DW.com",
-     "source": "DW.com",
-     "date": "Sun, 20 Dec 2026 12:43:53 GMT"
-    }
-   ],
-   "source": "Google News"
   }
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797179160350,
-    "c6": 16
-   },
    {
     "t": 1797179690342,
     "c6": 15
@@ -1123,13 +1140,13 @@
    {
     "t": 1797781574869,
     "c6": 19
+   },
+   {
+    "t": 1797784269922,
+    "c6": 20
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797179160350,
-    "c6": 18
-   },
    {
     "t": 1797179690342,
     "c6": 18
@@ -2077,13 +2094,13 @@
    {
     "t": 1797781574869,
     "c6": 0
+   },
+   {
+    "t": 1797784269922,
+    "c6": 15
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797179160350,
-    "c6": 34
-   },
    {
     "t": 1797179690342,
     "c6": 36
@@ -3031,13 +3048,13 @@
    {
     "t": 1797781574869,
     "c6": 40
+   },
+   {
+    "t": 1797784269922,
+    "c6": 47
    }
   ],
   "GER40": [
-   {
-    "t": 1797179160350,
-    "c6": 12
-   },
    {
     "t": 1797179690342,
     "c6": 15
@@ -3985,13 +4002,13 @@
    {
     "t": 1797781574869,
     "c6": 0
+   },
+   {
+    "t": 1797784269922,
+    "c6": 15
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797179160350,
-    "c6": 28
-   },
    {
     "t": 1797179690342,
     "c6": 28
@@ -4939,13 +4956,13 @@
    {
     "t": 1797781574869,
     "c6": 20
+   },
+   {
+    "t": 1797784269922,
+    "c6": 22
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797179160350,
-    "c6": 6
-   },
    {
     "t": 1797179690342,
     "c6": 6
@@ -5893,6 +5910,10 @@
    {
     "t": 1797781574869,
     "c6": 17
+   },
+   {
+    "t": 1797784269922,
+    "c6": 0
    }
   ]
  }
