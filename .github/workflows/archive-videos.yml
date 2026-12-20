@@ -1,0 +1,41 @@
+name: Archive privée des vidéos Telegram (transcription chiffrée pour Claude)
+on:
+  workflow_dispatch:
+    inputs:
+      mode: { description: "inventaire | transcrire", default: "inventaire" }
+      filtres: { description: "morceaux de noms de canaux séparés par |", default: "" }
+permissions: { contents: write, actions: write }
+concurrency: { group: archive-videos, cancel-in-progress: false }
+jobs:
+  a:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: sudo apt-get install -y -q ffmpeg >/dev/null && pip install -q telethon faster-whisper cryptography numpy
+      - env:
+          TG_API_ID: ${{ secrets.TG_API_ID }}
+          TG_API_HASH: ${{ secrets.TG_API_HASH }}
+          TG_SESSION: ${{ secrets.TG_SESSION }}
+          FILTRES: ${{ inputs.filtres }}
+          BUDGET_MIN: "290"
+        run: python verif/archive_videos.py "${{ inputs.mode }}" "$FILTRES"
+      - name: Lot chiffré ajouté à la branche privée + état (identifiants seulement)
+        run: |
+          git config user.name scanner-sdo && git config user.email scanner-sdo@users.noreply.github.com
+          N=$(date +%Y%m%d-%H%M%S); cp /tmp/lot.enc /tmp/garde.enc
+          if [ "${{ inputs.mode }}" = "transcrire" ]; then
+            cp signals/videos_archive.json /tmp/va.json
+            git add signals/videos_archive.json && git commit -qm "Archive vidéos : état" || true
+            for i in 1 2 3; do git pull -q --rebase -X theirs && git push -q && break; git rebase --abort 2>/dev/null || true; sleep 5; done
+            NOM="lot-$N.enc"
+          else NOM="inventaire.enc"; fi
+          if git fetch -q origin videos-privees 2>/dev/null; then git checkout -q -B videos-privees origin/videos-privees; else git checkout -q --orphan videos-privees && git rm -rq --cached . ; fi
+          cp /tmp/garde.enc "$NOM" && git add "$NOM" && git commit -qm "archive chiffrée" && git push -q origin videos-privees
+      - name: Relance tant qu'il reste des vidéos
+        if: inputs.mode == 'transcrire'
+        env: { GH_TOKEN: "${{ secrets.GITHUB_TOKEN }}" }
+        run: |
+          if [ "$(cat /tmp/fini 2>/dev/null)" = "0" ]; then gh workflow run archive-videos.yml --ref main -R "$GITHUB_REPOSITORY" -f mode=transcrire -f filtres="${{ inputs.filtres }}"; fi
