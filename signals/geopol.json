@@ -1,18 +1,39 @@
 {
- "le": 1797744674575,
+ "le": 1797747363009,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 0.75,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 13,
+   "titres_24h": 96,
+   "escalade": 11,
+   "apaisement": 1,
+   "ton": 0.48,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Strait of Hormuz energy flows restored to 80%, only Iranian oil blocked from leaving Middle East: Marco Rubio - BusinessLine",
+     "source": "BusinessLine",
+     "date": "Sun, 20 Dec 2026 05:52:55 GMT"
+    },
+    {
+     "titre": "Strait of Hormuz energy flows recover to 80%, Iranian oil remains blocked: Rubio - The Economic Times",
+     "source": "The Economic Times",
+     "date": "Sun, 20 Dec 2026 05:47:50 GMT"
+    },
+    {
+     "titre": "Black Sea Drone Attack: 2 Indian Seafarers Aboard Panama-Flagged Oil Tanker ORIS SOFI Safe, Embassy Arranges - Free Press Journal",
+     "source": "Free Press Journal",
+     "date": "Sun, 20 Dec 2026 05:39:05 GMT"
+    },
+    {
+     "titre": "Gulf’s 2027 recovery at risk as Hormuz traffic remains 80% below pre-war levels - Nation Thailand",
+     "source": "Nation Thailand",
+     "date": "Sun, 20 Dec 2026 05:26:00 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "XAUUSD": {
@@ -21,12 +42,17 @@
    "pic_couverture": 0.68,
    "reference": "7 j",
    "titres_6h": 6,
-   "titres_24h": 46,
-   "escalade": 7,
-   "apaisement": 1,
-   "ton": 0.4,
+   "titres_24h": 45,
+   "escalade": 5,
+   "apaisement": 0,
+   "ton": 0.33,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "US Warns Burkina Faso, Mali and Niger Over Growing Iran Alliance - ttybrandafrica",
+     "source": "ttybrandafrica",
+     "date": "Sun, 20 Dec 2026 05:33:51 GMT"
+    },
     {
      "titre": "Vance confronts heckler at Turning Point event - Hiru News",
      "source": "Hiru News",
@@ -41,11 +67,6 @@
      "titre": "In 2009 an unemployed man with a metal detector found Britain’s biggest hoard of Anglo-Saxon gold in a Staffordshire farmer’s field, and the £3.285 million they shared ended their friendship - British Heritage Travel",
      "source": "British Heritage Travel",
      "date": "Sun, 20 Dec 2026 02:50:00 GMT"
-    },
-    {
-     "titre": "Iran Imports 65 Tons of Gold Amid US Sanctions - Dailyhunt",
-     "source": "Dailyhunt",
-     "date": "Sun, 20 Dec 2026 02:27:46 GMT"
     }
    ],
    "source": "Google News"
@@ -53,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.61,
+   "pic_couverture": 0.58,
    "reference": "7 j",
-   "titres_6h": 21,
-   "titres_24h": 96,
-   "escalade": 28,
+   "titres_6h": 20,
+   "titres_24h": 95,
+   "escalade": 31,
    "apaisement": 4,
-   "ton": 0.52,
+   "ton": 0.59,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Why Is There So Much Russia-Ukraine War Footage? The Economy Behind Battlefield Videos - DefenceXP",
-     "source": "DefenceXP",
-     "date": "Sun, 20 Dec 2026 05:02:12 GMT"
+     "titre": "Schroeder quits Russian board after new EU sanctions - Daily Voice Of Asia",
+     "source": "Daily Voice Of Asia",
+     "date": "Sun, 20 Dec 2026 06:15:25 GMT"
     },
     {
-     "titre": "Ukraine News Today: Breaking Updates & Live Coverage - December 20, 2026 from Kyiv Post - Kyiv Post",
-     "source": "Kyiv Post",
-     "date": "Sun, 20 Dec 2026 05:01:42 GMT"
+     "titre": "Neither at war nor at peace, NATO weighs security needs on its eastern flank as new challenges loom - KTVN",
+     "source": "KTVN",
+     "date": "Sun, 20 Dec 2026 06:00:08 GMT"
     },
     {
-     "titre": "Mearsheimer Shows Realism and Morality Are Not Incompatible - The American Conservative",
-     "source": "The American Conservative",
-     "date": "Sun, 20 Dec 2026 05:01:00 GMT"
+     "titre": "Ukraine War, Day 1,760: Russia Behind Blast at Serbia Defense Plant — US Intelligence - EA WorldView",
+     "source": "EA WorldView",
+     "date": "Sun, 20 Dec 2026 05:55:13 GMT"
     },
     {
-     "titre": "Distance Maintained: Rubio Responds to Whether Ukraine and Russia Are Ready to Make Peace - 24 Канал",
-     "source": "24 Канал",
-     "date": "Sun, 20 Dec 2026 04:34:22 GMT"
+     "titre": "Zelensky’s biggest rival is making a comeback - TodayPress.tv",
+     "source": "TodayPress.tv",
+     "date": "Sun, 20 Dec 2026 05:33:22 GMT"
     }
    ],
    "source": "Google News"
@@ -88,15 +109,25 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.69,
+   "pic_couverture": 0.79,
    "reference": "7 j",
-   "titres_6h": 7,
-   "titres_24h": 47,
-   "escalade": 8,
+   "titres_6h": 8,
+   "titres_24h": 45,
+   "escalade": 7,
    "apaisement": 0,
    "ton": 0.47,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Has Trump set a date for an attack on Iran? The first target of the new year… - TodayPress.tv",
+     "source": "TodayPress.tv",
+     "date": "Sun, 20 Dec 2026 06:08:28 GMT"
+    },
+    {
+     "titre": "UK-sanctioned Russian tanker makes 'mockery' of efforts to cut Putin's war funds - The National Scot",
+     "source": "The National Scot",
+     "date": "Sun, 20 Dec 2026 05:04:07 GMT"
+    },
     {
      "titre": "UN General Assembly honors Guterres for decade of leadership amid global crises - EdexLive",
      "source": "EdexLive",
@@ -106,16 +137,6 @@
      "titre": "With fossil fuel, US hits carbon-emission goal ahead of schedule, has energy prices below Europe - Just The News",
      "source": "Just The News",
      "date": "Sun, 20 Dec 2026 03:55:05 GMT"
-    },
-    {
-     "titre": "Nightmare winter: 26% energy hike hits Europe as Iran war and Hormuz crisis boomerang - Bankingnews",
-     "source": "Bankingnews",
-     "date": "Sun, 20 Dec 2026 03:31:13 GMT"
-    },
-    {
-     "titre": "Fire in Hormuz: Trump vows to finish Iran mission as USS Bush faces Lincoln-style crisis - Bankingnews",
-     "source": "Bankingnews",
-     "date": "Sun, 20 Dec 2026 03:31:13 GMT"
     }
    ],
    "source": "Google News"
@@ -123,29 +144,55 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 0.7,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
+   "titres_6h": 17,
+   "titres_24h": 97,
+   "escalade": 10,
    "apaisement": 0,
-   "ton": 0.0,
+   "ton": 0.28,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Bitcoin holds above $46k as ETF outflows and bearish 2027 forecasts weigh - Investing.com Canada",
+     "source": "Investing.com Canada",
+     "date": "Sun, 20 Dec 2026 06:06:03 GMT"
+    },
+    {
+     "titre": "Cryptohack Roundup: Binance Patches Trading Data Flaw - BankInfoSecurity",
+     "source": "BankInfoSecurity",
+     "date": "Sun, 20 Dec 2026 05:35:53 GMT"
+    },
+    {
+     "titre": "Brazilian Court Gives Bitcoin Pharaoh’s Wife 30 Days to Turn Over Wallet Keys - www.tokenpost.com",
+     "source": "www.tokenpost.com",
+     "date": "Sun, 20 Dec 2026 05:04:12 GMT"
+    },
+    {
+     "titre": "KuCoin EU ban: how to withdraw your funds by January 7, 2027 - CryptoTicker.io",
+     "source": "CryptoTicker.io",
+     "date": "Sun, 20 Dec 2026 04:36:08 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 1.58,
+   "pic_couverture": 1.59,
    "reference": "7 j",
    "titres_6h": 13,
-   "titres_24h": 55,
-   "escalade": 11,
+   "titres_24h": 58,
+   "escalade": 10,
    "apaisement": 2,
-   "ton": 0.39,
+   "ton": 0.4,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Schroeder quits Russian board after new EU sanctions - Daily Voice Of Asia",
+     "source": "Daily Voice Of Asia",
+     "date": "Sun, 20 Dec 2026 06:15:25 GMT"
+    },
     {
      "titre": "U.S. Sanctions Korean Semiconductor Distributors Over AI Chip Circumvention - 조선일보",
      "source": "조선일보",
@@ -160,11 +207,6 @@
      "titre": "U.S. to curb high-tech investments in China and Russia - 朝日新聞",
      "source": "朝日新聞",
      "date": "Sun, 20 Dec 2026 02:45:30 GMT"
-    },
-    {
-     "titre": "Russia and Iran discuss ways to respond to US sanctions. - Vietnam.vn",
-     "source": "Vietnam.vn",
-     "date": "Sun, 20 Dec 2026 02:21:54 GMT"
     }
    ],
    "source": "Google News"
@@ -172,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797141354818,
-    "c6": 7
-   },
    {
     "t": 1797144061032,
     "c6": 7
@@ -1119,13 +1157,13 @@
    {
     "t": 1797744674575,
     "c6": 0
+   },
+   {
+    "t": 1797747363009,
+    "c6": 13
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797141354818,
-    "c6": 10
-   },
    {
     "t": 1797144061032,
     "c6": 14
@@ -2069,13 +2107,13 @@
    {
     "t": 1797744674575,
     "c6": 6
+   },
+   {
+    "t": 1797747363009,
+    "c6": 6
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797141354818,
-    "c6": 23
-   },
    {
     "t": 1797144061032,
     "c6": 24
@@ -3019,13 +3057,13 @@
    {
     "t": 1797744674575,
     "c6": 21
+   },
+   {
+    "t": 1797747363009,
+    "c6": 20
    }
   ],
   "GER40": [
-   {
-    "t": 1797141354818,
-    "c6": 7
-   },
    {
     "t": 1797144061032,
     "c6": 7
@@ -3969,13 +4007,13 @@
    {
     "t": 1797744674575,
     "c6": 7
+   },
+   {
+    "t": 1797747363009,
+    "c6": 8
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797141354818,
-    "c6": 11
-   },
    {
     "t": 1797144061032,
     "c6": 10
@@ -4919,13 +4957,13 @@
    {
     "t": 1797744674575,
     "c6": 0
+   },
+   {
+    "t": 1797747363009,
+    "c6": 17
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797141354818,
-    "c6": 8
-   },
    {
     "t": 1797144061032,
     "c6": 10
@@ -5868,6 +5906,10 @@
    },
    {
     "t": 1797744674575,
+    "c6": 13
+   },
+   {
+    "t": 1797747363009,
     "c6": 13
    }
   ]
