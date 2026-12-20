@@ -523,7 +523,7 @@ async function modeTV() {
 (async () => {
   try { canauxCoherents(sym => { const A = IN.actifs && IN.actifs[sym], m = A && (A.m5 || A.bars); const x = m && m[m.length - 1]; return x ? (Array.isArray(x) ? x[4] : x.c) : null; }); } catch (e) { console.error('[canaux]', e.message); }
   if (TV) return modeTV();
-  const status = { le: now, fenetre: IN.fenetre, setups: IN.setups !== false, actifs: {}, sources: Object.fromEntries(Object.entries(IN.actifs || {}).map(([k, v]) => [k, v.source || 'Yahoo'])) }, msgs = [];
+  const status = { le: now, fenetre: IN.fenetre, setups: IN.setups !== false, actifs: {}, sources: Object.fromEntries(Object.entries(IN.actifs || {}).map(([k, v]) => [k, v.source || 'Yahoo'])), bougies: Object.fromEntries(Object.entries(IN.actifs || {}).map(([k, v]) => [k, v.bougies ? { source: v.bougies, ecart: v.ecart_alpine ?? null } : null])) }, msgs = [];
   /* signaux confirmés par la veille (fichiers écrits par veille.js) */
   const CF = path.join(DIR, 'confirmes');
   if (fs.existsSync(CF)) for (const f of fs.readdirSync(CF)) { try { const r = JSON.parse(fs.readFileSync(path.join(CF, f), 'utf8')); if (!hist.some(h => h.cle === r.cle && h.t === r.t)) hist.push(r); } catch (e) { } }
