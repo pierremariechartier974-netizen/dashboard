@@ -21,7 +21,7 @@ jobs:
           TG_API_HASH: ${{ secrets.TG_API_HASH }}
           TG_SESSION: ${{ secrets.TG_SESSION }}
           FILTRES: ${{ inputs.filtres }}
-          BUDGET_MIN: "290"
+          BUDGET_MIN: "260"
           CHAINE: ${{ inputs.chaine }}
         run: python verif/archive_videos.py "${{ inputs.mode }}" "$FILTRES"
       - name: Lot chiffré ajouté à la branche privée + état (identifiants seulement)
