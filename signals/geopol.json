@@ -1,78 +1,43 @@
 {
- "le": 1797789671330,
+ "le": 1797792357601,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 1.12,
+   "pic_couverture": 1.18,
    "reference": "7 j",
-   "titres_6h": 19,
-   "titres_24h": 76,
-   "escalade": 28,
-   "apaisement": 3,
+   "titres_6h": 20,
+   "titres_24h": 82,
+   "escalade": 32,
+   "apaisement": 4,
    "ton": 0.54,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "IRGC claims two oil tankers exploded near Strait of Hormuz - JFeed",
-     "source": "JFeed",
-     "date": "Sun, 20 Dec 2026 17:33:09 GMT"
+     "titre": "Hormuz shipping risks test India’s oil supply routes - https://www.newsage.in/",
+     "source": "https://www.newsage.in/",
+     "date": "Sun, 20 Dec 2026 18:18:39 GMT"
     },
     {
-     "titre": "Iran says 2 oil tankers hit sea mines in Strait of Hormuz - Anadolu Ajansı",
-     "source": "Anadolu Ajansı",
-     "date": "Sun, 20 Dec 2026 17:20:17 GMT"
+     "titre": "Iran reports explosions on two oil tankers in Strait of Hormuz - Apa.az",
+     "source": "Apa.az",
+     "date": "Sun, 20 Dec 2026 18:08:00 GMT"
     },
     {
-     "titre": "Pezeshkian: Iran will continue exporting oil via alternative routes - NEWS.am",
-     "source": "NEWS.am",
-     "date": "Sun, 20 Dec 2026 17:07:59 GMT"
+     "titre": "Drone strike disrupts oil pumping in southern Iraq - Euronews",
+     "source": "Euronews",
+     "date": "Sun, 20 Dec 2026 18:04:32 GMT"
     },
     {
-     "titre": "Drone attack hits two oil tankers in Iraq - Nacionale",
-     "source": "Nacionale",
-     "date": "Sun, 20 Dec 2026 16:05:28 GMT"
+     "titre": "\"She must be jailed\": Brent Andrews' family demands justice after fatal attack - Briefly News",
+     "source": "Briefly News",
+     "date": "Sun, 20 Dec 2026 18:03:02 GMT"
     }
    ],
    "source": "Google News"
   },
   "XAUUSD": {
    "nom": "Or",
-   "niveau": "élevé",
-   "pic_couverture": 2.04,
-   "reference": "7 j",
-   "titres_6h": 17,
-   "titres_24h": 57,
-   "escalade": 12,
-   "apaisement": 3,
-   "ton": 0.27,
-   "sens_probable": 1,
-   "titres": [
-    {
-     "titre": "Families prepare for worst as India coal mine rescue enters final phase - Mining.com",
-     "source": "Mining.com",
-     "date": "Sun, 20 Dec 2026 17:54:29 GMT"
-    },
-    {
-     "titre": "China taps more copper concentrate from Russia even as total imports fall - Mining.com",
-     "source": "Mining.com",
-     "date": "Sun, 20 Dec 2026 17:44:29 GMT"
-    },
-    {
-     "titre": "Chile orders suspension of Anglo American's Los Bronces copper mine over environmental damage - Mining.com",
-     "source": "Mining.com",
-     "date": "Sun, 20 Dec 2026 17:40:49 GMT"
-    },
-    {
-     "titre": "71 of the most stupid things Donald Trump has ever said - Indy100",
-     "source": "Indy100",
-     "date": "Sun, 20 Dec 2026 17:29:57 GMT"
-    }
-   ],
-   "source": "Google News"
-  },
-  "EURUSD": {
-   "nom": "EUR/USD",
    "niveau": "normal",
    "pic_couverture": 0.0,
    "reference": "7 j",
@@ -85,18 +50,58 @@
    "titres": [],
    "source": "Google News"
   },
+  "EURUSD": {
+   "nom": "EUR/USD",
+   "niveau": "normal",
+   "pic_couverture": 1.37,
+   "reference": "7 j",
+   "titres_6h": 46,
+   "titres_24h": 88,
+   "escalade": 49,
+   "apaisement": 13,
+   "ton": 0.46,
+   "sens_probable": 0,
+   "titres": [
+    {
+     "titre": "EU 22nd Sanctions Package Targets Russian Crypto Infrastructure And Seven Mining Firms - Crowdfund Insider",
+     "source": "Crowdfund Insider",
+     "date": "Sun, 20 Dec 2026 18:32:04 GMT"
+    },
+    {
+     "titre": "Ukraine war latest: Ukraine claims destruction of Crimean Bridge rail line in overnight attack as blackout hits occupied peninsula - The Kyiv Independent",
+     "source": "The Kyiv Independent",
+     "date": "Sun, 20 Dec 2026 18:29:13 GMT"
+    },
+    {
+     "titre": "KuCoin Global Plans Legal Challenge Against EU Russia Sanctions Ban and Advises Users to Move Funds - Crowdfund Insider",
+     "source": "Crowdfund Insider",
+     "date": "Sun, 20 Dec 2026 18:10:18 GMT"
+    },
+    {
+     "titre": "Danish Intelligence Warns Of Growing Risk Of Escalation Between Russia And NATO In The Baltic Sea - uatv.ua",
+     "source": "uatv.ua",
+     "date": "Sun, 20 Dec 2026 18:01:00 GMT"
+    }
+   ],
+   "source": "Google News"
+  },
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 1.15,
+   "pic_couverture": 1.26,
    "reference": "7 j",
-   "titres_6h": 11,
-   "titres_24h": 52,
-   "escalade": 7,
-   "apaisement": 0,
-   "ton": 0.25,
+   "titres_6h": 12,
+   "titres_24h": 53,
+   "escalade": 6,
+   "apaisement": 1,
+   "ton": 0.18,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Two years ago, Ukraine was desperately short of artillery shells. Now it makes half of them, and its own howitzers - Euromaidan Press",
+     "source": "Euromaidan Press",
+     "date": "Sun, 20 Dec 2026 17:58:06 GMT"
+    },
     {
      "titre": "EWG: Pretty Resilient Overall To Gas And Macro, But Data-Centres Are A Swing Factor - Seeking Alpha",
      "source": "Seeking Alpha",
@@ -108,14 +113,9 @@
      "date": "Sun, 20 Dec 2026 16:56:51 GMT"
     },
     {
-     "titre": "Pakistan's Solar Boom Is Shielding It From the Hormuz Crisis - Crude Oil Prices Today | OilPrice.com",
-     "source": "Crude Oil Prices Today | OilPrice.com",
-     "date": "Sun, 20 Dec 2026 16:00:00 GMT"
-    },
-    {
-     "titre": "Fuel prices, cost of living crisis drove protests in dozens of countries in 2026 – Carnegie - IntelliNews",
-     "source": "IntelliNews",
-     "date": "Sun, 20 Dec 2026 15:52:19 GMT"
+     "titre": "Pope welcomes Christmas ceasefire in Ukraine, Cuba prisoner release in pre-holiday address - Fox News",
+     "source": "Fox News",
+     "date": "Sun, 20 Dec 2026 16:11:40 GMT"
     }
    ],
    "source": "Google News"
@@ -123,15 +123,20 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.89,
+   "pic_couverture": 0.81,
    "reference": "7 j",
-   "titres_6h": 21,
-   "titres_24h": 93,
+   "titres_6h": 19,
+   "titres_24h": 92,
    "escalade": 10,
    "apaisement": 1,
-   "ton": 0.23,
+   "ton": 0.24,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "BitGo Beats Coinbase, Keeper of BlackRock's Bitcoin, by 0.8 Points - Yahoo Finance",
+     "source": "Yahoo Finance",
+     "date": "Sun, 20 Dec 2026 18:26:00 GMT"
+    },
     {
      "titre": "Bitcoin's Weekend Jitters Trace Back to Crowded Positioning, Not a Broken Network - AD HOC NEWS",
      "source": "AD HOC NEWS",
@@ -146,11 +151,6 @@
      "titre": "How Long Would It Take to Hack Bitcoin? Michael Saylor Reveals His Estimate - Coinpaper",
      "source": "Coinpaper",
      "date": "Sun, 20 Dec 2026 16:00:42 GMT"
-    },
-    {
-     "titre": "Bitcoin ETFs Turn Red Again, but Ethereum Funds Finally Break 11-Week Slump - CryptoPotato",
-     "source": "CryptoPotato",
-     "date": "Sun, 20 Dec 2026 15:58:00 GMT"
     }
    ],
    "source": "Google News"
@@ -158,15 +158,20 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 1.22,
+   "pic_couverture": 0.85,
    "reference": "7 j",
-   "titres_6h": 10,
-   "titres_24h": 59,
+   "titres_6h": 7,
+   "titres_24h": 63,
    "escalade": 16,
    "apaisement": 2,
-   "ton": 0.44,
+   "ton": 0.42,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "US Senate passes chip export curbs after Nvidia scandal, risking China retaliation - The New Indian Express",
+     "source": "The New Indian Express",
+     "date": "Sun, 20 Dec 2026 18:15:04 GMT"
+    },
     {
      "titre": "China's year of strategic expansion: Technology, military power and global influence - Firstpost",
      "source": "Firstpost",
@@ -181,11 +186,6 @@
      "titre": "U.S. Adds Korean Semiconductor Distributors to Export Control List - 조선일보",
      "source": "조선일보",
      "date": "Sun, 20 Dec 2026 15:35:28 GMT"
-    },
-    {
-     "titre": "How will the global automotive market change in 2027? - Vietnam.vn",
-     "source": "Vietnam.vn",
-     "date": "Sun, 20 Dec 2026 14:51:24 GMT"
     }
    ],
    "source": "Google News"
@@ -193,10 +193,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797187299324,
-    "c6": 11
-   },
    {
     "t": 1797189968053,
     "c6": 12
@@ -1140,13 +1136,13 @@
    {
     "t": 1797789671330,
     "c6": 19
+   },
+   {
+    "t": 1797792357601,
+    "c6": 20
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797187299324,
-    "c6": 22
-   },
    {
     "t": 1797189968053,
     "c6": 19
@@ -2090,13 +2086,13 @@
    {
     "t": 1797789671330,
     "c6": 17
+   },
+   {
+    "t": 1797792357601,
+    "c6": 0
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797187299324,
-    "c6": 29
-   },
    {
     "t": 1797189968053,
     "c6": 23
@@ -3040,13 +3036,13 @@
    {
     "t": 1797789671330,
     "c6": 0
+   },
+   {
+    "t": 1797792357601,
+    "c6": 46
    }
   ],
   "GER40": [
-   {
-    "t": 1797187299324,
-    "c6": 10
-   },
    {
     "t": 1797189968053,
     "c6": 9
@@ -3990,13 +3986,13 @@
    {
     "t": 1797789671330,
     "c6": 11
+   },
+   {
+    "t": 1797792357601,
+    "c6": 12
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797187299324,
-    "c6": 27
-   },
    {
     "t": 1797189968053,
     "c6": 25
@@ -4940,13 +4936,13 @@
    {
     "t": 1797789671330,
     "c6": 21
+   },
+   {
+    "t": 1797792357601,
+    "c6": 19
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797187299324,
-    "c6": 5
-   },
    {
     "t": 1797189968053,
     "c6": 4
@@ -5890,6 +5886,10 @@
    {
     "t": 1797789671330,
     "c6": 10
+   },
+   {
+    "t": 1797792357601,
+    "c6": 7
    }
   ]
  }
