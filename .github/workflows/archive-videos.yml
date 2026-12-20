@@ -4,8 +4,9 @@ on:
     inputs:
       mode: { description: "inventaire | transcrire", default: "inventaire" }
       filtres: { description: "morceaux de noms de canaux séparés par |", default: "" }
+      chaine: { description: "nom court de la chaîne (état séparé)", default: "x" }
 permissions: { contents: write, actions: write }
-concurrency: { group: archive-videos, cancel-in-progress: false }
+concurrency: { group: "archive-videos-${{ inputs.chaine }}", cancel-in-progress: false }
 jobs:
   a:
     runs-on: ubuntu-latest
@@ -21,21 +22,22 @@ jobs:
           TG_SESSION: ${{ secrets.TG_SESSION }}
           FILTRES: ${{ inputs.filtres }}
           BUDGET_MIN: "290"
+          CHAINE: ${{ inputs.chaine }}
         run: python verif/archive_videos.py "${{ inputs.mode }}" "$FILTRES"
       - name: Lot chiffré ajouté à la branche privée + état (identifiants seulement)
         run: |
           git config user.name scanner-sdo && git config user.email scanner-sdo@users.noreply.github.com
           N=$(date +%Y%m%d-%H%M%S); cp /tmp/lot.enc /tmp/garde.enc
           if [ "${{ inputs.mode }}" = "transcrire" ]; then
-            cp signals/videos_archive.json /tmp/va.json
-            git add signals/videos_archive.json && git commit -qm "Archive vidéos : état" || true
+            git add signals/videos_archive_${{ inputs.chaine }}.json && git commit -qm "Archive vidéos : état" || true
             for i in 1 2 3; do git pull -q --rebase -X theirs && git push -q && break; git rebase --abort 2>/dev/null || true; sleep 5; done
-            NOM="lot-$N.enc"
+            NOM="lot-${{ inputs.chaine }}-$N.enc"
           else NOM="inventaire.enc"; fi
           if git fetch -q origin videos-privees 2>/dev/null; then git checkout -q -B videos-privees origin/videos-privees; else git checkout -q --orphan videos-privees && git rm -rq --cached . ; fi
-          cp /tmp/garde.enc "$NOM" && git add "$NOM" && git commit -qm "archive chiffrée" && git push -q origin videos-privees
+          cp /tmp/garde.enc "$NOM" && git add "$NOM" && git commit -qm "archive chiffrée"
+          for i in 1 2 3 4; do git push -q origin videos-privees && break; git pull -q --rebase origin videos-privees; sleep 5; done
       - name: Relance tant qu'il reste des vidéos
         if: inputs.mode == 'transcrire'
         env: { GH_TOKEN: "${{ secrets.GITHUB_TOKEN }}" }
         run: |
-          if [ "$(cat /tmp/fini 2>/dev/null)" = "0" ]; then gh workflow run archive-videos.yml --ref main -R "$GITHUB_REPOSITORY" -f mode=transcrire -f filtres="${{ inputs.filtres }}"; fi
+          if [ "$(cat /tmp/fini 2>/dev/null)" = "0" ]; then gh workflow run archive-videos.yml --ref main -R "$GITHUB_REPOSITORY" -f mode=transcrire -f filtres="${{ inputs.filtres }}" -f chaine="${{ inputs.chaine }}"; fi

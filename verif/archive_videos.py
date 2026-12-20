@@ -8,7 +8,7 @@ de Claude (verif/cle_claude.pub) ; les journaux n'affichent que des compteurs, j
 Sortie : /tmp/lot.enc (format : longueur de clé sur 2 octets + clé AES chiffrée RSA-OAEP + IV + AES-GCM, contenu gzip)."""
 import asyncio, base64, gzip, json, os, subprocess, sys, time
 
-ETAT_F = "signals/videos_archive.json"
+ETAT_F = "signals/videos_archive_" + os.environ.get("CHAINE", "x") + ".json"  # une chaîne = un état (identifiants seulement)
 DEBUT = time.time()
 BUDGET = float(os.environ.get("BUDGET_MIN", "300")) * 60
 
@@ -86,9 +86,11 @@ async def transcrire(filtres):
     etat = json.load(open(ETAT_F)) if os.path.exists(ETAT_F) else {"faits": []}
     faits = set(etat["faits"]); lot = []; c = await client(); reste = 0; fini = True
     F = [x.strip().lower() for x in filtres.split("|") if x.strip()]
-    for d in await c.get_dialogs(limit=None):
-        if not ((d.is_channel or d.is_group) and any(x in (d.name or "").lower() for x in F)):
-            continue
+    D = [d for d in await c.get_dialogs(limit=None) if d.is_channel or d.is_group]
+    ordre = []
+    for x in F:  # dans l'ordre des filtres : les cours d'abord
+        ordre += [d for d in D if x in (d.name or "").lower() and d not in ordre]
+    for d in ordre:
         async for m in c.iter_messages(d, limit=None, reverse=True):  # des plus anciennes aux plus récentes (l'ordre pédagogique)
             cle = f"{d.id}:{m.id}"
             if cle in faits:
