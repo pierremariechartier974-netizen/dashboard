@@ -4,7 +4,7 @@
    Capital.com ne prend pas de commission. On remonte le temps tant que l'API renvoie des bougies (profondeur limitée par Capital.com).
    Usage : ACTIFS=SPX500,NAS100,US30 JOURS=730 node verif/cap_donnees.js /tmp/ct.json */
 const fs = require('fs'), CAP = require('../capital_exec.js');
-const EPIC = { SPX500: 'US500', NAS100: 'US100', US30: 'US30', GER40: 'DE40', XAUUSD: 'GOLD' };
+const EPIC = { SPX500: 'US500', NAS100: 'US100', US30: 'US30', GER40: 'DE40', XAUUSD: 'GOLD', EURUSD: 'EURUSD', BTCUSD: 'BTCUSD', USDJPY: 'USDJPY' };
 const out = process.argv[2] || '/tmp/ct.json', JOURS = +(process.env.JOURS || 730), sleep = ms => new Promise(r => setTimeout(r, ms));
 const iso = t => new Date(t).toISOString().slice(0, 19);
 (async () => {
