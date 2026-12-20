@@ -1,53 +1,37 @@
 {
- "le": 1797733872947,
+ "le": 1797736570785,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.12,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 2,
-   "titres_24h": 97,
-   "escalade": 14,
-   "apaisement": 3,
-   "ton": 0.52,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Two More Oil Tankers Reportedly Catch Fire In Strait Of Hormuz, IRGC Claims - The Times of India",
-     "source": "The Times of India",
-     "date": "Sun, 20 Dec 2026 01:00:02 GMT"
-    },
-    {
-     "titre": "Ukraine's forces strike one of Russia's largest oil refineries in the south – Rubryka - Rubryka",
-     "source": "Rubryka",
-     "date": "Sun, 20 Dec 2026 00:20:47 GMT"
-    },
-    {
-     "titre": "In Cuba, solar power drive accelerates in face of US oil blockade - AFP.com",
-     "source": "AFP.com",
-     "date": "Sat, 19 Dec 2026 20:29:52 GMT"
-    },
-    {
-     "titre": "Two more oil tankers rocked by explosions in Hormuz | Middle East News - Yeni Safak English",
-     "source": "Yeni Safak English",
-     "date": "Sat, 19 Dec 2026 20:12:04 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.9,
+   "pic_couverture": 0.56,
    "reference": "7 j",
-   "titres_6h": 8,
+   "titres_6h": 5,
    "titres_24h": 48,
    "escalade": 8,
    "apaisement": 1,
-   "ton": 0.44,
+   "ton": 0.47,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "In 2009 an unemployed man with a metal detector found Britain’s biggest hoard of Anglo-Saxon gold in a Staffordshire farmer’s field, and the £3.285 million they shared ended their friendship - British Heritage Travel",
+     "source": "British Heritage Travel",
+     "date": "Sun, 20 Dec 2026 02:50:00 GMT"
+    },
     {
      "titre": "Iran Imports 65 Tons of Gold Amid US Sanctions - Dailyhunt",
      "source": "Dailyhunt",
@@ -62,17 +46,47 @@
      "titre": "Ports, gold and power: Inside the UAE’s expanding role in Africa - Hiiraan Online",
      "source": "Hiiraan Online",
      "date": "Sat, 19 Dec 2026 23:02:02 GMT"
-    },
-    {
-     "titre": "US Caps Tariffs on Indonesian Exports at 18% in New Deal - JournalArta",
-     "source": "JournalArta",
-     "date": "Sat, 19 Dec 2026 21:55:26 GMT"
     }
    ],
    "source": "Google News"
   },
   "EURUSD": {
    "nom": "EUR/USD",
+   "niveau": "normal",
+   "pic_couverture": 0.61,
+   "reference": "7 j",
+   "titres_6h": 21,
+   "titres_24h": 98,
+   "escalade": 35,
+   "apaisement": 2,
+   "ton": 0.58,
+   "sens_probable": 0,
+   "titres": [
+    {
+     "titre": "Ukraine war briefing: Romania has ‘no doubt’ Russia is responsible for drone attacks in Black Sea - The Guardian",
+     "source": "The Guardian",
+     "date": "Sun, 20 Dec 2026 02:38:00 GMT"
+    },
+    {
+     "titre": "Russia becomes KGB state - EJ Insight",
+     "source": "EJ Insight",
+     "date": "Sun, 20 Dec 2026 01:49:00 GMT"
+    },
+    {
+     "titre": "“Offered a job, not a war”: South-East Asians duped into Russia’s fight - sightmagazine.com.au",
+     "source": "sightmagazine.com.au",
+     "date": "Sun, 20 Dec 2026 01:39:33 GMT"
+    },
+    {
+     "titre": "Foreign Affairs Council: Press remarks by High Representative Kaja Kallas upon arrival - EEAS",
+     "source": "EEAS",
+     "date": "Sun, 20 Dec 2026 01:27:01 GMT"
+    }
+   ],
+   "source": "Google News"
+  },
+  "GER40": {
+   "nom": "DAX",
    "niveau": "normal",
    "pic_couverture": 0.0,
    "reference": "7 j",
@@ -85,86 +99,30 @@
    "titres": [],
    "source": "Google News"
   },
-  "GER40": {
-   "nom": "DAX",
-   "niveau": "normal",
-   "pic_couverture": 0.4,
-   "reference": "7 j",
-   "titres_6h": 4,
-   "titres_24h": 50,
-   "escalade": 7,
-   "apaisement": 0,
-   "ton": 0.33,
-   "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Energy Crisis Looms For Central Asia - Eurasia Review",
-     "source": "Eurasia Review",
-     "date": "Sun, 20 Dec 2026 01:33:04 GMT"
-    },
-    {
-     "titre": "India redraws its energy map beyond Hormuz - Qatar Tribune",
-     "source": "Qatar Tribune",
-     "date": "Sun, 20 Dec 2026 00:27:27 GMT"
-    },
-    {
-     "titre": "Germany May Need 50 New Power Plants to Keep the Lights On - Yahoo Finance",
-     "source": "Yahoo Finance",
-     "date": "Sun, 20 Dec 2026 00:00:00 GMT"
-    },
-    {
-     "titre": "Rep. Tlaib Blasts Trump Administration For Ending Sudanese Immigrants’ Protected Status Amid Ongoing Civil War — Says Claiming It Is “Safe To Return” Is “Despicable” As War Has Killed Over 150,000, Displaced Millions And Created World’s Largest Hung - NewsBreak: Local News & Alerts",
-     "source": "NewsBreak: Local News & Alerts",
-     "date": "Sat, 19 Dec 2026 22:00:03 GMT"
-    }
-   ],
-   "source": "Google News"
-  },
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.46,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 11,
-   "titres_24h": 98,
-   "escalade": 4,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
    "apaisement": 0,
-   "ton": 0.11,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Binance and Bybit block KuCoin transactions after EU’s 22nd Russia sanctions package - Crypto Briefing",
-     "source": "Crypto Briefing",
-     "date": "Sun, 20 Dec 2026 00:53:44 GMT"
-    },
-    {
-     "titre": "iShares MSCI EAFE Tokenized ETF (Ondo) price today, EFAon to USD chart, marketcap and volume - CryptoSlate",
-     "source": "CryptoSlate",
-     "date": "Sat, 19 Dec 2026 23:17:24 GMT"
-    },
-    {
-     "titre": "Grok Predicts Cardano ADA Rally to $4.75 by 2027 - Cryptonews",
-     "source": "Cryptonews",
-     "date": "Sat, 19 Dec 2026 23:09:32 GMT"
-    },
-    {
-     "titre": "Bitcoin: Theoretical attack of GPT-6.3 Astra – What about keys? - SecNews.gr",
-     "source": "SecNews.gr",
-     "date": "Sat, 19 Dec 2026 22:55:33 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.72,
+   "pic_couverture": 0.6,
    "reference": "7 j",
-   "titres_6h": 6,
-   "titres_24h": 51,
-   "escalade": 5,
-   "apaisement": 0,
-   "ton": 0.45,
+   "titres_6h": 5,
+   "titres_24h": 53,
+   "escalade": 6,
+   "apaisement": 1,
+   "ton": 0.42,
    "sens_probable": 0,
    "titres": [
     {
@@ -193,10 +151,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797130560133,
-    "c6": 8
-   },
    {
     "t": 1797133260326,
     "c6": 9
@@ -1140,13 +1094,13 @@
    {
     "t": 1797733872947,
     "c6": 2
+   },
+   {
+    "t": 1797736570785,
+    "c6": 0
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797130560133,
-    "c6": 7
-   },
    {
     "t": 1797133260326,
     "c6": 8
@@ -2090,13 +2044,13 @@
    {
     "t": 1797733872947,
     "c6": 8
+   },
+   {
+    "t": 1797736570785,
+    "c6": 5
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797130560133,
-    "c6": 22
-   },
    {
     "t": 1797133260326,
     "c6": 21
@@ -3040,13 +2994,13 @@
    {
     "t": 1797733872947,
     "c6": 0
+   },
+   {
+    "t": 1797736570785,
+    "c6": 21
    }
   ],
   "GER40": [
-   {
-    "t": 1797130560133,
-    "c6": 6
-   },
    {
     "t": 1797133260326,
     "c6": 6
@@ -3990,13 +3944,13 @@
    {
     "t": 1797733872947,
     "c6": 4
+   },
+   {
+    "t": 1797736570785,
+    "c6": 0
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797130560133,
-    "c6": 9
-   },
    {
     "t": 1797133260326,
     "c6": 11
@@ -4940,13 +4894,13 @@
    {
     "t": 1797733872947,
     "c6": 11
+   },
+   {
+    "t": 1797736570785,
+    "c6": 0
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797130560133,
-    "c6": 8
-   },
    {
     "t": 1797133260326,
     "c6": 9
@@ -5890,6 +5844,10 @@
    {
     "t": 1797733872947,
     "c6": 6
+   },
+   {
+    "t": 1797736570785,
+    "c6": 5
    }
   ]
  }
