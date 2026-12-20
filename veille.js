@@ -104,9 +104,33 @@ async function m1capital() {
     return (j.prices || []).map(b => ({ t: Date.parse(b.snapshotTimeUTC.slice(0, 19) + 'Z'), o: mid(b.openPrice), h: mid(b.highPrice), l: mid(b.lowPrice), c: mid(b.closePrice) })).filter(b => b.t < k); /* bougies clôturées */
   } catch (e) { capErr++; console.error('[capital]', e.message); return null; }
 }
+/* 20/12 (Pierre) : bougies M1 Alpine (cTrader, lecture seule), celles de la validation, recalées sur le prix Capital.com par l'écart médian
+   des 30 dernières clôtures communes ; repli sur Capital.com si Alpine manque, est en retard de plus de 3 min ou sans recouvrement */
+const CT_NOMS = { XAUUSD: ['XAUUSD', 'GOLD'], GER40: ['DAXEUR', 'GER40', 'DE40'], EURUSD: ['EURUSD'], BTCUSD: ['BTCUSD'] }[S.symbole];
+let CTV = null, CTSV = null, CTSYMV = null, ALC = [], alpErr = 0;
+async function m1alpine(cp) {
+  if (!CT_NOMS || !process.env.CTRADER_CLIENT_ID || alpErr > 10) return null;
+  try {
+    const compte = JSON.parse(fs.readFileSync(path.join(__dirname, 'execution.json'), 'utf8')).comptes_ctrader[0].compte;
+    if (!CTV) CTV = require('./ctrader.js');
+    if (!CTSV) { CTSV = await CTV.session(compte, false); CTSYMV = await CTV.findSymbol(CTSV, compte, CT_NOMS); }
+    if (!CTSYMV) { alpErr = 99; return null; }
+    const now = Date.now(), de = ALC.length ? ALC[ALC.length - 1].t - 3 * 6e4 : now - 420 * 6e4, M = new Map(ALC.map(b => [b.t, b]));
+    for (const b of await CTV.trendbars(CTSV, compte, CTSYMV.symbolId, 1, de, now)) M.set(b.t, { t: b.t, o: b.o, h: b.h, l: b.l, c: b.c });
+    const k = Math.floor(now / 6e4) * 6e4; ALC = [...M.values()].filter(b => b.t < k && b.t > now - 600 * 6e4).sort((x, y) => x.t - y.t); alpErr = 0;
+    if (!ALC.length || k - 6e4 - ALC[ALC.length - 1].t > 3 * 6e4) return null;
+    const C = new Map(cp.map(b => [b.t, b.c])), dd = ALC.filter(b => C.has(b.t)).slice(-30).map(b => C.get(b.t) - b.c).sort((x, y) => x - y);
+    if (dd.length < 5) return null;
+    const e = dd[dd.length >> 1], last = ALC[ALC.length - 1].t;
+    return ALC.map(b => ({ t: b.t, o: b.o + e, h: b.h + e, l: b.l + e, c: b.c + e })).concat(cp.filter(b => b.t > last));
+  } catch (e) { alpErr++; console.error('[alpine]', e.message); try { CTSV && CTSV.close(); } catch (e2) { } CTSV = null; return null; }
+}
 async function m1() {
   const cp = await m1capital();
-  if (cp && cp.length) { if (SOURCE !== 'Capital.com') { SOURCE = 'Capital.com'; console.error('[veille] source Capital.com', S.epic); } return cp; }
+  if (cp && cp.length) {
+    const al = await m1alpine(cp);
+    if (al) { if (SOURCE !== 'Alpine') { SOURCE = 'Alpine'; console.error('[veille] source Alpine (recalée sur Capital.com)'); } return al; }
+    if (SOURCE !== 'Capital.com') { SOURCE = 'Capital.com'; console.error('[veille] source Capital.com', S.epic); } return cp; }
   if (S.source === 'Capital.com' && ['XAUUSD', 'GER40', 'USOIL'].includes(S.symbole)) { await sleep(5e3); return null; } /* pas de mélange avec des prix d'une autre source */
   if (SQ_INST && !(OA_TOK && OA_INST)) {
     const ok = await sqPoll();
@@ -394,4 +418,4 @@ function ideal0() { return null; }
     await sleep(60e3);
   }
   await tg(`Pas de signal · ${nm} ${S.sens} : pas de confirmation avant la fin de la veille (${Math.round(DUREE / 6e4)} min). ${inZone >= 0 ? 'Le prix est venu dans la zone sans CHoCH M1.' : 'Le prix n\'est pas revenu dans la zone d\'entrée.'} Pas de trade. Je ne te renverrai pas cette zone, sauf si elle est cassée puis retestée en zone flip.`);
-})();
+})().finally(() => { try { CTSV && CTSV.close(); } catch (e) { } }); /* ferme la lecture Alpine, sinon le processus ne s'arrête pas */

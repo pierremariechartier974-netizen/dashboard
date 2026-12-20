@@ -132,6 +132,44 @@ def correlations(period="5d"):
     return out
 
 
+def ecart(cap, alp, n=24):
+    """écart Capital.com − Alpine : médiane sur les dernières clôtures communes (même horodatage), None si moins de 5"""
+    A = {b[0]: b[4] for b in alp}
+    d = sorted([b[4] - A[b[0]] for b in cap if b[0] in A][-n:])
+    return d[len(d) // 2] if len(d) >= 5 else None
+
+
+def alpine(syms):
+    """20/12 (Pierre) : bougies M5 / H1 Alpine (cTrader, lecture seule) — la source sur laquelle la stratégie a été validée en backtest"""
+    if not syms or not os.environ.get("CTRADER_CLIENT_ID"):
+        return {}
+    try:
+        import subprocess
+        subprocess.run(["node", "alpine_bougies.js", "/tmp/alpine.json", ",".join(syms), "m5", "h1"], timeout=150, check=False)
+        return json.load(open("/tmp/alpine.json"))
+    except Exception as e:  # noqa
+        print(f"Bougies Alpine indisponibles ({type(e).__name__}) : zones sur Capital.com", file=sys.stderr)
+        return {}
+
+
+def recaler(d, A, dec):
+    """Zones calculées sur les bougies Alpine, exprimées dans le prix Capital.com (que suivent les comptes démo, la veille et l'historique) :
+    bougies Alpine + écart médian mesuré sur les 24 dernières M5 communes. La bougie Capital.com en cours (plus récente) est gardée telle quelle.
+    Repli sur Capital.com si Alpine manque, est en retard de plus de 15 min, ou si l'écart est introuvable."""
+    if not A or not A.get("m5") or not d["m5"]:
+        return
+    e = ecart(d["m5"], A["m5"])
+    if e is None or d["m5"][-1][0] - A["m5"][-1][0] > 15 * 60000:
+        print("Bougies Alpine en retard ou sans recouvrement : zones sur Capital.com", file=sys.stderr)
+        return
+    rec = lambda B: [[b[0]] + [round(v + e, dec) for v in b[1:5]] for b in B]
+    m5 = rec(A["m5"]) + [b for b in d["m5"] if b[0] > A["m5"][-1][0]]
+    h1 = None
+    if d["h1"] is not None and A.get("h1"):
+        h1 = rec(A["h1"]) + [b for b in d["h1"] if b[0] > A["h1"][-1][0]]
+    d.update({"m5": m5, "h1": h1 if h1 is not None else d["h1"], "bougies": "Alpine (recalées sur Capital.com)", "ecart_alpine": round(e, dec)})
+
+
 def main():
     out_path = sys.argv[1] if len(sys.argv) > 1 else "/tmp/scan_in.json"
     force = "--force" in sys.argv
@@ -169,13 +207,16 @@ def main():
             off = (sp - fut) if sp else 0.0
         except Exception:  # noqa
             off = 0.0
+    ALP = alpine([x for x in wanted if x != "USOIL"])
     for sym in wanted:
         tk, dec = ASSETS[sym]
         # Capital.com en priorité (temps réel, DAX 24 h/24), puis OANDA, puis Yahoo + Swissquote
         if CAP.actif() and sym in CAP.CANDIDATS:
             try:
-                data["actifs"][sym] = {"m5": CAP.candles(sym, "MINUTE_5", 1000, dec), "h1": CAP.candles(sym, "HOUR", 1000, dec) if sym in active else None,
-                                       "decimales": dec, "decalage": 0.0, "source": "Capital.com", "epic": CAP.epic(sym)}
+                m5c, h1c = CAP.candles(sym, "MINUTE_5", 1000, dec), CAP.candles(sym, "HOUR", 1000, dec) if sym in active else None
+                d = {"m5": m5c, "h1": h1c, "decimales": dec, "decalage": 0.0, "source": "Capital.com", "epic": CAP.epic(sym), "bougies": "Capital.com"}
+                recaler(d, ALP.get(sym), dec)
+                data["actifs"][sym] = d
                 continue
             except Exception as e:  # noqa
                 print(f"{sym} : Capital.com indisponible ({type(e).__name__}: {str(e)[:100]}), secours", file=sys.stderr)
