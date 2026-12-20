@@ -1,19 +1,12 @@
 {
- "le": 1797803721590,
- "fenetre": "session de New York",
- "setups": true,
- "actifs": {
-  "BTCUSD": "demand H1 touchée, CHoCH M5 pas encore validé ; CHoCH M5 trop ancien (plus de 30 min)"
- },
+ "le": 1797804021504,
+ "fenetre": null,
+ "setups": false,
+ "actifs": {},
  "sources": {
-  "BTCUSD": "Capital.com",
   "GER40": "Capital.com"
  },
  "bougies": {
-  "BTCUSD": {
-   "source": "Alpine (recalées sur Capital.com)",
-   "ecart": -14
-  },
   "GER40": {
    "source": "Capital.com",
    "ecart": null
