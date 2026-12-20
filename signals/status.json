@@ -1,5 +1,5 @@
 {
- "le": 1797758424455,
+ "le": 1797758724697,
  "fenetre": "kill zone de Londres",
  "setups": true,
  "actifs": {
@@ -8,6 +8,16 @@
  "sources": {
   "BTCUSD": "Capital.com",
   "GER40": "Capital.com"
+ },
+ "bougies": {
+  "BTCUSD": {
+   "source": "Alpine (recalées sur Capital.com)",
+   "ecart": -8
+  },
+  "GER40": {
+   "source": "Capital.com",
+   "ecart": null
+  }
  },
  "stats": {
   "signaux": 28,
