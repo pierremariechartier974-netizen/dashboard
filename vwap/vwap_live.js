@@ -17,7 +17,7 @@ const ETAT_F = path.join('signals', 'vwap_etat.json'), JOURNAL_F = path.join('si
 const lire = (f, d) => { try { return JSON.parse(fs.readFileSync(f, 'utf8')); } catch (e) { return d; } };
 const ETAT = lire(ETAT_F, { ouverts: [], cool: {} }), JOURNAL = lire(JOURNAL_F, []);
 const DUREE = +(process.env.DUREE_MIN || 340) * 6e4, DEBUT = Date.now(), sleep = ms => new Promise(r => setTimeout(r, ms));
-const EPIC = { XAUUSD: 'GOLD', GER40: 'DE40', EURUSD: 'EURUSD', BTCUSD: 'BTCUSD', USDJPY: 'USDJPY' }, DEC = { XAUUSD: 2, GER40: 1, EURUSD: 5, BTCUSD: 0, USDJPY: 3 };
+const EPIC = { XAUUSD: 'GOLD', GER40: 'DE40', EURUSD: 'EURUSD', BTCUSD: 'BTCUSD', USDJPY: 'USDJPY', NAS100: 'US100' }, DEC = { XAUUSD: 2, GER40: 1, EURUSD: 5, BTCUSD: 0, USDJPY: 3, NAS100: 1 };
 const fmt = (x, s) => (+x).toFixed(DEC[s] ?? 2), heureR = t => new Date(t).toLocaleTimeString('fr-FR', { timeZone: 'Indian/Reunion', hour: '2-digit', minute: '2-digit' });
 const jourR = t => Math.floor((t + 4 * 36e5) / 864e5);
 async function tg(text) {
@@ -50,6 +50,7 @@ let CT = null, CTS = null, CTSYM = {}; const CT_NOMS = { XAUUSD: ['XAUUSD', 'GOL
 const CT_COMPTE = (() => { try { return JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'execution.json'), 'utf8')).comptes_ctrader[0].compte; } catch (e) { return null; } })();
 async function m1ct(sym, de, a) {
   if (!process.env.CTRADER_CLIENT_ID || !CT_COMPTE) return null;
+  if ((C.source_capital || []).includes(sym)) return null; /* 20/12 : Nasdaq absent d'Alpine → bougies Capital.com, comme son backtest */
   try { if (!CT) CT = require('../ctrader.js'); if (!CTS) { CTS = await CT.session(CT_COMPTE, false); CTSYM = {}; }
     if (!CTSYM[sym]) { const s = await CT.findSymbol(CTS, CT_COMPTE, CT_NOMS[sym] || [sym]); if (!s) return null; CTSYM[sym] = s; }
     const out = []; for (let t = de; t < a; t += 3 * 864e5) { out.push(...await CT.trendbars(CTS, CT_COMPTE, CTSYM[sym].symbolId, 1, t, Math.min(a, t + 3 * 864e5))); await sleep(260); }

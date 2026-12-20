@@ -155,8 +155,13 @@
    "GER40",
    "EURUSD",
    "BTCUSD",
-   "USDJPY"
+   "USDJPY",
+   "NAS100"
   ],
+  "source_capital": [
+   "NAS100"
+  ],
+  "_nas100": "20/12 (Pierre) : Nasdaq ajouté en test, bougies Capital.com (Alpine ne le propose pas) ; backtest 2 ans données Capital.com, réglages actuels : 84 trades, +12,7R (+8,4R puis +4,2R), creux −6,3R",
   "vpin_min_par_actif": {
    "USDJPY": 0.7
   },
