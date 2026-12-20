@@ -1,5 +1,53 @@
 {
- "ouverts": [],
+ "ouverts": [
+  {
+   "reprise": false,
+   "id": "XAUUSD|-1|3672.14|1797810621977",
+   "symbole": "XAUUSD",
+   "epic": "GOLD",
+   "sens": "VENTE",
+   "dir": -1,
+   "t": 1797810694041,
+   "e": 3674.39,
+   "sl": 3723.983,
+   "stop": 3723.983,
+   "R": 49.5930000000003,
+   "cibles": [
+    3571.34,
+    3516.4,
+    3471.98
+   ],
+   "k": 0,
+   "gestion": "normale",
+   "be": false,
+   "maxFav": 0,
+   "fin": 1798069894041,
+   "jambes": [
+    {
+     "nom": "TP1",
+     "taille": 2.37,
+     "tp": 3575.26,
+     "dealId": "00000000-7c06-67d5-04a5-24780055311e",
+     "niveau": 3674.39,
+     "garanti": true
+    },
+    {
+     "nom": "reste",
+     "taille": 7.12,
+     "tp": 3471.98,
+     "dealId": "00000000-7c06-67e9-04a5-24780055311e",
+     "niveau": 3673.86,
+     "garanti": true
+    }
+   ],
+   "risque": 470.72,
+   "zone": [
+    3672.14,
+    3719.27
+   ],
+   "raisons": []
+  }
+ ],
  "zones": {
   "BTCUSD|-1|45519|1797533124090": {
    "t": 1797533200711,
@@ -28,6 +76,10 @@
   "BTCUSD|-1|46591|1797643824533": {
    "t": 1797643881446,
    "issue": "contact en session asiatique"
+  },
+  "XAUUSD|-1|3672.14|1797810621977": {
+   "t": 1797810694041,
+   "issue": "trade"
   }
  },
  "annonce_demarrage": 1797342617099
