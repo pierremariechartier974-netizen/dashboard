@@ -96,7 +96,7 @@ async def transcrire(filtres):
             if cle in faits:
                 continue
             if not est_media(m):
-                if m.message and len(m.message) > 200:  # cours écrits, explications
+                if m.message and (len(m.message) > 200 or "youtu" in m.message):  # cours écrits, explications, liens YouTube (vidéos du samedi)
                     lot.append({"cle": cle, "canal": d.name, "date": m.date.isoformat(), "type": "texte", "texte": m.message}); faits.add(cle)
                 continue
             if time.time() - DEBUT > BUDGET:
