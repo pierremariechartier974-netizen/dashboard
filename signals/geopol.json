@@ -1,18 +1,23 @@
 {
- "le": 1797804932530,
+ "le": 1797807659828,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.92,
+   "pic_couverture": 0.86,
    "reference": "7 j",
-   "titres_6h": 16,
+   "titres_6h": 15,
    "titres_24h": 78,
-   "escalade": 20,
+   "escalade": 23,
    "apaisement": 2,
-   "ton": 0.47,
+   "ton": 0.53,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Oil Tankers Hit By Drone In Iraq's Basra As Ship Attacks Intensify Near Strait Of Hormuz - Times Now",
+     "source": "Times Now",
+     "date": "Sun, 20 Dec 2026 22:48:44 GMT"
+    },
     {
      "titre": "Four oil tankers hit by explosions in Strait of Hormuz, Iran says - Qazinform",
      "source": "Qazinform",
@@ -27,11 +32,6 @@
      "titre": "Drone Strike Hits Oil Tanker In Iraqi Waters; Second Vessel Also Affected - The Times of India",
      "source": "The Times of India",
      "date": "Sun, 20 Dec 2026 20:03:02 GMT"
-    },
-    {
-     "titre": "Rubio says Hormuz energy flows back to 80%, with only Iranian oil blocked - Social News XYZ",
-     "source": "Social News XYZ",
-     "date": "Sun, 20 Dec 2026 19:41:15 GMT"
     }
    ],
    "source": "Google News"
@@ -39,24 +39,19 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.68,
+   "pic_couverture": 1.2,
    "reference": "7 j",
-   "titres_6h": 14,
+   "titres_6h": 10,
    "titres_24h": 56,
-   "escalade": 12,
+   "escalade": 9,
    "apaisement": 2,
-   "ton": 0.29,
+   "ton": 0.23,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Korea-U.S. Nuclear Submarine, Atomic Talks Regain Momentum - Seoul Economic Daily",
-     "source": "Seoul Economic Daily",
-     "date": "Sun, 20 Dec 2026 21:40:10 GMT"
-    },
-    {
-     "titre": "🇺🇸 Gold sank in 2008. It sank again in March 2020. Both times, it soared once the Fed pumped money into the system. Jeffrey Currie says gold's recent slide could be another sign of a liquidity crunch, and calls its risk/reward heading into 2027 \"quite high.\" @ - X",
-     "source": "X",
-     "date": "Sun, 20 Dec 2026 21:05:00 GMT"
+     "titre": "Romania is demanding that Russia return 91.5 metric tons of gold from its state treasury - www.unian.info",
+     "source": "www.unian.info",
+     "date": "Sun, 20 Dec 2026 22:07:00 GMT"
     },
     {
      "titre": "Behind China's renewed push to turn geopolitical turmoil into yuan gains - Japan Today",
@@ -64,9 +59,14 @@
      "date": "Sun, 20 Dec 2026 21:00:00 GMT"
     },
     {
-     "titre": "Saudi Coalition Claims Strike on Ras Isa Port | 12AM HEADLINES - Aaj English TV",
-     "source": "Aaj English TV",
-     "date": "Sun, 20 Dec 2026 19:37:05 GMT"
+     "titre": "Paralympic champion Maksym Popov killed in Russian strike on Zaporizhzhia - UkrMedia News",
+     "source": "UkrMedia News",
+     "date": "Sun, 20 Dec 2026 18:40:38 GMT"
+    },
+    {
+     "titre": "China taps more copper concentrate from Russia even as total imports fall - Mining.com",
+     "source": "Mining.com",
+     "date": "Sun, 20 Dec 2026 18:40:33 GMT"
     }
    ],
    "source": "Google News"
@@ -74,19 +74,24 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.86,
+   "pic_couverture": 0.79,
    "reference": "7 j",
-   "titres_6h": 29,
+   "titres_6h": 27,
    "titres_24h": 91,
-   "escalade": 43,
-   "apaisement": 12,
-   "ton": 0.44,
+   "escalade": 42,
+   "apaisement": 13,
+   "ton": 0.42,
    "sens_probable": 0,
    "titres": [
     {
      "titre": "Canada to provide $3.15 billion to help support Ukraine's 2027 budget, Zelensky says - The Kyiv Independent",
      "source": "The Kyiv Independent",
      "date": "Sun, 20 Dec 2026 21:47:01 GMT"
+    },
+    {
+     "titre": "Putin's army advances in Donbas as Wagner group assassins CAPTURE power plant - The Sun",
+     "source": "The Sun",
+     "date": "Sun, 20 Dec 2026 21:32:00 GMT"
     },
     {
      "titre": "U.S. Senate fails to pass national defense bill, stalling Ukraine funding - The Kyiv Independent",
@@ -97,11 +102,6 @@
      "titre": "Russia kills 4 in Ukraine as Kyiv attacks Crimea’s Kerch Bridge - South China Morning Post",
      "source": "South China Morning Post",
      "date": "Sun, 20 Dec 2026 20:36:16 GMT"
-    },
-    {
-     "titre": "Putin's army advances in Donbas as Wagner group assassins CAPTURE power plant - The Sun",
-     "source": "The Sun",
-     "date": "Sun, 20 Dec 2026 20:31:00 GMT"
     }
    ],
    "source": "Google News"
@@ -109,69 +109,48 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 1.38,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 13,
-   "titres_24h": 56,
-   "escalade": 7,
-   "apaisement": 2,
-   "ton": 0.18,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Jay in Kyiv (@jayinkyiv): \"Russia's fuel crisis has now spread to diesel, the foundation of the Russian economy.\" - Substack",
-     "source": "Substack",
-     "date": "Sun, 20 Dec 2026 21:20:16 GMT"
-    },
-    {
-     "titre": "Iran Closes Government Offices Nationwide Tuesday to Conserve Energy - ClashReport",
-     "source": "ClashReport",
-     "date": "Sun, 20 Dec 2026 20:51:00 GMT"
-    },
-    {
-     "titre": "Biden says world faces nuclear 'Armageddon' as Putin 'isn't joking' about attack - The Sun",
-     "source": "The Sun",
-     "date": "Sun, 20 Dec 2026 20:02:49 GMT"
-    },
-    {
-     "titre": "Europe hides Ukraine strike plans from US as Russia threatens NATO factories over Crimea - Bankingnews",
-     "source": "Bankingnews",
-     "date": "Sun, 20 Dec 2026 19:29:03 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.73,
+   "pic_couverture": 0.86,
    "reference": "7 j",
-   "titres_6h": 17,
-   "titres_24h": 88,
-   "escalade": 7,
+   "titres_6h": 20,
+   "titres_24h": 93,
+   "escalade": 8,
    "apaisement": 2,
    "ton": 0.12,
    "sens_probable": 0,
    "titres": [
     {
+     "titre": "Top Weekly Crypto News: XRP Heads to Italy’s Main Stock Exchange, Trezor Data Leak Exposes 114,133 Customers, Zcash Activates Post-Quantum Upgrade - Cryptonews.net",
+     "source": "Cryptonews.net",
+     "date": "Sun, 20 Dec 2026 22:49:35 GMT"
+    },
+    {
+     "titre": "U.S. Senate confirms SEC, CFTC nominees who will have say over crypto rules - CoinDesk",
+     "source": "CoinDesk",
+     "date": "Sun, 20 Dec 2026 22:21:27 GMT"
+    },
+    {
+     "titre": "US Senate Confirms 4 SEC, CFTC Commissioners, Advancing Crypto and Prediction-Market Rulemaking - bloomingbit",
+     "source": "bloomingbit",
+     "date": "Sun, 20 Dec 2026 22:17:43 GMT"
+    },
+    {
      "titre": "Senate confirms two SEC and two CFTC commissioners, restoring Democratic seats - Crypto Briefing",
      "source": "Crypto Briefing",
      "date": "Sun, 20 Dec 2026 22:05:16 GMT"
-    },
-    {
-     "titre": "Smartshares Bitcoin ETF Announces NTA of $1.85668 Per Unit as of 18 December 2026 - Kalkine Media",
-     "source": "Kalkine Media",
-     "date": "Sun, 20 Dec 2026 21:51:05 GMT"
-    },
-    {
-     "titre": "Bitcoin Has Had One of Its Worst Years Since 2022. Why Have These 2 Cryptos Held Up? - 24/7 Wall St.",
-     "source": "24/7 Wall St.",
-     "date": "Sun, 20 Dec 2026 21:32:00 GMT"
-    },
-    {
-     "titre": "1-to-1 backed products hold 98.8% of tokenized ETF market, Token Terminal data shows - Crypto Briefing",
-     "source": "Crypto Briefing",
-     "date": "Sun, 20 Dec 2026 20:33:08 GMT"
     }
    ],
    "source": "Google News"
@@ -179,13 +158,13 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 1.19,
+   "pic_couverture": 1.07,
    "reference": "7 j",
-   "titres_6h": 10,
-   "titres_24h": 62,
-   "escalade": 10,
-   "apaisement": 1,
-   "ton": 0.35,
+   "titres_6h": 9,
+   "titres_24h": 61,
+   "escalade": 7,
+   "apaisement": 2,
+   "ton": 0.22,
    "sens_probable": 0,
    "titres": [
     {
@@ -214,10 +193,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797200763792,
-    "c6": 6
-   },
    {
     "t": 1797203464138,
     "c6": 0
@@ -1165,13 +1140,13 @@
    {
     "t": 1797804932530,
     "c6": 16
+   },
+   {
+    "t": 1797807659828,
+    "c6": 15
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797200763792,
-    "c6": 14
-   },
    {
     "t": 1797203464138,
     "c6": 13
@@ -2119,13 +2094,13 @@
    {
     "t": 1797804932530,
     "c6": 14
+   },
+   {
+    "t": 1797807659828,
+    "c6": 10
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797200763792,
-    "c6": 22
-   },
    {
     "t": 1797203464138,
     "c6": 25
@@ -3073,13 +3048,13 @@
    {
     "t": 1797804932530,
     "c6": 29
+   },
+   {
+    "t": 1797807659828,
+    "c6": 27
    }
   ],
   "GER40": [
-   {
-    "t": 1797200763792,
-    "c6": 10
-   },
    {
     "t": 1797203464138,
     "c6": 12
@@ -4027,13 +4002,13 @@
    {
     "t": 1797804932530,
     "c6": 13
+   },
+   {
+    "t": 1797807659828,
+    "c6": 0
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797200763792,
-    "c6": 14
-   },
    {
     "t": 1797203464138,
     "c6": 15
@@ -4981,13 +4956,13 @@
    {
     "t": 1797804932530,
     "c6": 17
+   },
+   {
+    "t": 1797807659828,
+    "c6": 20
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797200763792,
-    "c6": 0
-   },
    {
     "t": 1797203464138,
     "c6": 9
@@ -5935,6 +5910,10 @@
    {
     "t": 1797804932530,
     "c6": 10
+   },
+   {
+    "t": 1797807659828,
+    "c6": 9
    }
   ]
  }
