@@ -1,37 +1,37 @@
 {
- "le": 1797815778164,
+ "le": 1797816655942,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.62,
+   "pic_couverture": 0.79,
    "reference": "7 j",
-   "titres_6h": 11,
-   "titres_24h": 81,
-   "escalade": 16,
+   "titres_6h": 14,
+   "titres_24h": 82,
+   "escalade": 15,
    "apaisement": 2,
-   "ton": 0.4,
+   "ton": 0.38,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Brent rises to $91, oil surges as Iran steps up tanker attacks, Houthis strike Saudi targets - CNBC TV18",
+     "source": "CNBC TV18",
+     "date": "Mon, 21 Dec 2026 01:08:02 GMT"
+    },
+    {
+     "titre": "Brent Nears $91 as Iran Expands Middle East Ship Attacks, Houthis Strike Saudi Port - bloomingbit",
+     "source": "bloomingbit",
+     "date": "Mon, 21 Dec 2026 01:05:39 GMT"
+    },
+    {
+     "titre": "Oil Prices Rose As Red Sea And Hormuz Risks Grew - Finimize",
+     "source": "Finimize",
+     "date": "Mon, 21 Dec 2026 01:03:44 GMT"
+    },
     {
      "titre": "Oil Exports through Hormuz Have Rebounded, At A Cost - Crude Oil Prices Today | OilPrice.com",
      "source": "Crude Oil Prices Today | OilPrice.com",
      "date": "Mon, 21 Dec 2026 00:00:00 GMT"
-    },
-    {
-     "titre": "Today's fuel prices (December 21): World oil prices are likely to rise. - Vietnam.vn",
-     "source": "Vietnam.vn",
-     "date": "Sun, 20 Dec 2026 23:36:47 GMT"
-    },
-    {
-     "titre": "Iran hits at least eight oil tankers in a day, sources say - The Business Standard",
-     "source": "The Business Standard",
-     "date": "Sun, 20 Dec 2026 23:23:56 GMT"
-    },
-    {
-     "titre": "Iran to pursue other oil export routes - Tabnak",
-     "source": "Tabnak",
-     "date": "Sun, 20 Dec 2026 22:58:47 GMT"
     }
    ],
    "source": "Google News"
@@ -39,13 +39,13 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.59,
+   "pic_couverture": 0.71,
    "reference": "7 j",
-   "titres_6h": 5,
-   "titres_24h": 57,
-   "escalade": 8,
+   "titres_6h": 6,
+   "titres_24h": 54,
+   "escalade": 7,
    "apaisement": 0,
-   "ton": 0.35,
+   "ton": 0.32,
    "sens_probable": 0,
    "titres": [
     {
@@ -54,7 +54,7 @@
      "date": "Mon, 21 Dec 2026 01:01:44 GMT"
     },
     {
-     "titre": "Military armed for cyber war amid 200,000 attacks - NST Online",
+     "titre": "Military armed for cyber war amid 200,000 attacks [WATCH] - NST Online",
      "source": "NST Online",
      "date": "Mon, 21 Dec 2026 00:00:53 GMT"
     },
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.58,
+   "pic_couverture": 0.61,
    "reference": "7 j",
-   "titres_6h": 20,
-   "titres_24h": 89,
+   "titres_6h": 21,
+   "titres_24h": 90,
    "escalade": 38,
    "apaisement": 10,
-   "ton": 0.46,
+   "ton": 0.45,
    "sens_probable": 0,
    "titres": [
     {
+     "titre": "EU Extends Russia Sanctions Through 2029, Targets Moscow’s Starlink Rival - International Business Times",
+     "source": "International Business Times",
+     "date": "Mon, 21 Dec 2026 01:27:14 GMT"
+    },
+    {
      "titre": "Ukraine war briefing: Families urged to flee besieged city during brief Christmas truce - The Guardian",
      "source": "The Guardian",
-     "date": "Mon, 21 Dec 2026 01:02:00 GMT"
+     "date": "Mon, 21 Dec 2026 01:08:00 GMT"
+    },
+    {
+     "titre": "Latvia returns to Ukraine historical documents seized by Nazis during World War II - Ukrinform",
+     "source": "Ukrinform",
+     "date": "Mon, 21 Dec 2026 00:29:00 GMT"
     },
     {
      "titre": "NATO jets scrambled after Putin blitz as Kremlin downplays hopes of talks - The Sun",
      "source": "The Sun",
      "date": "Sun, 20 Dec 2026 23:26:00 GMT"
-    },
-    {
-     "titre": "Trump criticizes Europe for Ukraine aid he demanded as allies’ trust in Washington erodes. - Ukraine Business News",
-     "source": "Ukraine Business News",
-     "date": "Sun, 20 Dec 2026 23:05:54 GMT"
-    },
-    {
-     "titre": "Eight countries call for Black Sea ceasefire to restore grain exports. - Ukraine Business News",
-     "source": "Ukraine Business News",
-     "date": "Sun, 20 Dec 2026 23:05:36 GMT"
     }
    ],
    "source": "Google News"
@@ -109,13 +109,13 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 1.05,
+   "pic_couverture": 0.84,
    "reference": "7 j",
-   "titres_6h": 10,
+   "titres_6h": 8,
    "titres_24h": 56,
-   "escalade": 9,
+   "escalade": 8,
    "apaisement": 2,
-   "ton": 0.25,
+   "ton": 0.23,
    "sens_probable": 0,
    "titres": [
     {
@@ -144,20 +144,15 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.85,
+   "pic_couverture": 0.81,
    "reference": "7 j",
-   "titres_6h": 20,
-   "titres_24h": 78,
-   "escalade": 5,
+   "titres_6h": 19,
+   "titres_24h": 79,
+   "escalade": 4,
    "apaisement": 2,
-   "ton": 0.08,
+   "ton": 0.05,
    "sens_probable": 0,
    "titres": [
-    {
-     "titre": "New Leveraged XRP ETFs Could Arrive Before Christmas, SEC Filing Reveals - CryptoRank",
-     "source": "CryptoRank",
-     "date": "Mon, 21 Dec 2026 00:43:38 GMT"
-    },
     {
      "titre": "Hyperliquid Crypto Blocks KuCoin-Linked Wallets After EU Sanctions - CryptoRank",
      "source": "CryptoRank",
@@ -172,6 +167,11 @@
      "titre": "Over $9 billion in crypto stolen in 2026: Why AI and North Korea-linked hackers are raising new fears - Business Today",
      "source": "Business Today",
      "date": "Mon, 21 Dec 2026 00:30:10 GMT"
+    },
+    {
+     "titre": "Senate approves new SEC and CFTC commissioners for crypto regulation - NewsBytes",
+     "source": "NewsBytes",
+     "date": "Sun, 20 Dec 2026 23:33:45 GMT"
     }
    ],
    "source": "Google News"
@@ -179,15 +179,20 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 1.31,
+   "pic_couverture": 1.54,
    "reference": "7 j",
-   "titres_6h": 11,
+   "titres_6h": 13,
    "titres_24h": 65,
-   "escalade": 9,
+   "escalade": 10,
    "apaisement": 4,
-   "ton": 0.24,
+   "ton": 0.27,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Tariffs serve no one's interests - China Daily",
+     "source": "China Daily",
+     "date": "Mon, 21 Dec 2026 01:25:06 GMT"
+    },
     {
      "titre": "US Senate passes export-control legislation amid Nvidia concerns - Nikkei Asia",
      "source": "Nikkei Asia",
@@ -202,11 +207,6 @@
      "titre": "‘No longer immune’: can Singapore get Asean trading with itself? - South China Morning Post",
      "source": "South China Morning Post",
      "date": "Mon, 21 Dec 2026 00:00:14 GMT"
-    },
-    {
-     "titre": "LA port sees record cargo surge ahead of 2027 tariffs - IDNFinancials",
-     "source": "IDNFinancials",
-     "date": "Mon, 21 Dec 2026 00:00:00 GMT"
     }
    ],
    "source": "Google News"
@@ -214,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797211567847,
-    "c6": 4
-   },
    {
     "t": 1797214268563,
     "c6": 7
@@ -1165,13 +1161,13 @@
    {
     "t": 1797815778164,
     "c6": 11
+   },
+   {
+    "t": 1797816655942,
+    "c6": 14
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797211567847,
-    "c6": 7
-   },
    {
     "t": 1797214268563,
     "c6": 9
@@ -2119,13 +2115,13 @@
    {
     "t": 1797815778164,
     "c6": 5
+   },
+   {
+    "t": 1797816655942,
+    "c6": 6
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797211567847,
-    "c6": 33
-   },
    {
     "t": 1797214268563,
     "c6": 35
@@ -3073,13 +3069,13 @@
    {
     "t": 1797815778164,
     "c6": 20
+   },
+   {
+    "t": 1797816655942,
+    "c6": 21
    }
   ],
   "GER40": [
-   {
-    "t": 1797211567847,
-    "c6": 10
-   },
    {
     "t": 1797214268563,
     "c6": 8
@@ -4027,13 +4023,13 @@
    {
     "t": 1797815778164,
     "c6": 10
+   },
+   {
+    "t": 1797816655942,
+    "c6": 8
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797211567847,
-    "c6": 16
-   },
    {
     "t": 1797214268563,
     "c6": 16
@@ -4981,13 +4977,13 @@
    {
     "t": 1797815778164,
     "c6": 20
+   },
+   {
+    "t": 1797816655942,
+    "c6": 19
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797211567847,
-    "c6": 9
-   },
    {
     "t": 1797214268563,
     "c6": 9
@@ -5935,6 +5931,10 @@
    {
     "t": 1797815778164,
     "c6": 11
+   },
+   {
+    "t": 1797816655942,
+    "c6": 13
    }
   ]
  }
