@@ -1,18 +1,23 @@
 {
- "le": 1797891371800,
+ "le": 1797894068101,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.67,
+   "pic_couverture": 0.55,
    "reference": "7 j",
-   "titres_6h": 12,
+   "titres_6h": 10,
    "titres_24h": 97,
-   "escalade": 21,
+   "escalade": 22,
    "apaisement": 0,
-   "ton": 0.64,
+   "ton": 0.63,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Oil supply shock in 2026: Why didn't prices explode like they did in the 1970s? - Gulf News",
+     "source": "Gulf News",
+     "date": "Mon, 21 Dec 2026 22:15:36 GMT"
+    },
     {
      "titre": "Wall Street extends rally to a fourth session despite Hormuz oil spike and near-5% yields - CEO Economy",
      "source": "CEO Economy",
@@ -24,14 +29,9 @@
      "date": "Mon, 21 Dec 2026 20:44:19 GMT"
     },
     {
-     "titre": "EU bans services to Russian-insured oil, LNG tankers in 22nd sanctions package - Shipping Telegraph",
-     "source": "Shipping Telegraph",
-     "date": "Mon, 21 Dec 2026 19:51:31 GMT"
-    },
-    {
-     "titre": "Iran's Blockade Holds as Attacks Spread to the Red Sea, and Nearly 90% of Upstream Spending Only Offsets Decline - Energy News Beat",
-     "source": "Energy News Beat",
-     "date": "Mon, 21 Dec 2026 18:38:48 GMT"
+     "titre": "Oil settles higher as Middle East attacks outweigh concerns about oversupply - Reuters",
+     "source": "Reuters",
+     "date": "Mon, 21 Dec 2026 20:26:06 GMT"
     }
    ],
    "source": "Google News"
@@ -39,50 +39,34 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.92,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 8,
-   "titres_24h": 40,
-   "escalade": 8,
-   "apaisement": 2,
-   "ton": 0.3,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Gold Steadies as Traders Track Higher Dollar Ahead of Key Data - Bloomberg.com",
-     "source": "Bloomberg.com",
-     "date": "Mon, 21 Dec 2026 20:17:26 GMT"
-    },
-    {
-     "titre": "Congo approves stock market regulator ahead of planned 2027 launch - Mining.com",
-     "source": "Mining.com",
-     "date": "Mon, 21 Dec 2026 19:29:30 GMT"
-    },
-    {
-     "titre": "At least 43 people killed in gold mine collapse in Sudan — RMF24 - UA.NEWS",
-     "source": "UA.NEWS",
-     "date": "Mon, 21 Dec 2026 17:46:13 GMT"
-    },
-    {
-     "titre": "Sudan gold mine collapse kills at least 30 people - Al Jazeera",
-     "source": "Al Jazeera",
-     "date": "Mon, 21 Dec 2026 17:43:42 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.14,
+   "pic_couverture": 1.02,
    "reference": "7 j",
-   "titres_6h": 37,
+   "titres_6h": 33,
    "titres_24h": 90,
-   "escalade": 42,
+   "escalade": 40,
    "apaisement": 9,
-   "ton": 0.43,
+   "ton": 0.42,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Why Russia’s Imperial Project Is Living on Borrowed Time - The National Interest",
+     "source": "The National Interest",
+     "date": "Mon, 21 Dec 2026 22:13:29 GMT"
+    },
     {
      "titre": "Ukraine Restarts Air Medical Evacuations Abroad as Emergency Aircraft Flies Two Patients to Poland - UNITED24 Media",
      "source": "UNITED24 Media",
@@ -92,11 +76,6 @@
      "titre": "Russian Sportswashing: A Test of Allied Teamwork - Center for European Policy Analysis (CEPA)",
      "source": "Center for European Policy Analysis (CEPA)",
      "date": "Mon, 21 Dec 2026 21:28:35 GMT"
-    },
-    {
-     "titre": "Foreign Affairs Council: Press remarks by High Representative Kaja Kallas upon arrival - EEAS",
-     "source": "EEAS",
-     "date": "Mon, 21 Dec 2026 21:28:08 GMT"
     },
     {
      "titre": "Analysis: 7 Times Ukraine Shattered Putin’s Narrative in 2026 - Kyiv Post",
@@ -109,34 +88,34 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 1.75,
+   "pic_couverture": 1.53,
    "reference": "7 j",
-   "titres_6h": 16,
-   "titres_24h": 57,
+   "titres_6h": 14,
+   "titres_24h": 58,
    "escalade": 8,
    "apaisement": 2,
-   "ton": 0.15,
+   "ton": 0.18,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "For the United Socialist States of Europe! Against imperialist war, austerity and fascism! - World Socialist Web Site",
+     "source": "World Socialist Web Site",
+     "date": "Mon, 21 Dec 2026 22:51:26 GMT"
+    },
     {
      "titre": "UKRAINE-CRISIS/RUSSIA-CRIMEA - San Mateo Daily Journal",
      "source": "San Mateo Daily Journal",
      "date": "Mon, 21 Dec 2026 21:46:13 GMT"
     },
     {
-     "titre": "Europe’s Automotive Industry Between Chinese Competition and EU Industrial Policy - Intereconomics | Review of European Economic Policy",
-     "source": "Intereconomics | Review of European Economic Policy",
-     "date": "Mon, 21 Dec 2026 20:44:01 GMT"
-    },
-    {
-     "titre": "Demand for steel in Russia has fallen to its lowest level in 15 years - UA.NEWS",
-     "source": "UA.NEWS",
-     "date": "Mon, 21 Dec 2026 20:31:15 GMT"
-    },
-    {
      "titre": "How Ukraine Ended Its Artillery Crisis - Trench Art | David Axe",
      "source": "Trench Art | David Axe",
      "date": "Mon, 21 Dec 2026 20:10:19 GMT"
+    },
+    {
+     "titre": "Germany Delivers Strong Message to Cuban Regime Amid Crisis - CubaHeadlines",
+     "source": "CubaHeadlines",
+     "date": "Mon, 21 Dec 2026 20:02:07 GMT"
     }
    ],
    "source": "Google News"
@@ -144,80 +123,55 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.36,
+   "pic_couverture": 1.35,
    "reference": "7 j",
    "titres_6h": 32,
-   "titres_24h": 99,
-   "escalade": 17,
+   "titres_24h": 98,
+   "escalade": 16,
    "apaisement": 0,
    "ton": 0.24,
    "sens_probable": 0,
    "titres": [
     {
+     "titre": "Bitcoin Price Prediction: Can BTC Hold $44K as IBIT Shorts Surge? - Cryptonews.net",
+     "source": "Cryptonews.net",
+     "date": "Mon, 21 Dec 2026 23:00:01 GMT"
+    },
+    {
+     "titre": "Adam Back Expects Satoshi to Move 1.1M Bitcoin Amid Quantum Risks - Bitcoin News",
+     "source": "Bitcoin News",
+     "date": "Mon, 21 Dec 2026 22:27:50 GMT"
+    },
+    {
+     "titre": "US Justice Department Shuts Down 48 Websites Tied to Alleged Crypto Ponzi Scheme, Stepping Up International Fraud Crackdown - bloomingbit",
+     "source": "bloomingbit",
+     "date": "Mon, 21 Dec 2026 22:24:57 GMT"
+    },
+    {
      "titre": "DOJ shuts down 48 websites allegedly tied to crypto Ponzi-style scheme - The Block",
      "source": "The Block",
      "date": "Mon, 21 Dec 2026 21:46:00 GMT"
-    },
-    {
-     "titre": "Coinbase Derivatives files SEC proposal to expand security futures listings - Crypto Briefing",
-     "source": "Crypto Briefing",
-     "date": "Mon, 21 Dec 2026 21:43:57 GMT"
-    },
-    {
-     "titre": "Anchorage Digital Tests Quantum-Resistant Bitcoin Transactions, Eyes 2027 Rollout - Bitcoin News",
-     "source": "Bitcoin News",
-     "date": "Mon, 21 Dec 2026 21:40:04 GMT"
-    },
-    {
-     "titre": "IBIT Price Forecast: BlackRock's Bitcoin ETF Slips to $25.52 as Outflows Hit $902M; $29.15 Target - TradingNEWS",
-     "source": "TradingNEWS",
-     "date": "Mon, 21 Dec 2026 21:35:37 GMT"
     }
    ],
    "source": "Google News"
   },
   "AUDUSD": {
    "nom": "AUD/USD",
-   "niveau": "élevé",
-   "pic_couverture": 2.29,
+   "niveau": "normal",
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 20,
-   "titres_24h": 50,
-   "escalade": 26,
-   "apaisement": 4,
-   "ton": 0.63,
-   "sens_probable": -1,
-   "titres": [
-    {
-     "titre": "Washington moves to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce. - MarketWatch",
-     "source": "MarketWatch",
-     "date": "Mon, 21 Dec 2026 22:07:00 GMT"
-    },
-    {
-     "titre": "EU launches WTO challenge against China’s dairy duties - Free Malaysia Today",
-     "source": "Free Malaysia Today",
-     "date": "Mon, 21 Dec 2026 21:25:53 GMT"
-    },
-    {
-     "titre": "EU and UK agree to suspend tariffs on each other’s EV exports - The Guardian",
-     "source": "The Guardian",
-     "date": "Mon, 21 Dec 2026 21:25:00 GMT"
-    },
-    {
-     "titre": "Dairy products: EU launches WTO dispute proceedings against China - Table.Briefings",
-     "source": "Table.Briefings",
-     "date": "Mon, 21 Dec 2026 21:11:22 GMT"
-    }
-   ],
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
+   "sens_probable": 0,
+   "titres": [],
    "source": "Google News"
   }
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797289255085,
-    "c6": 14
-   },
    {
     "t": 1797291972448,
     "c6": 13
@@ -1165,13 +1119,13 @@
    {
     "t": 1797891371800,
     "c6": 12
+   },
+   {
+    "t": 1797894068101,
+    "c6": 10
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797289255085,
-    "c6": 0
-   },
    {
     "t": 1797291972448,
     "c6": 8
@@ -2119,13 +2073,13 @@
    {
     "t": 1797891371800,
     "c6": 8
+   },
+   {
+    "t": 1797894068101,
+    "c6": 0
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797289255085,
-    "c6": 74
-   },
    {
     "t": 1797291972448,
     "c6": 67
@@ -3073,13 +3027,13 @@
    {
     "t": 1797891371800,
     "c6": 37
+   },
+   {
+    "t": 1797894068101,
+    "c6": 33
    }
   ],
   "GER40": [
-   {
-    "t": 1797289255085,
-    "c6": 11
-   },
    {
     "t": 1797291972448,
     "c6": 6
@@ -4027,13 +3981,13 @@
    {
     "t": 1797891371800,
     "c6": 16
+   },
+   {
+    "t": 1797894068101,
+    "c6": 14
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797289255085,
-    "c6": 26
-   },
    {
     "t": 1797291972448,
     "c6": 25
@@ -4981,13 +4935,13 @@
    {
     "t": 1797891371800,
     "c6": 32
+   },
+   {
+    "t": 1797894068101,
+    "c6": 32
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797289255085,
-    "c6": 17
-   },
    {
     "t": 1797291972448,
     "c6": 18
@@ -5935,6 +5889,10 @@
    {
     "t": 1797891371800,
     "c6": 20
+   },
+   {
+    "t": 1797894068101,
+    "c6": 0
    }
   ]
  }
