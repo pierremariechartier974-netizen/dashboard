@@ -8,6 +8,18 @@ const LOG = path.join('signals', 'executions_ct.json'), ETATF = path.join('signa
 const rd = (f, d) => { try { return JSON.parse(fs.readFileSync(f, 'utf8')); } catch (e) { return d; } };
 const wr = (f, v) => fs.writeFileSync(f, JSON.stringify(v, null, 1));
 const COMPTES = (CONF.comptes_ctrader || []).filter(a => a.actif !== false && a.compte);
+/* 21/12 : un processus lancé avant un changement de configuration (veille sur toute la session, scan en boucle) gardait l'ancienne
+   liste de comptes (trade DAX manqué sur Upcomers OR DAX). Avant chaque exécution / gestion : relecture d'execution.json sur origin/main (cache 60 s). */
+let FRAIS_T = 0;
+function rafraichirComptes() {
+  if (process.env.VERIF || Date.now() - FRAIS_T < 6e4) return; FRAIS_T = Date.now();
+  try { const { execSync } = require('child_process'); execSync('git fetch -q origin main', { stdio: 'ignore', timeout: 20000 });
+    const N = JSON.parse(execSync('git show origin/main:execution.json', { encoding: 'utf8', timeout: 10000 }));
+    const L = (N.comptes_ctrader || []).filter(a => a.actif !== false && a.compte); if (!L.length) return;
+    const avant = COMPTES.map(a => a.compte).join(','); COMPTES.splice(0, COMPTES.length, ...L); CONF.symboles = N.symboles || CONF.symboles;
+    if (avant !== L.map(a => a.compte).join(',')) console.error('[cTrader] comptes mis à jour depuis origin/main :', L.map(a => a.nom).join(', '));
+  } catch (e) { /* hors dépôt git ou réseau : on garde la configuration chargée */ }
+}
 const pret = () => COMPTES.length && process.env.CTRADER_CLIENT_ID && process.env.CTRADER_CLIENT_SECRET && process.env.CTRADER_ACCESS_TOKEN;
 const jour = t => new Intl.DateTimeFormat('en-CA', { timeZone: 'Indian/Reunion' }).format(t);
 const heureNY = t => { const p = new Intl.DateTimeFormat('en-GB', { timeZone: 'America/New_York', hour: '2-digit', minute: '2-digit', hour12: false }).format(t).split(':'); return +p[0] * 60 + +p[1]; };
@@ -95,7 +107,7 @@ async function executerCompte(A, sig, plan, now) {
 
 /* exécution sur tous les comptes cTrader configurés ; renvoie une ligne de compte rendu par compte */
 async function executer(sig, plan, now = Date.now()) {
-  if (!pret()) return [];
+  rafraichirComptes(); if (!pret()) return [];
   const out = [];
   for (const A of COMPTES) { try { const r = await executerCompte(A, sig, plan, now); out.push(`${r.ok ? '✅' : '⏸️'} ${A.nom} : ${r.msg}`); } catch (e) { out.push(`⚠️ ${A.nom} : ${e.message}`); } }
   return out;
@@ -103,6 +115,7 @@ async function executer(sig, plan, now = Date.now()) {
 
 /* gestion : stop déplacé (jamais en arrière) ; si le suivi a compté le TP1 et que la position TP1 est encore ouverte, encaissée au marché */
 async function deplacer(cle, signalT, niveau, tp1Pris, tp2Pris) {
+  rafraichirComptes();
   if (!pret()) return [];
   const L = rd(LOG, []), out = [];
   for (const rec of L.filter(r => r.cle === cle && (!signalT || r.signal_t === signalT) && !r.ferme)) {
@@ -126,6 +139,7 @@ async function deplacer(cle, signalT, niveau, tp1Pris, tp2Pris) {
 
 /* fermeture de ce qui reste ouvert pour un signal (le suivi l'a clôturé) */
 async function fermer(cle, signalT) {
+  rafraichirComptes();
   if (!pret()) return [];
   const L = rd(LOG, []), out = [];
   for (const rec of L.filter(r => r.cle === cle && (!signalT || r.signal_t === signalT) && !r.ferme)) {
@@ -140,6 +154,7 @@ async function fermer(cle, signalT) {
 
 /* contrôles à chaque scan : clôture du soir (PTB), fermeture 10 min avant une annonce forte (Alpine Standard), soldes à jour */
 async function controles(annonces, CURS, now = Date.now()) {
+  rafraichirComptes();
   if (!pret()) return [];
   const out = [], L = rd(LOG, []);
   for (const A of COMPTES) {
