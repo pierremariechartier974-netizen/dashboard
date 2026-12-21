@@ -1,9 +1,9 @@
 {
- "le": 1797820821429,
+ "le": 1797821121531,
  "fenetre": "session asiatique",
  "setups": true,
  "actifs": {
-  "XAUUSD": "demand H1 touchée, CHoCH M5 pas encore validé ; aucune supply touchée",
+  "XAUUSD": "aucune demand touchée ; aucune supply touchée",
   "EURUSD": "setup vente 3/5 non envoyé (minimum 4/5) : tendance alignée, intermarché",
   "GER40": "demand H1 touchée, CHoCH M5 pas encore validé ; CHoCH M5 trop ancien (plus de 30 min)",
   "BTCUSD": "demand H1 touchée, CHoCH M5 pas encore validé ; aucune supply touchée",
@@ -35,7 +35,7 @@
   },
   "XAUUSD": {
    "source": "Alpine (recalées sur Capital.com)",
-   "ecart": 0.11
+   "ecart": 0.09
   }
  },
  "stats": {
