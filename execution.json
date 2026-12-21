@@ -324,5 +324,34 @@
    ]
   },
   "_sessions": "20/12 (Pierre, backtest 2 ans par séance) : BTC Asie +26R / Londres +59R / New York +71R ; or Londres +84R / New York +17R (Asie +7R non retenue) ; DAX Londres +20R (2e année −10R, gardée à la demande de Pierre : séance la plus légitime pour le DAX) / New York +39R (Asie −77R exclue)"
+ },
+ "comptes_upcomers": {
+  "actif": false,
+  "_21_12": "21/12 (Pierre) : 2 comptes Upcomers 1-step Horizon 50 k, drawdown statique ; AUCUN ordre tant que les règles du module ne sont pas validées avec Pierre. Règles Horizon publiques : objectif 9 %, perte du jour 3 %, perte max 6 % (à confirmer par Pierre), 2 jours de trading minimum.",
+  "comptes": [
+   {
+    "nom": "EUR BTC",
+    "compte": 50002093,
+    "login": 1013227,
+    "actifs": [
+     "EURUSD",
+     "BTCUSD"
+    ]
+   },
+   {
+    "nom": "OR DAX",
+    "compte": 50002094,
+    "login": 1013228,
+    "actifs": [
+     "XAUUSD",
+     "GER40"
+    ]
+   }
+  ],
+  "capital_depart": 50000,
+  "objectif_pct": 9,
+  "perte_jour_pct": 3,
+  "perte_max_pct": 6,
+  "drawdown": "statique"
  }
 }
