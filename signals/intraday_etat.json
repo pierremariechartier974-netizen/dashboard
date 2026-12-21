@@ -21,7 +21,9 @@
      "dealId": "00000000-7c16-f513-04a5-00050055311e",
      "niveau": 3643.5,
      "garanti": true,
-     "stop": 3643.45
+     "stop": 3643.1,
+     "ferme": 1797860009570,
+     "prix_sortie": 3637.73
     },
     {
      "nom": "5R",
@@ -31,7 +33,7 @@
      "dealId": "00000000-7c16-f52a-04a5-00050055311e",
      "niveau": 3643.1,
      "garanti": true,
-     "stop": 3643.35
+     "stop": 3642.45
     },
     {
      "nom": "libre",
@@ -40,12 +42,13 @@
      "tp": null,
      "dealId": "00000000-7c16-f539-04a5-00050055311e",
      "niveau": 3643.01,
-     "garanti": true
+     "garanti": true,
+     "stop": 3642.45
     }
    ],
-   "be": false,
+   "be": 3642.45,
    "tp5": false,
-   "maxFav": 1.0586011342154837,
+   "maxFav": 1.090737240075611,
    "zone": {
     "type": "supply",
     "tf": "M30",
@@ -87,7 +90,7 @@
   "M30|3643.85|3651.80": 1797858486660
  },
  "derniere_entree": 1797858486660,
- "derniere_bougie": 1797859800000,
+ "derniere_bougie": 1797859920000,
  "annonce_demarrage": 1797270835903,
  "diag": [
   {
@@ -3443,6 +3446,12 @@
    "sens": "VENTE",
    "e": 3640.53,
    "raison": "zone déjà jouée"
+  },
+  {
+   "t": 1797859860000,
+   "sens": "VENTE",
+   "e": 3638.97,
+   "raison": "confluence 2/3 unités de temps"
   }
  ]
 }
