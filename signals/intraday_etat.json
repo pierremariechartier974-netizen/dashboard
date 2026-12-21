@@ -47,7 +47,7 @@
    ],
    "be": 3632.43,
    "tp5": false,
-   "maxFav": 1.2201138519923789,
+   "maxFav": 3.0721062618595933,
    "zone": {
     "type": "supply",
     "tf": "M15",
@@ -65,7 +65,8 @@
    "taille": 88.61,
    "spread": 0.5,
    "R": 5.27,
-   "be_partiel": true
+   "be_partiel": true,
+   "lock2": 3622.94
   }
  ],
  "zones_prises": {
@@ -91,7 +92,7 @@
   "M15|3630.72|3637.27": 1797864661784
  },
  "derniere_entree": 1797864661784,
- "derniere_bougie": 1797864780000,
+ "derniere_bougie": 1797865260000,
  "annonce_demarrage": 1797270835903,
  "diag": [
   {
@@ -3663,6 +3664,42 @@
    "sens": "VENTE",
    "e": 3629.56,
    "raison": "zone déjà jouée"
+  },
+  {
+   "t": 1797864840000,
+   "sens": "VENTE",
+   "e": 3625.58,
+   "raison": "zone déjà jouée"
+  },
+  {
+   "t": 1797864960000,
+   "sens": "ACHAT",
+   "e": 3626.43,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (2 unité(s) de temps)"
+  },
+  {
+   "t": 1797865020000,
+   "sens": "ACHAT",
+   "e": 3627.15,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (2 unité(s) de temps)"
+  },
+  {
+   "t": 1797865140000,
+   "sens": "VENTE",
+   "e": 3624.99,
+   "raison": "zone déjà jouée"
+  },
+  {
+   "t": 1797865200000,
+   "sens": "VENTE",
+   "e": 3620.9,
+   "raison": "zone déjà jouée"
+  },
+  {
+   "t": 1797865260000,
+   "sens": "VENTE",
+   "e": 3619.57,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (3 unité(s) de temps)"
   }
  ]
 }
