@@ -140,6 +140,8 @@ for (const [sym, X] of Object.entries(D.symboles)) {
       if ((dir > 0 ? sl > f - 0.1 * atr : sl < f + 0.1 * atr) && (dir > 0 ? f < e : f > e)) { const nsl = f - dir * 0.1 * atr, nr = Math.abs(e - nsl), loin = Math.max(0, ...(c.cibles || []).map(x => (x.p - e) * dir));
         if (loin >= 2 * nr) { sl = nsl; note.push('stop Fibonacci'); } } }
     if (process.env.STOP_X && +process.env.STOP_X !== 1) { sl = e - dir * Math.abs(e - sl) * +process.env.STOP_X; note.push(`stop ×${process.env.STOP_X}`); } /* 19/12 : stop élargi, lot réduit (même risque) */
+    /* 21/12 (Upcomers BTC : 1 BTC minimum) : STOP_MAX en prix ; STOP_MODE=filtre → trade pris seulement si le stop naturel ≤ STOP_MAX ; force → stop ramené à STOP_MAX */
+    if (process.env.STOP_MAX && Math.abs(e - sl) > +process.env.STOP_MAX) { if (process.env.STOP_MODE === 'force') { sl = e - dir * +process.env.STOP_MAX; note.push('stop plafonné'); } else { rf('stop au-delà du plafond'); continue; } }
     const R = Math.abs(e - sl); if (!(R > 0) || (dir > 0 ? e <= sl : e >= sl)) { rf('stop incohérent'); continue; }
     /* filtres au moment de l'entrée */
     const h = new Date(tE).getUTCHours(), SA = ENT.sans_asie_utc;
