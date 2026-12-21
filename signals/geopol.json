@@ -1,37 +1,37 @@
 {
- "le": 1797827481230,
+ "le": 1797830176969,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 1.12,
+   "pic_couverture": 1.46,
    "reference": "7 j",
-   "titres_6h": 20,
-   "titres_24h": 82,
-   "escalade": 22,
+   "titres_6h": 26,
+   "titres_24h": 89,
+   "escalade": 26,
    "apaisement": 1,
-   "ton": 0.54,
+   "ton": 0.52,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Crude oil prices gain amid rising security threat in Strait of Hormuz - BusinessLine",
-     "source": "BusinessLine",
-     "date": "Mon, 21 Dec 2026 04:14:32 GMT"
+     "titre": "CENTCOM says 174 vessels redirected as tanker struck in Strait of Hormuz - Rudaw",
+     "source": "Rudaw",
+     "date": "Mon, 21 Dec 2026 04:56:12 GMT"
     },
     {
-     "titre": "IRGC Navy says two oil tankers caught fire after striking naval mines in Strait of Hormuz - ABNA English",
-     "source": "ABNA English",
-     "date": "Mon, 21 Dec 2026 04:03:00 GMT"
+     "titre": "Drone attack targets tanker near Iraq; all 21 Indian sailors safe, says minister - The Economic Times",
+     "source": "The Economic Times",
+     "date": "Mon, 21 Dec 2026 04:39:29 GMT"
     },
     {
-     "titre": "21 Indian seafarers safe after drone attack on tanker near Iraq: Sonowal - Business Standard",
-     "source": "Business Standard",
-     "date": "Mon, 21 Dec 2026 03:28:13 GMT"
+     "titre": "Iranian Navy: Oil tanker hits mine and explodes in Strait of Hormuz - Report.az",
+     "source": "Report.az",
+     "date": "Mon, 21 Dec 2026 04:38:50 GMT"
     },
     {
-     "titre": "Ships hit in Strait of Hormuz, Iran seeks new oil export routes amid US blockade - Iran International",
-     "source": "Iran International",
-     "date": "Mon, 21 Dec 2026 02:30:02 GMT"
+     "titre": "crude above 90 us iran hormuz oil supply ajay bagga dec 21 - Zee Business",
+     "source": "Zee Business",
+     "date": "Mon, 21 Dec 2026 04:15:01 GMT"
     }
    ],
    "source": "Google News"
@@ -39,15 +39,25 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.17,
+   "pic_couverture": 1.53,
    "reference": "7 j",
-   "titres_6h": 10,
-   "titres_24h": 55,
+   "titres_6h": 13,
+   "titres_24h": 58,
    "escalade": 10,
    "apaisement": 0,
-   "ton": 0.45,
+   "ton": 0.43,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "LNG hauls in gold as export earnings surge - The West Australian",
+     "source": "The West Australian",
+     "date": "Mon, 21 Dec 2026 05:10:00 GMT"
+    },
+    {
+     "titre": "Gold's volatility and Bitcoin's decline may war... - Pluang",
+     "source": "Pluang",
+     "date": "Mon, 21 Dec 2026 04:49:23 GMT"
+    },
     {
      "titre": "Once again, Emily In Paris has started a political incident. - Mamamia",
      "source": "Mamamia",
@@ -57,16 +67,6 @@
      "titre": "Gold, copper and power: 3 commodity calls from Goldman's desk as AI and the Fed collide - investingLive",
      "source": "investingLive",
      "date": "Mon, 21 Dec 2026 04:00:09 GMT"
-    },
-    {
-     "titre": "Iran imported over $1 billion in gold at start of war — Jerusalem Post - UA.NEWS",
-     "source": "UA.NEWS",
-     "date": "Mon, 21 Dec 2026 03:51:33 GMT"
-    },
-    {
-     "titre": "Chris Coons to lead Senate probe into Donald Trump's Iran war decision - The Business Standard",
-     "source": "The Business Standard",
-     "date": "Mon, 21 Dec 2026 03:40:34 GMT"
     }
    ],
    "source": "Google News"
@@ -74,15 +74,20 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.67,
+   "pic_couverture": 0.61,
    "reference": "7 j",
-   "titres_6h": 23,
-   "titres_24h": 89,
-   "escalade": 32,
+   "titres_6h": 21,
+   "titres_24h": 90,
+   "escalade": 27,
    "apaisement": 8,
-   "ton": 0.5,
+   "ton": 0.43,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Ukraine-Russia war latest: Putin’s prized Crimea bridge hit for second time with 200 drones and missiles - Yahoo News UK",
+     "source": "Yahoo News UK",
+     "date": "Mon, 21 Dec 2026 04:42:00 GMT"
+    },
     {
      "titre": "Trump’s Ukraine Policy Isn’t Working - The Free Press",
      "source": "The Free Press",
@@ -97,11 +102,6 @@
      "titre": "Russian Offensive Campaign Assessment, December 20, 2026 - Institute for the Study of War",
      "source": "Institute for the Study of War",
      "date": "Mon, 21 Dec 2026 03:31:57 GMT"
-    },
-    {
-     "titre": "Russia-Ukraine war: Four killed, 65 injured in Russian strikes on Zaporizhzhia - Mid-Day",
-     "source": "Mid-Day",
-     "date": "Mon, 21 Dec 2026 03:10:00 GMT"
     }
    ],
    "source": "Google News"
@@ -112,10 +112,10 @@
    "pic_couverture": 0.73,
    "reference": "7 j",
    "titres_6h": 7,
-   "titres_24h": 52,
+   "titres_24h": 55,
    "escalade": 7,
-   "apaisement": 1,
-   "ton": 0.32,
+   "apaisement": 2,
+   "ton": 0.28,
    "sens_probable": 0,
    "titres": [
     {
@@ -124,19 +124,19 @@
      "date": "Mon, 21 Dec 2026 04:19:28 GMT"
     },
     {
+     "titre": "Copper mine in Chile still spilling contaminated water into river - Al Jazeera",
+     "source": "Al Jazeera",
+     "date": "Mon, 21 Dec 2026 03:21:46 GMT"
+    },
+    {
      "titre": "Biden says world faces nuclear 'Armageddon' as Putin 'isn't joking' about attack - The Sun",
      "source": "The Sun",
      "date": "Mon, 21 Dec 2026 02:48:28 GMT"
     },
     {
-     "titre": "Why did Russia become more involved in Balkan affairs after the Russo-Japanese War? - Britannica",
-     "source": "Britannica",
-     "date": "Mon, 21 Dec 2026 00:44:11 GMT"
-    },
-    {
-     "titre": "Could the energy crisis plunge Iran into a new spiral? - Vietnam.vn",
-     "source": "Vietnam.vn",
-     "date": "Mon, 21 Dec 2026 00:42:22 GMT"
+     "titre": "Iran to close government offices as winter gas shortage deepens - Chosunbiz",
+     "source": "Chosunbiz",
+     "date": "Mon, 21 Dec 2026 02:19:00 GMT"
     }
    ],
    "source": "Google News"
@@ -144,34 +144,34 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.51,
+   "pic_couverture": 0.81,
    "reference": "7 j",
-   "titres_6h": 12,
-   "titres_24h": 78,
+   "titres_6h": 19,
+   "titres_24h": 82,
    "escalade": 6,
    "apaisement": 2,
-   "ton": 0.11,
+   "ton": 0.1,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "KuCoin Says It Left Russia, Yet the EU Banned It Anyway - Altcoin Buzz",
-     "source": "Altcoin Buzz",
-     "date": "Mon, 21 Dec 2026 04:15:40 GMT"
+     "titre": "BlackRock Spot Bitcoin ETF Short Interest Hits 4.2%, Highest Since Listing - bloomingbit",
+     "source": "bloomingbit",
+     "date": "Mon, 21 Dec 2026 05:07:34 GMT"
     },
     {
-     "titre": "KuCoin cancels 2026 bonuses, cuts executive pay 30% after EU sanctions listing - Crypto Briefing",
-     "source": "Crypto Briefing",
-     "date": "Mon, 21 Dec 2026 04:11:52 GMT"
+     "titre": "Bitcoin Slips Under $46,000 as ETF Outflows and Quantum Fears Cloud 2026 Outlook - BigGo Finance",
+     "source": "BigGo Finance",
+     "date": "Mon, 21 Dec 2026 05:05:00 GMT"
     },
     {
-     "titre": "Bitcoin falls below $46,000 as ETF outflows, security fears weigh - Investing.com",
-     "source": "Investing.com",
-     "date": "Mon, 21 Dec 2026 04:11:39 GMT"
+     "titre": "ARK Trimmed ‘Lower-Conviction’ Crypto Stocks During Quantum Rout — Cathie Wood Says It Should Have Sold More - TradingView",
+     "source": "TradingView",
+     "date": "Mon, 21 Dec 2026 04:57:00 GMT"
     },
     {
-     "titre": "Bitcoin Mining by Satellite: U.S. Inventor’s Patent Application Published; Concept Envisions Mining With Up to 25 kW of Solar Power and Running a Full Node on a Satellite - WEEX",
-     "source": "WEEX",
-     "date": "Mon, 21 Dec 2026 02:21:47 GMT"
+     "titre": "Bitcoin falls below $46,000 as ETF outflows, security fears weigh - Yahoo Finance",
+     "source": "Yahoo Finance",
+     "date": "Mon, 21 Dec 2026 04:40:00 GMT"
     }
    ],
    "source": "Google News"
@@ -179,24 +179,24 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 1.55,
+   "pic_couverture": 1.31,
    "reference": "7 j",
-   "titres_6h": 13,
-   "titres_24h": 59,
-   "escalade": 8,
+   "titres_6h": 11,
+   "titres_24h": 57,
+   "escalade": 11,
    "apaisement": 3,
-   "ton": 0.24,
+   "ton": 0.36,
    "sens_probable": 0,
    "titres": [
-    {
-     "titre": "Antigua and Barbuda willing to serve as mediator between US and China - Antigua News Room",
-     "source": "Antigua News Room",
-     "date": "Mon, 21 Dec 2026 04:10:00 GMT"
-    },
     {
      "titre": "Araghchi vows Iran will not bow to US sanctions - Daily Times Of Bangladesh",
      "source": "Daily Times Of Bangladesh",
      "date": "Mon, 21 Dec 2026 03:38:36 GMT"
+    },
+    {
+     "titre": "El Niño-linked floods kill 19 in Ecuador, one missing - Daily Times Of Bangladesh",
+     "source": "Daily Times Of Bangladesh",
+     "date": "Mon, 21 Dec 2026 03:10:40 GMT"
     },
     {
      "titre": "Feistier US, leadership worries cloud Xi's 2027 - France 24",
@@ -214,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797225068086,
-    "c6": 16
-   },
    {
     "t": 1797227508055,
     "c6": 18
@@ -1165,13 +1161,13 @@
    {
     "t": 1797827481230,
     "c6": 20
+   },
+   {
+    "t": 1797830176969,
+    "c6": 26
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797225068086,
-    "c6": 11
-   },
    {
     "t": 1797227508055,
     "c6": 11
@@ -2119,13 +2115,13 @@
    {
     "t": 1797827481230,
     "c6": 10
+   },
+   {
+    "t": 1797830176969,
+    "c6": 13
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797225068086,
-    "c6": 29
-   },
    {
     "t": 1797227508055,
     "c6": 28
@@ -3073,13 +3069,13 @@
    {
     "t": 1797827481230,
     "c6": 23
+   },
+   {
+    "t": 1797830176969,
+    "c6": 21
    }
   ],
   "GER40": [
-   {
-    "t": 1797225068086,
-    "c6": 10
-   },
    {
     "t": 1797227508055,
     "c6": 13
@@ -4027,13 +4023,13 @@
    {
     "t": 1797827481230,
     "c6": 7
+   },
+   {
+    "t": 1797830176969,
+    "c6": 7
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797225068086,
-    "c6": 13
-   },
    {
     "t": 1797227508055,
     "c6": 11
@@ -4981,13 +4977,13 @@
    {
     "t": 1797827481230,
     "c6": 12
+   },
+   {
+    "t": 1797830176969,
+    "c6": 19
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797225068086,
-    "c6": 10
-   },
    {
     "t": 1797227508055,
     "c6": 10
@@ -5935,6 +5931,10 @@
    {
     "t": 1797827481230,
     "c6": 13
+   },
+   {
+    "t": 1797830176969,
+    "c6": 11
    }
   ]
  }
