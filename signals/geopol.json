@@ -1,37 +1,37 @@
 {
- "le": 1797875368951,
+ "le": 1797877890904,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 1.17,
+   "pic_couverture": 1.0,
    "reference": "7 j",
-   "titres_6h": 21,
-   "titres_24h": 98,
-   "escalade": 27,
+   "titres_6h": 18,
+   "titres_24h": 99,
+   "escalade": 25,
    "apaisement": 0,
    "ton": 0.56,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Hormuz Attacks Worry Traders, But Oil Mixed As Fundamentals Remain Robust - Ship & Bunker",
+     "source": "Ship & Bunker",
+     "date": "Mon, 21 Dec 2026 18:29:23 GMT"
+    },
     {
      "titre": "Britain will tighten sanctions against Russian oil and gas from January 1 - Прямий",
      "source": "Прямий",
      "date": "Mon, 21 Dec 2026 17:33:18 GMT"
     },
     {
+     "titre": "CHARTED: Oil Trade Through the Strait of Hormuz by Country – Visual Capitalist - EnergyNow.com",
+     "source": "EnergyNow.com",
+     "date": "Mon, 21 Dec 2026 16:48:18 GMT"
+    },
+    {
      "titre": "UKMTO confirms two vessels struck in Strait of Hormuz as oil surges further - CEO Economy",
      "source": "CEO Economy",
      "date": "Mon, 21 Dec 2026 16:36:36 GMT"
-    },
-    {
-     "titre": "US Blockade Threatens Iran's Military Oil Revenue - Newsmax",
-     "source": "Newsmax",
-     "date": "Mon, 21 Dec 2026 16:27:25 GMT"
-    },
-    {
-     "titre": "Iran's Hormuz ship attacks escalate, pushing 10-year Treasury yield past 5% and oil toward $91 - CEO Economy",
-     "source": "CEO Economy",
-     "date": "Mon, 21 Dec 2026 16:13:13 GMT"
     }
    ],
    "source": "Google News"
@@ -39,19 +39,24 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.64,
+   "pic_couverture": 1.52,
    "reference": "7 j",
-   "titres_6h": 14,
-   "titres_24h": 40,
-   "escalade": 15,
+   "titres_6h": 13,
+   "titres_24h": 39,
+   "escalade": 14,
    "apaisement": 1,
-   "ton": 0.5,
+   "ton": 0.46,
    "sens_probable": 0,
    "titres": [
     {
      "titre": "At least 43 people killed in gold mine collapse in Sudan — RMF24 - UA.NEWS",
      "source": "UA.NEWS",
      "date": "Mon, 21 Dec 2026 17:46:13 GMT"
+    },
+    {
+     "titre": "Sudan gold mine collapse kills at least 30 people - Al Jazeera",
+     "source": "Al Jazeera",
+     "date": "Mon, 21 Dec 2026 17:43:42 GMT"
     },
     {
      "titre": "Iran Just Handed the World a Giant Clue How It Survives US Sanctions: It Imported 65 Metric Tons of Gold Worth More Than $5.8 Billion - National Security Journal",
@@ -62,11 +67,6 @@
      "titre": "43 dead in Sudan gold mine collapse: Witnesses to AFP - War in Sudan - World - Ahram Online",
      "source": "Ahram Online",
      "date": "Mon, 21 Dec 2026 16:59:13 GMT"
-    },
-    {
-     "titre": "Australia’s LNG Export Earnings Set to Surpass Gold in 2026–27 as Iran War Drives Prices Higher - SSBCrack",
-     "source": "SSBCrack",
-     "date": "Mon, 21 Dec 2026 16:50:19 GMT"
     }
    ],
    "source": "Google News"
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.65,
+   "pic_couverture": 1.49,
    "reference": "7 j",
-   "titres_6h": 54,
-   "titres_24h": 95,
+   "titres_6h": 49,
+   "titres_24h": 93,
    "escalade": 48,
-   "apaisement": 7,
-   "ton": 0.48,
+   "apaisement": 6,
+   "ton": 0.5,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Pope Leo XIV welcomes Christmas ceasefires in Ukraine, release of Cuban prisoners - The Dialog",
-     "source": "The Dialog",
-     "date": "Mon, 21 Dec 2026 17:42:35 GMT"
+     "titre": "2026 event of the year: How the Iran war became agriculture’s defining crisis - Pro Farmer",
+     "source": "Pro Farmer",
+     "date": "Mon, 21 Dec 2026 18:25:00 GMT"
     },
     {
-     "titre": "Russia Ukraine War Crimea Bridge Training - WV News",
-     "source": "WV News",
-     "date": "Mon, 21 Dec 2026 17:34:16 GMT"
+     "titre": "WATCH — A day in the life at a school in Ukraine | videoclip | Kids News - CBC",
+     "source": "CBC",
+     "date": "Mon, 21 Dec 2026 18:08:11 GMT"
     },
     {
-     "titre": "Four Countries Issue 80% of Schengen Visas in Russia. Here’s Where Russian Tourists Are Still Welcome - UNITED24 Media",
-     "source": "UNITED24 Media",
-     "date": "Mon, 21 Dec 2026 17:22:54 GMT"
+     "titre": "Ukraine Supporting Islamist Forces in Mali to Target Russian Troops, Taking War Across the World: Report - International Business Times",
+     "source": "International Business Times",
+     "date": "Mon, 21 Dec 2026 17:58:59 GMT"
     },
     {
-     "titre": "Russia Hits Multiple Zaporizhzhia Districts, Killing 2 and Wounding at Least 20 - UNITED24 Media",
-     "source": "UNITED24 Media",
-     "date": "Mon, 21 Dec 2026 17:15:38 GMT"
+     "titre": "Ukrainian engineers built replicas of the Kerch Bridge to sharpen strikes on Moscow's link to Crimea - wdtimes.com",
+     "source": "wdtimes.com",
+     "date": "Mon, 21 Dec 2026 17:57:12 GMT"
     }
    ],
    "source": "Google News"
@@ -109,34 +109,34 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "élevé",
-   "pic_couverture": 1.98,
+   "pic_couverture": 2.21,
    "reference": "7 j",
-   "titres_6h": 18,
+   "titres_6h": 20,
    "titres_24h": 56,
    "escalade": 8,
-   "apaisement": 2,
-   "ton": 0.16,
+   "apaisement": 3,
+   "ton": 0.12,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Kremlin hopes trilateral talks will continue in 2027 - AzerNews",
-     "source": "AzerNews",
-     "date": "Mon, 21 Dec 2026 17:13:00 GMT"
+     "titre": "2026 event of the year: How the Iran war became agriculture’s defining crisis - Pro Farmer",
+     "source": "Pro Farmer",
+     "date": "Mon, 21 Dec 2026 18:25:00 GMT"
     },
     {
-     "titre": "Russia’s Crimea crisis: How is Ukraine striking the Kerch Bridge again? - Al Jazeera",
-     "source": "Al Jazeera",
-     "date": "Mon, 21 Dec 2026 16:47:27 GMT"
+     "titre": "Left to freeze last winter, residents of one Kyiv building take survival into their own hands - The Kyiv Independent",
+     "source": "The Kyiv Independent",
+     "date": "Mon, 21 Dec 2026 18:04:35 GMT"
     },
     {
-     "titre": "Germany’s ageing grid under strain amid AI, green energy boom - New Age BD",
-     "source": "New Age BD",
-     "date": "Mon, 21 Dec 2026 16:26:13 GMT"
+     "titre": "Greenland Leaders Prepared for Possible U.S. Abduction of PM Nielsen, DR Says - ClashReport",
+     "source": "ClashReport",
+     "date": "Mon, 21 Dec 2026 17:54:00 GMT"
     },
     {
-     "titre": "Russia Routes Long-Distance Crimea Passengers By Ferry After Ukrainian Bridge Strike: how 22 outlets framed it - NewsCord",
-     "source": "NewsCord",
-     "date": "Mon, 21 Dec 2026 16:13:34 GMT"
+     "titre": "Putin’s Russia Plans To Make Ukraine’s Success a State Secret - Newsweek",
+     "source": "Newsweek",
+     "date": "Mon, 21 Dec 2026 17:27:00 GMT"
     }
    ],
    "source": "Google News"
@@ -144,80 +144,34 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.68,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 39,
-   "titres_24h": 99,
-   "escalade": 15,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
    "apaisement": 0,
-   "ton": 0.19,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Bitcoin briefly fell below $45,000, triggering ... - Pluang",
-     "source": "Pluang",
-     "date": "Mon, 21 Dec 2026 17:25:05 GMT"
-    },
-    {
-     "titre": "Bitcoin ETFs Lose $902M as Ether Ends 11-Week Losing Streak - Bitcoin News",
-     "source": "Bitcoin News",
-     "date": "Mon, 21 Dec 2026 17:19:56 GMT"
-    },
-    {
-     "titre": "Invesco Alerian Galaxy Crypto Economy ETF declares quarterly distribution of $0.0095 - TradingView",
-     "source": "TradingView",
-     "date": "Mon, 21 Dec 2026 17:17:55 GMT"
-    },
-    {
-     "titre": "Strategy Buys 1,500 Bitcoin in Eighth Straight Weekly Purchase as STRC Buybacks Top $328M - TipRanks",
-     "source": "TipRanks",
-     "date": "Mon, 21 Dec 2026 17:12:43 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "AUDUSD": {
    "nom": "AUD/USD",
-   "niveau": "élevé",
-   "pic_couverture": 2.18,
+   "niveau": "normal",
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 18,
-   "titres_24h": 51,
-   "escalade": 28,
-   "apaisement": 5,
-   "ton": 0.62,
-   "sens_probable": -1,
-   "titres": [
-    {
-     "titre": "US set to tighten chip curbs on China’s AI giants with new bill: Beijing vows retaliation — what are its options? - Livemint",
-     "source": "Livemint",
-     "date": "Mon, 21 Dec 2026 17:38:17 GMT"
-    },
-    {
-     "titre": "China slams US sanctions on Iran and targeting of Chinese firms - Modern Ghana",
-     "source": "Modern Ghana",
-     "date": "Mon, 21 Dec 2026 17:20:00 GMT"
-    },
-    {
-     "titre": "EU and UK agree to suspend tariffs on each other’s EV exports - The Guardian",
-     "source": "The Guardian",
-     "date": "Mon, 21 Dec 2026 16:48:00 GMT"
-    },
-    {
-     "titre": "Washington’s on track to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce. - MarketWatch",
-     "source": "MarketWatch",
-     "date": "Mon, 21 Dec 2026 16:10:00 GMT"
-    }
-   ],
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
+   "sens_probable": 0,
+   "titres": [],
    "source": "Google News"
   }
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797273081418,
-    "c6": 14
-   },
    {
     "t": 1797275781815,
     "c6": 15
@@ -1165,13 +1119,13 @@
    {
     "t": 1797875368951,
     "c6": 21
+   },
+   {
+    "t": 1797877890904,
+    "c6": 18
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797273081418,
-    "c6": 12
-   },
    {
     "t": 1797275781815,
     "c6": 9
@@ -2119,13 +2073,13 @@
    {
     "t": 1797875368951,
     "c6": 14
+   },
+   {
+    "t": 1797877890904,
+    "c6": 13
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797273081418,
-    "c6": 0
-   },
    {
     "t": 1797275781815,
     "c6": 71
@@ -3073,13 +3027,13 @@
    {
     "t": 1797875368951,
     "c6": 54
+   },
+   {
+    "t": 1797877890904,
+    "c6": 49
    }
   ],
   "GER40": [
-   {
-    "t": 1797273081418,
-    "c6": 10
-   },
    {
     "t": 1797275781815,
     "c6": 14
@@ -4027,13 +3981,13 @@
    {
     "t": 1797875368951,
     "c6": 18
+   },
+   {
+    "t": 1797877890904,
+    "c6": 20
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797273081418,
-    "c6": 0
-   },
    {
     "t": 1797275781815,
     "c6": 38
@@ -4981,13 +4935,13 @@
    {
     "t": 1797875368951,
     "c6": 39
+   },
+   {
+    "t": 1797877890904,
+    "c6": 0
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797273081418,
-    "c6": 14
-   },
    {
     "t": 1797275781815,
     "c6": 13
@@ -5935,6 +5889,10 @@
    {
     "t": 1797875368951,
     "c6": 18
+   },
+   {
+    "t": 1797877890904,
+    "c6": 0
    }
   ]
  }
