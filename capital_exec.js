@@ -76,4 +76,10 @@ async function marche(epic) {
   return { bid, offer, spread: offer - bid, prime, prime_brute: P, nuit: { achat: +O.longRate || 0, vente: +O.shortRate || 0, t0: +O.swapChargeTimestamp || null, pas: (+O.swapChargeInterval || 1440) * 6e4 } };
 }
 async function fermer(dealId) { return api('DELETE', `/api/v1/positions/${dealId}`); }
-module.exports = { compteCible, ready, estDemo, login, compte, ouvrir, taille, positions, stopAuPrix, fermer, marche, api };
+/* 21/12 : décalage structurel Capital − autre courtier (Alpine) sur les 30 dernières clôtures M1 communes (prix bid) ; null si pas assez de points */
+async function ecart(epic, barres) {
+  try { const j = await api('GET', `/api/v1/prices/${epic}?resolution=MINUTE&max=30`), m = new Map((barres || []).map(b => [b.t, b.c]));
+    const d = (j.prices || []).map(p => [Date.parse(p.snapshotTimeUTC + 'Z'), p.closePrice.bid]).filter(([t]) => m.has(t)).map(([t, c]) => c - m.get(t)).sort((x, y) => x - y);
+    return d.length >= 5 ? d[d.length >> 1] : null; } catch (e) { return null; }
+}
+module.exports = { compteCible, ready, estDemo, login, compte, ouvrir, taille, positions, stopAuPrix, fermer, marche, api, ecart };

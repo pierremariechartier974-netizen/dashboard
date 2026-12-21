@@ -295,6 +295,9 @@ check('veille sur toute la session (enchaîne la session suivante si la session 
   check('Alpha : pull-back au Fibonacci 0,618 de l\'impulsion, stop 10–20 pips', PB.fib === 0.618 && PB.stop_min_pips === 10 && PB.stop_max_pips === 20 && /async function niveauFib/.test(A) && /stop_max_pips/.test(A), 'Fibonacci / stop serré absents');
   check('Alpha : rattrapage seulement si le pull-back n\'a pas déjà eu lieu, et jamais sans zone contraire', /a déjà eu lieu pendant la coupure/.test(A) && /!z && opt\.rattrapage/.test(A), 'rattrapage non borné');
   check('Alpha : démo « Test alpha market » uniquement', /CAP\.estDemo\(\)/.test(A) && String((EXC.alpha_inverse || {}).capital_compte_id) === '334752413935546654', 'compte'); }
+{ const SN = lire('sniper/sniper_live.js'), OR = lire('orb/orb_live.js');
+  check('Sniper / ORB : glissement jugé après correction du décalage Capital − Alpine (plus de faux « prix trop éloigné »)', [SN, OR].every(t => /CAP\.ecart\(epic/.test(t) && /Math\.abs\(glisse\) > 0\.8 \* s\.R/.test(t)) && /async function ecart\(epic, barres\)/.test(lire('capital_exec.js')), 'décalage de courtier non corrigé');
+  check('Sniper / ORB : stop minimum Capital → stop élargi au minimum, même risque, abandon si > 2× le stop prévu', [SN, OR].every(t => /stoploss\\.\(minvalue\|maxvalue\)/.test(t) && /R2 > 2 \* R/.test(t)), 'stop minimum non géré'); }
 console.log(`Contrôle complet : ${ok.length} points OK, ${ko.length} problème(s)`);
 if (ko.length) { console.log('PROBLÈMES :\n- ' + ko.join('\n- ')); process.exitCode = 1; }
 else console.log('Tout est cohérent.');

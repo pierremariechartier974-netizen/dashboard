@@ -83,14 +83,22 @@ async function entrer(s, now) {
   if (ETAT.ouverts.some(o => o.symbole === sym)) { console.log('[orb] déjà une position sur', sym); return; }
   if (now - (s.t + 6e4) > 3 * 6e4) { console.log('[orb] signal trop ancien'); return; }
   const epic = EPIC[sym], mk = await CAP.marche(epic), px = s.dir > 0 ? mk.offer : mk.bid, sens = s.dir > 0 ? 'ACHAT' : 'VENTE', off = px - s.e;
-  if (Math.abs(off) > 0.8 * s.R) { await tg(`⚠️ ${sym} : prix Capital.com trop éloigné du signal (${fmt(off, sym)}), trade écarté.`); return; }
-  const sl = s.sl + off, R = Math.abs(px - sl), tp = px + s.dir * s.tp * R, risque = acc.solde * (C.risque_pct || 0.25) / 100;
+  /* 21/12 : le signal vient des bougies Alpine ; on retire le décalage structurel Capital − Alpine avant de juger si le prix a filé (avant : le simple écart de courtier faisait écarter le trade) */
+  const ec = await CAP.ecart(epic, (DATA[sym] || {}).B), glisse = off - (ec ?? 0);
+  if (Math.abs(glisse) > 0.8 * s.R) { await tg(`⚠️ ${sym} : le prix a filé depuis le signal (${fmt(glisse, sym)} après correction du décalage Capital/Alpine ${ec == null ? 'inconnu' : fmt(ec, sym)}), trade écarté.`); return; }
+  let sl = s.sl + off; const R = Math.abs(px - sl); let tp = px + s.dir * s.tp * R; const risque = acc.solde * (C.risque_pct || 0.25) / 100;
   const perdu = -Math.min(0, JOURNAL.filter(x => jourR(x.clos) === jourR(now)).reduce((a, x) => a + (x.usd || 0), 0)), ouvert = ETAT.ouverts.reduce((a, o) => a + o.risque, 0);
   if ((perdu + ouvert + risque) / acc.solde * 100 > (C.perte_max_jour_pct || 2.5)) { await tg(`⏸️ ${sym} ${sens} : signal valide mais limite du jour atteinte.`); return; }
   const T0 = await CAP.taille(epic, risque, 1, 1), fx = T0.devise === 'EUR' && acc.devise === 'USD' ? 1.08 : 1, T = await CAP.taille(epic, risque, R, fx);
   if (!(T.taille >= T.min)) { await tg(`⚠️ ${sym} : taille trop petite (${T.taille}) pour un risque de ${risque.toFixed(0)} $.`); return; }
   const d = DEC[sym] ?? 2; let r;
-  try { r = await CAP.ouvrir(epic, sens, T.taille, +sl.toFixed(d), +tp.toFixed(d)); } catch (e) { await tg(`⚠️ ${sym} : ordre en échec (${e.message})`); return; }
+  try { r = await CAP.ouvrir(epic, sens, T.taille, +sl.toFixed(d), +tp.toFixed(d)); } catch (e) {
+    /* 21/12 : stop trop proche pour Capital (distance minimale) → stop porté au minimum demandé, taille recalculée au même risque, un seul essai */
+    const mm = /stoploss\.(minvalue|maxvalue): ([\d.]+)/i.exec(e.message || '');
+    if (!mm) { await tg(`⚠️ ${sym} : ordre en échec (${e.message})`); return; }
+    const sl2 = +mm[2] - s.dir * Math.pow(10, -d), R2 = Math.abs(px - sl2), tp2 = px + s.dir * s.tp * R2, T2 = await CAP.taille(epic, risque, R2, fx);
+    if (!(T2.taille >= T2.min) || R2 > 2 * R) { await tg(`⚠️ ${sym} : stop minimum Capital trop large (${fmt(R2, sym)} contre ${fmt(R, sym)} prévu), trade écarté.`); return; }
+    try { r = await CAP.ouvrir(epic, sens, T2.taille, +sl2.toFixed(d), +tp2.toFixed(d)); sl = sl2; tp = tp2; T.taille = T2.taille; } catch (e2) { await tg(`⚠️ ${sym} : ordre en échec (${e2.message})`); return; } }
   const id = r.affectedDeals && r.affectedDeals[0] ? r.affectedDeals[0].dealId : r.dealId;
   if (r.dealStatus !== 'ACCEPTED' || !id) { await tg(`⚠️ ${sym} : ordre refusé (${r.reason || r.dealStatus})`); return; }
   const e = +r.level || px, tr = { id: `${sym}|${s.t}|${s.dir}`, symbole: sym, epic, sens, dir: s.dir, t: now, e, sl, R: Math.abs(e - sl), tp, tp_r: s.tp, dealId: id, taille: T.taille, risque: +risque.toFixed(2), fin: s.fin, conf: s.conf };
