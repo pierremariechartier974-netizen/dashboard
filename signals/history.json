@@ -3679,7 +3679,7 @@
    "m3": false,
    "m5": false
   },
-  "statut": "ouvert",
+  "statut": "clos",
   "etapes": 1,
   "stop_initial": 25201,
   "tp1_pris": true,
@@ -3699,7 +3699,12 @@
   "stop_courant": 25447,
   "kz_be_t": 1797838223959,
   "tp1_annonce": true,
-  "nouveau_stop": 25447
+  "nouveau_stop": 25447,
+  "retournement": true,
+  "issue": "retournement : rejet M15 confirmé sur la zone H4 25 701,0–25 888,3, position fermée",
+  "r": 0.96,
+  "clos_le": 1797844524903,
+  "kz_libere": 1797844524903
  },
  {
   "cle": "XAUUSD|-1|3672.14",
