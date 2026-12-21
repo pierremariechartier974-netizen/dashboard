@@ -184,7 +184,15 @@
   "tp_r": 2,
   "_note": "16/12 : inverse des signaux Alpha Markets VIP quand leur entrée tombe dans une zone SDO contraire (étude 2025-2026 : +0,16R/trade sur 263 signaux) ; démo « Test alpha market » uniquement ; contenu du canal jamais en clair",
   "surveillance_h": 4,
-  "_19_12": "19/12 (Pierre) : entrée de leur signal dans une zone contraire → inverse ; sinon on ne les suit pas (−0,19R/trade quand leur analyse paraît cohérente, 706 signaux) et l'actif annoncé est surveillé 4 h avec notre règle (zone H1/H4 + rejet M5 confirmé, stop resserré, TP 2R)"
+  "_19_12": "19/12 (Pierre) : entrée de leur signal dans une zone contraire → inverse ; sinon on ne les suit pas (−0,19R/trade quand leur analyse paraît cohérente, 706 signaux) et l'actif annoncé est surveillé 4 h avec notre règle (zone H1/H4 + rejet M5 confirmé, stop resserré, TP 2R)",
+  "pullback": {
+   "actif": true,
+   "frac_tp1": 0.5,
+   "marge_pips": 2,
+   "validite_h": 4,
+   "rattrapage_id": "2026-12-21",
+   "_21_12": "21/12 (Pierre) : au lieu de l'inverse au marché, on attend le pull-back dans leur sens (moitié du chemin vers leur TP1), stop au-delà de leur TP2, TP 2R ; valable 4 h, annulé si leur SL est touché avant. Démo « Test alpha market » uniquement, à valider en backtest."
+  }
  },
  "comptes_test": [
   {

@@ -38,17 +38,28 @@ async function contexteSDO(paire, prix, leurDir) { /* zone SDO H1/H4 contenant l
   const dans = sd.zones.filter(z => prix >= z.lo - 0.2 * a && prix <= z.hi + 0.2 * a), pro = z => (z.type === 'demand') === (leurDir > 0);
   return { contre: dans.filter(z => !pro(z)), pour: dans.filter(pro) };
 }
-async function traiter(m) {
+async function traiter(m, opt = {}) {
   const x = /^\s*([A-Z]{6})\s+(BUY|SELL)\s*([\d.]+)/m.exec(m.texte || ''); if (!x) return;
   const paire = x[1], leurDir = x[2] === 'BUY' ? 1 : -1, nous = -leurDir, sens = nous > 0 ? 'ACHAT' : 'VENTE', pip = pipDe(paire), d = dec(paire);
-  if (Date.now() - m.t > 15 * 6e4) return; /* signal trop ancien (redémarrage) */
+  const PB = C.pullback && C.pullback.actif ? C.pullback : null;
+  if (Date.now() - m.t > (opt.rattrapage && PB ? (PB.validite_h || 4) * 36e5 : 15 * 6e4)) return; /* signal trop ancien (redémarrage) ; rattrapage du pull-back : tant que l'ordre en attente serait encore valable */
   let mk; try { mk = await CAP.marche(paire); } catch (e) { await tg(`⚠️ ${paire} introuvable sur Capital.com : signal ignoré.`); return; }
   const leurPrix = leurDir > 0 ? mk.offer : mk.bid; let ctx = null;
   try { ctx = await contexteSDO(paire, (mk.bid + mk.offer) / 2, leurDir); } catch (e) { CTS = null; }
   if (!ctx) { await tg(`ℹ️ Signal ${paire} reçu : contexte SDO indisponible (cTrader), pas de trade.`); return; }
   const z = ctx.contre[0];
+  if (!z && opt.rattrapage) { await tg(`ℹ️ Rattrapage ${paire} ${x[2]} : leur entrée n'est pas dans une zone contraire, pas d'inverse (règle inchangée).`); return; }
   if (!z) { const H = C.surveillance_h || 4; ETAT.surv = (ETAT.surv || []).filter(w => w.paire !== paire); ETAT.surv.push({ paire, t: Date.now(), fin: Date.now() + H * 36e5, origine: x[2] }); sauver('surveillance');
     await tg(`👀 Signal ${paire} ${x[2]} : leur entrée n'est pas dans une zone contraire${ctx.pour.length ? ` (elle est dans une ${ctx.pour[0].type} ${ctx.pour[0].tf} de leur sens)` : ''}. On ne les suit pas : ${paire} est surveillé ${H} h avec notre règle (zone H1/H4 touchée + rejet M5 confirmé).`); return; }
+  if (PB) { /* 21/12 (Pierre) : on attend le pull-back dans LEUR sens avant de prendre l'inverse (entrée simulée en ordre limite) */
+    const tps = [...(m.texte || '').matchAll(/TP\s*([\d.]+)/g)].map(t => +t[1]), sl0 = (/SL\s*([\d.]+)/.exec(m.texte || '') || [])[1];
+    const e0 = +x[3]; if (tps.length < 2 || !sl0) { await tg(`ℹ️ Signal ${paire} : TP/SL illisibles, pas de pull-back.`); return; }
+    const lim = +(e0 + leurDir * (PB.frac_tp1 || 0.5) * Math.abs(tps[0] - e0)).toFixed(d), stop = +(tps[1] + leurDir * (PB.marge_pips || 2) * pip).toFixed(d);
+    if (opt.rattrapage) { const M1 = (await barres(paire, 1, m.t)) || []; if (M1.some(b => leurDir > 0 ? b.h >= lim : b.l <= lim)) { await tg(`ℹ️ ${paire} : le pull-back vers ${lim} a déjà eu lieu pendant la coupure Telegram, pas de rattrapage.`); return; }
+      if (M1.some(b => leurDir > 0 ? b.l <= +sl0 : b.h >= +sl0)) return; }
+    ETAT.attentes = (ETAT.attentes || []).filter(w => w.paire !== paire);
+    ETAT.attentes.push({ paire, nous, lim, stop, annul: +sl0, fin: m.t + (PB.validite_h || 4) * 36e5, origine: x[2], zone: `${z.type} ${z.tf} ${z.lo.toFixed(d)}–${z.hi.toFixed(d)}` }); sauver('pull-back en attente');
+    await tg(`⏳ ${paire} : INVERSE de leur ${x[2]} en attente du pull-back${opt.rattrapage ? ' (rattrapage après la coupure Telegram)' : ''}.\n${sens} si le prix revient à ${lim} · stop ${stop} (au-delà de leur TP2) · TP 2R · valable ${PB.validite_h || 4} h, annulé si leur SL est touché avant.`); return; }
   await passer(paire, nous, (C.stop_pips || 30) * pip, `INVERSE de leur ${x[2]} (leur entrée est dans une ${z.type} ${z.tf} ${z.lo.toFixed(d)}–${z.hi.toFixed(d)})`, 'inverse');
 }
 /* ordre au marché commun (inverse ou règle propre) : stop à distPrix, TP 2R, risque du module, limite du jour, une position par paire */
@@ -105,6 +116,21 @@ async function surveiller() {
     } catch (e) { CTS = null; console.error('[alpha] surveillance', e.message.slice(0, 80)); }
   }
 }
+async function attentes() {
+  const now = Date.now(); ETAT.attentes = (ETAT.attentes || []).filter(w => !w.fait);
+  for (const w of ETAT.attentes) {
+    const d = dec(w.paire);
+    if (now > w.fin) { w.fait = 'expiré'; await tg(`⌛ ${w.paire} : pas de pull-back à ${w.lim.toFixed(d)} en ${C.pullback.validite_h || 4} h, ordre annulé.`); sauver('pull-back expiré'); continue; }
+    let mk; try { mk = await CAP.marche(w.paire); } catch (e) { continue; }
+    const px = w.nous > 0 ? mk.offer : mk.bid; /* leur sens = -nous */
+    if (w.nous < 0 ? px <= w.annul : px >= w.annul) { w.fait = 'annulé'; await tg(`🚫 ${w.paire} : leur SL est atteint sans pull-back, ordre annulé (le mouvement est parti sans nous).`); sauver('pull-back annulé'); continue; }
+    if (w.nous < 0 ? px >= w.lim : px <= w.lim) {
+      w.fait = 'déclenché';
+      if (w.nous < 0 ? px >= w.stop : px <= w.stop) { await tg(`🚫 ${w.paire} : prix déjà au-delà du stop prévu, pas d'entrée.`); sauver('pull-back raté'); continue; }
+      await passer(w.paire, w.nous, Math.abs(w.stop - px), `INVERSE de leur ${w.origine} sur pull-back (${w.zone})`, 'inverse-pullback'); sauver('pull-back déclenché');
+    }
+  }
+}
 async function taux(dev) { try { const p = await CAP.marche(dev + 'USD'); return (p.bid + p.offer) / 2; } catch (e) { try { const p = await CAP.marche('USD' + dev); return 2 / (p.bid + p.offer); } catch (e2) { return 1; } } }
 const kzAvant30 = t => { const E = require('../engine.js'), a = E.killzones(t), b = E.killzones(t + 30 * 6e4); return b.londres && !a.londres ? 'Londres' : b.us && !a.us ? 'New York' : null; }; /* 16/12 : 30 min avant une kill zone */
 async function gerer() {
@@ -129,7 +155,11 @@ async function gerer() {
   if (ETAT.canal && typeof ETAT.canal[1] !== 'string') { delete ETAT.canal; sauver('cache canal réinitialisé'); }
   while (Date.now() - DEBUT < DUREE) {
     try {
-      await gerer(); await surveiller();
+      await gerer(); await surveiller(); if (C.pullback && C.pullback.actif) await attentes();
+      if (C.pullback && C.pullback.actif && ETAT.dernier && ETAT.pb_relu !== C.pullback.rattrapage_id) { /* rattrapage unique des signaux récents (coupure Telegram du 21/12) */
+        ETAT.pb_relu = C.pullback.rattrapage_id; sauver('rattrapage pull-back');
+        try { const R = JSON.parse(execFileSync('python3', [path.join(__dirname, 'lire.py'), String(Math.max(0, ETAT.dernier - 10)), ...(ETAT.canal || [])].map(String), { encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'], timeout: 60000 }));
+          for (const m of (R.messages || []).sort((a, b) => a.id - b.id)) if (m.id <= ETAT.dernier) try { await traiter(m, { rattrapage: true }); } catch (e) { console.error('[alpha] rattrapage', e.message.slice(0, 80)); } } catch (e) { } }
       let L = []; try { const R = JSON.parse(execFileSync('python3', [path.join(__dirname, 'lire.py'), String(ETAT.dernier || 0), ...(ETAT.canal || [])].map(String), { encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'], timeout: 60000 }));
         if (R.canal) ETAT.canal = R.canal.map(String); L = R.messages || []; if (R.erreur) { console.error('[alpha] lecture Telegram :', R.erreur); if (R.erreur === 'ChannelInvalidError') delete ETAT.canal; } } catch (e) { L = []; }
       if (Array.isArray(L) && L.length) { L.sort((a, b) => a.id - b.id);
