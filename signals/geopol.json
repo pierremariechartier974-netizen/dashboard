@@ -1,18 +1,23 @@
 {
- "le": 1797810402765,
+ "le": 1797813081140,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.8,
+   "pic_couverture": 0.57,
    "reference": "7 j",
-   "titres_6h": 14,
+   "titres_6h": 10,
    "titres_24h": 81,
    "escalade": 17,
    "apaisement": 2,
    "ton": 0.41,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Oil Exports through Hormuz Have Rebounded, At A Cost - Crude Oil Prices Today | OilPrice.com",
+     "source": "Crude Oil Prices Today | OilPrice.com",
+     "date": "Mon, 21 Dec 2026 00:00:00 GMT"
+    },
     {
      "titre": "Today's fuel prices (December 21): World oil prices are likely to rise. - Vietnam.vn",
      "source": "Vietnam.vn",
@@ -27,11 +32,6 @@
      "titre": "How the Hormuz Crisis Is Redrawing India's Energy Map - Crude Oil Prices Today | OilPrice.com",
      "source": "Crude Oil Prices Today | OilPrice.com",
      "date": "Sun, 20 Dec 2026 22:00:00 GMT"
-    },
-    {
-     "titre": "Iranian army says another oil tanker caught fire after striking naval mine east of Strait of Hormuz - Anadolu Ajansı",
-     "source": "Anadolu Ajansı",
-     "date": "Sun, 20 Dec 2026 21:36:25 GMT"
     }
    ],
    "source": "Google News"
@@ -39,34 +39,34 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.2,
+   "pic_couverture": 0.72,
    "reference": "7 j",
-   "titres_6h": 10,
-   "titres_24h": 57,
-   "escalade": 10,
+   "titres_6h": 6,
+   "titres_24h": 58,
+   "escalade": 11,
    "apaisement": 1,
-   "ton": 0.3,
+   "ton": 0.33,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Military armed for cyber war amid 200,000 attacks - NST Online",
+     "source": "NST Online",
+     "date": "Mon, 21 Dec 2026 00:00:53 GMT"
+    },
+    {
+     "titre": "Geopolitical Blocs Reshape Capital Flows as Thailand Captures Supply-Chain Shifts - Thailand Business News",
+     "source": "Thailand Business News",
+     "date": "Sun, 20 Dec 2026 23:55:00 GMT"
+    },
+    {
+     "titre": "Saudi-led coalition says Iran-backed Houthis strike Jeddah gas company - www.tmgm.com",
+     "source": "www.tmgm.com",
+     "date": "Sun, 20 Dec 2026 23:46:40 GMT"
+    },
     {
      "titre": "Romania is demanding that Russia return 91.5 metric tons of gold from its state treasury - www.unian.info",
      "source": "www.unian.info",
      "date": "Sun, 20 Dec 2026 22:07:00 GMT"
-    },
-    {
-     "titre": "Behind China's renewed push to turn geopolitical turmoil into yuan gains - Japan Today",
-     "source": "Japan Today",
-     "date": "Sun, 20 Dec 2026 21:00:00 GMT"
-    },
-    {
-     "titre": "Paralympic champion Maksym Popov killed in Russian strike on Zaporizhzhia - UkrMedia News",
-     "source": "UkrMedia News",
-     "date": "Sun, 20 Dec 2026 18:40:38 GMT"
-    },
-    {
-     "titre": "China taps more copper concentrate from Russia even as total imports fall - Mining.com",
-     "source": "Mining.com",
-     "date": "Sun, 20 Dec 2026 18:40:33 GMT"
     }
    ],
    "source": "Google News"
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.67,
+   "pic_couverture": 0.62,
    "reference": "7 j",
-   "titres_6h": 23,
-   "titres_24h": 91,
-   "escalade": 42,
-   "apaisement": 11,
-   "ton": 0.48,
+   "titres_6h": 21,
+   "titres_24h": 92,
+   "escalade": 38,
+   "apaisement": 13,
+   "ton": 0.38,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Canada to provide $3.15 billion to help support Ukraine's 2027 budget, Zelensky says - The Kyiv Independent",
-     "source": "The Kyiv Independent",
-     "date": "Sun, 20 Dec 2026 21:47:01 GMT"
+     "titre": "Trump criticizes Europe for Ukraine aid he demanded as allies’ trust in Washington erodes. - Ukraine Business News",
+     "source": "Ukraine Business News",
+     "date": "Sun, 20 Dec 2026 23:05:54 GMT"
     },
     {
-     "titre": "Putin's army advances in Donbas as Wagner group assassins CAPTURE power plant - The Sun",
-     "source": "The Sun",
-     "date": "Sun, 20 Dec 2026 21:32:00 GMT"
+     "titre": "Ukraine and EU partners identify €3.34B in infrastructure recovery needs for 2027. - Ukraine Business News",
+     "source": "Ukraine Business News",
+     "date": "Sun, 20 Dec 2026 23:05:47 GMT"
     },
     {
-     "titre": "NATO jets scrambled after Putin blitz as Kremlin downplays hopes of talks - The Sun",
-     "source": "The Sun",
-     "date": "Sun, 20 Dec 2026 21:08:00 GMT"
+     "titre": "Eight countries call for Black Sea ceasefire to restore grain exports. - Ukraine Business News",
+     "source": "Ukraine Business News",
+     "date": "Sun, 20 Dec 2026 23:05:36 GMT"
     },
     {
-     "titre": "U.S. Senate fails to pass national defense bill, stalling Ukraine funding - The Kyiv Independent",
-     "source": "The Kyiv Independent",
-     "date": "Sun, 20 Dec 2026 20:48:04 GMT"
+     "titre": "Ukraine war: latest strikes on Kerch Bridge 'completely halt' rail traffic, officials say - BBC",
+     "source": "BBC",
+     "date": "Sun, 20 Dec 2026 22:19:15 GMT"
     }
    ],
    "source": "Google News"
@@ -109,13 +109,13 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 1.06,
+   "pic_couverture": 0.84,
    "reference": "7 j",
-   "titres_6h": 10,
+   "titres_6h": 8,
    "titres_24h": 55,
-   "escalade": 6,
+   "escalade": 8,
    "apaisement": 2,
-   "ton": 0.17,
+   "ton": 0.23,
    "sens_probable": 0,
    "titres": [
     {
@@ -124,19 +124,19 @@
      "date": "Sun, 20 Dec 2026 23:21:05 GMT"
     },
     {
-     "titre": "European Parliament Report Warns EU Could Collapse by 2040 - 조선일보",
-     "source": "조선일보",
-     "date": "Sun, 20 Dec 2026 22:54:17 GMT"
+     "titre": "Europe’s Automotive Industry Between Chinese Competition and EU Industrial Policy - Intereconomics | Review of European Economic Policy",
+     "source": "Intereconomics | Review of European Economic Policy",
+     "date": "Sun, 20 Dec 2026 23:12:03 GMT"
     },
     {
-     "titre": "Jay in Kyiv (@jayinkyiv): \"Russia's fuel crisis has now spread to diesel, the foundation of the Russian economy.\" - Substack",
-     "source": "Substack",
-     "date": "Sun, 20 Dec 2026 21:20:16 GMT"
+     "titre": "Biden says world faces nuclear 'Armageddon' as Putin 'isn't joking' about attack - The Sun",
+     "source": "The Sun",
+     "date": "Sun, 20 Dec 2026 23:07:28 GMT"
     },
     {
-     "titre": "Iran Closes Government Offices Nationwide Tuesday to Conserve Energy - ClashReport",
-     "source": "ClashReport",
-     "date": "Sun, 20 Dec 2026 20:51:00 GMT"
+     "titre": "Secretary Bessent Blames Iranian Regime for Prioritizing “Nuclear Ambitions and Proxy Wars” Over Its Own People for Decades as Gas Crisis Closes Schools and Leaves Homes in the Dark — “The Iranian People Are Paying the Price” - NewsBreak: Local News & Alerts",
+     "source": "NewsBreak: Local News & Alerts",
+     "date": "Sun, 20 Dec 2026 22:55:56 GMT"
     }
    ],
    "source": "Google News"
@@ -144,24 +144,19 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.24,
+   "pic_couverture": 0.81,
    "reference": "7 j",
-   "titres_6h": 29,
-   "titres_24h": 97,
-   "escalade": 11,
-   "apaisement": 0,
-   "ton": 0.19,
+   "titres_6h": 19,
+   "titres_24h": 89,
+   "escalade": 6,
+   "apaisement": 3,
+   "ton": 0.07,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Arizona Revives Bill to Allow Up to 10% of Public Funds to Be Invested in Bitcoin - bloomingbit",
-     "source": "bloomingbit",
-     "date": "Sun, 20 Dec 2026 23:18:49 GMT"
-    },
-    {
-     "titre": "Polymarket Gives XRP Price Just 14% Odds of Hitting $2 Before 2028 - Bitcoin News",
-     "source": "Bitcoin News",
-     "date": "Sun, 20 Dec 2026 23:10:55 GMT"
+     "titre": "Senate approves new SEC and CFTC commissioners for crypto regulation - NewsBytes",
+     "source": "NewsBytes",
+     "date": "Sun, 20 Dec 2026 23:33:45 GMT"
     },
     {
      "titre": "U.S. Senate confirms SEC, CFTC nominees who will have say over crypto rules - CoinDesk",
@@ -172,6 +167,11 @@
      "titre": "US Senate Confirms 4 SEC, CFTC Commissioners, Advancing Crypto and Prediction-Market Rulemaking - bloomingbit",
      "source": "bloomingbit",
      "date": "Sun, 20 Dec 2026 22:17:43 GMT"
+    },
+    {
+     "titre": "Top Weekly Crypto News: XRP Heads to Italy’s Main Stock Exchange, Trezor Data Leak Exposes 114,133 Customers, Zcash Activates Post-Quantum Upgrade - TradingView",
+     "source": "TradingView",
+     "date": "Sun, 20 Dec 2026 22:06:48 GMT"
     }
    ],
    "source": "Google News"
@@ -179,34 +179,34 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.83,
+   "pic_couverture": 1.31,
    "reference": "7 j",
-   "titres_6h": 7,
-   "titres_24h": 62,
-   "escalade": 7,
-   "apaisement": 4,
-   "ton": 0.15,
+   "titres_6h": 11,
+   "titres_24h": 63,
+   "escalade": 9,
+   "apaisement": 3,
+   "ton": 0.3,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Behind China's renewed push to turn geopolitical turmoil into yuan gains - Japan Today",
-     "source": "Japan Today",
-     "date": "Sun, 20 Dec 2026 21:00:00 GMT"
+     "titre": "US Senate passes export-control legislation amid Nvidia concerns - Nikkei Asia",
+     "source": "Nikkei Asia",
+     "date": "Mon, 21 Dec 2026 00:10:00 GMT"
     },
     {
-     "titre": "U.S. Adds Korean Semiconductor Distributor to Export Control List - 조선일보",
-     "source": "조선일보",
-     "date": "Sun, 20 Dec 2026 20:53:01 GMT"
+     "titre": "‘No longer immune’: can Singapore get Asean trading with itself? - South China Morning Post",
+     "source": "South China Morning Post",
+     "date": "Mon, 21 Dec 2026 00:00:14 GMT"
     },
     {
-     "titre": "EU, UK set to delay post-Brexit EV trade deal, averting January tariff hit - Automotive News",
-     "source": "Automotive News",
-     "date": "Sun, 20 Dec 2026 20:07:00 GMT"
+     "titre": "LA port sees record cargo surge ahead of 2027 tariffs - IDNFinancials",
+     "source": "IDNFinancials",
+     "date": "Mon, 21 Dec 2026 00:00:00 GMT"
     },
     {
-     "titre": "Donald Trump - Latest news, photos and analysis of the former US President - The Mirror - Page 219 - The Mirror",
-     "source": "The Mirror",
-     "date": "Sun, 20 Dec 2026 20:03:43 GMT"
+     "titre": "Europe’s Automotive Industry Between Chinese Competition and EU Industrial Policy - Intereconomics | Review of European Economic Policy",
+     "source": "Intereconomics | Review of European Economic Policy",
+     "date": "Sun, 20 Dec 2026 23:12:03 GMT"
     }
    ],
    "source": "Google News"
@@ -214,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797206178860,
-    "c6": 3
-   },
    {
     "t": 1797208870043,
     "c6": 2
@@ -1165,13 +1161,13 @@
    {
     "t": 1797810402765,
     "c6": 14
+   },
+   {
+    "t": 1797813081140,
+    "c6": 10
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797206178860,
-    "c6": 10
-   },
    {
     "t": 1797208870043,
     "c6": 8
@@ -2119,13 +2115,13 @@
    {
     "t": 1797810402765,
     "c6": 10
+   },
+   {
+    "t": 1797813081140,
+    "c6": 6
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797206178860,
-    "c6": 24
-   },
    {
     "t": 1797208870043,
     "c6": 0
@@ -3073,13 +3069,13 @@
    {
     "t": 1797810402765,
     "c6": 23
+   },
+   {
+    "t": 1797813081140,
+    "c6": 21
    }
   ],
   "GER40": [
-   {
-    "t": 1797206178860,
-    "c6": 10
-   },
    {
     "t": 1797208870043,
     "c6": 10
@@ -4027,13 +4023,13 @@
    {
     "t": 1797810402765,
     "c6": 10
+   },
+   {
+    "t": 1797813081140,
+    "c6": 8
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797206178860,
-    "c6": 14
-   },
    {
     "t": 1797208870043,
     "c6": 18
@@ -4981,13 +4977,13 @@
    {
     "t": 1797810402765,
     "c6": 29
+   },
+   {
+    "t": 1797813081140,
+    "c6": 19
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797206178860,
-    "c6": 7
-   },
    {
     "t": 1797208870043,
     "c6": 8
@@ -5935,6 +5931,10 @@
    {
     "t": 1797810402765,
     "c6": 7
+   },
+   {
+    "t": 1797813081140,
+    "c6": 11
    }
   ]
  }
