@@ -14,6 +14,20 @@ async function tg(text) {
     if (action === 'comptes') {
       const L = await CT.accounts();
       await tg(L.length ? 'Comptes cTrader accessibles avec ce jeton :\n' + L.map(a => `• ${a.ctidTraderAccountId} · login ${a.traderLogin} · ${a.isLive ? 'RÉEL' : 'démo'}${a.brokerTitleShort ? ' · ' + a.brokerTitleShort : ''}`).join('\n') + '\n\nDonne à Claude le numéro du compte démo à utiliser.' : 'Aucun compte accessible avec ce jeton : vérifie que tu as bien coché ton compte démo lors de l\'autorisation.');
+    } else if (action === 'branchement') { /* 21/12 : contrôle à blanc de chaque compte du bot (aucun ordre) : accès, solde, plancher, symboles, taille à 1 % */
+      const CTX = require('./ctrader_comptes.js'), L = [];
+      const STOP = { XAUUSD: 8, EURUSD: 0.0015, BTCUSD: 900, GER40: 60 };
+      for (const A of CTX.COMPTES) { const c = await CT.session(A.compte, false); try {
+        const tr = await CT.trader(c, A.compte), pos = await CT.positions(c, A.compte), solde = tr.balance;
+        const plancher = A.perte_max_type === 'suiveuse' ? 'suiveur' : (A.depart * (1 - A.perte_max_pct / 100)).toFixed(0) + ' $';
+        L.push(`• ${A.nom} (${A.compte}) : accès OK · solde ${solde.toFixed(0)} $ · ${pos.length} position(s) · plancher ${plancher} · gestion ${A.gestion} · ordres limites ${(A.limite || []).join('/') || 'non'}`);
+        for (const k of A.actifs || []) { const s = await CT.findSymbol(c, A.compte, (A.symboles && A.symboles[k]) || CONF.symboles[k] || [k]);
+          if (!s) { L.push(`   ✗ ${k} introuvable`); continue; }
+          const conv = /EUR$/.test(s.symbolName) || k === 'GER40' ? 1.17 : 1, step = +s.stepVolume || 100, risque = solde * A.risque_pct / 100;
+          const v = Math.min(Math.floor(risque / (STOP[k] * conv) * 100 / step) * step, +s.maxVolume || Infinity), lots = v / (+s.lotSize || 1);
+          L.push(`   ✓ ${k} → ${s.symbolName} : stop type ${STOP[k]} → ${lots.toFixed(2)} lot(s) pour ${risque.toFixed(0)} $ ${v >= (+s.minVolume || 0) ? '' : '✗ sous le minimum'}`); }
+      } catch (e) { L.push(`• ${A.nom} (${A.compte}) : ✗ ${e.message}`); } finally { c.close(); } }
+      console.log('[branchement]\n' + L.join('\n')); await tg('Contrôle à blanc des comptes du bot (aucun ordre) :\n' + L.join('\n'));
     } else if (action === 'liste') { /* 21/12 : noms de tous les symboles d'un compte (indices, pour trouver le DAX) */
       if (!compte) return tg('Liste : indique le numéro de compte.');
       const c = await CT.session(compte, false);
