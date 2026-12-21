@@ -1,18 +1,28 @@
 {
- "le": 1797816655942,
+ "le": 1797819375763,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.79,
+   "pic_couverture": 0.9,
    "reference": "7 j",
-   "titres_6h": 14,
-   "titres_24h": 82,
-   "escalade": 15,
+   "titres_6h": 16,
+   "titres_24h": 86,
+   "escalade": 20,
    "apaisement": 2,
-   "ton": 0.38,
+   "ton": 0.46,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "US no closer to ending Iran war despite Hormuz oil recovery, Rubio says - The Express Tribune",
+     "source": "The Express Tribune",
+     "date": "Mon, 21 Dec 2026 02:03:45 GMT"
+    },
+    {
+     "titre": "Oil prices rise on supply worries stoked by Middle East attacks - CNBC",
+     "source": "CNBC",
+     "date": "Mon, 21 Dec 2026 01:49:00 GMT"
+    },
     {
      "titre": "Brent rises to $91, oil surges as Iran steps up tanker attacks, Houthis strike Saudi targets - CNBC TV18",
      "source": "CNBC TV18",
@@ -22,16 +32,6 @@
      "titre": "Brent Nears $91 as Iran Expands Middle East Ship Attacks, Houthis Strike Saudi Port - bloomingbit",
      "source": "bloomingbit",
      "date": "Mon, 21 Dec 2026 01:05:39 GMT"
-    },
-    {
-     "titre": "Oil Prices Rose As Red Sea And Hormuz Risks Grew - Finimize",
-     "source": "Finimize",
-     "date": "Mon, 21 Dec 2026 01:03:44 GMT"
-    },
-    {
-     "titre": "Oil Exports through Hormuz Have Rebounded, At A Cost - Crude Oil Prices Today | OilPrice.com",
-     "source": "Crude Oil Prices Today | OilPrice.com",
-     "date": "Mon, 21 Dec 2026 00:00:00 GMT"
     }
    ],
    "source": "Google News"
@@ -42,12 +42,17 @@
    "pic_couverture": 0.71,
    "reference": "7 j",
    "titres_6h": 6,
-   "titres_24h": 54,
-   "escalade": 7,
+   "titres_24h": 56,
+   "escalade": 8,
    "apaisement": 0,
    "ton": 0.32,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "US-Iran war: Two vessels struck in Strait of Hormuz, UKMTO says - The Economic Times",
+     "source": "The Economic Times",
+     "date": "Mon, 21 Dec 2026 01:14:48 GMT"
+    },
     {
      "titre": "Marvel vs. Capcom designer sheds light on what prevented certain characters from having satisfying Arcade Mode endings - EventHubs",
      "source": "EventHubs",
@@ -62,11 +67,6 @@
      "titre": "Geopolitical Blocs Reshape Capital Flows as Thailand Captures Supply-Chain Shifts - Thailand Business News",
      "source": "Thailand Business News",
      "date": "Sun, 20 Dec 2026 23:55:00 GMT"
-    },
-    {
-     "titre": "Romania is demanding that Russia return 91.5 metric tons of gold from its state treasury - www.unian.info",
-     "source": "www.unian.info",
-     "date": "Sun, 20 Dec 2026 22:07:00 GMT"
     }
    ],
    "source": "Google News"
@@ -74,15 +74,25 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.61,
+   "pic_couverture": 0.55,
    "reference": "7 j",
-   "titres_6h": 21,
-   "titres_24h": 90,
-   "escalade": 38,
-   "apaisement": 10,
-   "ton": 0.45,
+   "titres_6h": 19,
+   "titres_24h": 89,
+   "escalade": 35,
+   "apaisement": 9,
+   "ton": 0.46,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Pope welcomes Christmas initiatives of Cuba prisoner release and Russia ceasefire in Ukraine - Butler Eagle",
+     "source": "Butler Eagle",
+     "date": "Mon, 21 Dec 2026 02:13:58 GMT"
+    },
+    {
+     "titre": "Russia-Ukraine war: Kyiv claims to have halted all railway traffic to Crimea after hitting Putin's bridge - The Times of India",
+     "source": "The Times of India",
+     "date": "Mon, 21 Dec 2026 01:56:00 GMT"
+    },
     {
      "titre": "EU Extends Russia Sanctions Through 2029, Targets Moscow’s Starlink Rival - International Business Times",
      "source": "International Business Times",
@@ -92,16 +102,6 @@
      "titre": "Ukraine war briefing: Families urged to flee besieged city during brief Christmas truce - The Guardian",
      "source": "The Guardian",
      "date": "Mon, 21 Dec 2026 01:08:00 GMT"
-    },
-    {
-     "titre": "Latvia returns to Ukraine historical documents seized by Nazis during World War II - Ukrinform",
-     "source": "Ukrinform",
-     "date": "Mon, 21 Dec 2026 00:29:00 GMT"
-    },
-    {
-     "titre": "NATO jets scrambled after Putin blitz as Kremlin downplays hopes of talks - The Sun",
-     "source": "The Sun",
-     "date": "Sun, 20 Dec 2026 23:26:00 GMT"
     }
    ],
    "source": "Google News"
@@ -109,24 +109,19 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.84,
+   "pic_couverture": 0.73,
    "reference": "7 j",
-   "titres_6h": 8,
-   "titres_24h": 56,
-   "escalade": 8,
+   "titres_6h": 7,
+   "titres_24h": 55,
+   "escalade": 7,
    "apaisement": 2,
-   "ton": 0.23,
+   "ton": 0.2,
    "sens_probable": 0,
    "titres": [
     {
      "titre": "Could the energy crisis plunge Iran into a new spiral? - Vietnam.vn",
      "source": "Vietnam.vn",
      "date": "Mon, 21 Dec 2026 00:42:22 GMT"
-    },
-    {
-     "titre": "Former health officials say federal government caved to tobacco industry interests | 60 Minutes - CBS News",
-     "source": "CBS News",
-     "date": "Mon, 21 Dec 2026 00:31:00 GMT"
     },
     {
      "titre": "Europe’s economic crisis: beyond the numbers, the question of the model - Nuovo Giornale Nazionale",
@@ -137,6 +132,11 @@
      "titre": "Europe’s Automotive Industry Between Chinese Competition and EU Industrial Policy - Intereconomics | Review of European Economic Policy",
      "source": "Intereconomics | Review of European Economic Policy",
      "date": "Sun, 20 Dec 2026 23:12:03 GMT"
+    },
+    {
+     "titre": "Biden says world faces nuclear 'Armageddon' as Putin 'isn't joking' about attack - The Sun",
+     "source": "The Sun",
+     "date": "Sun, 20 Dec 2026 23:07:28 GMT"
     }
    ],
    "source": "Google News"
@@ -144,15 +144,20 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.81,
+   "pic_couverture": 0.77,
    "reference": "7 j",
-   "titres_6h": 19,
-   "titres_24h": 79,
+   "titres_6h": 18,
+   "titres_24h": 78,
    "escalade": 4,
-   "apaisement": 2,
-   "ton": 0.05,
+   "apaisement": 3,
+   "ton": 0.03,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "SEC, CFTC get 4 new commissioners as crypto rules evolve - Tech in Asia",
+     "source": "Tech in Asia",
+     "date": "Mon, 21 Dec 2026 01:18:00 GMT"
+    },
     {
      "titre": "Hyperliquid Crypto Blocks KuCoin-Linked Wallets After EU Sanctions - CryptoRank",
      "source": "CryptoRank",
@@ -167,11 +172,6 @@
      "titre": "Over $9 billion in crypto stolen in 2026: Why AI and North Korea-linked hackers are raising new fears - Business Today",
      "source": "Business Today",
      "date": "Mon, 21 Dec 2026 00:30:10 GMT"
-    },
-    {
-     "titre": "Senate approves new SEC and CFTC commissioners for crypto regulation - NewsBytes",
-     "source": "NewsBytes",
-     "date": "Sun, 20 Dec 2026 23:33:45 GMT"
     }
    ],
    "source": "Google News"
@@ -179,15 +179,25 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 1.54,
+   "pic_couverture": 1.31,
    "reference": "7 j",
-   "titres_6h": 13,
-   "titres_24h": 65,
-   "escalade": 10,
+   "titres_6h": 11,
+   "titres_24h": 62,
+   "escalade": 11,
    "apaisement": 4,
-   "ton": 0.27,
+   "ton": 0.3,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Canada imposes 25% tariffs on products made from Russian steel, aluminum - Shanghai Metals Market",
+     "source": "Shanghai Metals Market",
+     "date": "Mon, 21 Dec 2026 02:09:00 GMT"
+    },
+    {
+     "titre": "Congress passes bill to investigate China’s alleged organ harvesting - Baptist News Global",
+     "source": "Baptist News Global",
+     "date": "Mon, 21 Dec 2026 01:57:06 GMT"
+    },
     {
      "titre": "Tariffs serve no one's interests - China Daily",
      "source": "China Daily",
@@ -197,16 +207,6 @@
      "titre": "US Senate passes export-control legislation amid Nvidia concerns - Nikkei Asia",
      "source": "Nikkei Asia",
      "date": "Mon, 21 Dec 2026 00:10:00 GMT"
-    },
-    {
-     "titre": "Building A New Northeast Asian Security Architecture – OpEd - Eurasia Review",
-     "source": "Eurasia Review",
-     "date": "Mon, 21 Dec 2026 00:09:57 GMT"
-    },
-    {
-     "titre": "‘No longer immune’: can Singapore get Asean trading with itself? - South China Morning Post",
-     "source": "South China Morning Post",
-     "date": "Mon, 21 Dec 2026 00:00:14 GMT"
     }
    ],
    "source": "Google News"
@@ -214,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797214268563,
-    "c6": 7
-   },
    {
     "t": 1797216967075,
     "c6": 8
@@ -1165,13 +1161,13 @@
    {
     "t": 1797816655942,
     "c6": 14
+   },
+   {
+    "t": 1797819375763,
+    "c6": 16
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797214268563,
-    "c6": 9
-   },
    {
     "t": 1797216967075,
     "c6": 9
@@ -2119,13 +2115,13 @@
    {
     "t": 1797816655942,
     "c6": 6
+   },
+   {
+    "t": 1797819375763,
+    "c6": 6
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797214268563,
-    "c6": 35
-   },
    {
     "t": 1797216967075,
     "c6": 32
@@ -3073,13 +3069,13 @@
    {
     "t": 1797816655942,
     "c6": 21
+   },
+   {
+    "t": 1797819375763,
+    "c6": 19
    }
   ],
   "GER40": [
-   {
-    "t": 1797214268563,
-    "c6": 8
-   },
    {
     "t": 1797216967075,
     "c6": 7
@@ -4027,13 +4023,13 @@
    {
     "t": 1797816655942,
     "c6": 8
+   },
+   {
+    "t": 1797819375763,
+    "c6": 7
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797214268563,
-    "c6": 16
-   },
    {
     "t": 1797216967075,
     "c6": 19
@@ -4981,13 +4977,13 @@
    {
     "t": 1797816655942,
     "c6": 19
+   },
+   {
+    "t": 1797819375763,
+    "c6": 18
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797214268563,
-    "c6": 9
-   },
    {
     "t": 1797216967075,
     "c6": 9
@@ -5935,6 +5931,10 @@
    {
     "t": 1797816655942,
     "c6": 13
+   },
+   {
+    "t": 1797819375763,
+    "c6": 11
    }
   ]
  }
