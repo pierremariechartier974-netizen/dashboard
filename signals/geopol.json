@@ -1,22 +1,22 @@
 {
- "le": 1797885987607,
+ "le": 1797888731803,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.95,
+   "pic_couverture": 0.83,
    "reference": "7 j",
-   "titres_6h": 17,
+   "titres_6h": 15,
    "titres_24h": 96,
-   "escalade": 19,
-   "apaisement": 0,
-   "ton": 0.56,
+   "escalade": 21,
+   "apaisement": 1,
+   "ton": 0.59,
    "sens_probable": 0,
    "titres": [
     {
      "titre": "Oil tanker catches fire after hitting mine in Strait of Hormuz: Iran - Anadolu Ajansı",
      "source": "Anadolu Ajansı",
-     "date": "Mon, 21 Dec 2026 20:46:00 GMT"
+     "date": "Mon, 21 Dec 2026 20:44:19 GMT"
     },
     {
      "titre": "Iran's Blockade Holds as Attacks Spread to the Red Sea, and Nearly 90% of Upstream Spending Only Offsets Decline - Energy News Beat",
@@ -29,9 +29,9 @@
      "date": "Mon, 21 Dec 2026 18:29:07 GMT"
     },
     {
-     "titre": "Why A Hormuz Shock Could Trigger A Future Global Oil Supply Shortage - Enverus",
-     "source": "Enverus",
-     "date": "Mon, 21 Dec 2026 17:59:20 GMT"
+     "titre": "Iranian Parliament Approves Hamid Bovard as Oil Minister: 7 outlets compared - NewsCord",
+     "source": "NewsCord",
+     "date": "Mon, 21 Dec 2026 18:28:39 GMT"
     }
    ],
    "source": "Google News"
@@ -39,15 +39,20 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.04,
+   "pic_couverture": 0.92,
    "reference": "7 j",
-   "titres_6h": 9,
-   "titres_24h": 37,
-   "escalade": 7,
+   "titres_6h": 8,
+   "titres_24h": 41,
+   "escalade": 8,
    "apaisement": 1,
-   "ton": 0.33,
+   "ton": 0.35,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Gold Steadies as Traders Track Higher Dollar Ahead of Key Data - Bloomberg.com",
+     "source": "Bloomberg.com",
+     "date": "Mon, 21 Dec 2026 20:17:26 GMT"
+    },
     {
      "titre": "At least 43 people killed in gold mine collapse in Sudan — RMF24 - UA.NEWS",
      "source": "UA.NEWS",
@@ -62,11 +67,6 @@
      "titre": "Iran Just Handed the World a Giant Clue How It Survives US Sanctions: It Imported 65 Metric Tons of Gold Worth More Than $5.8 Billion - National Security Journal",
      "source": "National Security Journal",
      "date": "Mon, 21 Dec 2026 17:42:16 GMT"
-    },
-    {
-     "titre": "43 dead in Sudan gold mine collapse: Witnesses to AFP - War in Sudan - World - Ahram Online",
-     "source": "Ahram Online",
-     "date": "Mon, 21 Dec 2026 16:59:13 GMT"
     }
    ],
    "source": "Google News"
@@ -74,15 +74,25 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.29,
+   "pic_couverture": 1.11,
    "reference": "7 j",
-   "titres_6h": 42,
+   "titres_6h": 36,
    "titres_24h": 90,
-   "escalade": 48,
+   "escalade": 45,
    "apaisement": 7,
-   "ton": 0.51,
+   "ton": 0.47,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Analysis: 7 Times Ukraine Shattered Putin’s Narrative in 2026 - Kyiv Post",
+     "source": "Kyiv Post",
+     "date": "Mon, 21 Dec 2026 21:10:55 GMT"
+    },
+    {
+     "titre": "Russia suspends rail traffic on Kerch bridge after Ukraine’s latest strike - The Guardian",
+     "source": "The Guardian",
+     "date": "Mon, 21 Dec 2026 20:33:00 GMT"
+    },
     {
      "titre": "Latvia Urges Stores to Drop Russian and Belarusian Goods, Saying Profits Help Fund War - UNITED24 Media",
      "source": "UNITED24 Media",
@@ -92,32 +102,27 @@
      "titre": "ICRC says 315,000 people have been registered as missing in Russia’s war against Ukraine, with 10,000 new cases logged monthly - https://theins.press/en",
      "source": "https://theins.press/en",
      "date": "Mon, 21 Dec 2026 20:04:04 GMT"
-    },
-    {
-     "titre": "CBOT wheat firms as traders watch for Russia-Ukraine war updates - TradingView",
-     "source": "TradingView",
-     "date": "Mon, 21 Dec 2026 19:49:25 GMT"
-    },
-    {
-     "titre": "Will the war in Ukraine end in 2027? - Israel Hayom",
-     "source": "Israel Hayom",
-     "date": "Mon, 21 Dec 2026 19:39:41 GMT"
     }
    ],
    "source": "Google News"
   },
   "GER40": {
    "nom": "DAX",
-   "niveau": "élevé",
-   "pic_couverture": 1.99,
+   "niveau": "normal",
+   "pic_couverture": 1.54,
    "reference": "7 j",
-   "titres_6h": 18,
-   "titres_24h": 55,
-   "escalade": 7,
+   "titres_6h": 14,
+   "titres_24h": 56,
+   "escalade": 9,
    "apaisement": 1,
-   "ton": 0.15,
+   "ton": 0.2,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Russia Intensifies Energy Strikes on Zaporizhzhia and Kharkiv - Demokratis.co.id",
+     "source": "Demokratis.co.id",
+     "date": "Mon, 21 Dec 2026 21:07:00 GMT"
+    },
     {
      "titre": "How Ukraine Ended Its Artillery Crisis - Trench Art | David Axe",
      "source": "Trench Art | David Axe",
@@ -132,11 +137,6 @@
      "titre": "Why are European officials withholding info about Ukraine strikes from the US? - We Got This Covered",
      "source": "We Got This Covered",
      "date": "Mon, 21 Dec 2026 20:00:00 GMT"
-    },
-    {
-     "titre": "Russia supplies 1.5% of EU crude imports, down from a quarter in 2021 - IntelliNews",
-     "source": "IntelliNews",
-     "date": "Mon, 21 Dec 2026 19:19:31 GMT"
     }
    ],
    "source": "Google News"
@@ -144,9 +144,9 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.41,
+   "pic_couverture": 1.23,
    "reference": "7 j",
-   "titres_6h": 33,
+   "titres_6h": 29,
    "titres_24h": 99,
    "escalade": 15,
    "apaisement": 0,
@@ -154,24 +154,24 @@
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Jake Paul Says He Sold All His Bitcoin Over Hacking Fears. Is BTC No Longer a Safe Asset? - 24/7 Wall St.",
-     "source": "24/7 Wall St.",
-     "date": "Mon, 21 Dec 2026 20:36:00 GMT"
+     "titre": "BTC NTA 21-12-2026 $1.83010 - BusinessDesk",
+     "source": "BusinessDesk",
+     "date": "Mon, 21 Dec 2026 21:30:43 GMT"
     },
     {
-     "titre": "Short interest in BlackRock’s IBIT bitcoin ETF hit a record 4.2% as bitcoin fell and fund withdrawals continued. - Pluang",
-     "source": "Pluang",
-     "date": "Mon, 21 Dec 2026 20:30:15 GMT"
-    },
-    {
-     "titre": "Blackrock’s Bitcoin ETF Short Interest Hits Record High as Bears Pile In - Bitcoin News",
+     "titre": "ONDO Price Crashes as Battle Over Late Founder’s $1.1 Billion Estate Intensifies - Bitcoin News",
      "source": "Bitcoin News",
-     "date": "Mon, 21 Dec 2026 20:09:25 GMT"
+     "date": "Mon, 21 Dec 2026 21:11:13 GMT"
     },
     {
-     "titre": "Optimism vote to return 44.2M OP to Binance trails quorum with 2 days left - Cryptopolitan",
-     "source": "Cryptopolitan",
-     "date": "Mon, 21 Dec 2026 20:00:09 GMT"
+     "titre": "Ethereum ETF net inflows reach $47.7 million, ETH holds near $1,500 - Cryptonews.net",
+     "source": "Cryptonews.net",
+     "date": "Mon, 21 Dec 2026 21:06:42 GMT"
+    },
+    {
+     "titre": "Bears Keep Tugging Bitcoin's Price Below $45K as Glassnode Flags Year-End Risks - Bitcoin News",
+     "source": "Bitcoin News",
+     "date": "Mon, 21 Dec 2026 21:06:19 GMT"
     }
    ],
    "source": "Google News"
@@ -179,34 +179,34 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "élevé",
-   "pic_couverture": 2.2,
+   "pic_couverture": 2.53,
    "reference": "7 j",
-   "titres_6h": 19,
+   "titres_6h": 22,
    "titres_24h": 50,
    "escalade": 27,
-   "apaisement": 5,
+   "apaisement": 4,
    "ton": 0.61,
    "sens_probable": -1,
    "titres": [
     {
+     "titre": "Dairy products: EU launches WTO dispute proceedings against China - Table.Briefings",
+     "source": "Table.Briefings",
+     "date": "Mon, 21 Dec 2026 21:11:22 GMT"
+    },
+    {
+     "titre": "EU challenges Chinese tariffs on European dairy products at WTO — South China Morning Post - UA.NEWS",
+     "source": "UA.NEWS",
+     "date": "Mon, 21 Dec 2026 21:01:24 GMT"
+    },
+    {
+     "titre": "EU hits China with WTO challenge over ‘retaliatory’ dairy duties - South China Morning Post",
+     "source": "South China Morning Post",
+     "date": "Mon, 21 Dec 2026 20:48:24 GMT"
+    },
+    {
      "titre": "EU takes China dairy duties to WTO: what it means for NZ - B2B News",
      "source": "B2B News",
-     "date": "Mon, 21 Dec 2026 20:43:49 GMT"
-    },
-    {
-     "titre": "China vows firm measures against US Senate bills on AI chip exports - UCapital",
-     "source": "UCapital",
-     "date": "Mon, 21 Dec 2026 20:35:12 GMT"
-    },
-    {
-     "titre": "EU challenges China’s tariffs on European cheese and cream at WTO - CEO Magazyn",
-     "source": "CEO Magazyn",
-     "date": "Mon, 21 Dec 2026 20:14:55 GMT"
-    },
-    {
-     "titre": "Trump Calls XI 'My Friend', Then Sanctions Cuba's Communists as Critics Question Double Standard - International Business Times UK",
-     "source": "International Business Times UK",
-     "date": "Mon, 21 Dec 2026 20:11:34 GMT"
+     "date": "Mon, 21 Dec 2026 20:43:21 GMT"
     }
    ],
    "source": "Google News"
@@ -214,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797283880735,
-    "c6": 13
-   },
    {
     "t": 1797286554169,
     "c6": 14
@@ -1165,13 +1161,13 @@
    {
     "t": 1797885987607,
     "c6": 17
+   },
+   {
+    "t": 1797888731803,
+    "c6": 15
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797283880735,
-    "c6": 7
-   },
    {
     "t": 1797286554169,
     "c6": 8
@@ -2119,13 +2115,13 @@
    {
     "t": 1797885987607,
     "c6": 9
+   },
+   {
+    "t": 1797888731803,
+    "c6": 8
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797283880735,
-    "c6": 73
-   },
    {
     "t": 1797286554169,
     "c6": 76
@@ -3073,13 +3069,13 @@
    {
     "t": 1797885987607,
     "c6": 42
+   },
+   {
+    "t": 1797888731803,
+    "c6": 36
    }
   ],
   "GER40": [
-   {
-    "t": 1797283880735,
-    "c6": 12
-   },
    {
     "t": 1797286554169,
     "c6": 14
@@ -4027,13 +4023,13 @@
    {
     "t": 1797885987607,
     "c6": 18
+   },
+   {
+    "t": 1797888731803,
+    "c6": 14
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797283880735,
-    "c6": 28
-   },
    {
     "t": 1797286554169,
     "c6": 31
@@ -4981,13 +4977,13 @@
    {
     "t": 1797885987607,
     "c6": 33
+   },
+   {
+    "t": 1797888731803,
+    "c6": 29
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797283880735,
-    "c6": 15
-   },
    {
     "t": 1797286554169,
     "c6": 14
@@ -5935,6 +5931,10 @@
    {
     "t": 1797885987607,
     "c6": 19
+   },
+   {
+    "t": 1797888731803,
+    "c6": 22
    }
   ]
  }
