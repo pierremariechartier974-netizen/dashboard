@@ -1,72 +1,51 @@
 {
- "le": 1797830176969,
+ "le": 1797832877770,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 1.46,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 26,
-   "titres_24h": 89,
-   "escalade": 26,
-   "apaisement": 1,
-   "ton": 0.52,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "CENTCOM says 174 vessels redirected as tanker struck in Strait of Hormuz - Rudaw",
-     "source": "Rudaw",
-     "date": "Mon, 21 Dec 2026 04:56:12 GMT"
-    },
-    {
-     "titre": "Drone attack targets tanker near Iraq; all 21 Indian sailors safe, says minister - The Economic Times",
-     "source": "The Economic Times",
-     "date": "Mon, 21 Dec 2026 04:39:29 GMT"
-    },
-    {
-     "titre": "Iranian Navy: Oil tanker hits mine and explodes in Strait of Hormuz - Report.az",
-     "source": "Report.az",
-     "date": "Mon, 21 Dec 2026 04:38:50 GMT"
-    },
-    {
-     "titre": "crude above 90 us iran hormuz oil supply ajay bagga dec 21 - Zee Business",
-     "source": "Zee Business",
-     "date": "Mon, 21 Dec 2026 04:15:01 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.53,
+   "pic_couverture": 1.65,
    "reference": "7 j",
-   "titres_6h": 13,
-   "titres_24h": 58,
-   "escalade": 10,
+   "titres_6h": 14,
+   "titres_24h": 60,
+   "escalade": 11,
    "apaisement": 0,
-   "ton": 0.43,
+   "ton": 0.42,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Gold price prediction today: What's the gold outlook for December 21, 2026 week? - The Times of India",
+     "source": "The Times of India",
+     "date": "Mon, 21 Dec 2026 05:53:00 GMT"
+    },
+    {
+     "titre": "Oil prices up as Middle East attacks stoke supply uncertainty - The Straits Times",
+     "source": "The Straits Times",
+     "date": "Mon, 21 Dec 2026 05:40:00 GMT"
+    },
+    {
+     "titre": "Oil Extends Climb as Vessels and Saudi Port Targeted in Mideast - Energy Connects",
+     "source": "Energy Connects",
+     "date": "Mon, 21 Dec 2026 05:22:52 GMT"
+    },
     {
      "titre": "LNG hauls in gold as export earnings surge - The West Australian",
      "source": "The West Australian",
      "date": "Mon, 21 Dec 2026 05:10:00 GMT"
-    },
-    {
-     "titre": "Gold's volatility and Bitcoin's decline may war... - Pluang",
-     "source": "Pluang",
-     "date": "Mon, 21 Dec 2026 04:49:23 GMT"
-    },
-    {
-     "titre": "Once again, Emily In Paris has started a political incident. - Mamamia",
-     "source": "Mamamia",
-     "date": "Mon, 21 Dec 2026 04:11:41 GMT"
-    },
-    {
-     "titre": "Gold, copper and power: 3 commodity calls from Goldman's desk as AI and the Fed collide - investingLive",
-     "source": "investingLive",
-     "date": "Mon, 21 Dec 2026 04:00:09 GMT"
     }
    ],
    "source": "Google News"
@@ -74,85 +53,53 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.61,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 21,
-   "titres_24h": 90,
-   "escalade": 27,
-   "apaisement": 8,
-   "ton": 0.43,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Ukraine-Russia war latest: Putin’s prized Crimea bridge hit for second time with 200 drones and missiles - Yahoo News UK",
-     "source": "Yahoo News UK",
-     "date": "Mon, 21 Dec 2026 04:42:00 GMT"
-    },
-    {
-     "titre": "Trump’s Ukraine Policy Isn’t Working - The Free Press",
-     "source": "The Free Press",
-     "date": "Mon, 21 Dec 2026 04:23:51 GMT"
-    },
-    {
-     "titre": "Telangana Man Joins Russian Army, Family Finds He Died In Ukraine Attack via Snapchat - NDTV",
-     "source": "NDTV",
-     "date": "Mon, 21 Dec 2026 04:02:56 GMT"
-    },
-    {
-     "titre": "Russian Offensive Campaign Assessment, December 20, 2026 - Institute for the Study of War",
-     "source": "Institute for the Study of War",
-     "date": "Mon, 21 Dec 2026 03:31:57 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.73,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 7,
-   "titres_24h": 55,
-   "escalade": 7,
-   "apaisement": 2,
-   "ton": 0.28,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "A PATH TOWARDS ENERGY SECURITY - PressReader",
-     "source": "PressReader",
-     "date": "Mon, 21 Dec 2026 04:19:28 GMT"
-    },
-    {
-     "titre": "Copper mine in Chile still spilling contaminated water into river - Al Jazeera",
-     "source": "Al Jazeera",
-     "date": "Mon, 21 Dec 2026 03:21:46 GMT"
-    },
-    {
-     "titre": "Biden says world faces nuclear 'Armageddon' as Putin 'isn't joking' about attack - The Sun",
-     "source": "The Sun",
-     "date": "Mon, 21 Dec 2026 02:48:28 GMT"
-    },
-    {
-     "titre": "Iran to close government offices as winter gas shortage deepens - Chosunbiz",
-     "source": "Chosunbiz",
-     "date": "Mon, 21 Dec 2026 02:19:00 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.81,
+   "pic_couverture": 0.94,
    "reference": "7 j",
-   "titres_6h": 19,
-   "titres_24h": 82,
-   "escalade": 6,
+   "titres_6h": 22,
+   "titres_24h": 87,
+   "escalade": 8,
    "apaisement": 2,
-   "ton": 0.1,
+   "ton": 0.12,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Bitcoin price prediction 2027: ten bank targets compared - CryptoTicker.io",
+     "source": "CryptoTicker.io",
+     "date": "Mon, 21 Dec 2026 05:25:56 GMT"
+    },
+    {
+     "titre": "Injective Submits Policy Letter to SEC, Urges Broader Exemptions for Tokenized Stocks - bloomingbit",
+     "source": "bloomingbit",
+     "date": "Mon, 21 Dec 2026 05:13:36 GMT"
+    },
     {
      "titre": "BlackRock Spot Bitcoin ETF Short Interest Hits 4.2%, Highest Since Listing - bloomingbit",
      "source": "bloomingbit",
@@ -162,16 +109,6 @@
      "titre": "Bitcoin Slips Under $46,000 as ETF Outflows and Quantum Fears Cloud 2026 Outlook - BigGo Finance",
      "source": "BigGo Finance",
      "date": "Mon, 21 Dec 2026 05:05:00 GMT"
-    },
-    {
-     "titre": "ARK Trimmed ‘Lower-Conviction’ Crypto Stocks During Quantum Rout — Cathie Wood Says It Should Have Sold More - TradingView",
-     "source": "TradingView",
-     "date": "Mon, 21 Dec 2026 04:57:00 GMT"
-    },
-    {
-     "titre": "Bitcoin falls below $46,000 as ETF outflows, security fears weigh - Yahoo Finance",
-     "source": "Yahoo Finance",
-     "date": "Mon, 21 Dec 2026 04:40:00 GMT"
     }
    ],
    "source": "Google News"
@@ -179,45 +116,20 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 1.31,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 11,
-   "titres_24h": 57,
-   "escalade": 11,
-   "apaisement": 3,
-   "ton": 0.36,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Araghchi vows Iran will not bow to US sanctions - Daily Times Of Bangladesh",
-     "source": "Daily Times Of Bangladesh",
-     "date": "Mon, 21 Dec 2026 03:38:36 GMT"
-    },
-    {
-     "titre": "El Niño-linked floods kill 19 in Ecuador, one missing - Daily Times Of Bangladesh",
-     "source": "Daily Times Of Bangladesh",
-     "date": "Mon, 21 Dec 2026 03:10:40 GMT"
-    },
-    {
-     "titre": "Feistier US, leadership worries cloud Xi's 2027 - France 24",
-     "source": "France 24",
-     "date": "Mon, 21 Dec 2026 02:45:34 GMT"
-    },
-    {
-     "titre": "Los Angeles container port set to break volume record after US-China trade truce - FashionNetwork - The World's Fashion Business News",
-     "source": "FashionNetwork - The World's Fashion Business News",
-     "date": "Mon, 21 Dec 2026 02:44:14 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   }
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797227508055,
-    "c6": 18
-   },
    {
     "t": 1797230181550,
     "c6": 20
@@ -1165,13 +1077,13 @@
    {
     "t": 1797830176969,
     "c6": 26
+   },
+   {
+    "t": 1797832877770,
+    "c6": 0
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797227508055,
-    "c6": 11
-   },
    {
     "t": 1797230181550,
     "c6": 9
@@ -2119,13 +2031,13 @@
    {
     "t": 1797830176969,
     "c6": 13
+   },
+   {
+    "t": 1797832877770,
+    "c6": 14
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797227508055,
-    "c6": 28
-   },
    {
     "t": 1797230181550,
     "c6": 26
@@ -3073,13 +2985,13 @@
    {
     "t": 1797830176969,
     "c6": 21
+   },
+   {
+    "t": 1797832877770,
+    "c6": 0
    }
   ],
   "GER40": [
-   {
-    "t": 1797227508055,
-    "c6": 13
-   },
    {
     "t": 1797230181550,
     "c6": 12
@@ -4027,13 +3939,13 @@
    {
     "t": 1797830176969,
     "c6": 7
+   },
+   {
+    "t": 1797832877770,
+    "c6": 0
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797227508055,
-    "c6": 11
-   },
    {
     "t": 1797230181550,
     "c6": 11
@@ -4981,13 +4893,13 @@
    {
     "t": 1797830176969,
     "c6": 19
+   },
+   {
+    "t": 1797832877770,
+    "c6": 22
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797227508055,
-    "c6": 10
-   },
    {
     "t": 1797230181550,
     "c6": 9
@@ -5935,6 +5847,10 @@
    {
     "t": 1797830176969,
     "c6": 11
+   },
+   {
+    "t": 1797832877770,
+    "c6": 0
    }
   ]
  }
