@@ -1,16 +1,16 @@
 {
- "le": 1797844586585,
+ "le": 1797847283393,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 1.7,
+   "pic_couverture": 1.59,
    "reference": "7 j",
-   "titres_6h": 30,
-   "titres_24h": 94,
-   "escalade": 27,
+   "titres_6h": 28,
+   "titres_24h": 98,
+   "escalade": 31,
    "apaisement": 2,
-   "ton": 0.49,
+   "ton": 0.54,
    "sens_probable": 0,
    "titres": [
     {
@@ -38,146 +38,6 @@
   },
   "XAUUSD": {
    "nom": "Or",
-   "niveau": "élevé",
-   "pic_couverture": 2.62,
-   "reference": "7 j",
-   "titres_6h": 22,
-   "titres_24h": 49,
-   "escalade": 17,
-   "apaisement": 0,
-   "ton": 0.63,
-   "sens_probable": 1,
-   "titres": [
-    {
-     "titre": "WTI weakens below $80.50 as oversupply concerns clash with Mideast risks - www.tmgm.com",
-     "source": "www.tmgm.com",
-     "date": "Mon, 21 Dec 2026 08:52:37 GMT"
-    },
-    {
-     "titre": "Pakistan’s insurgencies biggest conflict flashpoint in Asia, India-Pakistan remains key geopolitical hotspot: IISS - The Tribune",
-     "source": "The Tribune",
-     "date": "Mon, 21 Dec 2026 08:28:02 GMT"
-    },
-    {
-     "titre": "Vuk Vuksanović: Russia tolerated Serbian ammunition reaching Ukraine for years – EXCLUSIVE - Latest news from Azerbaijan",
-     "source": "Latest news from Azerbaijan",
-     "date": "Mon, 21 Dec 2026 08:02:38 GMT"
-    },
-    {
-     "titre": "Oil Extends Advance as Iran Steps Up Tanker Attacks in Mideast - Bloomberg.com",
-     "source": "Bloomberg.com",
-     "date": "Mon, 21 Dec 2026 07:54:00 GMT"
-    }
-   ],
-   "source": "Google News"
-  },
-  "EURUSD": {
-   "nom": "EUR/USD",
-   "niveau": "normal",
-   "pic_couverture": 1.05,
-   "reference": "7 j",
-   "titres_6h": 36,
-   "titres_24h": 92,
-   "escalade": 34,
-   "apaisement": 7,
-   "ton": 0.55,
-   "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Pope prays for peace in Ukraine - TodayPress.tv",
-     "source": "TodayPress.tv",
-     "date": "Mon, 21 Dec 2026 09:11:19 GMT"
-    },
-    {
-     "titre": "Putin’s shadow war is getting deadlier. This is what happens next - The i Paper",
-     "source": "The i Paper",
-     "date": "Mon, 21 Dec 2026 09:00:00 GMT"
-    },
-    {
-     "titre": "Kyrgyzstan moves to suspend crypto licenses following new EU sanctions over Russia - Hromadske",
-     "source": "Hromadske",
-     "date": "Mon, 21 Dec 2026 08:43:00 GMT"
-    },
-    {
-     "titre": "Ukraine war LIVE : Air defenses down 101 Russian drones in overnight attack - Latest news from Azerbaijan",
-     "source": "Latest news from Azerbaijan",
-     "date": "Mon, 21 Dec 2026 08:34:24 GMT"
-    }
-   ],
-   "source": "Google News"
-  },
-  "GER40": {
-   "nom": "DAX",
-   "niveau": "élevé",
-   "pic_couverture": 1.91,
-   "reference": "7 j",
-   "titres_6h": 18,
-   "titres_24h": 55,
-   "escalade": 10,
-   "apaisement": 2,
-   "ton": 0.32,
-   "sens_probable": -1,
-   "titres": [
-    {
-     "titre": "When The Market Itself Becomes A Target - Atlantik-Brücke e.V.",
-     "source": "Atlantik-Brücke e.V.",
-     "date": "Mon, 21 Dec 2026 08:55:10 GMT"
-    },
-    {
-     "titre": "As Europe’s energy costs soar, the ‘Siberia of Greece’ feels the pinch - Philenews",
-     "source": "Philenews",
-     "date": "Mon, 21 Dec 2026 08:50:25 GMT"
-    },
-    {
-     "titre": "Russia: 91 terror attacks thwarted in DPR last week - Breakingthenews.net",
-     "source": "Breakingthenews.net",
-     "date": "Mon, 21 Dec 2026 07:50:00 GMT"
-    },
-    {
-     "titre": "The ups and downs of the Meloni government in the energy game - Il Foglio",
-     "source": "Il Foglio",
-     "date": "Mon, 21 Dec 2026 07:12:00 GMT"
-    }
-   ],
-   "source": "Google News"
-  },
-  "BTCUSD": {
-   "nom": "BTC",
-   "niveau": "normal",
-   "pic_couverture": 1.61,
-   "reference": "7 j",
-   "titres_6h": 38,
-   "titres_24h": 98,
-   "escalade": 11,
-   "apaisement": 2,
-   "ton": 0.15,
-   "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Bitget Wins Austrian MiCA Approval to Expand Crypto Services in Europe - www.tokenpost.com",
-     "source": "www.tokenpost.com",
-     "date": "Mon, 21 Dec 2026 09:12:42 GMT"
-    },
-    {
-     "titre": "Kyrgyzstan’s crypto ambitions collide with Europe’s war on Russian sanctions evasion - CryptoSlate",
-     "source": "CryptoSlate",
-     "date": "Mon, 21 Dec 2026 09:05:36 GMT"
-    },
-    {
-     "titre": "Bitcoin stays above ₹42.3L as ETF inflows rise again - NewsBytes",
-     "source": "NewsBytes",
-     "date": "Mon, 21 Dec 2026 08:50:26 GMT"
-    },
-    {
-     "titre": "Bitcoin On Track For Worst December Since 2013 – Jay Woods Still Expects Crypto To Rebound In 2027 Despite Regulatory Scrutiny - TradingView",
-     "source": "TradingView",
-     "date": "Mon, 21 Dec 2026 08:45:48 GMT"
-    }
-   ],
-   "source": "Google News"
-  },
-  "AUDUSD": {
-   "nom": "AUD/USD",
    "niveau": "normal",
    "pic_couverture": 0.0,
    "reference": "7 j",
@@ -189,14 +49,108 @@
    "sens_probable": 0,
    "titres": [],
    "source": "Google News"
+  },
+  "EURUSD": {
+   "nom": "EUR/USD",
+   "niveau": "normal",
+   "pic_couverture": 1.12,
+   "reference": "7 j",
+   "titres_6h": 38,
+   "titres_24h": 92,
+   "escalade": 36,
+   "apaisement": 6,
+   "ton": 0.57,
+   "sens_probable": 0,
+   "titres": [
+    {
+     "titre": "In 2026, Ukraine ‘Brought the War Home’ to Russia. Will That Change Anything? - The Moscow Times",
+     "source": "The Moscow Times",
+     "date": "Mon, 21 Dec 2026 10:00:00 GMT"
+    },
+    {
+     "titre": "EU widens Russia sanctions to banks, crypto, and energy infrastructure in 22nd package - Trade Finance Global",
+     "source": "Trade Finance Global",
+     "date": "Mon, 21 Dec 2026 09:57:29 GMT"
+    },
+    {
+     "titre": "Ukraine's public broadcaster drops Vienna New Year's Concert over Russian conductor - The Kyiv Independent",
+     "source": "The Kyiv Independent",
+     "date": "Mon, 21 Dec 2026 09:44:18 GMT"
+    },
+    {
+     "titre": "Zaluzhnyi plans to return to Ukraine amid growing pressure, adviser says - The Kyiv Independent",
+     "source": "The Kyiv Independent",
+     "date": "Mon, 21 Dec 2026 09:30:00 GMT"
+    }
+   ],
+   "source": "Google News"
+  },
+  "GER40": {
+   "nom": "DAX",
+   "niveau": "normal",
+   "pic_couverture": 0.0,
+   "reference": "7 j",
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
+   "sens_probable": 0,
+   "titres": [],
+   "source": "Google News"
+  },
+  "BTCUSD": {
+   "nom": "BTC",
+   "niveau": "normal",
+   "pic_couverture": 0.0,
+   "reference": "7 j",
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
+   "sens_probable": 0,
+   "titres": [],
+   "source": "Google News"
+  },
+  "AUDUSD": {
+   "nom": "AUD/USD",
+   "niveau": "élevé",
+   "pic_couverture": 2.41,
+   "reference": "7 j",
+   "titres_6h": 20,
+   "titres_24h": 56,
+   "escalade": 15,
+   "apaisement": 2,
+   "ton": 0.43,
+   "sens_probable": -1,
+   "titres": [
+    {
+     "titre": "China warns of 'resolute measures' over US push to tighten AI chip controls - TRT World",
+     "source": "TRT World",
+     "date": "Mon, 21 Dec 2026 09:54:57 GMT"
+    },
+    {
+     "titre": "China urges US to cease threats of force against Cuba - Breakingthenews.net",
+     "source": "Breakingthenews.net",
+     "date": "Mon, 21 Dec 2026 09:44:00 GMT"
+    },
+    {
+     "titre": "China backs Cuba, calls on US to end unilateral blockade - NewsBytes",
+     "source": "NewsBytes",
+     "date": "Mon, 21 Dec 2026 09:24:09 GMT"
+    },
+    {
+     "titre": "Toyota Adopts China-Style Methods at Shanghai Lexus Plant - TechnoSports Media Group",
+     "source": "TechnoSports Media Group",
+     "date": "Mon, 21 Dec 2026 08:59:41 GMT"
+    }
+   ],
+   "source": "Google News"
   }
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797241278819,
-    "c6": 21
-   },
    {
     "t": 1797243981937,
     "c6": 22
@@ -1144,13 +1098,13 @@
    {
     "t": 1797844586585,
     "c6": 30
+   },
+   {
+    "t": 1797847283393,
+    "c6": 28
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797241278819,
-    "c6": 16
-   },
    {
     "t": 1797243981937,
     "c6": 16
@@ -2098,13 +2052,13 @@
    {
     "t": 1797844586585,
     "c6": 22
+   },
+   {
+    "t": 1797847283393,
+    "c6": 0
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797241278819,
-    "c6": 51
-   },
    {
     "t": 1797243981937,
     "c6": 57
@@ -3052,13 +3006,13 @@
    {
     "t": 1797844586585,
     "c6": 36
+   },
+   {
+    "t": 1797847283393,
+    "c6": 38
    }
   ],
   "GER40": [
-   {
-    "t": 1797241278819,
-    "c6": 18
-   },
    {
     "t": 1797243981937,
     "c6": 20
@@ -4006,13 +3960,13 @@
    {
     "t": 1797844586585,
     "c6": 18
+   },
+   {
+    "t": 1797847283393,
+    "c6": 0
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797241278819,
-    "c6": 23
-   },
    {
     "t": 1797243981937,
     "c6": 26
@@ -4960,13 +4914,13 @@
    {
     "t": 1797844586585,
     "c6": 38
+   },
+   {
+    "t": 1797847283393,
+    "c6": 0
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797241278819,
-    "c6": 20
-   },
    {
     "t": 1797243981937,
     "c6": 24
@@ -5914,6 +5868,10 @@
    {
     "t": 1797844586585,
     "c6": 0
+   },
+   {
+    "t": 1797847283393,
+    "c6": 20
    }
   ]
  }
