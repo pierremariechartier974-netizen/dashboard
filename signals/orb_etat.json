@@ -17,6 +17,24 @@
    "risque": 125.65,
    "fin": 1797885900000,
    "conf": "New York : cassure du range de 15 h 30 (3627.44 / 3613.00) avec déplacement (FVG M1)"
+  },
+  {
+   "id": "BTCUSD|1797863940000|-1",
+   "symbole": "BTCUSD",
+   "epic": "BTCUSD",
+   "sens": "VENTE",
+   "dir": -1,
+   "t": 1797864013686,
+   "e": 44772.8,
+   "sl": 45064.75,
+   "R": 291.9499999999971,
+   "tp": 44240.200000000004,
+   "tp_r": 2,
+   "dealId": "00000000-7c74-8618-04a5-e15f0055311e",
+   "taille": 0.4573,
+   "risque": 125.69,
+   "fin": 1797885900000,
+   "conf": "New York : cassure du range de 15 h 30 (45057 / 44859) avec déplacement (FVG M1)"
   }
  ],
  "S": {
@@ -46,9 +64,9 @@
   },
   "BTCUSD|New York": {
    "jour": 1797811200000,
-   "fait": false,
-   "dir": 0,
-   "ict": null
+   "fait": true,
+   "dir": -1,
+   "ict": 1797863880000
   },
   "GER40|Londres": {
    "jour": 1797811200000,
