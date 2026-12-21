@@ -1,51 +1,72 @@
 {
- "le": 1797832877770,
+ "le": 1797835575205,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 1.52,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 27,
+   "titres_24h": 94,
+   "escalade": 25,
+   "apaisement": 2,
+   "ton": 0.49,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Two violating oil tankers hit mines in Strait of Hormuz - Mehr News Agency",
+     "source": "Mehr News Agency",
+     "date": "Mon, 21 Dec 2026 06:42:00 GMT"
+    },
+    {
+     "titre": "Projectiles hit two ships in Strait of Hormuz as Brent oil climbs past US$90 - 3News",
+     "source": "3News",
+     "date": "Mon, 21 Dec 2026 06:08:12 GMT"
+    },
+    {
+     "titre": "Iran issues threat over ship-to-ship oil transfers in Strait of Hormuz escalation - The National",
+     "source": "The National",
+     "date": "Mon, 21 Dec 2026 06:04:10 GMT"
+    },
+    {
+     "titre": "Houthis Attack Saudi Arabia's Oil Pipeline, Warn Red Sea Ports - Tempo.co English",
+     "source": "Tempo.co English",
+     "date": "Mon, 21 Dec 2026 06:01:04 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "XAUUSD": {
    "nom": "Or",
-   "niveau": "normal",
-   "pic_couverture": 1.65,
+   "niveau": "élevé",
+   "pic_couverture": 2.0,
    "reference": "7 j",
-   "titres_6h": 14,
-   "titres_24h": 60,
+   "titres_6h": 17,
+   "titres_24h": 59,
    "escalade": 11,
    "apaisement": 0,
-   "ton": 0.42,
-   "sens_probable": 0,
+   "ton": 0.48,
+   "sens_probable": 1,
    "titres": [
+    {
+     "titre": "An India-EU Strategic Reset - orfonline.org",
+     "source": "orfonline.org",
+     "date": "Mon, 21 Dec 2026 06:15:50 GMT"
+    },
+    {
+     "titre": "Oil prices up as Middle East attacks stoke supply uncertainty - Ammon News",
+     "source": "Ammon News",
+     "date": "Mon, 21 Dec 2026 06:01:17 GMT"
+    },
+    {
+     "titre": "ASEAN Matters - fulcrum.sg",
+     "source": "fulcrum.sg",
+     "date": "Mon, 21 Dec 2026 06:00:00 GMT"
+    },
     {
      "titre": "Gold price prediction today: What's the gold outlook for December 21, 2026 week? - The Times of India",
      "source": "The Times of India",
      "date": "Mon, 21 Dec 2026 05:53:00 GMT"
-    },
-    {
-     "titre": "Oil prices up as Middle East attacks stoke supply uncertainty - The Straits Times",
-     "source": "The Straits Times",
-     "date": "Mon, 21 Dec 2026 05:40:00 GMT"
-    },
-    {
-     "titre": "Oil Extends Climb as Vessels and Saudi Port Targeted in Mideast - Energy Connects",
-     "source": "Energy Connects",
-     "date": "Mon, 21 Dec 2026 05:22:52 GMT"
-    },
-    {
-     "titre": "LNG hauls in gold as export earnings surge - The West Australian",
-     "source": "The West Australian",
-     "date": "Mon, 21 Dec 2026 05:10:00 GMT"
     }
    ],
    "source": "Google News"
@@ -53,15 +74,36 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 0.85,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 29,
+   "titres_24h": 89,
+   "escalade": 29,
+   "apaisement": 7,
+   "ton": 0.49,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Pope Leo XIV calls on Russia and Ukraine to uphold holiday ceasefire - The New Voice of Ukraine",
+     "source": "The New Voice of Ukraine",
+     "date": "Mon, 21 Dec 2026 06:34:00 GMT"
+    },
+    {
+     "titre": "Stevan Gajić: Serbian tragedy being used to push Belgrade into NATO and impose sanctions on Russia - EXCLUSIVE - Latest news from Azerbaijan",
+     "source": "Latest news from Azerbaijan",
+     "date": "Mon, 21 Dec 2026 06:22:02 GMT"
+    },
+    {
+     "titre": "Russia Deploys Recruitment Scams in Southeast Asia and Africa as Ukraine War Hits Five Years - 조선일보",
+     "source": "조선일보",
+     "date": "Mon, 21 Dec 2026 06:11:13 GMT"
+    },
+    {
+     "titre": "KuCoin scraps employee bonuses amid EU sanctions against Russia: Report - Cryptonews.net",
+     "source": "Cryptonews.net",
+     "date": "Mon, 21 Dec 2026 06:09:37 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "GER40": {
@@ -81,34 +123,34 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.94,
+   "pic_couverture": 1.15,
    "reference": "7 j",
-   "titres_6h": 22,
-   "titres_24h": 87,
+   "titres_6h": 27,
+   "titres_24h": 91,
    "escalade": 8,
    "apaisement": 2,
    "ton": 0.12,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Bitcoin price prediction 2027: ten bank targets compared - CryptoTicker.io",
-     "source": "CryptoTicker.io",
-     "date": "Mon, 21 Dec 2026 05:25:56 GMT"
+     "titre": "US Senate Confirms 4 SEC, CFTC Commissioners in 50-47 Vote - The Crypto Times",
+     "source": "The Crypto Times",
+     "date": "Mon, 21 Dec 2026 06:34:17 GMT"
     },
     {
-     "titre": "Injective Submits Policy Letter to SEC, Urges Broader Exemptions for Tokenized Stocks - bloomingbit",
+     "titre": "HashKey, HKUST See Faster TradFi-Crypto Convergence by 2027 as Global Rules Take Shape - bloomingbit",
      "source": "bloomingbit",
-     "date": "Mon, 21 Dec 2026 05:13:36 GMT"
+     "date": "Mon, 21 Dec 2026 06:32:18 GMT"
     },
     {
-     "titre": "BlackRock Spot Bitcoin ETF Short Interest Hits 4.2%, Highest Since Listing - bloomingbit",
-     "source": "bloomingbit",
-     "date": "Mon, 21 Dec 2026 05:07:34 GMT"
+     "titre": "The 3 Worst ETF Product Launches of 2026 - Morningstar",
+     "source": "Morningstar",
+     "date": "Mon, 21 Dec 2026 06:11:43 GMT"
     },
     {
-     "titre": "Bitcoin Slips Under $46,000 as ETF Outflows and Quantum Fears Cloud 2026 Outlook - BigGo Finance",
-     "source": "BigGo Finance",
-     "date": "Mon, 21 Dec 2026 05:05:00 GMT"
+     "titre": "Zcash Price Shows Neutral Bias - The Cryptonomist",
+     "source": "The Cryptonomist",
+     "date": "Mon, 21 Dec 2026 06:11:43 GMT"
     }
    ],
    "source": "Google News"
@@ -116,28 +158,41 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 1.32,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 11,
+   "titres_24h": 58,
+   "escalade": 13,
+   "apaisement": 4,
+   "ton": 0.38,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Europe got tough on China in 2026. But is it ready to pay the price? - Euronews.com",
+     "source": "Euronews.com",
+     "date": "Mon, 21 Dec 2026 06:06:47 GMT"
+    },
+    {
+     "titre": "Trump wants to meet Kim. But who needs whom? - The Korea Herald",
+     "source": "The Korea Herald",
+     "date": "Mon, 21 Dec 2026 06:01:08 GMT"
+    },
+    {
+     "titre": "DMP arrests 413 in 24-hour drive across Dhaka - Daily Times Of Bangladesh",
+     "source": "Daily Times Of Bangladesh",
+     "date": "Mon, 21 Dec 2026 04:34:05 GMT"
+    },
+    {
+     "titre": "Woman and her grandson killed in Sirajganj road crash - Daily Times Of Bangladesh",
+     "source": "Daily Times Of Bangladesh",
+     "date": "Mon, 21 Dec 2026 03:51:28 GMT"
+    }
+   ],
    "source": "Google News"
   }
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797230181550,
-    "c6": 20
-   },
-   {
-    "t": 1797230659639,
-    "c6": 21
-   },
    {
     "t": 1797233181726,
     "c6": 20
@@ -1081,17 +1136,13 @@
    {
     "t": 1797832877770,
     "c6": 0
+   },
+   {
+    "t": 1797835575205,
+    "c6": 27
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797230181550,
-    "c6": 9
-   },
-   {
-    "t": 1797230659639,
-    "c6": 9
-   },
    {
     "t": 1797233181726,
     "c6": 12
@@ -2035,17 +2086,13 @@
    {
     "t": 1797832877770,
     "c6": 14
+   },
+   {
+    "t": 1797835575205,
+    "c6": 17
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797230181550,
-    "c6": 26
-   },
-   {
-    "t": 1797230659639,
-    "c6": 26
-   },
    {
     "t": 1797233181726,
     "c6": 32
@@ -2989,17 +3036,13 @@
    {
     "t": 1797832877770,
     "c6": 0
+   },
+   {
+    "t": 1797835575205,
+    "c6": 29
    }
   ],
   "GER40": [
-   {
-    "t": 1797230181550,
-    "c6": 12
-   },
-   {
-    "t": 1797230659639,
-    "c6": 11
-   },
    {
     "t": 1797233181726,
     "c6": 16
@@ -3943,17 +3986,13 @@
    {
     "t": 1797832877770,
     "c6": 0
+   },
+   {
+    "t": 1797835575205,
+    "c6": 0
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797230181550,
-    "c6": 11
-   },
-   {
-    "t": 1797230659639,
-    "c6": 10
-   },
    {
     "t": 1797233181726,
     "c6": 10
@@ -4897,17 +4936,13 @@
    {
     "t": 1797832877770,
     "c6": 22
+   },
+   {
+    "t": 1797835575205,
+    "c6": 27
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797230181550,
-    "c6": 9
-   },
-   {
-    "t": 1797230659639,
-    "c6": 10
-   },
    {
     "t": 1797233181726,
     "c6": 10
@@ -5851,6 +5886,10 @@
    {
     "t": 1797832877770,
     "c6": 0
+   },
+   {
+    "t": 1797835575205,
+    "c6": 11
    }
   ]
  }
