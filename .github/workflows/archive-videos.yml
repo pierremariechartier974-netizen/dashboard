@@ -6,7 +6,7 @@ on:
       filtres: { description: "morceaux de noms de canaux séparés par |", default: "" }
       chaine: { description: "nom court de la chaîne (état séparé)", default: "x" }
 permissions: { contents: write, actions: write }
-concurrency: { group: "archive-videos-${{ inputs.chaine }}", cancel-in-progress: false }
+concurrency: { group: telegram-archive, cancel-in-progress: false }  # une seule utilisation à la fois de la session TG_SESSION_ARCHIVE
 jobs:
   a:
     runs-on: ubuntu-latest
@@ -41,3 +41,5 @@ jobs:
         env: { GH_TOKEN: "${{ secrets.GITHUB_TOKEN }}" }
         run: |
           if [ "$(cat /tmp/fini 2>/dev/null)" = "0" ]; then gh workflow run archive-videos.yml --ref main -R "$GITHUB_REPOSITORY" -f mode=transcrire -f filtres="${{ inputs.filtres }}" -f chaine="${{ inputs.chaine }}"; fi
+          # chaînes l'une après l'autre (jamais en parallèle : même session Telegram) : Olinvest, puis Kasper
+          if [ "$(cat /tmp/fini 2>/dev/null)" = "1" ] && [ "${{ inputs.chaine }}" = "olinvest" ]; then gh workflow run archive-videos.yml --ref main -R "$GITHUB_REPOSITORY" -f mode=transcrire -f filtres="kasper" -f chaine=kasper; fi

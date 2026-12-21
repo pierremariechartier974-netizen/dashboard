@@ -6,6 +6,7 @@ on:
       nombre: { description: "nombre de messages", default: "8" }
       photos: { description: "inclure les images (1 = oui)", default: "0" }
 permissions: { contents: write }
+concurrency: { group: telegram-archive, cancel-in-progress: false }  # une seule utilisation à la fois de la session TG_SESSION_ARCHIVE
 jobs:
   l:
     runs-on: ubuntu-latest

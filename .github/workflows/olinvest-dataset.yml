@@ -7,6 +7,7 @@ on:
       jours: { description: "jours d'historique M1 Alpine", default: "110" }
       actifs: { description: "actifs (séparés par des virgules)", default: "XAUUSD" }
 permissions: { contents: write }
+concurrency: { group: telegram-archive, cancel-in-progress: false }  # une seule utilisation à la fois de la session TG_SESSION_ARCHIVE
 jobs:
   d:
     runs-on: ubuntu-latest

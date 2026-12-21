@@ -5,6 +5,7 @@ on:
       paires: { default: "EURUSD,GBPUSD,EURJPY,EURCHF,USDCHF,GBPJPY,GBPCHF,EURCAD,GBPCAD,CADJPY,GBPAUD,EURAUD,CADCHF,USDCAD,EURNZD,CHFJPY,AUDNZD,NZDCAD,AUDCAD,USDJPY,AUDJPY,EURGBP,GBPNZD,AUDUSD" }
       depuis: { default: "2024-12-01" }
 permissions: { contents: write }
+concurrency: { group: telegram-archive, cancel-in-progress: false }  # une seule utilisation à la fois de la session TG_SESSION_ARCHIVE
 jobs:
   e:
     runs-on: ubuntu-latest

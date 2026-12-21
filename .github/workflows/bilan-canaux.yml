@@ -3,6 +3,7 @@ on:
   schedule: [{ cron: "47 8 * * 6" }]
   workflow_dispatch:
 permissions: { contents: read }
+concurrency: { group: telegram-archive, cancel-in-progress: false }  # une seule utilisation à la fois de la session TG_SESSION_ARCHIVE
 jobs:
   b:
     runs-on: ubuntu-latest

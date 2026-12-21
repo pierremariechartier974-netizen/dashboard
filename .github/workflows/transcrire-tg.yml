@@ -9,7 +9,7 @@ on:
   schedule:
     - cron: "23 6 * * 1"   # lundi matin : vidéos du week-end
 permissions: { contents: write }
-concurrency: { group: transcription, cancel-in-progress: false }
+concurrency: { group: telegram-archive, cancel-in-progress: false }  # une seule utilisation à la fois de la session TG_SESSION_ARCHIVE
 jobs:
   t:
     runs-on: ubuntu-latest
