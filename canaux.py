@@ -275,6 +275,14 @@ async def finir_connexion(c):
     await c.disconnect()
     tg_bot("✅ Connecté. Canaux reconnus : " + (", ".join(trouves) or "aucun (dis à Claude leurs noms exacts)"))
     nom = os.environ.get("SESSION_NOM") or "TG_SESSION"
+    if os.environ.get("GH_PAT"):  # 21/12 : enregistrement direct du secret, la session ne passe jamais par le chat
+        import subprocess
+        r = subprocess.run(["gh", "secret", "set", nom, "--repo", os.environ.get("GITHUB_REPOSITORY", "")], input=s, text=True,
+                           capture_output=True, env={**os.environ, "GH_TOKEN": os.environ["GH_PAT"]})
+        if r.returncode == 0:
+            tg_bot(f"🔒 Secret {nom} mis à jour automatiquement. Rien à copier.")
+            return
+        print("[connexion] enregistrement auto impossible", file=sys.stderr)
     tg_bot(f"Copie le texte ci-dessous dans le secret GitHub {nom}, puis SUPPRIME ce message (il donne accès à ton compte Telegram) :")
     tg_bot(s)
 
