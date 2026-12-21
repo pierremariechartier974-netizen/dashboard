@@ -3680,7 +3680,7 @@
    "m5": false
   },
   "statut": "ouvert",
-  "etapes": 0,
+  "etapes": 1,
   "stop_initial": 25201,
   "tp1_pris": false,
   "tp2_pris": false,
@@ -3696,7 +3696,8 @@
     "tf": "H4"
    }
   ],
-  "stop_courant": 25201
+  "stop_courant": 25447,
+  "kz_be_t": 1797838223959
  },
  {
   "cle": "XAUUSD|-1|3672.14",
