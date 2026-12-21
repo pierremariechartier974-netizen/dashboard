@@ -33,7 +33,9 @@
      "dealId": "00000000-7c16-f52a-04a5-00050055311e",
      "niveau": 3643.1,
      "garanti": true,
-     "stop": 3642.45
+     "stop": 3642.45,
+     "ferme": 1797860750030,
+     "prix_sortie": 3627.98
     },
     {
      "nom": "libre",
@@ -48,7 +50,7 @@
    ],
    "be": 3642.45,
    "tp5": false,
-   "maxFav": 1.090737240075611,
+   "maxFav": 2.9338374291115277,
    "zone": {
     "type": "supply",
     "tf": "M30",
@@ -65,7 +67,8 @@
    "taille": 86.58,
    "spread": 0.5,
    "R": 5.29,
-   "be_partiel": true
+   "be_partiel": true,
+   "lock2": 3635.57
   }
  ],
  "zones_prises": {
@@ -90,7 +93,7 @@
   "M30|3643.85|3651.80": 1797858486660
  },
  "derniere_entree": 1797858486660,
- "derniere_bougie": 1797859920000,
+ "derniere_bougie": 1797860640000,
  "annonce_demarrage": 1797270835903,
  "diag": [
   {
@@ -3452,6 +3455,24 @@
    "sens": "VENTE",
    "e": 3638.97,
    "raison": "confluence 2/3 unités de temps"
+  },
+  {
+   "t": 1797859980000,
+   "sens": "VENTE",
+   "e": 3635.93,
+   "raison": "confluence 2/3 unités de temps"
+  },
+  {
+   "t": 1797860580000,
+   "sens": "VENTE",
+   "e": 3635.16,
+   "raison": "aucune zone sur le plus haut / bas des 10 min"
+  },
+  {
+   "t": 1797860640000,
+   "sens": "VENTE",
+   "e": 3634.9,
+   "raison": "aucune zone sur le plus haut / bas des 10 min"
   }
  ]
 }
