@@ -1,5 +1,5 @@
 {
- "le": 1797838287681,
+ "le": 1797839282157,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
@@ -7,12 +7,17 @@
    "pic_couverture": 1.75,
    "reference": "7 j",
    "titres_6h": 31,
-   "titres_24h": 96,
-   "escalade": 25,
+   "titres_24h": 97,
+   "escalade": 24,
    "apaisement": 2,
-   "ton": 0.47,
+   "ton": 0.45,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "India announces that 21 sailors survived a drone attack on an oil tanker near the Iraqi port of Basra - صوت الإمارات",
+     "source": "صوت الإمارات",
+     "date": "Mon, 21 Dec 2026 07:40:16 GMT"
+    },
     {
      "titre": "Global Oil Supply Disrupted As Two Vessels Struck, Set Ablaze In Hormuz - Head Topics",
      "source": "Head Topics",
@@ -27,11 +32,6 @@
      "titre": "Hormuz: 12 ships stuck, carrier hit - Oil & Gas Middle East",
      "source": "Oil & Gas Middle East",
      "date": "Mon, 21 Dec 2026 06:50:00 GMT"
-    },
-    {
-     "titre": "Iran Eyes Land Routes to Export Oil Amid Strait of Hormuz Tensions; Questions Remain Over Regional Support - Energy Update",
-     "source": "Energy Update",
-     "date": "Mon, 21 Dec 2026 06:49:05 GMT"
     }
    ],
    "source": "Google News"
@@ -39,34 +39,34 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "élevé",
-   "pic_couverture": 2.37,
+   "pic_couverture": 2.72,
    "reference": "7 j",
-   "titres_6h": 20,
-   "titres_24h": 48,
-   "escalade": 12,
+   "titres_6h": 23,
+   "titres_24h": 59,
+   "escalade": 18,
    "apaisement": 0,
-   "ton": 0.46,
+   "ton": 0.64,
    "sens_probable": 1,
    "titres": [
     {
-     "titre": "War, upsets and upheaval: Defining geopolitical moments of 2026 - CNBC",
-     "source": "CNBC",
-     "date": "Mon, 21 Dec 2026 07:22:50 GMT"
+     "titre": "Copper Price Forecast: Trump Tariff Uncertainty Tests the Rebound - FXEmpire",
+     "source": "FXEmpire",
+     "date": "Mon, 21 Dec 2026 07:39:33 GMT"
     },
     {
-     "titre": "CoD MW4 & Warzone War on Christmas Event Guide: All Rewards, JAK 12 Unlock & Fast XP - MMOexp",
-     "source": "MMOexp",
-     "date": "Mon, 21 Dec 2026 06:48:50 GMT"
+     "titre": "DOE sees oil prices returning to pre-war levels - Manila Bulletin",
+     "source": "Manila Bulletin",
+     "date": "Mon, 21 Dec 2026 07:39:02 GMT"
     },
     {
-     "titre": "Iran uses billions of dollars’ worth of gold to circumvent US sanctions - 联合早报",
-     "source": "联合早报",
-     "date": "Mon, 21 Dec 2026 06:39:47 GMT"
+     "titre": "News headlines | From Trump's big lie About Iran's nuclear program to Moscow's warning about the plot to arm Kyiv - Pars Today",
+     "source": "Pars Today",
+     "date": "Mon, 21 Dec 2026 07:37:04 GMT"
     },
     {
-     "titre": "An India-EU Strategic Reset - orfonline.org",
-     "source": "orfonline.org",
-     "date": "Mon, 21 Dec 2026 06:15:50 GMT"
+     "titre": "IMF wants energy tariffs kept at cost recovery, flags gas arrears of Rs3.6tr - Investify",
+     "source": "Investify",
+     "date": "Mon, 21 Dec 2026 07:24:05 GMT"
     }
    ],
    "source": "Google News"
@@ -74,15 +74,36 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 0.94,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 32,
+   "titres_24h": 90,
+   "escalade": 32,
+   "apaisement": 7,
+   "ton": 0.52,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Vitalii Kim Decides to Join Ukraine’s Armed Forces as War Drags On - ClashReport",
+     "source": "ClashReport",
+     "date": "Mon, 21 Dec 2026 07:36:00 GMT"
+    },
+    {
+     "titre": "Ukraine War, Day 1,761: Kyiv Damages Putin's Kerch Bridge Again; Blackouts in Occupied Crimea - EA WorldView",
+     "source": "EA WorldView",
+     "date": "Mon, 21 Dec 2026 07:30:00 GMT"
+    },
+    {
+     "titre": "War, upsets and upheaval: Defining geopolitical moments of 2026 - CNBC",
+     "source": "CNBC",
+     "date": "Mon, 21 Dec 2026 07:22:50 GMT"
+    },
+    {
+     "titre": "Bodyguards and burner phones: European defense firms step up security over Russia threat - KELO-AM",
+     "source": "KELO-AM",
+     "date": "Mon, 21 Dec 2026 07:20:42 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "GER40": {
@@ -91,12 +112,17 @@
    "pic_couverture": 1.26,
    "reference": "7 j",
    "titres_6h": 12,
-   "titres_24h": 55,
+   "titres_24h": 56,
    "escalade": 10,
-   "apaisement": 2,
-   "ton": 0.4,
+   "apaisement": 3,
+   "ton": 0.33,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "The ups and downs of the Meloni government in the energy game - Il Foglio",
+     "source": "Il Foglio",
+     "date": "Mon, 21 Dec 2026 07:12:00 GMT"
+    },
     {
      "titre": "Strait of Hormuz: Tanker and Cargo Ship Hit by Projectiles - Daily Beirut",
      "source": "Daily Beirut",
@@ -106,11 +132,6 @@
      "titre": "Siege and Winter: Iran Closes Government Institutions to Combat Energy Crisis - Daily Beirut",
      "source": "Daily Beirut",
      "date": "Mon, 21 Dec 2026 06:55:51 GMT"
-    },
-    {
-     "titre": "Sanctions sink two supertrawlers as Russian pollock giant launches last vessel - IntraFish",
-     "source": "IntraFish",
-     "date": "Mon, 21 Dec 2026 06:55:49 GMT"
     },
     {
      "titre": "A world at war in 2026: From Iran and Gaza to Ukraine and Sudan, the conflicts that shaped the year and what lies ahead | HT Explainers - Hindustan Times",
@@ -123,13 +144,13 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.36,
+   "pic_couverture": 1.27,
    "reference": "7 j",
-   "titres_6h": 32,
+   "titres_6h": 30,
    "titres_24h": 99,
-   "escalade": 10,
+   "escalade": 9,
    "apaisement": 2,
-   "ton": 0.14,
+   "ton": 0.12,
    "sens_probable": 0,
    "titres": [
     {
@@ -162,11 +183,16 @@
    "reference": "7 j",
    "titres_6h": 12,
    "titres_24h": 57,
-   "escalade": 12,
+   "escalade": 11,
    "apaisement": 4,
-   "ton": 0.33,
+   "ton": 0.29,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "China holds lending rates for 19th month amid weak demand - Daily Beirut",
+     "source": "Daily Beirut",
+     "date": "Mon, 21 Dec 2026 07:40:05 GMT"
+    },
     {
      "titre": "Cyber Attacks Australia: Home Affairs Hit. Who Is Responsible, and How Can Canberra Respond? - Diplomacy and Law",
      "source": "Diplomacy and Law",
@@ -181,11 +207,6 @@
      "titre": "Iran uses billions of dollars’ worth of gold to circumvent US sanctions - 联合早报",
      "source": "联合早报",
      "date": "Mon, 21 Dec 2026 06:39:47 GMT"
-    },
-    {
-     "titre": "Europe got tough on China in 2026. But is it ready to pay the price? - Euronews.com",
-     "source": "Euronews.com",
-     "date": "Mon, 21 Dec 2026 06:06:47 GMT"
     }
    ],
    "source": "Google News"
@@ -1140,6 +1161,10 @@
    {
     "t": 1797838287681,
     "c6": 31
+   },
+   {
+    "t": 1797839282157,
+    "c6": 31
    }
   ],
   "XAUUSD": [
@@ -2090,6 +2115,10 @@
    {
     "t": 1797838287681,
     "c6": 20
+   },
+   {
+    "t": 1797839282157,
+    "c6": 23
    }
   ],
   "EURUSD": [
@@ -3040,6 +3069,10 @@
    {
     "t": 1797838287681,
     "c6": 0
+   },
+   {
+    "t": 1797839282157,
+    "c6": 32
    }
   ],
   "GER40": [
@@ -3989,6 +4022,10 @@
    },
    {
     "t": 1797838287681,
+    "c6": 12
+   },
+   {
+    "t": 1797839282157,
     "c6": 12
    }
   ],
@@ -4940,6 +4977,10 @@
    {
     "t": 1797838287681,
     "c6": 32
+   },
+   {
+    "t": 1797839282157,
+    "c6": 30
    }
   ],
   "AUDUSD": [
@@ -5889,6 +5930,10 @@
    },
    {
     "t": 1797838287681,
+    "c6": 12
+   },
+   {
+    "t": 1797839282157,
     "c6": 12
    }
   ]
