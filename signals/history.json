@@ -4025,7 +4025,7 @@
    "Retour au 50 % (25 637,1)"
   ],
   "fenetre": "ouverture de Francfort",
-  "statut": "ouvert",
+  "statut": "clos",
   "etapes": 1,
   "v": 10,
   "compte": "Alpine 5 000 $",
@@ -4137,6 +4137,10 @@
    }
   ],
   "stop_courant": 25717.5,
-  "kz_be_t": 1797861623980
+  "kz_be_t": 1797861623980,
+  "issue": "break-even",
+  "r": 0,
+  "clos_le": 1797863724040,
+  "kz_libere": 1797863724040
  }
 ]
