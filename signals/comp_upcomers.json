@@ -1,0 +1,378 @@
+{
+ "genere": "2026-12-21T09:30:50.345Z",
+ "jours": 5,
+ "actifs": {
+  "EURUSD": {
+   "unite": "pips",
+   "alpine": {
+    "symbole": "EURUSD",
+    "commission": {
+     "type": "USD par lot",
+     "taux": 2,
+     "min": 0
+    },
+    "swap": {
+     "long": -0.856,
+     "short": 0.119,
+     "triple": 5,
+     "calcul": 0
+    },
+    "lot": 100000,
+    "digits": 5,
+    "spread": {
+     "Londres": {
+      "n": 5198,
+      "med": 0.1,
+      "p90": 0.2
+     },
+     "Asie": {
+      "n": 3640,
+      "med": 0.1,
+      "p90": 0.4
+     },
+     "Nuit": {
+      "n": 468,
+      "med": 0.1,
+      "p90": 5.4
+     },
+     "New York": {
+      "n": 6744,
+      "med": 0.1,
+      "p90": 0.2
+     }
+    }
+   },
+   "upcomers": {
+    "symbole": "EURUSD",
+    "commission": {
+     "type": "USD par lot",
+     "taux": 2.5,
+     "min": 0
+    },
+    "swap": {
+     "long": -8.3,
+     "short": 1,
+     "triple": 3,
+     "calcul": 2
+    },
+    "lot": 100000,
+    "digits": 5,
+    "spread": {
+     "Londres": {
+      "n": 4150,
+      "med": 0.1,
+      "p90": 0.2
+     },
+     "Asie": {
+      "n": 3343,
+      "med": 0.2,
+      "p90": 0.2
+     },
+     "New York": {
+      "n": 5409,
+      "med": 0.1,
+      "p90": 0.2
+     },
+     "Nuit": {
+      "n": 410,
+      "med": 0.2,
+      "p90": 0.7
+     }
+    }
+   },
+   "prix": {
+    "bougies_communes": 4208,
+    "bougies_alpine": 4283,
+    "bougies_upcomers": 4243,
+    "decalage_median": -0.1,
+    "ecart_cloture_med": 0.1,
+    "ecart_cloture_p90": 0.2,
+    "ecart_meches_p90": 0.2,
+    "correlation_m1": 0.9631,
+    "volume_med": {
+     "alpine": 76,
+     "upcomers": 62
+    }
+   }
+  },
+  "BTCUSD": {
+   "unite": "$",
+   "alpine": {
+    "symbole": "BTCUSD",
+    "commission": {
+     "type": "USD par lot",
+     "taux": 0,
+     "min": 0
+    },
+    "swap": {
+     "long": -18055.22,
+     "short": -18055.22,
+     "triple": 0,
+     "calcul": 0
+    },
+    "lot": 1,
+    "digits": 3,
+    "spread": {
+     "Londres": {
+      "n": 23991,
+      "med": 2.29,
+      "p90": 3.49
+     },
+     "Asie": {
+      "n": 30412,
+      "med": 2.4,
+      "p90": 3.6
+     },
+     "Nuit": {
+      "n": 10390,
+      "med": 2.28,
+      "p90": 3.45
+     },
+     "New York": {
+      "n": 30656,
+      "med": 2.48,
+      "p90": 3.82
+     }
+    }
+   },
+   "upcomers": {
+    "symbole": "BTCUSD",
+    "commission": {
+     "type": "% de la valeur",
+     "taux": 0.00002,
+     "min": 0
+    },
+    "swap": {
+     "long": -4088.278,
+     "short": -4088.278,
+     "triple": 0,
+     "calcul": 2
+    },
+    "lot": 1,
+    "digits": 2,
+    "spread": {
+     "Londres": {
+      "n": 5711,
+      "med": 15.1,
+      "p90": 15.1
+     },
+     "Asie": {
+      "n": 6821,
+      "med": 22.64,
+      "p90": 22.8
+     },
+     "Nuit": {
+      "n": 2189,
+      "med": 22.64,
+      "p90": 22.8
+     },
+     "New York": {
+      "n": 9815,
+      "med": 15.1,
+      "p90": 15.1
+     }
+    }
+   },
+   "prix": {
+    "bougies_communes": 7166,
+    "bougies_alpine": 7184,
+    "bougies_upcomers": 7171,
+    "decalage_median": -9,
+    "ecart_cloture_med": 0.4,
+    "ecart_cloture_p90": 4.43,
+    "ecart_meches_p90": 4.67,
+    "correlation_m1": 0.9966,
+    "volume_med": {
+     "alpine": 467,
+     "upcomers": 82
+    }
+   }
+  },
+  "XAUUSD": {
+   "unite": "pips (0,1 $)",
+   "alpine": {
+    "symbole": "XAUUSD",
+    "commission": {
+     "type": "USD par lot",
+     "taux": 2,
+     "min": 0
+    },
+    "swap": {
+     "long": -54.971,
+     "short": 39.485,
+     "triple": 5,
+     "calcul": 0
+    },
+    "lot": 100,
+    "digits": 3,
+    "spread": {
+     "Londres": {
+      "n": 14270,
+      "med": 1.6,
+      "p90": 1.7
+     },
+     "Asie": {
+      "n": 19456,
+      "med": 2,
+      "p90": 2
+     },
+     "Nuit": {
+      "n": 2520,
+      "med": 2,
+      "p90": 2
+     },
+     "New York": {
+      "n": 21795,
+      "med": 1.5,
+      "p90": 1.7
+     }
+    }
+   },
+   "upcomers": {
+    "symbole": "XAUUSD",
+    "commission": {
+     "type": "USD par lot",
+     "taux": 2.5,
+     "min": 0
+    },
+    "swap": {
+     "long": -51.424,
+     "short": -23.3,
+     "triple": 3,
+     "calcul": 2
+    },
+    "lot": 100,
+    "digits": 2,
+    "spread": {
+     "Londres": {
+      "n": 19987,
+      "med": 3.9,
+      "p90": 3.9
+     },
+     "Asie": {
+      "n": 26913,
+      "med": 3.9,
+      "p90": 3.9
+     },
+     "New York": {
+      "n": 30021,
+      "med": 3.9,
+      "p90": 3.9
+     },
+     "Nuit": {
+      "n": 2042,
+      "med": 3.9,
+      "p90": 3.9
+     }
+    }
+   },
+   "prix": {
+    "bougies_communes": 3961,
+    "bougies_alpine": 4141,
+    "bougies_upcomers": 3963,
+    "decalage_median": -0.9,
+    "ecart_cloture_med": 0.4,
+    "ecart_cloture_p90": 1.1,
+    "ecart_meches_p90": 1.1,
+    "correlation_m1": 0.9982,
+    "volume_med": {
+     "alpine": 288,
+     "upcomers": 424
+    }
+   }
+  },
+  "GER40": {
+   "unite": "points",
+   "alpine": {
+    "symbole": "DAXEUR",
+    "commission": {
+     "type": "USD par lot",
+     "taux": 2,
+     "min": 0
+    },
+    "swap": {
+     "long": -41.958,
+     "short": -4.235,
+     "triple": 5,
+     "calcul": 0
+    },
+    "lot": 10,
+    "digits": 2,
+    "spread": {
+     "Londres": {
+      "n": 8727,
+      "med": 0.3,
+      "p90": 0.5
+     },
+     "Asie": {
+      "n": 3509,
+      "med": 0.3,
+      "p90": 0.8
+     },
+     "New York": {
+      "n": 10850,
+      "med": 0.3,
+      "p90": 0.4
+     },
+     "Nuit": {
+      "n": 1431,
+      "med": 3,
+      "p90": 3
+     }
+    }
+   },
+   "upcomers": {
+    "symbole": "GECEUR",
+    "commission": {
+     "type": "USD par million échangé",
+     "taux": 0,
+     "min": 0
+    },
+    "swap": {
+     "long": -378.01,
+     "short": -3.82,
+     "triple": 3,
+     "calcul": 2
+    },
+    "lot": 1,
+    "digits": 2,
+    "spread": {
+     "Londres": {
+      "n": 14220,
+      "med": 1.41,
+      "p90": 8.55
+     },
+     "Asie": {
+      "n": 6958,
+      "med": 8.76,
+      "p90": 8.76
+     },
+     "New York": {
+      "n": 19333,
+      "med": 1.41,
+      "p90": 6.36
+     },
+     "Nuit": {
+      "n": 342,
+      "med": 40.08,
+      "p90": 40.08
+     }
+    }
+   },
+   "prix": {
+    "bougies_communes": 3941,
+    "bougies_alpine": 4062,
+    "bougies_upcomers": 3962,
+    "decalage_median": -6.65,
+    "ecart_cloture_med": 1.81,
+    "ecart_cloture_p90": 11.02,
+    "ecart_meches_p90": 11.03,
+    "correlation_m1": 0.9846,
+    "volume_med": {
+     "alpine": 113,
+     "upcomers": 198
+    }
+   }
+  }
+ }
+}
