@@ -1,18 +1,23 @@
 {
- "le": 1797860787737,
+ "le": 1797863485323,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 1.02,
+   "pic_couverture": 0.9,
    "reference": "7 j",
-   "titres_6h": 18,
+   "titres_6h": 16,
    "titres_24h": 97,
-   "escalade": 35,
-   "apaisement": 1,
-   "ton": 0.57,
+   "escalade": 28,
+   "apaisement": 2,
+   "ton": 0.47,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Hormuz ship attacks reach new weekly record - Yahoo",
+     "source": "Yahoo",
+     "date": "Mon, 21 Dec 2026 14:02:14 GMT"
+    },
     {
      "titre": "Brent Climbs Above $90 as Hormuz Risks Keep Oil Markets Tight - FXEmpire",
      "source": "FXEmpire",
@@ -24,154 +29,86 @@
      "date": "Mon, 21 Dec 2026 13:23:38 GMT"
     },
     {
-     "titre": "Missiles Targeting Saudi Oil Refineries Shot Down, Sources Say - EnergyNow.com",
-     "source": "EnergyNow.com",
-     "date": "Mon, 21 Dec 2026 12:22:23 GMT"
-    },
-    {
-     "titre": "Ukrainian drones destroy fuel tanks at major oil refinery in Russia’s Krasnodar region - The New Voice of Ukraine",
-     "source": "The New Voice of Ukraine",
-     "date": "Mon, 21 Dec 2026 12:22:00 GMT"
+     "titre": "Oil Prices Drop as Investors Weigh Potential Hormuz Deal Between Iran, Gulf States - EnergyNow",
+     "source": "EnergyNow",
+     "date": "Mon, 21 Dec 2026 12:26:07 GMT"
     }
    ],
    "source": "Google News"
   },
   "XAUUSD": {
    "nom": "Or",
-   "niveau": "élevé",
-   "pic_couverture": 2.04,
+   "niveau": "normal",
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 17,
-   "titres_24h": 46,
-   "escalade": 23,
-   "apaisement": 1,
-   "ton": 0.63,
-   "sens_probable": 1,
-   "titres": [
-    {
-     "titre": "Why Iran is seeking to expand its geopolitical reach in Africa - The New Arab",
-     "source": "The New Arab",
-     "date": "Mon, 21 Dec 2026 13:41:15 GMT"
-    },
-    {
-     "titre": "Nuclear stocks rally as AI funding fears ease, Wedbush says - Proactive financial news",
-     "source": "Proactive financial news",
-     "date": "Mon, 21 Dec 2026 13:30:00 GMT"
-    },
-    {
-     "titre": "Here's what could bring Gold back after its sharp correction - FXStreet",
-     "source": "FXStreet",
-     "date": "Mon, 21 Dec 2026 13:21:22 GMT"
-    },
-    {
-     "titre": "The Trouble with Tariffs and What You Can Do About It - AutoTrader.ca",
-     "source": "AutoTrader.ca",
-     "date": "Mon, 21 Dec 2026 12:24:21 GMT"
-    }
-   ],
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
+   "sens_probable": 0,
+   "titres": [],
    "source": "Google News"
   },
   "EURUSD": {
    "nom": "EUR/USD",
-   "niveau": "élevé",
-   "pic_couverture": 1.88,
+   "niveau": "normal",
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 62,
-   "titres_24h": 98,
-   "escalade": 42,
-   "apaisement": 8,
-   "ton": 0.44,
-   "sens_probable": -1,
-   "titres": [
-    {
-     "titre": "Rail traffic resumes on Crimea's Kerch Bridge a day after Ukrainian attack, Russian official says - ABC News - Breaking News, Latest News and Videos",
-     "source": "ABC News - Breaking News, Latest News and Videos",
-     "date": "Mon, 21 Dec 2026 13:35:12 GMT"
-    },
-    {
-     "titre": "Marine Le Pen Would Keep Arming Ukraine, Rules Out New Financial Aid - ClashReport",
-     "source": "ClashReport",
-     "date": "Mon, 21 Dec 2026 13:32:00 GMT"
-    },
-    {
-     "titre": "Serbia seeks probe into blasts: Why is Russia being blamed? - Al Jazeera",
-     "source": "Al Jazeera",
-     "date": "Mon, 21 Dec 2026 13:24:52 GMT"
-    },
-    {
-     "titre": "Russia says unaware of Ukrainian request to extend holiday ceasefires - Anadolu Ajansı",
-     "source": "Anadolu Ajansı",
-     "date": "Mon, 21 Dec 2026 13:21:53 GMT"
-    }
-   ],
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
+   "sens_probable": 0,
+   "titres": [],
    "source": "Google News"
   },
   "GER40": {
    "nom": "DAX",
-   "niveau": "élevé",
-   "pic_couverture": 2.19,
+   "niveau": "normal",
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 20,
-   "titres_24h": 59,
-   "escalade": 9,
-   "apaisement": 1,
-   "ton": 0.24,
-   "sens_probable": -1,
-   "titres": [
-    {
-     "titre": "Germany’s exceptional responsibility for Ukraine - New Eastern Europe",
-     "source": "New Eastern Europe",
-     "date": "Mon, 21 Dec 2026 13:07:16 GMT"
-    },
-    {
-     "titre": "Automatic indexation softens the blow of sudden price rises, study finds - Luxembourg Times",
-     "source": "Luxembourg Times",
-     "date": "Mon, 21 Dec 2026 13:00:00 GMT"
-    },
-    {
-     "titre": "Russia transports its citizens by \"ferries\" after targeting the Crimean Bridge - جريدة القدس",
-     "source": "جريدة القدس",
-     "date": "Mon, 21 Dec 2026 12:45:03 GMT"
-    },
-    {
-     "titre": "NATO’s unusual move against the possibility of war – What is happening? - GlobalInfo.az",
-     "source": "GlobalInfo.az",
-     "date": "Mon, 21 Dec 2026 12:30:19 GMT"
-    }
-   ],
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
+   "sens_probable": 0,
+   "titres": [],
    "source": "Google News"
   },
   "BTCUSD": {
    "nom": "BTC",
-   "niveau": "normal",
-   "pic_couverture": 1.8,
+   "niveau": "élevé",
+   "pic_couverture": 1.83,
    "reference": "7 j",
-   "titres_6h": 42,
+   "titres_6h": 43,
    "titres_24h": 99,
-   "escalade": 12,
+   "escalade": 15,
    "apaisement": 0,
-   "ton": 0.18,
-   "sens_probable": 0,
+   "ton": 0.21,
+   "sens_probable": -1,
    "titres": [
     {
-     "titre": "XRP ETF outflows hit a record $36m in December as XRP slips below 77 cents - www.ig.com",
-     "source": "www.ig.com",
-     "date": "Mon, 21 Dec 2026 13:44:25 GMT"
+     "titre": "EU sanctions Kyrgyzstan's MBank and crypto entities - The Paypers",
+     "source": "The Paypers",
+     "date": "Mon, 21 Dec 2026 14:26:56 GMT"
     },
     {
-     "titre": "Hong Kong Tightens Rules on Crypto Broker Withdrawals - The Defiant",
-     "source": "The Defiant",
-     "date": "Mon, 21 Dec 2026 13:30:30 GMT"
+     "titre": "Bitcoin Buy or Sell Now? Prices Slide Toward 2026 Lows as ETF Outflows Deepen and Investor Fear Grips Market - International Business Times Australia",
+     "source": "International Business Times Australia",
+     "date": "Mon, 21 Dec 2026 14:13:24 GMT"
     },
     {
-     "titre": "NJ crypto ATM ban heads to Sherrill as fraud losses near $18M - NJBIZ",
-     "source": "NJBIZ",
-     "date": "Mon, 21 Dec 2026 13:29:21 GMT"
+     "titre": "Bitcoin ETF short interest hits record high as bearish bets rise - Seeking Alpha",
+     "source": "Seeking Alpha",
+     "date": "Mon, 21 Dec 2026 13:55:20 GMT"
     },
     {
-     "titre": "Crypto Markets Today: Ether ETFs end 11-week outflow run as bitcoin funds lose $902 million - TechBullion",
-     "source": "TechBullion",
-     "date": "Mon, 21 Dec 2026 13:20:00 GMT"
+     "titre": "Hong Kong Tells Brokers to Secure Crypto Withdrawals or Halt Them - Finance Magnates",
+     "source": "Finance Magnates",
+     "date": "Mon, 21 Dec 2026 13:50:00 GMT"
     }
    ],
    "source": "Google News"
@@ -179,15 +116,25 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "extrême",
-   "pic_couverture": 3.84,
+   "pic_couverture": 3.7,
    "reference": "7 j",
-   "titres_6h": 31,
+   "titres_6h": 30,
    "titres_24h": 54,
-   "escalade": 25,
-   "apaisement": 4,
-   "ton": 0.54,
+   "escalade": 23,
+   "apaisement": 6,
+   "ton": 0.45,
    "sens_probable": -1,
    "titres": [
+    {
+     "titre": "How Trump Used Tariffs to Pull India Away from Russian Oil | US–India Interim Trade Deal - The Friday Times",
+     "source": "The Friday Times",
+     "date": "Mon, 21 Dec 2026 14:03:29 GMT"
+    },
+    {
+     "titre": "'Immediately Stop': China Tells US To Stop Threatening Cuba With Force, Lift Sanctions | World News - News18",
+     "source": "News18",
+     "date": "Mon, 21 Dec 2026 13:48:25 GMT"
+    },
     {
      "titre": "China calls US chip export bill illegal sanctions and promises counter-measures - Business Upturn",
      "source": "Business Upturn",
@@ -197,16 +144,6 @@
      "titre": "U.S. tariffs retreat as China posts record goods surplus - Traders Union",
      "source": "Traders Union",
      "date": "Mon, 21 Dec 2026 13:25:57 GMT"
-    },
-    {
-     "titre": "US Sanctions Cuba-Based Firms Over Chinese Solar Imports - TaiyangNews",
-     "source": "TaiyangNews",
-     "date": "Mon, 21 Dec 2026 12:05:30 GMT"
-    },
-    {
-     "titre": "China Threatens Retaliation Over US AI Chip Export Crackdown - The Tech Buzz",
-     "source": "The Tech Buzz",
-     "date": "Mon, 21 Dec 2026 12:04:01 GMT"
     }
    ],
    "source": "Google News"
@@ -214,10 +151,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797256876063,
-    "c6": 0
-   },
    {
     "t": 1797259571200,
     "c6": 24
@@ -1165,13 +1098,13 @@
    {
     "t": 1797860787737,
     "c6": 18
+   },
+   {
+    "t": 1797863485323,
+    "c6": 16
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797256876063,
-    "c6": 22
-   },
    {
     "t": 1797259571200,
     "c6": 0
@@ -2119,13 +2052,13 @@
    {
     "t": 1797860787737,
     "c6": 17
+   },
+   {
+    "t": 1797863485323,
+    "c6": 0
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797256876063,
-    "c6": 72
-   },
    {
     "t": 1797259571200,
     "c6": 75
@@ -3073,13 +3006,13 @@
    {
     "t": 1797860787737,
     "c6": 62
+   },
+   {
+    "t": 1797863485323,
+    "c6": 0
    }
   ],
   "GER40": [
-   {
-    "t": 1797256876063,
-    "c6": 20
-   },
    {
     "t": 1797259571200,
     "c6": 19
@@ -4027,13 +3960,13 @@
    {
     "t": 1797860787737,
     "c6": 20
+   },
+   {
+    "t": 1797863485323,
+    "c6": 0
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797256876063,
-    "c6": 0
-   },
    {
     "t": 1797259571200,
     "c6": 0
@@ -4981,13 +4914,13 @@
    {
     "t": 1797860787737,
     "c6": 42
+   },
+   {
+    "t": 1797863485323,
+    "c6": 43
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797256876063,
-    "c6": 0
-   },
    {
     "t": 1797259571200,
     "c6": 21
@@ -5935,6 +5868,10 @@
    {
     "t": 1797860787737,
     "c6": 31
+   },
+   {
+    "t": 1797863485323,
+    "c6": 30
    }
   ]
  }
