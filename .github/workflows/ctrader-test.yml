@@ -6,7 +6,7 @@ on:
       action:
         description: "Test à lancer"
         type: choice
-        options: [comptes, symboles, ordre_test]
+        options: [comptes, symboles, liste, ordre_test]
         default: comptes
       compte:
         description: "Numéro du compte cTrader (pour symboles et ordre_test)"

@@ -14,6 +14,11 @@ async function tg(text) {
     if (action === 'comptes') {
       const L = await CT.accounts();
       await tg(L.length ? 'Comptes cTrader accessibles avec ce jeton :\n' + L.map(a => `• ${a.ctidTraderAccountId} · login ${a.traderLogin} · ${a.isLive ? 'RÉEL' : 'démo'}${a.brokerTitleShort ? ' · ' + a.brokerTitleShort : ''}`).join('\n') + '\n\nDonne à Claude le numéro du compte démo à utiliser.' : 'Aucun compte accessible avec ce jeton : vérifie que tu as bien coché ton compte démo lors de l\'autorisation.');
+    } else if (action === 'liste') { /* 21/12 : noms de tous les symboles d'un compte (indices, pour trouver le DAX) */
+      if (!compte) return tg('Liste : indique le numéro de compte.');
+      const c = await CT.session(compte, false);
+      try { const L = (await c.send(CT.PT.SYMBOLS, { ctidTraderAccountId: +compte })).symbol || [], n = L.map(s => s.symbolName).filter(Boolean).sort();
+        console.log('[liste]', n.length, 'symboles :', n.join(', ')); } finally { c.close(); }
     } else if (action === 'symboles') {
       if (!compte) return tg('Test symboles : indique le numéro de compte.');
       const c = await CT.session(compte, false), out = [];
