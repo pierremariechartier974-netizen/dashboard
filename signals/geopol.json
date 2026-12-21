@@ -1,5 +1,5 @@
 {
- "le": 1797822092877,
+ "le": 1797824775881,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
@@ -7,26 +7,26 @@
    "pic_couverture": 1.01,
    "reference": "7 j",
    "titres_6h": 18,
-   "titres_24h": 85,
+   "titres_24h": 84,
    "escalade": 21,
-   "apaisement": 2,
-   "ton": 0.47,
+   "apaisement": 1,
+   "ton": 0.5,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Two oil tankers catch fire after hitting sea mines in Strait of Hormuz: Report - Big News Network.com",
-     "source": "Big News Network.com",
-     "date": "Mon, 21 Dec 2026 02:31:00 GMT"
+     "titre": "21 Indian seafarers safe after drone attack on tanker near Iraq: Sonowal - Business Standard",
+     "source": "Business Standard",
+     "date": "Mon, 21 Dec 2026 03:28:13 GMT"
+    },
+    {
+     "titre": "US Says 174 Ships Diverted, Seven Disabled Under Iran Blockade; Oil Prices Rise - Oneindia",
+     "source": "Oneindia",
+     "date": "Mon, 21 Dec 2026 02:33:08 GMT"
     },
     {
      "titre": "Ships hit in Strait of Hormuz, Iran seeks new oil export routes amid US blockade - Iran International",
      "source": "Iran International",
      "date": "Mon, 21 Dec 2026 02:30:02 GMT"
-    },
-    {
-     "titre": "Oil prices rise as West Asia attacks stoke fears over supply disruptions - Business Standard",
-     "source": "Business Standard",
-     "date": "Mon, 21 Dec 2026 02:16:37 GMT"
     },
     {
      "titre": "Oil rises on Middle East attack fears, gold stays flat - NewsBytes",
@@ -39,48 +39,69 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 1.06,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
+   "titres_6h": 9,
+   "titres_24h": 54,
+   "escalade": 8,
    "apaisement": 0,
-   "ton": 0.0,
+   "ton": 0.33,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Diablo 4 Season 16 Attuned Primordial Dust Guide: Best Farming Routes, Drop Rates and Reroll Costs - MMOexp",
+     "source": "MMOexp",
+     "date": "Mon, 21 Dec 2026 03:31:56 GMT"
+    },
+    {
+     "titre": "Iran imported gold at start of conflict in preparation for weathering economic blockade - report - The Jerusalem Post",
+     "source": "The Jerusalem Post",
+     "date": "Mon, 21 Dec 2026 03:19:47 GMT"
+    },
+    {
+     "titre": "Diablo 4 Season 16: War Plans Mythic Seal & Hellfire Torch Farming Guide - MMOexp",
+     "source": "MMOexp",
+     "date": "Mon, 21 Dec 2026 03:13:48 GMT"
+    },
+    {
+     "titre": "Man fights for life after alleged Gympie axe attack - Gold Coast Bulletin",
+     "source": "Gold Coast Bulletin",
+     "date": "Mon, 21 Dec 2026 02:45:07 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.55,
+   "pic_couverture": 0.58,
    "reference": "7 j",
-   "titres_6h": 19,
-   "titres_24h": 90,
-   "escalade": 35,
+   "titres_6h": 20,
+   "titres_24h": 89,
+   "escalade": 33,
    "apaisement": 8,
-   "ton": 0.48,
+   "ton": 0.49,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Russia-Ukraine war: Four killed, 65 injured in Russian strikes on Zaporizhzhia - Mid-Day",
+     "source": "Mid-Day",
+     "date": "Mon, 21 Dec 2026 03:10:00 GMT"
+    },
+    {
+     "titre": "Ukraine Launches Fresh Strikes on Key Crimean Bridge - The New York Times",
+     "source": "The New York Times",
+     "date": "Mon, 21 Dec 2026 02:50:08 GMT"
+    },
+    {
+     "titre": "Foreign Affairs Council: Press remarks by High Representative Kaja Kallas upon arrival - EEAS",
+     "source": "EEAS",
+     "date": "Mon, 21 Dec 2026 02:45:29 GMT"
+    },
     {
      "titre": "Pope Leo XIV urges Russia, Ukraine to honor holiday ceasefires - The Kyiv Independent",
      "source": "The Kyiv Independent",
      "date": "Mon, 21 Dec 2026 02:25:42 GMT"
-    },
-    {
-     "titre": "Pope welcomes Christmas initiatives of Cuba prisoner release and Russia ceasefire in Ukraine - Butler Eagle",
-     "source": "Butler Eagle",
-     "date": "Mon, 21 Dec 2026 02:13:58 GMT"
-    },
-    {
-     "titre": "Europe \"On the Brink of War\" as Ukraine and Russia Reach \"Stalemate\" - News Radio 1200 WOAI",
-     "source": "News Radio 1200 WOAI",
-     "date": "Mon, 21 Dec 2026 02:13:00 GMT"
-    },
-    {
-     "titre": "Russia-Ukraine war: Kyiv claims to have halted all railway traffic to Crimea after hitting Putin's bridge - The Times of India",
-     "source": "The Times of India",
-     "date": "Mon, 21 Dec 2026 01:56:00 GMT"
     }
    ],
    "source": "Google News"
@@ -88,13 +109,13 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.84,
+   "pic_couverture": 0.62,
    "reference": "7 j",
-   "titres_6h": 8,
+   "titres_6h": 6,
    "titres_24h": 54,
-   "escalade": 8,
+   "escalade": 7,
    "apaisement": 2,
-   "ton": 0.23,
+   "ton": 0.22,
    "sens_probable": 0,
    "titres": [
     {
@@ -113,9 +134,9 @@
      "date": "Mon, 21 Dec 2026 00:31:00 GMT"
     },
     {
-     "titre": "Europe’s economic crisis: beyond the numbers, the question of the model - Nuovo Giornale Nazionale",
-     "source": "Nuovo Giornale Nazionale",
-     "date": "Sun, 20 Dec 2026 23:21:05 GMT"
+     "titre": "Europe’s Automotive Industry Between Chinese Competition and EU Industrial Policy - Intereconomics | Review of European Economic Policy",
+     "source": "Intereconomics | Review of European Economic Policy",
+     "date": "Sun, 20 Dec 2026 23:12:03 GMT"
     }
    ],
    "source": "Google News"
@@ -123,19 +144,24 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.64,
+   "pic_couverture": 0.69,
    "reference": "7 j",
-   "titres_6h": 15,
-   "titres_24h": 77,
-   "escalade": 4,
-   "apaisement": 3,
-   "ton": 0.03,
+   "titres_6h": 16,
+   "titres_24h": 76,
+   "escalade": 5,
+   "apaisement": 2,
+   "ton": 0.08,
    "sens_probable": 0,
    "titres": [
     {
      "titre": "Bitcoin Mining by Satellite: U.S. Inventor’s Patent Application Published; Concept Envisions Mining With Up to 25 kW of Solar Power and Running a Full Node on a Satellite - WEEX",
      "source": "WEEX",
      "date": "Mon, 21 Dec 2026 02:21:47 GMT"
+    },
+    {
+     "titre": "Kyrgyzstan moves against crypto firms accused of helping Russia evade EU sanctions - Ukrinform",
+     "source": "Ukrinform",
+     "date": "Mon, 21 Dec 2026 01:33:00 GMT"
     },
     {
      "titre": "SEC, CFTC get 4 new commissioners as crypto rules evolve - Tech in Asia",
@@ -146,11 +172,6 @@
      "titre": "Hyperliquid Crypto Blocks KuCoin-Linked Wallets After EU Sanctions - CryptoRank",
      "source": "CryptoRank",
      "date": "Mon, 21 Dec 2026 00:43:32 GMT"
-    },
-    {
-     "titre": "Bitcoin Falls Back Below $46,500 as Quantum Fears Cloud Santa Rally Prospects - Businesskorea",
-     "source": "Businesskorea",
-     "date": "Mon, 21 Dec 2026 00:41:11 GMT"
     }
    ],
    "source": "Google News"
@@ -158,15 +179,20 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 1.31,
+   "pic_couverture": 1.43,
    "reference": "7 j",
-   "titres_6h": 11,
-   "titres_24h": 58,
-   "escalade": 9,
-   "apaisement": 4,
-   "ton": 0.23,
+   "titres_6h": 12,
+   "titres_24h": 59,
+   "escalade": 10,
+   "apaisement": 3,
+   "ton": 0.32,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Araghchi vows Iran will not bow to US sanctions - Daily Times Of Bangladesh",
+     "source": "Daily Times Of Bangladesh",
+     "date": "Mon, 21 Dec 2026 03:38:36 GMT"
+    },
     {
      "titre": "Feistier US, leadership worries cloud Xi's 2027 - France 24",
      "source": "France 24",
@@ -181,11 +207,6 @@
      "titre": "Canada imposes 25% tariffs on products made from Russian steel, aluminum - Shanghai Metals Market",
      "source": "Shanghai Metals Market",
      "date": "Mon, 21 Dec 2026 02:09:00 GMT"
-    },
-    {
-     "titre": "Congress passes bill to investigate China’s alleged organ harvesting - Baptist News Global",
-     "source": "Baptist News Global",
-     "date": "Mon, 21 Dec 2026 01:57:06 GMT"
     }
    ],
    "source": "Google News"
@@ -193,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797219667842,
-    "c6": 10
-   },
    {
     "t": 1797222374990,
     "c6": 16
@@ -1144,13 +1161,13 @@
    {
     "t": 1797822092877,
     "c6": 18
+   },
+   {
+    "t": 1797824775881,
+    "c6": 18
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797219667842,
-    "c6": 10
-   },
    {
     "t": 1797222374990,
     "c6": 10
@@ -2098,13 +2115,13 @@
    {
     "t": 1797822092877,
     "c6": 0
+   },
+   {
+    "t": 1797824775881,
+    "c6": 9
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797219667842,
-    "c6": 29
-   },
    {
     "t": 1797222374990,
     "c6": 30
@@ -3052,13 +3069,13 @@
    {
     "t": 1797822092877,
     "c6": 19
+   },
+   {
+    "t": 1797824775881,
+    "c6": 20
    }
   ],
   "GER40": [
-   {
-    "t": 1797219667842,
-    "c6": 8
-   },
    {
     "t": 1797222374990,
     "c6": 9
@@ -4006,13 +4023,13 @@
    {
     "t": 1797822092877,
     "c6": 8
+   },
+   {
+    "t": 1797824775881,
+    "c6": 6
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797219667842,
-    "c6": 14
-   },
    {
     "t": 1797222374990,
     "c6": 13
@@ -4960,13 +4977,13 @@
    {
     "t": 1797822092877,
     "c6": 15
+   },
+   {
+    "t": 1797824775881,
+    "c6": 16
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797219667842,
-    "c6": 11
-   },
    {
     "t": 1797222374990,
     "c6": 11
@@ -5914,6 +5931,10 @@
    {
     "t": 1797822092877,
     "c6": 11
+   },
+   {
+    "t": 1797824775881,
+    "c6": 12
    }
   ]
  }
