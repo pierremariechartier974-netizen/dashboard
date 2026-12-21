@@ -31,7 +31,8 @@
      "tp": 3612.41,
      "dealId": "00000000-7c17-cb06-04a5-00050055311e",
      "niveau": 3633.5,
-     "garanti": true
+     "garanti": true,
+     "stop": 3632.43
     },
     {
      "nom": "libre",
@@ -41,12 +42,12 @@
      "dealId": "00000000-7c17-cb4a-04a5-00050055311e",
      "niveau": 3633.34,
      "garanti": true,
-     "stop": 3633.13
+     "stop": 3632.43
     }
    ],
-   "be": false,
+   "be": 3632.43,
    "tp5": false,
-   "maxFav": 0.9430740037950285,
+   "maxFav": 1.2201138519923789,
    "zone": {
     "type": "supply",
     "tf": "M15",
@@ -90,7 +91,7 @@
   "M15|3630.72|3637.27": 1797864661784
  },
  "derniere_entree": 1797864661784,
- "derniere_bougie": 1797864720000,
+ "derniere_bougie": 1797864780000,
  "annonce_demarrage": 1797270835903,
  "diag": [
   {
@@ -3655,6 +3656,12 @@
    "t": 1797864720000,
    "sens": "VENTE",
    "e": 3632.91,
+   "raison": "zone déjà jouée"
+  },
+  {
+   "t": 1797864780000,
+   "sens": "VENTE",
+   "e": 3629.56,
    "raison": "zone déjà jouée"
   }
  ]
