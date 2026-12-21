@@ -529,5 +529,21 @@
  "_obstacle_test_demo": "15/12 (demande de Pierre) : trades avec obstacle majeur avant 2R pris sur la démo « Account » seulement (jamais Alpine) pour mesurer l'impact ; bilan chaque samedi",
  "sortie_retournement": "16/12 : après +1R, rejet M15 confirmé sur une zone SDO opposée → fermeture du reste (backtest 2 ans : démo +47,1 → +48,3 %, creux −8,9 → −8,0 % ; Alpine +31,8 → +33,3 %) ; cassure M15 et stagnation 12 h testées et rejetées",
  "risque_ouvert_max_pct": 3,
- "_risque_ouvert": "17/12 (Pierre) : 2e entrée sur une zone déjà en position à 0,5 % ; pas de 3e ; plus de nouveau trade si le risque ouvert (trades pas encore au break-even) dépasse 3 % ; limite de perte du jour 2,5 % démo, 3 % Alpine"
+ "_risque_ouvert": "17/12 (Pierre) : 2e entrée sur une zone déjà en position à 0,5 % ; pas de 3e ; plus de nouveau trade si le risque ouvert (trades pas encore au break-even) dépasse 3 % ; limite de perte du jour 2,5 % démo, 3 % Alpine",
+ "obstacle_alpine": {
+  "actifs": [
+   "XAUUSD",
+   "BTCUSD"
+  ],
+  "risque_facteur": 0.5,
+  "_note": "21/12 (Pierre) : trades avec obstacle majeur avant 2R débloqués sur Alpine à demi-risque, gestion Alpine 1R25 (backtest 2 ans, 3 décalages : or +5,5R / 43, BTC +58,8R / 108 ; meilleure que TP1 avant l'obstacle ou BE après l'obstacle). EUR/USD exclu (−1,6R, 2e année −9,9R)"
+ },
+ "reprise_obstacle": {
+  "actifs": [
+   "XAUUSD"
+  ],
+  "risque_facteur": 0.5,
+  "fenetre_h": 24,
+  "_note": "21/12 (Pierre) : après un trade avec obstacle, si le prix touche l'obstacle puis revient sur l'entrée d'origine (stop pas touché, ≤ 24 h) → reprise sur Alpine au prix d'entrée, stop d'origine, demi-risque, gestion 1R25 (backtest : or +13,6R / 21, +0,65R par trade, positif les deux années ; entrée Fibonacci 0,618 moins bonne : +7,6R)"
+ }
 }

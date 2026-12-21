@@ -229,6 +229,32 @@ function canauxIdees(msgs) {
   }
 }
 
+/* ---------- 21/12 (Pierre) : reprise sur Alpine après un obstacle ----------
+   Trade confirmé avec un obstacle majeur avant 2R (rec.obstacle_test) : le prix touche l'obstacle, puis revient sur l'entrée d'origine sans avoir touché
+   le stop, dans les 24 h après le contact → ordre sur Alpine au marché, stop d'origine, demi-risque, gestion Alpine 1R25. Une seule fois par trade ;
+   si le retour sur l'entrée date de plus de 10 min (scan manqué), pas de rattrapage. */
+async function repriseObstacle(msgs, CTX) {
+  let C = null; try { C = JSON.parse(fs.readFileSync(path.join(DIR, 'rules.json'), 'utf8')).reprise_obstacle; } catch (e) { } if (!C) return;
+  for (const h of hist) {
+    if (!h.obstacle_test || h.reprise || !(C.actifs || []).includes(h.symbole) || now - h.t > ((C.fenetre_h || 24) + 72) * 36e5) continue;
+    const A = IN.actifs && IN.actifs[h.symbole]; if (!A || !A.m5) continue;
+    const dir = h.sens === 'ACHAT' ? 1 : -1, sl0 = h.stop_initial ?? h.stop, ob = h.obstacle_test.p, B = toBars(A.m5).filter(b => b.t >= h.t);
+    const stopTouche = b => dir > 0 ? b.l <= sl0 : b.h >= sl0;
+    let iT = -1; for (let i = 0; i < B.length; i++) { if (stopTouche(B[i])) { h.reprise = 'stop touché avant l\'obstacle'; break; } if (dir > 0 ? B[i].h >= ob : B[i].l <= ob) { iT = i; break; } }
+    if (iT < 0) continue;
+    for (let i = iT + 1; i < B.length; i++) { const b = B[i];
+      if (b.t > B[iT].t + (C.fenetre_h || 24) * 36e5) { h.reprise = 'pas de retour sur l\'entrée en 24 h'; break; }
+      if (stopTouche(b)) { h.reprise = 'stop touché'; break; }
+      if (dir > 0 ? b.l <= h.entree : b.h >= h.entree) {
+        if (now - b.t > 15 * 6e4) { h.reprise = 'retour sur l\'entrée manqué (scan en retard)'; break; }
+        h.reprise = 'déclenchée'; h.reprise_t = now;
+        const sig = { ...h, cle: h.cle + '|reprise', t: now, risque_facteur: Math.min(h.risque_facteur || 1, C.risque_facteur || 0.5), obstacle_test: undefined, reprise_de: h.t };
+        const L = await CTX.executer(sig, { e: h.entree, sl: sl0, tp1: h.tp1, tp2: h.tp2, tp3: h.tp3 || h.tp2 });
+        msgs.push(`🔁 Reprise après obstacle · ${CFG[h.symbole] ? CFG[h.symbole].name : h.symbole} ${h.sens} : l'obstacle ${h.obstacle_test.n} (${fmt(ob, A.decimales)}) a été touché et le prix est revenu sur l'entrée ${fmt(h.entree, A.decimales)} sans toucher le stop. Reprise sur Alpine à demi-risque, stop d'origine ${fmt(sl0, A.decimales)}.` + (L.length ? '\n' + L.join('\n') : '\nAucun ordre passé (garde-fous du compte).'));
+        break; } }
+  }
+}
+
 /* ---------- surveillance des positions ouvertes À LA MAIN sur les comptes cTrader (Alpine) ----------
    Alertes une seule fois par sujet : position détectée (lecture SDO), stop absent (stop de secours au bout de 10 min),
    risque > 1,2 %, paliers 1R / 1,5R / 2R, annonce forte proche (règle des ±5 min), limite du jour proche, canal qui contredit. */
@@ -581,6 +607,7 @@ async function modeTV() {
     for (const s of moves) for (const l of await CTX.deplacer(s.cle, s.t, s.stop_courant, !!s.tp1_pris, !!s.tp2_pris)) msgs.push(`${CFG[s.symbole].name} ${s.sens} · ${l}`);
     for (const s of hist.filter(x => x.gestion === 'suivi' && x.statut === 'clos' && x.clos_le > now - 864e5)) for (const l of await CTX.fermer(s.cle, s.t)) msgs.push(`${CFG[s.symbole] ? CFG[s.symbole].name : s.symbole} ${s.sens} clôturé au suivi (${s.issue}) · ${l}`);
     const CURS = Object.fromEntries(Object.entries(CFG).map(([k, v]) => [k, v.curs]));
+    try { await repriseObstacle(msgs, CTX); } catch (e) { console.error('[reprise obstacle]', e.message); }
     try { await surveillerManuelles(msgs); } catch (e) { console.error('[positions manuelles]', e.message); }
     fs.writeFileSync(ETAT_F, JSON.stringify(ETAT)); /* 21/12 : les alertes des positions manuelles sont mémorisées (avant, l'état était écrit AVANT cette surveillance → le même message repartait à chaque scan) */
     for (const l of await CTX.controles((IN.annonces || []).filter(e => e.imp === 'High').map(e => ({ t: e.t, cur: e.cur })), CURS, now)) msgs.push('🏦 ' + l);
