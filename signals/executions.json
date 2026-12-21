@@ -536,7 +536,16 @@
   "risque": 472.83,
   "devise": "USD",
   "solde": 48184.98,
-  "notes": []
+  "notes": [],
+  "stop_actuel": 3663.72,
+  "be": 1797861647284,
+  "be_couts": {
+   "lvl": 3663.72,
+   "spread": 0.5,
+   "prime": 0,
+   "nuits": 0,
+   "frais_nuit": 0
+  }
  },
  {
   "cle": "2026-12-21|francfort|GER40",
@@ -563,6 +572,15 @@
   "risque": 466.27,
   "devise": "USD",
   "solde": 48555.18,
-  "notes": []
+  "notes": [],
+  "stop_actuel": 25716.6,
+  "be": 1797861647943,
+  "be_couts": {
+   "lvl": 25716.6,
+   "spread": 1.8000000000029104,
+   "prime": 0,
+   "nuits": 0,
+   "frais_nuit": 0
+  }
  }
 ]

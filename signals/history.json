@@ -3895,7 +3895,7 @@
    "m5": true
   },
   "statut": "ouvert",
-  "etapes": 0,
+  "etapes": 1,
   "stop_initial": 3720.7,
   "tp1_pris": false,
   "tp2_pris": false,
@@ -3916,7 +3916,8 @@
     "tf": "H1"
    }
   ],
-  "stop_courant": 3720.7
+  "stop_courant": 3663.47,
+  "kz_be_t": 1797861623980
  },
  {
   "cle": "EURUSD|-1|1.06785",
@@ -4025,7 +4026,7 @@
   ],
   "fenetre": "ouverture de Francfort",
   "statut": "ouvert",
-  "etapes": 0,
+  "etapes": 1,
   "v": 10,
   "compte": "Alpine 5 000 $",
   "usd": 50,
@@ -4135,6 +4136,7 @@
     "tf": "H1"
    }
   ],
-  "stop_courant": 25582.3
+  "stop_courant": 25717.5,
+  "kz_be_t": 1797861623980
  }
 ]
