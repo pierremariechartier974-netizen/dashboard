@@ -47,7 +47,7 @@
    ],
    "be": 3632.43,
    "tp5": false,
-   "maxFav": 3.0721062618595933,
+   "maxFav": 3.774193548387073,
    "zone": {
     "type": "supply",
     "tf": "M15",
@@ -92,7 +92,7 @@
   "M15|3630.72|3637.27": 1797864661784
  },
  "derniere_entree": 1797864661784,
- "derniere_bougie": 1797865260000,
+ "derniere_bougie": 1797879240000,
  "annonce_demarrage": 1797270835903,
  "diag": [
   {
@@ -3700,6 +3700,528 @@
    "sens": "VENTE",
    "e": 3619.57,
    "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (3 unité(s) de temps)"
+  },
+  {
+   "t": 1797865320000,
+   "sens": "VENTE",
+   "e": 3617.47,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (3 unité(s) de temps)"
+  },
+  {
+   "t": 1797865500000,
+   "sens": "ACHAT",
+   "e": 3619.64,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (2 unité(s) de temps)"
+  },
+  {
+   "t": 1797865560000,
+   "sens": "ACHAT",
+   "e": 3620.57,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (2 unité(s) de temps)"
+  },
+  {
+   "t": 1797865800000,
+   "sens": "ACHAT",
+   "e": 3621.23,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (2 unité(s) de temps)"
+  },
+  {
+   "t": 1797866100000,
+   "sens": "VENTE",
+   "e": 3620.06,
+   "raison": "aucune zone sur le plus haut / bas des 10 min"
+  },
+  {
+   "t": 1797866160000,
+   "sens": "ACHAT",
+   "e": 3621.75,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (2 unité(s) de temps)"
+  },
+  {
+   "t": 1797866220000,
+   "sens": "ACHAT",
+   "e": 3623.88,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (2 unité(s) de temps)"
+  },
+  {
+   "t": 1797866340000,
+   "sens": "VENTE",
+   "e": 3621.51,
+   "raison": "aucune zone sur le plus haut / bas des 10 min"
+  },
+  {
+   "t": 1797866400000,
+   "sens": "VENTE",
+   "e": 3619.28,
+   "raison": "aucune zone sur le plus haut / bas des 10 min"
+  },
+  {
+   "t": 1797866520000,
+   "sens": "VENTE",
+   "e": 3618.86,
+   "raison": "aucune zone sur le plus haut / bas des 10 min"
+  },
+  {
+   "t": 1797866580000,
+   "sens": "VENTE",
+   "e": 3618.58,
+   "raison": "aucune zone sur le plus haut / bas des 10 min"
+  },
+  {
+   "t": 1797866640000,
+   "sens": "VENTE",
+   "e": 3617.62,
+   "raison": "aucune zone sur le plus haut / bas des 10 min"
+  },
+  {
+   "t": 1797866880000,
+   "sens": "VENTE",
+   "e": 3617.88,
+   "raison": "aucune zone sur le plus haut / bas des 10 min"
+  },
+  {
+   "t": 1797866940000,
+   "sens": "VENTE",
+   "e": 3617.47,
+   "raison": "aucune zone sur le plus haut / bas des 10 min"
+  },
+  {
+   "t": 1797867060000,
+   "sens": "ACHAT",
+   "e": 3618.97,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (2 unité(s) de temps)"
+  },
+  {
+   "t": 1797867180000,
+   "sens": "ACHAT",
+   "e": 3621.33,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (2 unité(s) de temps)"
+  },
+  {
+   "t": 1797867360000,
+   "sens": "VENTE",
+   "e": 3619.24,
+   "raison": "aucune zone sur le plus haut / bas des 10 min"
+  },
+  {
+   "t": 1797867420000,
+   "sens": "VENTE",
+   "e": 3618.53,
+   "raison": "aucune zone sur le plus haut / bas des 10 min"
+  },
+  {
+   "t": 1797867480000,
+   "sens": "ACHAT",
+   "e": 3620.21,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (2 unité(s) de temps)"
+  },
+  {
+   "t": 1797867540000,
+   "sens": "VENTE",
+   "e": 3617.85,
+   "raison": "aucune zone sur le plus haut / bas des 10 min"
+  },
+  {
+   "t": 1797867660000,
+   "sens": "ACHAT",
+   "e": 3620.3,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (2 unité(s) de temps)"
+  },
+  {
+   "t": 1797867720000,
+   "sens": "ACHAT",
+   "e": 3621.99,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (2 unité(s) de temps)"
+  },
+  {
+   "t": 1797867780000,
+   "sens": "ACHAT",
+   "e": 3622.84,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (2 unité(s) de temps)"
+  },
+  {
+   "t": 1797867840000,
+   "sens": "ACHAT",
+   "e": 3623.97,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (2 unité(s) de temps)"
+  },
+  {
+   "t": 1797868080000,
+   "sens": "VENTE",
+   "e": 3622.74,
+   "raison": "aucune zone sur le plus haut / bas des 10 min"
+  },
+  {
+   "t": 1797868320000,
+   "sens": "ACHAT",
+   "e": 3626.75,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (2 unité(s) de temps)"
+  },
+  {
+   "t": 1797868380000,
+   "sens": "ACHAT",
+   "e": 3627.07,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (2 unité(s) de temps)"
+  },
+  {
+   "t": 1797868500000,
+   "sens": "ACHAT",
+   "e": 3628.68,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (2 unité(s) de temps)"
+  },
+  {
+   "t": 1797868620000,
+   "sens": "ACHAT",
+   "e": 3629.97,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (2 unité(s) de temps)"
+  },
+  {
+   "t": 1797868800000,
+   "sens": "VENTE",
+   "e": 3628.98,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (2 unité(s) de temps)"
+  },
+  {
+   "t": 1797868860000,
+   "sens": "VENTE",
+   "e": 3627.71,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (2 unité(s) de temps)"
+  },
+  {
+   "t": 1797869040000,
+   "sens": "VENTE",
+   "e": 3627.14,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (2 unité(s) de temps)"
+  },
+  {
+   "t": 1797869160000,
+   "sens": "VENTE",
+   "e": 3626.38,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (2 unité(s) de temps)"
+  },
+  {
+   "t": 1797869220000,
+   "sens": "ACHAT",
+   "e": 3628.8,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (2 unité(s) de temps)"
+  },
+  {
+   "t": 1797869400000,
+   "sens": "ACHAT",
+   "e": 3629.93,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (2 unité(s) de temps)"
+  },
+  {
+   "t": 1797869700000,
+   "sens": "VENTE",
+   "e": 3628.06,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (2 unité(s) de temps)"
+  },
+  {
+   "t": 1797869760000,
+   "sens": "VENTE",
+   "e": 3627.59,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (2 unité(s) de temps)"
+  },
+  {
+   "t": 1797869820000,
+   "sens": "VENTE",
+   "e": 3626.87,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (2 unité(s) de temps)"
+  },
+  {
+   "t": 1797869940000,
+   "sens": "ACHAT",
+   "e": 3627.88,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (2 unité(s) de temps)"
+  },
+  {
+   "t": 1797870180000,
+   "sens": "ACHAT",
+   "e": 3629.03,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (2 unité(s) de temps)"
+  },
+  {
+   "t": 1797870240000,
+   "sens": "VENTE",
+   "e": 3626.94,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (2 unité(s) de temps)"
+  },
+  {
+   "t": 1797870360000,
+   "sens": "VENTE",
+   "e": 3625.4,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (2 unité(s) de temps)"
+  },
+  {
+   "t": 1797870480000,
+   "sens": "ACHAT",
+   "e": 3626.13,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (2 unité(s) de temps)"
+  },
+  {
+   "t": 1797870540000,
+   "sens": "ACHAT",
+   "e": 3627.85,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (2 unité(s) de temps)"
+  },
+  {
+   "t": 1797870780000,
+   "sens": "VENTE",
+   "e": 3626.24,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (2 unité(s) de temps)"
+  },
+  {
+   "t": 1797871020000,
+   "sens": "ACHAT",
+   "e": 3627.12,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (2 unité(s) de temps)"
+  },
+  {
+   "t": 1797871200000,
+   "sens": "VENTE",
+   "e": 3626.24,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (1 unité(s) de temps)"
+  },
+  {
+   "t": 1797871320000,
+   "sens": "VENTE",
+   "e": 3626.1,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (1 unité(s) de temps)"
+  },
+  {
+   "t": 1797871380000,
+   "sens": "VENTE",
+   "e": 3625.78,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (1 unité(s) de temps)"
+  },
+  {
+   "t": 1797871500000,
+   "sens": "ACHAT",
+   "e": 3627.44,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (2 unité(s) de temps)"
+  },
+  {
+   "t": 1797871620000,
+   "sens": "VENTE",
+   "e": 3626.42,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (1 unité(s) de temps)"
+  },
+  {
+   "t": 1797871680000,
+   "sens": "VENTE",
+   "e": 3626.14,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (1 unité(s) de temps)"
+  },
+  {
+   "t": 1797871860000,
+   "sens": "ACHAT",
+   "e": 3626.93,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (2 unité(s) de temps)"
+  },
+  {
+   "t": 1797871980000,
+   "sens": "VENTE",
+   "e": 3626,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (1 unité(s) de temps)"
+  },
+  {
+   "t": 1797872100000,
+   "sens": "ACHAT",
+   "e": 3627.54,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (2 unité(s) de temps)"
+  },
+  {
+   "t": 1797872220000,
+   "sens": "VENTE",
+   "e": 3627.36,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (1 unité(s) de temps)"
+  },
+  {
+   "t": 1797872340000,
+   "sens": "VENTE",
+   "e": 3626.97,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (1 unité(s) de temps)"
+  },
+  {
+   "t": 1797872460000,
+   "sens": "VENTE",
+   "e": 3625.82,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (1 unité(s) de temps)"
+  },
+  {
+   "t": 1797872640000,
+   "sens": "VENTE",
+   "e": 3624.64,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (1 unité(s) de temps)"
+  },
+  {
+   "t": 1797872820000,
+   "sens": "ACHAT",
+   "e": 3625.02,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (2 unité(s) de temps)"
+  },
+  {
+   "t": 1797872940000,
+   "sens": "VENTE",
+   "e": 3621.46,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (2 unité(s) de temps)"
+  },
+  {
+   "t": 1797873240000,
+   "sens": "ACHAT",
+   "e": 3621.8,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (2 unité(s) de temps)"
+  },
+  {
+   "t": 1797873300000,
+   "sens": "ACHAT",
+   "e": 3622.12,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (2 unité(s) de temps)"
+  },
+  {
+   "t": 1797873420000,
+   "sens": "ACHAT",
+   "e": 3622.96,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (2 unité(s) de temps)"
+  },
+  {
+   "t": 1797873480000,
+   "sens": "ACHAT",
+   "e": 3622.96,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (2 unité(s) de temps)"
+  },
+  {
+   "t": 1797873540000,
+   "sens": "VENTE",
+   "e": 3622.19,
+   "raison": "aucune zone sur le plus haut / bas des 10 min"
+  },
+  {
+   "t": 1797873600000,
+   "sens": "VENTE",
+   "e": 3621.8,
+   "raison": "aucune zone sur le plus haut / bas des 10 min"
+  },
+  {
+   "t": 1797873660000,
+   "sens": "ACHAT",
+   "e": 3622.62,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (2 unité(s) de temps)"
+  },
+  {
+   "t": 1797873720000,
+   "sens": "ACHAT",
+   "e": 3622.79,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (2 unité(s) de temps)"
+  },
+  {
+   "t": 1797873840000,
+   "sens": "VENTE",
+   "e": 3621.55,
+   "raison": "aucune zone sur le plus haut / bas des 10 min"
+  },
+  {
+   "t": 1797873900000,
+   "sens": "VENTE",
+   "e": 3621.1,
+   "raison": "aucune zone sur le plus haut / bas des 10 min"
+  },
+  {
+   "t": 1797874020000,
+   "sens": "VENTE",
+   "e": 3620.33,
+   "raison": "aucune zone sur le plus haut / bas des 10 min"
+  },
+  {
+   "t": 1797874080000,
+   "sens": "VENTE",
+   "e": 3620.06,
+   "raison": "aucune zone sur le plus haut / bas des 10 min"
+  },
+  {
+   "t": 1797874380000,
+   "sens": "ACHAT",
+   "e": 3621.52,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (2 unité(s) de temps)"
+  },
+  {
+   "t": 1797874440000,
+   "sens": "VENTE",
+   "e": 3620.54,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (1 unité(s) de temps)"
+  },
+  {
+   "t": 1797874560000,
+   "sens": "ACHAT",
+   "e": 3622.18,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (2 unité(s) de temps)"
+  },
+  {
+   "t": 1797874620000,
+   "sens": "ACHAT",
+   "e": 3622.33,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (2 unité(s) de temps)"
+  },
+  {
+   "t": 1797874680000,
+   "sens": "ACHAT",
+   "e": 3623.23,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (2 unité(s) de temps)"
+  },
+  {
+   "t": 1797874740000,
+   "sens": "ACHAT",
+   "e": 3624.21,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (2 unité(s) de temps)"
+  },
+  {
+   "t": 1797875040000,
+   "sens": "VENTE",
+   "e": 3623.83,
+   "raison": "aucune zone sur le plus haut / bas des 10 min"
+  },
+  {
+   "t": 1797875340000,
+   "sens": "VENTE",
+   "e": 3622.82,
+   "raison": "aucune zone sur le plus haut / bas des 10 min"
+  },
+  {
+   "t": 1797875400000,
+   "sens": "VENTE",
+   "e": 3622.38,
+   "raison": "aucune zone sur le plus haut / bas des 10 min"
+  },
+  {
+   "t": 1797875520000,
+   "sens": "ACHAT",
+   "e": 3622.88,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (2 unité(s) de temps)"
+  },
+  {
+   "t": 1797875640000,
+   "sens": "ACHAT",
+   "e": 3623.7,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (2 unité(s) de temps)"
+  },
+  {
+   "t": 1797875700000,
+   "sens": "VENTE",
+   "e": 3622.7,
+   "raison": "aucune zone sur le plus haut / bas des 10 min"
+  },
+  {
+   "t": 1797875820000,
+   "sens": "ACHAT",
+   "e": 3623.07,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (2 unité(s) de temps)"
+  },
+  {
+   "t": 1797875880000,
+   "sens": "VENTE",
+   "e": 3621.71,
+   "raison": "aucune zone sur le plus haut / bas des 10 min"
   }
  ]
 }
