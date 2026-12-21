@@ -1,5 +1,67 @@
 {
- "ouverts": [],
+ "ouverts": [
+  {
+   "id": "1797846240000|VENTE",
+   "t": 1797846305102,
+   "sens": "VENTE",
+   "dir": -1,
+   "e": 3649.51,
+   "sl": 3654.63,
+   "r1": 3644.01,
+   "r5": 3630.2,
+   "tp2R": 3.6,
+   "mur": null,
+   "fin": 1797875105102,
+   "jambes": [
+    {
+     "nom": "1R",
+     "part": 0.2,
+     "taille": 17.22,
+     "tp": 3644.01,
+     "dealId": "00000000-7c16-0d15-04a5-00050055311e",
+     "niveau": 3649.51,
+     "garanti": true
+    },
+    {
+     "nom": "5R",
+     "part": 0.5,
+     "taille": 43.06,
+     "tp": 3630.2,
+     "dealId": "00000000-7c16-0d28-04a5-00050055311e",
+     "niveau": 3649.53,
+     "garanti": true
+    },
+    {
+     "nom": "libre",
+     "part": 0.30000000000000004,
+     "taille": 25.84,
+     "tp": null,
+     "dealId": "00000000-7c16-0d37-04a5-00050055311e",
+     "niveau": 3649.07,
+     "garanti": true
+    }
+   ],
+   "be": false,
+   "tp5": false,
+   "maxFav": 0,
+   "zone": {
+    "type": "supply",
+    "tf": "M15",
+    "lo": 3650.93,
+    "hi": 3654.43,
+    "ne": 1797841800000,
+    "bos": 994,
+    "touch": null,
+    "casse": null,
+    "maxAge": 1798101000000
+   },
+   "nconf": 3,
+   "risque": 457.33,
+   "taille": 86.12,
+   "spread": 0.5,
+   "R": 5.31
+  }
+ ],
  "zones_prises": {
   "M15|3698.27|3705.94": 1797336005900,
   "M15|3668.07|3677.49": 1797343567694,
@@ -17,10 +79,11 @@
   "M15|3655.54|3663.25": 1797586400204,
   "M15|3647.19|3652.11": 1797600247211,
   "M15|3656.03|3659.61": 1797616150897,
-  "M15|3647.02|3654.22": 1797843365710
+  "M15|3647.02|3654.22": 1797843365710,
+  "M15|3650.93|3654.43": 1797846305102
  },
- "derniere_entree": 1797843365710,
- "derniere_bougie": 1797845940000,
+ "derniere_entree": 1797846305102,
+ "derniere_bougie": 1797846240000,
  "annonce_demarrage": 1797270835903,
  "diag": [
   {
@@ -2715,6 +2778,18 @@
    "t": 1797845820000,
    "sens": "ACHAT",
    "e": 3647.45,
+   "raison": "aucune zone sur le plus haut / bas des 10 min"
+  },
+  {
+   "t": 1797846000000,
+   "sens": "ACHAT",
+   "e": 3648.73,
+   "raison": "aucune zone sur le plus haut / bas des 10 min"
+  },
+  {
+   "t": 1797846120000,
+   "sens": "ACHAT",
+   "e": 3649.75,
    "raison": "aucune zone sur le plus haut / bas des 10 min"
   }
  ]
