@@ -122,7 +122,14 @@
      "GECEUR"
     ]
    },
-   "_regles": "21/12 (Pierre) : challenge Upcomers 1-step Horizon 50 k, perte max STATIQUE (plancher fixe 47 000 $), 3 %/jour, objectif 9 % ; stratégie classique du bot (même entrées et même gestion 1R25 qu'Alpine), ordres limites au bord de la zone sur les actifs du compte (0,25 %), comme convenu le 19/12 avec les démos « Test EUR BTC » ; pas d'Asie pour le DAX et le BTC (règle générale), spreads Upcomers mesurés le 21/12"
+   "_regles": "21/12 (Pierre) : challenge Upcomers 1-step Horizon 50 k, perte max STATIQUE (plancher fixe 47 000 $), 3 %/jour, objectif 9 % ; stratégie classique du bot (même entrées et même gestion 1R25 qu'Alpine), ordres limites au bord de la zone sur les actifs du compte (0,25 %), comme convenu le 19/12 avec les démos « Test EUR BTC » ; pas d'Asie pour le DAX et le BTC (règle générale), spreads Upcomers mesurés le 21/12",
+   "stop_plafond": {
+    "BTCUSD": {
+     "max": 500,
+     "naturel_max": 900
+    }
+   },
+   "_stop_plafond": "21/12 (Pierre) : BTC = 1 BTC minimum chez Upcomers → stop ramené à 500 $ (1 %), seulement si le stop naturel fait au plus 900 $ ; au-delà, pas de trade (qualité au lieu de quantité)"
   },
   {
    "nom": "Upcomers OR DAX",

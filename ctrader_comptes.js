@@ -73,7 +73,13 @@ async function executerCompte(A, sig, plan, now) {
     /* 19/12 (Pierre, après le backtest 2 ans Alpine : +55R contre +35R en olv3) : « 1R25 » = 25 % fermés à 1R + break-even, le reste suit les cibles, plus de 50 % à 3R */
     if (A.gestion === '1R25' && !sig.contre_trade && !sig.iv_haute) sig = { ...sig, tp1_r: 1, tp1_part: 0.25, tp2_r: undefined, tp2_part: undefined, gestion_compte: '1R25' };
     const conv = /EUR$/.test(sym.symbolName) || sig.symbole === 'GER40' ? (sig.eurusd || 1.08) : 1;
-    const dist = Math.abs(plan.e - plan.sl); let risquePct = Math.min(A.risque_pct * (sig.risque_facteur || 1), A.max_risque_trade_pct || 99), risque = solde * risquePct / 100;
+    let dist = Math.abs(plan.e - plan.sl);
+    /* 21/12 (Pierre, Upcomers EUR BTC : 1 BTC minimum) : stop plafonné ; trade refusé si le stop naturel est trop large
+       (backtest 2 ans : plafond 500 $ et stop naturel ≤ 900 $ → +0,13 à +1,11R/trade, creux −4,6 à −6,6R ; « qualité au lieu de quantité ») */
+    const SP = (A.stop_plafond || {})[sig.symbole];
+    if (SP && dist > SP.naturel_max) return { ok: false, msg: `stop naturel ${dist.toFixed(0)} trop large (max ${SP.naturel_max} sur ce compte)` };
+    if (SP && dist > SP.max) dist = SP.max;
+    let risquePct = Math.min(A.risque_pct * (sig.risque_facteur || 1), A.max_risque_trade_pct || 99), risque = solde * risquePct / 100;
     /* limites de perte : perte du jour + risque déjà ouvert + ce trade ; perte maximale (fixe ou suiveuse) */
     const ouvert = risqueOuvert(A, pos);
     const perteJour = (e.debut - solde) + ouvert + risque, limJour = (e.debut || solde) * A.perte_max_jour_pct / 100;
