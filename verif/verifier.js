@@ -287,6 +287,7 @@ check('veille sur toute la session (enchaîne la session suivante si la session 
   check('Telegram : alerte si la session est invalidée', /canaux_alerte_session/.test(lire('canaux.py')), 'alerte absente'); }
 { const EXC = JSON.parse(lire("execution.json")), A = lire("alpha/alpha_live.js"), PB = (EXC.alpha_inverse || {}).pullback || {};
   check('Alpha : inverse sur pull-back (moitié du chemin vers leur TP1, stop au-delà de leur TP2, 4 h, annulé si leur SL est touché)', PB.actif && PB.frac_tp1 === 0.5 && /async function attentes\(\)/.test(A) && /w\.annul/.test(A) && /tps\[1\]/.test(A), 'pull-back absent');
+  check('Alpha : pull-back au Fibonacci 0,618 de l\'impulsion, stop 10–20 pips', PB.fib === 0.618 && PB.stop_min_pips === 10 && PB.stop_max_pips === 20 && /async function niveauFib/.test(A) && /stop_max_pips/.test(A), 'Fibonacci / stop serré absents');
   check('Alpha : rattrapage seulement si le pull-back n\'a pas déjà eu lieu, et jamais sans zone contraire', /a déjà eu lieu pendant la coupure/.test(A) && /!z && opt\.rattrapage/.test(A), 'rattrapage non borné');
   check('Alpha : démo « Test alpha market » uniquement', /CAP\.estDemo\(\)/.test(A) && String((EXC.alpha_inverse || {}).capital_compte_id) === '334752413935546654', 'compte'); }
 console.log(`Contrôle complet : ${ok.length} points OK, ${ko.length} problème(s)`);

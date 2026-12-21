@@ -58,8 +58,9 @@ async function traiter(m, opt = {}) {
     if (opt.rattrapage) { const M1 = (await barres(paire, 1, m.t)) || []; if (M1.some(b => leurDir > 0 ? b.h >= lim : b.l <= lim)) { await tg(`ℹ️ ${paire} : le pull-back vers ${lim} a déjà eu lieu pendant la coupure Telegram, pas de rattrapage.`); return; }
       if (M1.some(b => leurDir > 0 ? b.l <= +sl0 : b.h >= +sl0)) return; }
     ETAT.attentes = (ETAT.attentes || []).filter(w => w.paire !== paire);
-    ETAT.attentes.push({ paire, nous, lim, stop, annul: +sl0, fin: m.t + (PB.validite_h || 4) * 36e5, origine: x[2], zone: `${z.type} ${z.tf} ${z.lo.toFixed(d)}–${z.hi.toFixed(d)}` }); sauver('pull-back en attente');
-    await tg(`⏳ ${paire} : INVERSE de leur ${x[2]} en attente du pull-back${opt.rattrapage ? ' (rattrapage après la coupure Telegram)' : ''}.\n${sens} si le prix revient à ${lim} · stop ${stop} (au-delà de leur TP2) · TP 2R · valable ${PB.validite_h || 4} h, annulé si leur SL est touché avant.`); return; }
+    ETAT.attentes.push({ paire, nous, lim, stop, t0: m.t, fib: true, annul: +sl0, fin: m.t + (PB.validite_h || 4) * 36e5, origine: x[2], zone: `${z.type} ${z.tf} ${z.lo.toFixed(d)}–${z.hi.toFixed(d)}` }); sauver('pull-back en attente');
+    const F0 = await niveauFib(ETAT.attentes[ETAT.attentes.length - 1]);
+    await tg(`⏳ ${paire} : INVERSE de leur ${x[2]} en attente du pull-back${opt.rattrapage ? ' (rattrapage après la coupure Telegram)' : ''}.\n${F0 ? `${sens} au retracement ${PB.fib || 0.618} de l'impulsion ${F0.H.toFixed(d)} → ${F0.L.toFixed(d)} : ${F0.lim.toFixed(d)} (recalculé si le prix fait un nouvel extrême)` : `${sens} si le prix revient à ${lim} (impulsion trop petite pour Fibonacci)`} · stop ${PB.stop_min_pips || 10}–${PB.stop_max_pips || 20} pips · TP 2R · valable ${PB.validite_h || 4} h, annulé si leur SL est touché avant.`); return; }
   await passer(paire, nous, (C.stop_pips || 30) * pip, `INVERSE de leur ${x[2]} (leur entrée est dans une ${z.type} ${z.tf} ${z.lo.toFixed(d)}–${z.hi.toFixed(d)})`, 'inverse');
 }
 /* ordre au marché commun (inverse ou règle propre) : stop à distPrix, TP 2R, risque du module, limite du jour, une position par paire */
@@ -116,6 +117,22 @@ async function surveiller() {
     } catch (e) { CTS = null; console.error('[alpha] surveillance', e.message.slice(0, 80)); }
   }
 }
+/* 21/12 (Pierre) : niveau du pull-back = retracement de Fibonacci de l'impulsion qui a amené le prix à leur entrée.
+   Impulsion (pour notre vente) : plus haut des 24 h avant le signal → plus bas atteint depuis ; entrée au retracement PB.fib (0,618),
+   stop au-delà du 0,786 + 2 pips, borné entre stop_min_pips et stop_max_pips (10–20 pips). Impulsion < impulsion_min_pips → repli sur la moitié du chemin vers leur TP1. */
+const FIBC = {};
+async function niveauFib(w) {
+  const PB = C.pullback || {}, pip = pipDe(w.paire), cle = w.paire + w.t0;
+  if (!FIBC[cle] || Date.now() - FIBC[cle].t > 4.5 * 6e4) { const B = await barres(w.paire, 5, w.t0 - 24 * 36e5); if (!B || B.length < 20) return null; FIBC[cle] = { t: Date.now(), B }; }
+  const B = FIBC[cle].B, av = B.filter(b => b.t < w.t0); if (av.length < 10) return null;
+  const iH = w.nous < 0 ? av.reduce((a, b, i) => b.h > av[a].h ? i : a, 0) : av.reduce((a, b, i) => b.l < av[a].l ? i : a, 0);
+  const H = w.nous < 0 ? av[iH].h : av[iH].l, apres = B.filter(b => b.t > av[iH].t);
+  const L = apres.reduce((a, b) => w.nous < 0 ? Math.min(a, b.l) : Math.max(a, b.h), w.nous < 0 ? Infinity : -Infinity);
+  if (!isFinite(L) || Math.abs(H - L) < (PB.impulsion_min_pips || 15) * pip) return null;
+  const lim = L + (H - L) * (PB.fib || 0.618), s786 = L + (H - L) * 0.786 - w.nous * 2 * pip;
+  const dist = Math.min((PB.stop_max_pips || 20) * pip, Math.max((PB.stop_min_pips || 10) * pip, Math.abs(s786 - lim)));
+  return { H, L, lim, stop: lim - w.nous * dist, invalide: w.nous < 0 ? apres.some(b => b.h > H) : apres.some(b => b.l < H) };
+}
 async function attentes() {
   const now = Date.now(); ETAT.attentes = (ETAT.attentes || []).filter(w => !w.fait);
   for (const w of ETAT.attentes) {
@@ -123,11 +140,16 @@ async function attentes() {
     if (now > w.fin) { w.fait = 'expiré'; await tg(`⌛ ${w.paire} : pas de pull-back à ${w.lim.toFixed(d)} en ${C.pullback.validite_h || 4} h, ordre annulé.`); sauver('pull-back expiré'); continue; }
     let mk; try { mk = await CAP.marche(w.paire); } catch (e) { continue; }
     const px = w.nous > 0 ? mk.offer : mk.bid; /* leur sens = -nous */
+    if (!w.t0) w.t0 = w.fin - (C.pullback.validite_h || 4) * 36e5;
+    let F = null; try { F = await niveauFib(w); } catch (e) { CTS = null; }
+    if (F && F.invalide) { w.fait = 'invalidé'; await tg(`🚫 ${w.paire} : le prix a dépassé l'origine de l'impulsion (${F.H.toFixed(d)}), pull-back invalidé, ordre annulé.`); sauver('pull-back invalidé'); continue; }
+    if (F) { w.lim = +F.lim.toFixed(d); w.stop = +F.stop.toFixed(d); }
+    else { const pip = pipDe(w.paire), mx = (C.pullback.stop_max_pips || 20) * pip; if (Math.abs(w.stop - w.lim) > mx) w.stop = +(w.lim - w.nous * mx).toFixed(d); }
     if (w.nous < 0 ? px <= w.annul : px >= w.annul) { w.fait = 'annulé'; await tg(`🚫 ${w.paire} : leur SL est atteint sans pull-back, ordre annulé (le mouvement est parti sans nous).`); sauver('pull-back annulé'); continue; }
     if (w.nous < 0 ? px >= w.lim : px <= w.lim) {
       w.fait = 'déclenché';
       if (w.nous < 0 ? px >= w.stop : px <= w.stop) { await tg(`🚫 ${w.paire} : prix déjà au-delà du stop prévu, pas d'entrée.`); sauver('pull-back raté'); continue; }
-      await passer(w.paire, w.nous, Math.abs(w.stop - px), `INVERSE de leur ${w.origine} sur pull-back (${w.zone})`, 'inverse-pullback'); sauver('pull-back déclenché');
+      await passer(w.paire, w.nous, Math.abs(w.stop - px), `INVERSE de leur ${w.origine} sur pull-back${F ? ` Fibonacci ${C.pullback.fib || 0.618}` : ''} (${w.zone})`, 'inverse-pullback'); sauver('pull-back déclenché');
     }
   }
 }

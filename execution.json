@@ -191,7 +191,12 @@
    "marge_pips": 2,
    "validite_h": 4,
    "rattrapage_id": "2026-12-21",
-   "_21_12": "21/12 (Pierre) : au lieu de l'inverse au marché, on attend le pull-back dans leur sens (moitié du chemin vers leur TP1), stop au-delà de leur TP2, TP 2R ; valable 4 h, annulé si leur SL est touché avant. Démo « Test alpha market » uniquement, à valider en backtest."
+   "_21_12": "21/12 (Pierre) : au lieu de l'inverse au marché, on attend le pull-back dans leur sens (moitié du chemin vers leur TP1), stop au-delà de leur TP2, TP 2R ; valable 4 h, annulé si leur SL est touché avant. Démo « Test alpha market » uniquement, à valider en backtest.",
+   "fib": 0.618,
+   "impulsion_min_pips": 15,
+   "stop_min_pips": 10,
+   "stop_max_pips": 20,
+   "_21_12_b": "21/12 (Pierre) : entrée au retracement de Fibonacci 0,618 de l'impulsion (plus haut des 24 h avant le signal → plus bas depuis), recalculé à chaque nouvel extrême ; stop au-delà du 0,786, borné 10–20 pips ; repli sur la moitié du chemin vers leur TP1 si l'impulsion fait moins de 15 pips."
   }
  },
  "comptes_test": [
