@@ -1,0 +1,21 @@
+name: Comparaison Upcomers vs Alpine (frais, spreads, prix — lecture seule)
+on: workflow_dispatch
+permissions: { contents: write }
+jobs:
+  c:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - env:
+          CTRADER_CLIENT_ID: ${{ secrets.CTRADER_CLIENT_ID }}
+          CTRADER_CLIENT_SECRET: ${{ secrets.CTRADER_CLIENT_SECRET }}
+          CTRADER_ACCESS_TOKEN: ${{ secrets.CTRADER_ACCESS_TOKEN }}
+          CTRADER_REFRESH_TOKEN: ${{ secrets.CTRADER_REFRESH_TOKEN }}
+          JOURS: "5"
+        run: node verif/comp_upcomers.js
+      - run: |
+          git config user.name "Claude" && git config user.email "noreply@anthropic.com"
+          git add signals/comp_upcomers.json && git commit -q -m "Comparaison Upcomers vs Alpine" && for i in 1 2 3; do git pull -q --rebase --autostash -X theirs && git push -q && break; sleep 3; done || true
