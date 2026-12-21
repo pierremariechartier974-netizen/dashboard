@@ -1,5 +1,5 @@
 {
- "le": 1797894068101,
+ "le": 1797896779057,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
@@ -7,12 +7,17 @@
    "pic_couverture": 0.55,
    "reference": "7 j",
    "titres_6h": 10,
-   "titres_24h": 97,
-   "escalade": 22,
+   "titres_24h": 96,
+   "escalade": 23,
    "apaisement": 0,
-   "ton": 0.63,
+   "ton": 0.64,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Oil tops US$90 after Hormuz ship strikes as Hong Kong bus fares and power tariffs rise in January - International Business Times",
+     "source": "International Business Times",
+     "date": "Mon, 21 Dec 2026 23:12:41 GMT"
+    },
     {
      "titre": "Oil supply shock in 2026: Why didn't prices explode like they did in the 1970s? - Gulf News",
      "source": "Gulf News",
@@ -27,11 +32,6 @@
      "titre": "Oil tanker catches fire after hitting mine in Strait of Hormuz: Iran - Anadolu Ajansı",
      "source": "Anadolu Ajansı",
      "date": "Mon, 21 Dec 2026 20:44:19 GMT"
-    },
-    {
-     "titre": "Oil settles higher as Middle East attacks outweigh concerns about oversupply - Reuters",
-     "source": "Reuters",
-     "date": "Mon, 21 Dec 2026 20:26:06 GMT"
     }
    ],
    "source": "Google News"
@@ -39,29 +39,55 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 0.34,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 3,
+   "titres_24h": 36,
+   "escalade": 9,
+   "apaisement": 1,
+   "ton": 0.5,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Why are deadly gold mine collapses exposing Sudan’s deepening economic and war crisis? - Latest news from Azerbaijan",
+     "source": "Latest news from Azerbaijan",
+     "date": "Mon, 21 Dec 2026 22:33:23 GMT"
+    },
+    {
+     "titre": "North Korea adopts new measures to bolster nuclear forces, Kim says - The Straits Times",
+     "source": "The Straits Times",
+     "date": "Mon, 21 Dec 2026 22:31:00 GMT"
+    },
+    {
+     "titre": "Oil Faces a Tug-of-War Between Demand Fears, Supply Risks, Stratas Says - Hart Energy",
+     "source": "Hart Energy",
+     "date": "Mon, 21 Dec 2026 19:06:56 GMT"
+    },
+    {
+     "titre": "Sudan gold mine collapse kills at least 30 people - Al Jazeera",
+     "source": "Al Jazeera",
+     "date": "Mon, 21 Dec 2026 17:43:42 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.02,
+   "pic_couverture": 0.87,
    "reference": "7 j",
-   "titres_6h": 33,
-   "titres_24h": 90,
-   "escalade": 40,
-   "apaisement": 9,
-   "ton": 0.42,
+   "titres_6h": 28,
+   "titres_24h": 91,
+   "escalade": 35,
+   "apaisement": 8,
+   "ton": 0.39,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Ukraine News Today: Breaking Updates & Live Coverage - December 22, 2026 from Kyiv Post - Kyiv Post",
+     "source": "Kyiv Post",
+     "date": "Mon, 21 Dec 2026 23:20:43 GMT"
+    },
     {
      "titre": "Why Russia’s Imperial Project Is Living on Borrowed Time - The National Interest",
      "source": "The National Interest",
@@ -76,11 +102,6 @@
      "titre": "Russian Sportswashing: A Test of Allied Teamwork - Center for European Policy Analysis (CEPA)",
      "source": "Center for European Policy Analysis (CEPA)",
      "date": "Mon, 21 Dec 2026 21:28:35 GMT"
-    },
-    {
-     "titre": "Analysis: 7 Times Ukraine Shattered Putin’s Narrative in 2026 - Kyiv Post",
-     "source": "Kyiv Post",
-     "date": "Mon, 21 Dec 2026 21:10:55 GMT"
     }
    ],
    "source": "Google News"
@@ -88,50 +109,34 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 1.53,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 14,
-   "titres_24h": 58,
-   "escalade": 8,
-   "apaisement": 2,
-   "ton": 0.18,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "For the United Socialist States of Europe! Against imperialist war, austerity and fascism! - World Socialist Web Site",
-     "source": "World Socialist Web Site",
-     "date": "Mon, 21 Dec 2026 22:51:26 GMT"
-    },
-    {
-     "titre": "UKRAINE-CRISIS/RUSSIA-CRIMEA - San Mateo Daily Journal",
-     "source": "San Mateo Daily Journal",
-     "date": "Mon, 21 Dec 2026 21:46:13 GMT"
-    },
-    {
-     "titre": "How Ukraine Ended Its Artillery Crisis - Trench Art | David Axe",
-     "source": "Trench Art | David Axe",
-     "date": "Mon, 21 Dec 2026 20:10:19 GMT"
-    },
-    {
-     "titre": "Germany Delivers Strong Message to Cuban Regime Amid Crisis - CubaHeadlines",
-     "source": "CubaHeadlines",
-     "date": "Mon, 21 Dec 2026 20:02:07 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.35,
+   "pic_couverture": 1.39,
    "reference": "7 j",
-   "titres_6h": 32,
+   "titres_6h": 33,
    "titres_24h": 98,
-   "escalade": 16,
+   "escalade": 15,
    "apaisement": 0,
-   "ton": 0.24,
+   "ton": 0.21,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Watching Bitcoin’s Ghost Fortune: Why Everyone Would Know if Satoshi Moved Bitcoin - Bitcoin News",
+     "source": "Bitcoin News",
+     "date": "Mon, 21 Dec 2026 23:15:34 GMT"
+    },
     {
      "titre": "Bitcoin Price Prediction: Can BTC Hold $44K as IBIT Shorts Surge? - Cryptonews.net",
      "source": "Cryptonews.net",
@@ -146,36 +151,48 @@
      "titre": "US Justice Department Shuts Down 48 Websites Tied to Alleged Crypto Ponzi Scheme, Stepping Up International Fraud Crackdown - bloomingbit",
      "source": "bloomingbit",
      "date": "Mon, 21 Dec 2026 22:24:57 GMT"
-    },
-    {
-     "titre": "DOJ shuts down 48 websites allegedly tied to crypto Ponzi-style scheme - The Block",
-     "source": "The Block",
-     "date": "Mon, 21 Dec 2026 21:46:00 GMT"
     }
    ],
    "source": "Google News"
   },
   "AUDUSD": {
    "nom": "AUD/USD",
-   "niveau": "normal",
-   "pic_couverture": 0.0,
+   "niveau": "élevé",
+   "pic_couverture": 2.63,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
-   "sens_probable": 0,
-   "titres": [],
+   "titres_6h": 23,
+   "titres_24h": 53,
+   "escalade": 27,
+   "apaisement": 4,
+   "ton": 0.62,
+   "sens_probable": -1,
+   "titres": [
+    {
+     "titre": "U.S. Passes Export Control Modernization Act Targeting China's AI and Semiconductors - 조선일보",
+     "source": "조선일보",
+     "date": "Mon, 21 Dec 2026 23:15:00 GMT"
+    },
+    {
+     "titre": "Jensen Huang and the drumbeat of trade war - Fight Back! News",
+     "source": "Fight Back! News",
+     "date": "Mon, 21 Dec 2026 23:10:09 GMT"
+    },
+    {
+     "titre": "Washington moves to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce. - MarketWatch",
+     "source": "MarketWatch",
+     "date": "Mon, 21 Dec 2026 22:07:00 GMT"
+    },
+    {
+     "titre": "EU launches WTO challenge against China’s dairy duties - Free Malaysia Today",
+     "source": "Free Malaysia Today",
+     "date": "Mon, 21 Dec 2026 21:25:53 GMT"
+    }
+   ],
    "source": "Google News"
   }
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797291972448,
-    "c6": 13
-   },
    {
     "t": 1797294676709,
     "c6": 15
@@ -1123,13 +1140,13 @@
    {
     "t": 1797894068101,
     "c6": 10
+   },
+   {
+    "t": 1797896779057,
+    "c6": 10
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797291972448,
-    "c6": 8
-   },
    {
     "t": 1797294676709,
     "c6": 10
@@ -2077,13 +2094,13 @@
    {
     "t": 1797894068101,
     "c6": 0
+   },
+   {
+    "t": 1797896779057,
+    "c6": 3
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797291972448,
-    "c6": 67
-   },
    {
     "t": 1797294676709,
     "c6": 61
@@ -3031,13 +3048,13 @@
    {
     "t": 1797894068101,
     "c6": 33
+   },
+   {
+    "t": 1797896779057,
+    "c6": 28
    }
   ],
   "GER40": [
-   {
-    "t": 1797291972448,
-    "c6": 6
-   },
    {
     "t": 1797294676709,
     "c6": 7
@@ -3985,13 +4002,13 @@
    {
     "t": 1797894068101,
     "c6": 14
+   },
+   {
+    "t": 1797896779057,
+    "c6": 0
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797291972448,
-    "c6": 25
-   },
    {
     "t": 1797294676709,
     "c6": 23
@@ -4939,13 +4956,13 @@
    {
     "t": 1797894068101,
     "c6": 32
+   },
+   {
+    "t": 1797896779057,
+    "c6": 33
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797291972448,
-    "c6": 18
-   },
    {
     "t": 1797294676709,
     "c6": 19
@@ -5893,6 +5910,10 @@
    {
     "t": 1797894068101,
     "c6": 0
+   },
+   {
+    "t": 1797896779057,
+    "c6": 23
    }
   ]
  }
