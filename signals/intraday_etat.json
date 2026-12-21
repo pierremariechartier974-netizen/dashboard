@@ -20,7 +20,9 @@
      "tp": 3628.22,
      "dealId": "00000000-7c17-cae6-04a5-00050055311e",
      "niveau": 3633.48,
-     "garanti": true
+     "garanti": true,
+     "ferme": 1797864845326,
+     "prix_sortie": 3628.51
     },
     {
      "nom": "5R",
@@ -38,12 +40,13 @@
      "tp": null,
      "dealId": "00000000-7c17-cb4a-04a5-00050055311e",
      "niveau": 3633.34,
-     "garanti": true
+     "garanti": true,
+     "stop": 3633.13
     }
    ],
    "be": false,
    "tp5": false,
-   "maxFav": 0.0436432637571192,
+   "maxFav": 0.9430740037950285,
    "zone": {
     "type": "supply",
     "tf": "M15",
@@ -60,7 +63,8 @@
    "risque": 466.99,
    "taille": 88.61,
    "spread": 0.5,
-   "R": 5.27
+   "R": 5.27,
+   "be_partiel": true
   }
  ],
  "zones_prises": {
@@ -86,7 +90,7 @@
   "M15|3630.72|3637.27": 1797864661784
  },
  "derniere_entree": 1797864661784,
- "derniere_bougie": 1797864600000,
+ "derniere_bougie": 1797864720000,
  "annonce_demarrage": 1797270835903,
  "diag": [
   {
@@ -3640,6 +3644,18 @@
    "sens": "ACHAT",
    "e": 3633.75,
    "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (1 unité(s) de temps)"
+  },
+  {
+   "t": 1797864660000,
+   "sens": "ACHAT",
+   "e": 3635.12,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (2 unité(s) de temps)"
+  },
+  {
+   "t": 1797864720000,
+   "sens": "VENTE",
+   "e": 3632.91,
+   "raison": "zone déjà jouée"
   }
  ]
 }
