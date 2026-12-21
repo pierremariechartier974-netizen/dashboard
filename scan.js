@@ -240,7 +240,9 @@ async function surveillerManuelles(msgs) {
     const k = `man|${p.compte}|${p.positionId}`, S = ETAT[k] = ETAT[k] || { t: now, f: {} }; S.t = now;
     const dir = p.sens === 'ACHAT' ? 1 : -1, conv = p.sym === 'GER40' ? eur : 1, nm = p.sym && CFG[p.sym] ? CFG[p.sym].name : p.symbole_ct, dg = p.digits;
     const X = p.sym ? sdFor(p.sym) : null, P = X ? X.P : null, a = X && X.sd ? X.sd.atr : p.entree * 0.004;
-    const R = p.stop != null ? Math.abs(p.entree - p.stop) : null, perteStop = p.stop != null ? (p.entree - p.stop) * dir * p.unites * conv : null;
+    /* 21/12 : R mesuré sur le stop INITIAL (mémorisé à la première lecture) : une fois le stop au break-even, R ne tombe pas à 0 */
+    if (p.stop != null && S.r0 == null && dir * (p.entree - p.stop) > 0) S.r0 = Math.abs(p.entree - p.stop);
+    const R = S.r0 != null ? S.r0 : p.stop != null && dir * (p.entree - p.stop) > 0 ? Math.abs(p.entree - p.stop) : null, perteStop = p.stop != null ? (p.entree - p.stop) * dir * p.unites * conv : null;
     const risquePct = perteStop != null && perteStop > 0 ? perteStop / p.solde * 100 : 0, rNow = R && P != null ? (P - p.entree) * dir / R : null;
     const tete = `👁️ ${p.nom} · ${nm} ${p.sens} manuel ${p.unites.toLocaleString('fr-FR')} unités @ ${fmt(p.entree, dg)}`;
     /* demande de Pierre du 16/12 : positions manuelles = un seul message, au passage de +1R ; restent seulement les alertes de sécurité
@@ -269,7 +271,7 @@ async function surveillerManuelles(msgs) {
     if (!MIN && risquePct > 1.2 && !S.f.risque) { S.f.risque = 1; msgs.push(`⚠️ ${tete} : risque au stop ${risquePct.toFixed(2).replace('.', ',')} % du compte (> 1 %).`); }
     /* paliers de gestion (suggestions, la position n'est pas touchée) */
     if (rNow != null) for (const [seuil, cle, txt] of (MIN ? [[1, 'r1', 'pense à sécuriser (break-even)']] : [[1, 'r1', 'pense à sécuriser'], [1.5, 'r15', 'break-even conseillé (ta règle : BE à 1,5R)'], [2, 'r2', 'TP1 conseillé : 25 % (ou 50 % si contre-tendance) et laisse courir le reste']]))
-      if (rNow >= seuil && !S.f[cle]) { S.f[cle] = 1; msgs.push(`📈 ${tete} : +${String(seuil).replace('.', ',')}R atteint (prix ${fmt(P, dg)}) → ${txt}.`); }
+      if (rNow >= seuil && !S.f[cle] && !(cle !== 'r2' && p.stop != null && dir * (p.stop - p.entree) >= 0)) { S.f[cle] = 1; msgs.push(`📈 ${tete} : +${String(seuil).replace('.', ',')}R atteint (prix ${fmt(P, dg)}) → ${txt}.`); }
     /* annonce forte dans les 10 min (règle Alpine des ±5 min : la position manuelle n'est PAS fermée automatiquement) */
     const ann = (IN.annonces || []).find(e => e.imp === 'High' && p.sym && CFG[p.sym].curs.includes(e.cur) && e.t > now && e.t - now <= 10 * 6e4);
     if (!MIN && ann && S.f.annonce !== ann.t) { S.f.annonce = ann.t; msgs.push(`📰 ${tete} : annonce forte ${ann.cur} ${ann.title || ''} à ${new Date(ann.t).toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit', timeZone: 'Indian/Reunion' })}. Règle Alpine : rien d'ouvert ni de fermé à ±5 min. Ta position manuelle n'est pas fermée automatiquement.`); }
@@ -580,6 +582,7 @@ async function modeTV() {
     for (const s of hist.filter(x => x.gestion === 'suivi' && x.statut === 'clos' && x.clos_le > now - 864e5)) for (const l of await CTX.fermer(s.cle, s.t)) msgs.push(`${CFG[s.symbole] ? CFG[s.symbole].name : s.symbole} ${s.sens} clôturé au suivi (${s.issue}) · ${l}`);
     const CURS = Object.fromEntries(Object.entries(CFG).map(([k, v]) => [k, v.curs]));
     try { await surveillerManuelles(msgs); } catch (e) { console.error('[positions manuelles]', e.message); }
+    fs.writeFileSync(ETAT_F, JSON.stringify(ETAT)); /* 21/12 : les alertes des positions manuelles sont mémorisées (avant, l'état était écrit AVANT cette surveillance → le même message repartait à chaque scan) */
     for (const l of await CTX.controles((IN.annonces || []).filter(e => e.imp === 'High').map(e => ({ t: e.t, cur: e.cur })), CURS, now)) msgs.push('🏦 ' + l);
   } } catch (e) { console.error('[cTrader comptes]', e.message); msgs.push('⚠️ Comptes cTrader : ' + e.message); }
   try { const EX = require('./executor.js'); if (EX.ready()) for (const s of toBE) { const n = await EX.breakEven(s.cle); if (n) msgs.push(`${CFG[s.symbole].name} ${s.sens} : TP1 atteint, stop déplacé au point d'entrée sur ${n} position(s) du compte ${EX.CONF.compte_reel ? 'réel' : 'démo'}.`); } } catch (e) { msgs.push('Break-even automatique impossible : ' + e.message); }
