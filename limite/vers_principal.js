@@ -47,7 +47,7 @@ function publier(msg) {
   if (why) { await tg(`🎯 Ordre limite ${nm} : pas d'ordre sur les comptes principaux (${why}).`); return; }
   const { rec, plan } = construire(S), lignes = [];
   if ((VP.demo || []).includes(S.symbole)) try { const EX = require('../executor.js'); if (EX.CONF.actif) { const r = await EX.execute(rec, plan); lignes.push(`${r.ok ? '✅' : '⏸️'} démo « Account » : ${r.msg}`); } } catch (e) { lignes.push(`⚠️ démo « Account » : ${e.message}`); }
-  if ((VP.alpine || []).includes(S.symbole)) try { const CTX = require('../ctrader_comptes.js'); if (CTX.pret()) lignes.push(...await CTX.executer(rec, plan)); } catch (e) { lignes.push(`⚠️ Alpine : ${e.message}`); }
+  if ((VP.alpine || []).includes(S.symbole) || (EXE.comptes_ctrader || []).some(a => a.actif !== false && (a.limite || []).includes(S.symbole))) try { const CTX = require('../ctrader_comptes.js'); if (CTX.pret()) lignes.push(...await CTX.executer(rec, plan)); } catch (e) { lignes.push(`⚠️ comptes cTrader : ${e.message}`); }
   for (const P of (EXE.comptes_test || []).filter(P => (P.limite || []).includes(S.symbole))) {
     const o = await new Promise(res => require('child_process').execFile('node', [path.join(__dirname, '..', 'comptes', 'test_executer.js')], { env: { ...process.env, EXEC_PROFIL: P.nom, SIG: JSON.stringify(rec), PLAN: JSON.stringify(plan) }, timeout: 120000 }, (err, out) => res(out || (err ? `⚠️ ${P.libelle} : ${err.message.slice(0, 100)}` : ''))));
     if (o) lignes.push(o); }

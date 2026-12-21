@@ -33,6 +33,7 @@ function risqueOuvert(A, pos) {
 function garde(A, sig, plan, now, solde, e, pos) {
   if (A.pause_jusqu_au && now < Date.parse(A.pause_jusqu_au)) return `compte en pause (cool-down) jusqu'au ${new Date(Date.parse(A.pause_jusqu_au)).toLocaleString('fr-FR', { timeZone: 'Indian/Reunion', weekday: 'long', day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit' })}`;
   if (!(A.actifs || CONF.actifs_autorises).includes(sig.symbole)) return `${sig.symbole} non autorisé sur ce compte`;
+  if (sig.limite && !(A.limite || []).includes(sig.symbole)) return `ordre limite ${sig.symbole} non prévu sur ce compte`; /* 21/12 : ordres limites par compte (Alpine : or ; Upcomers : leurs actifs) */
   const s = soir(A, now); if (s) return 'fin de journée PTB (positions fermées le soir) : pas de nouveau trade avant 18 h New York';
   const ann = (sig.annonces || []).find(a => now >= a - (A.annonce_avant_min || 60) * 6e4 && now <= a + (A.annonce_apres_min || 30) * 6e4); if (ann) return 'annonce forte proche';
   if (A.inverse_autorise === false && pos.some(p => p.tradeData.label && p.tradeData.label.startsWith('SDO') && SIDE[p.tradeData.tradeSide] !== sig.sens && p._sym === sig.symbole)) return 'position en sens inverse déjà ouverte (interdit sur ce compte)';
