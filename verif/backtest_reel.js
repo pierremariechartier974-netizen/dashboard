@@ -19,7 +19,7 @@ const ivHaute = (sym, t) => { const L = IV[sym]; if (!Array.isArray(L)) return f
 const devises = sym => ({ EURUSD: ['USD', 'EUR'], GER40: ['EUR', 'USD'] })[sym] || ['USD'];
 
 /* gestion d'un trade sur M5 ; coupe = index de bougie où l'on ferme au marché (annonce), ou -1 */
-function gerer(B, e, sl, R, dir, C, mode, coupe, nMax = 864) {
+function gerer(B, e, sl, R, dir, C, mode, coupe, nMax = 864, OB = null) {
   const n = Math.min(B.length, nMax); let reste = 1, acq = 0, tp1 = false, k = 0, et2 = false, k2 = 0;
   /* variantes demandées le 15/12 : « olvX » = 20 % à 1R + BE, 50 % à XR (stop à X−1 R), le reste suit les cibles au-delà ; « 1R50 » / « 1R25 » / « 1R20 » = TP1 à 1R + BE puis le reste suit */
   const OLV = /^olv(\d)$/.exec(mode), V1 = /^1R(\d\d)$/.exec(mode), VB = /^p(\d\d)be(\d+)$/.exec(mode); /* 19/12 : « p25be15 » = 25 % à 1R, BE seulement à 1,5R, le reste suit les cibles */
@@ -32,6 +32,17 @@ function gerer(B, e, sl, R, dir, C, mode, coupe, nMax = 864) {
       if (tp1 && !et2 && fav >= tp2) { acq += 0.5 * tp2; reste -= 0.5; et2 = true; const nv = e + dir * (tp2 - 1) * R; if ((nv - sl) * dir > 0) sl = nv; }
       if (et2) while (k2 < Co.length && (dir > 0 ? b.h >= Co[k2] : b.l <= Co[k2])) { const nv = k2 === 0 ? e + dir * tp2 * R : Co[k2 - 1]; if ((nv - sl) * dir > 0) sl = nv; k2++; } }
     return n ? { r: acq + reste * (B[n - 1].c - e) * dir / R, i: n - 1, sortie: 'fin' } : null; }
+  /* 21/12 (Pierre) : gestions calées sur l'obstacle (OB = { pres: distance en R du bord de l'obstacle, loin: distance en R de son autre bord }) :
+     « ob25 » = 25 % un peu avant l'obstacle (bord − 0,1R, au moins 1R) + BE à ce moment ; « obbe » = 25 % à 1R, BE seulement quand l'obstacle est franchi */
+  if (mode === 'ob25' || mode === 'obbe') { if (!OB) return null; const r1 = mode === 'ob25' ? Math.max(1, OB.pres - 0.1) : 1, be = mode === 'ob25' ? r1 : Math.max(1, OB.loin);
+    for (let i = 0; i < n; i++) { const b = B[i];
+      if (i === coupe) return { r: acq + reste * (b.o - e) * dir / R, i, sortie: 'annonce' };
+      if (dir > 0 ? b.l <= sl : b.h >= sl) return { r: acq + reste * (sl - e) * dir / R, i, sortie: 'stop' };
+      const fav = dir > 0 ? (b.h - e) / R : (e - b.l) / R;
+      if (!tp1 && fav >= r1) { acq += 0.25 * r1; reste -= 0.25; tp1 = true; }
+      if (fav >= be && (sl - e) * dir < 0) sl = e;
+      while (k < C.length && (dir > 0 ? b.h >= C[k] : b.l <= C[k])) { const nv = k === 0 ? e + dir * R : C[k - 1]; if ((nv - sl) * dir > 0) sl = nv; k++; } }
+    return n ? { r: acq + reste * (B[n - 1].c - e) * dir / R, i: n - 1, sortie: '72 h' } : null; }
   const P = VB ? { be: +VB[2] / (VB[2].length > 1 ? 10 : 1), r1: 1, p1: +VB[1] / 100 } : V1 ? { be: 1, r1: 1, p1: +V1[1] / 100 } : mode === 'petrole' ? { be: 1, r1: 1, p1: 0.5 } : mode === 'iv' ? { be: 1, r1: 0, p1: 0, fin: 3 } : mode === 'contre' ? { be: 1, r1: 1, p1: 0.5, cible: C[0] != null ? C[0] : e + dir * 2 * R } : { be: RULES.be_r || 1.5, r1: RULES.tp1_r || 2, p1: RULES.tp1_part ?? 0.25 };
   for (let i = 0; i < n; i++) { const b = B[i];
     if (i === coupe) return { r: acq + reste * (b.o - e) * dir / R, i, sortie: 'annonce' };
@@ -169,9 +180,18 @@ for (const [sym, X] of Object.entries(D.symboles)) {
     if (c.f.obst_majeur_2r) { const ob = (sd.zones || []).filter(zz => (zz.type === 'demand') !== (dir > 0) && (dir > 0 ? zz.lo > e && zz.lo < e + 2 * R : zz.hi < e && zz.hi > e - 2 * R)).sort((x, y) => dir * ((dir > 0 ? x.lo : x.hi) - (dir > 0 ? y.lo : y.hi)))[0];
       if (ob) { const bord = dir > 0 ? ob.lo : ob.hi, loin = dir > 0 ? ob.hi : ob.lo, H = ob.hi - ob.lo; let iT = -1, iB = -1;
         for (let i = 0; i < Math.min(fut.length, 576); i++) { const b = fut[i]; if (dir > 0 ? b.l <= sl : b.h >= sl) break; if (dir > 0 ? b.h >= bord : b.l <= bord) { iT = i; break; } }
+        const OBr = { pres: Math.abs(bord - e) / R, loin: Math.abs(loin - e) / R };
+        for (const md of ['ob25', 'obbe']) { const g = gerer(fut, e, sl, R, dir, C, md, coupe, 864, OBr); if (g) G[md + '_alp'] = { r: +(g.r - cout).toFixed(3) }; }
         if (iT >= 0) {
+          /* RPF : reprise sur retracement de Fibonacci 0,618 de l'impulsion (du plus bas atteint après l'entrée jusqu'au contact avec l'obstacle), stop d'origine,
+             TP1 25 % avant l'obstacle + BE (ob25) ; dans les 24 h après le contact, stop pas touché */
+          { let base = e; for (let i = 0; i <= iT; i++) base = dir > 0 ? Math.min(base, fut[i].l) : Math.max(base, fut[i].h);
+            const top = dir > 0 ? Math.max(...fut.slice(0, iT + 1).map(b => b.h)) : Math.min(...fut.slice(0, iT + 1).map(b => b.l)), e3 = top - dir * 0.618 * Math.abs(top - base), R3 = Math.abs(e3 - sl);
+            if (R3 > 0 && (e3 - sl) * dir > 0) for (let i = iT + 1; i < Math.min(fut.length, iT + 288); i++) { const b = fut[i]; if (dir > 0 ? b.l <= sl : b.h >= sl) break;
+              if (dir > 0 ? b.l <= e3 : b.h >= e3) { const cout3 = ((spH[new Date(b.t).getUTCHours()] ?? spMed) + comm) / R3, OB3 = { pres: Math.abs(bord - e3) / R3, loin: Math.abs(loin - e3) / R3 };
+                for (const md of ['ob25', '1R25']) { const g = gerer(fut.slice(i), e3, sl, R3, dir, C, md, -1, 864, OB3); if (g) G['reprise_rpf_' + md + '_alp'] = { r: +(g.r - cout3).toFixed(3), t: b.t }; } break; } } }
           /* RP : retour sur l'entrée d'origine après le contact */
-          for (let i = iT + 1; i < Math.min(fut.length, iT + 288); i++) { const b = fut[i]; if (dir > 0 ? b.l <= sl : b.h >= sl) break; if (dir > 0 ? b.l <= e : b.h >= e) { const g = gerer(fut.slice(i), e, sl, R, dir, C, base, -1); if (g) G.reprise_rp_alp = { r: +(g.r - cout).toFixed(3), t: fut[i].t }; break; } }
+          for (let i = iT + 1; i < Math.min(fut.length, iT + 288); i++) { const b = fut[i]; if (dir > 0 ? b.l <= sl : b.h >= sl) break; if (dir > 0 ? b.l <= e : b.h >= e) { const g = gerer(fut.slice(i), e, sl, R, dir, C, base, -1); if (g) G.reprise_rp_alp = { r: +(g.r - cout).toFixed(3), t: fut[i].t }; for (const md of ['ob25', '1R25']) { const g2 = gerer(fut.slice(i), e, sl, R, dir, C, md, -1, 864, OBr); if (g2) G['reprise_rp_' + md + '_alp'] = { r: +(g2.r - cout).toFixed(3) }; } break; } }
           /* RC : cassure M15 de l'obstacle puis retest */
           for (let i = iT; i < Math.min(fut.length, 576); i++) { const b = fut[i]; if (dir > 0 ? b.l <= sl : b.h >= sl) break; if ((b.t + 3e5) % 9e5 === 0 && (dir > 0 ? b.c > loin : b.c < loin)) { iB = i; break; } }
           if (iB >= 0) for (let i = iB + 1; i < Math.min(fut.length, iB + 288); i++) { const b = fut[i]; if (dir > 0 ? b.l <= loin : b.h >= loin) {
