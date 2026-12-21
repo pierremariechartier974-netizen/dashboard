@@ -1,53 +1,42 @@
 {
- "le": 1797855380530,
+ "le": 1797858083074,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 1.25,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 22,
-   "titres_24h": 97,
-   "escalade": 33,
-   "apaisement": 1,
-   "ton": 0.54,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Houthis Hit Saudi Red Sea Port as Attacks Intensify - Crude Oil Prices Today | OilPrice.com",
-     "source": "Crude Oil Prices Today | OilPrice.com",
-     "date": "Mon, 21 Dec 2026 12:06:26 GMT"
-    },
-    {
-     "titre": "Iran Seeks New Oil Export Routes Amid US Naval Blockade - International Business Times",
-     "source": "International Business Times",
-     "date": "Mon, 21 Dec 2026 12:03:21 GMT"
-    },
-    {
-     "titre": "Oil Holds Near Recent Highs as Red Sea and Hormuz Risks Offset Supply Recovery - kalkine.co.uk",
-     "source": "kalkine.co.uk",
-     "date": "Mon, 21 Dec 2026 11:11:00 GMT"
-    },
-    {
-     "titre": "Strait of Hormuz and Red Sea incidents stoke Middle East energy supply fears, lifting crude risk premium - VT Markets",
-     "source": "VT Markets",
-     "date": "Mon, 21 Dec 2026 09:56:15 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "XAUUSD": {
    "nom": "Or",
    "niveau": "élevé",
-   "pic_couverture": 2.29,
+   "pic_couverture": 2.03,
    "reference": "7 j",
-   "titres_6h": 19,
-   "titres_24h": 46,
-   "escalade": 22,
-   "apaisement": 1,
-   "ton": 0.68,
+   "titres_6h": 17,
+   "titres_24h": 43,
+   "escalade": 23,
+   "apaisement": 0,
+   "ton": 0.7,
    "sens_probable": 1,
    "titres": [
+    {
+     "titre": "The Trouble with Tariffs and What You Can Do About It - AutoTrader.ca",
+     "source": "AutoTrader.ca",
+     "date": "Mon, 21 Dec 2026 12:24:21 GMT"
+    },
+    {
+     "titre": "Dow futures jump 180 points: 5 things to know before Wall Street opens - Invezz",
+     "source": "Invezz",
+     "date": "Mon, 21 Dec 2026 12:21:39 GMT"
+    },
     {
      "titre": "Senate unanimously passes Congressional Gold Medal bill for 761st Tank Battalion - Alabama Political Reporter",
      "source": "Alabama Political Reporter",
@@ -57,16 +46,6 @@
      "titre": "Dubai under fire in 2026: Why Indian workers, students still trust the UAE - Business Standard",
      "source": "Business Standard",
      "date": "Mon, 21 Dec 2026 11:56:25 GMT"
-    },
-    {
-     "titre": "As prices soar, gold becomes an economic lifeline for Iran to circumvent US-Israeli blockade - 联合早报",
-     "source": "联合早报",
-     "date": "Mon, 21 Dec 2026 11:21:35 GMT"
-    },
-    {
-     "titre": "Tariffs could increase vehicle prices in 2027 as automakers’ absorption strategies wear thin - Automotive News",
-     "source": "Automotive News",
-     "date": "Mon, 21 Dec 2026 11:00:00 GMT"
     }
    ],
    "source": "Google News"
@@ -74,36 +53,15 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.5,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 50,
-   "titres_24h": 94,
-   "escalade": 38,
-   "apaisement": 9,
-   "ton": 0.41,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Ukraine Turns Battlefield Data Into War Crimes Evidence - The Defense Post",
-     "source": "The Defense Post",
-     "date": "Mon, 21 Dec 2026 12:10:54 GMT"
-    },
-    {
-     "titre": "Ukraine Offers Rare Look at Vilkha, Its Homegrown Answer to HIMARS - UNITED24 Media",
-     "source": "UNITED24 Media",
-     "date": "Mon, 21 Dec 2026 12:00:40 GMT"
-    },
-    {
-     "titre": "Russia’s GRU Accused of Planning Attack in NATO Frontline Country - Newsweek",
-     "source": "Newsweek",
-     "date": "Mon, 21 Dec 2026 11:43:00 GMT"
-    },
-    {
-     "titre": "NATO urges businesses: Prepare for the possibility of war - Defence24.com",
-     "source": "Defence24.com",
-     "date": "Mon, 21 Dec 2026 11:40:00 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "GER40": {
@@ -122,48 +80,27 @@
   },
   "BTCUSD": {
    "nom": "BTC",
-   "niveau": "élevé",
-   "pic_couverture": 1.88,
+   "niveau": "normal",
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 44,
-   "titres_24h": 99,
-   "escalade": 17,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
    "apaisement": 0,
-   "ton": 0.26,
-   "sens_probable": -1,
-   "titres": [
-    {
-     "titre": "OKX to freeze KuCoin transfers for EU customers after sanctions - PrimeXBT",
-     "source": "PrimeXBT",
-     "date": "Mon, 21 Dec 2026 12:02:17 GMT"
-    },
-    {
-     "titre": "Wall Street’s Santa Claus Rally Faces Inflation Test, Bitcoin Trails Stocks, ANT Shares Join Nasdaq-100 – 3 Charts To Watch This Week - TradingView",
-     "source": "TradingView",
-     "date": "Mon, 21 Dec 2026 12:01:07 GMT"
-    },
-    {
-     "titre": "KuCoin Scraps Staff Year-End Bonuses, Cuts Executive Pay 30% After EU Russia Sanctions - bloomingbit",
-     "source": "bloomingbit",
-     "date": "Mon, 21 Dec 2026 11:46:39 GMT"
-    },
-    {
-     "titre": "OKX to freeze transfers from KuCoin for EU users following sanctions - Crypto News",
-     "source": "Crypto News",
-     "date": "Mon, 21 Dec 2026 11:44:17 GMT"
-    }
-   ],
+   "ton": 0.0,
+   "sens_probable": 0,
+   "titres": [],
    "source": "Google News"
   },
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "extrême",
-   "pic_couverture": 4.34,
+   "pic_couverture": 4.31,
    "reference": "7 j",
    "titres_6h": 35,
-   "titres_24h": 56,
-   "escalade": 26,
-   "apaisement": 5,
+   "titres_24h": 54,
+   "escalade": 25,
+   "apaisement": 4,
    "ton": 0.51,
    "sens_probable": -1,
    "titres": [
@@ -183,9 +120,9 @@
      "date": "Mon, 21 Dec 2026 12:03:58 GMT"
     },
     {
-     "titre": "\"Yongsan Custom PC Shop\" Placed on Sanctions List... \"Perplexed\" - SBS 뉴스",
-     "source": "SBS 뉴스",
-     "date": "Mon, 21 Dec 2026 11:27:00 GMT"
+     "titre": "Katz: ‘Eisenkot must attack Iran, or there will be a terrible deal with the US’ - Il Sole 24 ORE",
+     "source": "Il Sole 24 ORE",
+     "date": "Mon, 21 Dec 2026 11:59:44 GMT"
     }
    ],
    "source": "Google News"
@@ -193,10 +130,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797251525971,
-    "c6": 27
-   },
    {
     "t": 1797254176568,
     "c6": 25
@@ -1144,13 +1077,13 @@
    {
     "t": 1797855380530,
     "c6": 22
+   },
+   {
+    "t": 1797858083074,
+    "c6": 0
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797251525971,
-    "c6": 0
-   },
    {
     "t": 1797254176568,
     "c6": 22
@@ -2098,13 +2031,13 @@
    {
     "t": 1797855380530,
     "c6": 19
+   },
+   {
+    "t": 1797858083074,
+    "c6": 17
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797251525971,
-    "c6": 70
-   },
    {
     "t": 1797254176568,
     "c6": 72
@@ -3052,13 +2985,13 @@
    {
     "t": 1797855380530,
     "c6": 50
+   },
+   {
+    "t": 1797858083074,
+    "c6": 0
    }
   ],
   "GER40": [
-   {
-    "t": 1797251525971,
-    "c6": 18
-   },
    {
     "t": 1797254176568,
     "c6": 17
@@ -4006,13 +3939,13 @@
    {
     "t": 1797855380530,
     "c6": 0
+   },
+   {
+    "t": 1797858083074,
+    "c6": 0
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797251525971,
-    "c6": 35
-   },
    {
     "t": 1797254176568,
     "c6": 37
@@ -4960,13 +4893,13 @@
    {
     "t": 1797855380530,
     "c6": 44
+   },
+   {
+    "t": 1797858083074,
+    "c6": 0
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797251525971,
-    "c6": 0
-   },
    {
     "t": 1797254176568,
     "c6": 24
@@ -5913,6 +5846,10 @@
    },
    {
     "t": 1797855380530,
+    "c6": 35
+   },
+   {
+    "t": 1797858083074,
     "c6": 35
    }
   ]
