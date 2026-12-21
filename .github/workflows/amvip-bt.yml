@@ -19,7 +19,7 @@ jobs:
       - env:
           TG_API_ID: ${{ secrets.TG_API_ID }}
           TG_API_HASH: ${{ secrets.TG_API_HASH }}
-          TG_SESSION: ${{ secrets.TG_SESSION }}
+          TG_SESSION: ${{ secrets.TG_SESSION_ARCHIVE || secrets.TG_SESSION }}
         run: python verif/olinvest_historique.py "alpha markets vip" "${{ inputs.depuis }}"
       - env:
           CTRADER_CLIENT_ID: ${{ secrets.CTRADER_CLIENT_ID }}

@@ -22,7 +22,7 @@ jobs:
       - env:
           TG_API_ID: ${{ secrets.TG_API_ID }}
           TG_API_HASH: ${{ secrets.TG_API_HASH }}
-          TG_SESSION: ${{ secrets.TG_SESSION }}
+          TG_SESSION: ${{ secrets.TG_SESSION_ARCHIVE || secrets.TG_SESSION }}
           CANAL: ${{ inputs.canal || 'olinvest privé' }}
           NOMBRE: ${{ inputs.nombre || '4' }}
           MODE: ${{ inputs.mode || 'nouvelles' }}

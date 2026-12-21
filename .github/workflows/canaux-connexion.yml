@@ -3,6 +3,7 @@ on:
   workflow_dispatch:
     inputs:
       mode: { description: 'code (reçu dans Telegram) ou qr (QR à scanner depuis un autre écran)', type: choice, options: [qr, code], default: qr }
+      secret: { description: 'secret à remplir : TG_SESSION (scan), TG_SESSION_ALPHA (module Alpha) ou TG_SESSION_ARCHIVE (archive, bilans, lectures pour Claude)', type: choice, options: [TG_SESSION, TG_SESSION_ALPHA, TG_SESSION_ARCHIVE], default: TG_SESSION }
 concurrency: { group: connexion-telegram, cancel-in-progress: true }
 jobs:
   c:
@@ -21,4 +22,5 @@ jobs:
           TG_2FA: ${{ secrets.TG_2FA }}
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          SESSION_NOM: ${{ inputs.secret }}
         run: python canaux.py ${{ inputs.mode == 'code' && 'connexion' || 'qr' }}

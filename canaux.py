@@ -274,7 +274,8 @@ async def finir_connexion(c):
     trouves = [n for n in noms if any(k.lower() in (n or "").lower() for k in conf["canaux"])]
     await c.disconnect()
     tg_bot("✅ Connecté. Canaux reconnus : " + (", ".join(trouves) or "aucun (dis à Claude leurs noms exacts)"))
-    tg_bot("Copie le texte ci-dessous dans le secret GitHub TG_SESSION, puis SUPPRIME ce message (il donne accès à ton compte Telegram) :")
+    nom = os.environ.get("SESSION_NOM") or "TG_SESSION"
+    tg_bot(f"Copie le texte ci-dessous dans le secret GitHub {nom}, puis SUPPRIME ce message (il donne accès à ton compte Telegram) :")
     tg_bot(s)
 
 
@@ -291,3 +292,11 @@ if __name__ == "__main__":
             asyncio.run(lire())
         except Exception as e:  # noqa
             print(f"[canaux] lecture impossible : {type(e).__name__}", file=sys.stderr)  # jamais le contenu
+            # 21/12 : session Telegram invalidée → une alerte (une fois par jour) au lieu d'un silence
+            if "AuthKey" in type(e).__name__ or "Unauthorized" in type(e).__name__ or "SessionRevoked" in type(e).__name__:
+                f = os.path.join("signals", "canaux_alerte_session.txt")
+                dernier = float(open(f).read()) if os.path.exists(f) else 0
+                if time.time() - dernier > 86400:
+                    tg_bot("🚨 La lecture des canaux Telegram est coupée : la session a été invalidée par Telegram (" + type(e).__name__ + "). "
+                           "Alpha Markets, Test Olinvest et les confluences des canaux ne voient plus rien. Relance « Connexion Telegram » (QR) sur GitHub et mets à jour le secret TG_SESSION.")
+                    open(f, "w").write(str(time.time()))

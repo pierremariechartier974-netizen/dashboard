@@ -17,7 +17,7 @@ jobs:
         env:
           TG_API_ID: ${{ secrets.TG_API_ID }}
           TG_API_HASH: ${{ secrets.TG_API_HASH }}
-          TG_SESSION: ${{ secrets.TG_SESSION }}
+          TG_SESSION: ${{ secrets.TG_SESSION_ARCHIVE || secrets.TG_SESSION }}
         run: python canaux.py > /dev/null 2>&1 || true; test -f /tmp/canaux.json && echo "canaux prêts" || echo '[]' > /tmp/canaux.json
       - env:
           CTRADER_CLIENT_ID: ${{ secrets.CTRADER_CLIENT_ID }}

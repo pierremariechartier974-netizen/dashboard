@@ -35,7 +35,7 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           TG_API_ID: ${{ secrets.TG_API_ID }}
           TG_API_HASH: ${{ secrets.TG_API_HASH }}
-          TG_SESSION: ${{ secrets.TG_SESSION }}
+          TG_SESSION: ${{ secrets.TG_SESSION_ALPHA || secrets.TG_SESSION }}
           SIMULATION: ${{ inputs.simulation }}
           DUREE_MIN: ${{ inputs.duree || '340' }}
         run: |
