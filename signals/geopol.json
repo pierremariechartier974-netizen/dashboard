@@ -1,16 +1,16 @@
 {
- "le": 1797813081140,
+ "le": 1797815778164,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.57,
+   "pic_couverture": 0.62,
    "reference": "7 j",
-   "titres_6h": 10,
+   "titres_6h": 11,
    "titres_24h": 81,
-   "escalade": 17,
+   "escalade": 16,
    "apaisement": 2,
-   "ton": 0.41,
+   "ton": 0.4,
    "sens_probable": 0,
    "titres": [
     {
@@ -24,14 +24,14 @@
      "date": "Sun, 20 Dec 2026 23:36:47 GMT"
     },
     {
-     "titre": "Oil Tankers Hit By Drone In Iraq's Basra As Ship Attacks Intensify Near Strait Of Hormuz - Times Now",
-     "source": "Times Now",
-     "date": "Sun, 20 Dec 2026 22:48:44 GMT"
+     "titre": "Iran hits at least eight oil tankers in a day, sources say - The Business Standard",
+     "source": "The Business Standard",
+     "date": "Sun, 20 Dec 2026 23:23:56 GMT"
     },
     {
-     "titre": "How the Hormuz Crisis Is Redrawing India's Energy Map - Crude Oil Prices Today | OilPrice.com",
-     "source": "Crude Oil Prices Today | OilPrice.com",
-     "date": "Sun, 20 Dec 2026 22:00:00 GMT"
+     "titre": "Iran to pursue other oil export routes - Tabnak",
+     "source": "Tabnak",
+     "date": "Sun, 20 Dec 2026 22:58:47 GMT"
     }
    ],
    "source": "Google News"
@@ -39,15 +39,20 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.72,
+   "pic_couverture": 0.59,
    "reference": "7 j",
-   "titres_6h": 6,
-   "titres_24h": 58,
-   "escalade": 11,
-   "apaisement": 1,
-   "ton": 0.33,
+   "titres_6h": 5,
+   "titres_24h": 57,
+   "escalade": 8,
+   "apaisement": 0,
+   "ton": 0.35,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Marvel vs. Capcom designer sheds light on what prevented certain characters from having satisfying Arcade Mode endings - EventHubs",
+     "source": "EventHubs",
+     "date": "Mon, 21 Dec 2026 01:01:44 GMT"
+    },
     {
      "titre": "Military armed for cyber war amid 200,000 attacks - NST Online",
      "source": "NST Online",
@@ -57,11 +62,6 @@
      "titre": "Geopolitical Blocs Reshape Capital Flows as Thailand Captures Supply-Chain Shifts - Thailand Business News",
      "source": "Thailand Business News",
      "date": "Sun, 20 Dec 2026 23:55:00 GMT"
-    },
-    {
-     "titre": "Saudi-led coalition says Iran-backed Houthis strike Jeddah gas company - www.tmgm.com",
-     "source": "www.tmgm.com",
-     "date": "Sun, 20 Dec 2026 23:46:40 GMT"
     },
     {
      "titre": "Romania is demanding that Russia return 91.5 metric tons of gold from its state treasury - www.unian.info",
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.62,
+   "pic_couverture": 0.58,
    "reference": "7 j",
-   "titres_6h": 21,
-   "titres_24h": 92,
+   "titres_6h": 20,
+   "titres_24h": 89,
    "escalade": 38,
-   "apaisement": 13,
-   "ton": 0.38,
+   "apaisement": 10,
+   "ton": 0.46,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Ukraine war briefing: Families urged to flee besieged city during brief Christmas truce - The Guardian",
+     "source": "The Guardian",
+     "date": "Mon, 21 Dec 2026 01:02:00 GMT"
+    },
+    {
+     "titre": "NATO jets scrambled after Putin blitz as Kremlin downplays hopes of talks - The Sun",
+     "source": "The Sun",
+     "date": "Sun, 20 Dec 2026 23:26:00 GMT"
+    },
     {
      "titre": "Trump criticizes Europe for Ukraine aid he demanded as allies’ trust in Washington erodes. - Ukraine Business News",
      "source": "Ukraine Business News",
      "date": "Sun, 20 Dec 2026 23:05:54 GMT"
     },
     {
-     "titre": "Ukraine and EU partners identify €3.34B in infrastructure recovery needs for 2027. - Ukraine Business News",
-     "source": "Ukraine Business News",
-     "date": "Sun, 20 Dec 2026 23:05:47 GMT"
-    },
-    {
      "titre": "Eight countries call for Black Sea ceasefire to restore grain exports. - Ukraine Business News",
      "source": "Ukraine Business News",
      "date": "Sun, 20 Dec 2026 23:05:36 GMT"
-    },
-    {
-     "titre": "Ukraine war: latest strikes on Kerch Bridge 'completely halt' rail traffic, officials say - BBC",
-     "source": "BBC",
-     "date": "Sun, 20 Dec 2026 22:19:15 GMT"
     }
    ],
    "source": "Google News"
@@ -109,15 +109,25 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.84,
+   "pic_couverture": 1.05,
    "reference": "7 j",
-   "titres_6h": 8,
-   "titres_24h": 55,
-   "escalade": 8,
+   "titres_6h": 10,
+   "titres_24h": 56,
+   "escalade": 9,
    "apaisement": 2,
-   "ton": 0.23,
+   "ton": 0.25,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Could the energy crisis plunge Iran into a new spiral? - Vietnam.vn",
+     "source": "Vietnam.vn",
+     "date": "Mon, 21 Dec 2026 00:42:22 GMT"
+    },
+    {
+     "titre": "Former health officials say federal government caved to tobacco industry interests | 60 Minutes - CBS News",
+     "source": "CBS News",
+     "date": "Mon, 21 Dec 2026 00:31:00 GMT"
+    },
     {
      "titre": "Europe’s economic crisis: beyond the numbers, the question of the model - Nuovo Giornale Nazionale",
      "source": "Nuovo Giornale Nazionale",
@@ -127,16 +137,6 @@
      "titre": "Europe’s Automotive Industry Between Chinese Competition and EU Industrial Policy - Intereconomics | Review of European Economic Policy",
      "source": "Intereconomics | Review of European Economic Policy",
      "date": "Sun, 20 Dec 2026 23:12:03 GMT"
-    },
-    {
-     "titre": "Biden says world faces nuclear 'Armageddon' as Putin 'isn't joking' about attack - The Sun",
-     "source": "The Sun",
-     "date": "Sun, 20 Dec 2026 23:07:28 GMT"
-    },
-    {
-     "titre": "Secretary Bessent Blames Iranian Regime for Prioritizing “Nuclear Ambitions and Proxy Wars” Over Its Own People for Decades as Gas Crisis Closes Schools and Leaves Homes in the Dark — “The Iranian People Are Paying the Price” - NewsBreak: Local News & Alerts",
-     "source": "NewsBreak: Local News & Alerts",
-     "date": "Sun, 20 Dec 2026 22:55:56 GMT"
     }
    ],
    "source": "Google News"
@@ -144,34 +144,34 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.81,
+   "pic_couverture": 0.85,
    "reference": "7 j",
-   "titres_6h": 19,
-   "titres_24h": 89,
-   "escalade": 6,
-   "apaisement": 3,
-   "ton": 0.07,
+   "titres_6h": 20,
+   "titres_24h": 78,
+   "escalade": 5,
+   "apaisement": 2,
+   "ton": 0.08,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Senate approves new SEC and CFTC commissioners for crypto regulation - NewsBytes",
-     "source": "NewsBytes",
-     "date": "Sun, 20 Dec 2026 23:33:45 GMT"
+     "titre": "New Leveraged XRP ETFs Could Arrive Before Christmas, SEC Filing Reveals - CryptoRank",
+     "source": "CryptoRank",
+     "date": "Mon, 21 Dec 2026 00:43:38 GMT"
     },
     {
-     "titre": "U.S. Senate confirms SEC, CFTC nominees who will have say over crypto rules - CoinDesk",
-     "source": "CoinDesk",
-     "date": "Sun, 20 Dec 2026 22:21:27 GMT"
+     "titre": "Hyperliquid Crypto Blocks KuCoin-Linked Wallets After EU Sanctions - CryptoRank",
+     "source": "CryptoRank",
+     "date": "Mon, 21 Dec 2026 00:43:32 GMT"
     },
     {
-     "titre": "US Senate Confirms 4 SEC, CFTC Commissioners, Advancing Crypto and Prediction-Market Rulemaking - bloomingbit",
-     "source": "bloomingbit",
-     "date": "Sun, 20 Dec 2026 22:17:43 GMT"
+     "titre": "Bitcoin Falls Back Below $46,500 as Quantum Fears Cloud Santa Rally Prospects - Businesskorea",
+     "source": "Businesskorea",
+     "date": "Mon, 21 Dec 2026 00:41:11 GMT"
     },
     {
-     "titre": "Top Weekly Crypto News: XRP Heads to Italy’s Main Stock Exchange, Trezor Data Leak Exposes 114,133 Customers, Zcash Activates Post-Quantum Upgrade - TradingView",
-     "source": "TradingView",
-     "date": "Sun, 20 Dec 2026 22:06:48 GMT"
+     "titre": "Over $9 billion in crypto stolen in 2026: Why AI and North Korea-linked hackers are raising new fears - Business Today",
+     "source": "Business Today",
+     "date": "Mon, 21 Dec 2026 00:30:10 GMT"
     }
    ],
    "source": "Google News"
@@ -182,16 +182,21 @@
    "pic_couverture": 1.31,
    "reference": "7 j",
    "titres_6h": 11,
-   "titres_24h": 63,
+   "titres_24h": 65,
    "escalade": 9,
-   "apaisement": 3,
-   "ton": 0.3,
+   "apaisement": 4,
+   "ton": 0.24,
    "sens_probable": 0,
    "titres": [
     {
      "titre": "US Senate passes export-control legislation amid Nvidia concerns - Nikkei Asia",
      "source": "Nikkei Asia",
      "date": "Mon, 21 Dec 2026 00:10:00 GMT"
+    },
+    {
+     "titre": "Building A New Northeast Asian Security Architecture – OpEd - Eurasia Review",
+     "source": "Eurasia Review",
+     "date": "Mon, 21 Dec 2026 00:09:57 GMT"
     },
     {
      "titre": "‘No longer immune’: can Singapore get Asean trading with itself? - South China Morning Post",
@@ -202,11 +207,6 @@
      "titre": "LA port sees record cargo surge ahead of 2027 tariffs - IDNFinancials",
      "source": "IDNFinancials",
      "date": "Mon, 21 Dec 2026 00:00:00 GMT"
-    },
-    {
-     "titre": "Europe’s Automotive Industry Between Chinese Competition and EU Industrial Policy - Intereconomics | Review of European Economic Policy",
-     "source": "Intereconomics | Review of European Economic Policy",
-     "date": "Sun, 20 Dec 2026 23:12:03 GMT"
     }
    ],
    "source": "Google News"
@@ -214,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797208870043,
-    "c6": 2
-   },
    {
     "t": 1797211567847,
     "c6": 4
@@ -1165,13 +1161,13 @@
    {
     "t": 1797813081140,
     "c6": 10
+   },
+   {
+    "t": 1797815778164,
+    "c6": 11
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797208870043,
-    "c6": 8
-   },
    {
     "t": 1797211567847,
     "c6": 7
@@ -2119,13 +2115,13 @@
    {
     "t": 1797813081140,
     "c6": 6
+   },
+   {
+    "t": 1797815778164,
+    "c6": 5
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797208870043,
-    "c6": 0
-   },
    {
     "t": 1797211567847,
     "c6": 33
@@ -3073,13 +3069,13 @@
    {
     "t": 1797813081140,
     "c6": 21
+   },
+   {
+    "t": 1797815778164,
+    "c6": 20
    }
   ],
   "GER40": [
-   {
-    "t": 1797208870043,
-    "c6": 10
-   },
    {
     "t": 1797211567847,
     "c6": 10
@@ -4027,13 +4023,13 @@
    {
     "t": 1797813081140,
     "c6": 8
+   },
+   {
+    "t": 1797815778164,
+    "c6": 10
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797208870043,
-    "c6": 18
-   },
    {
     "t": 1797211567847,
     "c6": 16
@@ -4981,13 +4977,13 @@
    {
     "t": 1797813081140,
     "c6": 19
+   },
+   {
+    "t": 1797815778164,
+    "c6": 20
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797208870043,
-    "c6": 8
-   },
    {
     "t": 1797211567847,
     "c6": 9
@@ -5934,6 +5930,10 @@
    },
    {
     "t": 1797813081140,
+    "c6": 11
+   },
+   {
+    "t": 1797815778164,
     "c6": 11
    }
   ]
