@@ -43,7 +43,7 @@
    ],
    "be": false,
    "tp5": false,
-   "maxFav": 0,
+   "maxFav": 0.25330812854445095,
    "zone": {
     "type": "supply",
     "tf": "M30",
@@ -84,7 +84,7 @@
   "M30|3643.85|3651.80": 1797858486660
  },
  "derniere_entree": 1797858486660,
- "derniere_bougie": 1797858420000,
+ "derniere_bougie": 1797858780000,
  "annonce_demarrage": 1797270835903,
  "diag": [
   {
@@ -3380,6 +3380,18 @@
    "sens": "ACHAT",
    "e": 3645.39,
    "raison": "confluence 2/3 unités de temps"
+  },
+  {
+   "t": 1797858600000,
+   "sens": "ACHAT",
+   "e": 3646.03,
+   "raison": "confluence 2/3 unités de temps"
+  },
+  {
+   "t": 1797858780000,
+   "sens": "VENTE",
+   "e": 3646.2,
+   "raison": "zone déjà jouée"
   }
  ]
 }
