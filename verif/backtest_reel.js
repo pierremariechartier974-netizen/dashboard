@@ -160,6 +160,23 @@ for (const [sym, X] of Object.entries(D.symboles)) {
       const g = gerer(fut, e, sl, R, dir, C, mode, cp); if (g) G[`${nom}_${cle}_alp`] = { r: +(g.r - cout).toFixed(3), fin: fut[g.i].t + 3e5, sortie: g.sortie === 'annonce' && cp === ix && ix >= 0 ? 'retournement' : g.sortie }; }
     for (const mode of ['olv3', 'olv5', '1R50', '1R25', '1R20', 'p25be15', 'p25be2', 'p20be15']) for (const [suf, cp] of [['', -1], ['_alp', coupe]]) { const g = gerer(fut, e, sl, R, dir, C, mode, cp); if (g) G[mode + suf] = { r: +(g.r - cout).toFixed(3), fin: fut[g.i].t + 3e5, sortie: g.sortie }; }
     for (const [suf, cp] of [['', -1], ['_alp', coupe]]) { const g = gerer(fut, e, sl, R, dir, C, base, cp, 1440); if (g) G['normale120' + suf] = { r: +(g.r - cout).toFixed(3), fin: fut[g.i].t + 3e5, sortie: g.sortie }; }
+    /* 21/12 (Pierre) : trade avec obstacle majeur avant 2R (pris seulement sur la démo) → reprise pour Alpine une fois l'obstacle touché ?
+       obstacle = zone opposée la plus proche entre l'entrée et 2R. Deux reprises simulées (dans les 48 h, stop d'origine pas touché avant) :
+       RC (cassure + retest) : clôture M15 au-delà de l'obstacle, puis retour sur son bord cassé (≤ 24 h) → entrée au bord, stop de l'autre côté de la zone
+                               (− 10 % de sa hauteur), cibles d'origine au-delà, à 2R au moins de la nouvelle entrée ;
+       RP (pullback)         : obstacle touché puis rejet, retour du prix sur l'entrée d'origine (≤ 24 h après le contact) → nouvelle entrée au même prix,
+                               même stop et mêmes cibles (le trade d'origine rejoué) ; gestion « normale » Alpine pour les deux. */
+    if (c.f.obst_majeur_2r) { const ob = (sd.zones || []).filter(zz => (zz.type === 'demand') !== (dir > 0) && (dir > 0 ? zz.lo > e && zz.lo < e + 2 * R : zz.hi < e && zz.hi > e - 2 * R)).sort((x, y) => dir * ((dir > 0 ? x.lo : x.hi) - (dir > 0 ? y.lo : y.hi)))[0];
+      if (ob) { const bord = dir > 0 ? ob.lo : ob.hi, loin = dir > 0 ? ob.hi : ob.lo, H = ob.hi - ob.lo; let iT = -1, iB = -1;
+        for (let i = 0; i < Math.min(fut.length, 576); i++) { const b = fut[i]; if (dir > 0 ? b.l <= sl : b.h >= sl) break; if (dir > 0 ? b.h >= bord : b.l <= bord) { iT = i; break; } }
+        if (iT >= 0) {
+          /* RP : retour sur l'entrée d'origine après le contact */
+          for (let i = iT + 1; i < Math.min(fut.length, iT + 288); i++) { const b = fut[i]; if (dir > 0 ? b.l <= sl : b.h >= sl) break; if (dir > 0 ? b.l <= e : b.h >= e) { const g = gerer(fut.slice(i), e, sl, R, dir, C, base, -1); if (g) G.reprise_rp_alp = { r: +(g.r - cout).toFixed(3), t: fut[i].t }; break; } }
+          /* RC : cassure M15 de l'obstacle puis retest */
+          for (let i = iT; i < Math.min(fut.length, 576); i++) { const b = fut[i]; if (dir > 0 ? b.l <= sl : b.h >= sl) break; if ((b.t + 3e5) % 9e5 === 0 && (dir > 0 ? b.c > loin : b.c < loin)) { iB = i; break; } }
+          if (iB >= 0) for (let i = iB + 1; i < Math.min(fut.length, iB + 288); i++) { const b = fut[i]; if (dir > 0 ? b.l <= loin : b.h >= loin) {
+            const e2 = loin, sl2 = dir > 0 ? ob.lo - 0.1 * H : ob.hi + 0.1 * H, R2 = Math.abs(e2 - sl2), C2 = C.filter(p => (p - e2) * dir >= 2 * R2); if (!(R2 > 0) || !C2.length) break;
+            const cout2 = ((spH[new Date(b.t).getUTCHours()] ?? spMed) + comm) / R2, g = gerer(fut.slice(i), e2, sl2, R2, dir, C2, base, -1); if (g) G.reprise_rc_alp = { r: +(g.r - cout2).toFixed(3), t: b.t }; break; } } } } }
     if (!G.normale) continue;
     T.push({ sym, dec: DEC, en: EN, et, ztf: c.zone.tf, asie: Array.isArray(SA) && h >= SA[0] && h < SA[1], obst: !!c.f.obst_majeur_2r, fib: Object.keys(FIBS), t: tE, dir, e, sl, R, risque: raisons.length ? 0.5 : 1, raisons, contre, iv, note, cout: +cout.toFixed(3), delai: (tE - W[debut].t) / 6e4, G });
     }
