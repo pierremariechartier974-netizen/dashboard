@@ -1,37 +1,37 @@
 {
- "le": 1797888731803,
+ "le": 1797891371800,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.83,
+   "pic_couverture": 0.67,
    "reference": "7 j",
-   "titres_6h": 15,
-   "titres_24h": 96,
+   "titres_6h": 12,
+   "titres_24h": 97,
    "escalade": 21,
-   "apaisement": 1,
-   "ton": 0.59,
+   "apaisement": 0,
+   "ton": 0.64,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Wall Street extends rally to a fourth session despite Hormuz oil spike and near-5% yields - CEO Economy",
+     "source": "CEO Economy",
+     "date": "Mon, 21 Dec 2026 21:29:06 GMT"
+    },
     {
      "titre": "Oil tanker catches fire after hitting mine in Strait of Hormuz: Iran - Anadolu Ajansı",
      "source": "Anadolu Ajansı",
      "date": "Mon, 21 Dec 2026 20:44:19 GMT"
     },
     {
+     "titre": "EU bans services to Russian-insured oil, LNG tankers in 22nd sanctions package - Shipping Telegraph",
+     "source": "Shipping Telegraph",
+     "date": "Mon, 21 Dec 2026 19:51:31 GMT"
+    },
+    {
      "titre": "Iran's Blockade Holds as Attacks Spread to the Red Sea, and Nearly 90% of Upstream Spending Only Offsets Decline - Energy News Beat",
      "source": "Energy News Beat",
      "date": "Mon, 21 Dec 2026 18:38:48 GMT"
-    },
-    {
-     "titre": "Hormuz Attacks Worry Traders, But Oil Mixed As Fundamentals Remain Robust - Ship & Bunker",
-     "source": "Ship & Bunker",
-     "date": "Mon, 21 Dec 2026 18:29:07 GMT"
-    },
-    {
-     "titre": "Iranian Parliament Approves Hamid Bovard as Oil Minister: 7 outlets compared - NewsCord",
-     "source": "NewsCord",
-     "date": "Mon, 21 Dec 2026 18:28:39 GMT"
     }
    ],
    "source": "Google News"
@@ -42,16 +42,21 @@
    "pic_couverture": 0.92,
    "reference": "7 j",
    "titres_6h": 8,
-   "titres_24h": 41,
+   "titres_24h": 40,
    "escalade": 8,
-   "apaisement": 1,
-   "ton": 0.35,
+   "apaisement": 2,
+   "ton": 0.3,
    "sens_probable": 0,
    "titres": [
     {
      "titre": "Gold Steadies as Traders Track Higher Dollar Ahead of Key Data - Bloomberg.com",
      "source": "Bloomberg.com",
      "date": "Mon, 21 Dec 2026 20:17:26 GMT"
+    },
+    {
+     "titre": "Congo approves stock market regulator ahead of planned 2027 launch - Mining.com",
+     "source": "Mining.com",
+     "date": "Mon, 21 Dec 2026 19:29:30 GMT"
     },
     {
      "titre": "At least 43 people killed in gold mine collapse in Sudan — RMF24 - UA.NEWS",
@@ -62,11 +67,6 @@
      "titre": "Sudan gold mine collapse kills at least 30 people - Al Jazeera",
      "source": "Al Jazeera",
      "date": "Mon, 21 Dec 2026 17:43:42 GMT"
-    },
-    {
-     "titre": "Iran Just Handed the World a Giant Clue How It Survives US Sanctions: It Imported 65 Metric Tons of Gold Worth More Than $5.8 Billion - National Security Journal",
-     "source": "National Security Journal",
-     "date": "Mon, 21 Dec 2026 17:42:16 GMT"
     }
    ],
    "source": "Google News"
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.11,
+   "pic_couverture": 1.14,
    "reference": "7 j",
-   "titres_6h": 36,
+   "titres_6h": 37,
    "titres_24h": 90,
-   "escalade": 45,
-   "apaisement": 7,
-   "ton": 0.47,
+   "escalade": 42,
+   "apaisement": 9,
+   "ton": 0.43,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Ukraine Restarts Air Medical Evacuations Abroad as Emergency Aircraft Flies Two Patients to Poland - UNITED24 Media",
+     "source": "UNITED24 Media",
+     "date": "Mon, 21 Dec 2026 21:50:02 GMT"
+    },
+    {
+     "titre": "Russian Sportswashing: A Test of Allied Teamwork - Center for European Policy Analysis (CEPA)",
+     "source": "Center for European Policy Analysis (CEPA)",
+     "date": "Mon, 21 Dec 2026 21:28:35 GMT"
+    },
+    {
+     "titre": "Foreign Affairs Council: Press remarks by High Representative Kaja Kallas upon arrival - EEAS",
+     "source": "EEAS",
+     "date": "Mon, 21 Dec 2026 21:28:08 GMT"
+    },
     {
      "titre": "Analysis: 7 Times Ukraine Shattered Putin’s Narrative in 2026 - Kyiv Post",
      "source": "Kyiv Post",
      "date": "Mon, 21 Dec 2026 21:10:55 GMT"
-    },
-    {
-     "titre": "Russia suspends rail traffic on Kerch bridge after Ukraine’s latest strike - The Guardian",
-     "source": "The Guardian",
-     "date": "Mon, 21 Dec 2026 20:33:00 GMT"
-    },
-    {
-     "titre": "Latvia Urges Stores to Drop Russian and Belarusian Goods, Saying Profits Help Fund War - UNITED24 Media",
-     "source": "UNITED24 Media",
-     "date": "Mon, 21 Dec 2026 20:12:55 GMT"
-    },
-    {
-     "titre": "ICRC says 315,000 people have been registered as missing in Russia’s war against Ukraine, with 10,000 new cases logged monthly - https://theins.press/en",
-     "source": "https://theins.press/en",
-     "date": "Mon, 21 Dec 2026 20:04:04 GMT"
     }
    ],
    "source": "Google News"
@@ -109,34 +109,34 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 1.54,
+   "pic_couverture": 1.75,
    "reference": "7 j",
-   "titres_6h": 14,
-   "titres_24h": 56,
-   "escalade": 9,
-   "apaisement": 1,
-   "ton": 0.2,
+   "titres_6h": 16,
+   "titres_24h": 57,
+   "escalade": 8,
+   "apaisement": 2,
+   "ton": 0.15,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Russia Intensifies Energy Strikes on Zaporizhzhia and Kharkiv - Demokratis.co.id",
-     "source": "Demokratis.co.id",
-     "date": "Mon, 21 Dec 2026 21:07:00 GMT"
+     "titre": "UKRAINE-CRISIS/RUSSIA-CRIMEA - San Mateo Daily Journal",
+     "source": "San Mateo Daily Journal",
+     "date": "Mon, 21 Dec 2026 21:46:13 GMT"
+    },
+    {
+     "titre": "Europe’s Automotive Industry Between Chinese Competition and EU Industrial Policy - Intereconomics | Review of European Economic Policy",
+     "source": "Intereconomics | Review of European Economic Policy",
+     "date": "Mon, 21 Dec 2026 20:44:01 GMT"
+    },
+    {
+     "titre": "Demand for steel in Russia has fallen to its lowest level in 15 years - UA.NEWS",
+     "source": "UA.NEWS",
+     "date": "Mon, 21 Dec 2026 20:31:15 GMT"
     },
     {
      "titre": "How Ukraine Ended Its Artillery Crisis - Trench Art | David Axe",
      "source": "Trench Art | David Axe",
      "date": "Mon, 21 Dec 2026 20:10:19 GMT"
-    },
-    {
-     "titre": "Germany Delivers Strong Message to Cuban Regime Amid Crisis - CubaHeadlines",
-     "source": "CubaHeadlines",
-     "date": "Mon, 21 Dec 2026 20:02:07 GMT"
-    },
-    {
-     "titre": "Why are European officials withholding info about Ukraine strikes from the US? - We Got This Covered",
-     "source": "We Got This Covered",
-     "date": "Mon, 21 Dec 2026 20:00:00 GMT"
     }
    ],
    "source": "Google News"
@@ -144,34 +144,34 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.23,
+   "pic_couverture": 1.36,
    "reference": "7 j",
-   "titres_6h": 29,
+   "titres_6h": 32,
    "titres_24h": 99,
-   "escalade": 15,
+   "escalade": 17,
    "apaisement": 0,
-   "ton": 0.2,
+   "ton": 0.24,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "BTC NTA 21-12-2026 $1.83010 - BusinessDesk",
-     "source": "BusinessDesk",
-     "date": "Mon, 21 Dec 2026 21:30:43 GMT"
+     "titre": "DOJ shuts down 48 websites allegedly tied to crypto Ponzi-style scheme - The Block",
+     "source": "The Block",
+     "date": "Mon, 21 Dec 2026 21:46:00 GMT"
     },
     {
-     "titre": "ONDO Price Crashes as Battle Over Late Founder’s $1.1 Billion Estate Intensifies - Bitcoin News",
+     "titre": "Coinbase Derivatives files SEC proposal to expand security futures listings - Crypto Briefing",
+     "source": "Crypto Briefing",
+     "date": "Mon, 21 Dec 2026 21:43:57 GMT"
+    },
+    {
+     "titre": "Anchorage Digital Tests Quantum-Resistant Bitcoin Transactions, Eyes 2027 Rollout - Bitcoin News",
      "source": "Bitcoin News",
-     "date": "Mon, 21 Dec 2026 21:11:13 GMT"
+     "date": "Mon, 21 Dec 2026 21:40:04 GMT"
     },
     {
-     "titre": "Ethereum ETF net inflows reach $47.7 million, ETH holds near $1,500 - Cryptonews.net",
-     "source": "Cryptonews.net",
-     "date": "Mon, 21 Dec 2026 21:06:42 GMT"
-    },
-    {
-     "titre": "Bears Keep Tugging Bitcoin's Price Below $45K as Glassnode Flags Year-End Risks - Bitcoin News",
-     "source": "Bitcoin News",
-     "date": "Mon, 21 Dec 2026 21:06:19 GMT"
+     "titre": "IBIT Price Forecast: BlackRock's Bitcoin ETF Slips to $25.52 as Outflows Hit $902M; $29.15 Target - TradingNEWS",
+     "source": "TradingNEWS",
+     "date": "Mon, 21 Dec 2026 21:35:37 GMT"
     }
    ],
    "source": "Google News"
@@ -179,34 +179,34 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "élevé",
-   "pic_couverture": 2.53,
+   "pic_couverture": 2.29,
    "reference": "7 j",
-   "titres_6h": 22,
+   "titres_6h": 20,
    "titres_24h": 50,
-   "escalade": 27,
+   "escalade": 26,
    "apaisement": 4,
-   "ton": 0.61,
+   "ton": 0.63,
    "sens_probable": -1,
    "titres": [
+    {
+     "titre": "Washington moves to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce. - MarketWatch",
+     "source": "MarketWatch",
+     "date": "Mon, 21 Dec 2026 22:07:00 GMT"
+    },
+    {
+     "titre": "EU launches WTO challenge against China’s dairy duties - Free Malaysia Today",
+     "source": "Free Malaysia Today",
+     "date": "Mon, 21 Dec 2026 21:25:53 GMT"
+    },
+    {
+     "titre": "EU and UK agree to suspend tariffs on each other’s EV exports - The Guardian",
+     "source": "The Guardian",
+     "date": "Mon, 21 Dec 2026 21:25:00 GMT"
+    },
     {
      "titre": "Dairy products: EU launches WTO dispute proceedings against China - Table.Briefings",
      "source": "Table.Briefings",
      "date": "Mon, 21 Dec 2026 21:11:22 GMT"
-    },
-    {
-     "titre": "EU challenges Chinese tariffs on European dairy products at WTO — South China Morning Post - UA.NEWS",
-     "source": "UA.NEWS",
-     "date": "Mon, 21 Dec 2026 21:01:24 GMT"
-    },
-    {
-     "titre": "EU hits China with WTO challenge over ‘retaliatory’ dairy duties - South China Morning Post",
-     "source": "South China Morning Post",
-     "date": "Mon, 21 Dec 2026 20:48:24 GMT"
-    },
-    {
-     "titre": "EU takes China dairy duties to WTO: what it means for NZ - B2B News",
-     "source": "B2B News",
-     "date": "Mon, 21 Dec 2026 20:43:21 GMT"
     }
    ],
    "source": "Google News"
@@ -214,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797286554169,
-    "c6": 14
-   },
    {
     "t": 1797289255085,
     "c6": 14
@@ -1165,13 +1161,13 @@
    {
     "t": 1797888731803,
     "c6": 15
+   },
+   {
+    "t": 1797891371800,
+    "c6": 12
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797286554169,
-    "c6": 8
-   },
    {
     "t": 1797289255085,
     "c6": 0
@@ -2119,13 +2115,13 @@
    {
     "t": 1797888731803,
     "c6": 8
+   },
+   {
+    "t": 1797891371800,
+    "c6": 8
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797286554169,
-    "c6": 76
-   },
    {
     "t": 1797289255085,
     "c6": 74
@@ -3073,13 +3069,13 @@
    {
     "t": 1797888731803,
     "c6": 36
+   },
+   {
+    "t": 1797891371800,
+    "c6": 37
    }
   ],
   "GER40": [
-   {
-    "t": 1797286554169,
-    "c6": 14
-   },
    {
     "t": 1797289255085,
     "c6": 11
@@ -4027,13 +4023,13 @@
    {
     "t": 1797888731803,
     "c6": 14
+   },
+   {
+    "t": 1797891371800,
+    "c6": 16
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797286554169,
-    "c6": 31
-   },
    {
     "t": 1797289255085,
     "c6": 26
@@ -4981,13 +4977,13 @@
    {
     "t": 1797888731803,
     "c6": 29
+   },
+   {
+    "t": 1797891371800,
+    "c6": 32
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797286554169,
-    "c6": 14
-   },
    {
     "t": 1797289255085,
     "c6": 17
@@ -5935,6 +5931,10 @@
    {
     "t": 1797888731803,
     "c6": 22
+   },
+   {
+    "t": 1797891371800,
+    "c6": 20
    }
   ]
  }
