@@ -1,0 +1,121 @@
+{
+ "cle": "2026-12-21|francfort|GER40",
+ "type": "OR",
+ "t": 1797849000000,
+ "symbole": "GER40",
+ "sens": "ACHAT",
+ "entree": 25717.5,
+ "stop": 25582.3,
+ "tp1": 25852.7,
+ "tp2": 25991.1,
+ "tp3": 26362,
+ "cible3": "extension de l'OR",
+ "lots": 0.034,
+ "zone": [
+  25617.3,
+  25642
+ ],
+ "fvg": null,
+ "decalage": 0,
+ "confirmations": [
+  "OPR (ouverture de Francfort) : impulsion haussière",
+  "Retour au 50 % (25 637,1)"
+ ],
+ "fenetre": "ouverture de Francfort",
+ "statut": "ouvert",
+ "etapes": 0,
+ "v": 10,
+ "compte": "Alpine 5 000 $",
+ "usd": 50,
+ "fin_veille": 1797850800000,
+ "source": "Capital.com",
+ "epic": "DE40",
+ "liq": [
+  {
+   "name": "PDH",
+   "p": 25477
+  },
+  {
+   "name": "PDL",
+   "p": 25457.9
+  },
+  {
+   "name": "PWH",
+   "p": 25508.7
+  },
+  {
+   "name": "PWL",
+   "p": 24751.3
+  },
+  {
+   "name": "AH",
+   "p": 25602.1
+  },
+  {
+   "name": "AL",
+   "p": 25439.3
+  },
+  {
+   "name": "EQH",
+   "p": 25951.3
+  },
+  {
+   "name": "EQL",
+   "p": 25236.4
+  }
+ ],
+ "atr": 55.27232897883944,
+ "obstacles": [
+  {
+   "p": 25690.4,
+   "n": "supply H4",
+   "zone": 1,
+   "majeur": true
+  },
+  {
+   "p": 25991.1,
+   "n": "supply H1",
+   "zone": 1,
+   "majeur": true
+  },
+  {
+   "p": 26362,
+   "n": "supply H1",
+   "zone": 1,
+   "majeur": true
+  },
+  {
+   "p": 25951.3,
+   "n": "EQH"
+  }
+ ],
+ "eurusd": 1.06826,
+ "gestion": "suivi",
+ "be_r": 1.5,
+ "tp1_r": 2,
+ "tp1_part": 0.25,
+ "cibles": [
+  {
+   "p": 25991.1,
+   "n": "supply H1",
+   "rr": 2
+  },
+  {
+   "p": 26362,
+   "n": "supply H1",
+   "rr": 4.8
+  }
+ ],
+ "risque_facteur": 1,
+ "frais": {
+  "spread": 1.7999999999992724,
+  "prime": 5.786,
+  "r": 0.043
+ },
+ "t_potentiel": 1797841524139,
+ "confirme": {
+  "m1": true,
+  "m3": true,
+  "m5": false
+ }
+}
