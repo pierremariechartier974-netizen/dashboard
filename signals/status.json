@@ -1,5 +1,5 @@
 {
- "le": 1797885624710,
+ "le": 1797885924623,
  "fenetre": "session de New York",
  "setups": true,
  "actifs": {
@@ -7,7 +7,7 @@
   "EURUSD": "aucune demand touchée ; aucune supply touchée",
   "GER40": "aucune demand touchée ; zone flip H4 touchée mais hors retracement Fibonacci",
   "BTCUSD": "aucune demand touchée ; aucune supply touchée",
-  "USOIL": "supply H4 touchée, CHoCH M5 pas encore validé ; setup achat écarté par les règles apprises : pas de : Zone dans l'OTE Fibonacci 61,8–78,6 %"
+  "USOIL": "CHoCH effacé ; supply H4 touchée, CHoCH M5 pas encore validé"
  },
  "sources": {
   "BTCUSD": "Capital.com",
@@ -19,7 +19,7 @@
  "bougies": {
   "BTCUSD": {
    "source": "Alpine (recalées sur Capital.com)",
-   "ecart": -27
+   "ecart": -26
   },
   "EURUSD": {
    "source": "Alpine (recalées sur Capital.com)",
