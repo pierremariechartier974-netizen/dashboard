@@ -1,37 +1,37 @@
 {
- "le": 1797980455747,
+ "le": 1797983195882,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.91,
+   "pic_couverture": 1.08,
    "reference": "7 j",
-   "titres_6h": 16,
+   "titres_6h": 19,
    "titres_24h": 99,
-   "escalade": 16,
+   "escalade": 18,
    "apaisement": 3,
-   "ton": 0.38,
+   "ton": 0.42,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "US bond market today: 30-year, 10-year, 2-year US Treasury yield note muted as Strait of Hormuz deadlock p - The Economic Times",
+     "source": "The Economic Times",
+     "date": "Tue, 22 Dec 2026 23:12:57 GMT"
+    },
+    {
+     "titre": "Global Oil Supply Disrupted As 2 Vessels Struck, Set Ablaze In Hormuz - Howl.link",
+     "source": "Howl.link",
+     "date": "Tue, 22 Dec 2026 23:02:06 GMT"
+    },
     {
      "titre": "Why are tensions high between the US and Cuba right now? - BBC",
      "source": "BBC",
      "date": "Tue, 22 Dec 2026 21:39:23 GMT"
     },
     {
-     "titre": "Iran announces two oil tankers hit mines in eastern Strait of Hormuz - Apa.az",
-     "source": "Apa.az",
-     "date": "Tue, 22 Dec 2026 21:38:00 GMT"
-    },
-    {
      "titre": "Oil Steadies With Ship Attacks and Trump-Eisenkot Meet in Focus - Bloomberg.com",
      "source": "Bloomberg.com",
      "date": "Tue, 22 Dec 2026 20:17:36 GMT"
-    },
-    {
-     "titre": "Oil Prices Today: Brent Holds Near $90 as Hormuz Attacks Meet Saudi Export Rebound - The Eastern Herald",
-     "source": "The Eastern Herald",
-     "date": "Tue, 22 Dec 2026 19:15:46 GMT"
     }
    ],
    "source": "Google News"
@@ -39,34 +39,34 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.45,
+   "pic_couverture": 0.57,
    "reference": "7 j",
-   "titres_6h": 4,
-   "titres_24h": 38,
+   "titres_6h": 5,
+   "titres_24h": 42,
    "escalade": 8,
    "apaisement": 1,
    "ton": 0.47,
    "sens_probable": 0,
    "titres": [
     {
+     "titre": "Threat of renewed US-China chip war hits stocks - NST Online",
+     "source": "NST Online",
+     "date": "Tue, 22 Dec 2026 22:56:55 GMT"
+    },
+    {
      "titre": "SMX: The Business Case for Recycled Plastic Is Becoming Too Compelling to Ignore - TradingView",
      "source": "TradingView",
      "date": "Tue, 22 Dec 2026 22:00:00 GMT"
     },
     {
-     "titre": "Industry and INL collaborate to test new varieties of TRISO fuel - American Nuclear Society -- ANS",
-     "source": "American Nuclear Society -- ANS",
-     "date": "Tue, 22 Dec 2026 18:27:26 GMT"
+     "titre": "World in brief: December 22, 2026 - Morning Star | The People’s Daily | Morning Star",
+     "source": "Morning Star | The People’s Daily | Morning Star",
+     "date": "Tue, 22 Dec 2026 20:07:12 GMT"
     },
     {
      "titre": "Analysis: Syria’s 2026 Geopolitical Game and 2027 Prospects - Syria Report",
      "source": "Syria Report",
-     "date": "Tue, 22 Dec 2026 17:36:20 GMT"
-    },
-    {
-     "titre": "Amazon Nuclear Plans Put 3 AI Power Stocks in Focus - JournalArta",
-     "source": "JournalArta",
-     "date": "Tue, 22 Dec 2026 17:36:00 GMT"
+     "date": "Tue, 22 Dec 2026 19:14:43 GMT"
     }
    ],
    "source": "Google News"
@@ -74,19 +74,24 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.25,
+   "pic_couverture": 1.1,
    "reference": "7 j",
-   "titres_6h": 41,
-   "titres_24h": 82,
-   "escalade": 38,
-   "apaisement": 9,
-   "ton": 0.44,
+   "titres_6h": 36,
+   "titres_24h": 81,
+   "escalade": 36,
+   "apaisement": 8,
+   "ton": 0.43,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "The Billionaire at the Center of Russia’s Weapons Deals With Iran - The New York Times",
-     "source": "The New York Times",
-     "date": "Tue, 22 Dec 2026 22:50:20 GMT"
+     "titre": "Ukraine’s war-hero ambassador to U.K. resigns, reopening political wounds - The Washington Post",
+     "source": "The Washington Post",
+     "date": "Tue, 22 Dec 2026 23:31:58 GMT"
+    },
+    {
+     "titre": "Ukraine News Today: Breaking Updates & Live Coverage - December 23, 2026 from Kyiv Post - Kyiv Post",
+     "source": "Kyiv Post",
+     "date": "Tue, 22 Dec 2026 23:07:10 GMT"
     },
     {
      "titre": "Russia strikes Kiev with ballistic missiles ahead of Christmas ceasefire - TRT World",
@@ -97,11 +102,6 @@
      "titre": "‘Our mission was to hold on as long as we could’: 320 days in a bunker on Ukraine’s frontline - The Guardian",
      "source": "The Guardian",
      "date": "Tue, 22 Dec 2026 22:37:00 GMT"
-    },
-    {
-     "titre": "Trump’s disastrous year in foreign policy - Diplomatic, by Laura Rozen",
-     "source": "Diplomatic, by Laura Rozen",
-     "date": "Tue, 22 Dec 2026 22:07:29 GMT"
     }
    ],
    "source": "Google News"
@@ -109,19 +109,24 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.69,
+   "pic_couverture": 0.78,
    "reference": "7 j",
-   "titres_6h": 7,
-   "titres_24h": 60,
-   "escalade": 13,
+   "titres_6h": 8,
+   "titres_24h": 57,
+   "escalade": 10,
    "apaisement": 1,
-   "ton": 0.41,
+   "ton": 0.35,
    "sens_probable": 0,
    "titres": [
     {
      "titre": "UN Refugee Agency warns of critical funding shortage as Ukraine war nears five-year mark - 6abc Philadelphia",
      "source": "6abc Philadelphia",
-     "date": "Tue, 22 Dec 2026 21:51:27 GMT"
+     "date": "Tue, 22 Dec 2026 21:53:20 GMT"
+    },
+    {
+     "titre": "Crisis In Ukraine: U.S. Imposes Targeted Sanctions - Legal 500",
+     "source": "Legal 500",
+     "date": "Tue, 22 Dec 2026 20:39:32 GMT"
     },
     {
      "titre": "After new strikes on Crimean Bridge, transportation crisis ensued: hundreds of russians stranded at train station - ukranews",
@@ -132,11 +137,6 @@
      "titre": "Japan's new security policy aims to sustain society through long crisis - Nikkei Asia",
      "source": "Nikkei Asia",
      "date": "Tue, 22 Dec 2026 20:05:00 GMT"
-    },
-    {
-     "titre": "PERSPECTIVE: Iran War Risks Fracturing Saudi-Russia Oil Pact: Bousso - EnergyNow.com",
-     "source": "EnergyNow.com",
-     "date": "Tue, 22 Dec 2026 19:58:43 GMT"
     }
    ],
    "source": "Google News"
@@ -144,15 +144,25 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.24,
+   "pic_couverture": 1.07,
    "reference": "7 j",
-   "titres_6h": 30,
+   "titres_6h": 26,
    "titres_24h": 96,
-   "escalade": 11,
+   "escalade": 9,
    "apaisement": 4,
-   "ton": 0.1,
+   "ton": 0.08,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Bitcoin and the world economy, from inclusion to regulation - Meridian Star",
+     "source": "Meridian Star",
+     "date": "Tue, 22 Dec 2026 23:45:51 GMT"
+    },
+    {
+     "titre": "Crypto Market Today, Dec. 22: Bitcoin Climbs 10%, Zcash Surges Nearly 20% as Anthropic Releases New Crypto Security Research - The Globe and Mail",
+     "source": "The Globe and Mail",
+     "date": "Tue, 22 Dec 2026 23:13:01 GMT"
+    },
     {
      "titre": "Crypto Regulation: How Political Uncertainty Creates Volatility and Risk - AOL.com",
      "source": "AOL.com",
@@ -162,16 +172,6 @@
      "titre": "Bitcoin's quantum worries ease? Anthropic's research sparks 6% surge - Seeking Alpha",
      "source": "Seeking Alpha",
      "date": "Tue, 22 Dec 2026 21:52:25 GMT"
-    },
-    {
-     "titre": "IBIT Price Forecast — NASDAQ:IBIT ($25.73) $28.92 Upside Target on Slowing $1.92B Bitcoin ETF Outflows - TradingNEWS",
-     "source": "TradingNEWS",
-     "date": "Tue, 22 Dec 2026 21:29:35 GMT"
-    },
-    {
-     "titre": "Zcash surges 25%, bitcoin edges higher after Anthropic publishes post-quantum research notes - The Block",
-     "source": "The Block",
-     "date": "Tue, 22 Dec 2026 21:28:00 GMT"
     }
    ],
    "source": "Google News"
@@ -183,30 +183,30 @@
    "reference": "7 j",
    "titres_6h": 11,
    "titres_24h": 55,
-   "escalade": 22,
+   "escalade": 20,
    "apaisement": 2,
-   "ton": 0.71,
+   "ton": 0.67,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "China chip group urges sanctions over US export bill, then removes its statement - investingLive",
+     "source": "investingLive",
+     "date": "Tue, 22 Dec 2026 23:21:46 GMT"
+    },
+    {
+     "titre": "US President Donald Trump expresses concerns over bill limiting chip exports - FXStreet",
+     "source": "FXStreet",
+     "date": "Tue, 22 Dec 2026 23:19:55 GMT"
+    },
+    {
+     "titre": "Mobile alarms, security upgrades and de-escalation training: life for MPs after Helen Haines’ alleged attack - The Guardian",
+     "source": "The Guardian",
+     "date": "Tue, 22 Dec 2026 23:03:00 GMT"
+    },
     {
      "titre": "Opinion | Americans hoping for a weakened China must be careful what they wish for - South China Morning Post",
      "source": "South China Morning Post",
      "date": "Tue, 22 Dec 2026 21:30:06 GMT"
-    },
-    {
-     "titre": "China semiconductor body urges Beijing to retaliate against US chip export curbs, calls for targeted... - Moneycontrol.com",
-     "source": "Moneycontrol.com",
-     "date": "Tue, 22 Dec 2026 21:15:00 GMT"
-    },
-    {
-     "titre": "75 Cars Without Plates Head to North Korea at Night, Signs of Chinese Vehicle Exports in Breach of Sanctions - 뉴스1",
-     "source": "뉴스1",
-     "date": "Tue, 22 Dec 2026 20:34:07 GMT"
-    },
-    {
-     "titre": "China Turns To Indigenous Tech After Fresh US Chip Curbs - WE News English",
-     "source": "WE News English",
-     "date": "Tue, 22 Dec 2026 20:29:34 GMT"
     }
    ],
    "source": "Google News"
@@ -214,14 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797375657170,
-    "c6": 15
-   },
-   {
-    "t": 1797378266614,
-    "c6": 19
-   },
    {
     "t": 1797380776920,
     "c6": 15
@@ -1173,17 +1165,13 @@
    {
     "t": 1797980455747,
     "c6": 16
+   },
+   {
+    "t": 1797983195882,
+    "c6": 19
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797375657170,
-    "c6": 8
-   },
-   {
-    "t": 1797378266614,
-    "c6": 8
-   },
    {
     "t": 1797380776920,
     "c6": 6
@@ -2135,17 +2123,13 @@
    {
     "t": 1797980455747,
     "c6": 4
+   },
+   {
+    "t": 1797983195882,
+    "c6": 5
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797375657170,
-    "c6": 51
-   },
-   {
-    "t": 1797378266614,
-    "c6": 52
-   },
    {
     "t": 1797380776920,
     "c6": 53
@@ -3097,17 +3081,13 @@
    {
     "t": 1797980455747,
     "c6": 41
+   },
+   {
+    "t": 1797983195882,
+    "c6": 36
    }
   ],
   "GER40": [
-   {
-    "t": 1797375657170,
-    "c6": 10
-   },
-   {
-    "t": 1797378266614,
-    "c6": 10
-   },
    {
     "t": 1797380776920,
     "c6": 11
@@ -4059,17 +4039,13 @@
    {
     "t": 1797980455747,
     "c6": 7
+   },
+   {
+    "t": 1797983195882,
+    "c6": 8
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797375657170,
-    "c6": 31
-   },
-   {
-    "t": 1797378266614,
-    "c6": 26
-   },
    {
     "t": 1797380776920,
     "c6": 25
@@ -5021,17 +4997,13 @@
    {
     "t": 1797980455747,
     "c6": 30
+   },
+   {
+    "t": 1797983195882,
+    "c6": 26
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797375657170,
-    "c6": 7
-   },
-   {
-    "t": 1797378266614,
-    "c6": 6
-   },
    {
     "t": 1797380776920,
     "c6": 6
@@ -5982,6 +5954,10 @@
    },
    {
     "t": 1797980455747,
+    "c6": 11
+   },
+   {
+    "t": 1797983195882,
     "c6": 11
    }
   ]
