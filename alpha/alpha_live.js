@@ -67,7 +67,7 @@ async function traiter(m, opt = {}) {
   await passer(paire, nous, (C.stop_pips || 30) * pip, `INVERSE de leur ${x[2]} (leur entrée est dans une ${z.type} ${z.tf} ${z.lo.toFixed(d)}–${z.hi.toFixed(d)})`, 'inverse');
 }
 /* ordre au marché commun (inverse ou règle propre) : stop à distPrix, TP 2R, risque du module, limite du jour, une position par paire */
-async function passer(paire, nous, distPrix, libelle, regle) {
+async function passer(paire, nous, distPrix, libelle, regle, cible) {
   const sens = nous > 0 ? 'ACHAT' : 'VENTE', pip = pipDe(paire), d = dec(paire);
   if (ETAT.ouverts.some(o => o.paire === paire)) { await tg(`ℹ️ ${paire} : déjà une position ouverte, pas de nouvelle entrée.`); return false; }
   const acc = await CAP.compte(); if (!CAP.estDemo() || String(acc.id) !== String(C.capital_compte_id)) { await tg(`⛔ Refus : compte actif ${acc.id}, attendu « Test alpha market ».`); return false; }
@@ -76,12 +76,20 @@ async function passer(paire, nous, distPrix, libelle, regle) {
   const mk = await CAP.marche(paire), px = nous > 0 ? mk.offer : mk.bid; let dist = distPrix;
   for (let essai = 0; essai < 2; essai++) {
     const sl = px - nous * dist, tp = px + nous * (C.tp_r || 2) * dist;
+    /* 22/12 (mode principal) : gestion du compte principal — TP1 25 % à 2R, le reste vers la prochaine zone opposée (2R mini, 4R si aucune), BE à 1,5R */
+    const PRINC = C.mode === 'principal', tpR = PRINC ? (cible && nous * (cible - px) >= 2 * dist ? cible : px + nous * 4 * dist) : tp;
     const T0 = await CAP.taille(paire, risque, 1, 1), fx = T0.devise && T0.devise !== 'USD' && acc.devise === 'USD' ? (await taux(T0.devise)) : 1;
     const T = await CAP.taille(paire, risque, dist, fx); if (!(T.taille >= T.min)) { await tg(`⚠️ ${paire} : taille trop petite.`); return false; }
-    try { const r = await CAP.ouvrir(paire, sens, T.taille, +sl.toFixed(d), +tp.toFixed(d)); const id = r.affectedDeals && r.affectedDeals[0] ? r.affectedDeals[0].dealId : r.dealId;
-      if (r.dealStatus !== 'ACCEPTED' || !id) { await tg(`⚠️ ${paire} : ordre refusé (${r.reason || r.dealStatus}).`); return false; }
-      const e = +r.level || px; ETAT.ouverts.push({ paire, dir: nous, sens, e, sl, tp, R: dist, dealId: id, t: Date.now(), risque: +risque.toFixed(2), regle });
-      await tg(`${nous > 0 ? '🔵 ACHAT' : '🔴 VENTE'} ${paire} à ${e.toFixed(d)} — ${libelle}\n⛔ Stop ${sl.toFixed(d)} (${(dist / pip).toFixed(1)} pips) · 🎯 TP ${tp.toFixed(d)} (2R) · risque ${risque.toFixed(0)} $`);
+    try {
+      const idDe = r => r.affectedDeals && r.affectedDeals[0] ? r.affectedDeals[0].dealId : r.dealId;
+      let jambes = [], e = px;
+      if (PRINC) { const pas = T.step || T.min || 0.01, t1 = Math.max(T.min, Math.round(T.taille * 0.25 / pas) * pas), t2 = +(T.taille - t1).toFixed(6);
+        if (t2 >= T.min) { const r1 = await CAP.ouvrir(paire, sens, +t1.toFixed(6), +sl.toFixed(d), +tp.toFixed(d)); if (r1.dealStatus === 'ACCEPTED' && idDe(r1)) { jambes.push({ dealId: idDe(r1), part: t1 / T.taille, tp, role: 'tp1' }); e = +r1.level || px; }
+          const r2 = await CAP.ouvrir(paire, sens, t2, +sl.toFixed(d), +tpR.toFixed(d)); if (r2.dealStatus === 'ACCEPTED' && idDe(r2)) jambes.push({ dealId: idDe(r2), part: t2 / T.taille, tp: tpR, role: 'suite' }); } }
+      if (!jambes.length) { const r = await CAP.ouvrir(paire, sens, T.taille, +sl.toFixed(d), +(PRINC ? tpR : tp).toFixed(d)); if (r.dealStatus !== 'ACCEPTED' || !idDe(r)) { await tg(`⚠️ ${paire} : ordre refusé (${r.reason || r.dealStatus}).`); return false; } jambes.push({ dealId: idDe(r), part: 1, tp: PRINC ? tpR : tp, role: 'unique' }); e = +r.level || px; }
+      ETAT.ouverts.push({ paire, dir: nous, sens, e, sl, tp: jambes[jambes.length - 1].tp, R: dist, dealId: jambes[0].dealId, jambes, t: Date.now(), risque: +risque.toFixed(2), regle });
+      const rr = x => (nous * (x - e) / dist).toFixed(1);
+      await tg(`${nous > 0 ? '🔵 ACHAT' : '🔴 VENTE'} ${paire} à ${e.toFixed(d)} — ${libelle}\n⛔ Stop ${sl.toFixed(d)} (${(dist / pip).toFixed(1)} pips) · ${jambes.length > 1 ? `🎯 TP1 25 % ${tp.toFixed(d)} (2R) · suite ${tpR.toFixed(d)} (${rr(tpR)}R${cible && nous * (cible - px) >= 2 * dist ? ', prochaine zone opposée' : ''}) · BE à 1,5R` : `🎯 TP ${(PRINC ? tpR : tp).toFixed(d)} (${rr(PRINC ? tpR : tp)}R)`} · risque ${risque.toFixed(0)} $`);
       sauver('entrée'); return true;
     } catch (e) { const mm = /stoploss\.(minvalue|maxvalue): ([\d.]+)/.exec(e.message); if (mm && essai === 0) { dist = Math.abs(+mm[2] - px) + pip; continue; } await tg(`⚠️ ${paire} : ordre en échec (${e.message}).`); return false; } }
   return false;
@@ -128,7 +136,9 @@ async function surveiller() {
         if (PRINC) { /* obstacle majeur (zone opposée H1/H4) avant 2R : pas de trade, comme sur le compte principal */
           const cible = last.c + dir * 2 * dist, obst = sd.zones.find(o => o.type !== z.type && (o.tf === 'H1' || o.tf === 'H4') && (dir > 0 ? o.lo > last.c && o.lo < cible : o.hi < last.c && o.hi > cible));
           if (obst) { w.fait = now; await tg(`ℹ️ ${w.paire} : setup ${dir > 0 ? 'ACHAT' : 'VENTE'} confirmé sur ${z.type} ${z.tf}, mais ${obst.type} ${obst.tf} ${obst.lo.toFixed(dec(w.paire))}–${obst.hi.toFixed(dec(w.paire))} avant 2R : pas de trade.`); sauver('obstacle'); break; } }
-        w.fait = now; await passer(w.paire, dir, dist, `${PRINC ? 'règles du compte principal' : 'NOTRE règle'} sur l'actif annoncé (signal ${w.origine} du canal, ${dir > 0 === (w.origine === 'BUY') ? 'même sens' : 'sens inverse'}) : ${z.type} ${z.tf} ${z.lo.toFixed(dec(w.paire))}–${z.hi.toFixed(dec(w.paire))} touchée, rejet ${PRINC ? 'M15' : 'M5'} confirmé, stop au-delà de l'extrême`, 'propre');
+        const opp = sd.zones.filter(o => o.type !== z.type && (o.tf === 'H1' || o.tf === 'H4') && (dir > 0 ? o.lo > last.c : o.hi < last.c)).sort((a, b) => dir > 0 ? a.lo - b.lo : b.hi - a.hi)[0];
+        const cible = opp ? (dir > 0 ? opp.lo : opp.hi) : null;
+        w.fait = now; await passer(w.paire, dir, dist, `${PRINC ? 'règles du compte principal' : 'NOTRE règle'} sur l'actif annoncé (signal ${w.origine} du canal, ${dir > 0 === (w.origine === 'BUY') ? 'même sens' : 'sens inverse'}) : ${z.type} ${z.tf} ${z.lo.toFixed(dec(w.paire))}–${z.hi.toFixed(dec(w.paire))} touchée, rejet ${PRINC ? 'M15' : 'M5'} confirmé, stop au-delà de l'extrême`, 'propre', cible);
         sauver('surveillance'); break;
       }
     } catch (e) { CTS = null; console.error('[alpha] surveillance', e.message.slice(0, 80)); }
@@ -175,12 +185,19 @@ const kzAvant30 = t => { const E = require('../engine.js'), a = E.killzones(t), 
 async function gerer() {
   if (!ETAT.ouverts.length) return;
   const P = await CAP.positions(), vivants = new Set(P.map(p => p.position && p.position.dealId));
+  /* 22/12 : positions en plusieurs jambes (TP1 + suite) ; BE à 1,5R sur ce qui reste */
+  for (const o of ETAT.ouverts) { if (!o.jambes) o.jambes = [{ dealId: o.dealId, part: 1, tp: o.tp, role: 'unique' }];
+    for (const j of o.jambes) if (!j.fin && !vivants.has(j.dealId)) { j.fin = Date.now(); }
+    const rest = o.jambes.filter(j => !j.fin); if (!rest.length || o.be15) continue;
+    try { const mk = await CAP.marche(o.paire), prix = o.dir > 0 ? mk.bid : mk.offer;
+      if (o.dir * (prix - o.e) >= 1.5 * o.R) { const be = +(o.e + o.dir * 1.1 * Math.abs(mk.offer - mk.bid)).toFixed(dec(o.paire)); for (const j of rest) await CAP.stopAuPrix(j.dealId, be, j.tp); o.be15 = o.be = be; await tg(`🔒 ${o.paire} ${o.sens} : 1,5R atteint, stop au break-even (${be}).`); sauver('BE 1,5R'); } } catch (e) { } }
   const kzS = kzAvant30(Date.now());
   if (kzS) for (const o of ETAT.ouverts) { if (o.be || !vivants.has(o.dealId)) continue; const mk = await CAP.marche(o.paire), prix = o.dir > 0 ? mk.bid : mk.offer, cur = o.dir * (prix - o.e) / o.R;
     if (cur >= 0.3) { const be = +(o.e + o.dir * 1.1 * Math.abs(mk.offer - mk.bid)).toFixed(dec(o.paire)); try { await CAP.stopAuPrix(o.dealId, be, o.tp); o.be = be; await tg(`⏰ ${o.paire} ${o.sens} en gain, kill zone de ${kzS} dans moins de 30 min : stop au break-even.`); sauver('BE kill zone'); } catch (e) { } } }
-  for (const o of [...ETAT.ouverts]) { if (vivants.has(o.dealId)) continue;
+  for (const o of [...ETAT.ouverts]) { if ((o.jambes || []).some(j => !j.fin)) continue;
     const mk = await CAP.marche(o.paire), prix = o.dir > 0 ? mk.bid : mk.offer, d = dec(o.paire);
-    const r = o.dir * (prix - o.tp) >= -0.3 * o.R ? 2 : o.dir * (prix - o.sl) <= 0.3 * o.R ? -1 : +(o.dir * (prix - o.e) / o.R).toFixed(2);
+    const rj = j => { const vise = o.dir * (j.tp - o.e) / o.R; return o.dir * (prix - j.tp) >= -0.3 * o.R ? vise : o.be && o.dir * (prix - o.be) <= 0.3 * o.R ? o.dir * (o.be - o.e) / o.R : o.dir * (prix - o.sl) <= 0.3 * o.R ? -1 : o.dir * (prix - o.e) / o.R; };
+    const r = +(o.jambes || [{ part: 1, tp: o.tp }]).reduce((a, j) => a + j.part * rj(j), 0).toFixed(2);
     ETAT.journal.push({ ...o, clos: Date.now(), r, usd: +(r * o.risque).toFixed(2) }); ETAT.ouverts = ETAT.ouverts.filter(x => x !== o);
     const tot = ETAT.journal.reduce((a, x) => a + x.r, 0); let solde = ''; try { solde = ` · solde ${(await CAP.compte()).solde.toFixed(0)} $`; } catch (e) { }
     await tg(`🏁 ${o.paire} ${o.sens} ${o.e.toFixed(d)} clôturé : ${r > 0 ? '+' : ''}${r}R (estimation)\nModule : ${ETAT.journal.length} trade(s), total ${tot >= 0 ? '+' : ''}${tot.toFixed(1)}R${solde}`); sauver('clôture'); }
