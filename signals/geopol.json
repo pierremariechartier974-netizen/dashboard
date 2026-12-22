@@ -1,18 +1,28 @@
 {
- "le": 1797930713277,
+ "le": 1797933393904,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 1.0,
+   "pic_couverture": 1.01,
    "reference": "7 j",
    "titres_6h": 18,
-   "titres_24h": 88,
+   "titres_24h": 92,
    "escalade": 9,
-   "apaisement": 1,
-   "ton": 0.27,
+   "apaisement": 2,
+   "ton": 0.22,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Iran Claims Two More Oil Tankers Hit Naval Mines in Hormuz - Crude Oil Prices Today | OilPrice.com",
+     "source": "Crude Oil Prices Today | OilPrice.com",
+     "date": "Tue, 22 Dec 2026 09:45:00 GMT"
+    },
+    {
+     "titre": "LPG tanker with 5 Indian seafarers hit by projectile in Strait of Hormuz - Business Standard",
+     "source": "Business Standard",
+     "date": "Tue, 22 Dec 2026 08:47:33 GMT"
+    },
     {
      "titre": "Hormuz claims may reach $15 billion - Oil & Gas Middle East",
      "source": "Oil & Gas Middle East",
@@ -22,16 +32,6 @@
      "titre": "Crude Holds Near $81.32 on Saudi Supply, Hormuz Risk - TradingPedia",
      "source": "TradingPedia",
      "date": "Tue, 22 Dec 2026 08:12:58 GMT"
-    },
-    {
-     "titre": "Strait of Hormuz attacks drive Brent crude above $90 - UkrMedia News",
-     "source": "UkrMedia News",
-     "date": "Tue, 22 Dec 2026 08:01:56 GMT"
-    },
-    {
-     "titre": "Indian Oil Plans To Buy Supertankers For The First Time After Hormuz Supply Crisis - Business Today",
-     "source": "Business Today",
-     "date": "Tue, 22 Dec 2026 07:46:25 GMT"
     }
    ],
    "source": "Google News"
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.02,
+   "pic_couverture": 1.17,
    "reference": "7 j",
-   "titres_6h": 33,
+   "titres_6h": 38,
    "titres_24h": 95,
    "escalade": 30,
    "apaisement": 6,
-   "ton": 0.51,
+   "ton": 0.48,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Ukraine’s Unmanned Arsenal Is Growing Fast—and Its 2026 Procurement Figures Show by How Much - UNITED24 Media",
+     "titre": "Russia Faces Growing Manpower Shortage as Losses Outpace Recruitment, ISW Says - UNITED24 Media",
      "source": "UNITED24 Media",
-     "date": "Tue, 22 Dec 2026 09:05:48 GMT"
+     "date": "Tue, 22 Dec 2026 09:32:05 GMT"
     },
     {
-     "titre": "Frequent Russian attacks on ships in the Black Sea test NATO's readiness - Tomorrow's Affairs",
-     "source": "Tomorrow's Affairs",
-     "date": "Tue, 22 Dec 2026 09:01:34 GMT"
+     "titre": "Years after Nigeria’s president highlighted the dangers Ukraine and Russia posed, Kyiv has set its sights on the DRC and Africa’s 3rd most powerful military - Business Insider Africa",
+     "source": "Business Insider Africa",
+     "date": "Tue, 22 Dec 2026 09:30:19 GMT"
     },
     {
-     "titre": "Germany's Merz sees chance for peace in Ukraine in spring - The Kyiv Independent",
-     "source": "The Kyiv Independent",
-     "date": "Tue, 22 Dec 2026 08:52:47 GMT"
+     "titre": "Ukraine Hits Bridge Between Annexed Crimea and Occupied Ukraine, Official Says - The Moscow Times",
+     "source": "The Moscow Times",
+     "date": "Tue, 22 Dec 2026 09:22:52 GMT"
     },
     {
-     "titre": "Ukraine reportedly strikes bridge linking Crimea to Russian-occupied part of Kherson Oblast - The Kyiv Independent",
-     "source": "The Kyiv Independent",
-     "date": "Tue, 22 Dec 2026 08:44:34 GMT"
+     "titre": "Why the Black Sea's waters are so dangerous for NATO forces - DW.com",
+     "source": "DW.com",
+     "date": "Tue, 22 Dec 2026 09:10:50 GMT"
     }
    ],
    "source": "Google News"
@@ -109,24 +109,24 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 1.34,
+   "pic_couverture": 1.23,
    "reference": "7 j",
-   "titres_6h": 13,
-   "titres_24h": 57,
+   "titres_6h": 12,
+   "titres_24h": 59,
    "escalade": 6,
    "apaisement": 2,
    "ton": 0.17,
    "sens_probable": 0,
    "titres": [
     {
+     "titre": "In the lands of Hitler, Mussolini and Franco, the far right is rising again - The New Indian Express",
+     "source": "The New Indian Express",
+     "date": "Tue, 22 Dec 2026 09:13:12 GMT"
+    },
+    {
      "titre": "Putin launches major Arctic gas project for domestic market - IDNFinancials",
      "source": "IDNFinancials",
      "date": "Tue, 22 Dec 2026 08:40:00 GMT"
-    },
-    {
-     "titre": "In the lands of Hitler, Mussolini and Franco, the far right is rising again - Newsday",
-     "source": "Newsday",
-     "date": "Tue, 22 Dec 2026 08:26:23 GMT"
     },
     {
      "titre": "SpiceJet Crisis Deepens: Employees Protest Unpaid Salaries As Pilots, Lessors Turn Against Airline - Livemint",
@@ -134,9 +134,9 @@
      "date": "Tue, 22 Dec 2026 08:25:36 GMT"
     },
     {
-     "titre": "Tanker struck by 2 unidentified projectiles off Iraq’s coast: UK maritime agency - Anadolu Ajansı",
-     "source": "Anadolu Ajansı",
-     "date": "Tue, 22 Dec 2026 08:23:04 GMT"
+     "titre": "\"We will have to change the tablecloth\": pre-election revolt in Central Europe for Russian gas - EADaily",
+     "source": "EADaily",
+     "date": "Tue, 22 Dec 2026 08:15:00 GMT"
     }
    ],
    "source": "Google News"
@@ -144,34 +144,34 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.02,
+   "pic_couverture": 1.27,
    "reference": "7 j",
-   "titres_6h": 25,
+   "titres_6h": 31,
    "titres_24h": 96,
-   "escalade": 5,
-   "apaisement": 1,
-   "ton": 0.11,
+   "escalade": 3,
+   "apaisement": 3,
+   "ton": 0.0,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Key Takeaways from the EU’s 22nd Sanctions Package against Russia - Freshfields",
-     "source": "Freshfields",
-     "date": "Tue, 22 Dec 2026 08:43:59 GMT"
+     "titre": "Bitcoin ETFs are losing billions in a reversal even the dot-com crash failed to produce - CryptoSlate",
+     "source": "CryptoSlate",
+     "date": "Tue, 22 Dec 2026 09:50:59 GMT"
     },
     {
-     "titre": "Bitcoin slips under $45,000, ether down 4.6% before PCE - Cryptonews",
-     "source": "Cryptonews",
-     "date": "Tue, 22 Dec 2026 08:10:41 GMT"
+     "titre": "Galaxy Wrongly Ended BitGo Merger Deal and Owes $100 Million, Delaware Court Rules - unchainedcrypto.com",
+     "source": "unchainedcrypto.com",
+     "date": "Tue, 22 Dec 2026 09:45:00 GMT"
     },
     {
-     "titre": "House passes DEATH BETS Act; sports contracts left out - Cryptonews",
-     "source": "Cryptonews",
-     "date": "Tue, 22 Dec 2026 08:06:53 GMT"
+     "titre": "Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume - TradingView",
+     "source": "TradingView",
+     "date": "Tue, 22 Dec 2026 09:27:56 GMT"
     },
     {
-     "titre": "Daiwa Securities targets institutional crypto trading in 2027 - grafa.com",
-     "source": "grafa.com",
-     "date": "Tue, 22 Dec 2026 08:05:27 GMT"
+     "titre": "Bitcoin ETF outflows hit $7.4bn as institutional enthusiasm wanes - Hedgeweek",
+     "source": "Hedgeweek",
+     "date": "Tue, 22 Dec 2026 09:10:55 GMT"
     }
    ],
    "source": "Google News"
@@ -182,12 +182,17 @@
    "pic_couverture": 1.57,
    "reference": "7 j",
    "titres_6h": 14,
-   "titres_24h": 58,
-   "escalade": 15,
+   "titres_24h": 59,
+   "escalade": 14,
    "apaisement": 2,
-   "ton": 0.54,
+   "ton": 0.55,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "China Opposes U.S. Sanctions on Shanghai Shipping Firm Over Iran - Caixin Global",
+     "source": "Caixin Global",
+     "date": "Tue, 22 Dec 2026 09:49:00 GMT"
+    },
     {
      "titre": "China Turns To Indigenous Tech After Fresh US Chip Curbs - WE News English",
      "source": "WE News English",
@@ -202,11 +207,6 @@
      "titre": "US Tariffs Set To Test Global Markets In 2027, Morgan Stanley Flags Fresh Inflation Risks - Free Press Journal",
      "source": "Free Press Journal",
      "date": "Tue, 22 Dec 2026 08:24:49 GMT"
-    },
-    {
-     "titre": "China vows to defend rights after EU challenges dairy tariffs at WTO - Newswav",
-     "source": "Newswav",
-     "date": "Tue, 22 Dec 2026 07:45:00 GMT"
     }
    ],
    "source": "Google News"
@@ -214,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797326778084,
-    "c6": 25
-   },
    {
     "t": 1797329475651,
     "c6": 26
@@ -1169,13 +1165,13 @@
    {
     "t": 1797930713277,
     "c6": 18
+   },
+   {
+    "t": 1797933393904,
+    "c6": 18
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797326778084,
-    "c6": 6
-   },
    {
     "t": 1797329475651,
     "c6": 9
@@ -2127,13 +2123,13 @@
    {
     "t": 1797930713277,
     "c6": 7
+   },
+   {
+    "t": 1797933393904,
+    "c6": 7
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797326778084,
-    "c6": 27
-   },
    {
     "t": 1797329475651,
     "c6": 37
@@ -3085,13 +3081,13 @@
    {
     "t": 1797930713277,
     "c6": 33
+   },
+   {
+    "t": 1797933393904,
+    "c6": 38
    }
   ],
   "GER40": [
-   {
-    "t": 1797326778084,
-    "c6": 6
-   },
    {
     "t": 1797329475651,
     "c6": 8
@@ -4043,13 +4039,13 @@
    {
     "t": 1797930713277,
     "c6": 13
+   },
+   {
+    "t": 1797933393904,
+    "c6": 12
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797326778084,
-    "c6": 18
-   },
    {
     "t": 1797329475651,
     "c6": 17
@@ -5001,13 +4997,13 @@
    {
     "t": 1797930713277,
     "c6": 25
+   },
+   {
+    "t": 1797933393904,
+    "c6": 31
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797326778084,
-    "c6": 17
-   },
    {
     "t": 1797329475651,
     "c6": 16
@@ -5958,6 +5954,10 @@
    },
    {
     "t": 1797930713277,
+    "c6": 14
+   },
+   {
+    "t": 1797933393904,
     "c6": 14
    }
   ]
