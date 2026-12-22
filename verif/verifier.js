@@ -301,6 +301,7 @@ check('veille sur toute la session (enchaîne la session suivante si la session 
   check('Sniper / ORB : stop minimum Capital → stop élargi au minimum, même risque, abandon si > 2× le stop prévu', [SN, OR].every(t => /stoploss\\.\(minvalue\|maxvalue\)/.test(t) && /R2 > 2 \* R/.test(t)), 'stop minimum non géré'); }
 check('Test Olinvest / VWAP : un seul message de fermeture en fin de durée, nouvel essai silencieux si Capital refuse', /tr\.fin_annonce/.test(lire('intraday/olinvest_live.js')) && /tr\.fin_annonce/.test(lire('vwap/vwap_live.js')) && !/catch \(e\) \{ \} \} await tg\(`⏱️/.test(lire('intraday/olinvest_live.js')), 'messages répétés');
 check('Reprise après obstacle : origine gardée, reprise à 0,5 %, écartée si contre-tendance / risque réduit / géopolitique / annonce', !/exclure_comptes: deja/.test(lire('scan.js')) && RULES.reprise_obstacle.risque_facteur === 0.5 && /contre-tendance/.test(lire('scan.js')) && /annonce \$\{/.test(lire('scan.js')) && /risque géopolitique/.test(lire('scan.js')), 'reprise');
+check('Reprise après obstacle : suivie comme un trade à part (stop dynamique, BE, TP1, retournement, 72 h) sur les comptes cTrader', /function suivreReprise/.test(lire('scan.js')) && /suivreReprise\(h, sig\.t\)/.test(lire('scan.js')) && /gestion: 'suivi', statut: 'ouvert'/.test(lire('scan.js')), 'positions de reprise non gérées');
 console.log(`Contrôle complet : ${ok.length} points OK, ${ko.length} problème(s)`);
 if (ko.length) { console.log('PROBLÈMES :\n- ' + ko.join('\n- ')); process.exitCode = 1; }
 else console.log('Tout est cohérent.');

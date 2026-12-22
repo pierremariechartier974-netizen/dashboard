@@ -233,7 +233,17 @@ function canauxIdees(msgs) {
    Trade confirmé avec un obstacle majeur avant 2R (rec.obstacle_test) : le prix touche l'obstacle, puis revient sur l'entrée d'origine sans avoir touché
    le stop, dans les 24 h après le contact → ordre sur Alpine au marché, stop d'origine, demi-risque, gestion Alpine 1R25. Une seule fois par trade ;
    si le retour sur l'entrée date de plus de 10 min (scan manqué), pas de rattrapage. */
+/* 22/12 : une reprise est suivie comme un trade à part (même entrée, même stop, mêmes cibles, départ à l'heure de la reprise) :
+   stop dynamique, BE, TP1, retournement et 72 h s'appliquent aussi à ses positions sur les comptes cTrader (avant : non gérées) */
+function suivreReprise(h, tSig) {
+  const cle = h.cle + '|reprise'; if (hist.some(x => x.cle === cle)) return;
+  const { statut, etapes, issue, r, clos_le, tp1_pris, tp2_pris, tp1_annonce, tp2_annonce, nouveau_stop, reprise, reprise_t, obstacle_test, ...base } = h;
+  hist.push({ ...base, cle, t: tSig, type: 'REPRISE', reprise_de: h.t, gestion: 'suivi', statut: 'ouvert', etapes: 0, stop_initial: h.stop_initial ?? h.stop, stop_courant: h.stop_initial ?? h.stop });
+}
 async function repriseObstacle(msgs, CTX) {
+  /* rattrapage unique : reprises déjà déclenchées avant ce suivi (ex. or du 22/12 à 10 h 05) */
+  try { let LCT = JSON.parse(fs.readFileSync(path.join(DIR, 'executions_ct.json'), 'utf8')); LCT = Array.isArray(LCT) ? LCT : (LCT.trades || []);
+    for (const h of hist) if (h.reprise === 'déclenchée' && h.statut !== 'clos' && !hist.some(x => x.cle === h.cle + '|reprise')) { const rec = LCT.find(x => x.cle === h.cle + '|reprise'); if (rec) suivreReprise(h, rec.signal_t); } } catch (e) { }
   let C = null; try { C = JSON.parse(fs.readFileSync(path.join(DIR, 'rules.json'), 'utf8')).reprise_obstacle; } catch (e) { } if (!C) return;
   for (const h of hist) {
     if (!h.obstacle_test || h.reprise || !(C.actifs || []).includes(h.symbole) || now - h.t > ((C.fenetre_h || 24) + 72) * 36e5) continue;
@@ -258,6 +268,7 @@ async function repriseObstacle(msgs, CTX) {
         h.reprise = 'déclenchée'; h.reprise_t = now;
         const sig = { ...h, cle: h.cle + '|reprise', t: now, risque_facteur: Math.min(h.risque_facteur || 1, C.risque_facteur || 0.5), obstacle_test: undefined, reprise_de: h.t };
         const L = await CTX.executer(sig, { e: h.entree, sl: sl0, tp1: h.tp1, tp2: h.tp2, tp3: h.tp3 || h.tp2 });
+        if ((L || []).some(x => /^✅/.test(x))) suivreReprise(h, sig.t);
         msgs.push(`🔁 Reprise après obstacle · ${CFG[h.symbole] ? CFG[h.symbole].name : h.symbole} ${h.sens} : l'obstacle ${h.obstacle_test.n} (${fmt(ob, A.decimales)}) a été touché et le prix est revenu sur l'entrée ${fmt(h.entree, A.decimales)} sans toucher le stop. Reprise sur Alpine à demi-risque, stop d'origine ${fmt(sl0, A.decimales)}.` + (L.length ? '\n' + L.join('\n') : '\nAucun ordre passé (garde-fous du compte).'));
         break; } }
   }
