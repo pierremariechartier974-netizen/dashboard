@@ -1,18 +1,28 @@
 {
- "le": 1797951286215,
+ "le": 1797953780398,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 1.43,
+   "pic_couverture": 1.37,
    "reference": "7 j",
-   "titres_6h": 25,
+   "titres_6h": 24,
    "titres_24h": 100,
-   "escalade": 15,
-   "apaisement": 1,
-   "ton": 0.33,
+   "escalade": 16,
+   "apaisement": 4,
+   "ton": 0.26,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Iran’s Revolutionary Guard reports explosions on 4 oil tankers near Strait of Hormuz - Anadolu Ajansı",
+     "source": "Anadolu Ajansı",
+     "date": "Tue, 22 Dec 2026 15:11:11 GMT"
+    },
+    {
+     "titre": "Oil jumps about 3% on new Saudi attacks and reported Hormuz tanker fires - PrimeXBT",
+     "source": "PrimeXBT",
+     "date": "Tue, 22 Dec 2026 15:03:12 GMT"
+    },
     {
      "titre": "First oil, now solar power: the US wants maximum suffering for the Cuban people! - https://labourhub.org.uk/",
      "source": "https://labourhub.org.uk/",
@@ -22,16 +32,6 @@
      "titre": "Four oil tankers ablaze in Strait of Hormuz for illegal crude oil transfer: IRGC - PressTV",
      "source": "PressTV",
      "date": "Tue, 22 Dec 2026 14:25:33 GMT"
-    },
-    {
-     "titre": "IRGC Navy reports explosions and fires on four oil tankers in Strait of Hormuz - Latest news from Azerbaijan",
-     "source": "Latest news from Azerbaijan",
-     "date": "Tue, 22 Dec 2026 13:22:11 GMT"
-    },
-    {
-     "titre": "In Pictures: Strait of Hormuz dawn breaks amid oil tanker blasts - PressTV",
-     "source": "PressTV",
-     "date": "Tue, 22 Dec 2026 13:14:53 GMT"
     }
    ],
    "source": "Google News"
@@ -39,10 +39,10 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.45,
+   "pic_couverture": 0.57,
    "reference": "7 j",
-   "titres_6h": 4,
-   "titres_24h": 38,
+   "titres_6h": 5,
+   "titres_24h": 37,
    "escalade": 12,
    "apaisement": 2,
    "ton": 0.67,
@@ -59,14 +59,14 @@
      "date": "Tue, 22 Dec 2026 12:21:00 GMT"
     },
     {
+     "titre": "Aaron faces fierce Malaysian civil war for LA 2028 Olympic berth - NST Online",
+     "source": "NST Online",
+     "date": "Tue, 22 Dec 2026 11:42:27 GMT"
+    },
+    {
      "titre": "Iran War is One ‘TACO’ Too Far: McGeever - Energy News, Top Headlines, Commentaries, Features & Events - EnergyNow.com",
      "source": "EnergyNow.com",
      "date": "Tue, 22 Dec 2026 10:06:19 GMT"
-    },
-    {
-     "titre": "US approves potential $12 billion missile warning and satellite communications deal with Saudi Arabia - Investify",
-     "source": "Investify",
-     "date": "Tue, 22 Dec 2026 09:50:00 GMT"
     }
    ],
    "source": "Google News"
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.73,
+   "pic_couverture": 1.6,
    "reference": "7 j",
-   "titres_6h": 56,
-   "titres_24h": 96,
+   "titres_6h": 52,
+   "titres_24h": 94,
    "escalade": 44,
-   "apaisement": 9,
-   "ton": 0.44,
+   "apaisement": 10,
+   "ton": 0.43,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Canvass respondents predict Russia sanctions in 120th - Punchbowl News",
+     "source": "Punchbowl News",
+     "date": "Tue, 22 Dec 2026 15:20:18 GMT"
+    },
+    {
+     "titre": "Ukraine sees no signs Russia is preparing for holiday ceasefire - The New Voice of Ukraine",
+     "source": "The New Voice of Ukraine",
+     "date": "Tue, 22 Dec 2026 15:19:00 GMT"
+    },
+    {
+     "titre": "Buckle Up: Russia is Destabilizing Itself - Center for European Policy Analysis (CEPA)",
+     "source": "Center for European Policy Analysis (CEPA)",
+     "date": "Tue, 22 Dec 2026 14:54:29 GMT"
+    },
     {
      "titre": "Yacht Broker Says Russia Sanctions ‘Destroyed’ Its Business - Bloomberg Law News",
      "source": "Bloomberg Law News",
      "date": "Tue, 22 Dec 2026 14:50:00 GMT"
-    },
-    {
-     "titre": "The Billionaire at the Center of Russia’s Weapons Deals With Iran - The New York Times",
-     "source": "The New York Times",
-     "date": "Tue, 22 Dec 2026 14:43:47 GMT"
-    },
-    {
-     "titre": "Commission disburses nearly €10 billion to Ukraine under the €90 billion Ukraine Support Loan - PubAffairs Bruxelles",
-     "source": "PubAffairs Bruxelles",
-     "date": "Tue, 22 Dec 2026 14:36:47 GMT"
-    },
-    {
-     "titre": "Russia aims to split Zaporizhzhia into 2 parts, Zelensky says - The Kyiv Independent",
-     "source": "The Kyiv Independent",
-     "date": "Tue, 22 Dec 2026 14:20:11 GMT"
     }
    ],
    "source": "Google News"
@@ -109,15 +109,20 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "élevé",
-   "pic_couverture": 1.94,
+   "pic_couverture": 2.35,
    "reference": "7 j",
-   "titres_6h": 19,
+   "titres_6h": 23,
    "titres_24h": 63,
    "escalade": 12,
    "apaisement": 5,
-   "ton": 0.2,
-   "sens_probable": -1,
+   "ton": 0.18,
+   "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Energy briefs–U.S. attack killed 4 in Iran while Iran’s energy crisis is deepening - Oklahoma Energy Today",
+     "source": "Oklahoma Energy Today",
+     "date": "Tue, 22 Dec 2026 15:10:19 GMT"
+    },
     {
      "titre": "After new strikes on Crimean Bridge, transportation crisis ensued: hundreds of russians stranded at train station - ukranews",
      "source": "ukranews",
@@ -132,46 +137,41 @@
      "titre": "‘China Can Stop This War’: Zelensky Says Beijing Holds the Key but Keeps Russia Afloat Under Sanctions - Kyiv Post",
      "source": "Kyiv Post",
      "date": "Tue, 22 Dec 2026 14:16:58 GMT"
-    },
-    {
-     "titre": "Georgia blocks OSCE leadership deal, with body in crisis - Macau Business",
-     "source": "Macau Business",
-     "date": "Tue, 22 Dec 2026 13:45:19 GMT"
     }
    ],
    "source": "Google News"
   },
   "BTCUSD": {
    "nom": "BTC",
-   "niveau": "normal",
-   "pic_couverture": 1.71,
+   "niveau": "élevé",
+   "pic_couverture": 1.83,
    "reference": "7 j",
-   "titres_6h": 41,
+   "titres_6h": 44,
    "titres_24h": 98,
    "escalade": 10,
    "apaisement": 6,
-   "ton": 0.07,
+   "ton": 0.06,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Bitcoin ETFs Lose $217M as December Outflows Approach $2B - Bitcoin News",
-     "source": "Bitcoin News",
-     "date": "Tue, 22 Dec 2026 14:47:29 GMT"
+     "titre": "Japan’s Daiwa Securities Plans to Launch Crypto Asset Trading for Institutional Clients in 2027 - Incrypted",
+     "source": "Incrypted",
+     "date": "Tue, 22 Dec 2026 15:25:57 GMT"
     },
     {
-     "titre": "BlackRock ETF Address Transfers Over 2,378 BTC to Coinbase Prime. - Moomoo",
-     "source": "Moomoo",
-     "date": "Tue, 22 Dec 2026 14:44:12 GMT"
+     "titre": "VanEck Reportedly Files SEC Prospectus for Tokenized VLTXX Fund - WEEX",
+     "source": "WEEX",
+     "date": "Tue, 22 Dec 2026 15:13:35 GMT"
     },
     {
-     "titre": "Bitcoin (BTC-USD) Today: What’s Driving the Cryptocurrency’s Price and What Investors Should Watch Next - Yahoo Finance",
-     "source": "Yahoo Finance",
-     "date": "Tue, 22 Dec 2026 14:34:25 GMT"
+     "titre": "U.S. Spot Bitcoin ETFs Near $2 Billion in Monthly Outflows; Spot Ether ETFs Extend Inflow Streak to Three Days - bloomingbit",
+     "source": "bloomingbit",
+     "date": "Tue, 22 Dec 2026 15:09:03 GMT"
     },
     {
-     "titre": "Who Is James Seyffart? Crypto ETF Analyst at Bloomberg - Phemex",
-     "source": "Phemex",
-     "date": "Tue, 22 Dec 2026 14:22:20 GMT"
+     "titre": "CFTC sues California to block ban on Kalshi event-contract trading - Crypto Briefing",
+     "source": "Crypto Briefing",
+     "date": "Tue, 22 Dec 2026 15:08:07 GMT"
     }
    ],
    "source": "Google News"
@@ -179,15 +179,20 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "élevé",
-   "pic_couverture": 1.93,
+   "pic_couverture": 2.15,
    "reference": "7 j",
-   "titres_6h": 17,
-   "titres_24h": 60,
-   "escalade": 24,
+   "titres_6h": 19,
+   "titres_24h": 62,
+   "escalade": 27,
    "apaisement": 1,
-   "ton": 0.74,
+   "ton": 0.76,
    "sens_probable": -1,
    "titres": [
+    {
+     "titre": "'Stop illegal blockade against Cuba': China warns US against military action, vows 'all necessary measure - The Times of India",
+     "source": "The Times of India",
+     "date": "Tue, 22 Dec 2026 14:50:00 GMT"
+    },
     {
      "titre": "China’s semiconductor association urges government review of tariffs on US chips - Crypto Briefing",
      "source": "Crypto Briefing",
@@ -202,11 +207,6 @@
      "titre": "China warns the US over threats to Cuba. What can it do? - Al Jazeera",
      "source": "Al Jazeera",
      "date": "Tue, 22 Dec 2026 13:07:04 GMT"
-    },
-    {
-     "titre": "Brussels takes China’s dairy tariffs to global trade watchdog - EU Perspectives",
-     "source": "EU Perspectives",
-     "date": "Tue, 22 Dec 2026 13:04:19 GMT"
     }
    ],
    "source": "Google News"
@@ -215,10 +215,6 @@
  "historique": {
   "USOIL": [
    {
-    "t": 1797348676443,
-    "c6": 22
-   },
-   {
     "t": 1797351374657,
     "c6": 19
    },
@@ -1169,14 +1165,14 @@
    {
     "t": 1797951286215,
     "c6": 25
+   },
+   {
+    "t": 1797953780398,
+    "c6": 24
    }
   ],
   "XAUUSD": [
    {
-    "t": 1797348676443,
-    "c6": 9
-   },
-   {
     "t": 1797351374657,
     "c6": 10
    },
@@ -2127,14 +2123,14 @@
    {
     "t": 1797951286215,
     "c6": 4
+   },
+   {
+    "t": 1797953780398,
+    "c6": 5
    }
   ],
   "EURUSD": [
    {
-    "t": 1797348676443,
-    "c6": 0
-   },
-   {
     "t": 1797351374657,
     "c6": 45
    },
@@ -3085,14 +3081,14 @@
    {
     "t": 1797951286215,
     "c6": 56
+   },
+   {
+    "t": 1797953780398,
+    "c6": 52
    }
   ],
   "GER40": [
    {
-    "t": 1797348676443,
-    "c6": 13
-   },
-   {
     "t": 1797351374657,
     "c6": 15
    },
@@ -4043,13 +4039,13 @@
    {
     "t": 1797951286215,
     "c6": 19
+   },
+   {
+    "t": 1797953780398,
+    "c6": 23
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797348676443,
-    "c6": 28
-   },
    {
     "t": 1797351374657,
     "c6": 33
@@ -5001,13 +4997,13 @@
    {
     "t": 1797951286215,
     "c6": 41
+   },
+   {
+    "t": 1797953780398,
+    "c6": 44
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797348676443,
-    "c6": 7
-   },
    {
     "t": 1797351374657,
     "c6": 0
@@ -5959,6 +5955,10 @@
    {
     "t": 1797951286215,
     "c6": 17
+   },
+   {
+    "t": 1797953780398,
+    "c6": 19
    }
   ]
  }
