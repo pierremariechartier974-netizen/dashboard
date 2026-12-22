@@ -47,6 +47,9 @@ async function traiter(m, opt = {}) {
   const leurPrix = leurDir > 0 ? mk.offer : mk.bid; let ctx = null;
   try { ctx = await contexteSDO(paire, (mk.bid + mk.offer) / 2, leurDir); } catch (e) { CTS = null; }
   if (!ctx) { await tg(`ℹ️ Signal ${paire} reçu : contexte SDO indisponible (cTrader), pas de trade.`); return; }
+  if (C.mode === 'principal') { /* 22/12 (Pierre) : le signal ne sert qu'à désigner la paire ; on applique les règles du compte principal, dans un sens ou dans l'autre */
+    const H = C.surveillance_h || 8; ETAT.surv = (ETAT.surv || []).filter(w => w.paire !== paire); ETAT.surv.push({ paire, t: Date.now(), fin: Date.now() + H * 36e5, origine: x[2] }); sauver('surveillance');
+    await tg(`👀 Signal ${paire} ${x[2]} reçu : on ne le copie pas et on ne l'inverse pas. ${paire} est surveillé ${H} h avec les règles du compte principal, dans les deux sens (zone H1/H4 de qualité touchée, rejet M15 confirmé, stop au-delà de l'extrême, 2R minimum sans obstacle, pas d'annonce forte ni de session asiatique).`); return; }
   const z = ctx.contre[0];
   if (!z && opt.rattrapage) { await tg(`ℹ️ Rattrapage ${paire} ${x[2]} : leur entrée n'est pas dans une zone contraire, pas d'inverse (règle inchangée).`); return; }
   if (!z) { const H = C.surveillance_h || 4; ETAT.surv = (ETAT.surv || []).filter(w => w.paire !== paire); ETAT.surv.push({ paire, t: Date.now(), fin: Date.now() + H * 36e5, origine: x[2] }); sauver('surveillance');
@@ -92,6 +95,13 @@ async function barres(paire, periode, depuis) {
   const B = await CT.trendbars(CTS, CTC, s.symbolId, periode, depuis, Date.now()), vu = new Set();
   return B.filter(b => !vu.has(b.t) && vu.add(b.t)).sort((a, b) => a.t - b.t);
 }
+let ANN = { t: 0, L: [] };
+async function annonceProche(paire, now) {
+  try { if (now - ANN.t > 30 * 6e4) { const L = []; for (const wk of ['thisweek', 'nextweek']) { try { const r = await fetch(`https://nfs.faireconomy.media/ff_calendar_${wk}.json`); if (r.ok) L.push(...(await r.json())); } catch (e) { } } if (L.length) ANN = { t: now, L }; }
+    const cs = [paire.slice(0, 3), paire.slice(3, 6)];
+    return ANN.L.some(e => e.impact === 'High' && cs.includes(e.country) && now >= Date.parse(e.date) - 60 * 6e4 && now <= Date.parse(e.date) + 15 * 6e4);
+  } catch (e) { return false; }
+}
 async function surveiller() {
   const now = Date.now(); ETAT.surv = (ETAT.surv || []).filter(w => now < w.fin && !w.fait);
   for (const w of ETAT.surv) {
@@ -100,18 +110,25 @@ async function surveiller() {
       if (!ZONES[w.paire] || now - ZONES[w.paire].t > 36e5) { const h = await barres(w.paire, 9, now - 60 * 864e5); if (!h || h.length < 300) continue; const h1 = h.filter(b => b.t + 36e5 <= now).slice(-1000); ZONES[w.paire] = { t: now, sd: SDO.analyze(h1, h1[h1.length - 1].c) }; }
       const sd = ZONES[w.paire].sd, M1 = (await barres(w.paire, 1, w.t)) || []; if (M1.length < 10) continue;
       const rngs = M1.slice(-30).map(b => b.h - b.l).sort((a, b) => a - b), rng = rngs[rngs.length >> 1] || 0, last = M1[M1.length - 1];
-      for (const z of sd.zones.filter(z => z.tf === 'H1' || z.tf === 'H4')) {
+      const PRINC = C.mode === 'principal', hU = new Date(now).getUTCHours();
+      if (PRINC && hU < 7) continue; /* pas d'entrée en session asiatique (4 h–11 h La Réunion), comme le compte principal hors or/EUR */
+      if (PRINC && await annonceProche(w.paire, now)) continue; /* annonce forte : d'1 h avant à 15 min après */
+      for (const z of sd.zones.filter(z => (z.tf === 'H1' || z.tf === 'H4') && (!PRINC || (z.q || 0) >= 2))) {
         const dir = z.type === 'demand' ? 1 : -1, iT = M1.findIndex(b => dir > 0 ? b.l <= z.hi : b.h >= z.lo); if (iT < 0) continue;
         const zStop = dir > 0 ? z.lo - 0.1 * (z.hi - z.lo) : z.hi + 0.1 * (z.hi - z.lo);
         if (M1.slice(iT).some(b => dir > 0 ? b.c < zStop : b.c > zStop)) continue; /* zone cassée */
-        const M5 = []; for (const b of M1.slice(iT)) { const q = Math.floor(b.t / 3e5) * 3e5, Z = M5[M5.length - 1]; if (Z && Z.t === q) { Z.h = Math.max(Z.h, b.h); Z.l = Math.min(Z.l, b.l); Z.c = b.c; Z.fin = b.t; } else M5.push({ t: q, o: b.o, h: b.h, l: b.l, c: b.c, fin: b.t }); }
-        const clos = M5.filter(c => c.fin >= c.t + 4 * 6e4); let rj = null, conf = null;
+        const UT = PRINC ? 9e5 : 3e5; /* rejet M15 confirmé (compte principal) ; M5 dans l'ancien mode */
+        const M5 = []; for (const b of M1.slice(iT)) { const q = Math.floor(b.t / UT) * UT, Z = M5[M5.length - 1]; if (Z && Z.t === q) { Z.h = Math.max(Z.h, b.h); Z.l = Math.min(Z.l, b.l); Z.c = b.c; Z.fin = b.t; } else M5.push({ t: q, o: b.o, h: b.h, l: b.l, c: b.c, fin: b.t }); }
+        const clos = M5.filter(c => c.fin >= c.t + (UT / 6e4 - 1) * 6e4); let rj = null, conf = null;
         for (const c of clos) { if (rj && c.t > rj.t && (dir > 0 ? c.c > rj.h : c.c < rj.l)) { conf = c; break; } if (!rj && (dir > 0 ? c.l <= z.hi && c.c > z.hi && c.c > c.o : c.h >= z.lo && c.c < z.lo && c.c < c.o)) rj = c; }
         if (!conf || last.t - conf.fin > 3 * 6e4) continue; /* confirmation trop ancienne : on ne court pas après le prix */
         const ex = M1.slice(iT).filter(b => b.t <= conf.fin).reduce((a, b) => dir > 0 ? Math.min(a, b.l) : Math.max(a, b.h), dir > 0 ? Infinity : -Infinity);
         let sl = ex - dir * Math.max(0.5 * rng, 0.05 * Math.abs(conf.c - zStop)); if (dir > 0 ? sl < zStop : sl > zStop) sl = zStop;
         const dist = Math.abs(last.c - sl); if (!(dist > 0) || (dir > 0 ? last.c <= sl : last.c >= sl)) continue;
-        w.fait = now; await passer(w.paire, dir, dist, `NOTRE règle sur l'actif annoncé (signal ${w.origine} du canal) : ${z.type} ${z.tf} ${z.lo.toFixed(dec(w.paire))}–${z.hi.toFixed(dec(w.paire))} touchée, rejet M5 confirmé, stop resserré`, 'propre');
+        if (PRINC) { /* obstacle majeur (zone opposée H1/H4) avant 2R : pas de trade, comme sur le compte principal */
+          const cible = last.c + dir * 2 * dist, obst = sd.zones.find(o => o.type !== z.type && (o.tf === 'H1' || o.tf === 'H4') && (dir > 0 ? o.lo > last.c && o.lo < cible : o.hi < last.c && o.hi > cible));
+          if (obst) { w.fait = now; await tg(`ℹ️ ${w.paire} : setup ${dir > 0 ? 'ACHAT' : 'VENTE'} confirmé sur ${z.type} ${z.tf}, mais ${obst.type} ${obst.tf} ${obst.lo.toFixed(dec(w.paire))}–${obst.hi.toFixed(dec(w.paire))} avant 2R : pas de trade.`); sauver('obstacle'); break; } }
+        w.fait = now; await passer(w.paire, dir, dist, `${PRINC ? 'règles du compte principal' : 'NOTRE règle'} sur l'actif annoncé (signal ${w.origine} du canal, ${dir > 0 === (w.origine === 'BUY') ? 'même sens' : 'sens inverse'}) : ${z.type} ${z.tf} ${z.lo.toFixed(dec(w.paire))}–${z.hi.toFixed(dec(w.paire))} touchée, rejet ${PRINC ? 'M15' : 'M5'} confirmé, stop au-delà de l'extrême`, 'propre');
         sauver('surveillance'); break;
       }
     } catch (e) { CTS = null; console.error('[alpha] surveillance', e.message.slice(0, 80)); }
