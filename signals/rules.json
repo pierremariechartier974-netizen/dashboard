@@ -542,8 +542,9 @@
   "actifs": [
    "XAUUSD"
   ],
-  "risque_facteur": 0.5,
+  "risque_facteur": 0.25,
   "fenetre_h": 24,
-  "_note": "21/12 (Pierre) : après un trade avec obstacle, si le prix touche l'obstacle puis revient sur l'entrée d'origine (stop pas touché, ≤ 24 h) → reprise sur Alpine au prix d'entrée, stop d'origine, demi-risque, gestion 1R25 (backtest : or +13,6R / 21, +0,65R par trade, positif les deux années ; entrée Fibonacci 0,618 moins bonne : +7,6R)"
+  "_note": "21/12 (Pierre) : après un trade avec obstacle, si le prix touche l'obstacle puis revient sur l'entrée d'origine (stop pas touché, ≤ 24 h) → reprise sur Alpine au prix d'entrée, stop d'origine, demi-risque, gestion 1R25 (backtest : or +13,6R / 21, +0,65R par trade, positif les deux années ; entrée Fibonacci 0,618 moins bonne : +7,6R)",
+  "_22_12": "22/12 (Pierre) : trade d'origine gardé + reprise à risque réduit (0,25 %) ; pas de reprise si contre-tendance, trade d'origine à risque réduit, risque géopolitique élevé ou annonce forte à moins d'1 h. Backtest or 2 ans : origine + reprise 0,25 % = +9,7 / +1,6 / +1,0 %."
  }
 }

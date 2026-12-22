@@ -247,11 +247,16 @@ async function repriseObstacle(msgs, CTX) {
       if (stopTouche(b)) { h.reprise = 'stop touché'; break; }
       if (dir > 0 ? b.l <= h.entree : b.h >= h.entree) {
         if (now - b.t > 15 * 6e4) { h.reprise = 'retour sur l\'entrée manqué (scan en retard)'; break; }
+        /* 22/12 (Pierre) : on garde le trade d'origine ET la reprise, mais la reprise à risque réduit (rules.reprise_obstacle.risque_facteur),
+           et pas de reprise si contre-tendance, trade d'origine déjà jugé risqué (lot réduit), risque géopolitique élevé, annonce forte proche */
+        const V = h.variables || {}, GA = GEO[h.symbole], NW = newsFor(h.symbole), raisons = [];
+        if (V.htf_contre || V.ema200_h1_aligne === 0 || h.contre) raisons.push('contre-tendance');
+        if ((h.risque_facteur ?? 1) < 1) raisons.push('trade d\'origine à risque réduit');
+        if (GA && ['élevé', 'extrême'].includes(GA.niveau)) raisons.push(`risque géopolitique ${GA.niveau}`);
+        if (NW.lock || (NW.next && NW.next.t - now < 60 * 6e4)) raisons.push(`annonce ${(NW.lock || NW.next).cur} ${(NW.lock || NW.next).title || ''} proche`);
+        if (raisons.length) { h.reprise = 'écartée : ' + raisons.join(', '); msgs.push(`🔁 Reprise après obstacle · ${CFG[h.symbole] ? CFG[h.symbole].name : h.symbole} ${h.sens} : retour sur l'entrée ${fmt(h.entree, A.decimales)}, mais pas de reprise (${raisons.join(', ')}).`); break; }
         h.reprise = 'déclenchée'; h.reprise_t = now;
-        /* 22/12 (Pierre) : reprise réservée aux comptes qui n'ont PAS pris le trade d'origine (pas deux pertes sur la même idée) */
-        let LCT = []; try { LCT = JSON.parse(fs.readFileSync(path.join(DIR, 'executions_ct.json'), 'utf8')); } catch (e) { } LCT = Array.isArray(LCT) ? LCT : (LCT.trades || []);
-        const deja = [...new Set(LCT.filter(r => r.cle === h.cle).map(r => +r.compte))];
-        const sig = { ...h, cle: h.cle + '|reprise', t: now, risque_facteur: Math.min(h.risque_facteur || 1, C.risque_facteur || 0.5), obstacle_test: undefined, reprise_de: h.t, exclure_comptes: deja };
+        const sig = { ...h, cle: h.cle + '|reprise', t: now, risque_facteur: Math.min(h.risque_facteur || 1, C.risque_facteur || 0.25), obstacle_test: undefined, reprise_de: h.t };
         const L = await CTX.executer(sig, { e: h.entree, sl: sl0, tp1: h.tp1, tp2: h.tp2, tp3: h.tp3 || h.tp2 });
         msgs.push(`🔁 Reprise après obstacle · ${CFG[h.symbole] ? CFG[h.symbole].name : h.symbole} ${h.sens} : l'obstacle ${h.obstacle_test.n} (${fmt(ob, A.decimales)}) a été touché et le prix est revenu sur l'entrée ${fmt(h.entree, A.decimales)} sans toucher le stop. Reprise sur Alpine à demi-risque, stop d'origine ${fmt(sl0, A.decimales)}.` + (L.length ? '\n' + L.join('\n') : '\nAucun ordre passé (garde-fous du compte).'));
         break; } }
