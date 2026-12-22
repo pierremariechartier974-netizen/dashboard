@@ -121,6 +121,7 @@ async function executer(sig, plan, now = Date.now()) {
 }
 
 /* gestion : stop déplacé (jamais en arrière) ; si le suivi a compté le TP1 et que la position TP1 est encore ouverte, encaissée au marché */
+const DIGITS = {};
 async function deplacer(cle, signalT, niveau, tp1Pris, tp2Pris) {
   rafraichirComptes();
   if (!pret()) return [];
@@ -138,7 +139,10 @@ async function deplacer(cle, signalT, niveau, tp1Pris, tp2Pris) {
         /* 22/12 : le BE se cale sur le prix d'exécution RÉEL de chaque position (+ petite marge pour les frais), pas sur l'entrée du signal :
            avant, le stop « BE » à 3 612,4 laissait −0,2 $ sur OR DAX et −5 $ sur les reprises exécutées à 3 607 / 3 606 */
         const Rr = Math.abs(rec.entree - rec.stop) || 0, estBE = Rr > 0 && Math.abs(niveau - rec.entree) < 0.05 * Rr;
-        const lvl = estBE && p.price ? +(p.price + dir * Math.max(0.02 * Rr, 0)).toFixed(5) : niveau;
+        let dg = DIGITS[rec.compte + '|' + rec.symbole]; if (dg == null) { try { const sy = await CT.findSymbol(c, rec.compte, [rec.symbole_ct || rec.symbole]); dg = DIGITS[rec.compte + '|' + rec.symbole] = sy && sy.digits != null ? sy.digits : 2; } catch (e) { dg = 2; } }
+        /* arrondi au nombre de décimales du symbole (sinon TRADING_BAD_STOPS), toujours du côté protecteur */
+        const arr = x => { const f = Math.pow(10, dg); return dir < 0 ? Math.floor(x * f) / f : Math.ceil(x * f) / f; };
+        const lvl = estBE && p.price ? arr(p.price + dir * Math.max(0.02 * Rr, 0)) : +(+niveau).toFixed(dg);
         if (p.stopLoss != null && (dir > 0 ? lvl <= p.stopLoss : lvl >= p.stopLoss)) continue;
         try { await CT.amendSL(c, rec.compte, p.positionId, lvl, p.takeProfit); out.push(`${A.nom} : stop ${estBE ? 'au BE réel' : 'à'} ${lvl}`); } catch (e) { console.error('[cTrader] stop', A.nom, e.message); const kr = String(p.positionId) + '|' + lvl; if (rec.refus !== kr) { rec.refus = kr; out.push(`⚠️ ${A.nom} : stop ${lvl} refusé pour l'instant (${(e.message || '').slice(0, 60)}), nouvel essai toutes les 5 min`); } }
       }
