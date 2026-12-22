@@ -14,6 +14,9 @@ async function tg(text) {
     if (action === 'comptes') {
       const L = await CT.accounts();
       await tg(L.length ? 'Comptes cTrader accessibles avec ce jeton :\n' + L.map(a => `• ${a.ctidTraderAccountId} · login ${a.traderLogin} · ${a.isLive ? 'RÉEL' : 'démo'}${a.brokerTitleShort ? ' · ' + a.brokerTitleShort : ''}`).join('\n') + '\n\nDonne à Claude le numéro du compte démo à utiliser.' : 'Aucun compte accessible avec ce jeton : vérifie que tu as bien coché ton compte démo lors de l\'autorisation.');
+    } else if (action === 'resync') { /* 22/12 : resynchronise les stops des trades sécurisés (même appel que le scan) et affiche le détail */
+      const CTX = require('./ctrader_comptes.js'), H = JSON.parse(fs.readFileSync('signals/history.json', 'utf8'));
+      for (const s of H.filter(x => x.gestion === 'suivi' && x.statut !== 'clos' && (x.etapes || 0) >= 1)) { const o = await CTX.deplacer(s.cle, s.t, s.stop_courant, !!s.tp1_pris, !!s.tp2_pris); console.log('[resync]', s.cle, s.stop_courant, JSON.stringify(o)); }
     } else if (action === 'positions') { /* 22/12 : lecture seule des positions ouvertes (stop, TP) de chaque compte du bot */
       const CTX = require('./ctrader_comptes.js'), L = [];
       for (const A of CTX.COMPTES) { const c = await CT.session(A.compte, false); try {
