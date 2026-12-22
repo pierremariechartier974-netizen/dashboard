@@ -1,18 +1,23 @@
 {
- "le": 1797967282085,
+ "le": 1797970002612,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 1.03,
+   "pic_couverture": 0.86,
    "reference": "7 j",
-   "titres_6h": 18,
+   "titres_6h": 15,
    "titres_24h": 100,
-   "escalade": 24,
+   "escalade": 27,
    "apaisement": 9,
-   "ton": 0.24,
+   "ton": 0.3,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Sanctions on solar panel importers put Cuba at the center of the dispute between the US and China - BNamericas",
+     "source": "BNamericas",
+     "date": "Tue, 22 Dec 2026 19:02:04 GMT"
+    },
     {
      "titre": "Brent Crude Tops $93 on Houthi Strike Claims and Reported Tanker Fires Near Hormuz - Investorideas.com",
      "source": "Investorideas.com",
@@ -24,14 +29,9 @@
      "date": "Tue, 22 Dec 2026 18:23:25 GMT"
     },
     {
-     "titre": "Oil Steadies With Ship Attacks and Trump-Eisenkot Meet in Focus - Bloomberg.com",
-     "source": "Bloomberg.com",
-     "date": "Tue, 22 Dec 2026 18:08:15 GMT"
-    },
-    {
-     "titre": "Iran moved 11 million barrels of fuel despite US blockade: Kpler analyst - Rudaw",
-     "source": "Rudaw",
-     "date": "Tue, 22 Dec 2026 17:50:20 GMT"
+     "titre": "Houthis hit tanker off key Saudi Arabian oil terminal in Red Sea - TradeWinds News",
+     "source": "TradeWinds News",
+     "date": "Tue, 22 Dec 2026 18:10:47 GMT"
     }
    ],
    "source": "Google News"
@@ -39,15 +39,25 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.9,
+   "pic_couverture": 1.01,
    "reference": "7 j",
-   "titres_6h": 8,
-   "titres_24h": 38,
-   "escalade": 11,
+   "titres_6h": 9,
+   "titres_24h": 39,
+   "escalade": 9,
    "apaisement": 2,
-   "ton": 0.53,
+   "ton": 0.44,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Canada Expands Commodity Exports as Manufacturers Face Tariffs - cwibc.co.id",
+     "source": "cwibc.co.id",
+     "date": "Tue, 22 Dec 2026 19:56:00 GMT"
+    },
+    {
+     "titre": "Arbitration Does Not Guarantee Money Return: What Investors Should Take Care of Before Signing the Contract - Судово-юридична газета",
+     "source": "Судово-юридична газета",
+     "date": "Tue, 22 Dec 2026 17:51:00 GMT"
+    },
     {
      "titre": "Analysis: Syria’s 2026 Geopolitical Game and 2027 Prospects - Syria Report",
      "source": "Syria Report",
@@ -57,16 +67,6 @@
      "titre": "Amazon Nuclear Plans Put 3 AI Power Stocks in Focus - JournalArta",
      "source": "JournalArta",
      "date": "Tue, 22 Dec 2026 17:36:00 GMT"
-    },
-    {
-     "titre": "Schiff w/ Lin: Taxing the Rich Won’t Work - SchiffGold.com",
-     "source": "SchiffGold.com",
-     "date": "Tue, 22 Dec 2026 15:55:42 GMT"
-    },
-    {
-     "titre": "Gold poised for worst year since 2013 and first annual fall in four years - The Guardian",
-     "source": "The Guardian",
-     "date": "Tue, 22 Dec 2026 15:42:00 GMT"
     }
    ],
    "source": "Google News"
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.6,
+   "pic_couverture": 1.37,
    "reference": "7 j",
-   "titres_6h": 52,
-   "titres_24h": 86,
-   "escalade": 41,
-   "apaisement": 7,
-   "ton": 0.45,
+   "titres_6h": 45,
+   "titres_24h": 81,
+   "escalade": 40,
+   "apaisement": 6,
+   "ton": 0.5,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "The Billionaire at the Center of Russia’s Weapons Deals With Iran - The New York Times",
+     "titre": "Drones Appear to Have Ignited Serbian Arms Plant on Russian Orders - The New York Times",
      "source": "The New York Times",
-     "date": "Tue, 22 Dec 2026 19:13:47 GMT"
+     "date": "Tue, 22 Dec 2026 19:28:04 GMT"
     },
     {
-     "titre": "How Trump's Ukraine peace push gave Russia more room to wage war - The Kyiv Independent",
-     "source": "The Kyiv Independent",
-     "date": "Tue, 22 Dec 2026 19:10:16 GMT"
+     "titre": "Italy denies report that Ukraine aid package includes 12 Eurofighter jets - Anadolu Ajansı",
+     "source": "Anadolu Ajansı",
+     "date": "Tue, 22 Dec 2026 19:25:23 GMT"
+    },
+    {
+     "titre": "Russia Ukraine War - WV News",
+     "source": "WV News",
+     "date": "Tue, 22 Dec 2026 19:09:45 GMT"
     },
     {
      "titre": "How the New Congress Can Revive NATO in 2027 - The National Interest",
      "source": "The National Interest",
      "date": "Tue, 22 Dec 2026 19:09:38 GMT"
-    },
-    {
-     "titre": "Ukraine war latest: Zaporizhzhia attacks intensify as Zelensky calls Trump for more air defense - The Kyiv Independent",
-     "source": "The Kyiv Independent",
-     "date": "Tue, 22 Dec 2026 19:08:18 GMT"
     }
    ],
    "source": "Google News"
@@ -109,13 +109,13 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 1.7,
+   "pic_couverture": 1.49,
    "reference": "7 j",
-   "titres_6h": 17,
-   "titres_24h": 62,
-   "escalade": 13,
+   "titres_6h": 15,
+   "titres_24h": 58,
+   "escalade": 11,
    "apaisement": 5,
-   "ton": 0.19,
+   "ton": 0.15,
    "sens_probable": 0,
    "titres": [
     {
@@ -129,14 +129,14 @@
      "date": "Tue, 22 Dec 2026 18:19:00 GMT"
     },
     {
+     "titre": "After new strikes on Crimean Bridge, transportation crisis ensued: hundreds of russians stranded at train station - ukranews",
+     "source": "ukranews",
+     "date": "Tue, 22 Dec 2026 18:15:02 GMT"
+    },
+    {
      "titre": "PERSPECTIVE: Iran War Risks Fracturing Saudi-Russia Oil Pact: Bousso - EnergyNow.com",
      "source": "EnergyNow.com",
      "date": "Tue, 22 Dec 2026 18:08:02 GMT"
-    },
-    {
-     "titre": "Political Crises and Austerity Fuel Discontent in Romania in 2026 - Balkan Insight",
-     "source": "Balkan Insight",
-     "date": "Tue, 22 Dec 2026 16:30:36 GMT"
     }
    ],
    "source": "Google News"
@@ -144,34 +144,34 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.58,
+   "pic_couverture": 1.5,
    "reference": "7 j",
-   "titres_6h": 38,
+   "titres_6h": 36,
    "titres_24h": 97,
-   "escalade": 12,
+   "escalade": 13,
    "apaisement": 5,
-   "ton": 0.09,
+   "ton": 0.11,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "CFTC obtains $180,000 penalty and eight-year trading ban against former bank rates chief - Crypto Briefing",
-     "source": "Crypto Briefing",
-     "date": "Tue, 22 Dec 2026 18:30:46 GMT"
+     "titre": "Bitcoin Price Outlook as ETF Outflows Hit $14B, Holders Face 40% Losses: Will $45K Hold? - CoinGape",
+     "source": "CoinGape",
+     "date": "Tue, 22 Dec 2026 19:50:02 GMT"
     },
     {
-     "titre": "Peter Schiff Tells Saylor: \"Sell Your Bitcoin Now\" — Warns Strategy Faces Bankruptcy - BigGo Finance",
-     "source": "BigGo Finance",
-     "date": "Tue, 22 Dec 2026 18:25:00 GMT"
+     "titre": "ProShares Ultra VIX Short-Term Futures Tokenized ETF (Backpack Securities) - CryptoRank",
+     "source": "CryptoRank",
+     "date": "Tue, 22 Dec 2026 19:21:02 GMT"
     },
     {
-     "titre": "Crypto bull market could return faster than expected in 2027 says Bitwise CIO - Cryptonews.net",
-     "source": "Cryptonews.net",
-     "date": "Tue, 22 Dec 2026 18:23:51 GMT"
+     "titre": "Bitget Identifies 3 Catalysts for a Sustainable Bitcoin Recovery in 2027 - Bitcoin News",
+     "source": "Bitcoin News",
+     "date": "Tue, 22 Dec 2026 18:45:00 GMT"
     },
     {
-     "titre": "Ether ETFs Draw $118.9 Million Over Three Days While Bitcoin Funds Bleed $216.7 Million - BigGo Finance",
-     "source": "BigGo Finance",
-     "date": "Tue, 22 Dec 2026 18:15:00 GMT"
+     "titre": "Bitcoin Price Could Drop Below $40,000. Sunday May Decide It - TradingView",
+     "source": "TradingView",
+     "date": "Tue, 22 Dec 2026 18:34:04 GMT"
     }
    ],
    "source": "Google News"
@@ -179,19 +179,24 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.66,
+   "pic_couverture": 0.88,
    "reference": "7 j",
-   "titres_6h": 6,
-   "titres_24h": 60,
-   "escalade": 26,
+   "titres_6h": 8,
+   "titres_24h": 58,
+   "escalade": 24,
    "apaisement": 1,
-   "ton": 0.89,
+   "ton": 0.85,
    "sens_probable": 0,
    "titres": [
     {
+     "titre": "Mobile alarms, security upgrades and de-escalation training: life for MPs after Helen Haines’ alleged attack - The Guardian",
+     "source": "The Guardian",
+     "date": "Tue, 22 Dec 2026 19:40:00 GMT"
+    },
+    {
      "titre": "Sanctions on solar panel importers put Cuba at the center of the dispute between the US and China - BNamericas",
      "source": "BNamericas",
-     "date": "Tue, 22 Dec 2026 19:02:47 GMT"
+     "date": "Tue, 22 Dec 2026 19:02:04 GMT"
     },
     {
      "titre": "The U.S. and China Are on the Brink of a New Trade War Over Microchips — Bloomberg - UA.NEWS",
@@ -202,11 +207,6 @@
      "titre": "Commentary / Forget Tariffs: The Gov't Is Now Throwing Other Complications At The Moto Industry - Adventure Rider - Ride the World.",
      "source": "Adventure Rider - Ride the World.",
      "date": "Tue, 22 Dec 2026 17:37:30 GMT"
-    },
-    {
-     "titre": "China hits back at US and warns Trump over threats to its cherished Caribbean ally as Fidel Castro's role in South Africa's liberation comes back into focus - Business Insider Africa",
-     "source": "Business Insider Africa",
-     "date": "Tue, 22 Dec 2026 15:46:30 GMT"
     }
    ],
    "source": "Google News"
@@ -214,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797364879601,
-    "c6": 26
-   },
    {
     "t": 1797367576637,
     "c6": 26
@@ -1169,13 +1165,13 @@
    {
     "t": 1797967282085,
     "c6": 18
+   },
+   {
+    "t": 1797970002612,
+    "c6": 15
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797364879601,
-    "c6": 0
-   },
    {
     "t": 1797367576637,
     "c6": 8
@@ -2127,13 +2123,13 @@
    {
     "t": 1797967282085,
     "c6": 8
+   },
+   {
+    "t": 1797970002612,
+    "c6": 9
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797364879601,
-    "c6": 0
-   },
    {
     "t": 1797367576637,
     "c6": 61
@@ -3085,13 +3081,13 @@
    {
     "t": 1797967282085,
     "c6": 52
+   },
+   {
+    "t": 1797970002612,
+    "c6": 45
    }
   ],
   "GER40": [
-   {
-    "t": 1797364879601,
-    "c6": 0
-   },
    {
     "t": 1797367576637,
     "c6": 14
@@ -4043,13 +4039,13 @@
    {
     "t": 1797967282085,
     "c6": 17
+   },
+   {
+    "t": 1797970002612,
+    "c6": 15
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797364879601,
-    "c6": 47
-   },
    {
     "t": 1797367576637,
     "c6": 45
@@ -5001,13 +4997,13 @@
    {
     "t": 1797967282085,
     "c6": 38
+   },
+   {
+    "t": 1797970002612,
+    "c6": 36
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797364879601,
-    "c6": 10
-   },
    {
     "t": 1797367576637,
     "c6": 9
@@ -5959,6 +5955,10 @@
    {
     "t": 1797967282085,
     "c6": 6
+   },
+   {
+    "t": 1797970002612,
+    "c6": 8
    }
   ]
  }
