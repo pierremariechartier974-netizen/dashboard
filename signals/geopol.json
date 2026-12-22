@@ -1,37 +1,37 @@
 {
- "le": 1797912388449,
+ "le": 1797915087153,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.5,
+   "pic_couverture": 0.61,
    "reference": "7 j",
-   "titres_6h": 9,
-   "titres_24h": 81,
-   "escalade": 12,
+   "titres_6h": 11,
+   "titres_24h": 79,
+   "escalade": 11,
    "apaisement": 0,
    "ton": 0.5,
    "sens_probable": 0,
    "titres": [
     {
+     "titre": "Hormuz risk rises as 3 ships are hit - Oil & Gas Middle East",
+     "source": "Oil & Gas Middle East",
+     "date": "Tue, 22 Dec 2026 04:40:00 GMT"
+    },
+    {
+     "titre": "Crude oil prices fall despite rising tensions in Strait of Hormuz - BusinessLine",
+     "source": "BusinessLine",
+     "date": "Tue, 22 Dec 2026 04:30:23 GMT"
+    },
+    {
+     "titre": "Two more oil tankers catch fire in Strait of Hormuz - Report.az",
+     "source": "Report.az",
+     "date": "Tue, 22 Dec 2026 04:24:29 GMT"
+    },
+    {
      "titre": "Oil Prices Trade in Narrow Range as Strait of Hormuz Supply Concerns Vie With Rising Saudi Exports - BigGo Finance",
      "source": "BigGo Finance",
      "date": "Tue, 22 Dec 2026 02:55:00 GMT"
-    },
-    {
-     "titre": "Oil prices steady as Hormuz attacks offset by higher Saudi crude exports - Business Standard",
-     "source": "Business Standard",
-     "date": "Tue, 22 Dec 2026 02:08:03 GMT"
-    },
-    {
-     "titre": "US imposes visa restrictions on alleged Chinese Communist Party agents - Gulf News",
-     "source": "Gulf News",
-     "date": "Tue, 22 Dec 2026 01:32:17 GMT"
-    },
-    {
-     "titre": "Third tanker mine strike near Strait of Hormuz in a week keeps oil near $91, pushes 10-year yield above 5% - CEO Economy",
-     "source": "CEO Economy",
-     "date": "Tue, 22 Dec 2026 00:54:20 GMT"
     }
    ],
    "source": "Google News"
@@ -39,15 +39,20 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.79,
+   "pic_couverture": 0.78,
    "reference": "7 j",
    "titres_6h": 7,
-   "titres_24h": 38,
+   "titres_24h": 37,
    "escalade": 7,
    "apaisement": 0,
-   "ton": 0.5,
+   "ton": 0.58,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Oil prices surge near six-month highs on reports of tanker attacks near the Strait of Hormuz - Digg",
+     "source": "Digg",
+     "date": "Tue, 22 Dec 2026 03:35:31 GMT"
+    },
     {
      "titre": "Gold hits near three-week low; U.S. inflation data in focus - CNBC",
      "source": "CNBC",
@@ -62,11 +67,6 @@
      "titre": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño - CNBC",
      "source": "CNBC",
      "date": "Tue, 22 Dec 2026 01:14:00 GMT"
-    },
-    {
-     "titre": "With Gold Outlawed The State Was Free At Last - tippinsights",
-     "source": "tippinsights",
-     "date": "Tue, 22 Dec 2026 01:07:30 GMT"
     }
    ],
    "source": "Google News"
@@ -74,15 +74,25 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.56,
+   "pic_couverture": 0.53,
    "reference": "7 j",
-   "titres_6h": 18,
-   "titres_24h": 90,
-   "escalade": 30,
+   "titres_6h": 17,
+   "titres_24h": 89,
+   "escalade": 26,
    "apaisement": 6,
-   "ton": 0.45,
+   "ton": 0.43,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Ukraine News Today: Breaking Updates & Live Coverage - December 22, 2026 from Kyiv Post - Kyiv Post",
+     "source": "Kyiv Post",
+     "date": "Tue, 22 Dec 2026 04:42:16 GMT"
+    },
+    {
+     "titre": "Macron Proposes Ukraine Holiday Ceasefire Through Jan. 8 at Sea - ClashReport",
+     "source": "ClashReport",
+     "date": "Tue, 22 Dec 2026 04:33:00 GMT"
+    },
     {
      "titre": "Ukrainian firm builds replica sections of Crimean Bridge to prepare for potential strike - Anadolu Ajansı",
      "source": "Anadolu Ajansı",
@@ -92,16 +102,6 @@
      "titre": "Other means: Editorial on hybrid warfare and dangers of escalation - Telegraph India",
      "source": "Telegraph India",
      "date": "Tue, 22 Dec 2026 02:51:49 GMT"
-    },
-    {
-     "titre": "In Russia, talk has begun of a military confrontation with Europe – what the head of Russian intelligence is threatening - Українські Національні Новини (УНН)",
-     "source": "Українські Національні Новини (УНН)",
-     "date": "Tue, 22 Dec 2026 02:16:41 GMT"
-    },
-    {
-     "titre": "Japan ramps up military spending in new 5-year war plan - World Socialist Web Site",
-     "source": "World Socialist Web Site",
-     "date": "Tue, 22 Dec 2026 01:51:34 GMT"
     }
    ],
    "source": "Google News"
@@ -109,15 +109,20 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.95,
+   "pic_couverture": 0.94,
    "reference": "7 j",
    "titres_6h": 9,
-   "titres_24h": 56,
-   "escalade": 5,
+   "titres_24h": 57,
+   "escalade": 6,
    "apaisement": 3,
-   "ton": 0.08,
+   "ton": 0.12,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "In the race to get rid of Russian gas, Europe faces many challenges; a ban on paper is not enough. - Vietnam.vn",
+     "source": "Vietnam.vn",
+     "date": "Tue, 22 Dec 2026 04:10:53 GMT"
+    },
     {
      "titre": "From Iran war to Trump-Xi-Putin talks: How geopolitics shaped 2026 globally - Business Standard",
      "source": "Business Standard",
@@ -132,11 +137,6 @@
      "titre": "Exclusive: Georgia Lone Holdout To US-Swiss Deal On OSCE Leadership - Radio Free Europe/Radio Liberty",
      "source": "Radio Free Europe/Radio Liberty",
      "date": "Tue, 22 Dec 2026 00:55:27 GMT"
-    },
-    {
-     "titre": "Putin will 'weaponise' cost of living crisis & make UK food prices soar - The Irish Sun",
-     "source": "The Irish Sun",
-     "date": "Tue, 22 Dec 2026 00:46:38 GMT"
     }
    ],
    "source": "Google News"
@@ -144,15 +144,25 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.5,
+   "pic_couverture": 0.54,
    "reference": "7 j",
-   "titres_6h": 12,
-   "titres_24h": 98,
-   "escalade": 14,
+   "titres_6h": 13,
+   "titres_24h": 97,
+   "escalade": 11,
    "apaisement": 0,
-   "ton": 0.29,
+   "ton": 0.25,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Bitcoin Erases Post-ETF Gains as Long-Term Recovery Faces Multiple Pressures - NAI500",
+     "source": "NAI500",
+     "date": "Tue, 22 Dec 2026 04:44:42 GMT"
+    },
+    {
+     "titre": "Bitcoin Erases All Spot ETF-Era Gains, Faces First Back-to-Back Annual Decline - bloomingbit",
+     "source": "bloomingbit",
+     "date": "Tue, 22 Dec 2026 04:12:35 GMT"
+    },
     {
      "titre": "For the first time in history, Bitcoin could see its price fall for a second consecutive year - Oninvest",
      "source": "Oninvest",
@@ -162,16 +172,6 @@
      "titre": "AI's Crypto Disruption Is Growing — And Elizabeth Warren Is Preparing A Regulatory Push, Says ‘We Need To Rein In AI’ - TradingView",
      "source": "TradingView",
      "date": "Tue, 22 Dec 2026 03:04:00 GMT"
-    },
-    {
-     "titre": "SEC scraps two longstanding US stock trading rules - grafa.com",
-     "source": "grafa.com",
-     "date": "Tue, 22 Dec 2026 01:46:27 GMT"
-    },
-    {
-     "titre": "Blackrock’s Bitcoin ETF Short Interest Hits Record High as Bears Pile In - Bitcoin News",
-     "source": "Bitcoin News",
-     "date": "Tue, 22 Dec 2026 01:00:00 GMT"
     }
    ],
    "source": "Google News"
@@ -179,19 +179,24 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 1.15,
+   "pic_couverture": 0.92,
    "reference": "7 j",
-   "titres_6h": 10,
-   "titres_24h": 53,
-   "escalade": 20,
+   "titres_6h": 8,
+   "titres_24h": 52,
+   "escalade": 21,
    "apaisement": 3,
-   "ton": 0.53,
+   "ton": 0.56,
    "sens_probable": 0,
    "titres": [
     {
      "titre": "How China Can Hit Back at US Over Incoming AI Chip Restrictions - Bloomberg.com",
      "source": "Bloomberg.com",
      "date": "Tue, 22 Dec 2026 04:02:00 GMT"
+    },
+    {
+     "titre": "Dairy products: EU initiates WTO proceedings against China - Table.Briefings",
+     "source": "Table.Briefings",
+     "date": "Tue, 22 Dec 2026 04:01:40 GMT"
     },
     {
      "titre": "Unilateral Sanctions: China opposes US sanctions on Chinese firm over Cuba trade - CGTN",
@@ -202,11 +207,6 @@
      "titre": "China vows to shield firms from US Iran sanctions as trade truce deadline nears - Yahoo",
      "source": "Yahoo",
      "date": "Tue, 22 Dec 2026 00:51:00 GMT"
-    },
-    {
-     "titre": "EU launches WTO challenge against China dairy duties - The Straits Times",
-     "source": "The Straits Times",
-     "date": "Tue, 22 Dec 2026 00:30:00 GMT"
     }
    ],
    "source": "Google News"
@@ -214,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797307912339,
-    "c6": 14
-   },
    {
     "t": 1797310589706,
     "c6": 13
@@ -1169,13 +1165,13 @@
    {
     "t": 1797912388449,
     "c6": 9
+   },
+   {
+    "t": 1797915087153,
+    "c6": 11
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797307912339,
-    "c6": 4
-   },
    {
     "t": 1797310589706,
     "c6": 3
@@ -2127,13 +2123,13 @@
    {
     "t": 1797912388449,
     "c6": 7
+   },
+   {
+    "t": 1797915087153,
+    "c6": 7
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797307912339,
-    "c6": 27
-   },
    {
     "t": 1797310589706,
     "c6": 24
@@ -3085,13 +3081,13 @@
    {
     "t": 1797912388449,
     "c6": 18
+   },
+   {
+    "t": 1797915087153,
+    "c6": 17
    }
   ],
   "GER40": [
-   {
-    "t": 1797307912339,
-    "c6": 6
-   },
    {
     "t": 1797310589706,
     "c6": 5
@@ -4043,13 +4039,13 @@
    {
     "t": 1797912388449,
     "c6": 9
+   },
+   {
+    "t": 1797915087153,
+    "c6": 9
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797307912339,
-    "c6": 11
-   },
    {
     "t": 1797310589706,
     "c6": 16
@@ -5001,13 +4997,13 @@
    {
     "t": 1797912388449,
     "c6": 12
+   },
+   {
+    "t": 1797915087153,
+    "c6": 13
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797307912339,
-    "c6": 16
-   },
    {
     "t": 1797310589706,
     "c6": 10
@@ -5959,6 +5955,10 @@
    {
     "t": 1797912388449,
     "c6": 10
+   },
+   {
+    "t": 1797915087153,
+    "c6": 8
    }
   ]
  }
