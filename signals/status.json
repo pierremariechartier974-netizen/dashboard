@@ -1,10 +1,43 @@
 {
- "le": 1797981623784,
+ "le": 1797981924495,
  "fenetre": null,
  "setups": false,
- "actifs": {},
- "sources": {},
- "bougies": {},
+ "actifs": {
+  "XAUUSD": "zones seulement (pas de signaux automatiques à cette heure)",
+  "EURUSD": "zones seulement (pas de signaux automatiques à cette heure)",
+  "GER40": "zones seulement (pas de signaux automatiques à cette heure)",
+  "BTCUSD": "zones seulement (pas de signaux automatiques à cette heure)",
+  "USOIL": "zones seulement (pas de signaux automatiques à cette heure)"
+ },
+ "sources": {
+  "BTCUSD": "Capital.com",
+  "EURUSD": "Capital.com",
+  "GER40": "Capital.com",
+  "USOIL": "Capital.com",
+  "XAUUSD": "Capital.com"
+ },
+ "bougies": {
+  "BTCUSD": {
+   "source": "Alpine (recalées sur Capital.com)",
+   "ecart": -42
+  },
+  "EURUSD": {
+   "source": "Alpine (recalées sur Capital.com)",
+   "ecart": 0.00012
+  },
+  "GER40": {
+   "source": "Alpine (recalées sur Capital.com)",
+   "ecart": 1.2
+  },
+  "USOIL": {
+   "source": "Capital.com",
+   "ecart": null
+  },
+  "XAUUSD": {
+   "source": "Alpine (recalées sur Capital.com)",
+   "ecart": 0.06
+  }
+ },
  "stats": {
   "signaux": 35,
   "clos": 32,
