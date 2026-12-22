@@ -1,5 +1,24 @@
 {
- "ouverts": [],
+ "ouverts": [
+  {
+   "id": "BTCUSD|1797927360000|1",
+   "symbole": "BTCUSD",
+   "epic": "BTCUSD",
+   "sens": "ACHAT",
+   "dir": 1,
+   "t": 1797927432904,
+   "e": 45039.9,
+   "sl": 44748.05,
+   "R": 291.84999999999854,
+   "tp": 45576.05,
+   "tp_r": 2,
+   "dealId": "00000000-7c7b-b35a-04a5-e15f0055311e",
+   "taille": 0.4523,
+   "risque": 124.85,
+   "fin": 1797948900000,
+   "conf": "Londres : cassure du range de 9 h (44946 / 44827) avec déplacement (FVG M1)"
+  }
+ ],
  "S": {
   "BTCUSD": {
    "jour": 1797811200000,
@@ -21,9 +40,9 @@
   },
   "BTCUSD|Londres": {
    "jour": 1797897600000,
-   "fait": false,
-   "dir": 0,
-   "ict": null
+   "fait": true,
+   "dir": 1,
+   "ict": 1797927300000
   },
   "BTCUSD|New York": {
    "jour": 1797897600000,
@@ -33,9 +52,9 @@
   },
   "GER40|Londres": {
    "jour": 1797897600000,
-   "fait": false,
-   "dir": 0,
-   "ict": null
+   "fait": true,
+   "dir": 1,
+   "ict": 1797926700000
   },
   "GER40|New York": {
    "jour": 1797897600000,
@@ -45,9 +64,9 @@
   },
   "XAUUSD|Londres": {
    "jour": 1797897600000,
-   "fait": false,
-   "dir": 0,
-   "ict": null
+   "fait": true,
+   "dir": -1,
+   "ict": 1797926940000
   },
   "XAUUSD|New York": {
    "jour": 1797897600000,
