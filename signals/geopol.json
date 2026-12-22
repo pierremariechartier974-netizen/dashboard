@@ -1,37 +1,37 @@
 {
- "le": 1797917788931,
+ "le": 1797920495362,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.66,
+   "pic_couverture": 0.83,
    "reference": "7 j",
-   "titres_6h": 12,
-   "titres_24h": 80,
-   "escalade": 12,
+   "titres_6h": 15,
+   "titres_24h": 82,
+   "escalade": 11,
    "apaisement": 0,
-   "ton": 0.5,
+   "ton": 0.41,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Two oil tankers hit mines in Strait of Hormuz: IRGC - 巴士的報",
+     "source": "巴士的報",
+     "date": "Tue, 22 Dec 2026 05:25:00 GMT"
+    },
     {
      "titre": "Oil Price Forecast: Prices Steady as Hormuz Attacks Fuel Supply Fears - FXEmpire",
      "source": "FXEmpire",
      "date": "Tue, 22 Dec 2026 04:51:36 GMT"
     },
     {
+     "titre": "Oil prices inch down as rising supply in Middle East offsets shipping risks - Reuters",
+     "source": "Reuters",
+     "date": "Tue, 22 Dec 2026 04:51:24 GMT"
+    },
+    {
      "titre": "Oil prices slip despite rising Strait of Hormuz tensions - NewsBytes",
      "source": "NewsBytes",
      "date": "Tue, 22 Dec 2026 04:44:20 GMT"
-    },
-    {
-     "titre": "Hormuz risk rises as 3 ships are hit - Oil & Gas Middle East",
-     "source": "Oil & Gas Middle East",
-     "date": "Tue, 22 Dec 2026 04:40:00 GMT"
-    },
-    {
-     "titre": "Crude oil prices fall despite rising tensions in Strait of Hormuz - BusinessLine",
-     "source": "BusinessLine",
-     "date": "Tue, 22 Dec 2026 04:30:23 GMT"
     }
    ],
    "source": "Google News"
@@ -43,15 +43,20 @@
    "reference": "7 j",
    "titres_6h": 6,
    "titres_24h": 37,
-   "escalade": 6,
-   "apaisement": 0,
-   "ton": 0.46,
+   "escalade": 5,
+   "apaisement": 1,
+   "ton": 0.36,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Kim Jong Un vows to expand North Korea’s nuclear arsenal in 2027: ‘Additional decisive measures’ announced - Open Magazine",
-     "source": "Open Magazine",
-     "date": "Tue, 22 Dec 2026 05:08:45 GMT"
+     "titre": "Trump administration divided over $1.2 billion Venezuelan gold deal - Aaj English TV",
+     "source": "Aaj English TV",
+     "date": "Tue, 22 Dec 2026 04:30:01 GMT"
+    },
+    {
+     "titre": "Oil prices surge near six-month highs on reports of tanker attacks near the Strait of Hormuz - Digg",
+     "source": "Digg",
+     "date": "Tue, 22 Dec 2026 03:35:31 GMT"
     },
     {
      "titre": "Gold hits near three-week low; U.S. inflation data in focus - CNBC",
@@ -62,11 +67,6 @@
      "titre": "Ports, gold and power: Inside the UAE’s expanding role in Africa - Hiiraan Online",
      "source": "Hiiraan Online",
      "date": "Tue, 22 Dec 2026 01:14:01 GMT"
-    },
-    {
-     "titre": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño - CNBC",
-     "source": "CNBC",
-     "date": "Tue, 22 Dec 2026 01:14:00 GMT"
     }
    ],
    "source": "Google News"
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.68,
+   "pic_couverture": 0.52,
    "reference": "7 j",
-   "titres_6h": 22,
-   "titres_24h": 90,
-   "escalade": 31,
-   "apaisement": 7,
-   "ton": 0.51,
+   "titres_6h": 17,
+   "titres_24h": 88,
+   "escalade": 26,
+   "apaisement": 6,
+   "ton": 0.49,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Ukraine News Today: Breaking Updates & Live Coverage - December 22, 2026 from Kyiv Post - Kyiv Post",
+     "source": "Kyiv Post",
+     "date": "Tue, 22 Dec 2026 06:18:29 GMT"
+    },
+    {
+     "titre": "Russia may be losing more troops in the war than it can recruit – what a new study found - Українські Національні Новини (УНН)",
+     "source": "Українські Національні Новини (УНН)",
+     "date": "Tue, 22 Dec 2026 05:59:09 GMT"
+    },
     {
      "titre": "Ukraine-Russia war latest: Zelensky claims Putin preparing new missile strikes ahead of Christmas ceasefire - Yahoo News UK",
      "source": "Yahoo News UK",
      "date": "Tue, 22 Dec 2026 05:25:00 GMT"
     },
     {
-     "titre": "Ukraine News Today: Breaking Updates & Live Coverage - December 22, 2026 from Kyiv Post - Kyiv Post",
-     "source": "Kyiv Post",
-     "date": "Tue, 22 Dec 2026 05:02:02 GMT"
-    },
-    {
      "titre": "Analysis: Russia’s combat losses may be shocking. After five years of war, don’t expect Putin to waver - CNN",
      "source": "CNN",
      "date": "Tue, 22 Dec 2026 05:01:21 GMT"
-    },
-    {
-     "titre": "Russian Offensive Campaign Assessment, December 21, 2026 - Institute for the Study of War",
-     "source": "Institute for the Study of War",
-     "date": "Tue, 22 Dec 2026 04:37:48 GMT"
     }
    ],
    "source": "Google News"
@@ -109,20 +109,15 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 1.15,
+   "pic_couverture": 0.73,
    "reference": "7 j",
-   "titres_6h": 11,
-   "titres_24h": 57,
-   "escalade": 7,
-   "apaisement": 3,
-   "ton": 0.15,
+   "titres_6h": 7,
+   "titres_24h": 56,
+   "escalade": 8,
+   "apaisement": 2,
+   "ton": 0.24,
    "sens_probable": 0,
    "titres": [
-    {
-     "titre": "[Column] Building Hope for Peace on the Korean Peninsula - 참여연대",
-     "source": "참여연대",
-     "date": "Tue, 22 Dec 2026 05:02:28 GMT"
-    },
     {
      "titre": "Video: War and Drought Escalate India’s Farmer Suicide Crisis - The New York Times",
      "source": "The New York Times",
@@ -137,6 +132,11 @@
      "titre": "From Iran war to Trump-Xi-Putin talks: How geopolitics shaped 2026 globally - Business Standard",
      "source": "Business Standard",
      "date": "Tue, 22 Dec 2026 03:35:00 GMT"
+    },
+    {
+     "titre": "\"Businesses on the brink of survival\" – Russian metallurgy has plunged into its deepest crisis in 15 years - Українські Національні Новини (УНН)",
+     "source": "Українські Національні Новини (УНН)",
+     "date": "Tue, 22 Dec 2026 01:38:40 GMT"
     }
    ],
    "source": "Google News"
@@ -144,15 +144,25 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.5,
+   "pic_couverture": 0.45,
    "reference": "7 j",
-   "titres_6h": 12,
+   "titres_6h": 11,
    "titres_24h": 97,
-   "escalade": 9,
+   "escalade": 8,
    "apaisement": 0,
    "ton": 0.22,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Bitcoin slides below $45,000 as ETF outflows continue - Investing.com",
+     "source": "Investing.com",
+     "date": "Tue, 22 Dec 2026 06:16:44 GMT"
+    },
+    {
+     "titre": "Bitcoin price risks first back-to-back annual losses as ETF outflows hit $7.67 billion - Crypto News",
+     "source": "Crypto News",
+     "date": "Tue, 22 Dec 2026 06:12:00 GMT"
+    },
     {
      "titre": "US Spot-Bitcoin ETFs See $216.6 Million in Net Outflows, Reversing Course in a Day - bloomingbit",
      "source": "bloomingbit",
@@ -162,16 +172,6 @@
      "titre": "Japan's No. 2 Brokerage Daiwa to Offer Crypto Trading Service for Institutions Next Year - bloomingbit",
      "source": "bloomingbit",
      "date": "Tue, 22 Dec 2026 04:55:54 GMT"
-    },
-    {
-     "titre": "Bitcoin Erases Post-ETF Gains as Long-Term Recovery Faces Multiple Pressures - NAI500",
-     "source": "NAI500",
-     "date": "Tue, 22 Dec 2026 04:44:42 GMT"
-    },
-    {
-     "titre": "Bitcoin Erases All Spot ETF-Era Gains, Faces First Back-to-Back Annual Decline - bloomingbit",
-     "source": "bloomingbit",
-     "date": "Tue, 22 Dec 2026 04:12:35 GMT"
     }
    ],
    "source": "Google News"
@@ -179,13 +179,13 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.81,
+   "pic_couverture": 0.8,
    "reference": "7 j",
    "titres_6h": 7,
    "titres_24h": 52,
-   "escalade": 20,
+   "escalade": 16,
    "apaisement": 2,
-   "ton": 0.56,
+   "ton": 0.5,
    "sens_probable": 0,
    "titres": [
     {
@@ -214,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797313273981,
-    "c6": 14
-   },
    {
     "t": 1797315975894,
     "c6": 13
@@ -1169,13 +1165,13 @@
    {
     "t": 1797917788931,
     "c6": 12
+   },
+   {
+    "t": 1797920495362,
+    "c6": 15
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797313273981,
-    "c6": 6
-   },
    {
     "t": 1797315975894,
     "c6": 4
@@ -2127,13 +2123,13 @@
    {
     "t": 1797917788931,
     "c6": 6
+   },
+   {
+    "t": 1797920495362,
+    "c6": 6
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797313273981,
-    "c6": 21
-   },
    {
     "t": 1797315975894,
     "c6": 20
@@ -3085,13 +3081,13 @@
    {
     "t": 1797917788931,
     "c6": 22
+   },
+   {
+    "t": 1797920495362,
+    "c6": 17
    }
   ],
   "GER40": [
-   {
-    "t": 1797313273981,
-    "c6": 4
-   },
    {
     "t": 1797315975894,
     "c6": 4
@@ -4043,13 +4039,13 @@
    {
     "t": 1797917788931,
     "c6": 11
+   },
+   {
+    "t": 1797920495362,
+    "c6": 7
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797313273981,
-    "c6": 14
-   },
    {
     "t": 1797315975894,
     "c6": 13
@@ -5001,13 +4997,13 @@
    {
     "t": 1797917788931,
     "c6": 12
+   },
+   {
+    "t": 1797920495362,
+    "c6": 11
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797313273981,
-    "c6": 11
-   },
    {
     "t": 1797315975894,
     "c6": 12
@@ -5958,6 +5954,10 @@
    },
    {
     "t": 1797917788931,
+    "c6": 7
+   },
+   {
+    "t": 1797920495362,
     "c6": 7
    }
   ]
