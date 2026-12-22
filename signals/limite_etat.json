@@ -72,7 +72,7 @@
    "k": 0,
    "gestion": "normale",
    "be": true,
-   "maxFav": 0.49516908212558647,
+   "maxFav": 1.8164251207729005,
    "fin": 1798205816055,
    "jambes": [
     {
@@ -81,7 +81,9 @@
      "tp": 25995.6,
      "dealId": "00000000-7cd1-6538-04a5-24780055311e",
      "niveau": 25911,
-     "garanti": true
+     "garanti": true,
+     "ferme": 1797949514791,
+     "sortie": 25954.2
     },
     {
      "nom": "reste",
@@ -98,7 +100,8 @@
     25913.6
    ],
    "raisons": [],
-   "kz_be": 1797948082154
+   "kz_be": 1797948082154,
+   "kz_tp1": true
   }
  ],
  "zones": {
