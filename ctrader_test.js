@@ -14,6 +14,12 @@ async function tg(text) {
     if (action === 'comptes') {
       const L = await CT.accounts();
       await tg(L.length ? 'Comptes cTrader accessibles avec ce jeton :\n' + L.map(a => `• ${a.ctidTraderAccountId} · login ${a.traderLogin} · ${a.isLive ? 'RÉEL' : 'démo'}${a.brokerTitleShort ? ' · ' + a.brokerTitleShort : ''}`).join('\n') + '\n\nDonne à Claude le numéro du compte démo à utiliser.' : 'Aucun compte accessible avec ce jeton : vérifie que tu as bien coché ton compte démo lors de l\'autorisation.');
+    } else if (action === 'positions') { /* 22/12 : lecture seule des positions ouvertes (stop, TP) de chaque compte du bot */
+      const CTX = require('./ctrader_comptes.js'), L = [];
+      for (const A of CTX.COMPTES) { const c = await CT.session(A.compte, false); try {
+        for (const p of await CT.positions(c, A.compte)) L.push(`${A.nom} · ${p.positionId} ${p.tradeData.label || '(manuel)'} ${p.tradeData.tradeSide === 2 ? 'VENTE' : 'ACHAT'} vol ${p.tradeData.volume} entrée ${p.price} SL ${p.stopLoss ?? '-'} TP ${p.takeProfit ?? '-'}`);
+      } catch (e) { L.push(`${A.nom} : ✗ ${e.message}`); } finally { c.close(); } }
+      console.log('[positions]\n' + L.join('\n'));
     } else if (action === 'branchement') { /* 21/12 : contrôle à blanc de chaque compte du bot (aucun ordre) : accès, solde, plancher, symboles, taille à 1 % */
       const CTX = require('./ctrader_comptes.js'), L = [];
       const STOP = { XAUUSD: 8, EURUSD: 0.0015, BTCUSD: 900, GER40: 60 };
