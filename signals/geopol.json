@@ -1,18 +1,23 @@
 {
- "le": 1797961887786,
+ "le": 1797964580710,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.98,
+   "pic_couverture": 0.91,
    "reference": "7 j",
-   "titres_6h": 17,
+   "titres_6h": 16,
    "titres_24h": 100,
    "escalade": 23,
    "apaisement": 8,
-   "ton": 0.27,
+   "ton": 0.26,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Iran reports explosions on four oil tankers near Hormuz - Latest news from Azerbaijan",
+     "source": "Latest news from Azerbaijan",
+     "date": "Tue, 22 Dec 2026 18:23:25 GMT"
+    },
     {
      "titre": "Houthi Rebels Attack Saudi Energy Facilities, International Oil Prices Surge Over 3% in a Single Day - BigGo Finance",
      "source": "BigGo Finance",
@@ -24,14 +29,9 @@
      "date": "Tue, 22 Dec 2026 16:01:36 GMT"
     },
     {
-     "titre": "Oil Rallies on Hormuz Shipping Threats as Chip Selloff Hits Wall Street - kaohoon international",
-     "source": "kaohoon international",
-     "date": "Tue, 22 Dec 2026 15:38:45 GMT"
-    },
-    {
      "titre": "Houthis hit tanker off key Saudi Arabian oil terminal in Red Sea - TradeWinds News",
      "source": "TradeWinds News",
-     "date": "Tue, 22 Dec 2026 15:19:45 GMT"
+     "date": "Tue, 22 Dec 2026 15:56:15 GMT"
     }
    ],
    "source": "Google News"
@@ -39,24 +39,24 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.9,
+   "pic_couverture": 0.68,
    "reference": "7 j",
-   "titres_6h": 8,
-   "titres_24h": 39,
-   "escalade": 10,
+   "titres_6h": 6,
+   "titres_24h": 44,
+   "escalade": 14,
    "apaisement": 2,
-   "ton": 0.44,
+   "ton": 0.6,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Arbitration Does Not Guarantee Money Return: What Investors Should Take Care of Before Signing the Contract - Судово-юридична газета",
+     "source": "Судово-юридична газета",
+     "date": "Tue, 22 Dec 2026 17:51:00 GMT"
+    },
     {
      "titre": "The 7 Best War Action Movies of All Time, Ranked - Collider",
      "source": "Collider",
      "date": "Tue, 22 Dec 2026 17:45:12 GMT"
-    },
-    {
-     "titre": "Analysis: Syria’s 2026 Geopolitical Game and 2027 Prospects - Syria Report",
-     "source": "Syria Report",
-     "date": "Tue, 22 Dec 2026 17:36:20 GMT"
     },
     {
      "titre": "Lincoln’s Geopolitical Gamble Supporting Mexico Rebel Leader Benito Juárez - TheCollector",
@@ -64,9 +64,9 @@
      "date": "Tue, 22 Dec 2026 16:04:06 GMT"
     },
     {
-     "titre": "Schiff w/ Lin: Taxing the Rich Won’t Work - SchiffGold.com",
-     "source": "SchiffGold.com",
-     "date": "Tue, 22 Dec 2026 15:55:42 GMT"
+     "titre": "Gold poised for worst year since 2013 and first annual fall in four years - The Guardian",
+     "source": "The Guardian",
+     "date": "Tue, 22 Dec 2026 15:42:00 GMT"
     }
    ],
    "source": "Google News"
@@ -80,28 +80,28 @@
    "titres_24h": 95,
    "escalade": 45,
    "apaisement": 8,
-   "ton": 0.46,
+   "ton": 0.45,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Tuesday, December 22. Russia’s War On Ukraine: News And Information From Ukraine - Forbes",
-     "source": "Forbes",
-     "date": "Tue, 22 Dec 2026 17:44:07 GMT"
+     "titre": "The Billionaire at the Center of Russia’s Weapons Deals With Iran - The New York Times",
+     "source": "The New York Times",
+     "date": "Tue, 22 Dec 2026 18:31:52 GMT"
     },
     {
-     "titre": "Russia Has Killed 360 Ukrainian Energy Workers Since 2022, Prime Minister Says - UNITED24 Media",
-     "source": "UNITED24 Media",
-     "date": "Tue, 22 Dec 2026 17:41:21 GMT"
+     "titre": "AI companies disrupt Russian scheme to lure foreigners to Ukraine war with false job offers - Heartlander News",
+     "source": "Heartlander News",
+     "date": "Tue, 22 Dec 2026 18:22:24 GMT"
     },
     {
-     "titre": "Ukraine’s war-hero ambassador to U.K. resigns, reopening political wounds - The Washington Post",
+     "titre": "Drones Appear to Have Ignited Serbian Arms Plant on Russian Orders - The New York Times",
+     "source": "The New York Times",
+     "date": "Tue, 22 Dec 2026 18:18:15 GMT"
+    },
+    {
+     "titre": "Surfing in the mountains? Storms set up a contest on Lake Tahoe. - The Washington Post",
      "source": "The Washington Post",
-     "date": "Tue, 22 Dec 2026 17:31:20 GMT"
-    },
-    {
-     "titre": "Zelenskyy names new Ukraine envoy to US amid uneasy ties - TRT World",
-     "source": "TRT World",
-     "date": "Tue, 22 Dec 2026 17:27:26 GMT"
+     "date": "Tue, 22 Dec 2026 18:08:31 GMT"
     }
    ],
    "source": "Google News"
@@ -109,19 +109,24 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 1.72,
+   "pic_couverture": 1.6,
    "reference": "7 j",
-   "titres_6h": 17,
-   "titres_24h": 61,
+   "titres_6h": 16,
+   "titres_24h": 60,
    "escalade": 10,
    "apaisement": 5,
    "ton": 0.12,
    "sens_probable": 0,
    "titres": [
     {
+     "titre": "Milli Majlis’ working group on Azerbaijan-Germany interparliamentary relations issues statement on motion tabled in German Bundestag - Azərtac",
+     "source": "Azərtac",
+     "date": "Tue, 22 Dec 2026 18:19:00 GMT"
+    },
+    {
      "titre": "Political Crises and Austerity Fuel Discontent in Romania in 2026 - Balkan Insight",
      "source": "Balkan Insight",
-     "date": "Tue, 22 Dec 2026 16:30:00 GMT"
+     "date": "Tue, 22 Dec 2026 16:30:36 GMT"
     },
     {
      "titre": "43% of Russian Small Businesses Consider Closing Within Six Months as Economic Pressure Mounts - UNITED24 Media",
@@ -132,11 +137,6 @@
      "titre": "\"Resistance Will Grow.\" Why Ukraine Will Have to Fight for EU Membership Even After the Reforms - LIGA.net",
      "source": "LIGA.net",
      "date": "Tue, 22 Dec 2026 16:00:00 GMT"
-    },
-    {
-     "titre": "Transnistria Elects Establishment Successor Amid Economic Crisis - Substack",
-     "source": "Substack",
-     "date": "Tue, 22 Dec 2026 15:51:48 GMT"
     }
    ],
    "source": "Google News"
@@ -144,48 +144,27 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.79,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 43,
-   "titres_24h": 97,
-   "escalade": 11,
-   "apaisement": 7,
-   "ton": 0.05,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Bitcoin Briefly Slips Below $45,000 as Spot ETF Outflows Resume - bloomingbit",
-     "source": "bloomingbit",
-     "date": "Tue, 22 Dec 2026 17:39:24 GMT"
-    },
-    {
-     "titre": "Crypto: Russia Votes Up To 5 Years In Prison For Illegal Mining - Cointribune",
-     "source": "Cointribune",
-     "date": "Tue, 22 Dec 2026 17:30:00 GMT"
-    },
-    {
-     "titre": "Bitcoin Price Forecast — BTC-USD ($45,460) $51,100 Upside Target on $216.6M ETF Outflow & $12B Options Expiry - TradingNEWS",
-     "source": "TradingNEWS",
-     "date": "Tue, 22 Dec 2026 17:26:15 GMT"
-    },
-    {
-     "titre": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data - TradingView",
-     "source": "TradingView",
-     "date": "Tue, 22 Dec 2026 17:15:35 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 1.67,
+   "pic_couverture": 1.22,
    "reference": "7 j",
-   "titres_6h": 15,
-   "titres_24h": 60,
-   "escalade": 29,
+   "titres_6h": 11,
+   "titres_24h": 59,
+   "escalade": 26,
    "apaisement": 1,
-   "ton": 0.9,
+   "ton": 0.89,
    "sens_probable": 0,
    "titres": [
     {
@@ -214,10 +193,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797359477689,
-    "c6": 0
-   },
    {
     "t": 1797362178845,
     "c6": 24
@@ -1169,13 +1144,13 @@
    {
     "t": 1797961887786,
     "c6": 17
+   },
+   {
+    "t": 1797964580710,
+    "c6": 16
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797359477689,
-    "c6": 10
-   },
    {
     "t": 1797362178845,
     "c6": 0
@@ -2127,13 +2102,13 @@
    {
     "t": 1797961887786,
     "c6": 8
+   },
+   {
+    "t": 1797964580710,
+    "c6": 6
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797359477689,
-    "c6": 58
-   },
    {
     "t": 1797362178845,
     "c6": 61
@@ -3085,13 +3060,13 @@
    {
     "t": 1797961887786,
     "c6": 50
+   },
+   {
+    "t": 1797964580710,
+    "c6": 50
    }
   ],
   "GER40": [
-   {
-    "t": 1797359477689,
-    "c6": 0
-   },
    {
     "t": 1797362178845,
     "c6": 16
@@ -4043,13 +4018,13 @@
    {
     "t": 1797961887786,
     "c6": 17
+   },
+   {
+    "t": 1797964580710,
+    "c6": 16
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797359477689,
-    "c6": 44
-   },
    {
     "t": 1797362178845,
     "c6": 36
@@ -5001,13 +4976,13 @@
    {
     "t": 1797961887786,
     "c6": 43
+   },
+   {
+    "t": 1797964580710,
+    "c6": 0
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797359477689,
-    "c6": 8
-   },
    {
     "t": 1797362178845,
     "c6": 9
@@ -5959,6 +5934,10 @@
    {
     "t": 1797961887786,
     "c6": 15
+   },
+   {
+    "t": 1797964580710,
+    "c6": 11
    }
   ]
  }
