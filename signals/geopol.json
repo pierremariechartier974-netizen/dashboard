@@ -1,27 +1,48 @@
 {
- "le": 1797977757811,
+ "le": 1797980455747,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 0.91,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 16,
+   "titres_24h": 99,
+   "escalade": 16,
+   "apaisement": 3,
+   "ton": 0.38,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Why are tensions high between the US and Cuba right now? - BBC",
+     "source": "BBC",
+     "date": "Tue, 22 Dec 2026 21:39:23 GMT"
+    },
+    {
+     "titre": "Iran announces two oil tankers hit mines in eastern Strait of Hormuz - Apa.az",
+     "source": "Apa.az",
+     "date": "Tue, 22 Dec 2026 21:38:00 GMT"
+    },
+    {
+     "titre": "Oil Steadies With Ship Attacks and Trump-Eisenkot Meet in Focus - Bloomberg.com",
+     "source": "Bloomberg.com",
+     "date": "Tue, 22 Dec 2026 20:17:36 GMT"
+    },
+    {
+     "titre": "Oil Prices Today: Brent Holds Near $90 as Hormuz Attacks Meet Saudi Export Rebound - The Eastern Herald",
+     "source": "The Eastern Herald",
+     "date": "Tue, 22 Dec 2026 19:15:46 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.56,
+   "pic_couverture": 0.45,
    "reference": "7 j",
-   "titres_6h": 5,
-   "titres_24h": 37,
+   "titres_6h": 4,
+   "titres_24h": 38,
    "escalade": 8,
    "apaisement": 1,
    "ton": 0.47,
@@ -33,11 +54,6 @@
      "date": "Tue, 22 Dec 2026 22:00:00 GMT"
     },
     {
-     "titre": "Gold poised for worst year since 2013 and first annual fall in four years - The Guardian",
-     "source": "The Guardian",
-     "date": "Tue, 22 Dec 2026 19:47:00 GMT"
-    },
-    {
      "titre": "Industry and INL collaborate to test new varieties of TRISO fuel - American Nuclear Society -- ANS",
      "source": "American Nuclear Society -- ANS",
      "date": "Tue, 22 Dec 2026 18:27:26 GMT"
@@ -46,6 +62,11 @@
      "titre": "Analysis: Syria’s 2026 Geopolitical Game and 2027 Prospects - Syria Report",
      "source": "Syria Report",
      "date": "Tue, 22 Dec 2026 17:36:20 GMT"
+    },
+    {
+     "titre": "Amazon Nuclear Plans Put 3 AI Power Stocks in Focus - JournalArta",
+     "source": "JournalArta",
+     "date": "Tue, 22 Dec 2026 17:36:00 GMT"
     }
    ],
    "source": "Google News"
@@ -57,30 +78,30 @@
    "reference": "7 j",
    "titres_6h": 41,
    "titres_24h": 82,
-   "escalade": 37,
-   "apaisement": 11,
-   "ton": 0.38,
+   "escalade": 38,
+   "apaisement": 9,
+   "ton": 0.44,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "The Billionaire at the Center of Russia’s Weapons Deals With Iran - The New York Times",
+     "source": "The New York Times",
+     "date": "Tue, 22 Dec 2026 22:50:20 GMT"
+    },
+    {
+     "titre": "Russia strikes Kiev with ballistic missiles ahead of Christmas ceasefire - TRT World",
+     "source": "TRT World",
+     "date": "Tue, 22 Dec 2026 22:39:16 GMT"
+    },
+    {
+     "titre": "‘Our mission was to hold on as long as we could’: 320 days in a bunker on Ukraine’s frontline - The Guardian",
+     "source": "The Guardian",
+     "date": "Tue, 22 Dec 2026 22:37:00 GMT"
+    },
     {
      "titre": "Trump’s disastrous year in foreign policy - Diplomatic, by Laura Rozen",
      "source": "Diplomatic, by Laura Rozen",
      "date": "Tue, 22 Dec 2026 22:07:29 GMT"
-    },
-    {
-     "titre": "Ukraine’s war-hero ambassador to U.K. resigns, reopening political wounds - The Washington Post",
-     "source": "The Washington Post",
-     "date": "Tue, 22 Dec 2026 22:01:58 GMT"
-    },
-    {
-     "titre": "Russia strikes Kyiv ahead of Christmas ceasefire — mayor - dw.com",
-     "source": "dw.com",
-     "date": "Tue, 22 Dec 2026 22:01:52 GMT"
-    },
-    {
-     "titre": "Fires, blackouts reported across Kyiv as Russia strikes ahead of Christmas truce, injuring 5 - The Kyiv Independent",
-     "source": "The Kyiv Independent",
-     "date": "Tue, 22 Dec 2026 21:59:25 GMT"
     }
    ],
    "source": "Google News"
@@ -88,19 +109,24 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.79,
+   "pic_couverture": 0.69,
    "reference": "7 j",
-   "titres_6h": 8,
-   "titres_24h": 61,
-   "escalade": 15,
-   "apaisement": 3,
-   "ton": 0.33,
+   "titres_6h": 7,
+   "titres_24h": 60,
+   "escalade": 13,
+   "apaisement": 1,
+   "ton": 0.41,
    "sens_probable": 0,
    "titres": [
     {
      "titre": "UN Refugee Agency warns of critical funding shortage as Ukraine war nears five-year mark - 6abc Philadelphia",
      "source": "6abc Philadelphia",
      "date": "Tue, 22 Dec 2026 21:51:27 GMT"
+    },
+    {
+     "titre": "After new strikes on Crimean Bridge, transportation crisis ensued: hundreds of russians stranded at train station - ukranews",
+     "source": "ukranews",
+     "date": "Tue, 22 Dec 2026 20:30:01 GMT"
     },
     {
      "titre": "Japan's new security policy aims to sustain society through long crisis - Nikkei Asia",
@@ -111,11 +137,6 @@
      "titre": "PERSPECTIVE: Iran War Risks Fracturing Saudi-Russia Oil Pact: Bousso - EnergyNow.com",
      "source": "EnergyNow.com",
      "date": "Tue, 22 Dec 2026 19:58:43 GMT"
-    },
-    {
-     "titre": "Georgia blocks OSCE leadership deal, with body in crisis - Macau Business",
-     "source": "Macau Business",
-     "date": "Tue, 22 Dec 2026 18:37:46 GMT"
     }
    ],
    "source": "Google News"
@@ -123,27 +144,48 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 1.24,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 30,
+   "titres_24h": 96,
+   "escalade": 11,
+   "apaisement": 4,
+   "ton": 0.1,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Crypto Regulation: How Political Uncertainty Creates Volatility and Risk - AOL.com",
+     "source": "AOL.com",
+     "date": "Tue, 22 Dec 2026 22:30:15 GMT"
+    },
+    {
+     "titre": "Bitcoin's quantum worries ease? Anthropic's research sparks 6% surge - Seeking Alpha",
+     "source": "Seeking Alpha",
+     "date": "Tue, 22 Dec 2026 21:52:25 GMT"
+    },
+    {
+     "titre": "IBIT Price Forecast — NASDAQ:IBIT ($25.73) $28.92 Upside Target on Slowing $1.92B Bitcoin ETF Outflows - TradingNEWS",
+     "source": "TradingNEWS",
+     "date": "Tue, 22 Dec 2026 21:29:35 GMT"
+    },
+    {
+     "titre": "Zcash surges 25%, bitcoin edges higher after Anthropic publishes post-quantum research notes - The Block",
+     "source": "The Block",
+     "date": "Tue, 22 Dec 2026 21:28:00 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.98,
+   "pic_couverture": 1.19,
    "reference": "7 j",
-   "titres_6h": 9,
-   "titres_24h": 56,
-   "escalade": 25,
+   "titres_6h": 11,
+   "titres_24h": 55,
+   "escalade": 22,
    "apaisement": 2,
-   "ton": 0.74,
+   "ton": 0.71,
    "sens_probable": 0,
    "titres": [
     {
@@ -172,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797372960950,
-    "c6": 22
-   },
    {
     "t": 1797375657170,
     "c6": 15
@@ -1131,13 +1169,13 @@
    {
     "t": 1797977757811,
     "c6": 0
+   },
+   {
+    "t": 1797980455747,
+    "c6": 16
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797372960950,
-    "c6": 7
-   },
    {
     "t": 1797375657170,
     "c6": 8
@@ -2093,13 +2131,13 @@
    {
     "t": 1797977757811,
     "c6": 5
+   },
+   {
+    "t": 1797980455747,
+    "c6": 4
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797372960950,
-    "c6": 59
-   },
    {
     "t": 1797375657170,
     "c6": 51
@@ -3055,13 +3093,13 @@
    {
     "t": 1797977757811,
     "c6": 41
+   },
+   {
+    "t": 1797980455747,
+    "c6": 41
    }
   ],
   "GER40": [
-   {
-    "t": 1797372960950,
-    "c6": 13
-   },
    {
     "t": 1797375657170,
     "c6": 10
@@ -4017,13 +4055,13 @@
    {
     "t": 1797977757811,
     "c6": 8
+   },
+   {
+    "t": 1797980455747,
+    "c6": 7
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797372960950,
-    "c6": 25
-   },
    {
     "t": 1797375657170,
     "c6": 31
@@ -4979,13 +5017,13 @@
    {
     "t": 1797977757811,
     "c6": 0
+   },
+   {
+    "t": 1797980455747,
+    "c6": 30
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797372960950,
-    "c6": 9
-   },
    {
     "t": 1797375657170,
     "c6": 7
@@ -5941,6 +5979,10 @@
    {
     "t": 1797977757811,
     "c6": 9
+   },
+   {
+    "t": 1797980455747,
+    "c6": 11
    }
   ]
  }
