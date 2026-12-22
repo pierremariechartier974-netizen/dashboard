@@ -50,6 +50,52 @@
    "raisons": [],
    "kz_be": 1797838205723,
    "kz_tp1": true
+  },
+  {
+   "reprise": false,
+   "id": "GER40|1|25923.5|1797973524580",
+   "symbole": "GER40",
+   "epic": "DE40",
+   "sens": "ACHAT",
+   "dir": 1,
+   "t": 1797973582696,
+   "e": 26056.1,
+   "sl": 25910.54,
+   "stop": 25910.54,
+   "R": 145.55999999999767,
+   "cibles": [
+    26365.9,
+    26766.4
+   ],
+   "k": 0,
+   "gestion": "normale",
+   "be": false,
+   "maxFav": 0,
+   "fin": 1798232782696,
+   "jambes": [
+    {
+     "nom": "TP1",
+     "taille": 0.764,
+     "tp": 26347.2,
+     "dealId": "00000000-7cd4-48c3-04a5-24780055311e",
+     "niveau": 26056.1,
+     "garanti": true
+    },
+    {
+     "nom": "reste",
+     "taille": 2.293,
+     "tp": 26766.4,
+     "dealId": "00000000-7cd4-48d2-04a5-24780055311e",
+     "niveau": 26056.1,
+     "garanti": true
+    }
+   ],
+   "risque": 476.44,
+   "zone": [
+    25923.5,
+    26053.1
+   ],
+   "raisons": []
   }
  ],
  "zones": {
@@ -80,6 +126,10 @@
   "BTCUSD|-1|45422|1797929724933": {
    "t": 1797929794929,
    "issue": "volatilité implicite haute : aucun avantage sur 2 ans (−0,01R/trade sur 354 contacts)"
+  },
+  "GER40|1|25923.5|1797973524580": {
+   "t": 1797973582696,
+   "issue": "trade"
   }
  },
  "annonce_demarrage": 1797342617099,
