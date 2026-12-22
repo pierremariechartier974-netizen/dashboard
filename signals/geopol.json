@@ -1,18 +1,23 @@
 {
- "le": 1797953780398,
+ "le": 1797956482189,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 1.37,
+   "pic_couverture": 0.74,
    "reference": "7 j",
-   "titres_6h": 24,
+   "titres_6h": 13,
    "titres_24h": 100,
-   "escalade": 16,
-   "apaisement": 4,
-   "ton": 0.26,
+   "escalade": 19,
+   "apaisement": 7,
+   "ton": 0.23,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Oil Rallies on Hormuz Shipping Threats as Chip Selloff Hits Wall Street - kaohoon international",
+     "source": "kaohoon international",
+     "date": "Tue, 22 Dec 2026 15:38:45 GMT"
+    },
     {
      "titre": "Iran’s Revolutionary Guard reports explosions on 4 oil tankers near Strait of Hormuz - Anadolu Ajansı",
      "source": "Anadolu Ajansı",
@@ -27,11 +32,6 @@
      "titre": "First oil, now solar power: the US wants maximum suffering for the Cuban people! - https://labourhub.org.uk/",
      "source": "https://labourhub.org.uk/",
      "date": "Tue, 22 Dec 2026 14:34:24 GMT"
-    },
-    {
-     "titre": "Four oil tankers ablaze in Strait of Hormuz for illegal crude oil transfer: IRGC - PressTV",
-     "source": "PressTV",
-     "date": "Tue, 22 Dec 2026 14:25:33 GMT"
     }
    ],
    "source": "Google News"
@@ -39,69 +39,48 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.57,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 5,
-   "titres_24h": 37,
-   "escalade": 12,
-   "apaisement": 2,
-   "ton": 0.67,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Mumbai Water Crisis: BMC To Set Up Centralised War Room To Curb Water Theft, Launch Mobile App For Water Leakage Complaints - NDTV Profit",
-     "source": "NDTV Profit",
-     "date": "Tue, 22 Dec 2026 12:32:50 GMT"
-    },
-    {
-     "titre": "Gold poised for worst year since 2013 and first annual fall in four years - The Guardian",
-     "source": "The Guardian",
-     "date": "Tue, 22 Dec 2026 12:21:00 GMT"
-    },
-    {
-     "titre": "Aaron faces fierce Malaysian civil war for LA 2028 Olympic berth - NST Online",
-     "source": "NST Online",
-     "date": "Tue, 22 Dec 2026 11:42:27 GMT"
-    },
-    {
-     "titre": "Iran War is One ‘TACO’ Too Far: McGeever - Energy News, Top Headlines, Commentaries, Features & Events - EnergyNow.com",
-     "source": "EnergyNow.com",
-     "date": "Tue, 22 Dec 2026 10:06:19 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.6,
+   "pic_couverture": 1.69,
    "reference": "7 j",
-   "titres_6h": 52,
-   "titres_24h": 94,
-   "escalade": 44,
-   "apaisement": 10,
-   "ton": 0.43,
+   "titres_6h": 55,
+   "titres_24h": 95,
+   "escalade": 49,
+   "apaisement": 9,
+   "ton": 0.49,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Canvass respondents predict Russia sanctions in 120th - Punchbowl News",
-     "source": "Punchbowl News",
-     "date": "Tue, 22 Dec 2026 15:20:18 GMT"
+     "titre": "'Nuts not to invest' — Estonian banker on why his fintech entered Ukraine during war - The Kyiv Independent",
+     "source": "The Kyiv Independent",
+     "date": "Tue, 22 Dec 2026 16:05:10 GMT"
     },
     {
-     "titre": "Ukraine sees no signs Russia is preparing for holiday ceasefire - The New Voice of Ukraine",
-     "source": "The New Voice of Ukraine",
-     "date": "Tue, 22 Dec 2026 15:19:00 GMT"
+     "titre": "Zelensky claims first successful strike on Russia using Ukrainian-made missile - South China Morning Post",
+     "source": "South China Morning Post",
+     "date": "Tue, 22 Dec 2026 16:03:45 GMT"
     },
     {
-     "titre": "Buckle Up: Russia is Destabilizing Itself - Center for European Policy Analysis (CEPA)",
-     "source": "Center for European Policy Analysis (CEPA)",
-     "date": "Tue, 22 Dec 2026 14:54:29 GMT"
+     "titre": "Zelenskyy claims first successful strike on a Russian target using a Ukrainian ballistic missile - AP News",
+     "source": "AP News",
+     "date": "Tue, 22 Dec 2026 15:58:00 GMT"
     },
     {
-     "titre": "Yacht Broker Says Russia Sanctions ‘Destroyed’ Its Business - Bloomberg Law News",
-     "source": "Bloomberg Law News",
-     "date": "Tue, 22 Dec 2026 14:50:00 GMT"
+     "titre": "Missile War Monitor: Ukrainian drones shut the Henichesk bridge, Russia's back road into Crimea - IntelliNews",
+     "source": "IntelliNews",
+     "date": "Tue, 22 Dec 2026 15:45:23 GMT"
     }
    ],
    "source": "Google News"
@@ -109,69 +88,69 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "élevé",
-   "pic_couverture": 2.35,
+   "pic_couverture": 2.05,
    "reference": "7 j",
-   "titres_6h": 23,
-   "titres_24h": 63,
-   "escalade": 12,
+   "titres_6h": 20,
+   "titres_24h": 61,
+   "escalade": 10,
    "apaisement": 5,
-   "ton": 0.18,
+   "ton": 0.14,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "43% of Russian Small Businesses Consider Closing Within Six Months as Economic Pressure Mounts - UNITED24 Media",
+     "source": "UNITED24 Media",
+     "date": "Tue, 22 Dec 2026 16:01:55 GMT"
+    },
+    {
+     "titre": "Transnistria Elects Establishment Successor Amid Economic Crisis - Substack",
+     "source": "Substack",
+     "date": "Tue, 22 Dec 2026 15:51:48 GMT"
+    },
+    {
+     "titre": "Energy companies in the Middle East are drawing on Naftogaz's experience in infrastructure protection - UA.NEWS",
+     "source": "UA.NEWS",
+     "date": "Tue, 22 Dec 2026 15:50:39 GMT"
+    },
     {
      "titre": "Energy briefs–U.S. attack killed 4 in Iran while Iran’s energy crisis is deepening - Oklahoma Energy Today",
      "source": "Oklahoma Energy Today",
      "date": "Tue, 22 Dec 2026 15:10:19 GMT"
-    },
-    {
-     "titre": "After new strikes on Crimean Bridge, transportation crisis ensued: hundreds of russians stranded at train station - ukranews",
-     "source": "ukranews",
-     "date": "Tue, 22 Dec 2026 14:44:04 GMT"
-    },
-    {
-     "titre": "Russian Strikes and Trade Barriers Squeeze Ukraine Steel Industry - cwibc.co.id",
-     "source": "cwibc.co.id",
-     "date": "Tue, 22 Dec 2026 14:29:48 GMT"
-    },
-    {
-     "titre": "‘China Can Stop This War’: Zelensky Says Beijing Holds the Key but Keeps Russia Afloat Under Sanctions - Kyiv Post",
-     "source": "Kyiv Post",
-     "date": "Tue, 22 Dec 2026 14:16:58 GMT"
     }
    ],
    "source": "Google News"
   },
   "BTCUSD": {
    "nom": "BTC",
-   "niveau": "élevé",
-   "pic_couverture": 1.83,
+   "niveau": "normal",
+   "pic_couverture": 1.75,
    "reference": "7 j",
-   "titres_6h": 44,
+   "titres_6h": 42,
    "titres_24h": 98,
-   "escalade": 10,
+   "escalade": 12,
    "apaisement": 6,
-   "ton": 0.06,
+   "ton": 0.09,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Japan’s Daiwa Securities Plans to Launch Crypto Asset Trading for Institutional Clients in 2027 - Incrypted",
-     "source": "Incrypted",
-     "date": "Tue, 22 Dec 2026 15:25:57 GMT"
+     "titre": "Bitget Identifies 3 Catalysts for a Sustainable Bitcoin Recovery in 2027 - Bitcoin News",
+     "source": "Bitcoin News",
+     "date": "Tue, 22 Dec 2026 16:11:03 GMT"
     },
     {
-     "titre": "VanEck Reportedly Files SEC Prospectus for Tokenized VLTXX Fund - WEEX",
-     "source": "WEEX",
-     "date": "Tue, 22 Dec 2026 15:13:35 GMT"
+     "titre": "CFTC sues California over Kalshi ban, its 13th state suit - Cryptonews",
+     "source": "Cryptonews",
+     "date": "Tue, 22 Dec 2026 16:09:05 GMT"
     },
     {
-     "titre": "U.S. Spot Bitcoin ETFs Near $2 Billion in Monthly Outflows; Spot Ether ETFs Extend Inflow Streak to Three Days - bloomingbit",
-     "source": "bloomingbit",
-     "date": "Tue, 22 Dec 2026 15:09:03 GMT"
+     "titre": "Bitcoin ETF Holders Need a Rally of About 67% to Erase a 40% Average Loss - PrimeXBT",
+     "source": "PrimeXBT",
+     "date": "Tue, 22 Dec 2026 16:02:31 GMT"
     },
     {
-     "titre": "CFTC sues California to block ban on Kalshi event-contract trading - Crypto Briefing",
-     "source": "Crypto Briefing",
-     "date": "Tue, 22 Dec 2026 15:08:07 GMT"
+     "titre": "Peter Schiff to Michael Saylor: 'Sell Enough Bitcoin Now' to 'Avoid Bankruptcy Later' - Benzinga",
+     "source": "Benzinga",
+     "date": "Tue, 22 Dec 2026 16:00:09 GMT"
     }
    ],
    "source": "Google News"
@@ -179,15 +158,20 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "élevé",
-   "pic_couverture": 2.15,
+   "pic_couverture": 1.8,
    "reference": "7 j",
-   "titres_6h": 19,
-   "titres_24h": 62,
-   "escalade": 27,
+   "titres_6h": 16,
+   "titres_24h": 59,
+   "escalade": 28,
    "apaisement": 1,
-   "ton": 0.76,
+   "ton": 0.84,
    "sens_probable": -1,
    "titres": [
+    {
+     "titre": "China hits back at US and warns Trump over threats to its cherished Caribbean ally as Fidel Castro's role in South Africa's liberation comes back into focus - Business Insider Africa",
+     "source": "Business Insider Africa",
+     "date": "Tue, 22 Dec 2026 15:46:30 GMT"
+    },
     {
      "titre": "'Stop illegal blockade against Cuba': China warns US against military action, vows 'all necessary measure - The Times of India",
      "source": "The Times of India",
@@ -197,11 +181,6 @@
      "titre": "China’s semiconductor association urges government review of tariffs on US chips - Crypto Briefing",
      "source": "Crypto Briefing",
      "date": "Tue, 22 Dec 2026 13:44:13 GMT"
-    },
-    {
-     "titre": "China Warns U.S. it Will Defend 'Interests' in Cuba as Washington Ramps Up Pressure on Havana - International Business Times",
-     "source": "International Business Times",
-     "date": "Tue, 22 Dec 2026 13:19:28 GMT"
     },
     {
      "titre": "China warns the US over threats to Cuba. What can it do? - Al Jazeera",
@@ -215,10 +194,6 @@
  "historique": {
   "USOIL": [
    {
-    "t": 1797351374657,
-    "c6": 19
-   },
-   {
     "t": 1797354077096,
     "c6": 22
    },
@@ -1169,14 +1144,14 @@
    {
     "t": 1797953780398,
     "c6": 24
+   },
+   {
+    "t": 1797956482189,
+    "c6": 13
    }
   ],
   "XAUUSD": [
    {
-    "t": 1797351374657,
-    "c6": 10
-   },
-   {
     "t": 1797354077096,
     "c6": 0
    },
@@ -2127,14 +2102,14 @@
    {
     "t": 1797953780398,
     "c6": 5
+   },
+   {
+    "t": 1797956482189,
+    "c6": 0
    }
   ],
   "EURUSD": [
    {
-    "t": 1797351374657,
-    "c6": 45
-   },
-   {
     "t": 1797354077096,
     "c6": 0
    },
@@ -3085,14 +3060,14 @@
    {
     "t": 1797953780398,
     "c6": 52
+   },
+   {
+    "t": 1797956482189,
+    "c6": 55
    }
   ],
   "GER40": [
    {
-    "t": 1797351374657,
-    "c6": 15
-   },
-   {
     "t": 1797354077096,
     "c6": 0
    },
@@ -4043,13 +4018,13 @@
    {
     "t": 1797953780398,
     "c6": 23
+   },
+   {
+    "t": 1797956482189,
+    "c6": 20
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797351374657,
-    "c6": 33
-   },
    {
     "t": 1797354077096,
     "c6": 28
@@ -5001,13 +4976,13 @@
    {
     "t": 1797953780398,
     "c6": 44
+   },
+   {
+    "t": 1797956482189,
+    "c6": 42
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797351374657,
-    "c6": 0
-   },
    {
     "t": 1797354077096,
     "c6": 0
@@ -5959,6 +5934,10 @@
    {
     "t": 1797953780398,
     "c6": 19
+   },
+   {
+    "t": 1797956482189,
+    "c6": 16
    }
   ]
  }
