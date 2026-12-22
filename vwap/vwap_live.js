@@ -140,7 +140,8 @@ async function gerer(now) {
       const be = +(tr.e + tr.dir * 1.1 * Math.abs(mk.offer - mk.bid)).toFixed(d);
       for (const j of ouvertes) { try { await CAP.stopAuPrix(j.dealId, be, j.tp, j.garanti); } catch (e) { console.error('[vwap] BE', e.message); } }
       tr.be = true; tr.stop = be; await tg(`✅ ${tr.symbole} ${tr.sens} ${fmt(tr.e, tr.symbole)} : TP1 pris, stop au break-even (${fmt(be, tr.symbole)}).`); sauver('BE'); }
-    if (now >= tr.fin && ouvertes.length) { for (const j of ouvertes) { try { await CAP.fermer(j.dealId); j.ferme = now; j.sortie = prix; } catch (e) { } } await tg(`⏱️ ${tr.symbole} ${tr.sens} : fermeture de fin de journée à ${fmt(prix, tr.symbole)}.`); }
+    if (now >= tr.fin && ouvertes.length) { let ok = 0; for (const j of ouvertes) { try { await CAP.fermer(j.dealId); j.ferme = now; j.sortie = prix; ok++; } catch (e) { } } /* 22/12 : un seul message, nouvel essai silencieux si refus */
+      if (!tr.fin_annonce) { tr.fin_annonce = now; await tg(ok === ouvertes.length ? `⏱️ ${tr.symbole} ${tr.sens} : fermeture de fin de journée à ${fmt(prix, tr.symbole)}.` : `⏱️ ${tr.symbole} ${tr.sens} : fin de journée, fermeture refusée par Capital.com pour l'instant ; nouvel essai automatique sans autre message.`); } }
     if (tr.jambes.every(j => j.ferme)) {
       const tot = tr.jambes.reduce((a, j) => a + j.taille, 0), r = tr.jambes.reduce((a, j) => a + j.taille / tot * tr.dir * (j.sortie - tr.e) / R, 0);
       JOURNAL.push({ ...tr, clos: now, r: +r.toFixed(2), usd: +(r * tr.risque).toFixed(2) }); ETAT.ouverts = ETAT.ouverts.filter(x => x !== tr);

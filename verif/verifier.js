@@ -299,6 +299,7 @@ check('veille sur toute la session (enchaîne la session suivante si la session 
 { const SN = lire('sniper/sniper_live.js'), OR = lire('orb/orb_live.js');
   check('Sniper / ORB : glissement jugé après correction du décalage Capital − Alpine (plus de faux « prix trop éloigné »)', [SN, OR].every(t => /CAP\.ecart\(epic/.test(t) && /Math\.abs\(glisse\) > 0\.8 \* s\.R/.test(t)) && /async function ecart\(epic, barres\)/.test(lire('capital_exec.js')), 'décalage de courtier non corrigé');
   check('Sniper / ORB : stop minimum Capital → stop élargi au minimum, même risque, abandon si > 2× le stop prévu', [SN, OR].every(t => /stoploss\\.\(minvalue\|maxvalue\)/.test(t) && /R2 > 2 \* R/.test(t)), 'stop minimum non géré'); }
+check('Test Olinvest / VWAP : un seul message de fermeture en fin de durée, nouvel essai silencieux si Capital refuse', /tr\.fin_annonce/.test(lire('intraday/olinvest_live.js')) && /tr\.fin_annonce/.test(lire('vwap/vwap_live.js')) && !/catch \(e\) \{ \} \} await tg\(`⏱️/.test(lire('intraday/olinvest_live.js')), 'messages répétés');
 console.log(`Contrôle complet : ${ok.length} points OK, ${ko.length} problème(s)`);
 if (ko.length) { console.log('PROBLÈMES :\n- ' + ko.join('\n- ')); process.exitCode = 1; }
 else console.log('Tout est cohérent.');

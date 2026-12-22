@@ -159,7 +159,10 @@ async function gerer(now, M1) {
       for (const j of ouvertes) { try { await CAP.stopAuPrix(j.dealId, lv, j.tp ?? undefined, j.garanti); } catch (e) { console.error('[+2R]', e.message); } }
       tr.lock2 = lv; await tg(`🔒 OR ${tr.sens} ${fmt(tr.e)} : ${Math.min(3, T2).toFixed(1).replace('.', ',')}R atteint, stop du reste remonté à +${String(Math.min(2, +(T2 - 1).toFixed(1))).replace('.', ',')}R (${fmt(lv)})`); sauver('+2R'); }
     if (!tr.tp5 && tr.maxFav >= T2) { tr.tp5 = true; await tg(`🔥 OR ${tr.sens} ${fmt(tr.e)} : TP2 ${String(T2).replace('.', ',')}R atteint, ${Math.round(C.gestion.p2 * 100)} % encaissés${tr.mur ? `, le reste vise le mur ${fmt(tr.mur)}` : ', le reste court (8 h maxi)'}`); sauver('5R'); }
-    if (now >= tr.fin && ouvertes.length) { for (const j of ouvertes) { try { await CAP.fermer(j.dealId); j.ferme = now; j.prix_sortie = prix; } catch (e) { } } await tg(`⏱️ OR ${tr.sens} ${fmt(tr.e)} : 8 h écoulées, le reste est fermé à ${fmt(prix)}`); }
+    /* 22/12 : un seul message ; si Capital refuse la fermeture (marché fermé, pause quotidienne), on réessaie en silence à chaque tour */
+    if (now >= tr.fin && ouvertes.length) { let ok = 0, err = '';
+      for (const j of ouvertes) { try { await CAP.fermer(j.dealId); j.ferme = now; j.prix_sortie = prix; ok++; } catch (e) { err = (e.message || '').slice(0, 80); } }
+      if (!tr.fin_annonce) { tr.fin_annonce = now; await tg(ok === ouvertes.length ? `⏱️ OR ${tr.sens} ${fmt(tr.e)} : 8 h écoulées, le reste est fermé à ${fmt(prix)}` : `⏱️ OR ${tr.sens} ${fmt(tr.e)} : 8 h écoulées, fermeture refusée par Capital.com pour l'instant (${err}) ; nouvel essai automatique à chaque minute, sans autre message`); sauver('8 h'); } }
     if (tr.jambes.every(j => j.ferme)) {
       /* résultat en R (estimation à partir des niveaux) */
       let r = 0; for (const j of tr.jambes) { let rj;
