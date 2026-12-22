@@ -248,7 +248,10 @@ async function repriseObstacle(msgs, CTX) {
       if (dir > 0 ? b.l <= h.entree : b.h >= h.entree) {
         if (now - b.t > 15 * 6e4) { h.reprise = 'retour sur l\'entrée manqué (scan en retard)'; break; }
         h.reprise = 'déclenchée'; h.reprise_t = now;
-        const sig = { ...h, cle: h.cle + '|reprise', t: now, risque_facteur: Math.min(h.risque_facteur || 1, C.risque_facteur || 0.5), obstacle_test: undefined, reprise_de: h.t };
+        /* 22/12 (Pierre) : reprise réservée aux comptes qui n'ont PAS pris le trade d'origine (pas deux pertes sur la même idée) */
+        let LCT = []; try { LCT = JSON.parse(fs.readFileSync(path.join(DIR, 'executions_ct.json'), 'utf8')); } catch (e) { } LCT = Array.isArray(LCT) ? LCT : (LCT.trades || []);
+        const deja = [...new Set(LCT.filter(r => r.cle === h.cle).map(r => +r.compte))];
+        const sig = { ...h, cle: h.cle + '|reprise', t: now, risque_facteur: Math.min(h.risque_facteur || 1, C.risque_facteur || 0.5), obstacle_test: undefined, reprise_de: h.t, exclure_comptes: deja };
         const L = await CTX.executer(sig, { e: h.entree, sl: sl0, tp1: h.tp1, tp2: h.tp2, tp3: h.tp3 || h.tp2 });
         msgs.push(`🔁 Reprise après obstacle · ${CFG[h.symbole] ? CFG[h.symbole].name : h.symbole} ${h.sens} : l'obstacle ${h.obstacle_test.n} (${fmt(ob, A.decimales)}) a été touché et le prix est revenu sur l'entrée ${fmt(h.entree, A.decimales)} sans toucher le stop. Reprise sur Alpine à demi-risque, stop d'origine ${fmt(sl0, A.decimales)}.` + (L.length ? '\n' + L.join('\n') : '\nAucun ordre passé (garde-fous du compte).'));
         break; } }
