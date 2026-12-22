@@ -1,4 +1,4 @@
-name: Gestion (BE 1R / 1,5R / 2R) et stop élargi (×1, ×1,25, ×1,5) — 2 ans
+name: Backtest 2 ans — retournement réactif / stop à +1R dès 2R
 on: workflow_dispatch
 permissions: { contents: write, actions: read }
 jobs:
@@ -7,7 +7,7 @@ jobs:
     timeout-minutes: 330
     strategy:
       fail-fast: false
-      matrix: { actif: [XAUUSD, EURUSD, GER40, BTCUSD], dec: [0, 1], sx: ["1", "1.25", "1.5"] }
+      matrix: { actif: [XAUUSD, EURUSD, BTCUSD, GER40], dec: [0, 1, 2] }
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -24,10 +24,10 @@ jobs:
           ACTIFS: ${{ matrix.actif }}
         run: sleep $(( (${{ strategy.job-index }}) * 25 )); node verif/ct_donnees.js "" /tmp/ct.json
       - run: python verif/iv_fetch.py /tmp/iv.json || echo '{}' > /tmp/iv.json
-      - env: { DEC: "${{ matrix.dec }}", AVEC_ASIE: "1", ENTREES: "confirme,confirme5a", STOP_X: "${{ matrix.sx }}" }
+      - env: { DEC: "${{ matrix.dec }}", ENTREES: "${{ matrix.actif == 'BTCUSD' && 'confirme5a' || 'confirme' }}", AVEC_ASIE: "${{ (matrix.actif == 'XAUUSD' || matrix.actif == 'EURUSD') && '1' || '' }}" }
         run: node --max-old-space-size=6500 verif/backtest_reel.js /tmp/ct.json /tmp/iv.json && gzip -c /tmp/reel.json > /tmp/r.json.gz
       - uses: actions/upload-artifact@v4
-        with: { name: "r-${{ matrix.actif }}-${{ matrix.dec }}-${{ matrix.sx }}", path: /tmp/r.json.gz, retention-days: 7 }
+        with: { name: "r-${{ matrix.actif }}-${{ matrix.dec }}", path: /tmp/r.json.gz, retention-days: 7 }
   rassembler:
     needs: e
     if: always()

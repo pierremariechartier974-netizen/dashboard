@@ -22,7 +22,7 @@ const devises = sym => ({ EURUSD: ['USD', 'EUR'], GER40: ['EUR', 'USD'] })[sym] 
 function gerer(B, e, sl, R, dir, C, mode, coupe, nMax = 864, OB = null) {
   const n = Math.min(B.length, nMax); let reste = 1, acq = 0, tp1 = false, k = 0, et2 = false, k2 = 0;
   /* variantes demandées le 15/12 : « olvX » = 20 % à 1R + BE, 50 % à XR (stop à X−1 R), le reste suit les cibles au-delà ; « 1R50 » / « 1R25 » / « 1R20 » = TP1 à 1R + BE puis le reste suit */
-  const OLV = /^olv(\d)$/.exec(mode), V1 = /^1R(\d\d)$/.exec(mode), VB = /^p(\d\d)be(\d+)$/.exec(mode); /* 19/12 : « p25be15 » = 25 % à 1R, BE seulement à 1,5R, le reste suit les cibles */
+  const OLV = /^olv(\d)$/.exec(mode), V1 = /^1R(\d\d)(t2)?$/.exec(mode), VB = /^p(\d\d)be(\d+)$/.exec(mode); /* 19/12 : « p25be15 » = 25 % à 1R, BE seulement à 1,5R, le reste suit les cibles */
   if (OLV) { const tp2 = +OLV[1], Co = C.filter(p => (p - e) * dir > tp2 * R);
     for (let i = 0; i < n; i++) { const b = B[i];
       if (i === coupe) return { r: acq + reste * (b.o - e) * dir / R, i, sortie: 'annonce' };
@@ -43,7 +43,7 @@ function gerer(B, e, sl, R, dir, C, mode, coupe, nMax = 864, OB = null) {
       if (fav >= be && (sl - e) * dir < 0) sl = e;
       while (k < C.length && (dir > 0 ? b.h >= C[k] : b.l <= C[k])) { const nv = k === 0 ? e + dir * R : C[k - 1]; if ((nv - sl) * dir > 0) sl = nv; k++; } }
     return n ? { r: acq + reste * (B[n - 1].c - e) * dir / R, i: n - 1, sortie: '72 h' } : null; }
-  const P = VB ? { be: +VB[2] / (VB[2].length > 1 ? 10 : 1), r1: 1, p1: +VB[1] / 100 } : V1 ? { be: 1, r1: 1, p1: +V1[1] / 100 } : mode === 'petrole' ? { be: 1, r1: 1, p1: 0.5 } : mode === 'iv' ? { be: 1, r1: 0, p1: 0, fin: 3 } : mode === 'contre' ? { be: 1, r1: 1, p1: 0.5, cible: C[0] != null ? C[0] : e + dir * 2 * R } : { be: RULES.be_r || 1.5, r1: RULES.tp1_r || 2, p1: RULES.tp1_part ?? 0.25 };
+  const P = VB ? { be: +VB[2] / (VB[2].length > 1 ? 10 : 1), r1: 1, p1: +VB[1] / 100 } : V1 ? { be: 1, r1: 1, p1: +V1[1] / 100, t2: !!V1[2] } : mode === 'petrole' ? { be: 1, r1: 1, p1: 0.5 } : mode === 'iv' ? { be: 1, r1: 0, p1: 0, fin: 3 } : mode === 'contre' ? { be: 1, r1: 1, p1: 0.5, cible: C[0] != null ? C[0] : e + dir * 2 * R } : { be: RULES.be_r || 1.5, r1: RULES.tp1_r || 2, p1: RULES.tp1_part ?? 0.25 };
   for (let i = 0; i < n; i++) { const b = B[i];
     if (i === coupe) return { r: acq + reste * (b.o - e) * dir / R, i, sortie: 'annonce' };
     if (dir > 0 ? b.l <= sl : b.h >= sl) return { r: acq + reste * (sl - e) * dir / R, i, sortie: 'stop' };
@@ -52,6 +52,7 @@ function gerer(B, e, sl, R, dir, C, mode, coupe, nMax = 864, OB = null) {
     if (P.cible != null && tp1 && (dir > 0 ? b.h >= P.cible : b.l <= P.cible)) return { r: acq + reste * Math.abs(P.cible - e) / R, i, sortie: 'cible' };
     if (!tp1 && P.p1 && fav >= P.r1) { acq += P.p1 * P.r1; reste -= P.p1; tp1 = true; }
     if (fav >= P.be && (sl - e) * dir < 0) sl = e;
+    if (P.t2 && fav >= 2 && (sl - e) * dir < R) sl = e + dir * R; /* 22/12 : à 2R, stop remonté à +1R */
     if (mode !== 'contre' && mode !== 'iv') while (k < C.length && (dir > 0 ? b.h >= C[k] : b.l <= C[k])) { const nv = k === 0 ? e + dir * R : C[k - 1]; if ((nv - sl) * dir > 0) sl = nv; k++; }
   }
   return n ? { r: acq + reste * (B[n - 1].c - e) * dir / R, i: n - 1, sortie: '72 h' } : null;
@@ -158,7 +159,7 @@ for (const [sym, X] of Object.entries(D.symboles)) {
     for (const mode of [base, 'iv', 'contre']) for (const [suf, cp] of [['', -1], ['_alp', coupe]]) { const g = gerer(fut, e, sl, R, dir, C, mode, cp); if (g) G[(mode === base ? 'normale' : mode) + suf] = { r: +(g.r - cout).toFixed(3), fin: fut[g.i].t + 3e5, sortie: g.sortie }; }
     /* 16/12 (Pierre) : sorties anticipées sur signe de retournement, une fois +1R atteint ; on ferme le reste à l'ouverture de la bougie M5 suivante.
        ch = cassure du dernier creux (achat) / sommet (vente) M15 ; zr = rejet M15 confirmé sur une zone SDO opposée ; st = 12 h sans nouveau plus haut */
-    const SORT = { ch: -1, zr: -1, st: -1 }; { let mf = 0, kmf = 0, dern = null; const M15 = []; const opp = (sd.zones || []).filter(z => (z.type === 'demand') !== (dir > 0) && (dir > 0 ? z.lo > e : z.hi < e));
+    const SORT = { ch: -1, zr: -1, st: -1, zr2: -1 }; let rj2 = null; { let mf = 0, kmf = 0, dern = null; const M15 = []; const opp = (sd.zones || []).filter(z => (z.type === 'demand') !== (dir > 0) && (dir > 0 ? z.lo > e : z.hi < e));
       let rjz = null;
       for (let i = 0; i < Math.min(fut.length, 864); i++) { const b = fut[i], f = dir * ((dir > 0 ? b.h : b.l) - e) / R; if (f > mf) { mf = f; kmf = i; }
         const q = Math.floor(b.t / 9e5) * 9e5, Z = M15[M15.length - 1]; if (Z && Z.t === q) { Z.h = Math.max(Z.h, b.h); Z.l = Math.min(Z.l, b.l); Z.c = b.c; Z.i = i; } else M15.push({ t: q, o: b.o, h: b.h, l: b.l, c: b.c, i });
@@ -168,10 +169,13 @@ for (const [sym, X] of Object.entries(D.symboles)) {
         if (ok) dern = dir > 0 ? piv.l : piv.h;
         if (SORT.ch < 0 && mf >= 1 && dern != null && (dir > 0 ? c.c < dern : c.c > dern)) SORT.ch = i + 1;
         if (SORT.zr < 0 && mf >= 1) { if (rjz && (dir > 0 ? c.c < rjz.l : c.c > rjz.h)) SORT.zr = i + 1;
-          else if (!rjz && opp.some(z => dir > 0 ? c.h >= z.lo && c.c < z.lo && c.c < c.o : c.l <= z.hi && c.c > z.hi && c.c > c.o)) rjz = c; } } }
-    for (const [cle, ix] of Object.entries(SORT)) for (const [mode, nom] of [[base, 'normale'], ['olv3', 'olv3']]) { const cp = coupe >= 0 && ix >= 0 ? Math.min(coupe, ix) : ix >= 0 ? ix : coupe;
+          else if (!rjz && opp.some(z => dir > 0 ? c.h >= z.lo && c.c < z.lo && c.c < c.o : c.l <= z.hi && c.c > z.hi && c.c > c.o)) rjz = c; }
+        /* 22/12 : retournement réactif — bougie M15 qui touche la zone opposée (dedans ou au-delà) et clôture dans le sens du rejet, puis clôture au-delà de son extrême */
+        if (SORT.zr2 < 0 && mf >= 1) { if (rj2 && (dir > 0 ? c.c < rj2.l : c.c > rj2.h)) SORT.zr2 = i + 1;
+          else if (opp.some(z => dir > 0 ? c.h >= z.lo && c.c < c.o : c.l <= z.hi && c.c > c.o)) rj2 = c; } } }
+    for (const [cle, ix] of Object.entries(SORT)) for (const [mode, nom] of [[base, 'normale'], ['olv3', 'olv3'], ['1R25', '1R25'], ['1R25t2', '1R25t2']]) { const cp = coupe >= 0 && ix >= 0 ? Math.min(coupe, ix) : ix >= 0 ? ix : coupe;
       const g = gerer(fut, e, sl, R, dir, C, mode, cp); if (g) G[`${nom}_${cle}_alp`] = { r: +(g.r - cout).toFixed(3), fin: fut[g.i].t + 3e5, sortie: g.sortie === 'annonce' && cp === ix && ix >= 0 ? 'retournement' : g.sortie }; }
-    for (const mode of ['olv3', 'olv5', '1R50', '1R25', '1R20', 'p25be15', 'p25be2', 'p20be15']) for (const [suf, cp] of [['', -1], ['_alp', coupe]]) { const g = gerer(fut, e, sl, R, dir, C, mode, cp); if (g) G[mode + suf] = { r: +(g.r - cout).toFixed(3), fin: fut[g.i].t + 3e5, sortie: g.sortie }; }
+    for (const mode of ['olv3', 'olv5', '1R50', '1R25', '1R25t2', '1R20', 'p25be15', 'p25be2', 'p20be15']) for (const [suf, cp] of [['', -1], ['_alp', coupe]]) { const g = gerer(fut, e, sl, R, dir, C, mode, cp); if (g) G[mode + suf] = { r: +(g.r - cout).toFixed(3), fin: fut[g.i].t + 3e5, sortie: g.sortie }; }
     for (const [suf, cp] of [['', -1], ['_alp', coupe]]) { const g = gerer(fut, e, sl, R, dir, C, base, cp, 1440); if (g) G['normale120' + suf] = { r: +(g.r - cout).toFixed(3), fin: fut[g.i].t + 3e5, sortie: g.sortie }; }
     /* 21/12 (Pierre) : trade avec obstacle majeur avant 2R (pris seulement sur la démo) → reprise pour Alpine une fois l'obstacle touché ?
        obstacle = zone opposée la plus proche entre l'entrée et 2R. Deux reprises simulées (dans les 48 h, stop d'origine pas touché avant) :
