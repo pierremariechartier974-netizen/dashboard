@@ -1,16 +1,16 @@
 {
- "le": 1797938789870,
+ "le": 1797941487683,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.85,
+   "pic_couverture": 1.19,
    "reference": "7 j",
-   "titres_6h": 15,
+   "titres_6h": 21,
    "titres_24h": 100,
-   "escalade": 7,
+   "escalade": 9,
    "apaisement": 1,
-   "ton": 0.23,
+   "ton": 0.24,
    "sens_probable": 0,
    "titres": [
     {
@@ -19,19 +19,19 @@
      "date": "Tue, 22 Dec 2026 10:09:42 GMT"
     },
     {
+     "titre": "Recent Ukrainian Attacks Have Reduced Russia’s Oil Processing Capacity by 30%, Sources Say - EnergyNow.com",
+     "source": "EnergyNow.com",
+     "date": "Tue, 22 Dec 2026 10:04:29 GMT"
+    },
+    {
+     "titre": "Iran Says Two More Oil Tankers Hit Mines in Strait of Hormuz - www.tokenpost.com",
+     "source": "www.tokenpost.com",
+     "date": "Tue, 22 Dec 2026 09:59:00 GMT"
+    },
+    {
      "titre": "Houthis hit tanker off key Saudi Arabian oil terminal in Red Sea - TradeWinds News",
      "source": "TradeWinds News",
      "date": "Tue, 22 Dec 2026 09:57:06 GMT"
-    },
-    {
-     "titre": "Oil prices rise as shipping risks offsets rising supply in Middle East - Reuters",
-     "source": "Reuters",
-     "date": "Tue, 22 Dec 2026 09:54:33 GMT"
-    },
-    {
-     "titre": "Three oil tankers catch fire after striking naval mines in Strait of Hormuz - PressTV",
-     "source": "PressTV",
-     "date": "Tue, 22 Dec 2026 09:54:12 GMT"
     }
    ],
    "source": "Google News"
@@ -43,11 +43,16 @@
    "reference": "7 j",
    "titres_6h": 6,
    "titres_24h": 37,
-   "escalade": 10,
+   "escalade": 12,
    "apaisement": 2,
-   "ton": 0.53,
+   "ton": 0.62,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Aaron faces fierce Malaysian civil war for LA 2028 Olympic berth - NST Online",
+     "source": "NST Online",
+     "date": "Tue, 22 Dec 2026 11:42:27 GMT"
+    },
     {
      "titre": "US approves potential $12 billion missile warning and satellite communications deal with Saudi Arabia - Investify",
      "source": "Investify",
@@ -62,11 +67,6 @@
      "titre": "US approves $12 billion missile warning system sale to Saudi | Houthis are backed by Iran | Inshorts - Inshorts",
      "source": "Inshorts",
      "date": "Tue, 22 Dec 2026 07:22:52 GMT"
-    },
-    {
-     "titre": "Romania presses Russia on World War I gold as Moscow mocks push - Moldova 1",
-     "source": "Moldova 1",
-     "date": "Tue, 22 Dec 2026 07:22:48 GMT"
     }
    ],
    "source": "Google News"
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.55,
+   "pic_couverture": 1.67,
    "reference": "7 j",
-   "titres_6h": 50,
-   "titres_24h": 100,
-   "escalade": 40,
-   "apaisement": 10,
-   "ton": 0.45,
+   "titres_6h": 54,
+   "titres_24h": 99,
+   "escalade": 47,
+   "apaisement": 9,
+   "ton": 0.53,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Ukraine more than doubles drone procurement over 2026 - The Kyiv Independent",
+     "titre": "Russia’s war spending squeezes households as prices climb - Modern Ghana",
+     "source": "Modern Ghana",
+     "date": "Tue, 22 Dec 2026 11:50:00 GMT"
+    },
+    {
+     "titre": "Zelensky plans to call Trump about air defenses on Dec. 23 - The Kyiv Independent",
      "source": "The Kyiv Independent",
-     "date": "Tue, 22 Dec 2026 11:22:22 GMT"
+     "date": "Tue, 22 Dec 2026 11:47:44 GMT"
     },
     {
-     "titre": "Zelenskyy claims first successful strike on Russian target using Ukrainian-made ballistic missile - Audacy",
-     "source": "Audacy",
-     "date": "Tue, 22 Dec 2026 11:16:00 GMT"
+     "titre": "Ukraine must win the war with Europe's support - Le Monde.fr",
+     "source": "Le Monde.fr",
+     "date": "Tue, 22 Dec 2026 11:46:29 GMT"
     },
     {
-     "titre": "Merz Says Germany Is ‘Not at War, but No Longer at Peace’ Amid Hybrid Attacks - ClashReport",
-     "source": "ClashReport",
-     "date": "Tue, 22 Dec 2026 11:11:00 GMT"
-    },
-    {
-     "titre": "Russia Ukraine War - Bluefield Daily Telegraph",
-     "source": "Bluefield Daily Telegraph",
-     "date": "Tue, 22 Dec 2026 11:01:37 GMT"
+     "titre": "Kremlin says New Year’s ceasefire plans remain unchanged - The New Voice of Ukraine",
+     "source": "The New Voice of Ukraine",
+     "date": "Tue, 22 Dec 2026 11:42:00 GMT"
     }
    ],
    "source": "Google News"
@@ -109,13 +109,13 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "élevé",
-   "pic_couverture": 2.36,
+   "pic_couverture": 2.26,
    "reference": "7 j",
-   "titres_6h": 23,
-   "titres_24h": 61,
-   "escalade": 10,
-   "apaisement": 6,
-   "ton": 0.11,
+   "titres_6h": 22,
+   "titres_24h": 62,
+   "escalade": 8,
+   "apaisement": 5,
+   "ton": 0.09,
    "sens_probable": 0,
    "titres": [
     {
@@ -144,50 +144,55 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.32,
+   "pic_couverture": 1.4,
    "reference": "7 j",
-   "titres_6h": 32,
+   "titres_6h": 34,
    "titres_24h": 96,
-   "escalade": 5,
+   "escalade": 6,
    "apaisement": 4,
-   "ton": 0.02,
+   "ton": 0.04,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "BSP, SEC tighten oversight of crypto, virtual asset activities - BusinessWorld",
-     "source": "BusinessWorld",
-     "date": "Tue, 22 Dec 2026 11:02:47 GMT"
+     "titre": "SEC wants this to be the Best Crypto Christmas Ever™ - CoinGeek",
+     "source": "CoinGeek",
+     "date": "Tue, 22 Dec 2026 12:00:00 GMT"
     },
     {
-     "titre": "Bitcoin Recovers Above $45,000 as ETF Outflows and US Chip Bill Weigh on Markets - PrimeXBT",
-     "source": "PrimeXBT",
-     "date": "Tue, 22 Dec 2026 11:02:07 GMT"
+     "titre": "Key facts: Bitcoin Strategy bought BTC; Bitmax plans BTC sale; spot ETFs saw outflows - TradingView",
+     "source": "TradingView",
+     "date": "Tue, 22 Dec 2026 12:00:00 GMT"
     },
     {
-     "titre": "Bitcoin Faces Holiday Liquidity Squeeze As Network Fees Sink To 2020 Lows, ETF Outflows Top $900M - Stocktwits",
-     "source": "Stocktwits",
-     "date": "Tue, 22 Dec 2026 10:34:00 GMT"
+     "titre": "Wintermute Sees Bitcoin in $42,500-$48,000 Range by Year-End as ETF Outflows Weigh - bloomingbit",
+     "source": "bloomingbit",
+     "date": "Tue, 22 Dec 2026 11:49:45 GMT"
     },
     {
-     "titre": "Cryptocurrency Roundup: Record Hack, Quantum Proofing And Tokenised Securities Round-Out Crypto’s 2026 - SMBtech",
-     "source": "SMBtech",
-     "date": "Tue, 22 Dec 2026 10:33:31 GMT"
+     "titre": "BSP and SEC team up to supervise virtual asset and crypto firms - astig.ph",
+     "source": "astig.ph",
+     "date": "Tue, 22 Dec 2026 11:45:31 GMT"
     }
    ],
    "source": "Google News"
   },
   "AUDUSD": {
    "nom": "AUD/USD",
-   "niveau": "élevé",
-   "pic_couverture": 1.81,
+   "niveau": "normal",
+   "pic_couverture": 1.59,
    "reference": "7 j",
-   "titres_6h": 16,
+   "titres_6h": 14,
    "titres_24h": 56,
-   "escalade": 16,
+   "escalade": 18,
    "apaisement": 1,
-   "ton": 0.68,
-   "sens_probable": -1,
+   "ton": 0.71,
+   "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Trump Sets Anthracite Tariffs at 100% for China, 15% for South Korea and Japan - 매일경제",
+     "source": "매일경제",
+     "date": "Tue, 22 Dec 2026 11:44:28 GMT"
+    },
     {
      "titre": "EU challenged China at WTO over dairy tariffs, calls duties 'retaliatory' - MyIndMakers",
      "source": "MyIndMakers",
@@ -199,14 +204,9 @@
      "date": "Tue, 22 Dec 2026 10:29:32 GMT"
     },
     {
-     "titre": "China Opposes U.S. Sanctions on Shanghai Shipping Firm Over Iran - Caixin Global",
-     "source": "Caixin Global",
-     "date": "Tue, 22 Dec 2026 09:49:00 GMT"
-    },
-    {
-     "titre": "US sanctions lose much of their bite and drive adversaries closer together - 联合早报",
-     "source": "联合早报",
-     "date": "Tue, 22 Dec 2026 09:43:24 GMT"
+     "titre": "US tariffs may edge higher in 2027, risk slowing disinflation: Morgan Stanley - Big News Network.com",
+     "source": "Big News Network.com",
+     "date": "Tue, 22 Dec 2026 09:59:00 GMT"
     }
    ],
    "source": "Google News"
@@ -214,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797335176099,
-    "c6": 23
-   },
    {
     "t": 1797337880390,
     "c6": 27
@@ -1169,13 +1165,13 @@
    {
     "t": 1797938789870,
     "c6": 15
+   },
+   {
+    "t": 1797941487683,
+    "c6": 21
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797335176099,
-    "c6": 0
-   },
    {
     "t": 1797337880390,
     "c6": 9
@@ -2127,13 +2123,13 @@
    {
     "t": 1797938789870,
     "c6": 6
+   },
+   {
+    "t": 1797941487683,
+    "c6": 6
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797335176099,
-    "c6": 0
-   },
    {
     "t": 1797337880390,
     "c6": 40
@@ -3085,13 +3081,13 @@
    {
     "t": 1797938789870,
     "c6": 50
+   },
+   {
+    "t": 1797941487683,
+    "c6": 54
    }
   ],
   "GER40": [
-   {
-    "t": 1797335176099,
-    "c6": 9
-   },
    {
     "t": 1797337880390,
     "c6": 0
@@ -4043,13 +4039,13 @@
    {
     "t": 1797938789870,
     "c6": 23
+   },
+   {
+    "t": 1797941487683,
+    "c6": 22
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797335176099,
-    "c6": 35
-   },
    {
     "t": 1797337880390,
     "c6": 41
@@ -5001,13 +4997,13 @@
    {
     "t": 1797938789870,
     "c6": 32
+   },
+   {
+    "t": 1797941487683,
+    "c6": 34
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797335176099,
-    "c6": 14
-   },
    {
     "t": 1797337880390,
     "c6": 0
@@ -5959,6 +5955,10 @@
    {
     "t": 1797938789870,
     "c6": 16
+   },
+   {
+    "t": 1797941487683,
+    "c6": 14
    }
   ]
  }
