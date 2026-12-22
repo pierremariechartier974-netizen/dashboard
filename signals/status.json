@@ -1,5 +1,5 @@
 {
- "le": 1797958223821,
+ "le": 1797958524125,
  "fenetre": "session de New York",
  "setups": true,
  "actifs": {
@@ -11,7 +11,7 @@
  },
  "sources": {
   "BTCUSD": "Capital.com",
-  "EURUSD": "Yahoo + Swissquote (prix en direct)",
+  "EURUSD": "Capital.com",
   "GER40": "Capital.com",
   "USOIL": "Capital.com",
   "XAUUSD": "Capital.com"
@@ -21,7 +21,10 @@
    "source": "Alpine (recalées sur Capital.com)",
    "ecart": -28
   },
-  "EURUSD": null,
+  "EURUSD": {
+   "source": "Alpine (recalées sur Capital.com)",
+   "ecart": 0.00001
+  },
   "GER40": {
    "source": "Alpine (recalées sur Capital.com)",
    "ecart": -9.5
@@ -32,7 +35,7 @@
   },
   "XAUUSD": {
    "source": "Alpine (recalées sur Capital.com)",
-   "ecart": 0.04
+   "ecart": 0.06
   }
  },
  "stats": {
