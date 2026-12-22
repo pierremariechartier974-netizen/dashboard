@@ -66,5 +66,63 @@
   "stop_compte": 1.06923,
   "stop_actuel": 1.06923,
   "ferme": true
+ },
+ {
+  "compte": 49822512,
+  "nom": "Alpine Standard 5k",
+  "gestion_compte": "1R25",
+  "cle": "XAUUSD|-1|3619.09",
+  "signal_t": 1797912000000,
+  "t": 1797912067958,
+  "symbole": "XAUUSD",
+  "sens": "VENTE",
+  "symbole_ct": "XAUUSD",
+  "symbolId": 41,
+  "entree": 3612.4,
+  "stop": 3631.24,
+  "label": "SDO-1797912000000",
+  "legs": [
+   {
+    "positionId": 458159,
+    "volume": 100,
+    "role": "reste",
+    "prix": 3612.48
+   }
+  ],
+  "risque_usd": 25.68,
+  "risque_pct": 0.5,
+  "solde": 5135.09
+ },
+ {
+  "compte": 50002094,
+  "nom": "Upcomers OR DAX",
+  "gestion_compte": "1R25",
+  "cle": "XAUUSD|-1|3619.09",
+  "signal_t": 1797912000000,
+  "t": 1797912067958,
+  "symbole": "XAUUSD",
+  "sens": "VENTE",
+  "symbole_ct": "XAUUSD",
+  "symbolId": 41,
+  "entree": 3612.4,
+  "stop": 3631.24,
+  "label": "SDO-1797912000000",
+  "legs": [
+   {
+    "positionId": 839340,
+    "volume": 1000,
+    "role": "reste",
+    "prix": 3612.18
+   },
+   {
+    "positionId": 839341,
+    "volume": 300,
+    "role": "tp1",
+    "prix": 3612.02
+   }
+  ],
+  "risque_usd": 250,
+  "risque_pct": 0.5,
+  "solde": 50000
  }
 ]

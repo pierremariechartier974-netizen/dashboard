@@ -1,0 +1,182 @@
+{
+ "cle": "XAUUSD|-1|3619.09",
+ "t": 1797912000000,
+ "symbole": "XAUUSD",
+ "sens": "VENTE",
+ "entree": 3612.4,
+ "stop": 3631.24,
+ "tp1": 3593.56,
+ "tp2": 3545.89,
+ "tp3": 3471.94,
+ "cible3": "liquidité",
+ "lots": 0.026,
+ "zone": [
+  3619.09,
+  3630.03
+ ],
+ "fib": {
+  "tf": "H1",
+  "f618": 3619.98,
+  "f764": 3623.82,
+  "f786": 3624.4,
+  "f886": 3627.03
+ },
+ "fvg": null,
+ "decalage": 0,
+ "confirmations": [
+  "Supply H1 3 619,09 – 3 630,03 (4/5)",
+  "Fibonacci",
+  "tendance alignée",
+  "biais macro"
+ ],
+ "indicateurs": [
+  "DXY +0,02 % sur 1 h, corrélation -0,38 : neutre",
+  "Taux 10 ans US en baisse sur 1 h, corrélation -0,04 : lien faible en ce moment",
+  "S&P 500 +0,02 % sur 1 h, corrélation 0,07 : lien faible en ce moment"
+ ],
+ "v": 10,
+ "variables": {
+  "vpin_eleve": 0,
+  "flux_aligne": 0,
+  "flux_contre": 0,
+  "zone_h4": 0,
+  "zone_h1_h4": 0,
+  "zone_fraiche": 1,
+  "zone_fvg": 0,
+  "zone_fib": 1,
+  "htf_aligne": 1,
+  "htf_contre": 0,
+  "ema50_h1_aligne": 1,
+  "ema200_h1_aligne": 1,
+  "inter_aligne": 0,
+  "inter_contre": 0,
+  "biais_macro_aligne": 1,
+  "gamma_confluence": 0,
+  "achat": 0,
+  "zone_flip": 0
+ },
+ "etoiles": 4,
+ "fenetre": "session asiatique",
+ "compte": "Alpine 5 000 $",
+ "usd": 50,
+ "fin_veille": 1797926400000,
+ "type": "ZONE",
+ "source": "Capital.com",
+ "epic": "GOLD",
+ "liq": [
+  {
+   "name": "PDH",
+   "p": 3690.27
+  },
+  {
+   "name": "PDL",
+   "p": 3612.18
+  },
+  {
+   "name": "PWH",
+   "p": 3747.68
+  },
+  {
+   "name": "PWL",
+   "p": 3613.54
+  },
+  {
+   "name": "AH",
+   "p": 3627.61
+  },
+  {
+   "name": "AL",
+   "p": 3603.72
+  },
+  {
+   "name": "EQH",
+   "p": 3712.9
+  }
+ ],
+ "atr": 12.092944437310425,
+ "obstacles": [
+  {
+   "p": 3603.4,
+   "n": "demand H4",
+   "zone": 1,
+   "majeur": true
+  },
+  {
+   "p": 3471.94,
+   "n": "demand H1",
+   "zone": 1,
+   "majeur": true
+  },
+  {
+   "p": 3612.18,
+   "n": "PDL"
+  },
+  {
+   "p": 3613.54,
+   "n": "PWL"
+  },
+  {
+   "p": 3603.72,
+   "n": "AL"
+  },
+  {
+   "p": 3597.91,
+   "n": "mur gamma S1"
+  },
+  {
+   "p": 3545.89,
+   "n": "mur gamma S2"
+  },
+  {
+   "p": 3491.34,
+   "n": "mur gamma S3"
+  },
+  {
+   "p": 3615.22,
+   "n": "demand M15",
+   "zone": 1,
+   "majeur": false
+  }
+ ],
+ "eurusd": 1.06895,
+ "gestion": "suivi",
+ "be_r": 1,
+ "tp1_r": 1,
+ "tp1_part": 0.5,
+ "cibles": [
+  {
+   "p": 3545.89,
+   "n": "mur gamma S2",
+   "rr": 3.5
+  },
+  {
+   "p": 3491.34,
+   "n": "mur gamma S3",
+   "rr": 6.4
+  },
+  {
+   "p": 3471.94,
+   "n": "demand H1",
+   "rr": 7.5
+  }
+ ],
+ "risque_facteur": 1,
+ "frais": {
+  "spread": 0.5,
+  "prime": 1.084,
+  "r": 0.058
+ },
+ "obstacle_test": {
+  "n": "demand H4",
+  "p": 3603.4,
+  "rr": 0.48
+ },
+ "t_potentiel": 1797909624857,
+ "confirme": {
+  "m1": true,
+  "m3": true,
+  "m5": true
+ },
+ "statut": "ouvert",
+ "etapes": 0
+}
