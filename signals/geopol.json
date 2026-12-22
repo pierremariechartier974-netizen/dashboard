@@ -1,5 +1,5 @@
 {
- "le": 1797906977926,
+ "le": 1797909687307,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
@@ -7,12 +7,17 @@
    "pic_couverture": 0.55,
    "reference": "7 j",
    "titres_6h": 10,
-   "titres_24h": 90,
-   "escalade": 18,
+   "titres_24h": 89,
+   "escalade": 17,
    "apaisement": 0,
-   "ton": 0.56,
+   "ton": 0.57,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Oil Prices Trade in Narrow Range as Strait of Hormuz Supply Concerns Vie With Rising Saudi Exports - BigGo Finance",
+     "source": "BigGo Finance",
+     "date": "Tue, 22 Dec 2026 02:55:00 GMT"
+    },
     {
      "titre": "Oil prices steady as Hormuz attacks offset by higher Saudi crude exports - Business Standard",
      "source": "Business Standard",
@@ -27,11 +32,6 @@
      "titre": "Third tanker mine strike near Strait of Hormuz in a week keeps oil near $91, pushes 10-year yield above 5% - CEO Economy",
      "source": "CEO Economy",
      "date": "Tue, 22 Dec 2026 00:54:20 GMT"
-    },
-    {
-     "titre": "Brent crude remains above $90 a barrel amidst persistent Hormuz attacks, Eisenkot-Trump meet - CNBC TV18",
-     "source": "CNBC TV18",
-     "date": "Tue, 22 Dec 2026 00:49:59 GMT"
     }
    ],
    "source": "Google News"
@@ -39,34 +39,34 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.45,
+   "pic_couverture": 0.56,
    "reference": "7 j",
-   "titres_6h": 4,
-   "titres_24h": 37,
-   "escalade": 10,
+   "titres_6h": 5,
+   "titres_24h": 36,
+   "escalade": 9,
    "apaisement": 0,
-   "ton": 0.67,
+   "ton": 0.64,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Ports, gold and power: Inside the UAE’s expanding role in Africa - Hiiraan Online",
+     "source": "Hiiraan Online",
+     "date": "Tue, 22 Dec 2026 01:14:01 GMT"
+    },
     {
      "titre": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño - CNBC",
      "source": "CNBC",
      "date": "Tue, 22 Dec 2026 01:14:00 GMT"
     },
     {
+     "titre": "North Korea adopts new measures to bolster nuclear forces, Kim says - WDEZ",
+     "source": "WDEZ",
+     "date": "Tue, 22 Dec 2026 00:35:57 GMT"
+    },
+    {
      "titre": "Can Brent crude oil maintain gains as geopolitical tensions challenge global oil supply? - Traders Union",
      "source": "Traders Union",
      "date": "Mon, 21 Dec 2026 23:32:33 GMT"
-    },
-    {
-     "titre": "Why are deadly gold mine collapses exposing Sudan’s deepening economic and war crisis? - Latest news from Azerbaijan",
-     "source": "Latest news from Azerbaijan",
-     "date": "Mon, 21 Dec 2026 22:33:23 GMT"
-    },
-    {
-     "titre": "North Korea adopts new measures to bolster nuclear forces, Kim says - The Straits Times",
-     "source": "The Straits Times",
-     "date": "Mon, 21 Dec 2026 22:31:00 GMT"
     }
    ],
    "source": "Google News"
@@ -74,15 +74,25 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.68,
+   "pic_couverture": 0.59,
    "reference": "7 j",
-   "titres_6h": 22,
-   "titres_24h": 88,
-   "escalade": 30,
+   "titres_6h": 19,
+   "titres_24h": 90,
+   "escalade": 31,
    "apaisement": 7,
-   "ton": 0.38,
+   "ton": 0.44,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Other means: Editorial on hybrid warfare and dangers of escalation - Telegraph India",
+     "source": "Telegraph India",
+     "date": "Tue, 22 Dec 2026 02:51:49 GMT"
+    },
+    {
+     "titre": "In Russia, talk has begun of a military confrontation with Europe – what the head of Russian intelligence is threatening - Українські Національні Новини (УНН)",
+     "source": "Українські Національні Новини (УНН)",
+     "date": "Tue, 22 Dec 2026 02:16:41 GMT"
+    },
     {
      "titre": "Japan ramps up military spending in new 5-year war plan - World Socialist Web Site",
      "source": "World Socialist Web Site",
@@ -92,16 +102,6 @@
      "titre": "Zelenskyy coordinates with NATO chief, announces new long-range operations against Russia - Anadolu Ajansı",
      "source": "Anadolu Ajansı",
      "date": "Tue, 22 Dec 2026 01:48:32 GMT"
-    },
-    {
-     "titre": "Poland detains four suspected of Russia-linked arson plots - Al Jazeera",
-     "source": "Al Jazeera",
-     "date": "Tue, 22 Dec 2026 01:15:07 GMT"
-    },
-    {
-     "titre": "Ukrainian drone strikes send Russia’s oil production plunging to 23-year low in major blow to Putin’s war machine - New York Post",
-     "source": "New York Post",
-     "date": "Tue, 22 Dec 2026 01:13:00 GMT"
     }
    ],
    "source": "Google News"
@@ -109,13 +109,13 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 1.17,
+   "pic_couverture": 1.06,
    "reference": "7 j",
-   "titres_6h": 11,
-   "titres_24h": 59,
-   "escalade": 6,
+   "titres_6h": 10,
+   "titres_24h": 56,
+   "escalade": 4,
    "apaisement": 2,
-   "ton": 0.12,
+   "ton": 0.08,
    "sens_probable": 0,
    "titres": [
     {
@@ -129,14 +129,14 @@
      "date": "Tue, 22 Dec 2026 00:55:27 GMT"
     },
     {
+     "titre": "Putin will 'weaponise' cost of living crisis & make UK food prices soar - The Irish Sun",
+     "source": "The Irish Sun",
+     "date": "Tue, 22 Dec 2026 00:46:38 GMT"
+    },
+    {
      "titre": "Government should provide up to £250 extra winter fuel cost support, say MPs - UK Parliament",
      "source": "UK Parliament",
      "date": "Tue, 22 Dec 2026 00:18:51 GMT"
-    },
-    {
-     "titre": "Could Australia be heading for another energy shock? - Morningstar Australia",
-     "source": "Morningstar Australia",
-     "date": "Tue, 22 Dec 2026 00:11:15 GMT"
     }
    ],
    "source": "Google News"
@@ -144,20 +144,15 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.97,
+   "pic_couverture": 0.71,
    "reference": "7 j",
-   "titres_6h": 23,
+   "titres_6h": 17,
    "titres_24h": 98,
-   "escalade": 13,
+   "escalade": 11,
    "apaisement": 0,
    "ton": 0.23,
    "sens_probable": 0,
    "titres": [
-    {
-     "titre": "SEC scraps two longstanding US stock trading rules - grafa.com",
-     "source": "grafa.com",
-     "date": "Tue, 22 Dec 2026 01:48:41 GMT"
-    },
     {
      "titre": "Blackrock’s Bitcoin ETF Short Interest Hits Record High as Bears Pile In - Bitcoin News",
      "source": "Bitcoin News",
@@ -172,6 +167,11 @@
      "titre": "Watching Bitcoin’s Ghost Fortune: Why Everyone Would Know if Satoshi Moved Bitcoin - Bitcoin News",
      "source": "Bitcoin News",
      "date": "Mon, 21 Dec 2026 23:58:46 GMT"
+    },
+    {
+     "titre": "QCP Warns Bitcoin Remains Vulnerable as Price Slips Back to $45,000 Ahead of $10 Billion Christmas Options Expiry - CryptoRank",
+     "source": "CryptoRank",
+     "date": "Mon, 21 Dec 2026 23:40:04 GMT"
     }
    ],
    "source": "Google News"
@@ -179,13 +179,13 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 1.73,
+   "pic_couverture": 1.04,
    "reference": "7 j",
-   "titres_6h": 15,
+   "titres_6h": 9,
    "titres_24h": 53,
-   "escalade": 22,
+   "escalade": 21,
    "apaisement": 3,
-   "ton": 0.58,
+   "ton": 0.56,
    "sens_probable": 0,
    "titres": [
     {
@@ -214,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797302777376,
-    "c6": 17
-   },
    {
     "t": 1797305337237,
     "c6": 17
@@ -1169,13 +1165,13 @@
    {
     "t": 1797906977926,
     "c6": 10
+   },
+   {
+    "t": 1797909687307,
+    "c6": 10
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797302777376,
-    "c6": 9
-   },
    {
     "t": 1797305337237,
     "c6": 4
@@ -2127,13 +2123,13 @@
    {
     "t": 1797906977926,
     "c6": 4
+   },
+   {
+    "t": 1797909687307,
+    "c6": 5
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797302777376,
-    "c6": 45
-   },
    {
     "t": 1797305337237,
     "c6": 31
@@ -3085,13 +3081,13 @@
    {
     "t": 1797906977926,
     "c6": 22
+   },
+   {
+    "t": 1797909687307,
+    "c6": 19
    }
   ],
   "GER40": [
-   {
-    "t": 1797302777376,
-    "c6": 3
-   },
    {
     "t": 1797305337237,
     "c6": 4
@@ -4043,13 +4039,13 @@
    {
     "t": 1797906977926,
     "c6": 11
+   },
+   {
+    "t": 1797909687307,
+    "c6": 10
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797302777376,
-    "c6": 16
-   },
    {
     "t": 1797305337237,
     "c6": 9
@@ -5001,13 +4997,13 @@
    {
     "t": 1797906977926,
     "c6": 23
+   },
+   {
+    "t": 1797909687307,
+    "c6": 17
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797302777376,
-    "c6": 18
-   },
    {
     "t": 1797305337237,
     "c6": 15
@@ -5959,6 +5955,10 @@
    {
     "t": 1797906977926,
     "c6": 15
+   },
+   {
+    "t": 1797909687307,
+    "c6": 9
    }
   ]
  }
