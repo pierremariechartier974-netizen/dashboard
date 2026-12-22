@@ -1,0 +1,27 @@
+name: Données M1 récentes (Alpine, lecture seule) pour analyse
+on:
+  workflow_dispatch:
+    inputs:
+      actifs: { default: "XAUUSD" }
+      jours: { default: "2" }
+permissions: { contents: write }
+jobs:
+  d:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - env:
+          CTRADER_CLIENT_ID: ${{ secrets.CTRADER_CLIENT_ID }}
+          CTRADER_CLIENT_SECRET: ${{ secrets.CTRADER_CLIENT_SECRET }}
+          CTRADER_ACCESS_TOKEN: ${{ secrets.CTRADER_ACCESS_TOKEN }}
+          CTRADER_REFRESH_TOKEN: ${{ secrets.CTRADER_REFRESH_TOKEN }}
+          ACTIFS: ${{ inputs.actifs }}
+          JOURS: ${{ inputs.jours }}
+        run: node verif/ct_donnees.js "" /tmp/ct.json && gzip -c /tmp/ct.json > /tmp/ct.json.gz
+      - run: |
+          git config user.name "Claude" && git config user.email "noreply@anthropic.com"
+          git checkout -q --orphan donnees-courtes && git rm -rq --cached . && cp /tmp/ct.json.gz ct.json.gz
+          git add ct.json.gz && git commit -qm "données M1" && git push -qf origin donnees-courtes
