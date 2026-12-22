@@ -4329,7 +4329,7 @@
    "m3": true,
    "m5": true
   },
-  "statut": "ouvert",
+  "statut": "clos",
   "etapes": 1,
   "stop_initial": 3631.24,
   "tp1_pris": true,
@@ -4350,7 +4350,10 @@
   "reprise": "déclenchée",
   "reprise_t": 1797919525041,
   "tp1_annonce": true,
-  "nouveau_stop": 3612.4
+  "nouveau_stop": 3612.4,
+  "issue": "break-even",
+  "r": 0.5,
+  "clos_le": 1797951024194
  },
  {
   "cle": "XAUUSD|-1|3619.09|reprise",
@@ -4541,12 +4544,15 @@
   ],
   "stop_courant": 3612.4,
   "reprise_de": 1797912000000,
-  "statut": "ouvert",
+  "statut": "clos",
   "etapes": 1,
   "tp1_pris": true,
   "tp2_pris": false,
   "tp1_annonce": true,
-  "nouveau_stop": 3612.4
+  "nouveau_stop": 3612.4,
+  "issue": "break-even",
+  "r": 0.5,
+  "clos_le": 1797951024194
  },
  {
   "cle": "GER40|1|25873.6",
