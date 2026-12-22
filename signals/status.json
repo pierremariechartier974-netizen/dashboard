@@ -1,11 +1,11 @@
 {
- "le": 1797924624669,
+ "le": 1797924979674,
  "fenetre": "session asiatique",
  "setups": true,
  "actifs": {
   "XAUUSD": "demand H1 touchée, CHoCH M5 pas encore validé ; aucune supply touchée",
-  "EURUSD": "aucune supply touchée ; setup achat écarté par les règles apprises : pas de : Zone dans l'OTE Fibonacci 61,8–78,6 %",
-  "GER40": "obstacle majeur avant 2R ; CHoCH M5 trop ancien (plus de 30 min)",
+  "EURUSD": "CHoCH M5 trop ancien (plus de 30 min) ; aucune supply touchée",
+  "GER40": "obstacle majeur avant 2R ; supply Asie touchée, CHoCH M5 pas encore validé",
   "BTCUSD": "demand Asie touchée, CHoCH M5 pas encore validé ; CHoCH M5 trop ancien (plus de 30 min)",
   "USOIL": "CHoCH M5 trop ancien (plus de 30 min) ; supply H4 touchée, CHoCH M5 pas encore validé"
  },
@@ -39,7 +39,7 @@
   }
  },
  "stats": {
-  "signaux": 32,
+  "signaux": 33,
   "clos": 30,
   "gagnants": 11,
   "r_total": -0.18
