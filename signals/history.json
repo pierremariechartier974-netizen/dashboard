@@ -4539,9 +4539,13 @@
     "tf": "H1"
    }
   ],
-  "stop_courant": 3631.24,
+  "stop_courant": 3612.4,
   "reprise_de": 1797912000000,
   "statut": "ouvert",
-  "etapes": 0
+  "etapes": 1,
+  "tp1_pris": true,
+  "tp2_pris": false,
+  "tp1_annonce": true,
+  "nouveau_stop": 3612.4
  }
 ]
