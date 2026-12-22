@@ -1,18 +1,23 @@
 {
- "le": 1797956482189,
+ "le": 1797959185438,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.74,
+   "pic_couverture": 0.97,
    "reference": "7 j",
-   "titres_6h": 13,
+   "titres_6h": 17,
    "titres_24h": 100,
-   "escalade": 19,
+   "escalade": 22,
    "apaisement": 7,
-   "ton": 0.23,
+   "ton": 0.28,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Houthi Rebels Attack Saudi Energy Facilities, International Oil Prices Surge Over 3% in a Single Day - BigGo Finance",
+     "source": "BigGo Finance",
+     "date": "Tue, 22 Dec 2026 16:05:00 GMT"
+    },
     {
      "titre": "Oil Rallies on Hormuz Shipping Threats as Chip Selloff Hits Wall Street - kaohoon international",
      "source": "kaohoon international",
@@ -27,11 +32,6 @@
      "titre": "Oil jumps about 3% on new Saudi attacks and reported Hormuz tanker fires - PrimeXBT",
      "source": "PrimeXBT",
      "date": "Tue, 22 Dec 2026 15:03:12 GMT"
-    },
-    {
-     "titre": "First oil, now solar power: the US wants maximum suffering for the Cuban people! - https://labourhub.org.uk/",
-     "source": "https://labourhub.org.uk/",
-     "date": "Tue, 22 Dec 2026 14:34:24 GMT"
     }
    ],
    "source": "Google News"
@@ -39,64 +39,90 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 0.9,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 8,
+   "titres_24h": 42,
+   "escalade": 12,
+   "apaisement": 2,
+   "ton": 0.56,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Canada diversifies trade in tariff-free sectors, while manufacturers struggle - BNN Bloomberg",
+     "source": "BNN Bloomberg",
+     "date": "Tue, 22 Dec 2026 16:16:42 GMT"
+    },
+    {
+     "titre": "Lincoln’s Geopolitical Gamble Supporting Mexico Rebel Leader Benito Juárez - TheCollector",
+     "source": "TheCollector",
+     "date": "Tue, 22 Dec 2026 16:04:06 GMT"
+    },
+    {
+     "titre": "Schiff w/ Lin: Taxing the Rich Won’t Work - SchiffGold.com",
+     "source": "SchiffGold.com",
+     "date": "Tue, 22 Dec 2026 15:55:42 GMT"
+    },
+    {
+     "titre": "Kenya toughens anti-doping sanctions - France 24",
+     "source": "France 24",
+     "date": "Tue, 22 Dec 2026 15:23:33 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.69,
+   "pic_couverture": 1.56,
    "reference": "7 j",
-   "titres_6h": 55,
-   "titres_24h": 95,
-   "escalade": 49,
-   "apaisement": 9,
-   "ton": 0.49,
+   "titres_6h": 51,
+   "titres_24h": 94,
+   "escalade": 44,
+   "apaisement": 6,
+   "ton": 0.48,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "'Nuts not to invest' — Estonian banker on why his fintech entered Ukraine during war - The Kyiv Independent",
-     "source": "The Kyiv Independent",
-     "date": "Tue, 22 Dec 2026 16:05:10 GMT"
+     "titre": "The Billionaire at the Center of Russia’s Weapons Deals With Iran - The New York Times",
+     "source": "The New York Times",
+     "date": "Tue, 22 Dec 2026 16:54:12 GMT"
     },
     {
-     "titre": "Zelensky claims first successful strike on Russia using Ukrainian-made missile - South China Morning Post",
-     "source": "South China Morning Post",
-     "date": "Tue, 22 Dec 2026 16:03:45 GMT"
+     "titre": "Ukraine expects new air defense interceptors after Trump call: Zelenskyy - Anadolu Ajansı",
+     "source": "Anadolu Ajansı",
+     "date": "Tue, 22 Dec 2026 16:39:12 GMT"
     },
     {
-     "titre": "Zelenskyy claims first successful strike on a Russian target using a Ukrainian ballistic missile - AP News",
-     "source": "AP News",
-     "date": "Tue, 22 Dec 2026 15:58:00 GMT"
+     "titre": "Russia-Ukraine war: 63 Indians in Russian army killed, 122 remain, MEA cautions job seekers - Firstpost",
+     "source": "Firstpost",
+     "date": "Tue, 22 Dec 2026 16:33:42 GMT"
     },
     {
-     "titre": "Missile War Monitor: Ukrainian drones shut the Henichesk bridge, Russia's back road into Crimea - IntelliNews",
-     "source": "IntelliNews",
-     "date": "Tue, 22 Dec 2026 15:45:23 GMT"
+     "titre": "More Interceptors Coming to Ukraine Soon, Zelenskyy Says After Call With Trump - UNITED24 Media",
+     "source": "UNITED24 Media",
+     "date": "Tue, 22 Dec 2026 16:28:29 GMT"
     }
    ],
    "source": "Google News"
   },
   "GER40": {
    "nom": "DAX",
-   "niveau": "élevé",
-   "pic_couverture": 2.05,
+   "niveau": "normal",
+   "pic_couverture": 1.52,
    "reference": "7 j",
-   "titres_6h": 20,
-   "titres_24h": 61,
+   "titres_6h": 15,
+   "titres_24h": 62,
    "escalade": 10,
    "apaisement": 5,
-   "ton": 0.14,
+   "ton": 0.13,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Political Crises and Austerity Fuel Discontent in Romania in 2026 - Balkan Insight",
+     "source": "Balkan Insight",
+     "date": "Tue, 22 Dec 2026 16:30:00 GMT"
+    },
     {
      "titre": "43% of Russian Small Businesses Consider Closing Within Six Months as Economic Pressure Mounts - UNITED24 Media",
      "source": "UNITED24 Media",
@@ -111,11 +137,6 @@
      "titre": "Energy companies in the Middle East are drawing on Naftogaz's experience in infrastructure protection - UA.NEWS",
      "source": "UA.NEWS",
      "date": "Tue, 22 Dec 2026 15:50:39 GMT"
-    },
-    {
-     "titre": "Energy briefs–U.S. attack killed 4 in Iran while Iran’s energy crisis is deepening - Oklahoma Energy Today",
-     "source": "Oklahoma Energy Today",
-     "date": "Tue, 22 Dec 2026 15:10:19 GMT"
     }
    ],
    "source": "Google News"
@@ -123,59 +144,54 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.75,
+   "pic_couverture": 1.66,
    "reference": "7 j",
-   "titres_6h": 42,
-   "titres_24h": 98,
-   "escalade": 12,
+   "titres_6h": 40,
+   "titres_24h": 97,
+   "escalade": 11,
    "apaisement": 6,
-   "ton": 0.09,
+   "ton": 0.07,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Bloomberg Says Bitcoin Bears Gain Ground Even After 65% Drop From Record High - bloomingbit",
+     "source": "bloomingbit",
+     "date": "Tue, 22 Dec 2026 16:44:43 GMT"
+    },
+    {
+     "titre": "Bitcoin ETFs Lost $902 Million Last Week. Falling Prices Did Far More Damage Than the Exits - Memeburn",
+     "source": "Memeburn",
+     "date": "Tue, 22 Dec 2026 16:38:32 GMT"
+    },
+    {
+     "titre": "CFTC sues California and AG Rob Bonta, warns Kalshi crackdown could 'spark a liquidity crisis' - The Block",
+     "source": "The Block",
+     "date": "Tue, 22 Dec 2026 16:23:00 GMT"
+    },
     {
      "titre": "Bitget Identifies 3 Catalysts for a Sustainable Bitcoin Recovery in 2027 - Bitcoin News",
      "source": "Bitcoin News",
      "date": "Tue, 22 Dec 2026 16:11:03 GMT"
-    },
-    {
-     "titre": "CFTC sues California over Kalshi ban, its 13th state suit - Cryptonews",
-     "source": "Cryptonews",
-     "date": "Tue, 22 Dec 2026 16:09:05 GMT"
-    },
-    {
-     "titre": "Bitcoin ETF Holders Need a Rally of About 67% to Erase a 40% Average Loss - PrimeXBT",
-     "source": "PrimeXBT",
-     "date": "Tue, 22 Dec 2026 16:02:31 GMT"
-    },
-    {
-     "titre": "Peter Schiff to Michael Saylor: 'Sell Enough Bitcoin Now' to 'Avoid Bankruptcy Later' - Benzinga",
-     "source": "Benzinga",
-     "date": "Tue, 22 Dec 2026 16:00:09 GMT"
     }
    ],
    "source": "Google News"
   },
   "AUDUSD": {
    "nom": "AUD/USD",
-   "niveau": "élevé",
-   "pic_couverture": 1.8,
+   "niveau": "normal",
+   "pic_couverture": 1.45,
    "reference": "7 j",
-   "titres_6h": 16,
-   "titres_24h": 59,
-   "escalade": 28,
+   "titres_6h": 13,
+   "titres_24h": 58,
+   "escalade": 26,
    "apaisement": 1,
-   "ton": 0.84,
-   "sens_probable": -1,
+   "ton": 0.83,
+   "sens_probable": 0,
    "titres": [
     {
      "titre": "China hits back at US and warns Trump over threats to its cherished Caribbean ally as Fidel Castro's role in South Africa's liberation comes back into focus - Business Insider Africa",
      "source": "Business Insider Africa",
      "date": "Tue, 22 Dec 2026 15:46:30 GMT"
-    },
-    {
-     "titre": "'Stop illegal blockade against Cuba': China warns US against military action, vows 'all necessary measure - The Times of India",
-     "source": "The Times of India",
-     "date": "Tue, 22 Dec 2026 14:50:00 GMT"
     },
     {
      "titre": "China’s semiconductor association urges government review of tariffs on US chips - Crypto Briefing",
@@ -186,6 +202,11 @@
      "titre": "China warns the US over threats to Cuba. What can it do? - Al Jazeera",
      "source": "Al Jazeera",
      "date": "Tue, 22 Dec 2026 13:07:04 GMT"
+    },
+    {
+     "titre": "Brussels takes China’s dairy tariffs to global trade watchdog - EU Perspectives",
+     "source": "EU Perspectives",
+     "date": "Tue, 22 Dec 2026 13:04:19 GMT"
     }
    ],
    "source": "Google News"
@@ -193,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797354077096,
-    "c6": 22
-   },
    {
     "t": 1797356778524,
     "c6": 25
@@ -1148,13 +1165,13 @@
    {
     "t": 1797956482189,
     "c6": 13
+   },
+   {
+    "t": 1797959185438,
+    "c6": 17
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797354077096,
-    "c6": 0
-   },
    {
     "t": 1797356778524,
     "c6": 0
@@ -2106,13 +2123,13 @@
    {
     "t": 1797956482189,
     "c6": 0
+   },
+   {
+    "t": 1797959185438,
+    "c6": 8
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797354077096,
-    "c6": 0
-   },
    {
     "t": 1797356778524,
     "c6": 59
@@ -3064,13 +3081,13 @@
    {
     "t": 1797956482189,
     "c6": 55
+   },
+   {
+    "t": 1797959185438,
+    "c6": 51
    }
   ],
   "GER40": [
-   {
-    "t": 1797354077096,
-    "c6": 0
-   },
    {
     "t": 1797356778524,
     "c6": 13
@@ -4022,13 +4039,13 @@
    {
     "t": 1797956482189,
     "c6": 20
+   },
+   {
+    "t": 1797959185438,
+    "c6": 15
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797354077096,
-    "c6": 28
-   },
    {
     "t": 1797356778524,
     "c6": 32
@@ -4980,13 +4997,13 @@
    {
     "t": 1797956482189,
     "c6": 42
+   },
+   {
+    "t": 1797959185438,
+    "c6": 40
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797354077096,
-    "c6": 0
-   },
    {
     "t": 1797356778524,
     "c6": 8
@@ -5938,6 +5955,10 @@
    {
     "t": 1797956482189,
     "c6": 16
+   },
+   {
+    "t": 1797959185438,
+    "c6": 13
    }
   ]
  }
