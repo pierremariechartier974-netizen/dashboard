@@ -1,18 +1,28 @@
 {
- "le": 1797915087153,
+ "le": 1797917788931,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.61,
+   "pic_couverture": 0.66,
    "reference": "7 j",
-   "titres_6h": 11,
-   "titres_24h": 79,
-   "escalade": 11,
+   "titres_6h": 12,
+   "titres_24h": 80,
+   "escalade": 12,
    "apaisement": 0,
    "ton": 0.5,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Oil Price Forecast: Prices Steady as Hormuz Attacks Fuel Supply Fears - FXEmpire",
+     "source": "FXEmpire",
+     "date": "Tue, 22 Dec 2026 04:51:36 GMT"
+    },
+    {
+     "titre": "Oil prices slip despite rising Strait of Hormuz tensions - NewsBytes",
+     "source": "NewsBytes",
+     "date": "Tue, 22 Dec 2026 04:44:20 GMT"
+    },
     {
      "titre": "Hormuz risk rises as 3 ships are hit - Oil & Gas Middle East",
      "source": "Oil & Gas Middle East",
@@ -22,16 +32,6 @@
      "titre": "Crude oil prices fall despite rising tensions in Strait of Hormuz - BusinessLine",
      "source": "BusinessLine",
      "date": "Tue, 22 Dec 2026 04:30:23 GMT"
-    },
-    {
-     "titre": "Two more oil tankers catch fire in Strait of Hormuz - Report.az",
-     "source": "Report.az",
-     "date": "Tue, 22 Dec 2026 04:24:29 GMT"
-    },
-    {
-     "titre": "Oil Prices Trade in Narrow Range as Strait of Hormuz Supply Concerns Vie With Rising Saudi Exports - BigGo Finance",
-     "source": "BigGo Finance",
-     "date": "Tue, 22 Dec 2026 02:55:00 GMT"
     }
    ],
    "source": "Google News"
@@ -39,19 +39,19 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.78,
+   "pic_couverture": 0.67,
    "reference": "7 j",
-   "titres_6h": 7,
+   "titres_6h": 6,
    "titres_24h": 37,
-   "escalade": 7,
+   "escalade": 6,
    "apaisement": 0,
-   "ton": 0.58,
+   "ton": 0.46,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Oil prices surge near six-month highs on reports of tanker attacks near the Strait of Hormuz - Digg",
-     "source": "Digg",
-     "date": "Tue, 22 Dec 2026 03:35:31 GMT"
+     "titre": "Kim Jong Un vows to expand North Korea’s nuclear arsenal in 2027: ‘Additional decisive measures’ announced - Open Magazine",
+     "source": "Open Magazine",
+     "date": "Tue, 22 Dec 2026 05:08:45 GMT"
     },
     {
      "titre": "Gold hits near three-week low; U.S. inflation data in focus - CNBC",
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.53,
+   "pic_couverture": 0.68,
    "reference": "7 j",
-   "titres_6h": 17,
-   "titres_24h": 89,
-   "escalade": 26,
-   "apaisement": 6,
-   "ton": 0.43,
+   "titres_6h": 22,
+   "titres_24h": 90,
+   "escalade": 31,
+   "apaisement": 7,
+   "ton": 0.51,
    "sens_probable": 0,
    "titres": [
     {
+     "titre": "Ukraine-Russia war latest: Zelensky claims Putin preparing new missile strikes ahead of Christmas ceasefire - Yahoo News UK",
+     "source": "Yahoo News UK",
+     "date": "Tue, 22 Dec 2026 05:25:00 GMT"
+    },
+    {
      "titre": "Ukraine News Today: Breaking Updates & Live Coverage - December 22, 2026 from Kyiv Post - Kyiv Post",
      "source": "Kyiv Post",
-     "date": "Tue, 22 Dec 2026 04:42:16 GMT"
+     "date": "Tue, 22 Dec 2026 05:02:02 GMT"
     },
     {
-     "titre": "Macron Proposes Ukraine Holiday Ceasefire Through Jan. 8 at Sea - ClashReport",
-     "source": "ClashReport",
-     "date": "Tue, 22 Dec 2026 04:33:00 GMT"
+     "titre": "Analysis: Russia’s combat losses may be shocking. After five years of war, don’t expect Putin to waver - CNN",
+     "source": "CNN",
+     "date": "Tue, 22 Dec 2026 05:01:21 GMT"
     },
     {
-     "titre": "Ukrainian firm builds replica sections of Crimean Bridge to prepare for potential strike - Anadolu Ajansı",
-     "source": "Anadolu Ajansı",
-     "date": "Tue, 22 Dec 2026 03:51:41 GMT"
-    },
-    {
-     "titre": "Other means: Editorial on hybrid warfare and dangers of escalation - Telegraph India",
-     "source": "Telegraph India",
-     "date": "Tue, 22 Dec 2026 02:51:49 GMT"
+     "titre": "Russian Offensive Campaign Assessment, December 21, 2026 - Institute for the Study of War",
+     "source": "Institute for the Study of War",
+     "date": "Tue, 22 Dec 2026 04:37:48 GMT"
     }
    ],
    "source": "Google News"
@@ -109,15 +109,25 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.94,
+   "pic_couverture": 1.15,
    "reference": "7 j",
-   "titres_6h": 9,
+   "titres_6h": 11,
    "titres_24h": 57,
-   "escalade": 6,
+   "escalade": 7,
    "apaisement": 3,
-   "ton": 0.12,
+   "ton": 0.15,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "[Column] Building Hope for Peace on the Korean Peninsula - 참여연대",
+     "source": "참여연대",
+     "date": "Tue, 22 Dec 2026 05:02:28 GMT"
+    },
+    {
+     "titre": "Video: War and Drought Escalate India’s Farmer Suicide Crisis - The New York Times",
+     "source": "The New York Times",
+     "date": "Tue, 22 Dec 2026 05:00:31 GMT"
+    },
     {
      "titre": "In the race to get rid of Russian gas, Europe faces many challenges; a ban on paper is not enough. - Vietnam.vn",
      "source": "Vietnam.vn",
@@ -127,16 +137,6 @@
      "titre": "From Iran war to Trump-Xi-Putin talks: How geopolitics shaped 2026 globally - Business Standard",
      "source": "Business Standard",
      "date": "Tue, 22 Dec 2026 03:35:00 GMT"
-    },
-    {
-     "titre": "\"Businesses on the brink of survival\" – Russian metallurgy has plunged into its deepest crisis in 15 years - Українські Національні Новини (УНН)",
-     "source": "Українські Національні Новини (УНН)",
-     "date": "Tue, 22 Dec 2026 01:38:40 GMT"
-    },
-    {
-     "titre": "Exclusive: Georgia Lone Holdout To US-Swiss Deal On OSCE Leadership - Radio Free Europe/Radio Liberty",
-     "source": "Radio Free Europe/Radio Liberty",
-     "date": "Tue, 22 Dec 2026 00:55:27 GMT"
     }
    ],
    "source": "Google News"
@@ -144,15 +144,25 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.54,
+   "pic_couverture": 0.5,
    "reference": "7 j",
-   "titres_6h": 13,
+   "titres_6h": 12,
    "titres_24h": 97,
-   "escalade": 11,
+   "escalade": 9,
    "apaisement": 0,
-   "ton": 0.25,
+   "ton": 0.22,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "US Spot-Bitcoin ETFs See $216.6 Million in Net Outflows, Reversing Course in a Day - bloomingbit",
+     "source": "bloomingbit",
+     "date": "Tue, 22 Dec 2026 05:11:24 GMT"
+    },
+    {
+     "titre": "Japan's No. 2 Brokerage Daiwa to Offer Crypto Trading Service for Institutions Next Year - bloomingbit",
+     "source": "bloomingbit",
+     "date": "Tue, 22 Dec 2026 04:55:54 GMT"
+    },
     {
      "titre": "Bitcoin Erases Post-ETF Gains as Long-Term Recovery Faces Multiple Pressures - NAI500",
      "source": "NAI500",
@@ -162,16 +172,6 @@
      "titre": "Bitcoin Erases All Spot ETF-Era Gains, Faces First Back-to-Back Annual Decline - bloomingbit",
      "source": "bloomingbit",
      "date": "Tue, 22 Dec 2026 04:12:35 GMT"
-    },
-    {
-     "titre": "For the first time in history, Bitcoin could see its price fall for a second consecutive year - Oninvest",
-     "source": "Oninvest",
-     "date": "Tue, 22 Dec 2026 04:00:00 GMT"
-    },
-    {
-     "titre": "AI's Crypto Disruption Is Growing — And Elizabeth Warren Is Preparing A Regulatory Push, Says ‘We Need To Rein In AI’ - TradingView",
-     "source": "TradingView",
-     "date": "Tue, 22 Dec 2026 03:04:00 GMT"
     }
    ],
    "source": "Google News"
@@ -179,15 +179,25 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.92,
+   "pic_couverture": 0.81,
    "reference": "7 j",
-   "titres_6h": 8,
+   "titres_6h": 7,
    "titres_24h": 52,
-   "escalade": 21,
-   "apaisement": 3,
+   "escalade": 20,
+   "apaisement": 2,
    "ton": 0.56,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "China Commerce Ministry strongly urges US to immediately stop wrong practices on export controls - FXStreet",
+     "source": "FXStreet",
+     "date": "Tue, 22 Dec 2026 05:32:20 GMT"
+    },
+    {
+     "titre": "China Urges US to Stop Threatening Cuba as Washington Expands Sanctions and Japan Plans Major Defence Spending Increase - Wake Up Singapore",
+     "source": "Wake Up Singapore",
+     "date": "Tue, 22 Dec 2026 05:30:16 GMT"
+    },
     {
      "titre": "How China Can Hit Back at US Over Incoming AI Chip Restrictions - Bloomberg.com",
      "source": "Bloomberg.com",
@@ -197,16 +207,6 @@
      "titre": "Dairy products: EU initiates WTO proceedings against China - Table.Briefings",
      "source": "Table.Briefings",
      "date": "Tue, 22 Dec 2026 04:01:40 GMT"
-    },
-    {
-     "titre": "Unilateral Sanctions: China opposes US sanctions on Chinese firm over Cuba trade - CGTN",
-     "source": "CGTN",
-     "date": "Tue, 22 Dec 2026 03:52:29 GMT"
-    },
-    {
-     "titre": "China vows to shield firms from US Iran sanctions as trade truce deadline nears - Yahoo",
-     "source": "Yahoo",
-     "date": "Tue, 22 Dec 2026 00:51:00 GMT"
     }
    ],
    "source": "Google News"
@@ -214,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797310589706,
-    "c6": 13
-   },
    {
     "t": 1797313273981,
     "c6": 14
@@ -1169,13 +1165,13 @@
    {
     "t": 1797915087153,
     "c6": 11
+   },
+   {
+    "t": 1797917788931,
+    "c6": 12
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797310589706,
-    "c6": 3
-   },
    {
     "t": 1797313273981,
     "c6": 6
@@ -2127,13 +2123,13 @@
    {
     "t": 1797915087153,
     "c6": 7
+   },
+   {
+    "t": 1797917788931,
+    "c6": 6
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797310589706,
-    "c6": 24
-   },
    {
     "t": 1797313273981,
     "c6": 21
@@ -3085,13 +3081,13 @@
    {
     "t": 1797915087153,
     "c6": 17
+   },
+   {
+    "t": 1797917788931,
+    "c6": 22
    }
   ],
   "GER40": [
-   {
-    "t": 1797310589706,
-    "c6": 5
-   },
    {
     "t": 1797313273981,
     "c6": 4
@@ -4043,13 +4039,13 @@
    {
     "t": 1797915087153,
     "c6": 9
+   },
+   {
+    "t": 1797917788931,
+    "c6": 11
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797310589706,
-    "c6": 16
-   },
    {
     "t": 1797313273981,
     "c6": 14
@@ -5001,13 +4997,13 @@
    {
     "t": 1797915087153,
     "c6": 13
+   },
+   {
+    "t": 1797917788931,
+    "c6": 12
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797310589706,
-    "c6": 10
-   },
    {
     "t": 1797313273981,
     "c6": 11
@@ -5959,6 +5955,10 @@
    {
     "t": 1797915087153,
     "c6": 8
+   },
+   {
+    "t": 1797917788931,
+    "c6": 7
    }
   ]
  }
