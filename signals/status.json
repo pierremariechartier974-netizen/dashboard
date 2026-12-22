@@ -1,11 +1,11 @@
 {
- "le": 1797973524580,
+ "le": 1797973824357,
  "fenetre": "session de New York",
  "setups": true,
  "actifs": {
   "XAUUSD": "aucune supply touchée ; contre la structure HTF et le biais macro",
   "EURUSD": "aucune demand touchée ; aucune supply touchée",
-  "GER40": "dans la zone ACHAT 25 923,5 – 26 053,1 : veille M1 lancée",
+  "GER40": "aucune demand touchée ; supply H1 touchée, CHoCH M5 pas encore validé",
   "BTCUSD": "aucune demand touchée ; supply H1 touchée, CHoCH M5 pas encore validé",
   "USOIL": "CHoCH M5 trop ancien (plus de 30 min) ; aucune supply touchée"
  },
@@ -35,11 +35,11 @@
   },
   "XAUUSD": {
    "source": "Alpine (recalées sur Capital.com)",
-   "ecart": 0.01
+   "ecart": 0.02
   }
  },
  "stats": {
-  "signaux": 34,
+  "signaux": 35,
   "clos": 32,
   "gagnants": 13,
   "r_total": 0.82
