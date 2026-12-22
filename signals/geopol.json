@@ -1,27 +1,22 @@
 {
- "le": 1797936094398,
+ "le": 1797938789870,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.9,
+   "pic_couverture": 0.85,
    "reference": "7 j",
-   "titres_6h": 16,
+   "titres_6h": 15,
    "titres_24h": 100,
-   "escalade": 8,
+   "escalade": 7,
    "apaisement": 1,
-   "ton": 0.25,
+   "ton": 0.23,
    "sens_probable": 0,
    "titres": [
     {
      "titre": "Shady firms splash lobbying cash for Venezuela deals - Global Witness",
      "source": "Global Witness",
      "date": "Tue, 22 Dec 2026 10:09:42 GMT"
-    },
-    {
-     "titre": "Iran Says Two More Oil Tankers Hit Mines in Strait of Hormuz - www.tokenpost.com",
-     "source": "www.tokenpost.com",
-     "date": "Tue, 22 Dec 2026 09:59:00 GMT"
     },
     {
      "titre": "Houthis hit tanker off key Saudi Arabian oil terminal in Red Sea - TradeWinds News",
@@ -32,6 +27,11 @@
      "titre": "Oil prices rise as shipping risks offsets rising supply in Middle East - Reuters",
      "source": "Reuters",
      "date": "Tue, 22 Dec 2026 09:54:33 GMT"
+    },
+    {
+     "titre": "Three oil tankers catch fire after striking naval mines in Strait of Hormuz - PressTV",
+     "source": "PressTV",
+     "date": "Tue, 22 Dec 2026 09:54:12 GMT"
     }
    ],
    "source": "Google News"
@@ -42,10 +42,10 @@
    "pic_couverture": 0.68,
    "reference": "7 j",
    "titres_6h": 6,
-   "titres_24h": 42,
-   "escalade": 11,
+   "titres_24h": 37,
+   "escalade": 10,
    "apaisement": 2,
-   "ton": 0.5,
+   "ton": 0.53,
    "sens_probable": 0,
    "titres": [
     {
@@ -74,69 +74,69 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.33,
+   "pic_couverture": 1.55,
    "reference": "7 j",
-   "titres_6h": 43,
-   "titres_24h": 95,
-   "escalade": 31,
+   "titres_6h": 50,
+   "titres_24h": 100,
+   "escalade": 40,
    "apaisement": 10,
-   "ton": 0.38,
+   "ton": 0.45,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "‘Absolutely No Sign’: Ukraine Says Russia Isn’t Preparing for 3 Holiday Ceasefires Starting Dec. 24 - Kyiv Post",
-     "source": "Kyiv Post",
-     "date": "Tue, 22 Dec 2026 10:26:52 GMT"
+     "titre": "Ukraine more than doubles drone procurement over 2026 - The Kyiv Independent",
+     "source": "The Kyiv Independent",
+     "date": "Tue, 22 Dec 2026 11:22:22 GMT"
     },
     {
-     "titre": "Russian Attacks Bring Cold and Layoffs to Ukraine’s ‘Heart of Steel’ - The New York Times",
-     "source": "The New York Times",
-     "date": "Tue, 22 Dec 2026 10:23:16 GMT"
+     "titre": "Zelenskyy claims first successful strike on Russian target using Ukrainian-made ballistic missile - Audacy",
+     "source": "Audacy",
+     "date": "Tue, 22 Dec 2026 11:16:00 GMT"
     },
     {
-     "titre": "Destruction of One of Europe’s Explosives Factories Endangers Weapons Production Plans, Undercutting Ukraine’s War Effort - Military Watch Magazine",
-     "source": "Military Watch Magazine",
-     "date": "Tue, 22 Dec 2026 10:07:45 GMT"
+     "titre": "Merz Says Germany Is ‘Not at War, but No Longer at Peace’ Amid Hybrid Attacks - ClashReport",
+     "source": "ClashReport",
+     "date": "Tue, 22 Dec 2026 11:11:00 GMT"
     },
     {
-     "titre": "Heavy losses and economic strain could push Russia toward peace by spring 2027 — Merz - The New Voice of Ukraine",
-     "source": "The New Voice of Ukraine",
-     "date": "Tue, 22 Dec 2026 10:05:00 GMT"
+     "titre": "Russia Ukraine War - Bluefield Daily Telegraph",
+     "source": "Bluefield Daily Telegraph",
+     "date": "Tue, 22 Dec 2026 11:01:37 GMT"
     }
    ],
    "source": "Google News"
   },
   "GER40": {
    "nom": "DAX",
-   "niveau": "normal",
-   "pic_couverture": 1.64,
+   "niveau": "élevé",
+   "pic_couverture": 2.36,
    "reference": "7 j",
-   "titres_6h": 16,
+   "titres_6h": 23,
    "titres_24h": 61,
-   "escalade": 9,
-   "apaisement": 4,
-   "ton": 0.18,
+   "escalade": 10,
+   "apaisement": 6,
+   "ton": 0.11,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Kremlin: Ceasefire deal still on after bridge strike - Breakingthenews.net",
-     "source": "Breakingthenews.net",
-     "date": "Tue, 22 Dec 2026 10:11:00 GMT"
+     "titre": "Tanker catches fire after projectile strike off UAE coast: UK maritime agency - Anadolu Ajansı",
+     "source": "Anadolu Ajansı",
+     "date": "Tue, 22 Dec 2026 11:18:19 GMT"
     },
     {
-     "titre": "Heavy losses and economic strain could push Russia toward peace by spring 2027 — Merz - The New Voice of Ukraine",
-     "source": "The New Voice of Ukraine",
-     "date": "Tue, 22 Dec 2026 10:05:00 GMT"
+     "titre": "How NATO Grew: Consensus, Contradiction, and the Remaking of European Security - The Avenue Mail",
+     "source": "The Avenue Mail",
+     "date": "Tue, 22 Dec 2026 11:02:23 GMT"
     },
     {
-     "titre": "Putin launches major Arctic gas project for domestic market - IDNFinancials",
-     "source": "IDNFinancials",
-     "date": "Tue, 22 Dec 2026 08:40:00 GMT"
+     "titre": "India's Diplomatic Role in the Russia-Ukraine Conflict: Modi's Peace Efforts Amid Black Sea Shipping Crisis - New India Abroad",
+     "source": "New India Abroad",
+     "date": "Tue, 22 Dec 2026 11:00:43 GMT"
     },
     {
-     "titre": "In the lands of Hitler, Mussolini and Franco, the far right is rising again - Newsday",
-     "source": "Newsday",
-     "date": "Tue, 22 Dec 2026 08:26:23 GMT"
+     "titre": "The Growing Economic and Demographic Cost of Russia’s Military Losses - Oj - Odessa Journal",
+     "source": "Odessa Journal",
+     "date": "Tue, 22 Dec 2026 10:54:40 GMT"
     }
    ],
    "source": "Google News"
@@ -144,54 +144,59 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.35,
+   "pic_couverture": 1.32,
    "reference": "7 j",
-   "titres_6h": 33,
+   "titres_6h": 32,
    "titres_24h": 96,
-   "escalade": 4,
+   "escalade": 5,
    "apaisement": 4,
-   "ton": 0.0,
+   "ton": 0.02,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "BSP, SEC tighten oversight of crypto, virtual asset activities - BusinessWorld",
+     "source": "BusinessWorld",
+     "date": "Tue, 22 Dec 2026 11:02:47 GMT"
+    },
+    {
+     "titre": "Bitcoin Recovers Above $45,000 as ETF Outflows and US Chip Bill Weigh on Markets - PrimeXBT",
+     "source": "PrimeXBT",
+     "date": "Tue, 22 Dec 2026 11:02:07 GMT"
+    },
+    {
+     "titre": "Bitcoin Faces Holiday Liquidity Squeeze As Network Fees Sink To 2020 Lows, ETF Outflows Top $900M - Stocktwits",
+     "source": "Stocktwits",
+     "date": "Tue, 22 Dec 2026 10:34:00 GMT"
+    },
     {
      "titre": "Cryptocurrency Roundup: Record Hack, Quantum Proofing And Tokenised Securities Round-Out Crypto’s 2026 - SMBtech",
      "source": "SMBtech",
      "date": "Tue, 22 Dec 2026 10:33:31 GMT"
-    },
-    {
-     "titre": "Bitcoin Price Near $45,000 as ETF Outflows Mount - IG",
-     "source": "IG",
-     "date": "Tue, 22 Dec 2026 10:12:03 GMT"
-    },
-    {
-     "titre": "Bitcoin ETFs Suffer $216M Exodus, BlackRock and Fidelity Investors Pull Majority - Coinpaper",
-     "source": "Coinpaper",
-     "date": "Tue, 22 Dec 2026 10:05:52 GMT"
-    },
-    {
-     "titre": "ETF Flows Diverge: Ether Inflows Hit 3 Days, Bitcoin Outflows Resume - Mena FN",
-     "source": "Mena FN",
-     "date": "Tue, 22 Dec 2026 10:00:11 GMT"
     }
    ],
    "source": "Google News"
   },
   "AUDUSD": {
    "nom": "AUD/USD",
-   "niveau": "normal",
-   "pic_couverture": 1.58,
+   "niveau": "élevé",
+   "pic_couverture": 1.81,
    "reference": "7 j",
-   "titres_6h": 14,
-   "titres_24h": 57,
-   "escalade": 15,
+   "titres_6h": 16,
+   "titres_24h": 56,
+   "escalade": 16,
    "apaisement": 1,
-   "ton": 0.64,
-   "sens_probable": 0,
+   "ton": 0.68,
+   "sens_probable": -1,
    "titres": [
     {
-     "titre": "China cheese cream tariffs | EU Escalates WTO Case Against China Dairy Duties - https://en.edairynews.com/",
-     "source": "https://en.edairynews.com/",
-     "date": "Tue, 22 Dec 2026 10:29:28 GMT"
+     "titre": "EU challenged China at WTO over dairy tariffs, calls duties 'retaliatory' - MyIndMakers",
+     "source": "MyIndMakers",
+     "date": "Tue, 22 Dec 2026 11:01:05 GMT"
+    },
+    {
+     "titre": "South Korea to cut regional industrial electricity tariffs - GMK Center",
+     "source": "GMK Center",
+     "date": "Tue, 22 Dec 2026 10:29:32 GMT"
     },
     {
      "titre": "China Opposes U.S. Sanctions on Shanghai Shipping Firm Over Iran - Caixin Global",
@@ -199,14 +204,9 @@
      "date": "Tue, 22 Dec 2026 09:49:00 GMT"
     },
     {
-     "titre": "China Turns To Indigenous Tech After Fresh US Chip Curbs - WE News English",
-     "source": "WE News English",
-     "date": "Tue, 22 Dec 2026 09:02:06 GMT"
-    },
-    {
-     "titre": "China hits back at US over visa sanctions on 9 Latin American, Caribbean figures; calls allegations... - Moneycontrol.com",
-     "source": "Moneycontrol.com",
-     "date": "Tue, 22 Dec 2026 08:38:23 GMT"
+     "titre": "US sanctions lose much of their bite and drive adversaries closer together - 联合早报",
+     "source": "联合早报",
+     "date": "Tue, 22 Dec 2026 09:43:24 GMT"
     }
    ],
    "source": "Google News"
@@ -214,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797332175613,
-    "c6": 30
-   },
    {
     "t": 1797335176099,
     "c6": 23
@@ -1169,13 +1165,13 @@
    {
     "t": 1797936094398,
     "c6": 16
+   },
+   {
+    "t": 1797938789870,
+    "c6": 15
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797332175613,
-    "c6": 11
-   },
    {
     "t": 1797335176099,
     "c6": 0
@@ -2127,13 +2123,13 @@
    {
     "t": 1797936094398,
     "c6": 6
+   },
+   {
+    "t": 1797938789870,
+    "c6": 6
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797332175613,
-    "c6": 40
-   },
    {
     "t": 1797335176099,
     "c6": 0
@@ -3085,13 +3081,13 @@
    {
     "t": 1797936094398,
     "c6": 43
+   },
+   {
+    "t": 1797938789870,
+    "c6": 50
    }
   ],
   "GER40": [
-   {
-    "t": 1797332175613,
-    "c6": 9
-   },
    {
     "t": 1797335176099,
     "c6": 9
@@ -4043,13 +4039,13 @@
    {
     "t": 1797936094398,
     "c6": 16
+   },
+   {
+    "t": 1797938789870,
+    "c6": 23
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797332175613,
-    "c6": 31
-   },
    {
     "t": 1797335176099,
     "c6": 35
@@ -5001,13 +4997,13 @@
    {
     "t": 1797936094398,
     "c6": 33
+   },
+   {
+    "t": 1797938789870,
+    "c6": 32
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797332175613,
-    "c6": 14
-   },
    {
     "t": 1797335176099,
     "c6": 14
@@ -5959,6 +5955,10 @@
    {
     "t": 1797936094398,
     "c6": 14
+   },
+   {
+    "t": 1797938789870,
+    "c6": 16
    }
   ]
  }
