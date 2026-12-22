@@ -1,16 +1,16 @@
 {
- "le": 1797896779057,
+ "le": 1797898983202,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.55,
+   "pic_couverture": 0.5,
    "reference": "7 j",
-   "titres_6h": 10,
-   "titres_24h": 96,
-   "escalade": 23,
+   "titres_6h": 9,
+   "titres_24h": 94,
+   "escalade": 21,
    "apaisement": 0,
-   "ton": 0.64,
+   "ton": 0.66,
    "sens_probable": 0,
    "titres": [
     {
@@ -39,15 +39,20 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.34,
+   "pic_couverture": 0.57,
    "reference": "7 j",
-   "titres_6h": 3,
-   "titres_24h": 36,
+   "titres_6h": 5,
+   "titres_24h": 37,
    "escalade": 9,
    "apaisement": 1,
-   "ton": 0.5,
+   "ton": 0.53,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Can Brent crude oil maintain gains as geopolitical tensions challenge global oil supply? - Traders Union",
+     "source": "Traders Union",
+     "date": "Mon, 21 Dec 2026 23:32:33 GMT"
+    },
     {
      "titre": "Why are deadly gold mine collapses exposing Sudan’s deepening economic and war crisis? - Latest news from Azerbaijan",
      "source": "Latest news from Azerbaijan",
@@ -62,11 +67,6 @@
      "titre": "Oil Faces a Tug-of-War Between Demand Fears, Supply Risks, Stratas Says - Hart Energy",
      "source": "Hart Energy",
      "date": "Mon, 21 Dec 2026 19:06:56 GMT"
-    },
-    {
-     "titre": "Sudan gold mine collapse kills at least 30 people - Al Jazeera",
-     "source": "Al Jazeera",
-     "date": "Mon, 21 Dec 2026 17:43:42 GMT"
     }
    ],
    "source": "Google News"
@@ -74,15 +74,20 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.87,
+   "pic_couverture": 0.8,
    "reference": "7 j",
-   "titres_6h": 28,
+   "titres_6h": 26,
    "titres_24h": 91,
-   "escalade": 35,
+   "escalade": 32,
    "apaisement": 8,
-   "ton": 0.39,
+   "ton": 0.36,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Melania Trump’s Adviser Advocates for Her to Receive Nobel Peace Prize in 2027 - People.com",
+     "source": "People.com",
+     "date": "Tue, 22 Dec 2026 00:07:03 GMT"
+    },
     {
      "titre": "Ukraine News Today: Breaking Updates & Live Coverage - December 22, 2026 from Kyiv Post - Kyiv Post",
      "source": "Kyiv Post",
@@ -97,35 +102,51 @@
      "titre": "Ukraine Restarts Air Medical Evacuations Abroad as Emergency Aircraft Flies Two Patients to Poland - UNITED24 Media",
      "source": "UNITED24 Media",
      "date": "Mon, 21 Dec 2026 21:50:02 GMT"
-    },
-    {
-     "titre": "Russian Sportswashing: A Test of Allied Teamwork - Center for European Policy Analysis (CEPA)",
-     "source": "Center for European Policy Analysis (CEPA)",
-     "date": "Mon, 21 Dec 2026 21:28:35 GMT"
     }
    ],
    "source": "Google News"
   },
   "GER40": {
    "nom": "DAX",
-   "niveau": "normal",
-   "pic_couverture": 0.0,
+   "niveau": "élevé",
+   "pic_couverture": 1.83,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 17,
+   "titres_24h": 57,
+   "escalade": 6,
+   "apaisement": 1,
+   "ton": 0.15,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Government should provide up to £250 extra winter fuel cost support, say MPs - UK Parliament",
+     "source": "UK Parliament",
+     "date": "Tue, 22 Dec 2026 00:18:51 GMT"
+    },
+    {
+     "titre": "Could Australia be heading for another energy shock? - Morningstar Australia",
+     "source": "Morningstar Australia",
+     "date": "Tue, 22 Dec 2026 00:11:15 GMT"
+    },
+    {
+     "titre": "For the United Socialist States of Europe! Against imperialist war, austerity and fascism! - World Socialist Web Site",
+     "source": "World Socialist Web Site",
+     "date": "Mon, 21 Dec 2026 22:46:20 GMT"
+    },
+    {
+     "titre": "UKRAINE-CRISIS/RUSSIA-CRIMEA - San Mateo Daily Journal",
+     "source": "San Mateo Daily Journal",
+     "date": "Mon, 21 Dec 2026 21:46:13 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.39,
+   "pic_couverture": 1.18,
    "reference": "7 j",
-   "titres_6h": 33,
+   "titres_6h": 28,
    "titres_24h": 98,
    "escalade": 15,
    "apaisement": 0,
@@ -133,9 +154,14 @@
    "sens_probable": 0,
    "titres": [
     {
+     "titre": "Blackrock’s Bitcoin ETF Short Interest Hits Record High as Bears Pile In - Bitcoin News",
+     "source": "Bitcoin News",
+     "date": "Tue, 22 Dec 2026 00:12:07 GMT"
+    },
+    {
      "titre": "Watching Bitcoin’s Ghost Fortune: Why Everyone Would Know if Satoshi Moved Bitcoin - Bitcoin News",
      "source": "Bitcoin News",
-     "date": "Mon, 21 Dec 2026 23:15:34 GMT"
+     "date": "Mon, 21 Dec 2026 23:58:46 GMT"
     },
     {
      "titre": "Bitcoin Price Prediction: Can BTC Hold $44K as IBIT Shorts Surge? - Cryptonews.net",
@@ -146,11 +172,6 @@
      "titre": "Adam Back Expects Satoshi to Move 1.1M Bitcoin Amid Quantum Risks - Bitcoin News",
      "source": "Bitcoin News",
      "date": "Mon, 21 Dec 2026 22:27:50 GMT"
-    },
-    {
-     "titre": "US Justice Department Shuts Down 48 Websites Tied to Alleged Crypto Ponzi Scheme, Stepping Up International Fraud Crackdown - bloomingbit",
-     "source": "bloomingbit",
-     "date": "Mon, 21 Dec 2026 22:24:57 GMT"
     }
    ],
    "source": "Google News"
@@ -158,13 +179,13 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "élevé",
-   "pic_couverture": 2.63,
+   "pic_couverture": 2.28,
    "reference": "7 j",
-   "titres_6h": 23,
+   "titres_6h": 20,
    "titres_24h": 53,
-   "escalade": 27,
+   "escalade": 26,
    "apaisement": 4,
-   "ton": 0.62,
+   "ton": 0.61,
    "sens_probable": -1,
    "titres": [
     {
@@ -1144,6 +1165,10 @@
    {
     "t": 1797896779057,
     "c6": 10
+   },
+   {
+    "t": 1797898983202,
+    "c6": 9
    }
   ],
   "XAUUSD": [
@@ -2098,6 +2123,10 @@
    {
     "t": 1797896779057,
     "c6": 3
+   },
+   {
+    "t": 1797898983202,
+    "c6": 5
    }
   ],
   "EURUSD": [
@@ -3052,6 +3081,10 @@
    {
     "t": 1797896779057,
     "c6": 28
+   },
+   {
+    "t": 1797898983202,
+    "c6": 26
    }
   ],
   "GER40": [
@@ -4006,6 +4039,10 @@
    {
     "t": 1797896779057,
     "c6": 0
+   },
+   {
+    "t": 1797898983202,
+    "c6": 17
    }
   ],
   "BTCUSD": [
@@ -4960,6 +4997,10 @@
    {
     "t": 1797896779057,
     "c6": 33
+   },
+   {
+    "t": 1797898983202,
+    "c6": 28
    }
   ],
   "AUDUSD": [
@@ -5914,6 +5955,10 @@
    {
     "t": 1797896779057,
     "c6": 23
+   },
+   {
+    "t": 1797898983202,
+    "c6": 20
    }
   ]
  }
