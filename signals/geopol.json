@@ -1,18 +1,28 @@
 {
- "le": 1797949584999,
+ "le": 1797951286215,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 1.37,
+   "pic_couverture": 1.43,
    "reference": "7 j",
-   "titres_6h": 24,
+   "titres_6h": 25,
    "titres_24h": 100,
-   "escalade": 12,
-   "apaisement": 2,
-   "ton": 0.24,
+   "escalade": 15,
+   "apaisement": 1,
+   "ton": 0.33,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "First oil, now solar power: the US wants maximum suffering for the Cuban people! - https://labourhub.org.uk/",
+     "source": "https://labourhub.org.uk/",
+     "date": "Tue, 22 Dec 2026 14:34:24 GMT"
+    },
+    {
+     "titre": "Four oil tankers ablaze in Strait of Hormuz for illegal crude oil transfer: IRGC - PressTV",
+     "source": "PressTV",
+     "date": "Tue, 22 Dec 2026 14:25:33 GMT"
+    },
     {
      "titre": "IRGC Navy reports explosions and fires on four oil tankers in Strait of Hormuz - Latest news from Azerbaijan",
      "source": "Latest news from Azerbaijan",
@@ -22,16 +32,6 @@
      "titre": "In Pictures: Strait of Hormuz dawn breaks amid oil tanker blasts - PressTV",
      "source": "PressTV",
      "date": "Tue, 22 Dec 2026 13:14:53 GMT"
-    },
-    {
-     "titre": "IRGC claims four oil tankers exploded in Hormuz - Breakingthenews.net",
-     "source": "Breakingthenews.net",
-     "date": "Tue, 22 Dec 2026 13:09:00 GMT"
-    },
-    {
-     "titre": "New Attack Targets Oil Tanker at Basra Port - Yemen Online",
-     "source": "Yemen Online",
-     "date": "Tue, 22 Dec 2026 13:02:39 GMT"
     }
    ],
    "source": "Google News"
@@ -39,15 +39,20 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.34,
+   "pic_couverture": 0.45,
    "reference": "7 j",
-   "titres_6h": 3,
-   "titres_24h": 41,
-   "escalade": 11,
+   "titres_6h": 4,
+   "titres_24h": 38,
+   "escalade": 12,
    "apaisement": 2,
-   "ton": 0.6,
+   "ton": 0.67,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Mumbai Water Crisis: BMC To Set Up Centralised War Room To Curb Water Theft, Launch Mobile App For Water Leakage Complaints - NDTV Profit",
+     "source": "NDTV Profit",
+     "date": "Tue, 22 Dec 2026 12:32:50 GMT"
+    },
     {
      "titre": "Gold poised for worst year since 2013 and first annual fall in four years - The Guardian",
      "source": "The Guardian",
@@ -62,11 +67,6 @@
      "titre": "US approves potential $12 billion missile warning and satellite communications deal with Saudi Arabia - Investify",
      "source": "Investify",
      "date": "Tue, 22 Dec 2026 09:50:00 GMT"
-    },
-    {
-     "titre": "Gold Hits Near 3-Week Low On Further US Interest Rate Hike Expectations - Forbes Middle East",
-     "source": "Forbes Middle East",
-     "date": "Tue, 22 Dec 2026 07:43:38 GMT"
     }
    ],
    "source": "Google News"
@@ -74,50 +74,60 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.74,
+   "pic_couverture": 1.73,
    "reference": "7 j",
    "titres_6h": 56,
    "titres_24h": 96,
-   "escalade": 43,
-   "apaisement": 8,
-   "ton": 0.47,
+   "escalade": 44,
+   "apaisement": 9,
+   "ton": 0.44,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "‘China Can Stop This War’: Zelensky Says Beijing Holds the Key but Keeps Russia Afloat Under Sanctions - Kyiv Post",
-     "source": "Kyiv Post",
-     "date": "Tue, 22 Dec 2026 14:16:58 GMT"
+     "titre": "Yacht Broker Says Russia Sanctions ‘Destroyed’ Its Business - Bloomberg Law News",
+     "source": "Bloomberg Law News",
+     "date": "Tue, 22 Dec 2026 14:50:00 GMT"
     },
     {
-     "titre": "Russia Storms Village It Already Claimed to Capture—Ukraine Crushes Armored Assault - UNITED24 Media",
-     "source": "UNITED24 Media",
-     "date": "Tue, 22 Dec 2026 13:55:41 GMT"
-    },
-    {
-     "titre": "Childhood in Ukraine forced underground as fifth Christmas of full-scale war approaches - UNICEF",
-     "source": "UNICEF",
-     "date": "Tue, 22 Dec 2026 13:52:30 GMT"
-    },
-    {
-     "titre": "Trump's Year-End Foreign Policy: Iran Stalemate, Unhappy Allies, China Standoffs - The New York Times",
+     "titre": "The Billionaire at the Center of Russia’s Weapons Deals With Iran - The New York Times",
      "source": "The New York Times",
-     "date": "Tue, 22 Dec 2026 13:45:00 GMT"
+     "date": "Tue, 22 Dec 2026 14:43:47 GMT"
+    },
+    {
+     "titre": "Commission disburses nearly €10 billion to Ukraine under the €90 billion Ukraine Support Loan - PubAffairs Bruxelles",
+     "source": "PubAffairs Bruxelles",
+     "date": "Tue, 22 Dec 2026 14:36:47 GMT"
+    },
+    {
+     "titre": "Russia aims to split Zaporizhzhia into 2 parts, Zelensky says - The Kyiv Independent",
+     "source": "The Kyiv Independent",
+     "date": "Tue, 22 Dec 2026 14:20:11 GMT"
     }
    ],
    "source": "Google News"
   },
   "GER40": {
    "nom": "DAX",
-   "niveau": "normal",
-   "pic_couverture": 1.53,
+   "niveau": "élevé",
+   "pic_couverture": 1.94,
    "reference": "7 j",
-   "titres_6h": 15,
+   "titres_6h": 19,
    "titres_24h": 63,
-   "escalade": 7,
-   "apaisement": 4,
-   "ton": 0.1,
-   "sens_probable": 0,
+   "escalade": 12,
+   "apaisement": 5,
+   "ton": 0.2,
+   "sens_probable": -1,
    "titres": [
+    {
+     "titre": "After new strikes on Crimean Bridge, transportation crisis ensued: hundreds of russians stranded at train station - ukranews",
+     "source": "ukranews",
+     "date": "Tue, 22 Dec 2026 14:44:04 GMT"
+    },
+    {
+     "titre": "Russian Strikes and Trade Barriers Squeeze Ukraine Steel Industry - cwibc.co.id",
+     "source": "cwibc.co.id",
+     "date": "Tue, 22 Dec 2026 14:29:48 GMT"
+    },
     {
      "titre": "‘China Can Stop This War’: Zelensky Says Beijing Holds the Key but Keeps Russia Afloat Under Sanctions - Kyiv Post",
      "source": "Kyiv Post",
@@ -127,16 +137,6 @@
      "titre": "Georgia blocks OSCE leadership deal, with body in crisis - Macau Business",
      "source": "Macau Business",
      "date": "Tue, 22 Dec 2026 13:45:19 GMT"
-    },
-    {
-     "titre": "Russia calls for immediate halt to hostilities in Yemen - Anadolu Ajansı",
-     "source": "Anadolu Ajansı",
-     "date": "Tue, 22 Dec 2026 13:27:34 GMT"
-    },
-    {
-     "titre": "2026: A world gripped by conflict, power rivalry and climate crisis - myRepublica",
-     "source": "myRepublica",
-     "date": "Tue, 22 Dec 2026 12:59:00 GMT"
     }
    ],
    "source": "Google News"
@@ -144,34 +144,34 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.59,
+   "pic_couverture": 1.71,
    "reference": "7 j",
-   "titres_6h": 38,
-   "titres_24h": 99,
-   "escalade": 9,
+   "titres_6h": 41,
+   "titres_24h": 98,
+   "escalade": 10,
    "apaisement": 6,
-   "ton": 0.05,
+   "ton": 0.07,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Bitcoin ETFs Lose $217M as December Outflows Approach $2B - Bitcoin News",
+     "source": "Bitcoin News",
+     "date": "Tue, 22 Dec 2026 14:47:29 GMT"
+    },
+    {
+     "titre": "BlackRock ETF Address Transfers Over 2,378 BTC to Coinbase Prime. - Moomoo",
+     "source": "Moomoo",
+     "date": "Tue, 22 Dec 2026 14:44:12 GMT"
+    },
+    {
+     "titre": "Bitcoin (BTC-USD) Today: What’s Driving the Cryptocurrency’s Price and What Investors Should Watch Next - Yahoo Finance",
+     "source": "Yahoo Finance",
+     "date": "Tue, 22 Dec 2026 14:34:25 GMT"
+    },
     {
      "titre": "Who Is James Seyffart? Crypto ETF Analyst at Bloomberg - Phemex",
      "source": "Phemex",
      "date": "Tue, 22 Dec 2026 14:22:20 GMT"
-    },
-    {
-     "titre": "XRP, Bitcoin, ETH & Solana: 8 Leveraged Crypto ETFs Delayed Until Jan 2027 - Coinpaper",
-     "source": "Coinpaper",
-     "date": "Tue, 22 Dec 2026 14:17:06 GMT"
-    },
-    {
-     "titre": "Bitcoin faces $1.71 billion in December ETF out... - Pluang",
-     "source": "Pluang",
-     "date": "Tue, 22 Dec 2026 14:10:03 GMT"
-    },
-    {
-     "titre": "Bitget Identifies 3 Catalysts for a Sustainable Bitcoin Recovery in 2027 - Bitcoin News",
-     "source": "Bitcoin News",
-     "date": "Tue, 22 Dec 2026 14:03:54 GMT"
     }
    ],
    "source": "Google News"
@@ -179,10 +179,10 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "élevé",
-   "pic_couverture": 2.05,
+   "pic_couverture": 1.93,
    "reference": "7 j",
-   "titres_6h": 18,
-   "titres_24h": 59,
+   "titres_6h": 17,
+   "titres_24h": 60,
    "escalade": 24,
    "apaisement": 1,
    "ton": 0.74,
@@ -215,10 +215,6 @@
  "historique": {
   "USOIL": [
    {
-    "t": 1797345978565,
-    "c6": 22
-   },
-   {
     "t": 1797348676443,
     "c6": 22
    },
@@ -1169,13 +1165,13 @@
    {
     "t": 1797949584999,
     "c6": 24
+   },
+   {
+    "t": 1797951286215,
+    "c6": 25
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797345978565,
-    "c6": 9
-   },
    {
     "t": 1797348676443,
     "c6": 9
@@ -2127,13 +2123,13 @@
    {
     "t": 1797949584999,
     "c6": 3
+   },
+   {
+    "t": 1797951286215,
+    "c6": 4
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797345978565,
-    "c6": 0
-   },
    {
     "t": 1797348676443,
     "c6": 0
@@ -3084,15 +3080,15 @@
    },
    {
     "t": 1797949584999,
+    "c6": 56
+   },
+   {
+    "t": 1797951286215,
     "c6": 56
    }
   ],
   "GER40": [
    {
-    "t": 1797345978565,
-    "c6": 12
-   },
-   {
     "t": 1797348676443,
     "c6": 13
    },
@@ -4043,13 +4039,13 @@
    {
     "t": 1797949584999,
     "c6": 15
+   },
+   {
+    "t": 1797951286215,
+    "c6": 19
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797345978565,
-    "c6": 0
-   },
    {
     "t": 1797348676443,
     "c6": 28
@@ -5001,13 +4997,13 @@
    {
     "t": 1797949584999,
     "c6": 38
+   },
+   {
+    "t": 1797951286215,
+    "c6": 41
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797345978565,
-    "c6": 10
-   },
    {
     "t": 1797348676443,
     "c6": 7
@@ -5959,6 +5955,10 @@
    {
     "t": 1797949584999,
     "c6": 18
+   },
+   {
+    "t": 1797951286215,
+    "c6": 17
    }
   ]
  }
