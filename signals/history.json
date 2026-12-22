@@ -4547,5 +4547,107 @@
   "tp2_pris": false,
   "tp1_annonce": true,
   "nouveau_stop": 3612.4
+ },
+ {
+  "cle": "GER40|1|25873.6",
+  "t": 1797946616055,
+  "type": "ZONE",
+  "source": "ordre limite (bord de zone)",
+  "limite": true,
+  "symbole": "GER40",
+  "sens": "ACHAT",
+  "entree": 25911,
+  "stop": 25869.6,
+  "zone": [
+   25873.6,
+   25913.6
+  ],
+  "epic": "DE40",
+  "eurusd": 1.07078,
+  "etoiles": 4,
+  "variables": {
+   "vpin_eleve": 0,
+   "flux_aligne": 0,
+   "flux_contre": 0,
+   "zone_h4": 0,
+   "zone_h1_h4": 0,
+   "zone_fraiche": 0,
+   "zone_fvg": 0,
+   "zone_fib": 1,
+   "htf_aligne": 1,
+   "htf_contre": 0,
+   "ema50_h1_aligne": 1,
+   "ema200_h1_aligne": 1,
+   "inter_aligne": 0,
+   "inter_contre": 0,
+   "biais_macro_aligne": 1,
+   "gamma_confluence": 0,
+   "achat": 1,
+   "zone_flip": 0
+  },
+  "obstacles": [
+   {
+    "p": 25997.4,
+    "n": "supply H1",
+    "zone": 1,
+    "majeur": true
+   },
+   {
+    "p": 26368.3,
+    "n": "supply H1",
+    "zone": 1,
+    "majeur": true
+   },
+   {
+    "p": 26768.8,
+    "n": "supply H1",
+    "zone": 1,
+    "majeur": false
+   },
+   {
+    "p": 25971,
+    "n": "AH"
+   },
+   {
+    "p": 26072.6,
+    "n": "EQH"
+   },
+   {
+    "p": 25983.6,
+    "n": "supply M15",
+    "zone": 1,
+    "majeur": false
+   }
+  ],
+  "tp1": 25993.8,
+  "tp2": 26768.8,
+  "tp3": 26768.8,
+  "gestion": "suivi",
+  "be_r": 1.5,
+  "tp1_r": 2,
+  "tp1_part": 0.25,
+  "cibles": [
+   {
+    "p": 25997.4,
+    "n": "cible",
+    "rr": 2.09
+   },
+   {
+    "p": 26072.6,
+    "n": "cible",
+    "rr": 3.9
+   },
+   {
+    "p": 26368.3,
+    "n": "cible",
+    "rr": 11.05
+   },
+   {
+    "p": 26768.8,
+    "n": "cible",
+    "rr": 20.72
+   }
+  ],
+  "risque_facteur": 0.25
  }
 ]
