@@ -135,10 +135,14 @@ async function deplacer(cle, signalT, niveau, tp1Pris, tp2Pris) {
         const leg = rec.legs.find(l => String(l.positionId) === String(p.positionId));
         if (leg && leg.role === 'tp1' && tp1Pris) { await CT.closePosition(c, rec.compte, p.positionId, p.tradeData.volume); out.push(`${A.nom} : TP1 encaissé au marché`); continue; }
         if (leg && leg.role === 'tp2' && tp2Pris) { await CT.closePosition(c, rec.compte, p.positionId, p.tradeData.volume); out.push(`${A.nom} : TP2 encaissé au marché`); continue; }
-        if (p.stopLoss != null && (dir > 0 ? niveau <= p.stopLoss : niveau >= p.stopLoss)) continue;
-        try { await CT.amendSL(c, rec.compte, p.positionId, niveau, p.takeProfit); } catch (e) { console.error('[cTrader] stop', A.nom, e.message); }
+        /* 22/12 : le BE se cale sur le prix d'exécution RÉEL de chaque position (+ petite marge pour les frais), pas sur l'entrée du signal :
+           avant, le stop « BE » à 3 612,4 laissait −0,2 $ sur OR DAX et −5 $ sur les reprises exécutées à 3 607 / 3 606 */
+        const Rr = Math.abs(rec.entree - rec.stop) || 0, estBE = Rr > 0 && Math.abs(niveau - rec.entree) < 0.05 * Rr;
+        const lvl = estBE && p.price ? +(p.price + dir * Math.max(0.02 * Rr, 0)).toFixed(5) : niveau;
+        if (p.stopLoss != null && (dir > 0 ? lvl <= p.stopLoss : lvl >= p.stopLoss)) continue;
+        try { await CT.amendSL(c, rec.compte, p.positionId, lvl, p.takeProfit); out.push(`${A.nom} : stop ${estBE ? 'au BE réel' : 'à'} ${lvl}`); } catch (e) { console.error('[cTrader] stop', A.nom, e.message); const kr = String(p.positionId) + '|' + lvl; if (rec.refus !== kr) { rec.refus = kr; out.push(`⚠️ ${A.nom} : stop ${lvl} refusé pour l'instant (${(e.message || '').slice(0, 60)}), nouvel essai toutes les 5 min`); } }
       }
-      rec.stop_actuel = niveau; out.push(`${A.nom} : stop à ${niveau}`);
+      rec.stop_actuel = niveau;
     } finally { c.close(); }
   }
   wr(LOG, L); return out;

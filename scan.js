@@ -624,6 +624,9 @@ async function modeTV() {
   /* comptes cTrader des prop firms (PTB, Alpine) : même gestion que la démo + contrôles propres à chaque compte */
   try { const CTX = require('./ctrader_comptes.js'); if (CTX.pret()) {
     for (const s of moves) for (const l of await CTX.deplacer(s.cle, s.t, s.stop_courant, !!s.tp1_pris, !!s.tp2_pris)) msgs.push(`${CFG[s.symbole].name} ${s.sens} · ${l}`);
+    /* 22/12 : resynchronisation toutes les 5 min des trades déjà sécurisés (stop au BE réel ou au stop suiveur) : un déplacement raté (refus, redémarrage) est rattrapé */
+    for (const s of hist.filter(x => x.gestion === 'suivi' && x.statut !== 'clos' && (x.etapes || 0) >= 1 && !moves.includes(x))) { const k = 'sync|' + s.cle; if (ETAT[k] && now - ETAT[k] < 5 * 6e4) continue; ETAT[k] = now;
+      for (const l of await CTX.deplacer(s.cle, s.t, s.stop_courant, !!s.tp1_pris, !!s.tp2_pris)) msgs.push(`${CFG[s.symbole].name} ${s.sens} · ${l}`); }
     for (const s of hist.filter(x => x.gestion === 'suivi' && x.statut === 'clos' && x.clos_le > now - 864e5)) for (const l of await CTX.fermer(s.cle, s.t)) msgs.push(`${CFG[s.symbole] ? CFG[s.symbole].name : s.symbole} ${s.sens} clôturé au suivi (${s.issue}) · ${l}`);
     const CURS = Object.fromEntries(Object.entries(CFG).map(([k, v]) => [k, v.curs]));
     try { await repriseObstacle(msgs, CTX); } catch (e) { console.error('[reprise obstacle]', e.message); }
