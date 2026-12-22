@@ -1,13 +1,13 @@
 {
- "le": 1797897323933,
- "fenetre": null,
- "setups": false,
+ "le": 1797897623454,
+ "fenetre": "session asiatique",
+ "setups": true,
  "actifs": {
-  "XAUUSD": "zones seulement (pas de signaux automatiques à cette heure)",
-  "EURUSD": "zones seulement (pas de signaux automatiques à cette heure)",
-  "GER40": "zones seulement (pas de signaux automatiques à cette heure)",
-  "BTCUSD": "zones seulement (pas de signaux automatiques à cette heure)",
-  "USOIL": "zones seulement (pas de signaux automatiques à cette heure)"
+  "XAUUSD": "aucune demand touchée ; aucune supply touchée",
+  "EURUSD": "aucune demand touchée ; aucune supply touchée",
+  "GER40": "aucune demand touchée ; supply H4 touchée, CHoCH M5 pas encore validé",
+  "BTCUSD": "aucune demand touchée ; aucune supply touchée",
+  "USOIL": "aucune demand touchée ; supply H4 touchée, CHoCH M5 pas encore validé"
  },
  "sources": {
   "BTCUSD": "Capital.com",
@@ -23,11 +23,11 @@
   },
   "EURUSD": {
    "source": "Alpine (recalées sur Capital.com)",
-   "ecart": 0.00002
+   "ecart": 0.00001
   },
   "GER40": {
    "source": "Alpine (recalées sur Capital.com)",
-   "ecart": -4.2
+   "ecart": -4.1
   },
   "USOIL": {
    "source": "Capital.com",
