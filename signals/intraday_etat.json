@@ -20,7 +20,9 @@
      "tp": 3585.66,
      "dealId": "00000000-7cc1-1157-04a5-00050055311e",
      "niveau": 3590.66,
-     "garanti": true
+     "garanti": true,
+     "ferme": 1797939762694,
+     "prix_sortie": 3586.05
     },
     {
      "nom": "5R",
@@ -29,7 +31,8 @@
      "tp": 3570.66,
      "dealId": "00000000-7cc1-1167-04a5-00050055311e",
      "niveau": 3590.58,
-     "garanti": true
+     "garanti": true,
+     "stop": 3590.59
     },
     {
      "nom": "libre",
@@ -38,12 +41,13 @@
      "tp": null,
      "dealId": "00000000-7cc1-1176-04a5-00050055311e",
      "niveau": 3590.49,
-     "garanti": true
+     "garanti": true,
+     "stop": 3590.59
     }
    ],
    "be": false,
    "tp5": false,
-   "maxFav": 0,
+   "maxFav": 1.0599999999999454,
    "zone": {
     "type": "supply",
     "tf": "M15",
@@ -59,7 +63,8 @@
    "risque": 476.6,
    "taille": 95.31,
    "spread": 0.5,
-   "R": 5
+   "R": 5,
+   "be_partiel": true
   }
  ],
  "zones_prises": {
@@ -86,7 +91,7 @@
   "M15|3595.65|3602.07": 1797938520301
  },
  "derniere_entree": 1797938520301,
- "derniere_bougie": 1797938460000,
+ "derniere_bougie": 1797939660000,
  "annonce_demarrage": 1797270835903,
  "diag": [
   {
@@ -5176,6 +5181,48 @@
    "sens": "VENTE",
    "e": 3592.26,
    "raison": "confluence 2/3 unités de temps"
+  },
+  {
+   "t": 1797938580000,
+   "sens": "VENTE",
+   "e": 3590.62,
+   "raison": "zone déjà jouée"
+  },
+  {
+   "t": 1797938640000,
+   "sens": "ACHAT",
+   "e": 3591.43,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (1 unité(s) de temps)"
+  },
+  {
+   "t": 1797938940000,
+   "sens": "VENTE",
+   "e": 3590.6,
+   "raison": "zone déjà jouée"
+  },
+  {
+   "t": 1797939060000,
+   "sens": "VENTE",
+   "e": 3589.29,
+   "raison": "confluence 2/3 unités de temps"
+  },
+  {
+   "t": 1797939300000,
+   "sens": "ACHAT",
+   "e": 3589.81,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (1 unité(s) de temps)"
+  },
+  {
+   "t": 1797939480000,
+   "sens": "VENTE",
+   "e": 3588.5,
+   "raison": "confluence 1/3 unités de temps"
+  },
+  {
+   "t": 1797939540000,
+   "sens": "VENTE",
+   "e": 3586.35,
+   "raison": "aucune zone sur le plus haut / bas des 10 min"
   }
  ]
 }
