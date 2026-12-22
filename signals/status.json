@@ -1,11 +1,11 @@
 {
- "le": 1797924323688,
+ "le": 1797924624669,
  "fenetre": "session asiatique",
  "setups": true,
  "actifs": {
   "XAUUSD": "demand H1 touchée, CHoCH M5 pas encore validé ; aucune supply touchée",
   "EURUSD": "aucune supply touchée ; setup achat écarté par les règles apprises : pas de : Zone dans l'OTE Fibonacci 61,8–78,6 %",
-  "GER40": "setup achat 2/5 non envoyé (minimum 4/5) : tendance alignée, biais macro, intermarché contre (−1)",
+  "GER40": "obstacle majeur avant 2R ; CHoCH M5 trop ancien (plus de 30 min)",
   "BTCUSD": "demand Asie touchée, CHoCH M5 pas encore validé ; CHoCH M5 trop ancien (plus de 30 min)",
   "USOIL": "CHoCH M5 trop ancien (plus de 30 min) ; supply H4 touchée, CHoCH M5 pas encore validé"
  },
@@ -19,7 +19,7 @@
  "bougies": {
   "BTCUSD": {
    "source": "Alpine (recalées sur Capital.com)",
-   "ecart": -30
+   "ecart": -29
   },
   "EURUSD": {
    "source": "Alpine (recalées sur Capital.com)",
