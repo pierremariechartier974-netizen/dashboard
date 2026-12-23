@@ -305,6 +305,7 @@ check('Reprise après obstacle : suivie comme un trade à part (stop dynamique, 
 check('cTrader : BE calé sur le prix d\'exécution réel de chaque position (+ marge frais), resynchronisé toutes les 5 min, refus signalé', /estBE && p\.price/.test(lire('ctrader_comptes.js')) && /sync\|/.test(lire('scan.js')) && /stop \$\{lvl\} refusé pour l'instant/.test(lire('ctrader_comptes.js')), 'BE sur l\'entrée du signal');
 check('Alpha (mode principal) : stop et TP de NOTRE stratégie — TP1 25 % à 2R, suite vers la prochaine zone opposée (4R si aucune), BE à 1,5R ; leurs TP/SL ignorés', /TP1 25 % à 2R, le reste vers la prochaine zone opposée/.test(lire('alpha/alpha_live.js')) && /o\.be15/.test(lire('alpha/alpha_live.js')) && /, cible\);/.test(lire('alpha/alpha_live.js')), 'gestion');
 check('Capital.com : nouvel essai avec attente si la connexion est limitée (429), en JS et en Python', /r\.status !== 429/.test(lire('capital_exec.js')) && /status_code != 429/.test(lire('capital.py')), '429 non géré');
+check('Ordres limites envoyés aux comptes principaux : suivis par le scan (statut ouvert → stop suiveur, TP, retournement)', /statut: 'ouvert', etapes: 0, source: 'ordre limite/.test(lire('limite/vers_principal.js')) && /if \(!r\.statut\) r\.statut = 'ouvert'/.test(lire('scan.js')), 'ordres limites non suivis');
 console.log(`Contrôle complet : ${ok.length} points OK, ${ko.length} problème(s)`);
 if (ko.length) { console.log('PROBLÈMES :\n- ' + ko.join('\n- ')); process.exitCode = 1; }
 else console.log('Tout est cohérent.');

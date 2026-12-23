@@ -586,7 +586,9 @@ async function modeTV() {
   const status = { le: now, fenetre: IN.fenetre, setups: IN.setups !== false, actifs: {}, sources: Object.fromEntries(Object.entries(IN.actifs || {}).map(([k, v]) => [k, v.source || 'Yahoo'])), bougies: Object.fromEntries(Object.entries(IN.actifs || {}).map(([k, v]) => [k, v.bougies ? { source: v.bougies, ecart: v.ecart_alpine ?? null } : null])) }, msgs = [];
   /* signaux confirmés par la veille (fichiers écrits par veille.js) */
   const CF = path.join(DIR, 'confirmes');
-  if (fs.existsSync(CF)) for (const f of fs.readdirSync(CF)) { try { const r = JSON.parse(fs.readFileSync(path.join(CF, f), 'utf8')); if (!hist.some(h => h.cle === r.cle && h.t === r.t)) hist.push(r); } catch (e) { } }
+  if (fs.existsSync(CF)) for (const f of fs.readdirSync(CF)) { try { const r = JSON.parse(fs.readFileSync(path.join(CF, f), 'utf8')); if (!r.statut) r.statut = 'ouvert'; if (!hist.some(h => h.cle === r.cle && h.t === r.t)) hist.push(r); } catch (e) { } }
+  /* 23/12 : les trades « ordre limite » envoyés aux comptes principaux arrivaient sans statut → jamais suivis (ni stop suiveur ni TP sur Alpine / Upcomers). Rattrapage des 72 dernières heures. */
+  for (const h of hist) if (!h.statut && h.gestion === 'suivi' && h.limite && now - h.t < 72 * 36e5) { h.statut = 'ouvert'; h.etapes = h.etapes || 0; }
   const toBE = [];
   const moves = [];
   for (const s of hist.filter(x => x.statut === 'ouvert')) { const before = s.etapes || 0; const r = track(s); if (s.gestion === 'suivi') { if ((s.etapes || 0) > before && s.statut === 'ouvert') moves.push(s); } else if (before < 1 && (s.etapes || 0) >= 1 && s.statut === 'ouvert') toBE.push(s); if (r) msgs.push(`${CFG[s.symbole].name} ${s.sens} du ${hm(s.t)} : ${r.msg}${s.statut === 'clos' ? ` (${s.r > 0 ? '+' : ''}${fmt(s.r, 2)} R)` : ''}`); }

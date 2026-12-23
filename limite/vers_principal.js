@@ -33,7 +33,7 @@ function construire(S) {
   const ob = (S.obstacles || []).map(o => o.p).filter(p => (p - S.entree) * dir >= 2 * R).sort((a, b) => dir * (a - b));
   const cibles = (ob.length ? ob.slice(0, 6) : [3, 5].map(k => S.entree + dir * k * R)).map(p => ({ p: +(+p).toFixed(d), n: 'cible', rr: +(Math.abs(p - S.entree) / R).toFixed(2) }));
   const tp1 = +(S.entree + dir * (RJ.tp1_r || 2) * R).toFixed(d), tp2 = cibles[cibles.length - 1].p;
-  const rec = { cle: S.cle, t: S.t, type: 'ZONE', source: 'ordre limite (bord de zone)', limite: true, symbole: S.symbole, sens: S.sens, entree: S.entree, stop: S.stop, zone: S.zone, epic: S.epic, eurusd: S.eurusd,
+  const rec = { cle: S.cle, t: S.t, type: 'ZONE', statut: 'ouvert', etapes: 0, source: 'ordre limite (bord de zone)', limite: true, symbole: S.symbole, sens: S.sens, entree: S.entree, stop: S.stop, zone: S.zone, epic: S.epic, eurusd: S.eurusd,
     etoiles: S.etoiles, variables: S.variables, obstacles: S.obstacles, tp1, tp2, tp3: tp2, gestion: 'suivi', be_r: RJ.be_r || 1.5, tp1_r: RJ.tp1_r || 2, tp1_part: RJ.tp1_part ?? 0.25, cibles, risque_facteur: S.risque_facteur };
   return { rec, plan: { e: S.entree, sl: S.stop, tp1, tp2, tp3: tp2 } };
 }
