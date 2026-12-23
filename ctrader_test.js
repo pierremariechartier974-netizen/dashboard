@@ -20,7 +20,8 @@ async function tg(text) {
     } else if (action === 'deals') { /* 23/12 : lecture seule des exécutions d'un compte sur 48 h (prix, résultat net) */
       const c = await CT.session(compte, false);
       try { const r = await c.send(2133, { ctidTraderAccountId: +compte, fromTimestamp: Date.now() - 48 * 36e5, toTimestamp: Date.now(), maxRows: 200 }); console.log('[deals] clés', Object.keys(r || {}).join(','), (r.deal || []).length);
-        for (const d of r.deal || []) { const cp = d.closePositionDetail, md = Math.pow(10, (cp && cp.moneyDigits) || d.moneyDigits || 2);
+        for (const d of r.deal || []) console.log('[dealjson]', JSON.stringify(d).slice(0, 600));
+        for (const d of []) { const cp = d.closePositionDetail, md = Math.pow(10, (cp && cp.moneyDigits) || d.moneyDigits || 2);
           console.log('[deal]', new Date(+d.executionTimestamp).toISOString(), 'pos', d.positionId, d.tradeSide === 2 ? 'VENTE' : 'ACHAT', 'vol', d.filledVolume, 'prix', d.executionPrice, cp ? `CLÔTURE entrée ${cp.entryPrice} brut ${(+cp.grossProfit / md).toFixed(2)} comm ${(+cp.commission / md).toFixed(2)} swap ${(+cp.swap / md).toFixed(2)}` : 'ouverture', d.label || ''); }
       } finally { c.close(); }
     } else if (action === 'positions') { /* 22/12 : lecture seule des positions ouvertes (stop, TP) de chaque compte du bot */
