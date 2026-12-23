@@ -4770,7 +4770,7 @@
   ],
   "risque_facteur": 0.25,
   "statut": "ouvert",
-  "etapes": 0,
+  "etapes": 1,
   "stop_initial": 25910.5,
   "tp1_pris": false,
   "tp2_pris": false,
@@ -4786,6 +4786,7 @@
     "tf": "H1"
    }
   ],
-  "stop_courant": 25910.5
+  "stop_courant": 26056.1,
+  "nouveau_stop": 26056.1
  }
 ]
