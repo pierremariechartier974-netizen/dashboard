@@ -14,47 +14,53 @@
    "ict": null
   },
   "BTCUSD|Asie": {
-   "jour": 1797897600000,
+   "jour": 1797984000000,
    "fait": true,
    "dir": -1,
-   "ict": 1797898440000
+   "ict": 1797984300000
   },
   "BTCUSD|Londres": {
-   "jour": 1797897600000,
+   "jour": 1797984000000,
    "fait": true,
-   "dir": 1,
-   "ict": 1797927300000
+   "dir": -1,
+   "ict": 1798013160000
   },
   "BTCUSD|New York": {
-   "jour": 1797897600000,
-   "fait": true,
-   "dir": 1,
-   "ict": 1797951960000
+   "jour": 1797984000000,
+   "fait": false,
+   "dir": 0,
+   "ict": null
   },
   "GER40|Londres": {
-   "jour": 1797897600000,
-   "fait": true,
-   "dir": 1,
-   "ict": 1797926700000
+   "jour": 1797984000000,
+   "fait": false,
+   "dir": 0,
+   "ict": null
   },
   "GER40|New York": {
-   "jour": 1797897600000,
-   "fait": true,
-   "dir": 1,
-   "ict": 1797950100000
+   "jour": 1797984000000,
+   "fait": false,
+   "dir": 0,
+   "ict": null
   },
   "XAUUSD|Londres": {
-   "jour": 1797897600000,
-   "fait": true,
-   "dir": -1,
-   "ict": 1797926940000
+   "jour": 1797984000000,
+   "fait": false,
+   "dir": 0,
+   "ict": null
   },
   "XAUUSD|New York": {
-   "jour": 1797897600000,
-   "fait": true,
-   "dir": -1,
-   "ict": 1797950160000
+   "jour": 1797984000000,
+   "fait": false,
+   "dir": 0,
+   "ict": null
   }
  },
- "annonce_demarrage": 1797789321906
+ "annonce_demarrage": 1797789321906,
+ "alertes": [
+  {
+   "t": 1798013234016,
+   "m": "⚠️ BTCUSD : stop minimum Capital trop large (298 contre 90 prévu), trade écarté."
+  }
+ ]
 }
