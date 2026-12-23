@@ -1,113 +1,8 @@
 {
- "le": 1798033592563,
+ "le": 1798036295165,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
-   "niveau": "normal",
-   "pic_couverture": 1.59,
-   "reference": "7 j",
-   "titres_6h": 28,
-   "titres_24h": 100,
-   "escalade": 18,
-   "apaisement": 6,
-   "ton": 0.25,
-   "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Oil prices fall nearly 3% after Trump says there are no immediate plans to strike Iran - qz.com",
-     "source": "qz.com",
-     "date": "Wed, 23 Dec 2026 13:44:41 GMT"
-    },
-    {
-     "titre": "Goldman: Middle East Oil Exports Hold Up Despite Hormuz Slowdown - Crude Oil Prices Today | OilPrice.com",
-     "source": "Crude Oil Prices Today | OilPrice.com",
-     "date": "Wed, 23 Dec 2026 13:00:00 GMT"
-    },
-    {
-     "titre": "2 oil tankers explode after hitting mines in Strait of Hormuz, Iran says - Türkiye Today",
-     "source": "Türkiye Today",
-     "date": "Wed, 23 Dec 2026 12:24:35 GMT"
-    },
-    {
-     "titre": "Iran says 3 more oil tankers catch fire after striking sea mines near Strait of Hormuz - Anadolu Ajansı",
-     "source": "Anadolu Ajansı",
-     "date": "Wed, 23 Dec 2026 12:20:32 GMT"
-    }
-   ],
-   "source": "Google News"
-  },
-  "XAUUSD": {
-   "nom": "Or",
-   "niveau": "élevé",
-   "pic_couverture": 1.97,
-   "reference": "7 j",
-   "titres_6h": 17,
-   "titres_24h": 61,
-   "escalade": 12,
-   "apaisement": 2,
-   "ton": 0.32,
-   "sens_probable": 1,
-   "titres": [
-    {
-     "titre": "Nasarawa Threatens Sanctions Against Miners Over Environmental Pollution - Arise News",
-     "source": "Arise News",
-     "date": "Wed, 23 Dec 2026 13:36:54 GMT"
-    },
-    {
-     "titre": "DW News. . Less than one day before a Christmas ceasefire is due to come into effect, Russia is showing no signs of easing its attacks on Ukraine. At least nine people were killed across Kyiv and Zaporizhzhia, authorities confirmed. The Russian Defense Ministry said it shot down more than 850 Ukrainian drones on the same night. #dwnews - Facebook",
-     "source": "Facebook",
-     "date": "Wed, 23 Dec 2026 13:01:32 GMT"
-    },
-    {
-     "titre": "Thailand seeks Russia’s help tracing 39 Thais reportedly lured into Ukraine war - ClickOnDetroit | WDIV Local 4",
-     "source": "ClickOnDetroit | WDIV Local 4",
-     "date": "Wed, 23 Dec 2026 12:49:57 GMT"
-    },
-    {
-     "titre": "Mustafa Amir murder suspect’s father jailed for three years - Aaj English TV",
-     "source": "Aaj English TV",
-     "date": "Wed, 23 Dec 2026 12:45:38 GMT"
-    }
-   ],
-   "source": "Google News"
-  },
-  "EURUSD": {
-   "nom": "EUR/USD",
-   "niveau": "élevé",
-   "pic_couverture": 1.82,
-   "reference": "7 j",
-   "titres_6h": 59,
-   "titres_24h": 85,
-   "escalade": 54,
-   "apaisement": 32,
-   "ton": 0.3,
-   "sens_probable": -1,
-   "titres": [
-    {
-     "titre": "Ukraine issues first notices of suspicion for remote deployment of anti-personnel mines - Global Rights Compliance",
-     "source": "Global Rights Compliance",
-     "date": "Wed, 23 Dec 2026 13:45:01 GMT"
-    },
-    {
-     "titre": "International Fencing Body Pushes Back on Russia Sanctions - WSJ",
-     "source": "WSJ",
-     "date": "Wed, 23 Dec 2026 13:30:00 GMT"
-    },
-    {
-     "titre": "Russia Ukraine War - chronicleonline.com",
-     "source": "chronicleonline.com",
-     "date": "Wed, 23 Dec 2026 13:28:37 GMT"
-    },
-    {
-     "titre": "Russian missile attacks on Ukraine kill at least 19 people, hours before Christmas ceasefire - Reuters",
-     "source": "Reuters",
-     "date": "Wed, 23 Dec 2026 13:17:47 GMT"
-    }
-   ],
-   "source": "Google News"
-  },
-  "GER40": {
-   "nom": "DAX",
    "niveau": "normal",
    "pic_couverture": 0.0,
    "reference": "7 j",
@@ -120,37 +15,142 @@
    "titres": [],
    "source": "Google News"
   },
+  "XAUUSD": {
+   "nom": "Or",
+   "niveau": "élevé",
+   "pic_couverture": 2.32,
+   "reference": "7 j",
+   "titres_6h": 20,
+   "titres_24h": 57,
+   "escalade": 17,
+   "apaisement": 2,
+   "ton": 0.47,
+   "sens_probable": 1,
+   "titres": [
+    {
+     "titre": "A new wave of military escalation in the Middle East: airstrikes in Afghanistan and tanker explosions near Iran - Українські Національні Новини (УНН)",
+     "source": "Українські Національні Новини (УНН)",
+     "date": "Wed, 23 Dec 2026 14:15:06 GMT"
+    },
+    {
+     "titre": "Tariffs, gold and harmony - SWI swissinfo.ch",
+     "source": "SWI swissinfo.ch",
+     "date": "Wed, 23 Dec 2026 14:00:00 GMT"
+    },
+    {
+     "titre": "Nasarawa Threatens Sanctions Against Miners Over Environmental Pollution - Arise News",
+     "source": "Arise News",
+     "date": "Wed, 23 Dec 2026 13:36:54 GMT"
+    },
+    {
+     "titre": "India looks beyond four nuclear submarines, plans advanced S5-class fleet amid rising China naval challenge - Livemint",
+     "source": "Livemint",
+     "date": "Wed, 23 Dec 2026 13:35:00 GMT"
+    }
+   ],
+   "source": "Google News"
+  },
+  "EURUSD": {
+   "nom": "EUR/USD",
+   "niveau": "élevé",
+   "pic_couverture": 1.95,
+   "reference": "7 j",
+   "titres_6h": 63,
+   "titres_24h": 77,
+   "escalade": 51,
+   "apaisement": 31,
+   "ton": 0.28,
+   "sens_probable": -1,
+   "titres": [
+    {
+     "titre": "Russia Targets Kyiv With Around 30 Ballistic Missiles as Ukraine Faces Patriot Interceptor Shortage - UNITED24 Media",
+     "source": "UNITED24 Media",
+     "date": "Wed, 23 Dec 2026 14:10:05 GMT"
+    },
+    {
+     "titre": "Russian strikes kill at least 19 in Ukraine, hours before Christmas ceasefire - ABC News & Headlines – Australian Broadcasting Corporation",
+     "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+     "date": "Wed, 23 Dec 2026 14:09:49 GMT"
+    },
+    {
+     "titre": "An hourslong Russian barrage on the eve of a Christmas ceasefire kills 16 in Ukraine - The Killeen Daily Herald",
+     "source": "The Killeen Daily Herald",
+     "date": "Wed, 23 Dec 2026 13:58:45 GMT"
+    },
+    {
+     "titre": "Russia ready to honour holiday ceasefire if Ukraine reciprocates as deadly strikes continue - TRT World",
+     "source": "TRT World",
+     "date": "Wed, 23 Dec 2026 13:53:27 GMT"
+    }
+   ],
+   "source": "Google News"
+  },
+  "GER40": {
+   "nom": "DAX",
+   "niveau": "élevé",
+   "pic_couverture": 2.59,
+   "reference": "7 j",
+   "titres_6h": 26,
+   "titres_24h": 60,
+   "escalade": 19,
+   "apaisement": 7,
+   "ton": 0.3,
+   "sens_probable": -1,
+   "titres": [
+    {
+     "titre": "Ships worth over $15bn damaged in global wars during 2026 - TradeWinds News",
+     "source": "TradeWinds News",
+     "date": "Wed, 23 Dec 2026 14:01:12 GMT"
+    },
+    {
+     "titre": "Gold Price Prediction 2027 in India: Big Forecast By Switzerland Bank - Livemint",
+     "source": "Livemint",
+     "date": "Wed, 23 Dec 2026 13:16:51 GMT"
+    },
+    {
+     "titre": "Expert on French protests, internal crisis: money channelled into war, not domestic issues - СБ. Беларусь сегодня",
+     "source": "СБ. Беларусь сегодня",
+     "date": "Wed, 23 Dec 2026 12:55:00 GMT"
+    },
+    {
+     "titre": "ITA Airways heralds progress after early loan repayment - FlightGlobal",
+     "source": "FlightGlobal",
+     "date": "Wed, 23 Dec 2026 12:22:42 GMT"
+    }
+   ],
+   "source": "Google News"
+  },
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.32,
+   "pic_couverture": 1.37,
    "reference": "7 j",
-   "titres_6h": 32,
+   "titres_6h": 33,
    "titres_24h": 96,
-   "escalade": 8,
+   "escalade": 10,
    "apaisement": 1,
-   "ton": 0.14,
+   "ton": 0.17,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "BSP, SEC establish joint framework for crypto regulation - Newsbytes.PH",
-     "source": "Newsbytes.PH",
-     "date": "Wed, 23 Dec 2026 13:29:26 GMT"
+     "titre": "Calamos Laddered Bitcoin ETF declares an annual dividend of $0.5006 per share, payable Dec. 30. - Pluang",
+     "source": "Pluang",
+     "date": "Wed, 23 Dec 2026 14:16:55 GMT"
+    },
+    {
+     "titre": "iShares 20+ Year Treasury Bond Tokenized ETF (Coinbase): Funding, Investors, Team and Key Events - CryptoRank",
+     "source": "CryptoRank",
+     "date": "Wed, 23 Dec 2026 13:59:02 GMT"
+    },
+    {
+     "titre": "Two fund giants accounted for nearly 90% of Monday’s gross Bitcoin ETF outflows. What it means if your fund is one of them - The Economic Times",
+     "source": "The Economic Times",
+     "date": "Wed, 23 Dec 2026 13:46:13 GMT"
     },
     {
      "titre": "Simplify Bitcoin Strategy ETF sets its monthly distribution at $0.2000, payable Dec. 31. - Pluang",
      "source": "Pluang",
      "date": "Wed, 23 Dec 2026 13:22:47 GMT"
-    },
-    {
-     "titre": "10 Years In Crypto And I Had Never Seen Anything Like This On Bitcoin (BTC-USD) - Seeking Alpha",
-     "source": "Seeking Alpha",
-     "date": "Wed, 23 Dec 2026 13:15:00 GMT"
-    },
-    {
-     "titre": "US lawmakers call for a ‘cryptographic sprint’ as AI exposes encryption flaws - Cryptopolitan",
-     "source": "Cryptopolitan",
-     "date": "Wed, 23 Dec 2026 13:05:26 GMT"
     }
    ],
    "source": "Google News"
@@ -158,34 +158,34 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "extrême",
-   "pic_couverture": 4.2,
+   "pic_couverture": 4.64,
    "reference": "7 j",
-   "titres_6h": 40,
-   "titres_24h": 84,
-   "escalade": 50,
-   "apaisement": 3,
-   "ton": 0.8,
+   "titres_6h": 44,
+   "titres_24h": 86,
+   "escalade": 54,
+   "apaisement": 2,
+   "ton": 0.84,
    "sens_probable": -1,
    "titres": [
+    {
+     "titre": "Trump fires off 2 am text warning the media that Congress’ AI chip bill could trigger trade war - Newswav",
+     "source": "Newswav",
+     "date": "Wed, 23 Dec 2026 14:17:16 GMT"
+    },
+    {
+     "titre": "Trump Warns of 'Trade War, and Worse' in 2am Text After NVIDIA Falls 4.6% and House Backs Chip Curbs 331-0 - International Business Times UK",
+     "source": "International Business Times UK",
+     "date": "Wed, 23 Dec 2026 13:56:56 GMT"
+    },
+    {
+     "titre": "Why Micron’s Immunity to the U.S.–China Trade War Is Cracking - Barron's",
+     "source": "Barron's",
+     "date": "Wed, 23 Dec 2026 13:52:30 GMT"
+    },
     {
      "titre": "PIIE's most read pieces of 2026 - Peterson Institute for International Economics",
      "source": "Peterson Institute for International Economics",
      "date": "Wed, 23 Dec 2026 13:44:27 GMT"
-    },
-    {
-     "titre": "China Reportedly Weighs Sweeping Rare Earth Export Ban in Retaliation as Trump Warns Chip Bill Could Trig - Benzinga",
-     "source": "Benzinga",
-     "date": "Wed, 23 Dec 2026 13:30:55 GMT"
-    },
-    {
-     "titre": "Trump Warns Chip Export Bill Could Trigger Trade War with China - Ag Bull Trading",
-     "source": "Ag Bull Trading",
-     "date": "Wed, 23 Dec 2026 13:01:28 GMT"
-    },
-    {
-     "titre": "Exclusive | Trump Says Bill Restricting Chip Exports to China Will Likely Cause Trade War - WSJ",
-     "source": "WSJ",
-     "date": "Wed, 23 Dec 2026 12:58:00 GMT"
     }
    ],
    "source": "Google News"
@@ -193,10 +193,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797429074059,
-    "c6": 9
-   },
    {
     "t": 1797431797611,
     "c6": 8
@@ -1152,13 +1148,13 @@
    {
     "t": 1798033592563,
     "c6": 28
+   },
+   {
+    "t": 1798036295165,
+    "c6": 0
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797429074059,
-    "c6": 13
-   },
    {
     "t": 1797431797611,
     "c6": 11
@@ -2114,13 +2110,13 @@
    {
     "t": 1798033592563,
     "c6": 17
+   },
+   {
+    "t": 1798036295165,
+    "c6": 20
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797429074059,
-    "c6": 41
-   },
    {
     "t": 1797431797611,
     "c6": 43
@@ -3076,13 +3072,13 @@
    {
     "t": 1798033592563,
     "c6": 59
+   },
+   {
+    "t": 1798036295165,
+    "c6": 63
    }
   ],
   "GER40": [
-   {
-    "t": 1797429074059,
-    "c6": 14
-   },
    {
     "t": 1797431797611,
     "c6": 17
@@ -4038,13 +4034,13 @@
    {
     "t": 1798033592563,
     "c6": 0
+   },
+   {
+    "t": 1798036295165,
+    "c6": 26
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797429074059,
-    "c6": 34
-   },
    {
     "t": 1797431797611,
     "c6": 37
@@ -5000,13 +4996,13 @@
    {
     "t": 1798033592563,
     "c6": 32
+   },
+   {
+    "t": 1798036295165,
+    "c6": 33
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797429074059,
-    "c6": 8
-   },
    {
     "t": 1797431797611,
     "c6": 9
@@ -5962,6 +5958,10 @@
    {
     "t": 1798033592563,
     "c6": 40
+   },
+   {
+    "t": 1798036295165,
+    "c6": 44
    }
   ]
  }
