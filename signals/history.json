@@ -4793,5 +4793,84 @@
   "issue": "retournement : rejet M15 confirmé sur la zone H1 26 370,6–26 440,6, position fermée",
   "r": 1.91,
   "clos_le": 1798042528037
+ },
+ {
+  "cle": "EURUSD|-1|1.06735",
+  "t": 1798043470634,
+  "type": "ZONE",
+  "statut": "ouvert",
+  "etapes": 0,
+  "source": "ordre limite (bord de zone)",
+  "limite": true,
+  "symbole": "EURUSD",
+  "sens": "VENTE",
+  "entree": 1.06743,
+  "stop": 1.06866,
+  "zone": [
+   1.06735,
+   1.06854
+  ],
+  "epic": "EURUSD",
+  "eurusd": 1.06724,
+  "etoiles": 4,
+  "variables": {
+   "vpin_eleve": 0,
+   "flux_aligne": 0,
+   "flux_contre": 0,
+   "zone_h4": 0,
+   "zone_h1_h4": 0,
+   "zone_fraiche": 0,
+   "zone_fvg": 0,
+   "zone_fib": 1,
+   "htf_aligne": 1,
+   "htf_contre": 0,
+   "ema50_h1_aligne": 1,
+   "ema200_h1_aligne": 1,
+   "inter_aligne": 0,
+   "inter_contre": 0,
+   "biais_macro_aligne": 1,
+   "gamma_confluence": 0,
+   "achat": 0,
+   "zone_flip": 1
+  },
+  "obstacles": [
+   {
+    "p": 1.06628,
+    "n": "PWL"
+   },
+   {
+    "p": 1.06739,
+    "n": "AL"
+   },
+   {
+    "p": 1.06628,
+    "n": "EQL"
+   }
+  ],
+  "tp1": 1.06497,
+  "tp2": 1.06128,
+  "tp3": 1.06128,
+  "gestion": "suivi",
+  "be_r": 1.5,
+  "tp1_r": 2,
+  "tp1_part": 0.25,
+  "cibles": [
+   {
+    "p": 1.06374,
+    "n": "cible",
+    "rr": 3
+   },
+   {
+    "p": 1.06128,
+    "n": "cible",
+    "rr": 5
+   }
+  ],
+  "risque_facteur": 0.25,
+  "stop_initial": 1.06866,
+  "tp1_pris": false,
+  "tp2_pris": false,
+  "zones_opp": [],
+  "stop_courant": 1.06866
  }
 ]
