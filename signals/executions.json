@@ -675,5 +675,32 @@
   "devise": "USD",
   "solde": 49173.02,
   "notes": []
+ },
+ {
+  "cle": "USOIL|1|80.23",
+  "signal_t": 1798056900000,
+  "t": 1798056927802,
+  "symbole": "USOIL",
+  "sens": "ACHAT",
+  "broker": "capital",
+  "compte": "334380963688952094",
+  "epic": "OIL_CRUDE",
+  "entree_prevue": 81.23,
+  "prix": 81.255,
+  "stop": 80.18,
+  "stop_signal": 80.18,
+  "tp": 84.71,
+  "taille": 219.8,
+  "dealId": "00000000-7ce0-17b0-04a3-f5b70055311e",
+  "dealReference": "o_22a648de-072b-4ad4-86a2-0052e1b7823d",
+  "garanti": true,
+  "dealIdTP1": "00000000-7ce0-17c5-04a3-f5b70055311e",
+  "tailleTP1": 109.9,
+  "dealIdTP2": null,
+  "tailleTP2": 0,
+  "risque": 236.28,
+  "devise": "USD",
+  "solde": 49046.1,
+  "notes": []
  }
 ]
