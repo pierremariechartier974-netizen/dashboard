@@ -6,8 +6,14 @@ const ready = () => ['CAPITAL_API_KEY', 'CAPITAL_IDENTIFIER', 'CAPITAL_API_PASSW
 const estDemo = () => BASE.includes('demo-api');
 
 async function login() {
-  const r = await fetch(`${BASE}/api/v1/session`, { method: 'POST', headers: { 'X-CAP-API-KEY': process.env.CAPITAL_API_KEY.trim(), 'content-type': 'application/json' },
-    body: JSON.stringify({ identifier: process.env.CAPITAL_IDENTIFIER.trim(), password: process.env.CAPITAL_API_PASSWORD.trim(), encryptedPassword: false }) });
+  /* 23/12 : tous les modules partagent la même clé API ; Capital.com limite les ouvertures de session (429 si plusieurs en même temps) → nouvel essai avec attente croissante */
+  let r;
+  for (let i = 0; i < 6; i++) {
+    r = await fetch(`${BASE}/api/v1/session`, { method: 'POST', headers: { 'X-CAP-API-KEY': process.env.CAPITAL_API_KEY.trim(), 'content-type': 'application/json' },
+      body: JSON.stringify({ identifier: process.env.CAPITAL_IDENTIFIER.trim(), password: process.env.CAPITAL_API_PASSWORD.trim(), encryptedPassword: false }) });
+    if (r.status !== 429) break;
+    await new Promise(ok => setTimeout(ok, (1500 + Math.random() * 2500) * (i + 1)));
+  }
   if (!r.ok) throw new Error(`connexion Capital.com refusée (${r.status})`);
   S = { cst: r.headers.get('cst'), xst: r.headers.get('x-security-token') };
   /* compte imposé : le bot principal reste sur « Account », le module intraday sur « Test Olinvest » (CAPITAL_ACCOUNT_ID) ; le compte « préféré » de Capital.com ne décide plus */
@@ -28,6 +34,7 @@ async function api(method, p, body) {
   for (let i = 0; i < 2; i++) {
     const r = await fetch(BASE + p, { method, headers: { CST: S.cst, 'X-SECURITY-TOKEN': S.xst, 'content-type': 'application/json' }, body: body ? JSON.stringify(body) : undefined });
     if (r.status === 401 && i === 0) { await login(); continue; }
+    if (r.status === 429 && i === 0) { await sleep(2000 + Math.random() * 3000); continue; } /* limite de requêtes : un nouvel essai */
     const j = await r.json().catch(() => ({}));
     if (!r.ok) throw new Error(`${method} ${p} : ${r.status} ${j.errorCode || ''}`);
     return j;

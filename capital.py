@@ -30,9 +30,14 @@ def actif():
 
 
 def _login():
-    r = requests.post(f"{BASE}/api/v1/session", timeout=20,
-                      headers={"X-CAP-API-KEY": os.environ["CAPITAL_API_KEY"].strip(), "Content-Type": "application/json"},
-                      json={"identifier": os.environ["CAPITAL_IDENTIFIER"].strip(), "password": os.environ["CAPITAL_API_PASSWORD"].strip(), "encryptedPassword": False})
+    import time, random
+    for i in range(6):  # 23/12 : 429 si plusieurs modules ouvrent une session en même temps -> nouvel essai avec attente croissante
+        r = requests.post(f"{BASE}/api/v1/session", timeout=20,
+                          headers={"X-CAP-API-KEY": os.environ["CAPITAL_API_KEY"].strip(), "Content-Type": "application/json"},
+                          json={"identifier": os.environ["CAPITAL_IDENTIFIER"].strip(), "password": os.environ["CAPITAL_API_PASSWORD"].strip(), "encryptedPassword": False})
+        if r.status_code != 429:
+            break
+        time.sleep((1.5 + random.random() * 2.5) * (i + 1))
     if r.status_code != 200:
         raise RuntimeError(f"connexion Capital.com refusée ({r.status_code}) {r.text[:150]}")
     _S["cst"], _S["xst"] = r.headers.get("CST"), r.headers.get("X-SECURITY-TOKEN")
