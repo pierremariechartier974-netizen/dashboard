@@ -1,51 +1,5 @@
 {
- "ouverts": [
-  {
-   "id": "1798005600000|VENTE",
-   "t": 1798005670752,
-   "sens": "VENTE",
-   "dir": -1,
-   "e": 3593.97,
-   "sl": 3599.02,
-   "r1": 3589.02,
-   "r5": 3574.02,
-   "tp2R": 4,
-   "mur": 3567.85,
-   "fin": 1798034470752,
-   "jambes": [
-    {
-     "nom": "1R",
-     "part": 0.2,
-     "taille": 18.84,
-     "tp": 3589.02,
-     "dealId": "00000000-7cc7-3855-04a5-00050055311e",
-     "niveau": 3593.97,
-     "garanti": true,
-     "stop": 3594.27
-    }
-   ],
-   "be": false,
-   "tp5": false,
-   "maxFav": 1.0119999999999891,
-   "zone": {
-    "type": "supply",
-    "tf": "M15",
-    "lo": 3598.905,
-    "hi": 3609.2,
-    "ne": 1798000200000,
-    "bos": 992,
-    "touch": 1798004700000,
-    "casse": null,
-    "maxAge": 1798259400000
-   },
-   "nconf": 3,
-   "risque": 471.23,
-   "taille": 94.24,
-   "spread": 0.5,
-   "R": 5,
-   "be_partiel": true
-  }
- ],
+ "ouverts": [],
  "zones_prises": {
   "M15|3698.27|3705.94": 1797336005900,
   "M15|3668.07|3677.49": 1797343567694,
@@ -72,7 +26,7 @@
   "M15|3598.91|3609.20": 1798005670752
  },
  "derniere_entree": 1798005670752,
- "derniere_bougie": 1798007460000,
+ "derniere_bougie": 1798007640000,
  "annonce_demarrage": 1797270835903,
  "diag": [
   {
@@ -6422,6 +6376,18 @@
    "sens": "VENTE",
    "e": 3590.98,
    "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (1 unité(s) de temps)"
+  },
+  {
+   "t": 1798007520000,
+   "sens": "VENTE",
+   "e": 3589.47,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (1 unité(s) de temps)"
+  },
+  {
+   "t": 1798007640000,
+   "sens": "ACHAT",
+   "e": 3591.98,
+   "raison": "aucune zone sur le plus haut / bas des 10 min"
   }
  ]
 }
