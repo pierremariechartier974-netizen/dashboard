@@ -992,5 +992,99 @@
   "annonces": [],
   "fin_veille": 1798063200000,
   "eurusd": 1.06724
+ },
+ {
+  "cle": "USOIL|1|80.23",
+  "t": 1798052723994,
+  "symbole": "USOIL",
+  "sens": "ACHAT",
+  "zone": [
+   80.23,
+   81.16
+  ],
+  "stop": 80.18,
+  "epic": "OIL_CRUDE",
+  "etoiles": 4,
+  "variables": {
+   "vpin_eleve": 0,
+   "flux_aligne": 0,
+   "flux_contre": 0,
+   "zone_h4": 1,
+   "zone_h1_h4": 1,
+   "zone_fraiche": 0,
+   "zone_fvg": 0,
+   "zone_fib": 1,
+   "htf_aligne": 1,
+   "htf_contre": 0,
+   "ema50_h1_aligne": 0,
+   "ema200_h1_aligne": 0,
+   "inter_aligne": 0,
+   "inter_contre": 0,
+   "biais_macro_aligne": 0,
+   "gamma_confluence": 0,
+   "achat": 1,
+   "zone_flip": 0
+  },
+  "obstacles": [
+   {
+    "p": 81.08,
+    "n": "supply H1",
+    "zone": 1,
+    "majeur": false
+   },
+   {
+    "p": 83.77,
+    "n": "supply H1",
+    "zone": 1,
+    "majeur": true
+   },
+   {
+    "p": 84.71,
+    "n": "supply H1",
+    "zone": 1,
+    "majeur": false
+   },
+   {
+    "p": 84.97,
+    "n": "PDH"
+   },
+   {
+    "p": 81.08,
+    "n": "PDL"
+   },
+   {
+    "p": 81.67,
+    "n": "PWH"
+   },
+   {
+    "p": 84.27,
+    "n": "AH"
+   },
+   {
+    "p": 82.53,
+    "n": "AL"
+   },
+   {
+    "p": 80.81,
+    "n": "supply M15",
+    "zone": 1,
+    "majeur": false
+   },
+   {
+    "p": 81.34,
+    "n": "supply M15",
+    "zone": 1,
+    "majeur": false
+   },
+   {
+    "p": 81.75,
+    "n": "supply M15",
+    "zone": 1,
+    "majeur": false
+   }
+  ],
+  "annonces": [],
+  "fin_veille": 1798063200000,
+  "eurusd": 1.06781
  }
 ]
