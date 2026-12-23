@@ -1,16 +1,16 @@
 {
- "le": 1798022781019,
+ "le": 1798025481032,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 1.3,
+   "pic_couverture": 1.08,
    "reference": "7 j",
-   "titres_6h": 23,
-   "titres_24h": 99,
+   "titres_6h": 19,
+   "titres_24h": 100,
    "escalade": 17,
-   "apaisement": 2,
-   "ton": 0.42,
+   "apaisement": 3,
+   "ton": 0.41,
    "sens_probable": 0,
    "titres": [
     {
@@ -39,94 +39,52 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.14,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 10,
-   "titres_24h": 49,
-   "escalade": 7,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
    "apaisement": 0,
-   "ton": 0.33,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Three hot topics discussed by executives in 2026 - fDi Intelligence",
-     "source": "fDi Intelligence",
-     "date": "Wed, 23 Dec 2026 10:05:27 GMT"
-    },
-    {
-     "titre": "That Name-Brand Jewelry Under the Christmas Tree Might Be Pawnshop Gold - The New York Times",
-     "source": "The New York Times",
-     "date": "Wed, 23 Dec 2026 10:02:09 GMT"
-    },
-    {
-     "titre": "Gold Holds Steady As Oil Prices Snap Five-day Rally - Nasdaq",
-     "source": "Nasdaq",
-     "date": "Wed, 23 Dec 2026 10:00:00 GMT"
-    },
-    {
-     "titre": "Europe’s normative Zeitenwende: a geopolitical paradox - European Consortium for Political Research",
-     "source": "European Consortium for Political Research",
-     "date": "Wed, 23 Dec 2026 09:42:48 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.63,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 53,
-   "titres_24h": 89,
-   "escalade": 51,
-   "apaisement": 27,
-   "ton": 0.37,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Russia Kills At Least 12 In Ukraine Before Christmas Ceasefire, Authorities Say: 10 outlets compared - NewsCord",
-     "source": "NewsCord",
-     "date": "Wed, 23 Dec 2026 10:27:33 GMT"
-    },
-    {
-     "titre": "Russian Strikes Kill Civilians in Ukraine Ahead of Christmas Ceasefire, Authorities Say: how 8 outlets framed it - NewsCord",
-     "source": "NewsCord",
-     "date": "Wed, 23 Dec 2026 10:21:33 GMT"
-    },
-    {
-     "titre": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire - BBC",
-     "source": "BBC",
-     "date": "Wed, 23 Dec 2026 10:15:38 GMT"
-    },
-    {
-     "titre": "European Defense Firms Tighten Security as Russia-Linked Sabotage Threats Mount - The Defense Post",
-     "source": "The Defense Post",
-     "date": "Wed, 23 Dec 2026 10:13:34 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "GER40": {
    "nom": "DAX",
    "niveau": "élevé",
-   "pic_couverture": 1.95,
+   "pic_couverture": 2.15,
    "reference": "7 j",
-   "titres_6h": 20,
-   "titres_24h": 56,
+   "titres_6h": 22,
+   "titres_24h": 58,
    "escalade": 15,
-   "apaisement": 2,
-   "ton": 0.52,
+   "apaisement": 3,
+   "ton": 0.41,
    "sens_probable": -1,
    "titres": [
     {
-     "titre": "Main - Odessa Journal",
+     "titre": "Intelligence Exposes Russia’s State-Funded Propaganda Network - Oj - Odessa Journal",
      "source": "Odessa Journal",
-     "date": "Wed, 23 Dec 2026 10:42:41 GMT"
+     "date": "Wed, 23 Dec 2026 11:02:52 GMT"
     },
     {
-     "titre": "Russian Missile and Drone Attacks on Ukraine Ahead of Christmas Ceasefire - Oj - Odessa Journal",
+     "titre": "Poland Orders 46 Sajna Radars to Strengthen Its Air Defence - Oj - Odessa Journal",
      "source": "Odessa Journal",
-     "date": "Wed, 23 Dec 2026 10:40:17 GMT"
+     "date": "Wed, 23 Dec 2026 10:42:41 GMT"
     },
     {
      "titre": "Europe Outlook 2027 - A Year of Consequence - The Dark Side Of The Boom",
@@ -134,9 +92,9 @@
      "date": "Wed, 23 Dec 2026 10:30:46 GMT"
     },
     {
-     "titre": "Russia launches heavy missile attack on Ukraine hours before Christmas ceasefire - The Edge Malaysia",
-     "source": "The Edge Malaysia",
-     "date": "Wed, 23 Dec 2026 09:32:20 GMT"
+     "titre": "Ukraine - Forests, Steppes, Fauna - Britannica",
+     "source": "Britannica",
+     "date": "Wed, 23 Dec 2026 09:58:35 GMT"
     }
    ],
    "source": "Google News"
@@ -144,80 +102,55 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.06,
+   "pic_couverture": 1.1,
    "reference": "7 j",
-   "titres_6h": 26,
+   "titres_6h": 27,
    "titres_24h": 95,
-   "escalade": 10,
+   "escalade": 9,
    "apaisement": 1,
-   "ton": 0.21,
+   "ton": 0.2,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "US Crypto Tax Withholding Rules: 24% Rate in 2027 - Bitcoin Foundation",
+     "source": "Bitcoin Foundation",
+     "date": "Wed, 23 Dec 2026 11:13:24 GMT"
+    },
+    {
+     "titre": "China draft widens crypto mining to cover rig production, sales and repairs - Cryptopolitan",
+     "source": "Cryptopolitan",
+     "date": "Wed, 23 Dec 2026 11:12:19 GMT"
+    },
+    {
+     "titre": "Where will Bitcoin end 2026? - FXStreet",
+     "source": "FXStreet",
+     "date": "Wed, 23 Dec 2026 10:55:38 GMT"
+    },
     {
      "titre": "XRP ETF Down 82% From Its Peak, Plans 1-for-10 Reverse Split - Bitcoin News",
      "source": "Bitcoin News",
      "date": "Wed, 23 Dec 2026 10:39:39 GMT"
-    },
-    {
-     "titre": "Bitcoin Recovery Looks Tough Without Sustained ETF Inflows -- Market Talk - Moomoo",
-     "source": "Moomoo",
-     "date": "Wed, 23 Dec 2026 10:23:47 GMT"
-    },
-    {
-     "titre": "Crypto Exchange Paribu to Compensate Clients After Hack - ForkLog",
-     "source": "ForkLog",
-     "date": "Wed, 23 Dec 2026 10:00:00 GMT"
-    },
-    {
-     "titre": "Hyperliquid ETFs Haven't Seen a Buying Streak Like This Since Launch Season - BeInCrypto",
-     "source": "BeInCrypto",
-     "date": "Wed, 23 Dec 2026 09:23:08 GMT"
     }
    ],
    "source": "Google News"
   },
   "AUDUSD": {
    "nom": "AUD/USD",
-   "niveau": "élevé",
-   "pic_couverture": 2.88,
+   "niveau": "normal",
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 27,
-   "titres_24h": 69,
-   "escalade": 34,
-   "apaisement": 2,
-   "ton": 0.78,
-   "sens_probable": -1,
-   "titres": [
-    {
-     "titre": "Trump says US should sell China Nvidia chips below Blackwell, warns bill could spark trade war - Cryptonews.net",
-     "source": "Cryptonews.net",
-     "date": "Wed, 23 Dec 2026 10:39:14 GMT"
-    },
-    {
-     "titre": "All I want for Xmas is a trade war! America's Holiday gift to its allies - do as we say over tech exports to China or else! - Diginomica",
-     "source": "Diginomica",
-     "date": "Wed, 23 Dec 2026 10:35:01 GMT"
-    },
-    {
-     "titre": "Fencing strips five EU nations of hosting rights as Russia sanctions force tournaments to Georgia, Brazil and China - Lente Desportiva",
-     "source": "Lente Desportiva",
-     "date": "Wed, 23 Dec 2026 10:30:00 GMT"
-    },
-    {
-     "titre": "Trump warned U.S. chip export curbs on China co... - Pluang",
-     "source": "Pluang",
-     "date": "Wed, 23 Dec 2026 10:26:03 GMT"
-    }
-   ],
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
+   "sens_probable": 0,
+   "titres": [],
    "source": "Google News"
   }
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797418565008,
-    "c6": 14
-   },
    {
     "t": 1797421211461,
     "c6": 13
@@ -1173,13 +1106,13 @@
    {
     "t": 1798022781019,
     "c6": 23
+   },
+   {
+    "t": 1798025481032,
+    "c6": 19
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797418565008,
-    "c6": 13
-   },
    {
     "t": 1797421211461,
     "c6": 17
@@ -2135,13 +2068,13 @@
    {
     "t": 1798022781019,
     "c6": 10
+   },
+   {
+    "t": 1798025481032,
+    "c6": 0
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797418565008,
-    "c6": 40
-   },
    {
     "t": 1797421211461,
     "c6": 35
@@ -3097,13 +3030,13 @@
    {
     "t": 1798022781019,
     "c6": 53
+   },
+   {
+    "t": 1798025481032,
+    "c6": 0
    }
   ],
   "GER40": [
-   {
-    "t": 1797418565008,
-    "c6": 12
-   },
    {
     "t": 1797421211461,
     "c6": 12
@@ -4059,13 +3992,13 @@
    {
     "t": 1798022781019,
     "c6": 20
+   },
+   {
+    "t": 1798025481032,
+    "c6": 22
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797418565008,
-    "c6": 29
-   },
    {
     "t": 1797421211461,
     "c6": 37
@@ -5021,13 +4954,13 @@
    {
     "t": 1798022781019,
     "c6": 26
+   },
+   {
+    "t": 1798025481032,
+    "c6": 27
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797418565008,
-    "c6": 11
-   },
    {
     "t": 1797421211461,
     "c6": 0
@@ -5983,6 +5916,10 @@
    {
     "t": 1798022781019,
     "c6": 27
+   },
+   {
+    "t": 1798025481032,
+    "c6": 0
    }
   ]
  }
