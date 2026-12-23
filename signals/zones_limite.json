@@ -1,97 +1,5 @@
 [
  {
-  "cle": "USOIL|1|80.05",
-  "t": 1797836422029,
-  "symbole": "USOIL",
-  "sens": "ACHAT",
-  "zone": [
-   80.05,
-   80.59
-  ],
-  "stop": 80.01,
-  "epic": "OIL_CRUDE",
-  "etoiles": 4,
-  "variables": {
-   "vpin_eleve": 0,
-   "flux_aligne": 0,
-   "flux_contre": 0,
-   "zone_h4": 0,
-   "zone_h1_h4": 0,
-   "zone_fraiche": 0,
-   "zone_fvg": 1,
-   "zone_fib": 1,
-   "htf_aligne": 1,
-   "htf_contre": 0,
-   "ema50_h1_aligne": 1,
-   "ema200_h1_aligne": 1,
-   "inter_aligne": 1,
-   "inter_contre": 0,
-   "biais_macro_aligne": 0,
-   "gamma_confluence": 0,
-   "achat": 1,
-   "zone_flip": 0
-  },
-  "obstacles": [
-   {
-    "p": 81.05,
-    "n": "supply H1",
-    "zone": 1,
-    "majeur": true
-   },
-   {
-    "p": 81.88,
-    "n": "supply H1",
-    "zone": 1,
-    "majeur": true
-   },
-   {
-    "p": 83.41,
-    "n": "supply H4",
-    "zone": 1,
-    "majeur": true
-   },
-   {
-    "p": 81.18,
-    "n": "PDH"
-   },
-   {
-    "p": 80.83,
-    "n": "PDL"
-   },
-   {
-    "p": 81.67,
-    "n": "PWH"
-   },
-   {
-    "p": 81.38,
-    "n": "AH"
-   },
-   {
-    "p": 80.59,
-    "n": "AL"
-   },
-   {
-    "p": 80.58,
-    "n": "EQL"
-   },
-   {
-    "p": 80.76,
-    "n": "supply M15",
-    "zone": 1,
-    "majeur": false
-   },
-   {
-    "p": 81.19,
-    "n": "supply M15",
-    "zone": 1,
-    "majeur": false
-   }
-  ],
-  "annonces": [],
-  "fin_veille": 1797850800000,
-  "eurusd": 1.0686
- },
- {
   "cle": "EURUSD|-1|1.06785",
   "t": 1797841524139,
   "symbole": "EURUSD",
@@ -698,5 +606,85 @@
   "annonces": [],
   "fin_veille": 1798012800000,
   "eurusd": 1.06952
+ },
+ {
+  "cle": "BTCUSD|1|46914",
+  "t": 1798009824766,
+  "symbole": "BTCUSD",
+  "sens": "ACHAT",
+  "zone": [
+   46914,
+   47274
+  ],
+  "stop": 46859,
+  "epic": "BTCUSD",
+  "etoiles": 4,
+  "variables": {
+   "vpin_eleve": 0,
+   "flux_aligne": 1,
+   "flux_contre": 0,
+   "zone_h4": 0,
+   "zone_h1_h4": 0,
+   "zone_fraiche": 0,
+   "zone_fvg": 0,
+   "zone_fib": 1,
+   "htf_aligne": 1,
+   "htf_contre": 0,
+   "ema50_h1_aligne": 1,
+   "ema200_h1_aligne": 1,
+   "inter_aligne": 1,
+   "inter_contre": 0,
+   "biais_macro_aligne": 0,
+   "gamma_confluence": 0,
+   "achat": 1,
+   "zone_flip": 1
+  },
+  "obstacles": [
+   {
+    "p": 47445,
+    "n": "supply H4",
+    "zone": 1,
+    "majeur": true
+   },
+   {
+    "p": 50641,
+    "n": "supply H1",
+    "zone": 1,
+    "majeur": true
+   },
+   {
+    "p": 51064,
+    "n": "supply H1",
+    "zone": 1,
+    "majeur": true
+   },
+   {
+    "p": 49542,
+    "n": "PDH"
+   },
+   {
+    "p": 47970,
+    "n": "PWH"
+   },
+   {
+    "p": 48101,
+    "n": "AH"
+   },
+   {
+    "p": 47893,
+    "n": "mur gamma R1"
+   },
+   {
+    "p": 50000,
+    "n": "mur gamma R2"
+   },
+   {
+    "p": 52000,
+    "n": "mur gamma R3"
+   }
+  ],
+  "annonces": [],
+  "fin_veille": 1798023600000,
+  "eurusd": 1.06803
  }
 ]
