@@ -621,5 +621,32 @@
    "frais_nuit": 0
   },
   "ferme": true
+ },
+ {
+  "cle": "XAUUSD|-1|3594.66",
+  "signal_t": 1798045789961,
+  "t": 1798045797810,
+  "symbole": "XAUUSD",
+  "sens": "VENTE",
+  "broker": "capital",
+  "compte": "334380963688952094",
+  "epic": "GOLD",
+  "entree_prevue": 3594.73,
+  "prix": 3595.27,
+  "stop": 3612.57,
+  "stop_signal": 3612.57,
+  "tp": 3387.08,
+  "taille": 6.7,
+  "dealId": "00000000-7cdf-31c0-04a3-f5b70055311e",
+  "dealReference": "o_b8f965d1-388c-4a18-981d-82e97c1846fb",
+  "garanti": true,
+  "dealIdTP1": "00000000-7cdf-31dc-04a3-f5b70055311e",
+  "tailleTP1": 1.67,
+  "dealIdTP2": null,
+  "tailleTP2": 0,
+  "risque": 115.71,
+  "devise": "USD",
+  "solde": 49203.91,
+  "notes": []
  }
 ]

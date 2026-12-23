@@ -265,5 +265,37 @@
   "risque_usd": 125,
   "risque_pct": 0.25,
   "solde": 50000
+ },
+ {
+  "compte": 50002094,
+  "nom": "Upcomers OR DAX",
+  "gestion_compte": "1R25",
+  "cle": "XAUUSD|-1|3594.66",
+  "signal_t": 1798045789961,
+  "t": 1798045802535,
+  "symbole": "XAUUSD",
+  "sens": "VENTE",
+  "symbole_ct": "XAUUSD",
+  "symbolId": 41,
+  "entree": 3594.73,
+  "stop": 3612.57,
+  "label": "SDO-1798045789961",
+  "legs": [
+   {
+    "positionId": 849187,
+    "volume": 600,
+    "role": "reste",
+    "prix": 3595.34
+   },
+   {
+    "positionId": 849188,
+    "volume": 100,
+    "role": "tp1",
+    "prix": 3595.41
+   }
+  ],
+  "risque_usd": 126.85,
+  "risque_pct": 0.25,
+  "solde": 50738.1
  }
 ]
