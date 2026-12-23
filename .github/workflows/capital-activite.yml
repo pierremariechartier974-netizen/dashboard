@@ -1,0 +1,20 @@
+name: Activité Capital.com d'un compte (lecture seule)
+on:
+  workflow_dispatch:
+    inputs:
+      compte: { description: "id du compte Capital.com" }
+      heures: { default: "12" }
+jobs:
+  a:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - env:
+          CAPITAL_API_KEY: ${{ secrets.CAPITAL_API_KEY }}
+          CAPITAL_IDENTIFIER: ${{ secrets.CAPITAL_IDENTIFIER }}
+          CAPITAL_API_PASSWORD: ${{ secrets.CAPITAL_API_PASSWORD }}
+          CAPITAL_ACCOUNT_ID: ${{ inputs.compte }}
+          HEURES: ${{ inputs.heures }}
+        run: node verif/capital_activite.js
