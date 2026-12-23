@@ -1,5 +1,5 @@
 {
- "le": 1798023024650,
+ "le": 1798023324381,
  "fenetre": "kill zone de Londres",
  "setups": true,
  "actifs": {
@@ -7,7 +7,7 @@
   "EURUSD": "demand H1 touchée, CHoCH M5 pas encore validé ; supply H1 touchée, CHoCH M5 pas encore validé",
   "GER40": "CHoCH M5 trop ancien (plus de 30 min) ; aucune supply touchée",
   "BTCUSD": "demand H1 touchée, CHoCH M5 pas encore validé ; aucune supply touchée",
-  "USOIL": "aucune supply touchée ; setup achat écarté par les règles apprises : pas de : Zone dans l'OTE Fibonacci 61,8–78,6 %"
+  "USOIL": "CHoCH effacé ; aucune supply touchée"
  },
  "sources": {
   "BTCUSD": "Capital.com",
@@ -35,7 +35,7 @@
   },
   "XAUUSD": {
    "source": "Alpine (recalées sur Capital.com)",
-   "ecart": 0.05
+   "ecart": 0.06
   }
  },
  "stats": {
