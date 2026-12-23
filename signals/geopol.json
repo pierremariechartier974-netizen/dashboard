@@ -1,37 +1,37 @@
 {
- "le": 1798025481032,
+ "le": 1798028184754,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 1.08,
+   "pic_couverture": 1.19,
    "reference": "7 j",
-   "titres_6h": 19,
-   "titres_24h": 100,
-   "escalade": 17,
-   "apaisement": 3,
-   "ton": 0.41,
+   "titres_6h": 21,
+   "titres_24h": 99,
+   "escalade": 16,
+   "apaisement": 2,
+   "ton": 0.44,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Trump Signals No Immediate Plan to Strike Iran, Oil Prices Retreat and US Stock Futures Surge - BigGo Finance",
+     "source": "BigGo Finance",
+     "date": "Wed, 23 Dec 2026 11:55:00 GMT"
+    },
+    {
+     "titre": "Two \"violating\" oil tankers explode after hitting mines in Hormuz Strait: IRGC - The Financial Express",
+     "source": "The Financial Express",
+     "date": "Wed, 23 Dec 2026 11:51:39 GMT"
+    },
+    {
+     "titre": "Oil falls after Trump denies more Iran attack plans - Semafor",
+     "source": "Semafor",
+     "date": "Wed, 23 Dec 2026 11:41:00 GMT"
+    },
     {
      "titre": "Russia’s Novak: There is global oil shortage due to Hormuz problems - FXStreet",
      "source": "FXStreet",
      "date": "Wed, 23 Dec 2026 10:12:10 GMT"
-    },
-    {
-     "titre": "Iran Reports Another Oil Tanker Ablaze Near the Strait of Hormuz - Crude Oil Prices Today | OilPrice.com",
-     "source": "Crude Oil Prices Today | OilPrice.com",
-     "date": "Wed, 23 Dec 2026 10:00:00 GMT"
-    },
-    {
-     "titre": "Kpler analyst expects Gulf oil exports to keep recovering after Hormuz shutdown - Digg",
-     "source": "Digg",
-     "date": "Wed, 23 Dec 2026 09:48:13 GMT"
-    },
-    {
-     "titre": "Oil prices fall after Trump says no immediate plan on Iran - Reuters",
-     "source": "Reuters",
-     "date": "Wed, 23 Dec 2026 09:29:31 GMT"
     }
    ],
    "source": "Google News"
@@ -53,48 +53,69 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 1.76,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 57,
+   "titres_24h": 90,
+   "escalade": 59,
+   "apaisement": 35,
+   "ton": 0.33,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Russian strikes across Ukraine kill at least 10 hours before Christmas ceasefire - CBS News",
+     "source": "CBS News",
+     "date": "Wed, 23 Dec 2026 12:13:10 GMT"
+    },
+    {
+     "titre": "Ukraine war latest: Several killed as Russian missiles hit Kyiv, Zaporizhzhia ahead of Christmas ceasefire - Latest news from Azerbaijan",
+     "source": "Latest news from Azerbaijan",
+     "date": "Wed, 23 Dec 2026 12:11:15 GMT"
+    },
+    {
+     "titre": "Lithuania to require Russian and Belarusian performers, athletes to publicly condemn war against Ukraine - Hromadske",
+     "source": "Hromadske",
+     "date": "Wed, 23 Dec 2026 12:11:00 GMT"
+    },
+    {
+     "titre": "Ukraine's war budget still lacks tens of billions for 2027. IMF releases $1.6 billion, and its new conditions start with taxes - Euromaidan Press",
+     "source": "Euromaidan Press",
+     "date": "Wed, 23 Dec 2026 12:09:34 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "GER40": {
    "nom": "DAX",
    "niveau": "élevé",
-   "pic_couverture": 2.15,
+   "pic_couverture": 2.36,
    "reference": "7 j",
-   "titres_6h": 22,
-   "titres_24h": 58,
+   "titres_6h": 24,
+   "titres_24h": 59,
    "escalade": 15,
-   "apaisement": 3,
-   "ton": 0.41,
+   "apaisement": 4,
+   "ton": 0.34,
    "sens_probable": -1,
    "titres": [
+    {
+     "titre": "China signals support for 'fair deal' to end Russia's war against Ukraine - RBC-Ukraine",
+     "source": "RBC-Ukraine",
+     "date": "Wed, 23 Dec 2026 12:05:07 GMT"
+    },
+    {
+     "titre": "European markets enter 2027 amid political, economic uncertainties - Anadolu Ajansı",
+     "source": "Anadolu Ajansı",
+     "date": "Wed, 23 Dec 2026 11:24:28 GMT"
+    },
     {
      "titre": "Intelligence Exposes Russia’s State-Funded Propaganda Network - Oj - Odessa Journal",
      "source": "Odessa Journal",
      "date": "Wed, 23 Dec 2026 11:02:52 GMT"
     },
     {
-     "titre": "Poland Orders 46 Sajna Radars to Strengthen Its Air Defence - Oj - Odessa Journal",
-     "source": "Odessa Journal",
-     "date": "Wed, 23 Dec 2026 10:42:41 GMT"
-    },
-    {
-     "titre": "Europe Outlook 2027 - A Year of Consequence - The Dark Side Of The Boom",
-     "source": "The Dark Side Of The Boom",
-     "date": "Wed, 23 Dec 2026 10:30:46 GMT"
-    },
-    {
-     "titre": "Ukraine - Forests, Steppes, Fauna - Britannica",
+     "titre": "European Union - Eurozone, Debt Crisis, Stability - Britannica",
      "source": "Britannica",
-     "date": "Wed, 23 Dec 2026 09:58:35 GMT"
+     "date": "Wed, 23 Dec 2026 10:59:46 GMT"
     }
    ],
    "source": "Google News"
@@ -102,59 +123,76 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.1,
+   "pic_couverture": 1.11,
    "reference": "7 j",
    "titres_6h": 27,
-   "titres_24h": 95,
-   "escalade": 9,
+   "titres_24h": 96,
+   "escalade": 10,
    "apaisement": 1,
-   "ton": 0.2,
+   "ton": 0.21,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "BSP, SEC launch VASP-CASP crypto framework - The Paypers",
+     "source": "The Paypers",
+     "date": "Wed, 23 Dec 2026 11:57:36 GMT"
+    },
+    {
+     "titre": "Turkish crypto exchange Paribu loses $13.6 million in hack, vows to cover all losses - Crypto News",
+     "source": "Crypto News",
+     "date": "Wed, 23 Dec 2026 11:53:38 GMT"
+    },
+    {
+     "titre": "Simplify US Equity PLUS Bitcoin Strategy ETF declares monthly distribution of $0.1000 - TradingView",
+     "source": "TradingView",
+     "date": "Wed, 23 Dec 2026 11:48:35 GMT"
+    },
     {
      "titre": "US Crypto Tax Withholding Rules: 24% Rate in 2027 - Bitcoin Foundation",
      "source": "Bitcoin Foundation",
      "date": "Wed, 23 Dec 2026 11:13:24 GMT"
-    },
-    {
-     "titre": "China draft widens crypto mining to cover rig production, sales and repairs - Cryptopolitan",
-     "source": "Cryptopolitan",
-     "date": "Wed, 23 Dec 2026 11:12:19 GMT"
-    },
-    {
-     "titre": "Where will Bitcoin end 2026? - FXStreet",
-     "source": "FXStreet",
-     "date": "Wed, 23 Dec 2026 10:55:38 GMT"
-    },
-    {
-     "titre": "XRP ETF Down 82% From Its Peak, Plans 1-for-10 Reverse Split - Bitcoin News",
-     "source": "Bitcoin News",
-     "date": "Wed, 23 Dec 2026 10:39:39 GMT"
     }
    ],
    "source": "Google News"
   },
   "AUDUSD": {
    "nom": "AUD/USD",
-   "niveau": "normal",
-   "pic_couverture": 0.0,
+   "niveau": "extrême",
+   "pic_couverture": 3.29,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
-   "sens_probable": 0,
-   "titres": [],
+   "titres_6h": 31,
+   "titres_24h": 78,
+   "escalade": 44,
+   "apaisement": 2,
+   "ton": 0.81,
+   "sens_probable": -1,
+   "titres": [
+    {
+     "titre": "Trump warns China chip curbs could force trade war, hinting at veto - Axios",
+     "source": "Axios",
+     "date": "Wed, 23 Dec 2026 12:10:19 GMT"
+    },
+    {
+     "titre": "US-China Trade Escalation Threats Fly Into the Holidays - Bloomberg.com",
+     "source": "Bloomberg.com",
+     "date": "Wed, 23 Dec 2026 12:00:01 GMT"
+    },
+    {
+     "titre": "EU challenges Chinese dairy tariffs affecting Arla Foods - Scandasia",
+     "source": "Scandasia",
+     "date": "Wed, 23 Dec 2026 11:57:51 GMT"
+    },
+    {
+     "titre": "EU takes China to World Trade Organization over dairy tariffs - DairyReporter.com",
+     "source": "DairyReporter.com",
+     "date": "Wed, 23 Dec 2026 11:57:08 GMT"
+    }
+   ],
    "source": "Google News"
   }
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797421211461,
-    "c6": 13
-   },
    {
     "t": 1797423669573,
     "c6": 11
@@ -1110,13 +1148,13 @@
    {
     "t": 1798025481032,
     "c6": 19
+   },
+   {
+    "t": 1798028184754,
+    "c6": 21
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797421211461,
-    "c6": 17
-   },
    {
     "t": 1797423669573,
     "c6": 18
@@ -2072,13 +2110,13 @@
    {
     "t": 1798025481032,
     "c6": 0
+   },
+   {
+    "t": 1798028184754,
+    "c6": 0
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797421211461,
-    "c6": 35
-   },
    {
     "t": 1797423669573,
     "c6": 35
@@ -3034,13 +3072,13 @@
    {
     "t": 1798025481032,
     "c6": 0
+   },
+   {
+    "t": 1798028184754,
+    "c6": 57
    }
   ],
   "GER40": [
-   {
-    "t": 1797421211461,
-    "c6": 12
-   },
    {
     "t": 1797423669573,
     "c6": 15
@@ -3996,13 +4034,13 @@
    {
     "t": 1798025481032,
     "c6": 22
+   },
+   {
+    "t": 1798028184754,
+    "c6": 24
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797421211461,
-    "c6": 37
-   },
    {
     "t": 1797423669573,
     "c6": 30
@@ -4958,13 +4996,13 @@
    {
     "t": 1798025481032,
     "c6": 27
+   },
+   {
+    "t": 1798028184754,
+    "c6": 27
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797421211461,
-    "c6": 0
-   },
    {
     "t": 1797423669573,
     "c6": 6
@@ -5920,6 +5958,10 @@
    {
     "t": 1798025481032,
     "c6": 0
+   },
+   {
+    "t": 1798028184754,
+    "c6": 31
    }
   ]
  }
