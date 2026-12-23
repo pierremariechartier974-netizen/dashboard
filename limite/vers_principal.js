@@ -21,7 +21,7 @@ function verifier(S, H) { /* renvoie une raison de refus, ou null */
   if (!VP.actif) return 'désactivé';
   /* règle des 2R minimum (comme l'entrée confirmée) : pas d'ordre si une zone opposée majeure se trouve avant 2R */
   const dir = S.sens === 'ACHAT' ? 1 : -1, R = Math.abs(S.entree - S.stop), ob = (S.obstacles || []).find(o => o.zone && o.majeur !== false && (o.p - S.entree) * dir > 0 && Math.abs(o.p - S.entree) < 2 * R);
-  if (ob) return `${ob.n || 'zone opposée'} à ${ob.p} avant 2R`;
+  if (ob) { S._obstacle = ob; return `${ob.n || 'zone opposée'} à ${ob.p} avant 2R`; }
   const zO = H.filter(x => x.statut !== 'clos' && x.symbole === S.symbole && x.sens === S.sens && Array.isArray(x.zone) && x.zone[0] <= S.zone[1] && x.zone[1] >= S.zone[0]);
   if (zO.length >= 2) return 'déjà 2 trades ouverts sur cette zone';
   const RO = H.filter(x => x.statut !== 'clos' && !(x.etapes >= 1)).reduce((a, x) => a + (x.risque_facteur || 1), 0), MAXO = lireJ(path.join('signals', 'rules.json'), {}).risque_ouvert_max_pct || 3;
@@ -44,7 +44,15 @@ function publier(msg) {
 (async () => {
   const S = JSON.parse(process.env.SIG_LIMITE || '{}'); if (!S.symbole) return;
   const nm = `${S.symbole} ${S.sens}`, H = historique(), why = verifier(S, H);
-  if (why) { await tg(`🎯 Ordre limite ${nm} : pas d'ordre sur les comptes principaux (${why}).`); return; }
+  if (why) {
+    /* 23/12 (Pierre) : refus pour obstacle avant 2R sur un actif de la reprise (or) → le trade est confié à la reprise après obstacle du scan
+       (si l'obstacle est touché puis que le prix revient à l'entrée en 24 h sans toucher le stop : entrée sur les comptes cTrader, mêmes filtres) */
+    const RO = lireJ(path.join('signals', 'rules.json'), {}).reprise_obstacle || {};
+    let rep = false;
+    if (S._obstacle && (RO.actifs || []).includes(S.symbole)) try { const { rec } = construire(S);
+      Object.assign(rec, { statut: 'non pris (obstacle avant 2R)', obstacle_test: { p: S._obstacle.p, n: S._obstacle.n }, reprise_limite: true });
+      fs.mkdirSync(path.join('signals', 'confirmes'), { recursive: true }); fs.writeFileSync(path.join('signals', 'confirmes', String(rec.cle).replace(/[^A-Za-z0-9._-]+/g, '_') + '_' + rec.t + '.json'), JSON.stringify(rec, null, 1)); rep = true; publier(`${S.symbole} ${S.sens} (reprise)`); } catch (e) { }
+    await tg(`🎯 Ordre limite ${nm} : pas d'ordre sur les comptes principaux (${why}).${rep ? `\n🔁 Reprise surveillée : si l'obstacle est touché puis que le prix revient à ${S.entree} dans les 24 h sans toucher le stop, entrée sur Alpine et Upcomers (${String(S.risque_facteur).replace('.', ',')} %).` : ''}`); return; }
   const { rec, plan } = construire(S), lignes = [];
   if ((VP.demo || []).includes(S.symbole)) try { const EX = require('../executor.js'); if (EX.CONF.actif) { const r = await EX.execute(rec, plan); lignes.push(`${r.ok ? '✅' : '⏸️'} démo « Account » : ${r.msg}`); } } catch (e) { lignes.push(`⚠️ démo « Account » : ${e.message}`); }
   if ((VP.alpine || []).includes(S.symbole) || (EXE.comptes_ctrader || []).some(a => a.actif !== false && (a.limite || []).includes(S.symbole))) try { const CTX = require('../ctrader_comptes.js'); if (CTX.pret()) lignes.push(...await CTX.executer(rec, plan)); } catch (e) { lignes.push(`⚠️ comptes cTrader : ${e.message}`); }

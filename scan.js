@@ -261,7 +261,7 @@ async function repriseObstacle(msgs, CTX) {
            et pas de reprise si contre-tendance, trade d'origine déjà jugé risqué (lot réduit), risque géopolitique élevé, annonce forte proche */
         const V = h.variables || {}, GA = GEO[h.symbole], NW = newsFor(h.symbole), raisons = [];
         if (V.htf_contre || V.ema200_h1_aligne === 0 || h.contre) raisons.push('contre-tendance');
-        if ((h.risque_facteur ?? 1) < 1) raisons.push('trade d\'origine à risque réduit');
+        if ((h.risque_facteur ?? 1) < 1 && !h.reprise_limite) raisons.push('trade d\'origine à risque réduit'); /* un ordre limite est à risque réduit par construction */
         if (GA && ['élevé', 'extrême'].includes(GA.niveau)) raisons.push(`risque géopolitique ${GA.niveau}`);
         if (NW.lock || (NW.next && NW.next.t - now < 60 * 6e4)) raisons.push(`annonce ${(NW.lock || NW.next).cur} ${(NW.lock || NW.next).title || ''} proche`);
         if (raisons.length) { h.reprise = 'écartée : ' + raisons.join(', '); msgs.push(`🔁 Reprise après obstacle · ${CFG[h.symbole] ? CFG[h.symbole].name : h.symbole} ${h.sens} : retour sur l'entrée ${fmt(h.entree, A.decimales)}, mais pas de reprise (${raisons.join(', ')}).`); break; }
