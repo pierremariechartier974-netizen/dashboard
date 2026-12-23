@@ -1,18 +1,28 @@
 {
- "le": 1798043185966,
+ "le": 1798045883964,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 1.58,
+   "pic_couverture": 1.68,
    "reference": "7 j",
-   "titres_6h": 28,
+   "titres_6h": 30,
    "titres_24h": 98,
-   "escalade": 27,
-   "apaisement": 7,
+   "escalade": 28,
+   "apaisement": 9,
    "ton": 0.32,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Egypt Says Three Nationals Safe After Oil Tanker Attack off Basra - Sada Elbalad English",
+     "source": "Sada Elbalad English",
+     "date": "Wed, 23 Dec 2026 17:05:30 GMT"
+    },
+    {
+     "titre": "Iran Says Three More Oil Tankers Hit Naval Mines in Hormuz - Caspian Post",
+     "source": "Caspian Post",
+     "date": "Wed, 23 Dec 2026 16:28:39 GMT"
+    },
     {
      "titre": "Strait of Hormuz by the Numbers: Oil, Shipping, and Military Risk - The Defense Post",
      "source": "The Defense Post",
@@ -22,16 +32,6 @@
      "titre": "How the U.S. Blockade Has Crushed Iran’s Oil Exports - The New York Times",
      "source": "The New York Times",
      "date": "Wed, 23 Dec 2026 15:43:28 GMT"
-    },
-    {
-     "titre": "Iran's new oil minister wins record backing as war, blockade squeeze revenues - Amwaj.media",
-     "source": "Amwaj.media",
-     "date": "Wed, 23 Dec 2026 15:35:48 GMT"
-    },
-    {
-     "titre": "Crude Slumps as Trump Signals No Immediate Strike on Iran - TradingPedia",
-     "source": "TradingPedia",
-     "date": "Wed, 23 Dec 2026 15:07:15 GMT"
     }
    ],
    "source": "Google News"
@@ -39,19 +39,24 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "élevé",
-   "pic_couverture": 2.45,
+   "pic_couverture": 2.55,
    "reference": "7 j",
-   "titres_6h": 21,
-   "titres_24h": 54,
-   "escalade": 18,
-   "apaisement": 3,
-   "ton": 0.47,
+   "titres_6h": 22,
+   "titres_24h": 56,
+   "escalade": 19,
+   "apaisement": 4,
+   "ton": 0.41,
    "sens_probable": 1,
    "titres": [
     {
-     "titre": "U.S. Crude Oil Inventories Unexpectedly Edge Modestly Higher - Nasdaq",
-     "source": "Nasdaq",
-     "date": "Wed, 23 Dec 2026 15:37:00 GMT"
+     "titre": "A year of volatility - The Financial Express",
+     "source": "The Financial Express",
+     "date": "Wed, 23 Dec 2026 16:23:14 GMT"
+    },
+    {
+     "titre": "SMX: Rising Production Costs Are Turning Plastic Recycling Into a Business Necessity - TradingView",
+     "source": "TradingView",
+     "date": "Wed, 23 Dec 2026 16:00:00 GMT"
     },
     {
      "titre": "Politics and geopolitics of the Iran War - Atlantic Council",
@@ -59,14 +64,9 @@
      "date": "Wed, 23 Dec 2026 15:00:00 GMT"
     },
     {
-     "titre": "Myanmar leader declares 36-hour Christmas ceasefire - NST Online",
-     "source": "NST Online",
-     "date": "Wed, 23 Dec 2026 14:42:20 GMT"
-    },
-    {
-     "titre": "A new wave of military escalation in the Middle East: airstrikes in Afghanistan and tanker explosions near Iran - Українські Національні Новини (УНН)",
-     "source": "Українські Національні Новини (УНН)",
-     "date": "Wed, 23 Dec 2026 14:15:06 GMT"
+     "titre": "Russia pounds Ukraine ahead of scheduled Christmas ceasefire - Aaj English TV",
+     "source": "Aaj English TV",
+     "date": "Wed, 23 Dec 2026 14:50:40 GMT"
     }
    ],
    "source": "Google News"
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "élevé",
-   "pic_couverture": 1.93,
+   "pic_couverture": 1.9,
    "reference": "7 j",
-   "titres_6h": 62,
-   "titres_24h": 79,
-   "escalade": 51,
-   "apaisement": 31,
-   "ton": 0.27,
+   "titres_6h": 61,
+   "titres_24h": 78,
+   "escalade": 46,
+   "apaisement": 28,
+   "ton": 0.26,
    "sens_probable": -1,
    "titres": [
     {
-     "titre": "Christmas ceasefire to begin at 11:01 p.m. Kyiv time as Russia's mass attack continues - The Kyiv Independent",
-     "source": "The Kyiv Independent",
-     "date": "Wed, 23 Dec 2026 16:20:36 GMT"
+     "titre": "Russia strikes Ukraine ahead of Christmas ceasefire. What happened to Donald Trump’s promise of peace? - Open Magazine",
+     "source": "Open Magazine",
+     "date": "Wed, 23 Dec 2026 17:01:25 GMT"
     },
     {
-     "titre": "Russia Ukraine War - chronicleonline.com",
-     "source": "chronicleonline.com",
-     "date": "Wed, 23 Dec 2026 16:16:33 GMT"
+     "titre": "Cheaper gas for Europe or more money for Russia's war? Ukrainian energy expert weighs Trump envoy Jared Kushner's plan to restart transit through Ukraine - Euromaidan Press",
+     "source": "Euromaidan Press",
+     "date": "Wed, 23 Dec 2026 16:49:57 GMT"
     },
     {
-     "titre": "Map Shows Arctic Military Bases Amid Canada and Russia Tensions - Newsweek",
-     "source": "Newsweek",
-     "date": "Wed, 23 Dec 2026 16:16:00 GMT"
+     "titre": "Russia kills at least 19 in Ukraine hours before Christmas ceasefire begins - WXLV",
+     "source": "WXLV",
+     "date": "Wed, 23 Dec 2026 16:45:49 GMT"
     },
     {
-     "titre": "How the War in Ukraine Changed in 2026, in Seven Charts - Council on Foreign Relations",
-     "source": "Council on Foreign Relations",
-     "date": "Wed, 23 Dec 2026 16:12:32 GMT"
+     "titre": "Andrey Kurkov, writer: ‘In Ukraine, literature is therapy, motivation, documentation and counterpropaganda’ - EL PAÍS English",
+     "source": "EL PAÍS English",
+     "date": "Wed, 23 Dec 2026 16:43:59 GMT"
     }
    ],
    "source": "Google News"
@@ -109,34 +109,34 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "élevé",
-   "pic_couverture": 2.9,
+   "pic_couverture": 2.39,
    "reference": "7 j",
-   "titres_6h": 29,
+   "titres_6h": 24,
    "titres_24h": 66,
-   "escalade": 21,
-   "apaisement": 7,
-   "ton": 0.27,
+   "escalade": 22,
+   "apaisement": 6,
+   "ton": 0.31,
    "sens_probable": -1,
    "titres": [
+    {
+     "titre": "War on Iran could reshape global energy trade for 25 years, IEA warns - Howl.link",
+     "source": "Howl.link",
+     "date": "Wed, 23 Dec 2026 16:55:50 GMT"
+    },
+    {
+     "titre": "One in Five Russians Expects to Be Worse Off Financially in 2027, Poll Finds - UNITED24 Media",
+     "source": "UNITED24 Media",
+     "date": "Wed, 23 Dec 2026 16:54:41 GMT"
+    },
     {
      "titre": "Ukrainian metallurgy is on the brink of extinction due to Russian strikes – Bloomberg - Українські Національні Новини (УНН)",
      "source": "Українські Національні Новини (УНН)",
      "date": "Wed, 23 Dec 2026 16:01:30 GMT"
     },
     {
-     "titre": "EU: Commission proposes new Energy Security Package, Pierre-Noé Milcamps - Linklaters",
-     "source": "Linklaters",
-     "date": "Wed, 23 Dec 2026 15:16:37 GMT"
-    },
-    {
-     "titre": "Russia, China, and the Iran War - Atlantic Council",
-     "source": "Atlantic Council",
-     "date": "Wed, 23 Dec 2026 15:00:00 GMT"
-    },
-    {
-     "titre": "“We have not allowed our country to be dragged into the trap of becoming a party to conflicts” - AK PARTİ",
-     "source": "AK PARTİ",
-     "date": "Wed, 23 Dec 2026 14:48:30 GMT"
+     "titre": "Russian missile attacks on Ukraine kill at least 19 people, hours before Christmas ceasefire - CBC",
+     "source": "CBC",
+     "date": "Wed, 23 Dec 2026 15:34:47 GMT"
     }
    ],
    "source": "Google News"
@@ -144,34 +144,34 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.22,
+   "pic_couverture": 1.18,
    "reference": "7 j",
-   "titres_6h": 29,
+   "titres_6h": 28,
    "titres_24h": 98,
    "escalade": 14,
-   "apaisement": 1,
-   "ton": 0.21,
+   "apaisement": 0,
+   "ton": 0.24,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Proshares Ultra Bitcoin ETF declares monthly distribution of $0.0158 - TradingView",
+     "source": "TradingView",
+     "date": "Wed, 23 Dec 2026 16:56:40 GMT"
+    },
+    {
+     "titre": "Wall Street Launched Nearly 200 Crypto ETFs Since 2021, Most Hold Little Money - Briefs Finance",
+     "source": "Briefs Finance",
+     "date": "Wed, 23 Dec 2026 16:46:00 GMT"
+    },
+    {
+     "titre": "Bitcoin Confronts $9 Billion in Expiring Deribit Options on Christmas as BTC ETF Outflows Near $8 Billion - TipRanks",
+     "source": "TipRanks",
+     "date": "Wed, 23 Dec 2026 16:29:00 GMT"
+    },
     {
      "titre": "Zelensky signs Ukraine crypto tax law: 18% on gains from July 2027 - Cryptonews",
      "source": "Cryptonews",
      "date": "Wed, 23 Dec 2026 16:20:14 GMT"
-    },
-    {
-     "titre": "ProShares to Halt Trading in Crypto ETFs BETE and BETH - WEEX",
-     "source": "WEEX",
-     "date": "Wed, 23 Dec 2026 16:01:26 GMT"
-    },
-    {
-     "titre": "About two-thirds of US crypto ETFs may earn under $300,000 in fees, Bloomberg reports - Crypto Briefing",
-     "source": "Crypto Briefing",
-     "date": "Wed, 23 Dec 2026 16:00:46 GMT"
-    },
-    {
-     "titre": "China Proposes Wider Definition of Crypto Mining That Covers Rig Production, Sales and Repairs - Bitcoin Magazine",
-     "source": "Bitcoin Magazine",
-     "date": "Wed, 23 Dec 2026 16:00:00 GMT"
     }
    ],
    "source": "Google News"
@@ -179,34 +179,34 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "extrême",
-   "pic_couverture": 4.63,
+   "pic_couverture": 4.17,
    "reference": "7 j",
-   "titres_6h": 44,
-   "titres_24h": 92,
-   "escalade": 60,
+   "titres_6h": 40,
+   "titres_24h": 95,
+   "escalade": 61,
    "apaisement": 1,
-   "ton": 0.87,
+   "ton": 0.88,
    "sens_probable": -1,
    "titres": [
     {
-     "titre": "Trump Warns Chip Export Bill Could Trigger China Trade War - cwibc.co.id",
-     "source": "cwibc.co.id",
-     "date": "Wed, 23 Dec 2026 15:47:03 GMT"
+     "titre": "Rare-earth stocks surge as China weighs banning critical-mineral exports, threatening new U.S. trade war - MarketWatch",
+     "source": "MarketWatch",
+     "date": "Wed, 23 Dec 2026 16:59:00 GMT"
     },
     {
-     "titre": "Trump Warns China Chip Curbs Could Force Trade War - Political Wire",
-     "source": "Political Wire",
-     "date": "Wed, 23 Dec 2026 15:45:36 GMT"
+     "titre": "US-China trade war back on? - Barchart.com",
+     "source": "Barchart.com",
+     "date": "Wed, 23 Dec 2026 16:31:26 GMT"
     },
     {
-     "titre": "Trump Warns China Chip Export Curbs Could Spark Trade War - Lokmarg",
-     "source": "Lokmarg",
-     "date": "Wed, 23 Dec 2026 15:42:26 GMT"
+     "titre": "Global investors grow more bullish on China, fret tech disruptions, Teneo survey shows - Reuters",
+     "source": "Reuters",
+     "date": "Wed, 23 Dec 2026 16:02:14 GMT"
     },
     {
-     "titre": "Trump Signals Opposition To AI Chips Bill, Warns Of China Trade War - Investor's Business Daily",
-     "source": "Investor's Business Daily",
-     "date": "Wed, 23 Dec 2026 15:39:00 GMT"
+     "titre": "Can the US and China preserve their fragile truce as tensions and rivalries persist in 2027? - DW.com",
+     "source": "DW.com",
+     "date": "Wed, 23 Dec 2026 15:47:36 GMT"
     }
    ],
    "source": "Google News"
@@ -214,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797439871651,
-    "c6": 11
-   },
    {
     "t": 1797442566267,
     "c6": 20
@@ -1173,13 +1169,13 @@
    {
     "t": 1798043185966,
     "c6": 28
+   },
+   {
+    "t": 1798045883964,
+    "c6": 30
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797439871651,
-    "c6": 0
-   },
    {
     "t": 1797442566267,
     "c6": 7
@@ -2135,13 +2131,13 @@
    {
     "t": 1798043185966,
     "c6": 21
+   },
+   {
+    "t": 1798045883964,
+    "c6": 22
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797439871651,
-    "c6": 38
-   },
    {
     "t": 1797442566267,
     "c6": 44
@@ -3097,13 +3093,13 @@
    {
     "t": 1798043185966,
     "c6": 62
+   },
+   {
+    "t": 1798045883964,
+    "c6": 61
    }
   ],
   "GER40": [
-   {
-    "t": 1797439871651,
-    "c6": 11
-   },
    {
     "t": 1797442566267,
     "c6": 13
@@ -4059,13 +4055,13 @@
    {
     "t": 1798043185966,
     "c6": 29
+   },
+   {
+    "t": 1798045883964,
+    "c6": 24
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797439871651,
-    "c6": 35
-   },
    {
     "t": 1797442566267,
     "c6": 35
@@ -5021,13 +5017,13 @@
    {
     "t": 1798043185966,
     "c6": 29
+   },
+   {
+    "t": 1798045883964,
+    "c6": 28
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797439871651,
-    "c6": 9
-   },
    {
     "t": 1797442566267,
     "c6": 6
@@ -5983,6 +5979,10 @@
    {
     "t": 1798043185966,
     "c6": 44
+   },
+   {
+    "t": 1798045883964,
+    "c6": 40
    }
   ]
  }
