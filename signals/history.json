@@ -4769,7 +4769,7 @@
    }
   ],
   "risque_facteur": 0.25,
-  "statut": "ouvert",
+  "statut": "clos",
   "etapes": 2,
   "stop_initial": 25910.5,
   "tp1_pris": true,
@@ -4788,6 +4788,10 @@
   ],
   "stop_courant": 26201.699999999997,
   "nouveau_stop": 26201.699999999997,
-  "tp1_annonce": true
+  "tp1_annonce": true,
+  "retournement": true,
+  "issue": "retournement : rejet M15 confirmé sur la zone H1 26 370,6–26 440,6, position fermée",
+  "r": 1.91,
+  "clos_le": 1798042528037
  }
 ]

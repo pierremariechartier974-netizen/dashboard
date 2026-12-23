@@ -1,5 +1,5 @@
 {
- "le": 1798042224338,
+ "le": 1798042528037,
  "fenetre": "session de New York",
  "setups": true,
  "actifs": {
@@ -7,7 +7,7 @@
   "EURUSD": "aucune demand touchée ; supply H1 touchée, CHoCH M5 pas encore validé",
   "GER40": "aucune demand touchée ; supply H1 touchée, CHoCH M5 pas encore validé",
   "BTCUSD": "demand H4 touchée, CHoCH M5 pas encore validé ; aucune supply touchée",
-  "USOIL": "demand H1 touchée, CHoCH M5 pas encore validé ; CHoCH M5 trop ancien (plus de 30 min)"
+  "USOIL": "demand H1 touchée, CHoCH M5 pas encore validé ; supply H1 touchée, CHoCH M5 pas encore validé"
  },
  "sources": {
   "BTCUSD": "Capital.com",
@@ -27,7 +27,7 @@
   },
   "GER40": {
    "source": "Alpine (recalées sur Capital.com)",
-   "ecart": -0.1
+   "ecart": -0.2
   },
   "USOIL": {
    "source": "Capital.com",
@@ -40,8 +40,8 @@
  },
  "stats": {
   "signaux": 35,
-  "clos": 34,
-  "gagnants": 14,
-  "r_total": 1.07
+  "clos": 35,
+  "gagnants": 15,
+  "r_total": 2.98
  }
 }
