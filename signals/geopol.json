@@ -1,37 +1,37 @@
 {
- "le": 1798017378852,
+ "le": 1798020076496,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 1.02,
+   "pic_couverture": 1.3,
    "reference": "7 j",
-   "titres_6h": 18,
+   "titres_6h": 23,
    "titres_24h": 100,
-   "escalade": 15,
-   "apaisement": 1,
-   "ton": 0.47,
+   "escalade": 16,
+   "apaisement": 2,
+   "ton": 0.42,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Kpler analyst expects Gulf oil exports to keep recovering after Hormuz shutdown - Digg",
+     "source": "Digg",
+     "date": "Wed, 23 Dec 2026 09:48:13 GMT"
+    },
+    {
+     "titre": "Oil prices fall after Trump says no immediate plan on Iran - Reuters",
+     "source": "Reuters",
+     "date": "Wed, 23 Dec 2026 09:29:31 GMT"
+    },
     {
      "titre": "From oil blockade to military threats: Why US-Cuba tensions are escalating - Latest news from Azerbaijan",
      "source": "Latest news from Azerbaijan",
      "date": "Wed, 23 Dec 2026 09:01:42 GMT"
     },
     {
-     "titre": "Iran says 2 oil tankers exploded after hitting sea mines in Strait of Hormuz - Anadolu Ajansı",
-     "source": "Anadolu Ajansı",
-     "date": "Wed, 23 Dec 2026 08:44:04 GMT"
-    },
-    {
-     "titre": "Watch Trump Says No Immediate Iran Strike Plan as Tanker Attacks Push Oil Higher - Bloomberg",
-     "source": "Bloomberg",
-     "date": "Wed, 23 Dec 2026 08:17:07 GMT"
-    },
-    {
-     "titre": "Oil dips 2% after Trump rules out Iran attack plans - Breakingthenews.net",
-     "source": "Breakingthenews.net",
-     "date": "Wed, 23 Dec 2026 08:11:00 GMT"
+     "titre": "Oil Prices Jump Over 3% as Middle East Attacks Escalate - TradingKey",
+     "source": "TradingKey",
+     "date": "Wed, 23 Dec 2026 08:48:45 GMT"
     }
    ],
    "source": "Google News"
@@ -39,15 +39,20 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.03,
+   "pic_couverture": 0.8,
    "reference": "7 j",
-   "titres_6h": 9,
-   "titres_24h": 50,
-   "escalade": 7,
+   "titres_6h": 7,
+   "titres_24h": 51,
+   "escalade": 6,
    "apaisement": 0,
-   "ton": 0.35,
+   "ton": 0.32,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Europe’s normative Zeitenwende: a geopolitical paradox - European Consortium for Political Research",
+     "source": "European Consortium for Political Research",
+     "date": "Wed, 23 Dec 2026 09:42:48 GMT"
+    },
     {
      "titre": "Malaysia set to recover payments for cancelled naval missile procurement - NST Online",
      "source": "NST Online",
@@ -62,11 +67,6 @@
      "titre": "SCMP warns Indonesia risks inheriting Turkey's geopolitical troubles if it buys S-400s - ssbulten.com.tr",
      "source": "ssbulten.com.tr",
      "date": "Wed, 23 Dec 2026 06:11:33 GMT"
-    },
-    {
-     "titre": "Gold muted as markets await US inflation data - Ammon News",
-     "source": "Ammon News",
-     "date": "Wed, 23 Dec 2026 05:39:48 GMT"
     }
    ],
    "source": "Google News"
@@ -74,50 +74,39 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.44,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 47,
-   "titres_24h": 90,
-   "escalade": 43,
-   "apaisement": 22,
-   "ton": 0.36,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Russia Fires 30 Missiles at Kyiv, Zaporizhzhia Just Before Christmas Ceasefire - Forth.News",
-     "source": "Forth.News",
-     "date": "Wed, 23 Dec 2026 09:10:14 GMT"
-    },
-    {
-     "titre": "Russia launches heavy missile attack on Ukraine hours before Christmas ceasefire - Yahoo",
-     "source": "Yahoo",
-     "date": "Wed, 23 Dec 2026 09:05:58 GMT"
-    },
-    {
-     "titre": "What Is Multinational Force Ukraine, Europe’s Postwar Reassurance Force? - The Defense Post",
-     "source": "The Defense Post",
-     "date": "Wed, 23 Dec 2026 09:04:42 GMT"
-    },
-    {
-     "titre": "Danger posed by Russia will intensify in 2027, European governments say - The Washington Post",
-     "source": "The Washington Post",
-     "date": "Wed, 23 Dec 2026 09:01:32 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 1.36,
+   "pic_couverture": 1.26,
    "reference": "7 j",
-   "titres_6h": 14,
+   "titres_6h": 13,
    "titres_24h": 57,
    "escalade": 12,
    "apaisement": 1,
    "ton": 0.58,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Albania’s Political Crisis Reaches Washington as U.S. Lawmakers Call for Sanctions and a Political Transition - Tirana Times",
+     "source": "Tirana Times",
+     "date": "Wed, 23 Dec 2026 09:22:07 GMT"
+    },
+    {
+     "titre": "Iran's War Has Given Russia a Financial Lifeline. That Doesn't Make Moscow and Beijing Its Bodyguards. - Vocal",
+     "source": "Vocal",
+     "date": "Wed, 23 Dec 2026 08:52:14 GMT"
+    },
     {
      "titre": "Energy Exec Warns of ‘All-Day’ Blackout in Kyiv After Russia’s Pre-Christmas Strikes - Kyiv Post",
      "source": "Kyiv Post",
@@ -127,16 +116,6 @@
      "titre": "US-Cuba crisis: Is Trump preparing to force political change in Havana? - International - World - Ahram Online",
      "source": "Ahram Online",
      "date": "Wed, 23 Dec 2026 08:38:39 GMT"
-    },
-    {
-     "titre": "Iran war has created a 'new energy world,' IEA chief says - Türkiye Today",
-     "source": "Türkiye Today",
-     "date": "Wed, 23 Dec 2026 08:37:32 GMT"
-    },
-    {
-     "titre": "U.S. ramps up planning for potential military strikes in Cuba — NYT - The New Voice of Ukraine",
-     "source": "The New Voice of Ukraine",
-     "date": "Wed, 23 Dec 2026 08:25:00 GMT"
     }
    ],
    "source": "Google News"
@@ -144,38 +123,76 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 1.02,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 25,
+   "titres_24h": 97,
+   "escalade": 10,
+   "apaisement": 1,
+   "ton": 0.22,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Hyperliquid ETFs Haven't Seen a Buying Streak Like This Since Launch Season - BeInCrypto",
+     "source": "BeInCrypto",
+     "date": "Wed, 23 Dec 2026 09:23:08 GMT"
+    },
+    {
+     "titre": "China Tightens Crypto Mining Curbs, Moves to Ban Mining Machine Production - bloomingbit",
+     "source": "bloomingbit",
+     "date": "Wed, 23 Dec 2026 09:19:48 GMT"
+    },
+    {
+     "titre": "Bitcoin ETFs Extend Outflow Streak as Investors Withdraw $77 Million - Coinpaper",
+     "source": "Coinpaper",
+     "date": "Wed, 23 Dec 2026 09:11:07 GMT"
+    },
+    {
+     "titre": "China proposes extending crypto mining ban to include equipment production - Crypto Briefing",
+     "source": "Crypto Briefing",
+     "date": "Wed, 23 Dec 2026 09:09:59 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "AUDUSD": {
    "nom": "AUD/USD",
-   "niveau": "normal",
-   "pic_couverture": 0.0,
+   "niveau": "élevé",
+   "pic_couverture": 2.36,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
-   "sens_probable": 0,
-   "titres": [],
+   "titres_6h": 22,
+   "titres_24h": 62,
+   "escalade": 29,
+   "apaisement": 2,
+   "ton": 0.77,
+   "sens_probable": -1,
+   "titres": [
+    {
+     "titre": "Trump warns China chip export curbs could trigger trade war - NewsBytes",
+     "source": "NewsBytes",
+     "date": "Wed, 23 Dec 2026 09:56:44 GMT"
+    },
+    {
+     "titre": "Trump Says AI Chips Export Control Bill Could Trigger 'Large-Scale Trade War' - Yahoo News Singapore",
+     "source": "Yahoo News Singapore",
+     "date": "Wed, 23 Dec 2026 09:46:46 GMT"
+    },
+    {
+     "titre": "Global investors grow more bullish on China, fret tech disruptions, Teneo survey shows - Reuters",
+     "source": "Reuters",
+     "date": "Wed, 23 Dec 2026 09:34:13 GMT"
+    },
+    {
+     "titre": "Trump says US should sell China Nvidia chips below Blackwell, warns bill could spark trade war - Crypto Briefing",
+     "source": "Crypto Briefing",
+     "date": "Wed, 23 Dec 2026 09:33:46 GMT"
+    }
+   ],
    "source": "Google News"
   }
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797413170865,
-    "c6": 13
-   },
    {
     "t": 1797415865645,
     "c6": 13
@@ -1131,13 +1148,13 @@
    {
     "t": 1798017378852,
     "c6": 18
+   },
+   {
+    "t": 1798020076496,
+    "c6": 23
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797413170865,
-    "c6": 11
-   },
    {
     "t": 1797415865645,
     "c6": 14
@@ -2093,13 +2110,13 @@
    {
     "t": 1798017378852,
     "c6": 9
+   },
+   {
+    "t": 1798020076496,
+    "c6": 7
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797413170865,
-    "c6": 0
-   },
    {
     "t": 1797415865645,
     "c6": 34
@@ -3055,13 +3072,13 @@
    {
     "t": 1798017378852,
     "c6": 47
+   },
+   {
+    "t": 1798020076496,
+    "c6": 0
    }
   ],
   "GER40": [
-   {
-    "t": 1797413170865,
-    "c6": 9
-   },
    {
     "t": 1797415865645,
     "c6": 14
@@ -4017,13 +4034,13 @@
    {
     "t": 1798017378852,
     "c6": 14
+   },
+   {
+    "t": 1798020076496,
+    "c6": 13
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797413170865,
-    "c6": 0
-   },
    {
     "t": 1797415865645,
     "c6": 23
@@ -4979,13 +4996,13 @@
    {
     "t": 1798017378852,
     "c6": 0
+   },
+   {
+    "t": 1798020076496,
+    "c6": 25
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797413170865,
-    "c6": 12
-   },
    {
     "t": 1797415865645,
     "c6": 9
@@ -5941,6 +5958,10 @@
    {
     "t": 1798017378852,
     "c6": 0
+   },
+   {
+    "t": 1798020076496,
+    "c6": 22
    }
   ]
  }
