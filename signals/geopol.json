@@ -1,37 +1,37 @@
 {
- "le": 1798059380800,
+ "le": 1798060446113,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 1.59,
+   "pic_couverture": 1.54,
    "reference": "7 j",
-   "titres_6h": 28,
+   "titres_6h": 27,
    "titres_24h": 98,
    "escalade": 36,
-   "apaisement": 7,
-   "ton": 0.39,
+   "apaisement": 6,
+   "ton": 0.42,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Global FX Market Summary - Sticky Inflation, Rare-Earth Payback, and Hormuz Oil: Markets on a Knife-Edge- 23 December 2026 - FinanceFeeds",
+     "source": "FinanceFeeds",
+     "date": "Wed, 23 Dec 2026 21:03:38 GMT"
+    },
+    {
+     "titre": "Sanctions now cover a fifth of global crude tanker capacity - Splash247",
+     "source": "Splash247",
+     "date": "Wed, 23 Dec 2026 20:58:06 GMT"
+    },
     {
      "titre": "Drones attack three oil tankers near Basra — Cyprus Mail - UA.NEWS",
      "source": "UA.NEWS",
      "date": "Wed, 23 Dec 2026 20:37:20 GMT"
     },
     {
-     "titre": "Shafaq News..Egyptian sailors appeal for evacuation after drone attack on oil tanker off Iraq - شفق نيوز",
-     "source": "شفق نيوز",
-     "date": "Wed, 23 Dec 2026 20:19:53 GMT"
-    },
-    {
-     "titre": "Two more oil tankers catch fire after hitting sea mines in Strait of Hormuz: IRGC Navy - PressTV",
-     "source": "PressTV",
-     "date": "Wed, 23 Dec 2026 20:07:22 GMT"
-    },
-    {
-     "titre": "Oil Slides as Trump Rules Out Immediate Iran Strike; Stronger Dollar, Inventory Build Add Pressure - BigGo Finance",
-     "source": "BigGo Finance",
-     "date": "Wed, 23 Dec 2026 19:35:00 GMT"
+     "titre": "Oil prices settle 3% lower after Trump rules out immediate military action against Iran - Reuters",
+     "source": "Reuters",
+     "date": "Wed, 23 Dec 2026 20:20:57 GMT"
     }
    ],
    "source": "Google News"
@@ -39,13 +39,13 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.39,
+   "pic_couverture": 1.04,
    "reference": "7 j",
-   "titres_6h": 12,
-   "titres_24h": 52,
-   "escalade": 17,
-   "apaisement": 6,
-   "ton": 0.32,
+   "titres_6h": 9,
+   "titres_24h": 46,
+   "escalade": 16,
+   "apaisement": 5,
+   "ton": 0.41,
    "sens_probable": 0,
    "titres": [
     {
@@ -59,14 +59,14 @@
      "date": "Wed, 23 Dec 2026 19:29:33 GMT"
     },
     {
+     "titre": "Pinpointing the Middlemen Who Keep Sudan’s War Machine Running - The Washington Institute",
+     "source": "The Washington Institute",
+     "date": "Wed, 23 Dec 2026 18:38:27 GMT"
+    },
+    {
      "titre": "‘It was a normal life. Then the war started’ - displaced Ukrainians mark another Christmas in Inverness - Inverness Courier",
      "source": "Inverness Courier",
      "date": "Wed, 23 Dec 2026 18:00:00 GMT"
-    },
-    {
-     "titre": "Gold price falls as US rate-hike bets persist despite soft inflation data - Mining.com",
-     "source": "Mining.com",
-     "date": "Wed, 23 Dec 2026 17:29:45 GMT"
     }
    ],
    "source": "Google News"
@@ -74,15 +74,25 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.36,
+   "pic_couverture": 1.33,
    "reference": "7 j",
-   "titres_6h": 44,
+   "titres_6h": 43,
    "titres_24h": 72,
    "escalade": 48,
-   "apaisement": 30,
-   "ton": 0.27,
+   "apaisement": 31,
+   "ton": 0.25,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Christmas ceasefire between Russia, Ukraine goes into effect - Anadolu Ajansı",
+     "source": "Anadolu Ajansı",
+     "date": "Wed, 23 Dec 2026 21:10:42 GMT"
+    },
+    {
+     "titre": "Russia Launches Missiles and Drones at Ukraine Hours Before Christmas Ceasefire, Killing 17 - Kyiv Post",
+     "source": "Kyiv Post",
+     "date": "Wed, 23 Dec 2026 21:01:24 GMT"
+    },
     {
      "titre": "Russian strikes kill at least 7 in Kyiv hours before Christmas ceasefire - Al Jazeera",
      "source": "Al Jazeera",
@@ -92,16 +102,6 @@
      "titre": "NATO Military Committee chair calls lessons from Ukraine war a luxury for Alliance - UkrMedia News",
      "source": "UkrMedia News",
      "date": "Wed, 23 Dec 2026 20:43:33 GMT"
-    },
-    {
-     "titre": "AGI Sioux Falls rebuilds equipment lost in Ukraine war - Brownfield Ag News",
-     "source": "Brownfield Ag News",
-     "date": "Wed, 23 Dec 2026 20:26:24 GMT"
-    },
-    {
-     "titre": "SpaceX says it capped Starlink use in Ukraine to curb drone warfare - Anadolu Ajansı",
-     "source": "Anadolu Ajansı",
-     "date": "Wed, 23 Dec 2026 20:25:14 GMT"
     }
    ],
    "source": "Google News"
@@ -109,19 +109,19 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 1.37,
+   "pic_couverture": 1.27,
    "reference": "7 j",
-   "titres_6h": 14,
+   "titres_6h": 13,
    "titres_24h": 64,
-   "escalade": 16,
-   "apaisement": 6,
-   "ton": 0.24,
+   "escalade": 15,
+   "apaisement": 7,
+   "ton": 0.19,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Russia Reaffirms Importance of Adjusting Sanctions Against Yemen - Foreign Ministry - www.nampa.org",
-     "source": "www.nampa.org",
-     "date": "Wed, 23 Dec 2026 20:00:10 GMT"
+     "titre": "UN approves Catherine Pollard as caretaker secretary-general after failing to choose a new leader - Boston Herald",
+     "source": "Boston Herald",
+     "date": "Wed, 23 Dec 2026 21:01:01 GMT"
     },
     {
      "titre": "IEA chief Birol warns 2027 could bring deeper global energy crisis - TRT World",
@@ -144,15 +144,25 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.09,
+   "pic_couverture": 1.13,
    "reference": "7 j",
-   "titres_6h": 26,
+   "titres_6h": 27,
    "titres_24h": 98,
-   "escalade": 11,
+   "escalade": 13,
    "apaisement": 0,
-   "ton": 0.2,
+   "ton": 0.23,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Two-thirds of crypto ETFs earn less than it costs to run them - TheStreet",
+     "source": "TheStreet",
+     "date": "Wed, 23 Dec 2026 21:00:00 GMT"
+    },
+    {
+     "titre": "Cryptocurrency Regulation in Ukraine: Law Signed, Paribu to Compensate Losses After Hack - CoinSpot.io",
+     "source": "CoinSpot.io",
+     "date": "Wed, 23 Dec 2026 20:29:22 GMT"
+    },
     {
      "titre": "Bitcoin Slumps 50% This Year as War, Regulatory Uncertainty and Quantum-Computing Threats Deliver Triple Blow - bloomingbit",
      "source": "bloomingbit",
@@ -162,16 +172,6 @@
      "titre": "Crypto ETF Fees Concentrated in Two Funds - Briefs Finance",
      "source": "Briefs Finance",
      "date": "Wed, 23 Dec 2026 20:16:00 GMT"
-    },
-    {
-     "titre": "Bitcoin trades near $47K as US inflation fuels rate hike expectations - Cryptonews.net",
-     "source": "Cryptonews.net",
-     "date": "Wed, 23 Dec 2026 20:04:54 GMT"
-    },
-    {
-     "titre": "US, UK and EU issued a record 73 crypto-linked sanctions in 2026, TRM Labs says - Crypto Briefing",
-     "source": "Crypto Briefing",
-     "date": "Wed, 23 Dec 2026 19:43:56 GMT"
     }
    ],
    "source": "Google News"
@@ -179,13 +179,13 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "élevé",
-   "pic_couverture": 2.77,
+   "pic_couverture": 2.17,
    "reference": "7 j",
-   "titres_6h": 28,
-   "titres_24h": 97,
-   "escalade": 64,
-   "apaisement": 1,
-   "ton": 0.88,
+   "titres_6h": 22,
+   "titres_24h": 96,
+   "escalade": 63,
+   "apaisement": 2,
+   "ton": 0.86,
    "sens_probable": -1,
    "titres": [
     {
@@ -204,8 +204,8 @@
      "date": "Wed, 23 Dec 2026 19:20:22 GMT"
     },
     {
-     "titre": "Trump May Veto AI Chip Bill Over China Trade War Fears - Yahoo News Canada",
-     "source": "Yahoo News Canada",
+     "titre": "Trump May Veto AI Chip Bill Over China Trade War Fears - Newsweek",
+     "source": "Newsweek",
      "date": "Wed, 23 Dec 2026 18:44:12 GMT"
     }
    ],
@@ -214,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797454740406,
-    "c6": 27
-   },
    {
     "t": 1797457272061,
     "c6": 27
@@ -1173,13 +1169,13 @@
    {
     "t": 1798059380800,
     "c6": 28
+   },
+   {
+    "t": 1798060446113,
+    "c6": 27
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797454740406,
-    "c6": 11
-   },
    {
     "t": 1797457272061,
     "c6": 13
@@ -2135,13 +2131,13 @@
    {
     "t": 1798059380800,
     "c6": 12
+   },
+   {
+    "t": 1798060446113,
+    "c6": 9
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797454740406,
-    "c6": 27
-   },
    {
     "t": 1797457272061,
     "c6": 28
@@ -3097,13 +3093,13 @@
    {
     "t": 1798059380800,
     "c6": 44
+   },
+   {
+    "t": 1798060446113,
+    "c6": 43
    }
   ],
   "GER40": [
-   {
-    "t": 1797454740406,
-    "c6": 9
-   },
    {
     "t": 1797457272061,
     "c6": 9
@@ -4059,13 +4055,13 @@
    {
     "t": 1798059380800,
     "c6": 14
+   },
+   {
+    "t": 1798060446113,
+    "c6": 13
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797454740406,
-    "c6": 35
-   },
    {
     "t": 1797457272061,
     "c6": 31
@@ -5021,13 +5017,13 @@
    {
     "t": 1798059380800,
     "c6": 26
+   },
+   {
+    "t": 1798060446113,
+    "c6": 27
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797454740406,
-    "c6": 3
-   },
    {
     "t": 1797457272061,
     "c6": 4
@@ -5983,6 +5979,10 @@
    {
     "t": 1798059380800,
     "c6": 28
+   },
+   {
+    "t": 1798060446113,
+    "c6": 22
    }
   ]
  }
