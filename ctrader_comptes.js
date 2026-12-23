@@ -80,7 +80,9 @@ async function executerCompte(A, sig, plan, now) {
     const SP = (A.stop_plafond || {})[sig.symbole];
     if (SP && dist > SP.naturel_max) return { ok: false, msg: `stop naturel ${dist.toFixed(0)} trop large (max ${SP.naturel_max} sur ce compte)` };
     if (SP && dist > SP.max) dist = SP.max;
-    let risquePct = Math.min(A.risque_pct * (sig.risque_facteur || 1), A.max_risque_trade_pct || 99), risque = solde * risquePct / 100;
+    /* 23/12 (Pierre) : risque propre aux ordres limites sur certains comptes / actifs (ex. DAX sur OR DAX à 0,5 % pour permettre la prise partielle) */
+    const LR = sig.limite && A.limite_risque_pct ? A.limite_risque_pct[sig.symbole] : null;
+    let risquePct = Math.min(LR != null ? LR : A.risque_pct * (sig.risque_facteur || 1), A.max_risque_trade_pct || 99), risque = solde * risquePct / 100;
     /* limites de perte : perte du jour + risque déjà ouvert + ce trade ; perte maximale (fixe ou suiveuse) */
     const ouvert = risqueOuvert(A, pos);
     const perteJour = (e.debut - solde) + ouvert + risque, limJour = (e.debut || solde) * A.perte_max_jour_pct / 100;

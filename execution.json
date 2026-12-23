@@ -158,7 +158,11 @@
      "GECEUR"
     ]
    },
-   "_regles": "21/12 (Pierre) : challenge Upcomers 1-step Horizon 50 k, perte max STATIQUE (plancher fixe 47 000 $), 3 %/jour, objectif 9 % ; stratégie classique du bot (même entrées et même gestion 1R25 qu'Alpine), ordres limites au bord de la zone sur les actifs du compte (0,25 %), comme convenu le 19/12 avec les démos « Test OR DAX » ; pas d'Asie pour le DAX et le BTC (règle générale), spreads Upcomers mesurés le 21/12"
+   "_regles": "21/12 (Pierre) : challenge Upcomers 1-step Horizon 50 k, perte max STATIQUE (plancher fixe 47 000 $), 3 %/jour, objectif 9 % ; stratégie classique du bot (même entrées et même gestion 1R25 qu'Alpine), ordres limites au bord de la zone sur les actifs du compte (0,25 %), comme convenu le 19/12 avec les démos « Test OR DAX » ; pas d'Asie pour le DAX et le BTC (règle générale), spreads Upcomers mesurés le 21/12",
+   "limite_risque_pct": {
+    "GER40": 0.5
+   },
+   "_limite_risque": "23/12 (Pierre) : ordres limites DAX à 0,5 % sur OR DAX (à 0,25 % : 2 lots, prise partielle TP1 impossible avec le minimum de 1 lot GECEUR)"
   }
  ],
  "intraday_olinvest": {
