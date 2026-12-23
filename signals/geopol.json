@@ -1,37 +1,37 @@
 {
- "le": 1798056695244,
+ "le": 1798059380800,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 1.52,
+   "pic_couverture": 1.59,
    "reference": "7 j",
-   "titres_6h": 27,
+   "titres_6h": 28,
    "titres_24h": 98,
-   "escalade": 34,
-   "apaisement": 8,
-   "ton": 0.36,
+   "escalade": 36,
+   "apaisement": 7,
+   "ton": 0.39,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Drones attack three oil tankers near Basra — Cyprus Mail - UA.NEWS",
+     "source": "UA.NEWS",
+     "date": "Wed, 23 Dec 2026 20:37:20 GMT"
+    },
+    {
+     "titre": "Shafaq News..Egyptian sailors appeal for evacuation after drone attack on oil tanker off Iraq - شفق نيوز",
+     "source": "شفق نيوز",
+     "date": "Wed, 23 Dec 2026 20:19:53 GMT"
+    },
+    {
+     "titre": "Two more oil tankers catch fire after hitting sea mines in Strait of Hormuz: IRGC Navy - PressTV",
+     "source": "PressTV",
+     "date": "Wed, 23 Dec 2026 20:07:22 GMT"
+    },
     {
      "titre": "Oil Slides as Trump Rules Out Immediate Iran Strike; Stronger Dollar, Inventory Build Add Pressure - BigGo Finance",
      "source": "BigGo Finance",
      "date": "Wed, 23 Dec 2026 19:35:00 GMT"
-    },
-    {
-     "titre": "Today in History January 2 | 1974, Arab Oil Embargo, Energy Crisis, National Speed Limit, & United States - Britannica",
-     "source": "Britannica",
-     "date": "Wed, 23 Dec 2026 19:31:28 GMT"
-    },
-    {
-     "titre": "Fourth oil tanker explodes in Strait of Hormuz - Breakingthenews.net",
-     "source": "Breakingthenews.net",
-     "date": "Wed, 23 Dec 2026 18:24:00 GMT"
-    },
-    {
-     "titre": "Oil price falls after Trump says no immediate plans for strikes on Iran - The Guardian",
-     "source": "The Guardian",
-     "date": "Wed, 23 Dec 2026 18:20:00 GMT"
     }
    ],
    "source": "Google News"
@@ -39,13 +39,13 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.4,
+   "pic_couverture": 1.39,
    "reference": "7 j",
    "titres_6h": 12,
-   "titres_24h": 49,
-   "escalade": 15,
-   "apaisement": 5,
-   "ton": 0.33,
+   "titres_24h": 52,
+   "escalade": 17,
+   "apaisement": 6,
+   "ton": 0.32,
    "sens_probable": 0,
    "titres": [
     {
@@ -74,54 +74,54 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.15,
+   "pic_couverture": 1.36,
    "reference": "7 j",
-   "titres_6h": 37,
-   "titres_24h": 65,
-   "escalade": 43,
-   "apaisement": 28,
-   "ton": 0.25,
+   "titres_6h": 44,
+   "titres_24h": 72,
+   "escalade": 48,
+   "apaisement": 30,
+   "ton": 0.27,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Ukraine ready to extend ceasefire past holidays, Zelenskiy tells Axios - Reuters",
-     "source": "Reuters",
-     "date": "Wed, 23 Dec 2026 19:51:44 GMT"
+     "titre": "Russian strikes kill at least 7 in Kyiv hours before Christmas ceasefire - Al Jazeera",
+     "source": "Al Jazeera",
+     "date": "Wed, 23 Dec 2026 20:48:45 GMT"
     },
     {
-     "titre": "Southeast Asians lured into Russia's Ukraine war by fake job offers - Nikkei Asia",
-     "source": "Nikkei Asia",
-     "date": "Wed, 23 Dec 2026 19:34:00 GMT"
+     "titre": "NATO Military Committee chair calls lessons from Ukraine war a luxury for Alliance - UkrMedia News",
+     "source": "UkrMedia News",
+     "date": "Wed, 23 Dec 2026 20:43:33 GMT"
     },
     {
-     "titre": "Ukraine's drone chief on record Russian losses, isolating Crimea, and the future of war - The Kyiv Independent",
-     "source": "The Kyiv Independent",
-     "date": "Wed, 23 Dec 2026 19:30:50 GMT"
+     "titre": "AGI Sioux Falls rebuilds equipment lost in Ukraine war - Brownfield Ag News",
+     "source": "Brownfield Ag News",
+     "date": "Wed, 23 Dec 2026 20:26:24 GMT"
     },
     {
-     "titre": "Russia Attacks Ukraine Ahead of Christmas Truce - The New York Times",
-     "source": "The New York Times",
-     "date": "Wed, 23 Dec 2026 18:59:06 GMT"
+     "titre": "SpaceX says it capped Starlink use in Ukraine to curb drone warfare - Anadolu Ajansı",
+     "source": "Anadolu Ajansı",
+     "date": "Wed, 23 Dec 2026 20:25:14 GMT"
     }
    ],
    "source": "Google News"
   },
   "GER40": {
    "nom": "DAX",
-   "niveau": "élevé",
-   "pic_couverture": 1.98,
+   "niveau": "normal",
+   "pic_couverture": 1.37,
    "reference": "7 j",
-   "titres_6h": 20,
+   "titres_6h": 14,
    "titres_24h": 64,
-   "escalade": 19,
+   "escalade": 16,
    "apaisement": 6,
-   "ton": 0.27,
-   "sens_probable": -1,
+   "ton": 0.24,
+   "sens_probable": 0,
    "titres": [
     {
-     "titre": "Houthi siege, attacks displace thousands in Yemen's Taiz - Anadolu Ajansı",
-     "source": "Anadolu Ajansı",
-     "date": "Wed, 23 Dec 2026 19:53:28 GMT"
+     "titre": "Russia Reaffirms Importance of Adjusting Sanctions Against Yemen - Foreign Ministry - www.nampa.org",
+     "source": "www.nampa.org",
+     "date": "Wed, 23 Dec 2026 20:00:10 GMT"
     },
     {
      "titre": "IEA chief Birol warns 2027 could bring deeper global energy crisis - TRT World",
@@ -148,11 +148,21 @@
    "reference": "7 j",
    "titres_6h": 26,
    "titres_24h": 98,
-   "escalade": 10,
+   "escalade": 11,
    "apaisement": 0,
-   "ton": 0.19,
+   "ton": 0.2,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Bitcoin Slumps 50% This Year as War, Regulatory Uncertainty and Quantum-Computing Threats Deliver Triple Blow - bloomingbit",
+     "source": "bloomingbit",
+     "date": "Wed, 23 Dec 2026 20:27:35 GMT"
+    },
+    {
+     "titre": "Crypto ETF Fees Concentrated in Two Funds - Briefs Finance",
+     "source": "Briefs Finance",
+     "date": "Wed, 23 Dec 2026 20:16:00 GMT"
+    },
     {
      "titre": "Bitcoin trades near $47K as US inflation fuels rate hike expectations - Cryptonews.net",
      "source": "Cryptonews.net",
@@ -162,16 +172,6 @@
      "titre": "US, UK and EU issued a record 73 crypto-linked sanctions in 2026, TRM Labs says - Crypto Briefing",
      "source": "Crypto Briefing",
      "date": "Wed, 23 Dec 2026 19:43:56 GMT"
-    },
-    {
-     "titre": "Cryptocurrencies: Bitcoin Holds Under $50K - ETF Database",
-     "source": "ETF Database",
-     "date": "Wed, 23 Dec 2026 19:31:01 GMT"
-    },
-    {
-     "titre": "SEC, CFTC face mounting political headwinds as they reshape crypto, prediction markets regulation - The Block",
-     "source": "The Block",
-     "date": "Wed, 23 Dec 2026 19:31:00 GMT"
     }
    ],
    "source": "Google News"
@@ -179,34 +179,34 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "élevé",
-   "pic_couverture": 2.92,
+   "pic_couverture": 2.77,
    "reference": "7 j",
-   "titres_6h": 29,
-   "titres_24h": 96,
-   "escalade": 62,
+   "titres_6h": 28,
+   "titres_24h": 97,
+   "escalade": 64,
    "apaisement": 1,
-   "ton": 0.87,
+   "ton": 0.88,
    "sens_probable": -1,
    "titres": [
+    {
+     "titre": "Trump is considering using his veto against chip restrictions on China, fearing a wider trade war - صوت الإمارات",
+     "source": "صوت الإمارات",
+     "date": "Wed, 23 Dec 2026 20:31:26 GMT"
+    },
+    {
+     "titre": "Super Micro Rises 4% as Trump Warns Chip Export Bill Risks “A Serious Trade War” - TIKR.com",
+     "source": "TIKR.com",
+     "date": "Wed, 23 Dec 2026 20:23:08 GMT"
+    },
     {
      "titre": "\"'Could Trigger a Large-Scale Trade War'... Trump Hints at Veto of Semiconductor Export Control Bill\" - 아시아경제",
      "source": "아시아경제",
      "date": "Wed, 23 Dec 2026 19:20:22 GMT"
     },
     {
-     "titre": "Trump clashes with Congress again over chip controls, warns of trade war - International Business Times",
-     "source": "International Business Times",
-     "date": "Wed, 23 Dec 2026 18:37:55 GMT"
-    },
-    {
-     "titre": "Trump signals doubts over chip curbs as China weighs retaliation, warns bill could ‘cause a large-scale trade war’ | Hindustan Times - Hindustan Times",
-     "source": "Hindustan Times",
-     "date": "Wed, 23 Dec 2026 17:39:06 GMT"
-    },
-    {
-     "titre": "Trump: Tighter AI chip export controls on China will cause ‘trade war’ or ‘worse’ - MS NOW",
-     "source": "MS NOW",
-     "date": "Wed, 23 Dec 2026 17:31:24 GMT"
+     "titre": "Trump May Veto AI Chip Bill Over China Trade War Fears - Yahoo News Canada",
+     "source": "Yahoo News Canada",
+     "date": "Wed, 23 Dec 2026 18:44:12 GMT"
     }
    ],
    "source": "Google News"
@@ -214,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797453373184,
-    "c6": 26
-   },
    {
     "t": 1797454740406,
     "c6": 27
@@ -1173,13 +1169,13 @@
    {
     "t": 1798056695244,
     "c6": 27
+   },
+   {
+    "t": 1798059380800,
+    "c6": 28
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797453373184,
-    "c6": 13
-   },
    {
     "t": 1797454740406,
     "c6": 11
@@ -2135,13 +2131,13 @@
    {
     "t": 1798056695244,
     "c6": 12
+   },
+   {
+    "t": 1798059380800,
+    "c6": 12
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797453373184,
-    "c6": 31
-   },
    {
     "t": 1797454740406,
     "c6": 27
@@ -3097,13 +3093,13 @@
    {
     "t": 1798056695244,
     "c6": 37
+   },
+   {
+    "t": 1798059380800,
+    "c6": 44
    }
   ],
   "GER40": [
-   {
-    "t": 1797453373184,
-    "c6": 8
-   },
    {
     "t": 1797454740406,
     "c6": 9
@@ -4059,13 +4055,13 @@
    {
     "t": 1798056695244,
     "c6": 20
+   },
+   {
+    "t": 1798059380800,
+    "c6": 14
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797453373184,
-    "c6": 25
-   },
    {
     "t": 1797454740406,
     "c6": 35
@@ -5021,13 +5017,13 @@
    {
     "t": 1798056695244,
     "c6": 26
+   },
+   {
+    "t": 1798059380800,
+    "c6": 26
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797453373184,
-    "c6": 3
-   },
    {
     "t": 1797454740406,
     "c6": 3
@@ -5983,6 +5979,10 @@
    {
     "t": 1798056695244,
     "c6": 29
+   },
+   {
+    "t": 1798059380800,
+    "c6": 28
    }
   ]
  }
