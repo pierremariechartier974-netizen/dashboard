@@ -1,11 +1,11 @@
 {
- "le": 1797988223665,
+ "le": 1797988523759,
  "fenetre": "session asiatique",
  "setups": true,
  "actifs": {
   "XAUUSD": "demand H4 touchée, CHoCH M5 pas encore validé ; aucune supply touchée",
   "EURUSD": "aucune demand touchée ; aucune supply touchée",
-  "GER40": "CHoCH M5 trop ancien (plus de 30 min) ; supply H1 touchée, CHoCH M5 pas encore validé",
+  "GER40": "aucune demand touchée ; supply H1 touchée, CHoCH M5 pas encore validé",
   "BTCUSD": "demand H1 touchée, CHoCH M5 pas encore validé ; aucune supply touchée",
   "USOIL": "aucune demand touchée ; aucune supply touchée"
  },
@@ -27,7 +27,7 @@
   },
   "GER40": {
    "source": "Alpine (recalées sur Capital.com)",
-   "ecart": 1.3
+   "ecart": 0.4
   },
   "USOIL": {
    "source": "Capital.com",
@@ -35,7 +35,7 @@
   },
   "XAUUSD": {
    "source": "Alpine (recalées sur Capital.com)",
-   "ecart": 0.11
+   "ecart": 0.09
   }
  },
  "stats": {
