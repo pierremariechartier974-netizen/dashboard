@@ -1,5 +1,5 @@
 {
- "le": 1798016423748,
+ "le": 1798016725723,
  "fenetre": "kill zone de Londres",
  "setups": true,
  "actifs": {
@@ -7,7 +7,7 @@
   "EURUSD": "stop trop large (entrée tardive) ; aucune supply touchée",
   "GER40": "aucune demand touchée ; supply H4 touchée, CHoCH M5 pas encore validé",
   "BTCUSD": "demand H1 touchée, CHoCH M5 pas encore validé ; supply H4 touchée, CHoCH M5 pas encore validé",
-  "USOIL": "aucune demand touchée ; aucune supply touchée"
+  "USOIL": "demand H4 touchée, CHoCH M5 pas encore validé ; aucune supply touchée"
  },
  "sources": {
   "BTCUSD": "Capital.com",
@@ -40,8 +40,8 @@
  },
  "stats": {
   "signaux": 35,
-  "clos": 32,
-  "gagnants": 13,
-  "r_total": 0.82
+  "clos": 34,
+  "gagnants": 14,
+  "r_total": 1.07
  }
 }

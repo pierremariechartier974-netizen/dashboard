@@ -4007,7 +4007,17 @@
     "rr": 5
    }
   ],
-  "risque_facteur": 0.25
+  "risque_facteur": 0.25,
+  "statut": "clos",
+  "etapes": 0,
+  "stop_initial": 1.06947,
+  "tp1_pris": false,
+  "tp2_pris": false,
+  "zones_opp": [],
+  "stop_courant": 1.06947,
+  "issue": "stop",
+  "r": -1,
+  "clos_le": 1798016725723
  },
  {
   "cle": "2026-12-21|francfort|GER40",
@@ -4655,7 +4665,34 @@
     "rr": 20.72
    }
   ],
-  "risque_facteur": 0.25
+  "risque_facteur": 0.25,
+  "statut": "clos",
+  "etapes": 2,
+  "stop_initial": 25869.6,
+  "tp1_pris": true,
+  "tp2_pris": false,
+  "zones_opp": [
+   {
+    "lo": 26048,
+    "hi": 26236.1,
+    "tf": "H4"
+   },
+   {
+    "lo": 26370.6,
+    "hi": 26440.6,
+    "tf": "H1"
+   },
+   {
+    "lo": 26771.1,
+    "hi": 26834.6,
+    "tf": "H1"
+   }
+  ],
+  "tp1_annonce": true,
+  "stop_courant": 25952.4,
+  "issue": "stop suiveur après la cible 1",
+  "r": 1.25,
+  "clos_le": 1798016725723
  },
  {
   "cle": "GER40|1|25923.5",
@@ -4731,6 +4768,24 @@
     "rr": 4.88
    }
   ],
-  "risque_facteur": 0.25
+  "risque_facteur": 0.25,
+  "statut": "ouvert",
+  "etapes": 0,
+  "stop_initial": 25910.5,
+  "tp1_pris": false,
+  "tp2_pris": false,
+  "zones_opp": [
+   {
+    "lo": 26370.6,
+    "hi": 26440.6,
+    "tf": "H1"
+   },
+   {
+    "lo": 26771.1,
+    "hi": 26834.6,
+    "tf": "H1"
+   }
+  ],
+  "stop_courant": 25910.5
  }
 ]
