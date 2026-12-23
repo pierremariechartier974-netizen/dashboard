@@ -1,37 +1,37 @@
 {
- "le": 1798014685371,
+ "le": 1798017378852,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.79,
+   "pic_couverture": 1.02,
    "reference": "7 j",
-   "titres_6h": 14,
+   "titres_6h": 18,
    "titres_24h": 100,
-   "escalade": 13,
-   "apaisement": 0,
-   "ton": 0.48,
+   "escalade": 15,
+   "apaisement": 1,
+   "ton": 0.47,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "From oil blockade to military threats: Why US-Cuba tensions are escalating - Latest news from Azerbaijan",
+     "source": "Latest news from Azerbaijan",
+     "date": "Wed, 23 Dec 2026 09:01:42 GMT"
+    },
+    {
+     "titre": "Iran says 2 oil tankers exploded after hitting sea mines in Strait of Hormuz - Anadolu Ajansı",
+     "source": "Anadolu Ajansı",
+     "date": "Wed, 23 Dec 2026 08:44:04 GMT"
+    },
+    {
+     "titre": "Watch Trump Says No Immediate Iran Strike Plan as Tanker Attacks Push Oil Higher - Bloomberg",
+     "source": "Bloomberg",
+     "date": "Wed, 23 Dec 2026 08:17:07 GMT"
+    },
     {
      "titre": "Oil dips 2% after Trump rules out Iran attack plans - Breakingthenews.net",
      "source": "Breakingthenews.net",
      "date": "Wed, 23 Dec 2026 08:11:00 GMT"
-    },
-    {
-     "titre": "Trump says US has 'no immediate plan' on Iran at meeting with Israel's Eisenkot - The Express Tribune",
-     "source": "The Express Tribune",
-     "date": "Wed, 23 Dec 2026 08:02:30 GMT"
-    },
-    {
-     "titre": "Oil prices fall after Trump says no immediate plan on Iran - Reuters",
-     "source": "Reuters",
-     "date": "Wed, 23 Dec 2026 07:48:59 GMT"
-    },
-    {
-     "titre": "Third oil tanker hits mine, burns in Strait of Hormuz - Mehr News Agency",
-     "source": "Mehr News Agency",
-     "date": "Wed, 23 Dec 2026 07:41:00 GMT"
     }
    ],
    "source": "Google News"
@@ -39,13 +39,13 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.02,
+   "pic_couverture": 1.03,
    "reference": "7 j",
    "titres_6h": 9,
    "titres_24h": 50,
    "escalade": 7,
    "apaisement": 0,
-   "ton": 0.37,
+   "ton": 0.35,
    "sens_probable": 0,
    "titres": [
     {
@@ -74,40 +74,75 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.04,
+   "pic_couverture": 1.44,
    "reference": "7 j",
-   "titres_6h": 34,
-   "titres_24h": 83,
-   "escalade": 35,
-   "apaisement": 16,
-   "ton": 0.4,
+   "titres_6h": 47,
+   "titres_24h": 90,
+   "escalade": 43,
+   "apaisement": 22,
+   "ton": 0.36,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "US War on Iran, Day 299: Israel’s Eisenkot Visits Trump - EA WorldView",
-     "source": "EA WorldView",
-     "date": "Wed, 23 Dec 2026 08:06:36 GMT"
+     "titre": "Russia Fires 30 Missiles at Kyiv, Zaporizhzhia Just Before Christmas Ceasefire - Forth.News",
+     "source": "Forth.News",
+     "date": "Wed, 23 Dec 2026 09:10:14 GMT"
     },
     {
-     "titre": "Daily Update: Russia Loses 1,899 Troops, 41 Artillery Systems and 1,696 Drones in One Day - UNITED24 Media",
-     "source": "UNITED24 Media",
-     "date": "Wed, 23 Dec 2026 08:06:25 GMT"
+     "titre": "Russia launches heavy missile attack on Ukraine hours before Christmas ceasefire - Yahoo",
+     "source": "Yahoo",
+     "date": "Wed, 23 Dec 2026 09:05:58 GMT"
     },
     {
-     "titre": "Ukraine war renews NATO’s focus on artillery and anti-armour capabilities - Shephard Media",
-     "source": "Shephard Media",
-     "date": "Wed, 23 Dec 2026 08:01:00 GMT"
+     "titre": "What Is Multinational Force Ukraine, Europe’s Postwar Reassurance Force? - The Defense Post",
+     "source": "The Defense Post",
+     "date": "Wed, 23 Dec 2026 09:04:42 GMT"
     },
     {
-     "titre": "From Cold War ‘Neutrality’ to the West: Finland’s Route to the European Union and NATO - E-International Relations",
-     "source": "E-International Relations",
-     "date": "Wed, 23 Dec 2026 07:55:26 GMT"
+     "titre": "Danger posed by Russia will intensify in 2027, European governments say - The Washington Post",
+     "source": "The Washington Post",
+     "date": "Wed, 23 Dec 2026 09:01:32 GMT"
     }
    ],
    "source": "Google News"
   },
   "GER40": {
    "nom": "DAX",
+   "niveau": "normal",
+   "pic_couverture": 1.36,
+   "reference": "7 j",
+   "titres_6h": 14,
+   "titres_24h": 57,
+   "escalade": 12,
+   "apaisement": 1,
+   "ton": 0.58,
+   "sens_probable": 0,
+   "titres": [
+    {
+     "titre": "Energy Exec Warns of ‘All-Day’ Blackout in Kyiv After Russia’s Pre-Christmas Strikes - Kyiv Post",
+     "source": "Kyiv Post",
+     "date": "Wed, 23 Dec 2026 08:41:24 GMT"
+    },
+    {
+     "titre": "US-Cuba crisis: Is Trump preparing to force political change in Havana? - International - World - Ahram Online",
+     "source": "Ahram Online",
+     "date": "Wed, 23 Dec 2026 08:38:39 GMT"
+    },
+    {
+     "titre": "Iran war has created a 'new energy world,' IEA chief says - Türkiye Today",
+     "source": "Türkiye Today",
+     "date": "Wed, 23 Dec 2026 08:37:32 GMT"
+    },
+    {
+     "titre": "U.S. ramps up planning for potential military strikes in Cuba — NYT - The New Voice of Ukraine",
+     "source": "The New Voice of Ukraine",
+     "date": "Wed, 23 Dec 2026 08:25:00 GMT"
+    }
+   ],
+   "source": "Google News"
+  },
+  "BTCUSD": {
+   "nom": "BTC",
    "niveau": "normal",
    "pic_couverture": 0.0,
    "reference": "7 j",
@@ -118,41 +153,6 @@
    "ton": 0.0,
    "sens_probable": 0,
    "titres": [],
-   "source": "Google News"
-  },
-  "BTCUSD": {
-   "nom": "BTC",
-   "niveau": "normal",
-   "pic_couverture": 0.82,
-   "reference": "7 j",
-   "titres_6h": 20,
-   "titres_24h": 96,
-   "escalade": 9,
-   "apaisement": 2,
-   "ton": 0.16,
-   "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Who Faces 24% US Withholding on Crypto Sales in 2027? - The Defiant",
-     "source": "The Defiant",
-     "date": "Wed, 23 Dec 2026 08:15:38 GMT"
-    },
-    {
-     "titre": "ETF Alert | ChinaAMC Bitcoin ETF (03042) Gains Over 5% Amid Rising Interest in Quantum Security Research; Bitcoin Short Squeeze Drives Rebound - Moomoo",
-     "source": "Moomoo",
-     "date": "Wed, 23 Dec 2026 07:37:16 GMT"
-    },
-    {
-     "titre": "'No-fail mission': US lawmakers press financial and crypto firms on quantum readiness - The Block",
-     "source": "The Block",
-     "date": "Wed, 23 Dec 2026 07:31:00 GMT"
-    },
-    {
-     "titre": "Evernode Hack Drains 2K Accounts in Active Private Key Theft - CryptoPotato",
-     "source": "CryptoPotato",
-     "date": "Wed, 23 Dec 2026 07:29:00 GMT"
-    }
-   ],
    "source": "Google News"
   },
   "AUDUSD": {
@@ -172,10 +172,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797410471252,
-    "c6": 10
-   },
    {
     "t": 1797413170865,
     "c6": 13
@@ -1131,13 +1127,13 @@
    {
     "t": 1798014685371,
     "c6": 14
+   },
+   {
+    "t": 1798017378852,
+    "c6": 18
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797410471252,
-    "c6": 12
-   },
    {
     "t": 1797413170865,
     "c6": 11
@@ -2093,13 +2089,13 @@
    {
     "t": 1798014685371,
     "c6": 9
+   },
+   {
+    "t": 1798017378852,
+    "c6": 9
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797410471252,
-    "c6": 35
-   },
    {
     "t": 1797413170865,
     "c6": 0
@@ -3055,13 +3051,13 @@
    {
     "t": 1798014685371,
     "c6": 34
+   },
+   {
+    "t": 1798017378852,
+    "c6": 47
    }
   ],
   "GER40": [
-   {
-    "t": 1797410471252,
-    "c6": 6
-   },
    {
     "t": 1797413170865,
     "c6": 9
@@ -4017,13 +4013,13 @@
    {
     "t": 1798014685371,
     "c6": 0
+   },
+   {
+    "t": 1798017378852,
+    "c6": 14
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797410471252,
-    "c6": 22
-   },
    {
     "t": 1797413170865,
     "c6": 0
@@ -4979,13 +4975,13 @@
    {
     "t": 1798014685371,
     "c6": 20
+   },
+   {
+    "t": 1798017378852,
+    "c6": 0
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797410471252,
-    "c6": 15
-   },
    {
     "t": 1797413170865,
     "c6": 12
@@ -5940,6 +5936,10 @@
    },
    {
     "t": 1798014685371,
+    "c6": 0
+   },
+   {
+    "t": 1798017378852,
     "c6": 0
    }
   ]
