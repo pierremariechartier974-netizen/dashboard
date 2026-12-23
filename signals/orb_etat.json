@@ -58,7 +58,7 @@
   },
   "GER40|New York": {
    "jour": 1797984000000,
-   "fait": false,
+   "fait": true,
    "dir": 1,
    "ict": 1798037040000
   },
@@ -80,6 +80,10 @@
   {
    "t": 1798013234016,
    "m": "⚠️ BTCUSD : stop minimum Capital trop large (298 contre 90 prévu), trade écarté."
+  },
+  {
+   "t": 1798037291814,
+   "m": "⚠️ GER40 : ordre refusé (REJECTED)"
   }
  ]
 }
