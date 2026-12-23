@@ -17,6 +17,12 @@ async function tg(text) {
     } else if (action === 'resync') { /* 22/12 : resynchronise les stops des trades sécurisés (même appel que le scan) et affiche le détail */
       const CTX = require('./ctrader_comptes.js'), H = JSON.parse(fs.readFileSync('signals/history.json', 'utf8'));
       for (const s of H.filter(x => x.gestion === 'suivi' && x.statut !== 'clos' && (x.etapes || 0) >= 1)) { const o = await CTX.deplacer(s.cle, s.t, s.stop_courant, !!s.tp1_pris, !!s.tp2_pris); console.log('[resync]', s.cle, s.stop_courant, JSON.stringify(o)); }
+    } else if (action === 'deals') { /* 23/12 : lecture seule des exécutions d'un compte sur 48 h (prix, résultat net) */
+      const c = await CT.session(compte, false);
+      try { const r = await c.send(2133, { ctidTraderAccountId: +compte, fromTimestamp: Date.now() - 48 * 36e5, toTimestamp: Date.now() });
+        for (const d of r.deal || []) { const cp = d.closePositionDetail, md = Math.pow(10, (cp && cp.moneyDigits) || d.moneyDigits || 2);
+          console.log('[deal]', new Date(+d.executionTimestamp).toISOString(), 'pos', d.positionId, d.tradeSide === 2 ? 'VENTE' : 'ACHAT', 'vol', d.filledVolume, 'prix', d.executionPrice, cp ? `CLÔTURE entrée ${cp.entryPrice} brut ${(+cp.grossProfit / md).toFixed(2)} comm ${(+cp.commission / md).toFixed(2)} swap ${(+cp.swap / md).toFixed(2)}` : 'ouverture', d.label || ''); }
+      } finally { c.close(); }
     } else if (action === 'positions') { /* 22/12 : lecture seule des positions ouvertes (stop, TP) de chaque compte du bot */
       const CTX = require('./ctrader_comptes.js'), L = [];
       for (const A of CTX.COMPTES) { const c = await CT.session(A.compte, false); try {
