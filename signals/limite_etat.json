@@ -70,7 +70,7 @@
    "k": 0,
    "gestion": "normale",
    "be": true,
-   "maxFav": 0.9192085737840413,
+   "maxFav": 1.3712558395163876,
    "fin": 1798232782696,
    "jambes": [
     {
@@ -79,7 +79,9 @@
      "tp": 26347.2,
      "dealId": "00000000-7cd4-48c3-04a5-24780055311e",
      "niveau": 26056.1,
-     "garanti": true
+     "garanti": true,
+     "ferme": 1798017136443,
+     "sortie": 26058.3
     },
     {
      "nom": "reste",
@@ -97,6 +99,52 @@
    ],
    "raisons": [],
    "kz_be": 1798011008126
+  },
+  {
+   "reprise": false,
+   "id": "GER40|1|26048.0|1798017924793",
+   "symbole": "GER40",
+   "epic": "DE40",
+   "sens": "ACHAT",
+   "dir": 1,
+   "t": 1798018173776,
+   "e": 26231.9,
+   "sl": 26029.19,
+   "stop": 26029.19,
+   "R": 202.71000000000276,
+   "cibles": [
+    26771.1,
+    26837.5
+   ],
+   "k": 0,
+   "gestion": "normale",
+   "be": false,
+   "maxFav": 0,
+   "fin": 1798277373776,
+   "jambes": [
+    {
+     "nom": "TP1",
+     "taille": 0.556,
+     "tp": 26636.1,
+     "dealId": "00000000-7cda-5b63-04a5-24780055311e",
+     "niveau": 26231.9,
+     "garanti": true
+    },
+    {
+     "nom": "reste",
+     "taille": 1.669,
+     "tp": 26837.5,
+     "dealId": "00000000-7cda-5b81-04a5-24780055311e",
+     "niveau": 26231.9,
+     "garanti": true
+    }
+   ],
+   "risque": 481.49,
+   "zone": [
+    26048,
+    26236.1
+   ],
+   "raisons": []
   }
  ],
  "zones": {
@@ -143,6 +191,10 @@
   "BTCUSD|1|46914|1798009824766": {
    "t": 1798009976263,
    "issue": "volatilité implicite haute : aucun avantage sur 2 ans (−0,01R/trade sur 354 contacts)"
+  },
+  "GER40|1|26048.0|1798017924793": {
+   "t": 1798018173776,
+   "issue": "trade"
   }
  },
  "annonce_demarrage": 1797342617099,
