@@ -10,8 +10,11 @@
    20/12 (Pierre) : or ajouté et séance de Londres (9 h Paris) ajoutée sur les 3 actifs, en test (Londres non validée en backtest au moment de l'ajout).
    Usage : node orb/orb_live.js (boucle ~5 h 40). */
 const fs = require('fs'), path = require('path'), { execSync } = require('child_process'), SDO = require('../sdo.js');
-const C = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'execution.json'), 'utf8')).orb || {};
-const ETAT_F = path.join('signals', 'orb_etat.json'), JOURNAL_F = path.join('signals', 'orb_trades.json');
+const EXO = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'execution.json'), 'utf8'));
+/* 23/12 (Pierre) : seconde instance de l'ORB sur le compte « Test sniper » (ORB + sniper ensemble sur un même compte) : ORB_PROFIL=sniper */
+const PROF = process.env.ORB_PROFIL ? ((EXO.orb || {}).profils || {})[process.env.ORB_PROFIL] : null;
+const C = { ...(EXO.orb || {}), ...(PROF ? { capital_compte_id: PROF.capital_compte_id } : {}) }, NOMC = PROF ? PROF.nom : 'Test ORB', SUF = PROF ? '_' + process.env.ORB_PROFIL : '';
+const ETAT_F = path.join('signals', `orb${SUF}_etat.json`), JOURNAL_F = path.join('signals', `orb${SUF}_trades.json`);
 const lire = (f, d) => { try { return JSON.parse(fs.readFileSync(f, 'utf8')); } catch (e) { return d; } };
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 const EPIC = { XAUUSD: 'GOLD', GER40: 'DE40', BTCUSD: 'BTCUSD' }, DEC = { XAUUSD: 2, GER40: 1, BTCUSD: 0 };
@@ -57,7 +60,7 @@ async function tg(text) {
   /* 23/12 : les alertes (⚠️ ⛔) sont aussi gardées dans l'état du module, pour pouvoir les relire sans les journaux Actions */
   if (/^[⚠⛔]/.test(text) && typeof ETAT === 'object' && ETAT) { ETAT.alertes = [...(ETAT.alertes || []), { t: Date.now(), m: text.slice(0, 300) }].slice(-30); try { sauver('alerte'); } catch (e) { } }
   const tok = process.env.TELEGRAM_TOKEN, f = path.join('signals', 'telegram_chat.txt'), chat = process.env.TELEGRAM_CHAT_ID || (fs.existsSync(f) ? fs.readFileSync(f, 'utf8').trim() : '');
-  if (tok && chat && !process.env.VERIF) try { await fetch(`https://api.telegram.org/bot${tok}/sendMessage`, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ chat_id: chat, text: '⏱️ ORB 5 min (démo « Test ORB »)\n' + text }) }); } catch (e) { }
+  if (tok && chat && !process.env.VERIF) try { await fetch(`https://api.telegram.org/bot${tok}/sendMessage`, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ chat_id: chat, text: `⏱️ ORB 5 min (démo « ${NOMC} »)\n` + text }) }); } catch (e) { }
 }
 function sauver(msg) {
   const E = ETAT; /* l'état du jour (cassure, essai fait) est gardé : une relance de la boucle ne rejoue pas le même jour */
@@ -81,7 +84,7 @@ async function charger(sym, now) { /* 2 jours de M1 au démarrage, puis les dern
   const vu = new Map(D.B.map((b, i) => [b.t, i])); for (const b of n) { if (vu.has(b.t)) D.B[vu.get(b.t)] = b; else D.B.push(b); }
   D.B = D.B.filter(b => b.t > now - 3 * 864e5 && b.t + 6e4 <= now).sort((x, y) => x.t - y.t); return D; }
 async function entrer(s, now) {
-  const sym = s.sym, acc = await CAP.compte(); if (!CAP.estDemo() || String(acc.id) !== String(C.capital_compte_id)) { await tg(`⛔ Refus : compte actif ${acc.id}, attendu « Test ORB ». Aucun ordre.`); return; }
+  const sym = s.sym, acc = await CAP.compte(); if (!CAP.estDemo() || String(acc.id) !== String(C.capital_compte_id)) { await tg(`⛔ Refus : compte actif ${acc.id}, attendu « ${NOMC} ». Aucun ordre.`); return; }
   if (ETAT.ouverts.some(o => o.symbole === sym)) { console.log('[orb] déjà une position sur', sym); return; }
   if (now - (s.t + 6e4) > 3 * 6e4) { console.log('[orb] signal trop ancien'); return; }
   const epic = EPIC[sym], mk = await CAP.marche(epic), px = s.dir > 0 ? mk.offer : mk.bid, sens = s.dir > 0 ? 'ACHAT' : 'VENTE', off = px - s.e;
@@ -129,7 +132,7 @@ async function gerer(now) {
   process.env.CAPITAL_ACCOUNT_ID = C.capital_compte_id; CAP = require('../capital_exec.js');
   if (!CAP.ready()) { console.log('secrets Capital.com manquants'); return; }
   const acc = await CAP.compte(); console.log(`[orb] compte ${acc.id} · solde ${acc.solde} · démo ${CAP.estDemo()}`);
-  if (String(acc.id) !== String(C.capital_compte_id) || !CAP.estDemo()) { await tg(`⛔ Démarrage refusé : compte actif ${acc.id}, attendu « Test ORB » ${C.capital_compte_id}.`); return; }
+  if (String(acc.id) !== String(C.capital_compte_id) || !CAP.estDemo()) { await tg(`⛔ Démarrage refusé : compte actif ${acc.id}, attendu « ${NOMC} » ${C.capital_compte_id}.`); return; }
   if (!ETAT.annonce_demarrage) { ETAT.annonce_demarrage = Date.now(); await tg(`Module démarré (solde ${acc.solde.toFixed(0)} $).\n${C.actifs.join(', ')} · range de la 1re bougie M5 de chaque séance, heure de Paris (${C.actifs.map(a => a + ' : ' + ((C.sessions_par_actif || {})[a] || C.sessions || []).map(x => x.nom).join(' + ')).join(' ; ')}), cassure en M1 avec déplacement (FVG) · stop de l'autre côté du range · TP 2R · risque ${C.risque_pct} % · fermeture 6 h 15 après l'ouverture.`); sauver('démarrage'); }
   let derniere = 0;
   while (Date.now() - DEBUT < DUREE) {
