@@ -1,5 +1,5 @@
 {
- "le": 1798065662255,
+ "le": 1798068377175,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
@@ -8,9 +8,9 @@
    "reference": "7 j",
    "titres_6h": 20,
    "titres_24h": 98,
-   "escalade": 35,
+   "escalade": 37,
    "apaisement": 3,
-   "ton": 0.57,
+   "ton": 0.58,
    "sens_probable": 0,
    "titres": [
     {
@@ -19,19 +19,19 @@
      "date": "Wed, 23 Dec 2026 22:12:00 GMT"
     },
     {
-     "titre": "Goldman Sachs says Middle East oil exports withstand Hormuz disruptions - Oil & Gas 360",
-     "source": "Oil & Gas 360",
-     "date": "Wed, 23 Dec 2026 21:32:40 GMT"
+     "titre": "Why Markets Think the US Is Winning the Blockade - EnergyNow",
+     "source": "EnergyNow",
+     "date": "Wed, 23 Dec 2026 22:02:30 GMT"
     },
     {
-     "titre": "Trump Says No Immediate Plan to Strike Iran; Oil Plunges Over 3% as U.S. Crude Inventories Unexpectedly Rise - BigGo Finance",
-     "source": "BigGo Finance",
-     "date": "Wed, 23 Dec 2026 21:25:00 GMT"
+     "titre": "US Doesn’t Plan to Tap Oil Stockpiles Again as Iran War Escalates - EnergyNow.com",
+     "source": "EnergyNow.com",
+     "date": "Wed, 23 Dec 2026 21:50:07 GMT"
     },
     {
-     "titre": "Iran: Four oil tankers catch fire near Strait of Hormuz - Nessma TV",
-     "source": "Nessma TV",
-     "date": "Wed, 23 Dec 2026 21:10:17 GMT"
+     "titre": "[International Oil Prices] Plunge in the 3% Range... Trump: \"No Attack on Iran for Now\" - 파이낸셜뉴스",
+     "source": "파이낸셜뉴스",
+     "date": "Wed, 23 Dec 2026 21:35:44 GMT"
     }
    ],
    "source": "Google News"
@@ -39,13 +39,13 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.8,
+   "pic_couverture": 0.68,
    "reference": "7 j",
-   "titres_6h": 7,
-   "titres_24h": 48,
-   "escalade": 18,
-   "apaisement": 6,
-   "ton": 0.43,
+   "titres_6h": 6,
+   "titres_24h": 49,
+   "escalade": 19,
+   "apaisement": 5,
+   "ton": 0.48,
    "sens_probable": 0,
    "titres": [
     {
@@ -54,9 +54,9 @@
      "date": "Wed, 23 Dec 2026 22:08:06 GMT"
     },
     {
-     "titre": "Finland Shoots Down Suspect Drone or Missile in Its Airspace - Livemint",
-     "source": "Livemint",
-     "date": "Wed, 23 Dec 2026 21:00:21 GMT"
+     "titre": "Sanctions now cover a fifth of global crude tanker capacity - Splash247",
+     "source": "Splash247",
+     "date": "Wed, 23 Dec 2026 20:58:06 GMT"
     },
     {
      "titre": "Trump Signals No Urgent Iran Attack And Urges Russia Christmas De-Escalation - Sahi",
@@ -74,33 +74,59 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 1.28,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 42,
+   "titres_24h": 80,
+   "escalade": 50,
+   "apaisement": 35,
+   "ton": 0.21,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Zelenskyy condemns Russian strikes ahead of Christmas ceasefire - Al Jazeera",
+     "source": "Al Jazeera",
+     "date": "Wed, 23 Dec 2026 23:23:52 GMT"
+    },
+    {
+     "titre": "How have U.S.-Russia relations changed under Trump? - Good Authority",
+     "source": "Good Authority",
+     "date": "Wed, 23 Dec 2026 23:03:48 GMT"
+    },
+    {
+     "titre": "U.S. sanctions lose force as North Korea, China, Russia, Iran align - upi",
+     "source": "upi",
+     "date": "Wed, 23 Dec 2026 23:01:52 GMT"
+    },
+    {
+     "titre": "A soldier’s viewpoint ahead of the planned Ukraine-Russia ceasefire - NBC News",
+     "source": "NBC News",
+     "date": "Wed, 23 Dec 2026 23:00:00 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 1.15,
+   "pic_couverture": 0.76,
    "reference": "7 j",
-   "titres_6h": 12,
-   "titres_24h": 63,
-   "escalade": 16,
-   "apaisement": 5,
-   "ton": 0.28,
+   "titres_6h": 8,
+   "titres_24h": 64,
+   "escalade": 13,
+   "apaisement": 4,
+   "ton": 0.26,
    "sens_probable": 0,
    "titres": [
     {
+     "titre": "Transnistria Accuses Moldova of Strangling It as New Jan. 1 Levies Loom - The Eastern Herald",
+     "source": "The Eastern Herald",
+     "date": "Wed, 23 Dec 2026 22:43:18 GMT"
+    },
+    {
      "titre": "Indonesia Rice Crisis: Drought Threatens 50% January Harvest Drop - ClashReport",
      "source": "ClashReport",
-     "date": "Wed, 23 Dec 2026 22:35:00 GMT"
+     "date": "Wed, 23 Dec 2026 22:40:00 GMT"
     },
     {
      "titre": "UKRAINE-CRISIS/ATTACK-ZAPORIZHZHIA - San Mateo Daily Journal",
@@ -108,14 +134,9 @@
      "date": "Wed, 23 Dec 2026 22:00:26 GMT"
     },
     {
-     "titre": "UN approves Catherine Pollard as caretaker secretary-general after failing to choose a new leader - Boston Herald",
-     "source": "Boston Herald",
-     "date": "Wed, 23 Dec 2026 21:01:01 GMT"
-    },
-    {
-     "titre": "Russia Reaffirms Importance of Adjusting Sanctions Against Yemen - Foreign Ministry - www.nampa.org",
-     "source": "www.nampa.org",
-     "date": "Wed, 23 Dec 2026 20:00:10 GMT"
+     "titre": "Türkiye's Koc acquires Germany's Guntner for $1.83B with an eye on AI data centre expansion - TRT World",
+     "source": "TRT World",
+     "date": "Wed, 23 Dec 2026 20:36:23 GMT"
     }
    ],
    "source": "Google News"
@@ -126,12 +147,22 @@
    "pic_couverture": 1.21,
    "reference": "7 j",
    "titres_6h": 29,
-   "titres_24h": 98,
-   "escalade": 14,
+   "titres_24h": 99,
+   "escalade": 18,
    "apaisement": 0,
-   "ton": 0.24,
+   "ton": 0.3,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "China reportedly weighs rare earth magnet export ban if US AI chip bill becomes law - Crypto Briefing",
+     "source": "Crypto Briefing",
+     "date": "Wed, 23 Dec 2026 22:48:35 GMT"
+    },
+    {
+     "titre": "Stripe’s Bridge trust bank opened with a scaled-back launch, OCC letter shows - Cryptonews",
+     "source": "Cryptonews",
+     "date": "Wed, 23 Dec 2026 22:47:28 GMT"
+    },
     {
      "titre": "The US$75 billion crypto ETF boom risks a trail of ‘Zombie’ funds - The Business Times",
      "source": "The Business Times",
@@ -141,51 +172,41 @@
      "titre": "BTC NTA 23-12-2026 $1.87330 - BusinessDesk",
      "source": "BusinessDesk",
      "date": "Wed, 23 Dec 2026 22:14:48 GMT"
-    },
-    {
-     "titre": "Bitcoin Falls Below $47,000 as Sticky U.S. Inflation and ETF Outflows Weigh - BigGo Finance",
-     "source": "BigGo Finance",
-     "date": "Wed, 23 Dec 2026 22:05:00 GMT"
-    },
-    {
-     "titre": "IBIT Price Forecast: $26.71, $28.92 Target as ETF Outflows Slow - TradingNEWS",
-     "source": "TradingNEWS",
-     "date": "Wed, 23 Dec 2026 21:31:33 GMT"
     }
    ],
    "source": "Google News"
   },
   "AUDUSD": {
    "nom": "AUD/USD",
-   "niveau": "élevé",
-   "pic_couverture": 3.0,
+   "niveau": "extrême",
+   "pic_couverture": 3.23,
    "reference": "7 j",
-   "titres_6h": 32,
-   "titres_24h": 96,
-   "escalade": 55,
-   "apaisement": 15,
-   "ton": 0.53,
+   "titres_6h": 35,
+   "titres_24h": 95,
+   "escalade": 51,
+   "apaisement": 21,
+   "ton": 0.39,
    "sens_probable": -1,
    "titres": [
     {
-     "titre": "Trump says US-China trade truce extension will prevent tariff escalation - Chosunbiz",
-     "source": "Chosunbiz",
-     "date": "Wed, 23 Dec 2026 22:23:00 GMT"
+     "titre": "U.S. and China extend trade truce until July - www.dukagjini.com",
+     "source": "www.dukagjini.com",
+     "date": "Wed, 23 Dec 2026 23:04:23 GMT"
     },
     {
-     "titre": "U.S. and China Extend Trade Truce Through July 10, 2027 - 41NBC News",
-     "source": "41NBC News",
-     "date": "Wed, 23 Dec 2026 22:15:49 GMT"
+     "titre": "U.S. sanctions lose force as North Korea, China, Russia, Iran align - upi",
+     "source": "upi",
+     "date": "Wed, 23 Dec 2026 23:01:52 GMT"
     },
     {
-     "titre": "US, China extend trade truce until July 10: Bessent - Yahoo News Singapore",
-     "source": "Yahoo News Singapore",
-     "date": "Wed, 23 Dec 2026 22:12:30 GMT"
+     "titre": "Trump Demands $350 Billion From South Korea and Threatens Troop Withdrawal While Extending China Trade Truce - 조선일보",
+     "source": "조선일보",
+     "date": "Wed, 23 Dec 2026 23:01:26 GMT"
     },
     {
-     "titre": "US, China agree to 6-month extension of Busan Agreement until July 2027 - ANI News",
-     "source": "ANI News",
-     "date": "Wed, 23 Dec 2026 22:09:00 GMT"
+     "titre": "Trump: “Extend the Busan Agreement With China by Six Months, Avoid Further Trade Tensions” - 파이낸셜뉴스",
+     "source": "파이낸셜뉴스",
+     "date": "Wed, 23 Dec 2026 22:58:44 GMT"
     }
    ],
    "source": "Google News"
@@ -193,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797462660657,
-    "c6": 23
-   },
    {
     "t": 1797465376173,
     "c6": 17
@@ -1152,13 +1169,13 @@
    {
     "t": 1798065662255,
     "c6": 20
+   },
+   {
+    "t": 1798068377175,
+    "c6": 20
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797462660657,
-    "c6": 13
-   },
    {
     "t": 1797465376173,
     "c6": 11
@@ -2114,13 +2131,13 @@
    {
     "t": 1798065662255,
     "c6": 7
+   },
+   {
+    "t": 1798068377175,
+    "c6": 6
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797462660657,
-    "c6": 31
-   },
    {
     "t": 1797465376173,
     "c6": 30
@@ -3076,13 +3093,13 @@
    {
     "t": 1798065662255,
     "c6": 0
+   },
+   {
+    "t": 1798068377175,
+    "c6": 42
    }
   ],
   "GER40": [
-   {
-    "t": 1797462660657,
-    "c6": 3
-   },
    {
     "t": 1797465376173,
     "c6": 2
@@ -4038,13 +4055,13 @@
    {
     "t": 1798065662255,
     "c6": 12
+   },
+   {
+    "t": 1798068377175,
+    "c6": 8
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797462660657,
-    "c6": 27
-   },
    {
     "t": 1797465376173,
     "c6": 24
@@ -5000,13 +5017,13 @@
    {
     "t": 1798065662255,
     "c6": 29
+   },
+   {
+    "t": 1798068377175,
+    "c6": 29
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797462660657,
-    "c6": 1
-   },
    {
     "t": 1797465376173,
     "c6": 1
@@ -5962,6 +5979,10 @@
    {
     "t": 1798065662255,
     "c6": 32
+   },
+   {
+    "t": 1798068377175,
+    "c6": 35
    }
   ]
  }
