@@ -1,22 +1,27 @@
 {
- "le": 1798060446113,
+ "le": 1798062984930,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 1.54,
+   "pic_couverture": 1.47,
    "reference": "7 j",
-   "titres_6h": 27,
+   "titres_6h": 26,
    "titres_24h": 98,
    "escalade": 36,
-   "apaisement": 6,
-   "ton": 0.42,
+   "apaisement": 3,
+   "ton": 0.56,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Global FX Market Summary - Sticky Inflation, Rare-Earth Payback, and Hormuz Oil: Markets on a Knife-Edge- 23 December 2026 - FinanceFeeds",
-     "source": "FinanceFeeds",
-     "date": "Wed, 23 Dec 2026 21:03:38 GMT"
+     "titre": "Goldman Sachs says Middle East oil exports withstand Hormuz disruptions - Oil & Gas 360",
+     "source": "Oil & Gas 360",
+     "date": "Wed, 23 Dec 2026 21:32:40 GMT"
+    },
+    {
+     "titre": "Trump Says No Immediate Plan to Strike Iran; Oil Plunges Over 3% as U.S. Crude Inventories Unexpectedly Rise - BigGo Finance",
+     "source": "BigGo Finance",
+     "date": "Wed, 23 Dec 2026 21:25:00 GMT"
     },
     {
      "titre": "Sanctions now cover a fifth of global crude tanker capacity - Splash247",
@@ -27,11 +32,6 @@
      "titre": "Drones attack three oil tankers near Basra — Cyprus Mail - UA.NEWS",
      "source": "UA.NEWS",
      "date": "Wed, 23 Dec 2026 20:37:20 GMT"
-    },
-    {
-     "titre": "Oil prices settle 3% lower after Trump rules out immediate military action against Iran - Reuters",
-     "source": "Reuters",
-     "date": "Wed, 23 Dec 2026 20:20:57 GMT"
     }
    ],
    "source": "Google News"
@@ -39,11 +39,11 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.04,
+   "pic_couverture": 1.27,
    "reference": "7 j",
-   "titres_6h": 9,
-   "titres_24h": 46,
-   "escalade": 16,
+   "titres_6h": 11,
+   "titres_24h": 51,
+   "escalade": 17,
    "apaisement": 5,
    "ton": 0.41,
    "sens_probable": 0,
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.33,
+   "pic_couverture": 1.44,
    "reference": "7 j",
-   "titres_6h": 43,
-   "titres_24h": 72,
-   "escalade": 48,
-   "apaisement": 31,
-   "ton": 0.25,
+   "titres_6h": 47,
+   "titres_24h": 81,
+   "escalade": 56,
+   "apaisement": 34,
+   "ton": 0.29,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Christmas ceasefire between Russia, Ukraine goes into effect - Anadolu Ajansı",
+     "titre": "Russian defense minister inspects Northern Group of Forces - Anadolu Ajansı",
      "source": "Anadolu Ajansı",
-     "date": "Wed, 23 Dec 2026 21:10:42 GMT"
+     "date": "Wed, 23 Dec 2026 21:51:39 GMT"
     },
     {
-     "titre": "Russia Launches Missiles and Drones at Ukraine Hours Before Christmas Ceasefire, Killing 17 - Kyiv Post",
-     "source": "Kyiv Post",
-     "date": "Wed, 23 Dec 2026 21:01:24 GMT"
+     "titre": "First of Ukraine Christmas ceasefires goes into effect shortly after Russian barrage - DW.com",
+     "source": "DW.com",
+     "date": "Wed, 23 Dec 2026 21:40:08 GMT"
     },
     {
-     "titre": "Russian strikes kill at least 7 in Kyiv hours before Christmas ceasefire - Al Jazeera",
-     "source": "Al Jazeera",
-     "date": "Wed, 23 Dec 2026 20:48:45 GMT"
+     "titre": "France Leads Ten-Nation Push to Produce Interceptor Missiles Directly in Ukraine in 2027 - UNITED24 Media",
+     "source": "UNITED24 Media",
+     "date": "Wed, 23 Dec 2026 21:35:47 GMT"
     },
     {
-     "titre": "NATO Military Committee chair calls lessons from Ukraine war a luxury for Alliance - UkrMedia News",
-     "source": "UkrMedia News",
-     "date": "Wed, 23 Dec 2026 20:43:33 GMT"
+     "titre": "Christmas ceasefire begins in Ukraine after deadly Russian barrage - crossroadstoday.com",
+     "source": "crossroadstoday.com",
+     "date": "Wed, 23 Dec 2026 21:33:45 GMT"
     }
    ],
    "source": "Google News"
@@ -109,34 +109,34 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 1.27,
+   "pic_couverture": 1.26,
    "reference": "7 j",
    "titres_6h": 13,
    "titres_24h": 64,
-   "escalade": 15,
-   "apaisement": 7,
-   "ton": 0.19,
+   "escalade": 13,
+   "apaisement": 6,
+   "ton": 0.18,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Ukraine-Russia holiday ceasefire goes into effect - Breakingthenews.net",
+     "source": "Breakingthenews.net",
+     "date": "Wed, 23 Dec 2026 21:14:00 GMT"
+    },
     {
      "titre": "UN approves Catherine Pollard as caretaker secretary-general after failing to choose a new leader - Boston Herald",
      "source": "Boston Herald",
      "date": "Wed, 23 Dec 2026 21:01:01 GMT"
     },
     {
+     "titre": "Russia Reaffirms Importance of Adjusting Sanctions Against Yemen - Foreign Ministry - www.nampa.org",
+     "source": "www.nampa.org",
+     "date": "Wed, 23 Dec 2026 20:00:10 GMT"
+    },
+    {
      "titre": "IEA chief Birol warns 2027 could bring deeper global energy crisis - TRT World",
      "source": "TRT World",
      "date": "Wed, 23 Dec 2026 18:40:14 GMT"
-    },
-    {
-     "titre": "One mystery of the Ukraine war - The Washington Post",
-     "source": "The Washington Post",
-     "date": "Wed, 23 Dec 2026 18:20:00 GMT"
-    },
-    {
-     "titre": "Hero Awards Launches AI Contest to Address Ukraine’s Winter Crisis - citybuzz -",
-     "source": "citybuzz -",
-     "date": "Wed, 23 Dec 2026 18:12:15 GMT"
     }
    ],
    "source": "Google News"
@@ -144,34 +144,34 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.13,
+   "pic_couverture": 1.34,
    "reference": "7 j",
-   "titres_6h": 27,
+   "titres_6h": 32,
    "titres_24h": 98,
-   "escalade": 13,
+   "escalade": 16,
    "apaisement": 0,
-   "ton": 0.23,
+   "ton": 0.27,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Two-thirds of crypto ETFs earn less than it costs to run them - TheStreet",
-     "source": "TheStreet",
-     "date": "Wed, 23 Dec 2026 21:00:00 GMT"
+     "titre": "IBIT Price Forecast: $26.71, $28.92 Target as ETF Outflows Slow - TradingNEWS",
+     "source": "TradingNEWS",
+     "date": "Wed, 23 Dec 2026 21:31:33 GMT"
     },
     {
-     "titre": "Cryptocurrency Regulation in Ukraine: Law Signed, Paribu to Compensate Losses After Hack - CoinSpot.io",
-     "source": "CoinSpot.io",
-     "date": "Wed, 23 Dec 2026 20:29:22 GMT"
+     "titre": "US SEC and CFTC Cryptocurrency Regulations May Face Political Obstacles in 2027 - Cryptonews.net",
+     "source": "Cryptonews.net",
+     "date": "Wed, 23 Dec 2026 21:29:37 GMT"
     },
     {
-     "titre": "Bitcoin Slumps 50% This Year as War, Regulatory Uncertainty and Quantum-Computing Threats Deliver Triple Blow - bloomingbit",
-     "source": "bloomingbit",
-     "date": "Wed, 23 Dec 2026 20:27:35 GMT"
+     "titre": "Lake Jackson City Council weighs Bitcoin kiosk ban over fraud concerns - The Facts",
+     "source": "The Facts",
+     "date": "Wed, 23 Dec 2026 21:21:00 GMT"
     },
     {
-     "titre": "Crypto ETF Fees Concentrated in Two Funds - Briefs Finance",
-     "source": "Briefs Finance",
-     "date": "Wed, 23 Dec 2026 20:16:00 GMT"
+     "titre": "Sam Altman says OpenAI’s AI safety commitment does not depend on regulation - Crypto Briefing",
+     "source": "Crypto Briefing",
+     "date": "Wed, 23 Dec 2026 21:15:44 GMT"
     }
    ],
    "source": "Google News"
@@ -179,34 +179,34 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "élevé",
-   "pic_couverture": 2.17,
+   "pic_couverture": 1.91,
    "reference": "7 j",
-   "titres_6h": 22,
-   "titres_24h": 96,
-   "escalade": 63,
+   "titres_6h": 20,
+   "titres_24h": 97,
+   "escalade": 62,
    "apaisement": 2,
    "ton": 0.86,
    "sens_probable": -1,
    "titres": [
     {
-     "titre": "Trump is considering using his veto against chip restrictions on China, fearing a wider trade war - صوت الإمارات",
-     "source": "صوت الإمارات",
-     "date": "Wed, 23 Dec 2026 20:31:26 GMT"
+     "titre": "Trump and Congress Might Be Stumbling Into a China Trade War. Which Stocks Could Get Hurt. - Barron's",
+     "source": "Barron's",
+     "date": "Wed, 23 Dec 2026 21:53:35 GMT"
     },
     {
-     "titre": "Super Micro Rises 4% as Trump Warns Chip Export Bill Risks “A Serious Trade War” - TIKR.com",
-     "source": "TIKR.com",
-     "date": "Wed, 23 Dec 2026 20:23:08 GMT"
+     "titre": "Trump Signals Opposition To AI Chips Bill, Warns Of China Trade War - Investor's Business Daily",
+     "source": "Investor's Business Daily",
+     "date": "Wed, 23 Dec 2026 21:34:00 GMT"
     },
     {
-     "titre": "\"'Could Trigger a Large-Scale Trade War'... Trump Hints at Veto of Semiconductor Export Control Bill\" - 아시아경제",
-     "source": "아시아경제",
-     "date": "Wed, 23 Dec 2026 19:20:22 GMT"
+     "titre": "Breaking: U.S. and China Extend Trade Truce by Six Months Until July - 조선일보",
+     "source": "조선일보",
+     "date": "Wed, 23 Dec 2026 21:30:07 GMT"
     },
     {
-     "titre": "Trump May Veto AI Chip Bill Over China Trade War Fears - Newsweek",
-     "source": "Newsweek",
-     "date": "Wed, 23 Dec 2026 18:44:12 GMT"
+     "titre": "Trump Warns Semiconductor Export Control Law Will Spark Trade War - news.sbs.co.kr",
+     "source": "news.sbs.co.kr",
+     "date": "Wed, 23 Dec 2026 21:24:05 GMT"
     }
    ],
    "source": "Google News"
@@ -214,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797457272061,
-    "c6": 27
-   },
    {
     "t": 1797459972970,
     "c6": 23
@@ -1173,13 +1169,13 @@
    {
     "t": 1798060446113,
     "c6": 27
+   },
+   {
+    "t": 1798062984930,
+    "c6": 26
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797457272061,
-    "c6": 13
-   },
    {
     "t": 1797459972970,
     "c6": 10
@@ -2135,13 +2131,13 @@
    {
     "t": 1798060446113,
     "c6": 9
+   },
+   {
+    "t": 1798062984930,
+    "c6": 11
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797457272061,
-    "c6": 28
-   },
    {
     "t": 1797459972970,
     "c6": 31
@@ -3097,13 +3093,13 @@
    {
     "t": 1798060446113,
     "c6": 43
+   },
+   {
+    "t": 1798062984930,
+    "c6": 47
    }
   ],
   "GER40": [
-   {
-    "t": 1797457272061,
-    "c6": 9
-   },
    {
     "t": 1797459972970,
     "c6": 6
@@ -4059,13 +4055,13 @@
    {
     "t": 1798060446113,
     "c6": 13
+   },
+   {
+    "t": 1798062984930,
+    "c6": 13
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797457272061,
-    "c6": 31
-   },
    {
     "t": 1797459972970,
     "c6": 29
@@ -5021,13 +5017,13 @@
    {
     "t": 1798060446113,
     "c6": 27
+   },
+   {
+    "t": 1798062984930,
+    "c6": 32
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797457272061,
-    "c6": 4
-   },
    {
     "t": 1797459972970,
     "c6": 3
@@ -5983,6 +5979,10 @@
    {
     "t": 1798060446113,
     "c6": 22
+   },
+   {
+    "t": 1798062984930,
+    "c6": 20
    }
   ]
  }
