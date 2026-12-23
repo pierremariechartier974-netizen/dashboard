@@ -1,13 +1,13 @@
 {
- "le": 1798030523716,
- "fenetre": "session de Londres (après-midi)",
- "setups": false,
+ "le": 1798030824277,
+ "fenetre": "session de New York",
+ "setups": true,
  "actifs": {
-  "XAUUSD": "zones seulement (pas de signaux automatiques à cette heure)",
-  "EURUSD": "zones seulement (pas de signaux automatiques à cette heure)",
-  "GER40": "zones seulement (pas de signaux automatiques à cette heure)",
-  "BTCUSD": "zones seulement (pas de signaux automatiques à cette heure)",
-  "USOIL": "zones seulement (pas de signaux automatiques à cette heure)"
+  "XAUUSD": "demand H4 touchée, CHoCH M5 pas encore validé ; CHoCH M5 trop ancien (plus de 30 min)",
+  "EURUSD": "demand H1 touchée, CHoCH M5 pas encore validé ; aucune supply touchée",
+  "GER40": "aucune demand touchée ; aucune supply touchée",
+  "BTCUSD": "CHoCH M5 trop ancien (plus de 30 min) ; aucune supply touchée",
+  "USOIL": "CHoCH M5 trop ancien (plus de 30 min) ; aucune supply touchée"
  },
  "sources": {
   "BTCUSD": "Capital.com",
@@ -19,7 +19,7 @@
  "bougies": {
   "BTCUSD": {
    "source": "Alpine (recalées sur Capital.com)",
-   "ecart": -33
+   "ecart": -32
   },
   "EURUSD": {
    "source": "Alpine (recalées sur Capital.com)",
@@ -27,7 +27,7 @@
   },
   "GER40": {
    "source": "Alpine (recalées sur Capital.com)",
-   "ecart": 1.7
+   "ecart": 1.6
   },
   "USOIL": {
    "source": "Capital.com",
