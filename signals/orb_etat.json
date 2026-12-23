@@ -1,5 +1,24 @@
 {
- "ouverts": [],
+ "ouverts": [
+  {
+   "id": "XAUUSD|1798037040000|1",
+   "symbole": "XAUUSD",
+   "epic": "GOLD",
+   "sens": "ACHAT",
+   "dir": 1,
+   "t": 1798037111232,
+   "e": 3590.97,
+   "sl": 3578.26,
+   "R": 12.709999999999582,
+   "tp": 3616.63,
+   "tp_r": 2,
+   "dealId": "00000000-7c9f-ad79-04a5-e15f0055311e",
+   "taille": 9.77,
+   "risque": 125,
+   "fin": 1798058700000,
+   "conf": "New York : cassure du range de 15 h 30 (3589.20 / 3578.07) avec déplacement (FVG M1)"
+  }
+ ],
  "S": {
   "BTCUSD": {
    "jour": 1797811200000,
@@ -27,9 +46,9 @@
   },
   "BTCUSD|New York": {
    "jour": 1797984000000,
-   "fait": false,
-   "dir": 0,
-   "ict": null
+   "fait": true,
+   "dir": -1,
+   "ict": 1798036800000
   },
   "GER40|Londres": {
    "jour": 1797984000000,
@@ -40,8 +59,8 @@
   "GER40|New York": {
    "jour": 1797984000000,
    "fait": false,
-   "dir": 0,
-   "ict": null
+   "dir": 1,
+   "ict": 1798037040000
   },
   "XAUUSD|Londres": {
    "jour": 1797984000000,
@@ -51,9 +70,9 @@
   },
   "XAUUSD|New York": {
    "jour": 1797984000000,
-   "fait": false,
-   "dir": 0,
-   "ict": null
+   "fait": true,
+   "dir": 1,
+   "ict": 1798036980000
   }
  },
  "annonce_demarrage": 1797789321906,
