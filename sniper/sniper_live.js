@@ -141,7 +141,7 @@ async function entrer(s, now) {
     /* 21/12 : stop trop proche pour Capital (distance minimale) → stop porté au minimum demandé, taille recalculée au même risque, un seul essai */
     const mm = /stoploss\.(minvalue|maxvalue): ([\d.]+)/i.exec(e.message || '');
     if (!mm) { await tg(`⚠️ ${sym} : ordre en échec (${e.message})`); return; }
-    const sl2 = +mm[2] - s.dir * Math.pow(10, -d), R2 = Math.abs(px - sl2), tp2 = px + s.dir * s.tp * R2, T2 = await CAP.taille(epic, risque, R2, fx);
+    const sl2 = +mm[2] - s.dir * Math.max(Math.pow(10, -d), 0.1 * R), /* 23/12 : marge de 0,1R au-delà du minimum (le minimum bouge avec le prix, surtout sur le BTC) */ R2 = Math.abs(px - sl2), tp2 = px + s.dir * s.tp * R2, T2 = await CAP.taille(epic, risque, R2, fx);
     if (!(T2.taille >= T2.min) || R2 > 2 * R) { await tg(`⚠️ ${sym} : stop minimum Capital trop large (${fmt(R2, sym)} contre ${fmt(R, sym)} prévu), trade écarté.`); return; }
     try { r = await CAP.ouvrir(epic, sens, T2.taille, +sl2.toFixed(d), +tp2.toFixed(d)); sl = sl2; tp = tp2; T.taille = T2.taille; } catch (e2) { await tg(`⚠️ ${sym} : ordre en échec (${e2.message})`); return; } }
   const id = r.affectedDeals && r.affectedDeals[0] ? r.affectedDeals[0].dealId : r.dealId;
