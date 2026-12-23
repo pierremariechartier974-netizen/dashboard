@@ -1,32 +1,58 @@
 {
- "le": 1798036295165,
+ "le": 1798038984184,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
-   "niveau": "normal",
-   "pic_couverture": 0.0,
+   "niveau": "élevé",
+   "pic_couverture": 1.98,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
-   "sens_probable": 0,
-   "titres": [],
+   "titres_6h": 35,
+   "titres_24h": 98,
+   "escalade": 22,
+   "apaisement": 8,
+   "ton": 0.26,
+   "sens_probable": 1,
+   "titres": [
+    {
+     "titre": "Crude Slumps as Trump Signals No Immediate Strike on Iran - TradingPedia",
+     "source": "TradingPedia",
+     "date": "Wed, 23 Dec 2026 15:07:15 GMT"
+    },
+    {
+     "titre": "Suspected Russian Drone Attack Puts Serbia's Ties With Moscow at Risk - Crude Oil Prices Today | OilPrice.com",
+     "source": "Crude Oil Prices Today | OilPrice.com",
+     "date": "Wed, 23 Dec 2026 15:00:00 GMT"
+    },
+    {
+     "titre": "Iran: 3 oil tankers on fire after hitting mines east of Strait of Hormuz - Modern Ghana",
+     "source": "Modern Ghana",
+     "date": "Wed, 23 Dec 2026 14:50:00 GMT"
+    },
+    {
+     "titre": "Oil prices fall after Trump rules out immediate military action against Iran - Reuters",
+     "source": "Reuters",
+     "date": "Wed, 23 Dec 2026 14:36:35 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "XAUUSD": {
    "nom": "Or",
    "niveau": "élevé",
-   "pic_couverture": 2.32,
+   "pic_couverture": 1.98,
    "reference": "7 j",
-   "titres_6h": 20,
-   "titres_24h": 57,
-   "escalade": 17,
-   "apaisement": 2,
-   "ton": 0.47,
+   "titres_6h": 17,
+   "titres_24h": 58,
+   "escalade": 13,
+   "apaisement": 3,
+   "ton": 0.34,
    "sens_probable": 1,
    "titres": [
+    {
+     "titre": "Myanmar leader declares 36-hour Christmas ceasefire - NST Online",
+     "source": "NST Online",
+     "date": "Wed, 23 Dec 2026 14:42:20 GMT"
+    },
     {
      "titre": "A new wave of military escalation in the Middle East: airstrikes in Afghanistan and tanker explosions near Iran - Українські Національні Новини (УНН)",
      "source": "Українські Національні Новини (УНН)",
@@ -41,11 +67,6 @@
      "titre": "Nasarawa Threatens Sanctions Against Miners Over Environmental Pollution - Arise News",
      "source": "Arise News",
      "date": "Wed, 23 Dec 2026 13:36:54 GMT"
-    },
-    {
-     "titre": "India looks beyond four nuclear submarines, plans advanced S5-class fleet amid rising China naval challenge - Livemint",
-     "source": "Livemint",
-     "date": "Wed, 23 Dec 2026 13:35:00 GMT"
     }
    ],
    "source": "Google News"
@@ -53,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "élevé",
-   "pic_couverture": 1.95,
+   "pic_couverture": 1.92,
    "reference": "7 j",
-   "titres_6h": 63,
-   "titres_24h": 77,
-   "escalade": 51,
-   "apaisement": 31,
-   "ton": 0.28,
+   "titres_6h": 62,
+   "titres_24h": 75,
+   "escalade": 50,
+   "apaisement": 30,
+   "ton": 0.29,
    "sens_probable": -1,
    "titres": [
     {
-     "titre": "Russia Targets Kyiv With Around 30 Ballistic Missiles as Ukraine Faces Patriot Interceptor Shortage - UNITED24 Media",
+     "titre": "Russia Promised Thai Workers High-Paying Jobs—They Ended Up in Its Army - UNITED24 Media",
      "source": "UNITED24 Media",
-     "date": "Wed, 23 Dec 2026 14:10:05 GMT"
+     "date": "Wed, 23 Dec 2026 15:11:39 GMT"
     },
     {
-     "titre": "Russian strikes kill at least 19 in Ukraine, hours before Christmas ceasefire - ABC News & Headlines – Australian Broadcasting Corporation",
-     "source": "ABC News & Headlines – Australian Broadcasting Corporation",
-     "date": "Wed, 23 Dec 2026 14:09:49 GMT"
+     "titre": "Massive Russian strikes across Ukraine kill at least 16, hours before Christmas ceasefire - CBS News",
+     "source": "CBS News",
+     "date": "Wed, 23 Dec 2026 14:56:22 GMT"
     },
     {
-     "titre": "An hourslong Russian barrage on the eve of a Christmas ceasefire kills 16 in Ukraine - The Killeen Daily Herald",
-     "source": "The Killeen Daily Herald",
-     "date": "Wed, 23 Dec 2026 13:58:45 GMT"
+     "titre": "All Putin Wants for Christmas Is a New Generation of Soldiers - UNITED24 Media",
+     "source": "UNITED24 Media",
+     "date": "Wed, 23 Dec 2026 14:46:50 GMT"
     },
     {
-     "titre": "Russia ready to honour holiday ceasefire if Ukraine reciprocates as deadly strikes continue - TRT World",
-     "source": "TRT World",
-     "date": "Wed, 23 Dec 2026 13:53:27 GMT"
+     "titre": "Russia’s Globalized Market for Foreign Fighters Gets an AI Upgrade - World Politics Review",
+     "source": "World Politics Review",
+     "date": "Wed, 23 Dec 2026 14:33:34 GMT"
     }
    ],
    "source": "Google News"
@@ -88,34 +109,34 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "élevé",
-   "pic_couverture": 2.59,
+   "pic_couverture": 2.99,
    "reference": "7 j",
-   "titres_6h": 26,
-   "titres_24h": 60,
+   "titres_6h": 30,
+   "titres_24h": 64,
    "escalade": 19,
-   "apaisement": 7,
+   "apaisement": 6,
    "ton": 0.3,
    "sens_probable": -1,
    "titres": [
     {
+     "titre": "China Blasts EU; Blames Black Sea Turmoil To Ukraine War's Spillover; Kallas Stunned - The Times of India",
+     "source": "The Times of India",
+     "date": "Wed, 23 Dec 2026 14:35:03 GMT"
+    },
+    {
+     "titre": "Strait of Hormuz - RT International",
+     "source": "RT International",
+     "date": "Wed, 23 Dec 2026 14:26:28 GMT"
+    },
+    {
+     "titre": "The year in review: ECFR readers’ top choices of 2026 - European Council on Foreign Relations",
+     "source": "European Council on Foreign Relations",
+     "date": "Wed, 23 Dec 2026 14:11:57 GMT"
+    },
+    {
      "titre": "Ships worth over $15bn damaged in global wars during 2026 - TradeWinds News",
      "source": "TradeWinds News",
      "date": "Wed, 23 Dec 2026 14:01:12 GMT"
-    },
-    {
-     "titre": "Gold Price Prediction 2027 in India: Big Forecast By Switzerland Bank - Livemint",
-     "source": "Livemint",
-     "date": "Wed, 23 Dec 2026 13:16:51 GMT"
-    },
-    {
-     "titre": "Expert on French protests, internal crisis: money channelled into war, not domestic issues - СБ. Беларусь сегодня",
-     "source": "СБ. Беларусь сегодня",
-     "date": "Wed, 23 Dec 2026 12:55:00 GMT"
-    },
-    {
-     "titre": "ITA Airways heralds progress after early loan repayment - FlightGlobal",
-     "source": "FlightGlobal",
-     "date": "Wed, 23 Dec 2026 12:22:42 GMT"
     }
    ],
    "source": "Google News"
@@ -123,19 +144,24 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.37,
+   "pic_couverture": 1.21,
    "reference": "7 j",
-   "titres_6h": 33,
-   "titres_24h": 96,
-   "escalade": 10,
+   "titres_6h": 29,
+   "titres_24h": 97,
+   "escalade": 12,
    "apaisement": 1,
-   "ton": 0.17,
+   "ton": 0.2,
    "sens_probable": 0,
    "titres": [
     {
      "titre": "Calamos Laddered Bitcoin ETF declares an annual dividend of $0.5006 per share, payable Dec. 30. - Pluang",
      "source": "Pluang",
      "date": "Wed, 23 Dec 2026 14:16:55 GMT"
+    },
+    {
+     "titre": "China weighs rare earth export ban in response to US chip export bill - Cryptopolitan",
+     "source": "Cryptopolitan",
+     "date": "Wed, 23 Dec 2026 14:15:34 GMT"
     },
     {
      "titre": "iShares 20+ Year Treasury Bond Tokenized ETF (Coinbase): Funding, Investors, Team and Key Events - CryptoRank",
@@ -146,11 +172,6 @@
      "titre": "Two fund giants accounted for nearly 90% of Monday’s gross Bitcoin ETF outflows. What it means if your fund is one of them - The Economic Times",
      "source": "The Economic Times",
      "date": "Wed, 23 Dec 2026 13:46:13 GMT"
-    },
-    {
-     "titre": "Simplify Bitcoin Strategy ETF sets its monthly distribution at $0.2000, payable Dec. 31. - Pluang",
-     "source": "Pluang",
-     "date": "Wed, 23 Dec 2026 13:22:47 GMT"
     }
    ],
    "source": "Google News"
@@ -158,34 +179,34 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "extrême",
-   "pic_couverture": 4.64,
+   "pic_couverture": 4.98,
    "reference": "7 j",
-   "titres_6h": 44,
+   "titres_6h": 47,
    "titres_24h": 86,
-   "escalade": 54,
+   "escalade": 56,
    "apaisement": 2,
-   "ton": 0.84,
+   "ton": 0.83,
    "sens_probable": -1,
    "titres": [
+    {
+     "titre": "Trump slams bill restricting China chip exports in late-night text - New York Daily News",
+     "source": "New York Daily News",
+     "date": "Wed, 23 Dec 2026 15:11:02 GMT"
+    },
+    {
+     "titre": "China rejects new US sanctions on Iran, vows to protect its companies’ interests - Middle East Monitor",
+     "source": "Middle East Monitor",
+     "date": "Wed, 23 Dec 2026 14:54:00 GMT"
+    },
+    {
+     "titre": "'Large-scale trade war': Why Trump has warned US firms on chip sales ban to China - The Times of India",
+     "source": "The Times of India",
+     "date": "Wed, 23 Dec 2026 14:39:00 GMT"
+    },
     {
      "titre": "Trump fires off 2 am text warning the media that Congress’ AI chip bill could trigger trade war - Newswav",
      "source": "Newswav",
      "date": "Wed, 23 Dec 2026 14:17:16 GMT"
-    },
-    {
-     "titre": "Trump Warns of 'Trade War, and Worse' in 2am Text After NVIDIA Falls 4.6% and House Backs Chip Curbs 331-0 - International Business Times UK",
-     "source": "International Business Times UK",
-     "date": "Wed, 23 Dec 2026 13:56:56 GMT"
-    },
-    {
-     "titre": "Why Micron’s Immunity to the U.S.–China Trade War Is Cracking - Barron's",
-     "source": "Barron's",
-     "date": "Wed, 23 Dec 2026 13:52:30 GMT"
-    },
-    {
-     "titre": "PIIE's most read pieces of 2026 - Peterson Institute for International Economics",
-     "source": "Peterson Institute for International Economics",
-     "date": "Wed, 23 Dec 2026 13:44:27 GMT"
     }
    ],
    "source": "Google News"
@@ -193,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797431797611,
-    "c6": 8
-   },
    {
     "t": 1797434475232,
     "c6": 8
@@ -1152,13 +1169,13 @@
    {
     "t": 1798036295165,
     "c6": 0
+   },
+   {
+    "t": 1798038984184,
+    "c6": 35
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797431797611,
-    "c6": 11
-   },
    {
     "t": 1797434475232,
     "c6": 12
@@ -2114,13 +2131,13 @@
    {
     "t": 1798036295165,
     "c6": 20
+   },
+   {
+    "t": 1798038984184,
+    "c6": 17
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797431797611,
-    "c6": 43
-   },
    {
     "t": 1797434475232,
     "c6": 46
@@ -3076,13 +3093,13 @@
    {
     "t": 1798036295165,
     "c6": 63
+   },
+   {
+    "t": 1798038984184,
+    "c6": 62
    }
   ],
   "GER40": [
-   {
-    "t": 1797431797611,
-    "c6": 17
-   },
    {
     "t": 1797434475232,
     "c6": 17
@@ -4038,13 +4055,13 @@
    {
     "t": 1798036295165,
     "c6": 26
+   },
+   {
+    "t": 1798038984184,
+    "c6": 30
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797431797611,
-    "c6": 37
-   },
    {
     "t": 1797434475232,
     "c6": 35
@@ -5000,13 +5017,13 @@
    {
     "t": 1798036295165,
     "c6": 33
+   },
+   {
+    "t": 1798038984184,
+    "c6": 29
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797431797611,
-    "c6": 9
-   },
    {
     "t": 1797434475232,
     "c6": 9
@@ -5962,6 +5979,10 @@
    {
     "t": 1798036295165,
     "c6": 44
+   },
+   {
+    "t": 1798038984184,
+    "c6": 47
    }
   ]
  }
