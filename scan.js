@@ -521,7 +521,10 @@ function zoneAlerts(msgs, status) {
 function briefing(msgs) {
   /* briefing 30 min avant chaque session ; s'il a été manqué (scanner arrêté), rattrapage dans les 2 premières heures */
   const hR = t => new Date(t).toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit', timeZone: 'Indian/Reunion' }).replace(':', 'h');
-  const S_ = (IN.sessions || []).filter(s => s.k !== 'londres_pm').find(s => now >= s.debut - 35 * 6e4 && now < Math.min(s.fin, s.debut + 2 * 36e5));
+  /* 23/12 (Pierre) : le briefing de New York part 30 min avant la kill zone US (ouverture de Wall Street, 18 h 30 La Réunion), pas avant le début de session */
+  const kzUS = s => { for (let t = s.debut; t < s.fin; t += 5 * 6e4) if (ENGINE.killzones(t).us) return t; return s.debut; };
+  const avant = s => s.k === 'newyork' ? kzUS(s) - 30 * 6e4 : s.debut - 35 * 6e4;
+  const S_ = (IN.sessions || []).filter(s => s.k !== 'londres_pm').find(s => now >= avant(s) && now < Math.min(s.fin, s.debut + 2 * 36e5, avant(s) + 2 * 36e5));
   if (!S_) return; const sess = { k: S_.k, n: `${S_.nom} (${hR(S_.debut)}–${hR(S_.fin)})` }; const key = `${jourR(S_.debut)}|briefing|${sess.k}`; if (ETAT[key]) return;
   const lines = [now < S_.debut ? `Briefing avant la ${sess.n}` : `Briefing ${sess.n}, session en cours`, ''];
   for (const sym of IN.actifs_scannes || []) {

@@ -308,6 +308,7 @@ check('Capital.com : nouvel essai avec attente si la connexion est limitée (429
 check('Ordres limites envoyés aux comptes principaux : suivis par le scan (statut ouvert → stop suiveur, TP, retournement)', /statut: 'ouvert', etapes: 0, source: 'ordre limite/.test(lire('limite/vers_principal.js')) && /if \(!r\.statut\) r\.statut = 'ouvert'/.test(lire('scan.js')), 'ordres limites non suivis');
 check('Ordres limites DAX à 0,5 % sur Upcomers OR DAX uniquement (prise partielle possible), 0,25 % ailleurs', JSON.stringify(JSON.parse(lire('execution.json')).comptes_ctrader.find(a => a.compte === 50002094).limite_risque_pct) === '{"GER40":0.5}' && JSON.parse(lire('execution.json')).comptes_ctrader.filter(a => a.limite_risque_pct).length === 1 && /sig\.limite && A\.limite_risque_pct/.test(lire('ctrader_comptes.js')), 'risque des ordres limites');
 check('Ordre limite refusé pour obstacle avant 2R sur l\'or : confié à la reprise après obstacle (même filtres, risque de l\'ordre limite)', /reprise_limite: true/.test(lire('limite/vers_principal.js')) && /!h\.reprise_limite/.test(lire('scan.js')) && /statut: 'non pris \(obstacle avant 2R\)'/.test(lire('limite/vers_principal.js')), 'reprise des ordres limites');
+check('Briefing de New York 30 min avant la kill zone US (Wall Street)', /kzUS\(s\) - 30 \* 6e4/.test(lire('scan.js')), 'briefing NY');
 console.log(`Contrôle complet : ${ok.length} points OK, ${ko.length} problème(s)`);
 if (ko.length) { console.log('PROBLÈMES :\n- ' + ko.join('\n- ')); process.exitCode = 1; }
 else console.log('Tout est cohérent.');
