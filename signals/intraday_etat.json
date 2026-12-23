@@ -1,67 +1,5 @@
 {
- "ouverts": [
-  {
-   "id": "1798045620000|VENTE",
-   "t": 1798045694754,
-   "sens": "VENTE",
-   "dir": -1,
-   "e": 3593.68,
-   "sl": 3598.9,
-   "r1": 3588.48,
-   "r5": 3568.37,
-   "tp2R": 4.86,
-   "mur": null,
-   "fin": 1798074494754,
-   "jambes": [
-    {
-     "nom": "1R",
-     "part": 0.2,
-     "taille": 18.07,
-     "tp": 3588.48,
-     "dealId": "00000000-7cca-60ae-04a5-00050055311e",
-     "niveau": 3593.68,
-     "garanti": true
-    },
-    {
-     "nom": "5R",
-     "part": 0.5,
-     "taille": 45.19,
-     "tp": 3568.37,
-     "dealId": "00000000-7cca-60be-04a5-00050055311e",
-     "niveau": 3593.58,
-     "garanti": true
-    },
-    {
-     "nom": "libre",
-     "part": 0.30000000000000004,
-     "taille": 27.13,
-     "tp": null,
-     "dealId": "00000000-7cca-60cd-04a5-00050055311e",
-     "niveau": 3593.63,
-     "garanti": true
-    }
-   ],
-   "be": false,
-   "tp5": false,
-   "maxFav": 0,
-   "zone": {
-    "type": "supply",
-    "tf": "M15",
-    "lo": 3597.61,
-    "hi": 3603.08,
-    "ne": 1798033500000,
-    "bos": 985,
-    "touch": null,
-    "casse": null,
-    "maxAge": 1798292700000
-   },
-   "nconf": 3,
-   "risque": 470.97,
-   "taille": 90.39,
-   "spread": 0.5,
-   "R": 5.21
-  }
- ],
+ "ouverts": [],
  "zones_prises": {
   "M15|3698.27|3705.94": 1797336005900,
   "M15|3668.07|3677.49": 1797343567694,
@@ -89,7 +27,7 @@
   "M15|3597.61|3603.08": 1798045694754
  },
  "derniere_entree": 1798045694754,
- "derniere_bougie": 1798045620000,
+ "derniere_bougie": 1798045860000,
  "annonce_demarrage": 1797270835903,
  "diag": [
   {
@@ -8233,6 +8171,18 @@
    "sens": "ACHAT",
    "e": 3595.85,
    "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (2 unité(s) de temps)"
+  },
+  {
+   "t": 1798045740000,
+   "sens": "ACHAT",
+   "e": 3595.03,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (1 unité(s) de temps)"
+  },
+  {
+   "t": 1798045860000,
+   "sens": "ACHAT",
+   "e": 3596.85,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (1 unité(s) de temps)"
   }
  ]
 }

@@ -1568,5 +1568,74 @@
   "be_partiel": true,
   "clos": 1798007771948,
   "r": 0.2
+ },
+ {
+  "id": "1798045620000|VENTE",
+  "t": 1798045694754,
+  "sens": "VENTE",
+  "dir": -1,
+  "e": 3593.68,
+  "sl": 3598.9,
+  "r1": 3588.48,
+  "r5": 3568.37,
+  "tp2R": 4.86,
+  "mur": null,
+  "fin": 1798074494754,
+  "jambes": [
+   {
+    "nom": "1R",
+    "part": 0.2,
+    "taille": 18.07,
+    "tp": 3588.48,
+    "dealId": "00000000-7cca-60ae-04a5-00050055311e",
+    "niveau": 3593.68,
+    "garanti": true,
+    "ferme": 1798045964890,
+    "prix_sortie": 3598.84
+   },
+   {
+    "nom": "5R",
+    "part": 0.5,
+    "taille": 45.19,
+    "tp": 3568.37,
+    "dealId": "00000000-7cca-60be-04a5-00050055311e",
+    "niveau": 3593.58,
+    "garanti": true,
+    "ferme": 1798045964890,
+    "prix_sortie": 3598.84
+   },
+   {
+    "nom": "libre",
+    "part": 0.30000000000000004,
+    "taille": 27.13,
+    "tp": null,
+    "dealId": "00000000-7cca-60cd-04a5-00050055311e",
+    "niveau": 3593.63,
+    "garanti": true,
+    "ferme": 1798045964890,
+    "prix_sortie": 3598.84
+   }
+  ],
+  "be": false,
+  "tp5": false,
+  "maxFav": 0.005758157389586438,
+  "zone": {
+   "type": "supply",
+   "tf": "M15",
+   "lo": 3597.61,
+   "hi": 3603.08,
+   "ne": 1798033500000,
+   "bos": 985,
+   "touch": null,
+   "casse": null,
+   "maxAge": 1798292700000
+  },
+  "nconf": 3,
+  "risque": 470.97,
+  "taille": 90.39,
+  "spread": 0.5,
+  "R": 5.21,
+  "clos": 1798045964890,
+  "r": -1
  }
 ]
