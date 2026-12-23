@@ -1,10 +1,10 @@
 {
- "le": 1798014024039,
+ "le": 1798014323892,
  "fenetre": "kill zone de Londres",
  "setups": true,
  "actifs": {
   "XAUUSD": "CHoCH M5 trop ancien (plus de 30 min) ; supply Asie touchée, CHoCH M5 pas encore validé",
-  "EURUSD": "demand Asie touchée, CHoCH M5 pas encore validé ; stop trop large (entrée tardive)",
+  "EURUSD": "demand H1 touchée, CHoCH M5 pas encore validé ; stop trop large (entrée tardive)",
   "GER40": "aucune demand touchée ; stop trop large (entrée tardive)",
   "BTCUSD": "CHoCH M5 trop ancien (plus de 30 min) ; supply H4 touchée, CHoCH M5 pas encore validé",
   "USOIL": "demand Asie touchée, CHoCH M5 pas encore validé ; aucune supply touchée"
@@ -35,7 +35,7 @@
   },
   "XAUUSD": {
    "source": "Alpine (recalées sur Capital.com)",
-   "ecart": 0.12
+   "ecart": 0.13
   }
  },
  "stats": {
