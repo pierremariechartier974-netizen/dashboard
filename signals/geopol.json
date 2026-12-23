@@ -1,18 +1,23 @@
 {
- "le": 1798004479972,
+ "le": 1798007185994,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.63,
+   "pic_couverture": 0.4,
    "reference": "7 j",
-   "titres_6h": 11,
+   "titres_6h": 7,
    "titres_24h": 100,
-   "escalade": 24,
-   "apaisement": 5,
-   "ton": 0.45,
+   "escalade": 22,
+   "apaisement": 4,
+   "ton": 0.46,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Brent Declines After Trump Says ‘No Immediate Plan’ To Attack Iran, Saudi Crude Exports Hit Eight-Month High, Oil Stocks Rally In 2026 - Stocktwits",
+     "source": "Stocktwits",
+     "date": "Wed, 23 Dec 2026 06:13:21 GMT"
+    },
     {
      "titre": "Oil climbs as tanker attacks escalate near Strait of Hormuz - Irish Independent",
      "source": "Irish Independent",
@@ -27,11 +32,6 @@
      "titre": "Oil stays high as ships face rising risks - Ticker News",
      "source": "Ticker News",
      "date": "Wed, 23 Dec 2026 04:49:51 GMT"
-    },
-    {
-     "titre": "Two oil tankers hit sea mines in Strait of Hormuz - Report.az",
-     "source": "Report.az",
-     "date": "Wed, 23 Dec 2026 04:25:18 GMT"
     }
    ],
    "source": "Google News"
@@ -39,34 +39,34 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.03,
+   "pic_couverture": 1.14,
    "reference": "7 j",
-   "titres_6h": 9,
-   "titres_24h": 52,
-   "escalade": 8,
+   "titres_6h": 10,
+   "titres_24h": 51,
+   "escalade": 6,
    "apaisement": 0,
-   "ton": 0.36,
+   "ton": 0.32,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "SCMP warns Indonesia risks inheriting Turkey's geopolitical troubles if it buys S-400s - ssbulten.com.tr",
+     "source": "ssbulten.com.tr",
+     "date": "Wed, 23 Dec 2026 06:11:33 GMT"
+    },
     {
      "titre": "Gold muted as markets await US inflation data - Ammon News",
      "source": "Ammon News",
      "date": "Wed, 23 Dec 2026 05:39:48 GMT"
     },
     {
+     "titre": "Dubai gold holds steady as global pressure builds - Gulf News",
+     "source": "Gulf News",
+     "date": "Wed, 23 Dec 2026 05:39:38 GMT"
+    },
+    {
      "titre": "Gold holds ground as markets await U.S. inflation data - CNBC",
      "source": "CNBC",
      "date": "Wed, 23 Dec 2026 04:46:00 GMT"
-    },
-    {
-     "titre": "Gold slumped over 20% in 2026; what’s next? - Investing.com India",
-     "source": "Investing.com India",
-     "date": "Wed, 23 Dec 2026 03:55:33 GMT"
-    },
-    {
-     "titre": "OUTLOOK '27: GCC appetite for PET imports hinges on geopolitical development - ICIS",
-     "source": "ICIS",
-     "date": "Wed, 23 Dec 2026 03:35:42 GMT"
     }
    ],
    "source": "Google News"
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.61,
+   "pic_couverture": 0.79,
    "reference": "7 j",
-   "titres_6h": 20,
-   "titres_24h": 77,
-   "escalade": 29,
-   "apaisement": 12,
-   "ton": 0.37,
+   "titres_6h": 26,
+   "titres_24h": 81,
+   "escalade": 38,
+   "apaisement": 18,
+   "ton": 0.38,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Germany arrests 2 Latvians over alleged arson plot against drone parts firm - Al Jazeera",
-     "source": "Al Jazeera",
-     "date": "Wed, 23 Dec 2026 05:15:16 GMT"
+     "titre": "IMF approves $1.6 billion in new funding for Ukraine - TRT World",
+     "source": "TRT World",
+     "date": "Wed, 23 Dec 2026 06:24:53 GMT"
     },
     {
-     "titre": "Ukraine News Today: Breaking Updates & Live Coverage - December 23, 2026 from Kyiv Post - Kyiv Post",
-     "source": "Kyiv Post",
-     "date": "Wed, 23 Dec 2026 05:02:30 GMT"
+     "titre": "Poland’s Nawrocki Vetoes Russia Sanctions Bill Over Free Speech - ClashReport",
+     "source": "ClashReport",
+     "date": "Wed, 23 Dec 2026 06:19:00 GMT"
     },
     {
-     "titre": "Ukraine war briefing: Kyiv strikes Russia with first locally made ballistic missile; IMF warns of mounting debt - The Guardian",
-     "source": "The Guardian",
-     "date": "Wed, 23 Dec 2026 04:59:00 GMT"
+     "titre": "Russia Unveils Monument to North Korean Soldiers in Kursk - 조선일보",
+     "source": "조선일보",
+     "date": "Wed, 23 Dec 2026 06:10:10 GMT"
     },
     {
-     "titre": "Map of Suspected Russian Sabotage Attacks Across Europe Since Ukraine War - Newsweek",
-     "source": "Newsweek",
-     "date": "Wed, 23 Dec 2026 04:37:00 GMT"
+     "titre": "Ukraine says 8 killed, 27 injured in Russian strikes - Anadolu Ajansı",
+     "source": "Anadolu Ajansı",
+     "date": "Wed, 23 Dec 2026 06:02:09 GMT"
     }
    ],
    "source": "Google News"
@@ -109,15 +109,25 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.39,
+   "pic_couverture": 0.58,
    "reference": "7 j",
-   "titres_6h": 4,
-   "titres_24h": 54,
-   "escalade": 8,
+   "titres_6h": 6,
+   "titres_24h": 53,
+   "escalade": 10,
    "apaisement": 1,
-   "ton": 0.5,
+   "ton": 0.64,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "I live in Moscow. This is what Russians really think of Putin’s war - The i Paper",
+     "source": "The i Paper",
+     "date": "Wed, 23 Dec 2026 06:00:00 GMT"
+    },
+    {
+     "titre": "2026: A world gripped by conflict, power rivalry and climate crisis - myRepublica",
+     "source": "myRepublica",
+     "date": "Wed, 23 Dec 2026 05:51:18 GMT"
+    },
     {
      "titre": "Chairman’s Message - 一般財団法人 日本エネルギー経済研究所",
      "source": "一般財団法人 日本エネルギー経済研究所",
@@ -127,16 +137,6 @@
      "titre": "The US is stepping up preparations for possible military strikes on Cuba – NYT - Українські Національні Новини (УНН)",
      "source": "Українські Національні Новини (УНН)",
      "date": "Wed, 23 Dec 2026 02:38:42 GMT"
-    },
-    {
-     "titre": "Iran fuel crisis deepens amid war and sanctions - DW.com",
-     "source": "DW.com",
-     "date": "Wed, 23 Dec 2026 02:08:54 GMT"
-    },
-    {
-     "titre": "What do Russia’s latest ballistic missile strikes on Kyiv mean for Ukraine and European security? - Latest news from Azerbaijan",
-     "source": "Latest news from Azerbaijan",
-     "date": "Wed, 23 Dec 2026 01:03:29 GMT"
     }
    ],
    "source": "Google News"
@@ -144,34 +144,34 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.57,
+   "pic_couverture": 0.61,
    "reference": "7 j",
-   "titres_6h": 14,
-   "titres_24h": 94,
-   "escalade": 6,
-   "apaisement": 2,
-   "ton": 0.09,
+   "titres_6h": 15,
+   "titres_24h": 96,
+   "escalade": 7,
+   "apaisement": 3,
+   "ton": 0.1,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "US Spot-Bitcoin ETFs See $77.42 Million in Net Outflows, Extending Two-Day Streak - bloomingbit",
-     "source": "bloomingbit",
-     "date": "Wed, 23 Dec 2026 05:12:22 GMT"
+     "titre": "ETF Market Watch | Cryptocurrency ETFs rise as Anthropic's quantum-resistant research eases concerns - Moomoo",
+     "source": "Moomoo",
+     "date": "Wed, 23 Dec 2026 06:16:56 GMT"
     },
     {
-     "titre": "ProPublica traces $366M from World Liberty to Trump-linked crypto wallets - MLQ.ai",
-     "source": "MLQ.ai",
-     "date": "Wed, 23 Dec 2026 05:03:45 GMT"
+     "titre": "Crypto hacks hit record $9.62B in 2026: CertiK - CoinGeek",
+     "source": "CoinGeek",
+     "date": "Wed, 23 Dec 2026 06:00:00 GMT"
     },
     {
-     "titre": "Cyber riches and crypto ruin: 2026’s ETF winners and losers - AFR",
-     "source": "AFR",
-     "date": "Wed, 23 Dec 2026 05:00:00 GMT"
+     "titre": "Bitcoin Pushes Above $47,000 as Cryptocurrency Market Stages Recovery - FinanceFeeds",
+     "source": "FinanceFeeds",
+     "date": "Wed, 23 Dec 2026 05:46:49 GMT"
     },
     {
-     "titre": "Daiwa Securities to Enter Crypto Trading in 2027 Ahead of ETF Approval - WEEX",
-     "source": "WEEX",
-     "date": "Wed, 23 Dec 2026 04:46:15 GMT"
+     "titre": "Why is Bitcoin price up today, December 23? - Crypto News",
+     "source": "Crypto News",
+     "date": "Wed, 23 Dec 2026 05:42:00 GMT"
     }
    ],
    "source": "Google News"
@@ -179,34 +179,34 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 1.5,
+   "pic_couverture": 1.72,
    "reference": "7 j",
-   "titres_6h": 14,
-   "titres_24h": 55,
-   "escalade": 18,
+   "titres_6h": 16,
+   "titres_24h": 56,
+   "escalade": 20,
    "apaisement": 2,
-   "ton": 0.64,
+   "ton": 0.67,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Global investors grow more bullish on China, fret tech disruptions, Teneo survey shows - Reuters",
+     "source": "Reuters",
+     "date": "Wed, 23 Dec 2026 06:04:55 GMT"
+    },
+    {
+     "titre": "Congress passes tougher chip export controls - Morning Brew",
+     "source": "Morning Brew",
+     "date": "Wed, 23 Dec 2026 06:01:00 GMT"
+    },
+    {
+     "titre": "China Urges Retaliation Against US Chip Export Curbs - Dainik Jagran MP CG",
+     "source": "Dainik Jagran MP CG",
+     "date": "Wed, 23 Dec 2026 05:43:44 GMT"
+    },
     {
      "titre": "China Industry Body Urges Sanctions Over US Chip Export Restrictions - Asianet Newsable",
      "source": "Asianet Newsable",
      "date": "Wed, 23 Dec 2026 05:30:06 GMT"
-    },
-    {
-     "titre": "China Opposes US Sanctions and Pressure on Cuba - azat.tv",
-     "source": "azat.tv",
-     "date": "Wed, 23 Dec 2026 05:30:00 GMT"
-    },
-    {
-     "titre": "Australia is not losing cyber battle despite AI-driven threat escalation, RMIT expert says - Cyber Daily",
-     "source": "Cyber Daily",
-     "date": "Wed, 23 Dec 2026 04:02:35 GMT"
-    },
-    {
-     "titre": "Mobile alarms, security upgrades and de-escalation training: life for MPs after Helen Haines’ alleged attack - The Guardian",
-     "source": "The Guardian",
-     "date": "Wed, 23 Dec 2026 03:40:00 GMT"
     }
    ],
    "source": "Google News"
@@ -214,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797402366015,
-    "c6": 6
-   },
    {
     "t": 1797405070195,
     "c6": 8
@@ -1169,13 +1165,13 @@
    {
     "t": 1798004479972,
     "c6": 11
+   },
+   {
+    "t": 1798007185994,
+    "c6": 7
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797402366015,
-    "c6": 9
-   },
    {
     "t": 1797405070195,
     "c6": 0
@@ -2127,13 +2123,13 @@
    {
     "t": 1798004479972,
     "c6": 9
+   },
+   {
+    "t": 1798007185994,
+    "c6": 10
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797402366015,
-    "c6": 43
-   },
    {
     "t": 1797405070195,
     "c6": 38
@@ -3085,13 +3081,13 @@
    {
     "t": 1798004479972,
     "c6": 20
+   },
+   {
+    "t": 1798007185994,
+    "c6": 26
    }
   ],
   "GER40": [
-   {
-    "t": 1797402366015,
-    "c6": 8
-   },
    {
     "t": 1797405070195,
     "c6": 8
@@ -4043,13 +4039,13 @@
    {
     "t": 1798004479972,
     "c6": 4
+   },
+   {
+    "t": 1798007185994,
+    "c6": 6
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797402366015,
-    "c6": 23
-   },
    {
     "t": 1797405070195,
     "c6": 0
@@ -5001,13 +4997,13 @@
    {
     "t": 1798004479972,
     "c6": 14
+   },
+   {
+    "t": 1798007185994,
+    "c6": 15
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797402366015,
-    "c6": 12
-   },
    {
     "t": 1797405070195,
     "c6": 13
@@ -5959,6 +5955,10 @@
    {
     "t": 1798004479972,
     "c6": 14
+   },
+   {
+    "t": 1798007185994,
+    "c6": 16
    }
   ]
  }
