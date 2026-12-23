@@ -1,18 +1,23 @@
 {
- "le": 1798062984930,
+ "le": 1798065662255,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 1.47,
+   "pic_couverture": 1.13,
    "reference": "7 j",
-   "titres_6h": 26,
+   "titres_6h": 20,
    "titres_24h": 98,
-   "escalade": 36,
+   "escalade": 35,
    "apaisement": 3,
-   "ton": 0.56,
+   "ton": 0.57,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Gulf oil exports recover despite tanker attacks — but Hormuz shipping comes at a price - Gulf News",
+     "source": "Gulf News",
+     "date": "Wed, 23 Dec 2026 22:12:00 GMT"
+    },
     {
      "titre": "Goldman Sachs says Middle East oil exports withstand Hormuz disruptions - Oil & Gas 360",
      "source": "Oil & Gas 360",
@@ -24,14 +29,9 @@
      "date": "Wed, 23 Dec 2026 21:25:00 GMT"
     },
     {
-     "titre": "Sanctions now cover a fifth of global crude tanker capacity - Splash247",
-     "source": "Splash247",
-     "date": "Wed, 23 Dec 2026 20:58:06 GMT"
-    },
-    {
-     "titre": "Drones attack three oil tankers near Basra — Cyprus Mail - UA.NEWS",
-     "source": "UA.NEWS",
-     "date": "Wed, 23 Dec 2026 20:37:20 GMT"
+     "titre": "Iran: Four oil tankers catch fire near Strait of Hormuz - Nessma TV",
+     "source": "Nessma TV",
+     "date": "Wed, 23 Dec 2026 21:10:17 GMT"
     }
    ],
    "source": "Google News"
@@ -39,15 +39,25 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.27,
+   "pic_couverture": 0.8,
    "reference": "7 j",
-   "titres_6h": 11,
-   "titres_24h": 51,
-   "escalade": 17,
-   "apaisement": 5,
-   "ton": 0.41,
+   "titres_6h": 7,
+   "titres_24h": 48,
+   "escalade": 18,
+   "apaisement": 6,
+   "ton": 0.43,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Tariffs, AI, Humanoid Robots: 8 Questions for Manufacturing in 2027 - IndustryWeek",
+     "source": "IndustryWeek",
+     "date": "Wed, 23 Dec 2026 22:08:06 GMT"
+    },
+    {
+     "titre": "Finland Shoots Down Suspect Drone or Missile in Its Airspace - Livemint",
+     "source": "Livemint",
+     "date": "Wed, 23 Dec 2026 21:00:21 GMT"
+    },
     {
      "titre": "Trump Signals No Urgent Iran Attack And Urges Russia Christmas De-Escalation - Sahi",
      "source": "Sahi",
@@ -57,16 +67,6 @@
      "titre": "CM Revanth Reddy sanctions Indiramma house for gold medallist - The Hans India",
      "source": "The Hans India",
      "date": "Wed, 23 Dec 2026 19:29:33 GMT"
-    },
-    {
-     "titre": "Pinpointing the Middlemen Who Keep Sudan’s War Machine Running - The Washington Institute",
-     "source": "The Washington Institute",
-     "date": "Wed, 23 Dec 2026 18:38:27 GMT"
-    },
-    {
-     "titre": "‘It was a normal life. Then the war started’ - displaced Ukrainians mark another Christmas in Inverness - Inverness Courier",
-     "source": "Inverness Courier",
-     "date": "Wed, 23 Dec 2026 18:00:00 GMT"
     }
    ],
    "source": "Google News"
@@ -74,54 +74,38 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.44,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 47,
-   "titres_24h": 81,
-   "escalade": 56,
-   "apaisement": 34,
-   "ton": 0.29,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Russian defense minister inspects Northern Group of Forces - Anadolu Ajansı",
-     "source": "Anadolu Ajansı",
-     "date": "Wed, 23 Dec 2026 21:51:39 GMT"
-    },
-    {
-     "titre": "First of Ukraine Christmas ceasefires goes into effect shortly after Russian barrage - DW.com",
-     "source": "DW.com",
-     "date": "Wed, 23 Dec 2026 21:40:08 GMT"
-    },
-    {
-     "titre": "France Leads Ten-Nation Push to Produce Interceptor Missiles Directly in Ukraine in 2027 - UNITED24 Media",
-     "source": "UNITED24 Media",
-     "date": "Wed, 23 Dec 2026 21:35:47 GMT"
-    },
-    {
-     "titre": "Christmas ceasefire begins in Ukraine after deadly Russian barrage - crossroadstoday.com",
-     "source": "crossroadstoday.com",
-     "date": "Wed, 23 Dec 2026 21:33:45 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 1.26,
+   "pic_couverture": 1.15,
    "reference": "7 j",
-   "titres_6h": 13,
-   "titres_24h": 64,
-   "escalade": 13,
-   "apaisement": 6,
-   "ton": 0.18,
+   "titres_6h": 12,
+   "titres_24h": 63,
+   "escalade": 16,
+   "apaisement": 5,
+   "ton": 0.28,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Ukraine-Russia holiday ceasefire goes into effect - Breakingthenews.net",
-     "source": "Breakingthenews.net",
-     "date": "Wed, 23 Dec 2026 21:14:00 GMT"
+     "titre": "Indonesia Rice Crisis: Drought Threatens 50% January Harvest Drop - ClashReport",
+     "source": "ClashReport",
+     "date": "Wed, 23 Dec 2026 22:35:00 GMT"
+    },
+    {
+     "titre": "UKRAINE-CRISIS/ATTACK-ZAPORIZHZHIA - San Mateo Daily Journal",
+     "source": "San Mateo Daily Journal",
+     "date": "Wed, 23 Dec 2026 22:00:26 GMT"
     },
     {
      "titre": "UN approves Catherine Pollard as caretaker secretary-general after failing to choose a new leader - Boston Herald",
@@ -132,11 +116,6 @@
      "titre": "Russia Reaffirms Importance of Adjusting Sanctions Against Yemen - Foreign Ministry - www.nampa.org",
      "source": "www.nampa.org",
      "date": "Wed, 23 Dec 2026 20:00:10 GMT"
-    },
-    {
-     "titre": "IEA chief Birol warns 2027 could bring deeper global energy crisis - TRT World",
-     "source": "TRT World",
-     "date": "Wed, 23 Dec 2026 18:40:14 GMT"
     }
    ],
    "source": "Google News"
@@ -144,34 +123,34 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.34,
+   "pic_couverture": 1.21,
    "reference": "7 j",
-   "titres_6h": 32,
+   "titres_6h": 29,
    "titres_24h": 98,
-   "escalade": 16,
+   "escalade": 14,
    "apaisement": 0,
-   "ton": 0.27,
+   "ton": 0.24,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "The US$75 billion crypto ETF boom risks a trail of ‘Zombie’ funds - The Business Times",
+     "source": "The Business Times",
+     "date": "Wed, 23 Dec 2026 22:30:00 GMT"
+    },
+    {
+     "titre": "BTC NTA 23-12-2026 $1.87330 - BusinessDesk",
+     "source": "BusinessDesk",
+     "date": "Wed, 23 Dec 2026 22:14:48 GMT"
+    },
+    {
+     "titre": "Bitcoin Falls Below $47,000 as Sticky U.S. Inflation and ETF Outflows Weigh - BigGo Finance",
+     "source": "BigGo Finance",
+     "date": "Wed, 23 Dec 2026 22:05:00 GMT"
+    },
     {
      "titre": "IBIT Price Forecast: $26.71, $28.92 Target as ETF Outflows Slow - TradingNEWS",
      "source": "TradingNEWS",
      "date": "Wed, 23 Dec 2026 21:31:33 GMT"
-    },
-    {
-     "titre": "US SEC and CFTC Cryptocurrency Regulations May Face Political Obstacles in 2027 - Cryptonews.net",
-     "source": "Cryptonews.net",
-     "date": "Wed, 23 Dec 2026 21:29:37 GMT"
-    },
-    {
-     "titre": "Lake Jackson City Council weighs Bitcoin kiosk ban over fraud concerns - The Facts",
-     "source": "The Facts",
-     "date": "Wed, 23 Dec 2026 21:21:00 GMT"
-    },
-    {
-     "titre": "Sam Altman says OpenAI’s AI safety commitment does not depend on regulation - Crypto Briefing",
-     "source": "Crypto Briefing",
-     "date": "Wed, 23 Dec 2026 21:15:44 GMT"
     }
    ],
    "source": "Google News"
@@ -179,34 +158,34 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "élevé",
-   "pic_couverture": 1.91,
+   "pic_couverture": 3.0,
    "reference": "7 j",
-   "titres_6h": 20,
-   "titres_24h": 97,
-   "escalade": 62,
-   "apaisement": 2,
-   "ton": 0.86,
+   "titres_6h": 32,
+   "titres_24h": 96,
+   "escalade": 55,
+   "apaisement": 15,
+   "ton": 0.53,
    "sens_probable": -1,
    "titres": [
     {
-     "titre": "Trump and Congress Might Be Stumbling Into a China Trade War. Which Stocks Could Get Hurt. - Barron's",
-     "source": "Barron's",
-     "date": "Wed, 23 Dec 2026 21:53:35 GMT"
+     "titre": "Trump says US-China trade truce extension will prevent tariff escalation - Chosunbiz",
+     "source": "Chosunbiz",
+     "date": "Wed, 23 Dec 2026 22:23:00 GMT"
     },
     {
-     "titre": "Trump Signals Opposition To AI Chips Bill, Warns Of China Trade War - Investor's Business Daily",
-     "source": "Investor's Business Daily",
-     "date": "Wed, 23 Dec 2026 21:34:00 GMT"
+     "titre": "U.S. and China Extend Trade Truce Through July 10, 2027 - 41NBC News",
+     "source": "41NBC News",
+     "date": "Wed, 23 Dec 2026 22:15:49 GMT"
     },
     {
-     "titre": "Breaking: U.S. and China Extend Trade Truce by Six Months Until July - 조선일보",
-     "source": "조선일보",
-     "date": "Wed, 23 Dec 2026 21:30:07 GMT"
+     "titre": "US, China extend trade truce until July 10: Bessent - Yahoo News Singapore",
+     "source": "Yahoo News Singapore",
+     "date": "Wed, 23 Dec 2026 22:12:30 GMT"
     },
     {
-     "titre": "Trump Warns Semiconductor Export Control Law Will Spark Trade War - news.sbs.co.kr",
-     "source": "news.sbs.co.kr",
-     "date": "Wed, 23 Dec 2026 21:24:05 GMT"
+     "titre": "US, China agree to 6-month extension of Busan Agreement until July 2027 - ANI News",
+     "source": "ANI News",
+     "date": "Wed, 23 Dec 2026 22:09:00 GMT"
     }
    ],
    "source": "Google News"
@@ -214,10 +193,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797459972970,
-    "c6": 23
-   },
    {
     "t": 1797462660657,
     "c6": 23
@@ -1173,13 +1148,13 @@
    {
     "t": 1798062984930,
     "c6": 26
+   },
+   {
+    "t": 1798065662255,
+    "c6": 20
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797459972970,
-    "c6": 10
-   },
    {
     "t": 1797462660657,
     "c6": 13
@@ -2135,13 +2110,13 @@
    {
     "t": 1798062984930,
     "c6": 11
+   },
+   {
+    "t": 1798065662255,
+    "c6": 7
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797459972970,
-    "c6": 31
-   },
    {
     "t": 1797462660657,
     "c6": 31
@@ -3097,13 +3072,13 @@
    {
     "t": 1798062984930,
     "c6": 47
+   },
+   {
+    "t": 1798065662255,
+    "c6": 0
    }
   ],
   "GER40": [
-   {
-    "t": 1797459972970,
-    "c6": 6
-   },
    {
     "t": 1797462660657,
     "c6": 3
@@ -4059,13 +4034,13 @@
    {
     "t": 1798062984930,
     "c6": 13
+   },
+   {
+    "t": 1798065662255,
+    "c6": 12
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797459972970,
-    "c6": 29
-   },
    {
     "t": 1797462660657,
     "c6": 27
@@ -5021,13 +4996,13 @@
    {
     "t": 1798062984930,
     "c6": 32
+   },
+   {
+    "t": 1798065662255,
+    "c6": 29
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797459972970,
-    "c6": 3
-   },
    {
     "t": 1797462660657,
     "c6": 1
@@ -5983,6 +5958,10 @@
    {
     "t": 1798062984930,
     "c6": 20
+   },
+   {
+    "t": 1798065662255,
+    "c6": 32
    }
   ]
  }
