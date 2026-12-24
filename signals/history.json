@@ -5631,5 +5631,87 @@
    }
   ],
   "stop_courant": 1.07229
+ },
+ {
+  "cle": "GER40|1|26369.9",
+  "t": 1798115640310,
+  "type": "ZONE",
+  "statut": "ouvert",
+  "etapes": 0,
+  "source": "ordre limite (bord de zone)",
+  "limite": true,
+  "symbole": "GER40",
+  "sens": "ACHAT",
+  "entree": 26392.3,
+  "stop": 26368,
+  "zone": [
+   26369.9,
+   26388.5
+  ],
+  "epic": "DE40",
+  "eurusd": 1.0694,
+  "etoiles": 4,
+  "variables": {
+   "vpin_eleve": 0,
+   "flux_aligne": 0,
+   "flux_contre": 0,
+   "zone_h4": 0,
+   "zone_h1_h4": 0,
+   "zone_fraiche": 1,
+   "zone_fvg": 0,
+   "zone_fib": 1,
+   "htf_aligne": 1,
+   "htf_contre": 0,
+   "ema50_h1_aligne": 1,
+   "ema200_h1_aligne": 1,
+   "inter_aligne": 0,
+   "inter_contre": 0,
+   "biais_macro_aligne": 1,
+   "gamma_confluence": 0,
+   "achat": 1,
+   "zone_flip": 0
+  },
+  "obstacles": [
+   {
+    "p": 26837.2,
+    "n": "supply H4",
+    "zone": 1,
+    "majeur": true
+   },
+   {
+    "p": 26421.5,
+    "n": "PDH"
+   },
+   {
+    "p": 26390.9,
+    "n": "AH"
+   }
+  ],
+  "tp1": 26440.9,
+  "tp2": 26837.2,
+  "tp3": 26837.2,
+  "gestion": "suivi",
+  "be_r": 1.5,
+  "tp1_r": 2,
+  "tp1_part": 0.25,
+  "cibles": [
+   {
+    "p": 26837.2,
+    "n": "cible",
+    "rr": 18.31
+   }
+  ],
+  "risque_facteur": 0.25,
+  "stop_initial": 26368,
+  "tp1_pris": false,
+  "tp2_pris": false,
+  "zones_opp": [
+   {
+    "lo": 26837.2,
+    "hi": 26886.7,
+    "tf": "H4"
+   }
+  ],
+  "stop_courant": 26368
  }
 ]
