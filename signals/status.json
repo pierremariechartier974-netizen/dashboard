@@ -1,5 +1,5 @@
 {
- "le": 1798126224915,
+ "le": 1798126524019,
  "fenetre": "session de New York",
  "setups": true,
  "actifs": {
@@ -7,7 +7,7 @@
   "EURUSD": "CHoCH M5 trop ancien (plus de 30 min) ; supply H4 touchée, CHoCH M5 pas encore validé",
   "GER40": "CHoCH M5 trop ancien (plus de 30 min) ; aucune supply touchée",
   "BTCUSD": "CHoCH M5 trop ancien (plus de 30 min) ; aucune supply touchée",
-  "USOIL": "aucune supply touchée ; setup achat écarté par les règles apprises : pas de : Zone vue en H1 et H4"
+  "USOIL": "CHoCH M5 trop ancien (plus de 30 min) ; aucune supply touchée"
  },
  "sources": {
   "BTCUSD": "Capital.com",
@@ -19,7 +19,7 @@
  "bougies": {
   "BTCUSD": {
    "source": "Alpine (recalées sur Capital.com)",
-   "ecart": -27
+   "ecart": -26
   },
   "EURUSD": {
    "source": "Alpine (recalées sur Capital.com)",
