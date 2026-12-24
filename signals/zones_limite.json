@@ -1154,5 +1154,71 @@
   "annonces": [],
   "fin_veille": 1798149600000,
   "eurusd": 1.07124
+ },
+ {
+  "cle": "USOIL|-1|80.44",
+  "t": 1798135824396,
+  "symbole": "USOIL",
+  "sens": "VENTE",
+  "zone": [
+   80.44,
+   81.56
+  ],
+  "stop": 81.6,
+  "epic": "OIL_CRUDE",
+  "etoiles": 4,
+  "variables": {
+   "vpin_eleve": 0,
+   "flux_aligne": 0,
+   "flux_contre": 0,
+   "zone_h4": 1,
+   "zone_h1_h4": 1,
+   "zone_fraiche": 1,
+   "zone_fvg": 1,
+   "zone_fib": 1,
+   "htf_aligne": 1,
+   "htf_contre": 0,
+   "ema50_h1_aligne": 1,
+   "ema200_h1_aligne": 1,
+   "inter_aligne": 0,
+   "inter_contre": 0,
+   "biais_macro_aligne": 0,
+   "gamma_confluence": 0,
+   "achat": 0,
+   "zone_flip": 0
+  },
+  "obstacles": [
+   {
+    "p": 79.66,
+    "n": "demand H1",
+    "zone": 1,
+    "majeur": false
+   },
+   {
+    "p": 78.53,
+    "n": "demand H1",
+    "zone": 1,
+    "majeur": false
+   },
+   {
+    "p": 80.44,
+    "n": "PDL"
+   },
+   {
+    "p": 74.99,
+    "n": "PWL"
+   },
+   {
+    "p": 80.35,
+    "n": "AL"
+   },
+   {
+    "p": 80.07,
+    "n": "EQL"
+   }
+  ],
+  "annonces": [],
+  "fin_veille": 1798149600000,
+  "eurusd": 1.07147
  }
 ]
