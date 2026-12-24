@@ -1,18 +1,28 @@
 {
- "le": 1798106784552,
+ "le": 1798109480756,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 1.1,
+   "pic_couverture": 1.26,
    "reference": "7 j",
-   "titres_6h": 20,
-   "titres_24h": 99,
-   "escalade": 18,
-   "apaisement": 5,
-   "ton": 0.36,
+   "titres_6h": 23,
+   "titres_24h": 98,
+   "escalade": 16,
+   "apaisement": 2,
+   "ton": 0.47,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "One-fifth of global crude tanker capacity faces sanctions, says Clarksons - safety4sea",
+     "source": "safety4sea",
+     "date": "Thu, 24 Dec 2026 10:34:13 GMT"
+    },
+    {
+     "titre": "Iran claims four oil tankers struck mines while crossing Hormuz - AzerNews",
+     "source": "AzerNews",
+     "date": "Thu, 24 Dec 2026 10:28:00 GMT"
+    },
     {
      "titre": "Iran says 3 oil tankers explode after hitting naval mines in Strait of Hormuz - Anadolu Ajansı",
      "source": "Anadolu Ajansı",
@@ -22,16 +32,6 @@
      "titre": "Oil Steadies With Attacks on Middle Eastern Shipping in Focus - Bloomberg.com",
      "source": "Bloomberg.com",
      "date": "Thu, 24 Dec 2026 09:37:44 GMT"
-    },
-    {
-     "titre": "IRGC says three oil tankers exploded near Hormuz - Breakingthenews.net",
-     "source": "Breakingthenews.net",
-     "date": "Thu, 24 Dec 2026 09:31:00 GMT"
-    },
-    {
-     "titre": "Four oil tankers hit mines and catch fire in Strait of Hormuz: Iran - Euronews.com",
-     "source": "Euronews.com",
-     "date": "Thu, 24 Dec 2026 09:28:07 GMT"
     }
    ],
    "source": "Google News"
@@ -39,15 +39,20 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.23,
+   "pic_couverture": 0.89,
    "reference": "7 j",
-   "titres_6h": 11,
-   "titres_24h": 59,
+   "titres_6h": 8,
+   "titres_24h": 58,
    "escalade": 12,
    "apaisement": 5,
    "ton": 0.33,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "One-fifth of global crude tanker capacity faces sanctions, says Clarksons - safety4sea",
+     "source": "safety4sea",
+     "date": "Thu, 24 Dec 2026 10:34:13 GMT"
+    },
     {
      "titre": "North Korea sits on vast gold reserves. But it still struggles to cash in. - NK News",
      "source": "NK News",
@@ -62,11 +67,6 @@
      "titre": "US approves potential $12 billion missile warning and satellite communications deal with Saudi Arabia - Investify",
      "source": "Investify",
      "date": "Thu, 24 Dec 2026 07:15:08 GMT"
-    },
-    {
-     "titre": "DW News. . A billion dollars in gold. A shipment to a historic rival. And a president facing the political fallout. What started as a routine financial move in Argentina has turned into a national scandal, with questions mounting over the fate of Buenos Aires's precious reserves. Could this golden mystery come back to haunt Javier Milei as he seeks reelection? #dwbusiness - Facebook",
-     "source": "Facebook",
-     "date": "Thu, 24 Dec 2026 07:00:04 GMT"
     }
    ],
    "source": "Google News"
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.35,
+   "pic_couverture": 1.41,
    "reference": "7 j",
-   "titres_6h": 46,
-   "titres_24h": 98,
-   "escalade": 33,
+   "titres_6h": 48,
+   "titres_24h": 95,
+   "escalade": 27,
    "apaisement": 51,
-   "ton": -0.24,
+   "ton": -0.34,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Ukraine war, latest news. Zelensky: the ceasefire should be extended for two weeks without interruption - Il Sole 24 ORE",
-     "source": "Il Sole 24 ORE",
-     "date": "Thu, 24 Dec 2026 10:02:12 GMT"
+     "titre": "Russia-Ukraine ceasefire begins. History suggests these deals rarely hold - Al Jazeera",
+     "source": "Al Jazeera",
+     "date": "Thu, 24 Dec 2026 10:40:15 GMT"
     },
     {
-     "titre": "Russia claims Ukraine violating current Christmas ceasefire - Anadolu Ajansı",
-     "source": "Anadolu Ajansı",
-     "date": "Thu, 24 Dec 2026 10:01:27 GMT"
+     "titre": "Zelenskyy Says He Proposed Extending Russia-Ukraine Ceasefire Beyond January 8: 22 outlets compared - NewsCord",
+     "source": "NewsCord",
+     "date": "Thu, 24 Dec 2026 10:37:51 GMT"
     },
     {
-     "titre": "Sabotage in Serbia? Signs Point to Russia, and Trump Isn’t Listening - Washington Monthly",
-     "source": "Washington Monthly",
-     "date": "Thu, 24 Dec 2026 10:00:00 GMT"
+     "titre": "NATO’s top military official compares Russian army to Soviet Red Army - The New Voice of Ukraine",
+     "source": "The New Voice of Ukraine",
+     "date": "Thu, 24 Dec 2026 10:30:00 GMT"
     },
     {
-     "titre": "Ukraine Faces Another Grueling Winter as Russia Targets Energy Grid and Kyiv Strikes Back - Kyiv Post",
-     "source": "Kyiv Post",
-     "date": "Thu, 24 Dec 2026 09:51:49 GMT"
+     "titre": "Ukraine Repels Major Russian Armored Assault Hours Before Christmas Ceasefire - UNITED24 Media",
+     "source": "UNITED24 Media",
+     "date": "Thu, 24 Dec 2026 10:27:11 GMT"
     }
    ],
    "source": "Google News"
@@ -109,34 +109,34 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 1.09,
+   "pic_couverture": 1.45,
    "reference": "7 j",
-   "titres_6h": 12,
+   "titres_6h": 16,
    "titres_24h": 69,
-   "escalade": 6,
-   "apaisement": 5,
-   "ton": 0.04,
+   "escalade": 7,
+   "apaisement": 7,
+   "ton": 0.0,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Erdoğan Outlines Turkey’s Strategy for Navigating Global Crises - Oj - Odessa Journal",
-     "source": "Odessa Journal",
-     "date": "Thu, 24 Dec 2026 09:58:07 GMT"
+     "titre": "Zelensky calls for extending holiday ceasefire - Breakingthenews.net",
+     "source": "Breakingthenews.net",
+     "date": "Thu, 24 Dec 2026 10:48:00 GMT"
     },
     {
-     "titre": "Wind energy expansion to boost global technician demand to 682,000 by 2030 - Anadolu Ajansı",
+     "titre": "Macron pledges efforts to facilitate Gaza aid, halt Israeli occupiers' expansion - Anadolu Ajansı",
      "source": "Anadolu Ajansı",
-     "date": "Thu, 24 Dec 2026 09:10:09 GMT"
+     "date": "Thu, 24 Dec 2026 10:33:26 GMT"
     },
     {
-     "titre": "2026 Yearender: The alarm bells of hunger - Focus - Al-Ahram Weekly - Ahram Online",
-     "source": "Ahram Online",
-     "date": "Thu, 24 Dec 2026 09:00:00 GMT"
+     "titre": "Russia accuses Ukraine of over 300 ceasefire violations - Breakingthenews.net",
+     "source": "Breakingthenews.net",
+     "date": "Thu, 24 Dec 2026 10:23:00 GMT"
     },
     {
-     "titre": "Diesel falls below $5 a gallon for the first time in months - WNYC",
-     "source": "WNYC",
-     "date": "Thu, 24 Dec 2026 08:56:28 GMT"
+     "titre": "Iran and Russia Deepen Banking Ties as Tehran Moves Further Away from Western Financial System - Jerusalem Center for Security and Foreign Affairs",
+     "source": "Jerusalem Center for Security and Foreign Affairs",
+     "date": "Thu, 24 Dec 2026 10:19:31 GMT"
     }
    ],
    "source": "Google News"
@@ -144,34 +144,34 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.12,
+   "pic_couverture": 1.08,
    "reference": "7 j",
-   "titres_6h": 27,
+   "titres_6h": 26,
    "titres_24h": 100,
    "escalade": 13,
-   "apaisement": 3,
-   "ton": 0.17,
+   "apaisement": 2,
+   "ton": 0.19,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Crypto Today: Bitcoin, Ethereum, XRP rebound amid mixed ETF flows - FXStreet",
+     "source": "FXStreet",
+     "date": "Thu, 24 Dec 2026 10:28:20 GMT"
+    },
+    {
+     "titre": "Crypto’s Nightmare Before Christmas: How Much Money Did Hackers Steal in 2026? - CCN.com",
+     "source": "CCN.com",
+     "date": "Thu, 24 Dec 2026 10:02:16 GMT"
+    },
     {
      "titre": "Two-Thirds of U.S. Crypto ETFs Generate Less Than $300K in Estimated Annual Fees - FinanceFeeds",
      "source": "FinanceFeeds",
      "date": "Thu, 24 Dec 2026 09:56:50 GMT"
     },
     {
-     "titre": "Liberman orders sanctions on crypto wallets linked to Iranian terror funding - The Times of Israel",
-     "source": "The Times of Israel",
-     "date": "Thu, 24 Dec 2026 09:19:29 GMT"
-    },
-    {
-     "titre": "TRM Labs: US and EU Shift Focus from Crypto Exchanges to Sanctions Evasion Networks - ForkLog",
-     "source": "ForkLog",
-     "date": "Thu, 24 Dec 2026 09:09:48 GMT"
-    },
-    {
-     "titre": "Bitcoin ETFs Reverse Course With Fresh Inflows: Is BTC Finally Finding Support? - Coinpaper",
-     "source": "Coinpaper",
-     "date": "Thu, 24 Dec 2026 08:57:46 GMT"
+     "titre": "Bitcoin Steadies Near $47,500 as ETF Inflows Return Ahead of $9.3 Billion Options Expiry - BigGo Finance",
+     "source": "BigGo Finance",
+     "date": "Thu, 24 Dec 2026 09:55:00 GMT"
     }
    ],
    "source": "Google News"
@@ -179,34 +179,34 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "élevé",
-   "pic_couverture": 2.5,
+   "pic_couverture": 2.57,
    "reference": "7 j",
-   "titres_6h": 31,
-   "titres_24h": 92,
+   "titres_6h": 32,
+   "titres_24h": 91,
    "escalade": 26,
-   "apaisement": 46,
-   "ton": -0.33,
+   "apaisement": 43,
+   "ton": -0.29,
    "sens_probable": 1,
    "titres": [
+    {
+     "titre": "US-China truce fails to ease trade-war risks for stocks: Chip, rare-earth shares whipsaw; farm, aerospace next? - Livemint",
+     "source": "Livemint",
+     "date": "Thu, 24 Dec 2026 10:45:42 GMT"
+    },
     {
      "titre": "Trump Seeks to Appease China With Plan to Sell All but the Most Advanced Chips - bloomingbit",
      "source": "bloomingbit",
      "date": "Thu, 24 Dec 2026 10:01:25 GMT"
     },
     {
+     "titre": "US-China trade truce extended, but threat of rare earth export curbs looms - https://internationalfinance.com/",
+     "source": "https://internationalfinance.com/",
+     "date": "Thu, 24 Dec 2026 09:58:14 GMT"
+    },
+    {
      "titre": "Trump Says US-China Trade Truce Extended Until July 10 - The Diplomatic Insight",
      "source": "The Diplomatic Insight",
      "date": "Thu, 24 Dec 2026 09:43:27 GMT"
-    },
-    {
-     "titre": "US, China agree to extend trade truce for six months despite chip tensions - Reuters",
-     "source": "Reuters",
-     "date": "Thu, 24 Dec 2026 09:38:11 GMT"
-    },
-    {
-     "titre": "US and China agree to extend their trade truce for 6 months - WRAL",
-     "source": "WRAL",
-     "date": "Thu, 24 Dec 2026 09:33:36 GMT"
     }
    ],
    "source": "Google News"
@@ -214,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797503482788,
-    "c6": 22
-   },
    {
     "t": 1797506181384,
     "c6": 21
@@ -1177,13 +1173,13 @@
    {
     "t": 1798106784552,
     "c6": 20
+   },
+   {
+    "t": 1798109480756,
+    "c6": 23
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797503482788,
-    "c6": 7
-   },
    {
     "t": 1797506181384,
     "c6": 7
@@ -2143,13 +2139,13 @@
    {
     "t": 1798106784552,
     "c6": 11
+   },
+   {
+    "t": 1798109480756,
+    "c6": 8
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797503482788,
-    "c6": 37
-   },
    {
     "t": 1797506181384,
     "c6": 0
@@ -3109,13 +3105,13 @@
    {
     "t": 1798106784552,
     "c6": 46
+   },
+   {
+    "t": 1798109480756,
+    "c6": 48
    }
   ],
   "GER40": [
-   {
-    "t": 1797503482788,
-    "c6": 17
-   },
    {
     "t": 1797506181384,
     "c6": 16
@@ -4075,13 +4071,13 @@
    {
     "t": 1798106784552,
     "c6": 12
+   },
+   {
+    "t": 1798109480756,
+    "c6": 16
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797503482788,
-    "c6": 33
-   },
    {
     "t": 1797506181384,
     "c6": 36
@@ -5041,13 +5037,13 @@
    {
     "t": 1798106784552,
     "c6": 27
+   },
+   {
+    "t": 1798109480756,
+    "c6": 26
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797503482788,
-    "c6": 12
-   },
    {
     "t": 1797506181384,
     "c6": 0
@@ -6007,6 +6003,10 @@
    {
     "t": 1798106784552,
     "c6": 31
+   },
+   {
+    "t": 1798109480756,
+    "c6": 32
    }
   ]
  }
