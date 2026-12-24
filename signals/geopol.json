@@ -1,16 +1,16 @@
 {
- "le": 1798109480756,
+ "le": 1798112185651,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 1.26,
+   "pic_couverture": 1.21,
    "reference": "7 j",
-   "titres_6h": 23,
+   "titres_6h": 22,
    "titres_24h": 98,
-   "escalade": 16,
+   "escalade": 15,
    "apaisement": 2,
-   "ton": 0.47,
+   "ton": 0.46,
    "sens_probable": 0,
    "titres": [
     {
@@ -43,15 +43,20 @@
    "reference": "7 j",
    "titres_6h": 8,
    "titres_24h": 58,
-   "escalade": 12,
+   "escalade": 13,
    "apaisement": 5,
-   "ton": 0.33,
+   "ton": 0.35,
    "sens_probable": 0,
    "titres": [
     {
      "titre": "One-fifth of global crude tanker capacity faces sanctions, says Clarksons - safety4sea",
      "source": "safety4sea",
      "date": "Thu, 24 Dec 2026 10:34:13 GMT"
+    },
+    {
+     "titre": "What is behind Iran’s destruction of US drones in the Strait of Hormuz? - Latest news from Azerbaijan",
+     "source": "Latest news from Azerbaijan",
+     "date": "Thu, 24 Dec 2026 09:22:46 GMT"
     },
     {
      "titre": "North Korea sits on vast gold reserves. But it still struggles to cash in. - NK News",
@@ -62,11 +67,6 @@
      "titre": "Implications of a potential United States military invasion of Cuba - Graphic Online",
      "source": "Graphic Online",
      "date": "Thu, 24 Dec 2026 07:39:29 GMT"
-    },
-    {
-     "titre": "US approves potential $12 billion missile warning and satellite communications deal with Saudi Arabia - Investify",
-     "source": "Investify",
-     "date": "Thu, 24 Dec 2026 07:15:08 GMT"
     }
    ],
    "source": "Google News"
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.41,
+   "pic_couverture": 1.62,
    "reference": "7 j",
-   "titres_6h": 48,
-   "titres_24h": 95,
-   "escalade": 27,
-   "apaisement": 51,
-   "ton": -0.34,
+   "titres_6h": 55,
+   "titres_24h": 96,
+   "escalade": 25,
+   "apaisement": 48,
+   "ton": -0.32,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Russia-Ukraine ceasefire begins. History suggests these deals rarely hold - Al Jazeera",
-     "source": "Al Jazeera",
-     "date": "Thu, 24 Dec 2026 10:40:15 GMT"
+     "titre": "Ukraine Receives 251 Bodies as Russia Says They Are Fallen Ukrainian Troops in Latest Repatriation - Kyiv Post",
+     "source": "Kyiv Post",
+     "date": "Thu, 24 Dec 2026 11:26:15 GMT"
     },
     {
-     "titre": "Zelenskyy Says He Proposed Extending Russia-Ukraine Ceasefire Beyond January 8: 22 outlets compared - NewsCord",
-     "source": "NewsCord",
-     "date": "Thu, 24 Dec 2026 10:37:51 GMT"
+     "titre": "Ukraine war, latest news. Zelensky: the ceasefire should be extended for two weeks without interruption - Il Sole 24 ORE",
+     "source": "Il Sole 24 ORE",
+     "date": "Thu, 24 Dec 2026 11:09:37 GMT"
     },
     {
-     "titre": "NATO’s top military official compares Russian army to Soviet Red Army - The New Voice of Ukraine",
-     "source": "The New Voice of Ukraine",
-     "date": "Thu, 24 Dec 2026 10:30:00 GMT"
+     "titre": "'Unique opportunity' — Europe wants Christmas ceasefire in Ukraine to last beyond holidays - The Kyiv Independent",
+     "source": "The Kyiv Independent",
+     "date": "Thu, 24 Dec 2026 11:03:19 GMT"
     },
     {
-     "titre": "Ukraine Repels Major Russian Armored Assault Hours Before Christmas Ceasefire - UNITED24 Media",
-     "source": "UNITED24 Media",
-     "date": "Thu, 24 Dec 2026 10:27:11 GMT"
+     "titre": "Ukraine News Today: Breaking Updates & Live Coverage - December 24, 2026 from Kyiv Post - Kyiv Post",
+     "source": "Kyiv Post",
+     "date": "Thu, 24 Dec 2026 11:01:49 GMT"
     }
    ],
    "source": "Google News"
@@ -109,15 +109,20 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 1.45,
+   "pic_couverture": 1.73,
    "reference": "7 j",
-   "titres_6h": 16,
+   "titres_6h": 19,
    "titres_24h": 69,
-   "escalade": 7,
+   "escalade": 9,
    "apaisement": 7,
-   "ton": 0.0,
+   "ton": 0.08,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Turkmenistan Pledges Winter Aid to Ukraine - The Times Of Central Asia",
+     "source": "The Times Of Central Asia",
+     "date": "Thu, 24 Dec 2026 11:18:54 GMT"
+    },
     {
      "titre": "Zelensky calls for extending holiday ceasefire - Breakingthenews.net",
      "source": "Breakingthenews.net",
@@ -132,11 +137,6 @@
      "titre": "Russia accuses Ukraine of over 300 ceasefire violations - Breakingthenews.net",
      "source": "Breakingthenews.net",
      "date": "Thu, 24 Dec 2026 10:23:00 GMT"
-    },
-    {
-     "titre": "Iran and Russia Deepen Banking Ties as Tehran Moves Further Away from Western Financial System - Jerusalem Center for Security and Foreign Affairs",
-     "source": "Jerusalem Center for Security and Foreign Affairs",
-     "date": "Thu, 24 Dec 2026 10:19:31 GMT"
     }
    ],
    "source": "Google News"
@@ -144,34 +144,34 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.08,
+   "pic_couverture": 1.29,
    "reference": "7 j",
-   "titres_6h": 26,
+   "titres_6h": 31,
    "titres_24h": 100,
-   "escalade": 13,
+   "escalade": 15,
    "apaisement": 2,
-   "ton": 0.19,
+   "ton": 0.21,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Crypto Today: Bitcoin, Ethereum, XRP rebound amid mixed ETF flows - FXStreet",
-     "source": "FXStreet",
-     "date": "Thu, 24 Dec 2026 10:28:20 GMT"
+     "titre": "8 Cryptocurrency ETFs Are Being Shut Down in the US! Bitcoin, Ethereum, and These Altcoins Are On The List! - Cryptonews.net",
+     "source": "Cryptonews.net",
+     "date": "Thu, 24 Dec 2026 11:34:30 GMT"
     },
     {
-     "titre": "Crypto’s Nightmare Before Christmas: How Much Money Did Hackers Steal in 2026? - CCN.com",
-     "source": "CCN.com",
-     "date": "Thu, 24 Dec 2026 10:02:16 GMT"
+     "titre": "The Year in Bitcoin 2026: From a $97K High to a $40K Quantum Crash - Bitcoin News",
+     "source": "Bitcoin News",
+     "date": "Thu, 24 Dec 2026 11:20:57 GMT"
     },
     {
-     "titre": "Two-Thirds of U.S. Crypto ETFs Generate Less Than $300K in Estimated Annual Fees - FinanceFeeds",
-     "source": "FinanceFeeds",
-     "date": "Thu, 24 Dec 2026 09:56:50 GMT"
+     "titre": "Bitcoin enters Christmas caught between a $51,600 recovery target and renewed sub-$40,000 fears - CryptoSlate",
+     "source": "CryptoSlate",
+     "date": "Thu, 24 Dec 2026 11:20:56 GMT"
     },
     {
-     "titre": "Bitcoin Steadies Near $47,500 as ETF Inflows Return Ahead of $9.3 Billion Options Expiry - BigGo Finance",
-     "source": "BigGo Finance",
-     "date": "Thu, 24 Dec 2026 09:55:00 GMT"
+     "titre": "Sanctioned Groups Kept Receiving Crypto in 2026 as US, UK and EU Added 73 Targets, TRM Says - unchainedcrypto.com",
+     "source": "unchainedcrypto.com",
+     "date": "Thu, 24 Dec 2026 11:15:00 GMT"
     }
    ],
    "source": "Google News"
@@ -179,34 +179,34 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "élevé",
-   "pic_couverture": 2.57,
+   "pic_couverture": 2.47,
    "reference": "7 j",
-   "titres_6h": 32,
-   "titres_24h": 91,
-   "escalade": 26,
-   "apaisement": 43,
-   "ton": -0.29,
+   "titres_6h": 31,
+   "titres_24h": 92,
+   "escalade": 25,
+   "apaisement": 37,
+   "ton": -0.23,
    "sens_probable": 1,
    "titres": [
+    {
+     "titre": "US and China extend trade truce to July 10, 2027 - Daily Voice Of Asia",
+     "source": "Daily Voice Of Asia",
+     "date": "Thu, 24 Dec 2026 11:30:34 GMT"
+    },
+    {
+     "titre": "China Hits Back at US Over Caribbean Visa Sanctions – Beijing Rejects Allegations Against Nine Regional Figures, Including Jamaican Businessman, as ‘Groundless’ - NevisPages.com",
+     "source": "NevisPages.com",
+     "date": "Thu, 24 Dec 2026 11:22:59 GMT"
+    },
+    {
+     "titre": "China-US trade truce extended, Beijing repeats warnings on chip curbs - Bangladesh Sangbad Sangstha (BSS)",
+     "source": "Bangladesh Sangbad Sangstha (BSS)",
+     "date": "Thu, 24 Dec 2026 10:58:14 GMT"
+    },
     {
      "titre": "US-China truce fails to ease trade-war risks for stocks: Chip, rare-earth shares whipsaw; farm, aerospace next? - Livemint",
      "source": "Livemint",
      "date": "Thu, 24 Dec 2026 10:45:42 GMT"
-    },
-    {
-     "titre": "Trump Seeks to Appease China With Plan to Sell All but the Most Advanced Chips - bloomingbit",
-     "source": "bloomingbit",
-     "date": "Thu, 24 Dec 2026 10:01:25 GMT"
-    },
-    {
-     "titre": "US-China trade truce extended, but threat of rare earth export curbs looms - https://internationalfinance.com/",
-     "source": "https://internationalfinance.com/",
-     "date": "Thu, 24 Dec 2026 09:58:14 GMT"
-    },
-    {
-     "titre": "Trump Says US-China Trade Truce Extended Until July 10 - The Diplomatic Insight",
-     "source": "The Diplomatic Insight",
-     "date": "Thu, 24 Dec 2026 09:43:27 GMT"
     }
    ],
    "source": "Google News"
@@ -214,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797506181384,
-    "c6": 21
-   },
    {
     "t": 1797508916265,
     "c6": 24
@@ -1177,13 +1173,13 @@
    {
     "t": 1798109480756,
     "c6": 23
+   },
+   {
+    "t": 1798112185651,
+    "c6": 22
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797506181384,
-    "c6": 7
-   },
    {
     "t": 1797508916265,
     "c6": 0
@@ -2143,13 +2139,13 @@
    {
     "t": 1798109480756,
     "c6": 8
+   },
+   {
+    "t": 1798112185651,
+    "c6": 8
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797506181384,
-    "c6": 0
-   },
    {
     "t": 1797508916265,
     "c6": 0
@@ -3109,13 +3105,13 @@
    {
     "t": 1798109480756,
     "c6": 48
+   },
+   {
+    "t": 1798112185651,
+    "c6": 55
    }
   ],
   "GER40": [
-   {
-    "t": 1797506181384,
-    "c6": 16
-   },
    {
     "t": 1797508916265,
     "c6": 0
@@ -4075,13 +4071,13 @@
    {
     "t": 1798109480756,
     "c6": 16
+   },
+   {
+    "t": 1798112185651,
+    "c6": 19
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797506181384,
-    "c6": 36
-   },
    {
     "t": 1797508916265,
     "c6": 0
@@ -5041,13 +5037,13 @@
    {
     "t": 1798109480756,
     "c6": 26
+   },
+   {
+    "t": 1798112185651,
+    "c6": 31
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797506181384,
-    "c6": 0
-   },
    {
     "t": 1797508916265,
     "c6": 13
@@ -6007,6 +6003,10 @@
    {
     "t": 1798109480756,
     "c6": 32
+   },
+   {
+    "t": 1798112185651,
+    "c6": 31
    }
   ]
  }
