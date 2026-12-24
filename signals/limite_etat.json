@@ -96,6 +96,52 @@
    ],
    "raisons": [],
    "kz_be": 1798034684656
+  },
+  {
+   "reprise": false,
+   "id": "EURUSD|-1|1.06861|1798112424983",
+   "symbole": "EURUSD",
+   "epic": "EURUSD",
+   "sens": "VENTE",
+   "dir": -1,
+   "t": 1798112488551,
+   "e": 1.06899,
+   "sl": 1.072295,
+   "stop": 1.072295,
+   "R": 0.0033049999999998914,
+   "cibles": [
+    1.0590750000000004,
+    1.0524650000000007
+   ],
+   "k": 0,
+   "gestion": "normale",
+   "be": false,
+   "maxFav": 0,
+   "fin": 1798371688551,
+   "jambes": [
+    {
+     "nom": "TP1",
+     "taille": 36000,
+     "tp": 1.06238,
+     "dealId": "00000000-7ce4-f0bb-04a5-24780055311e",
+     "niveau": 1.06899,
+     "garanti": true
+    },
+    {
+     "nom": "reste",
+     "taille": 108300,
+     "tp": 1.05247,
+     "dealId": "00000000-7ce4-f0ca-04a5-24780055311e",
+     "niveau": 1.06899,
+     "garanti": true
+    }
+   ],
+   "risque": 476.95,
+   "zone": [
+    1.06861,
+    1.07196
+   ],
+   "raisons": []
   }
  ],
  "zones": {
@@ -162,6 +208,10 @@
   "USOIL|-1|80.44|1798092625041": {
    "t": 1798092682012,
    "issue": "actif non suivi par le module"
+  },
+  "EURUSD|-1|1.06861|1798112424983": {
+   "t": 1798112488551,
+   "issue": "trade"
   }
  },
  "annonce_demarrage": 1797342617099,
