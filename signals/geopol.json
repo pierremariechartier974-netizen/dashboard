@@ -1,16 +1,16 @@
 {
- "le": 1798076488008,
+ "le": 1798076807530,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 1.73,
+   "pic_couverture": 1.57,
    "reference": "7 j",
-   "titres_6h": 31,
+   "titres_6h": 28,
    "titres_24h": 98,
    "escalade": 38,
    "apaisement": 10,
-   "ton": 0.41,
+   "ton": 0.43,
    "sens_probable": 0,
    "titres": [
     {
@@ -74,12 +74,12 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.35,
+   "pic_couverture": 1.44,
    "reference": "7 j",
-   "titres_6h": 45,
-   "titres_24h": 82,
-   "escalade": 47,
-   "apaisement": 44,
+   "titres_6h": 48,
+   "titres_24h": 84,
+   "escalade": 48,
+   "apaisement": 45,
    "ton": 0.04,
    "sens_probable": 0,
    "titres": [
@@ -87,6 +87,11 @@
      "titre": "Russia-Ukraine war: Elon Musk's SpaceX admits to throttling Starlink, explains why its systems restricted drone speed - Livemint",
      "source": "Livemint",
      "date": "Thu, 24 Dec 2026 01:27:43 GMT"
+    },
+    {
+     "titre": "Massive Russian strikes across Ukraine kill at least 17 before Christmas ceasefire begins - CBS News",
+     "source": "CBS News",
+     "date": "Thu, 24 Dec 2026 01:21:04 GMT"
     },
     {
      "titre": "Video Russia launches deadly barrage against Ukraine hours before Christmas ceasefire - ABC News - Breaking News, Latest News and Videos",
@@ -97,11 +102,6 @@
      "titre": "Trump says Russia-Ukraine Christmas ceasefire is 'in effect NOW,' calls it 'step forward toward PEACE' - Fox News",
      "source": "Fox News",
      "date": "Thu, 24 Dec 2026 01:07:52 GMT"
-    },
-    {
-     "titre": "Kim’s Arms Pipeline to Putin Dries Up as Ukraine War Shifts - Bloomberg.com",
-     "source": "Bloomberg.com",
-     "date": "Thu, 24 Dec 2026 01:00:00 GMT"
     }
    ],
    "source": "Google News"
@@ -113,15 +113,20 @@
    "reference": "7 j",
    "titres_6h": 12,
    "titres_24h": 66,
-   "escalade": 12,
+   "escalade": 11,
    "apaisement": 6,
-   "ton": 0.19,
+   "ton": 0.16,
    "sens_probable": 0,
    "titres": [
     {
      "titre": "Rubio: US to keep working with Ukraine, Russia on peace - Breakingthenews.net",
      "source": "Breakingthenews.net",
      "date": "Thu, 24 Dec 2026 01:20:00 GMT"
+    },
+    {
+     "titre": "Trump says Russia-Ukraine Christmas ceasefire is 'in effect NOW,' calls it 'step forward toward PEACE' - Fox News",
+     "source": "Fox News",
+     "date": "Thu, 24 Dec 2026 01:07:52 GMT"
     },
     {
      "titre": "US–Iran War: Myth and Reality; Crisis of Sustainability Amidst Fluid World Order - India Narrative",
@@ -132,11 +137,6 @@
      "titre": "Trump says he expects Russia, Ukraine to honor ceasefire - Breakingthenews.net",
      "source": "Breakingthenews.net",
      "date": "Wed, 23 Dec 2026 23:53:00 GMT"
-    },
-    {
-     "titre": "PERSPECTIVE: Iran War Risks Fracturing Saudi-Russia Oil Pact: Bousso - EnergyNow.com",
-     "source": "EnergyNow.com",
-     "date": "Wed, 23 Dec 2026 23:40:20 GMT"
     }
    ],
    "source": "Google News"
@@ -148,11 +148,16 @@
    "reference": "7 j",
    "titres_6h": 33,
    "titres_24h": 99,
-   "escalade": 18,
+   "escalade": 20,
    "apaisement": 0,
-   "ton": 0.29,
+   "ton": 0.31,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Prediction: Can XRP Reach $2 in 2027 if Bitcoin Stays Below $50,000? - 24/7 Wall St.",
+     "source": "24/7 Wall St.",
+     "date": "Thu, 24 Dec 2026 01:39:00 GMT"
+    },
     {
      "titre": "Evernode to shut down and relaunch after hack, warns against buying EVR - Crypto Briefing",
      "source": "Crypto Briefing",
@@ -167,11 +172,6 @@
      "titre": "BlackRock and Fidelity Account for Nearly 90% of Bitcoin ETF Gross Outflows - Coinpaper",
      "source": "Coinpaper",
      "date": "Thu, 24 Dec 2026 01:13:23 GMT"
-    },
-    {
-     "titre": "Bitcoin and Ethereum ETF Outflows Hit Record Levels as Funds Move from Crypto Market to Cash - 深潮TechFlow",
-     "source": "深潮TechFlow",
-     "date": "Thu, 24 Dec 2026 01:09:14 GMT"
     }
    ],
    "source": "Google News"
@@ -179,13 +179,13 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "élevé",
-   "pic_couverture": 4.09,
+   "pic_couverture": 3.99,
    "reference": "7 j",
-   "titres_6h": 46,
-   "titres_24h": 96,
-   "escalade": 37,
-   "apaisement": 34,
-   "ton": 0.04,
+   "titres_6h": 45,
+   "titres_24h": 97,
+   "escalade": 39,
+   "apaisement": 35,
+   "ton": 0.06,
    "sens_probable": 0,
    "titres": [
     {
@@ -214,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797471906842,
-    "c6": 20
-   },
    {
     "t": 1797474375113,
     "c6": 15
@@ -1173,13 +1169,13 @@
    {
     "t": 1798076488008,
     "c6": 31
+   },
+   {
+    "t": 1798076807530,
+    "c6": 28
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797471906842,
-    "c6": 10
-   },
    {
     "t": 1797474375113,
     "c6": 7
@@ -2135,13 +2131,13 @@
    {
     "t": 1798076488008,
     "c6": 7
+   },
+   {
+    "t": 1798076807530,
+    "c6": 7
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797471906842,
-    "c6": 0
-   },
    {
     "t": 1797474375113,
     "c6": 24
@@ -3097,13 +3093,13 @@
    {
     "t": 1798076488008,
     "c6": 45
+   },
+   {
+    "t": 1798076807530,
+    "c6": 48
    }
   ],
   "GER40": [
-   {
-    "t": 1797471906842,
-    "c6": 4
-   },
    {
     "t": 1797474375113,
     "c6": 6
@@ -4059,13 +4055,13 @@
    {
     "t": 1798076488008,
     "c6": 12
+   },
+   {
+    "t": 1798076807530,
+    "c6": 12
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797471906842,
-    "c6": 30
-   },
    {
     "t": 1797474375113,
     "c6": 22
@@ -5021,13 +5017,13 @@
    {
     "t": 1798076488008,
     "c6": 33
+   },
+   {
+    "t": 1798076807530,
+    "c6": 33
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797471906842,
-    "c6": 6
-   },
    {
     "t": 1797474375113,
     "c6": 8
@@ -5983,6 +5979,10 @@
    {
     "t": 1798076488008,
     "c6": 46
+   },
+   {
+    "t": 1798076807530,
+    "c6": 45
    }
   ]
  }
