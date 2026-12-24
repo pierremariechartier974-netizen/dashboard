@@ -102,6 +102,7 @@ async function executerCompte(A, sig, plan, now) {
     const fin = sig.cibles && sig.cibles.length ? sig.cibles[sig.cibles.length - 1].p : plan.e + dir * 2 * dist;
     const label = 'SDO-' + sig.t, legs = [], sl = rel(sym, dist);
     const vReste = V - (avec1 ? v1 : 0) - (avec2 ? v2 : 0);
+    if (process.env.CT_SIMULATION) return { ok: true, msg: `SIMULATION (aucun ordre) : ${sym.symbolName} ${(V / (+sym.lotSize || 100)).toFixed(2)} lot(s), risque ${risque.toFixed(0)} $ (${risquePct.toFixed(2)} %), stop ${dist}` };
     const r = await CT.marketOrder(c, A.compte, sym.symbolId, sig.sens, vReste, sl, rel(sym, Math.abs(fin - plan.e)), label);
     legs.push({ positionId: (r.position || {}).positionId, volume: vReste, role: 'reste', prix: (r.position || {}).price });
     if (avec2) { try { const r2 = await CT.marketOrder(c, A.compte, sym.symbolId, sig.sens, v2, sl, rel(sym, sig.tp2_r * dist), label);

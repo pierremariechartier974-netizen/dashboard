@@ -3,10 +3,11 @@ name: Test cTrader
 on:
   workflow_dispatch:
     inputs:
+      cle: { description: 'clé du signal (action simuler)', default: '' }
       action:
         description: "Test à lancer"
         type: choice
-        options: [comptes, symboles, liste, branchement, positions, resync, deals, ordre_test]
+        options: [comptes, symboles, liste, branchement, positions, resync, deals, simuler, ordre_test]
         default: comptes
       compte:
         description: "Numéro du compte cTrader (pour symboles et ordre_test)"
@@ -26,6 +27,7 @@ jobs:
           node-version: "22"
       - run: node ctrader_test.js "${{ inputs.action }}" "${{ inputs.compte }}"
         env:
+          CLE: ${{ inputs.cle }}
           CTRADER_CLIENT_ID: ${{ secrets.CTRADER_CLIENT_ID }}
           CTRADER_CLIENT_SECRET: ${{ secrets.CTRADER_CLIENT_SECRET }}
           CTRADER_ACCESS_TOKEN: ${{ secrets.CTRADER_ACCESS_TOKEN }}

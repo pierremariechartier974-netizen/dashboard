@@ -23,6 +23,9 @@ async function tg(text) {
         for (const d of r.deal || []) { const cp = d.closePositionDetail || null, md = Math.pow(10, (cp && cp.moneyDigits) || 2);
           console.log('[deal]', JSON.stringify({ quand: new Date(Number(d.executionTimestamp)).toISOString(), position: d.positionId, sens: d.tradeSide === 2 ? 'VENTE' : 'ACHAT', volume: d.filledVolume, prix: d.executionPrice, label: d.label, cloture: cp ? { entree: cp.entryPrice, brut: Number(cp.grossProfit) / md, swap: Number(cp.swap) / md, commission: Number(cp.commission) / md } : null })); }
       } finally { c.close(); }
+    } else if (action === 'simuler') { /* 24/12 : rejoue l'envoi d'un signal de l'historique vers les comptes cTrader SANS ordre (raison d'un refus) */
+      process.env.CT_SIMULATION = '1'; const CTX = require('./ctrader_comptes.js'), H = JSON.parse(fs.readFileSync('signals/history.json', 'utf8'));
+      for (const h of H.filter(x => x.cle === process.env.CLE)) { const L = await CTX.executer({ ...h, t: Date.now() }, { e: h.entree, sl: h.stop, tp1: h.tp1, tp2: h.tp2, tp3: h.tp3 || h.tp2 }); console.log('[simuler]', h.source, h.t, '\n' + L.join('\n')); }
     } else if (action === 'positions') { /* 22/12 : lecture seule des positions ouvertes (stop, TP) de chaque compte du bot */
       const CTX = require('./ctrader_comptes.js'), L = [];
       for (const A of CTX.COMPTES) { const c = await CT.session(A.compte, false); try {
