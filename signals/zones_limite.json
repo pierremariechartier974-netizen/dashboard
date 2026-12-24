@@ -1,95 +1,5 @@
 [
  {
-  "cle": "BTCUSD|-1|45422",
-  "t": 1797929724933,
-  "symbole": "BTCUSD",
-  "sens": "VENTE",
-  "zone": [
-   45422,
-   45838
-  ],
-  "stop": 45880,
-  "epic": "BTCUSD",
-  "etoiles": 4,
-  "variables": {
-   "vpin_eleve": 1,
-   "flux_aligne": 0,
-   "flux_contre": 1,
-   "zone_h4": 0,
-   "zone_h1_h4": 0,
-   "zone_fraiche": 0,
-   "zone_fvg": 0,
-   "zone_fib": 1,
-   "htf_aligne": 1,
-   "htf_contre": 0,
-   "ema50_h1_aligne": 1,
-   "ema200_h1_aligne": 1,
-   "inter_aligne": 0,
-   "inter_contre": 0,
-   "biais_macro_aligne": 1,
-   "gamma_confluence": 0,
-   "achat": 0,
-   "zone_flip": 0
-  },
-  "obstacles": [
-   {
-    "p": 44309,
-    "n": "demand H1",
-    "zone": 1,
-    "majeur": true
-   },
-   {
-    "p": 43095,
-    "n": "demand H1",
-    "zone": 1,
-    "majeur": true
-   },
-   {
-    "p": 44413,
-    "n": "PDL"
-   },
-   {
-    "p": 42462,
-    "n": "PWL"
-   },
-   {
-    "p": 44594,
-    "n": "AL"
-   },
-   {
-    "p": 45000,
-    "n": "mur gamma R1"
-   },
-   {
-    "p": 44026,
-    "n": "mur gamma S1"
-   },
-   {
-    "p": 42000,
-    "n": "mur gamma S2"
-   },
-   {
-    "p": 40000,
-    "n": "mur gamma S3"
-   },
-   {
-    "p": 44759,
-    "n": "demand M15",
-    "zone": 1,
-    "majeur": false
-   },
-   {
-    "p": 44021,
-    "n": "demand M15",
-    "zone": 1,
-    "majeur": false
-   }
-  ],
-  "annonces": [],
-  "fin_veille": 1797937200000,
-  "eurusd": 1.06849
- },
- {
   "cle": "GER40|1|25873.6",
   "t": 1797946523918,
   "symbole": "GER40",
@@ -962,5 +872,71 @@
   "annonces": [],
   "fin_veille": 1798110000000,
   "eurusd": 1.06872
+ },
+ {
+  "cle": "EURUSD|-1|1.06861",
+  "t": 1798112424983,
+  "symbole": "EURUSD",
+  "sens": "VENTE",
+  "zone": [
+   1.06861,
+   1.07196
+  ],
+  "stop": 1.07204,
+  "epic": "EURUSD",
+  "etoiles": 5,
+  "variables": {
+   "vpin_eleve": 0,
+   "flux_aligne": 0,
+   "flux_contre": 0,
+   "zone_h4": 1,
+   "zone_h1_h4": 1,
+   "zone_fraiche": 0,
+   "zone_fvg": 1,
+   "zone_fib": 1,
+   "htf_aligne": 1,
+   "htf_contre": 0,
+   "ema50_h1_aligne": 0,
+   "ema200_h1_aligne": 1,
+   "inter_aligne": 0,
+   "inter_contre": 0,
+   "biais_macro_aligne": 1,
+   "gamma_confluence": 0,
+   "achat": 0,
+   "zone_flip": 0
+  },
+  "obstacles": [
+   {
+    "p": 1.06772,
+    "n": "demand H1",
+    "zone": 1,
+    "majeur": false
+   },
+   {
+    "p": 1.06637,
+    "n": "PDL"
+   },
+   {
+    "p": 1.06628,
+    "n": "PWL"
+   },
+   {
+    "p": 1.06728,
+    "n": "AL"
+   },
+   {
+    "p": 1.06727,
+    "n": "EQL"
+   },
+   {
+    "p": 1.06743,
+    "n": "demand M15",
+    "zone": 1,
+    "majeur": false
+   }
+  ],
+  "annonces": [],
+  "fin_veille": 1798149600000,
+  "eurusd": 1.06883
  }
 ]
