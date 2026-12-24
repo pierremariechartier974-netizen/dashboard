@@ -1,51 +1,72 @@
 {
- "le": 1798084884969,
+ "le": 1798087584449,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 0.44,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 8,
+   "titres_24h": 99,
+   "escalade": 27,
+   "apaisement": 9,
+   "ton": 0.35,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Oil Steadies With Attacks on Middle Eastern Shipping in Focus - Bloomberg.com",
+     "source": "Bloomberg.com",
+     "date": "Thu, 24 Dec 2026 03:05:00 GMT"
+    },
+    {
+     "titre": "NYT: Iran's Crude Oil Exports Near 'Zero' Amid U.S. Maritime Blockade - news.sbs.co.kr",
+     "source": "news.sbs.co.kr",
+     "date": "Thu, 24 Dec 2026 02:34:00 GMT"
+    },
+    {
+     "titre": "Iran crude exports fall near zero amid US naval blockade - Chosunbiz",
+     "source": "Chosunbiz",
+     "date": "Thu, 24 Dec 2026 02:28:00 GMT"
+    },
+    {
+     "titre": "Report: US blockade brings Iran's oil exports to a near standstill - Israel National News",
+     "source": "Israel National News",
+     "date": "Thu, 24 Dec 2026 01:16:16 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.78,
+   "pic_couverture": 1.12,
    "reference": "7 j",
-   "titres_6h": 7,
+   "titres_6h": 10,
    "titres_24h": 59,
    "escalade": 12,
    "apaisement": 5,
-   "ton": 0.3,
+   "ton": 0.33,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Gold lacklustre as sticky inflation reinforces Fed rate-hike bets - CNBC",
+     "source": "CNBC",
+     "date": "Thu, 24 Dec 2026 04:29:00 GMT"
+    },
+    {
+     "titre": "MLB's Gold Card Gives Hyun-jin Ryu Lifetime Access to Games - 매일경제",
+     "source": "매일경제",
+     "date": "Thu, 24 Dec 2026 04:18:49 GMT"
+    },
+    {
+     "titre": "US extends trade truce agreement with China - Laodong.vn",
+     "source": "Laodong.vn",
+     "date": "Thu, 24 Dec 2026 04:08:40 GMT"
+    },
     {
      "titre": "Gold Price Forecast: XAU/USD holds $3,600 amid thin trading on Christmas Eve - FXStreet",
      "source": "FXStreet",
      "date": "Thu, 24 Dec 2026 03:22:16 GMT"
-    },
-    {
-     "titre": "‘Pick up the phone’: Farmers’ plea to Albo - Gold Coast Bulletin",
-     "source": "Gold Coast Bulletin",
-     "date": "Thu, 24 Dec 2026 02:04:30 GMT"
-    },
-    {
-     "titre": "‘Total regime change’: Gold Coast body corp’s brutal civil war ends - Gold Coast Bulletin",
-     "source": "Gold Coast Bulletin",
-     "date": "Thu, 24 Dec 2026 02:04:00 GMT"
-    },
-    {
-     "titre": "Oil Drops Over 3% on Easing US-Iran Conflict and Russia-Ukraine Ceasefire - TradingKey",
-     "source": "TradingKey",
-     "date": "Thu, 24 Dec 2026 01:30:42 GMT"
     }
    ],
    "source": "Google News"
@@ -53,29 +74,71 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 1.19,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 40,
+   "titres_24h": 85,
+   "escalade": 45,
+   "apaisement": 44,
+   "ton": 0.01,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Ukraine-Russia war latest: Christmas ceasefire begins but both sides warn they would ‘respond’ to violations - Yahoo News UK",
+     "source": "Yahoo News UK",
+     "date": "Thu, 24 Dec 2026 04:32:00 GMT"
+    },
+    {
+     "titre": "Russia launches deadly barrage against Ukraine hours before Christmas ceasefire - Modern Ghana",
+     "source": "Modern Ghana",
+     "date": "Thu, 24 Dec 2026 04:10:00 GMT"
+    },
+    {
+     "titre": "Finland shoots down flying object, probes suspected airspace violation - Al Jazeera",
+     "source": "Al Jazeera",
+     "date": "Thu, 24 Dec 2026 03:50:05 GMT"
+    },
+    {
+     "titre": "Mexican mercenary's mother longs for his return from Russia's war | Hindustan Times - Hindustan Times",
+     "source": "Hindustan Times",
+     "date": "Thu, 24 Dec 2026 03:44:36 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 0.64,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 7,
+   "titres_24h": 65,
+   "escalade": 7,
+   "apaisement": 4,
+   "ton": 0.14,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "'Discharge duties with utmost commitment': Malaysia king orders resigning ministers to remain in office a - The Times of India",
+     "source": "The Times of India",
+     "date": "Thu, 24 Dec 2026 03:35:00 GMT"
+    },
+    {
+     "titre": "Russia-Ukraine Start 48-Hour Ceasefire Over Christmas - BusinessToday Malaysia",
+     "source": "BusinessToday Malaysia",
+     "date": "Thu, 24 Dec 2026 03:01:03 GMT"
+    },
+    {
+     "titre": "UN Decline During Trump’s Presidency: Is World Heading to Jungle Law? - اسلام تايمز",
+     "source": "اسلام تايمز",
+     "date": "Thu, 24 Dec 2026 03:00:50 GMT"
+    },
+    {
+     "titre": "Trump says Russia-Ukraine Christmas ceasefire is 'in effect NOW,' calls it 'step forward toward PEACE' - Fox News",
+     "source": "Fox News",
+     "date": "Thu, 24 Dec 2026 01:07:52 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "BTCUSD": {
@@ -85,11 +148,16 @@
    "reference": "7 j",
    "titres_6h": 29,
    "titres_24h": 99,
-   "escalade": 17,
-   "apaisement": 1,
-   "ton": 0.26,
+   "escalade": 16,
+   "apaisement": 3,
+   "ton": 0.23,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Crypto bull market could resume sooner than expected as cryptography upgrades and macro conditions improve: Bitwise CIO - WEEX",
+     "source": "WEEX",
+     "date": "Thu, 24 Dec 2026 04:23:14 GMT"
+    },
     {
      "titre": "21Shares to Shut Down Dogecoin, Sui and Hyperliquid ETFs in January 2027 - CryptoRank",
      "source": "CryptoRank",
@@ -101,39 +169,51 @@
      "date": "Thu, 24 Dec 2026 03:45:46 GMT"
     },
     {
-     "titre": "Philippines Sets Joint BSP-SEC Oversight to Close Crypto Regulatory Gaps - bloomingbit",
-     "source": "bloomingbit",
-     "date": "Thu, 24 Dec 2026 03:03:55 GMT"
-    },
-    {
-     "titre": "Asset Management One and Ondo explore ETF tokenisation - grafa.com",
-     "source": "grafa.com",
-     "date": "Thu, 24 Dec 2026 02:31:15 GMT"
+     "titre": "Citi’s Proposed Bitcoin ETF-Linked Notes Set an 80% Coupon Threshold - WEEX",
+     "source": "WEEX",
+     "date": "Thu, 24 Dec 2026 03:41:37 GMT"
     }
    ],
    "source": "Google News"
   },
   "AUDUSD": {
    "nom": "AUD/USD",
-   "niveau": "normal",
-   "pic_couverture": 0.0,
+   "niveau": "élevé",
+   "pic_couverture": 2.58,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
+   "titres_6h": 30,
+   "titres_24h": 90,
+   "escalade": 34,
+   "apaisement": 34,
    "ton": 0.0,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "China says US violated WTO obligations in annual compliance report - The Straits Times",
+     "source": "The Straits Times",
+     "date": "Thu, 24 Dec 2026 03:46:00 GMT"
+    },
+    {
+     "titre": "Aussie staple possible next target of fresh US tariffs - Yahoo News Australia",
+     "source": "Yahoo News Australia",
+     "date": "Thu, 24 Dec 2026 03:44:00 GMT"
+    },
+    {
+     "titre": "Tokyo stocks up in morning on US-China trade war pause, easing oil prices - 毎日新聞",
+     "source": "毎日新聞",
+     "date": "Thu, 24 Dec 2026 03:35:44 GMT"
+    },
+    {
+     "titre": "'Xi Holds All the Cards': Steve Hanke Says Trump Knows US 'Would Lose a Trade War With China' Over Chip Export Bill - Benzinga",
+     "source": "Benzinga",
+     "date": "Thu, 24 Dec 2026 03:15:10 GMT"
+    }
+   ],
    "source": "Google News"
   }
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797482471475,
-    "c6": 14
-   },
    {
     "t": 1797485179521,
     "c6": 11
@@ -1089,13 +1169,13 @@
    {
     "t": 1798084884969,
     "c6": 0
+   },
+   {
+    "t": 1798087584449,
+    "c6": 8
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797482471475,
-    "c6": 5
-   },
    {
     "t": 1797485179521,
     "c6": 8
@@ -2051,13 +2131,13 @@
    {
     "t": 1798084884969,
     "c6": 7
+   },
+   {
+    "t": 1798087584449,
+    "c6": 10
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797482471475,
-    "c6": 23
-   },
    {
     "t": 1797485179521,
     "c6": 23
@@ -3013,13 +3093,13 @@
    {
     "t": 1798084884969,
     "c6": 0
+   },
+   {
+    "t": 1798087584449,
+    "c6": 40
    }
   ],
   "GER40": [
-   {
-    "t": 1797482471475,
-    "c6": 5
-   },
    {
     "t": 1797485179521,
     "c6": 6
@@ -3975,13 +4055,13 @@
    {
     "t": 1798084884969,
     "c6": 0
+   },
+   {
+    "t": 1798087584449,
+    "c6": 7
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797482471475,
-    "c6": 28
-   },
    {
     "t": 1797485179521,
     "c6": 34
@@ -4937,13 +5017,13 @@
    {
     "t": 1798084884969,
     "c6": 29
+   },
+   {
+    "t": 1798087584449,
+    "c6": 29
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797482471475,
-    "c6": 10
-   },
    {
     "t": 1797485179521,
     "c6": 13
@@ -5899,6 +5979,10 @@
    {
     "t": 1798084884969,
     "c6": 0
+   },
+   {
+    "t": 1798087584449,
+    "c6": 30
    }
   ]
  }
