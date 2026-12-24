@@ -26,6 +26,10 @@ async function tg(text) {
     } else if (action === 'simuler') { /* 24/12 : rejoue l'envoi d'un signal de l'historique vers les comptes cTrader SANS ordre (raison d'un refus) */
       process.env.CT_SIMULATION = '1'; const CTX = require('./ctrader_comptes.js'), H = JSON.parse(fs.readFileSync('signals/history.json', 'utf8'));
       for (const h of H.filter(x => x.cle === process.env.CLE)) { const L = await CTX.executer({ ...h, t: Date.now() }, { e: h.entree, sl: h.stop, tp1: h.tp1, tp2: h.tp2, tp3: h.tp3 || h.tp2 }); console.log('[simuler]', h.source, h.t, '\n' + L.join('\n')); }
+    } else if (action === 'barres') { /* 24/12 : dernières bougies M1 d'un symbole (marché ouvert ou fermé ?) */
+      const c = await CT.session(compte, false);
+      try { const sy = await CT.findSymbol(c, compte, [process.env.CLE || 'GECEUR']); const B = await CT.trendbars(c, compte, sy.symbolId, 1, Date.now() - 12 * 36e5, Date.now());
+        console.log('[barres]', sy.symbolName, B.length, 'bougies ; dernière :', B.length ? new Date(B[B.length - 1].t).toISOString() : '-', B.length ? B[B.length - 1].c : ''); } finally { c.close(); }
     } else if (action === 'positions') { /* 22/12 : lecture seule des positions ouvertes (stop, TP) de chaque compte du bot */
       const CTX = require('./ctrader_comptes.js'), L = [];
       for (const A of CTX.COMPTES) { const c = await CT.session(A.compte, false); try {

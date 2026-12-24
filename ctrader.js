@@ -76,7 +76,11 @@ async function marketOrder(c, acc, symbolId, side, volume, slDist, tpDist, label
   if (slDist) p.relativeStopLoss = Math.round(slDist * 100000);
   if (tpDist) p.relativeTakeProfit = Math.round(tpDist * 100000);
   const filled = x => x.executionType === 3 || x.executionType === 'ORDER_FILLED' || x.executionType === 11 || x.executionType === 'ORDER_PARTIAL_FILL';
-  return c.send(PT.NEW_ORDER, p, [PT.EXEC], 20000, filled);
+  /* 24/12 : un ordre REFUSÉ par le courtier (marché fermé, volume…) arrive comme exécution ORDER_REJECTED : avant, il était ignoré et l'on obtenait « délai dépassé pour 2106 » (DAX Upcomers le 24/12) */
+  const rejete = x => x.executionType === 7 || x.executionType === 'ORDER_REJECTED';
+  const r = await c.send(PT.NEW_ORDER, p, [PT.EXEC], 20000, x => filled(x) || rejete(x));
+  if (rejete(r)) throw new Error(`ordre refusé par le courtier (${r.errorCode || (r.order && r.order.orderStatus) || 'ORDER_REJECTED'})`);
+  return r;
 }
 async function amendSL(c, acc, positionId, stopLoss, takeProfit) {
   const p = { ctidTraderAccountId: +acc, positionId: +positionId, stopLoss }; if (takeProfit) p.takeProfit = takeProfit;
