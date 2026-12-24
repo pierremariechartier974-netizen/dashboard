@@ -1,37 +1,37 @@
 {
- "le": 1798087584449,
+ "le": 1798090290019,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.44,
+   "pic_couverture": 0.5,
    "reference": "7 j",
-   "titres_6h": 8,
+   "titres_6h": 9,
    "titres_24h": 99,
-   "escalade": 27,
-   "apaisement": 9,
-   "ton": 0.35,
+   "escalade": 26,
+   "apaisement": 10,
+   "ton": 0.3,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Oil Steadies With Attacks on Middle Eastern Shipping in Focus - Bloomberg.com",
-     "source": "Bloomberg.com",
-     "date": "Thu, 24 Dec 2026 03:05:00 GMT"
+     "titre": "Oil Steady With Vessel Attacks and Pace of Hormuz Flows in Focus - Energy Connects",
+     "source": "Energy Connects",
+     "date": "Thu, 24 Dec 2026 05:20:33 GMT"
+    },
+    {
+     "titre": "Four more \"violating\" oil tankers hit naval mines east of Strait of Hormuz, total reaches 11 in two days: Iranian Army - ANI News",
+     "source": "ANI News",
+     "date": "Thu, 24 Dec 2026 05:06:00 GMT"
+    },
+    {
+     "titre": "Crude oil price today: Brent futures fall after Trump announces Russia-Ukraine Christmas ceasefire - BusinessLine",
+     "source": "BusinessLine",
+     "date": "Thu, 24 Dec 2026 04:16:04 GMT"
     },
     {
      "titre": "NYT: Iran's Crude Oil Exports Near 'Zero' Amid U.S. Maritime Blockade - news.sbs.co.kr",
      "source": "news.sbs.co.kr",
      "date": "Thu, 24 Dec 2026 02:34:00 GMT"
-    },
-    {
-     "titre": "Iran crude exports fall near zero amid US naval blockade - Chosunbiz",
-     "source": "Chosunbiz",
-     "date": "Thu, 24 Dec 2026 02:28:00 GMT"
-    },
-    {
-     "titre": "Report: US blockade brings Iran's oil exports to a near standstill - Israel National News",
-     "source": "Israel National News",
-     "date": "Thu, 24 Dec 2026 01:16:16 GMT"
     }
    ],
    "source": "Google News"
@@ -39,10 +39,10 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.12,
+   "pic_couverture": 1.34,
    "reference": "7 j",
-   "titres_6h": 10,
-   "titres_24h": 59,
+   "titres_6h": 12,
+   "titres_24h": 61,
    "escalade": 12,
    "apaisement": 5,
    "ton": 0.33,
@@ -59,14 +59,14 @@
      "date": "Thu, 24 Dec 2026 04:18:49 GMT"
     },
     {
+     "titre": "Ports, gold and power: Inside the UAE’s expanding role in Africa - Hiiraan Online",
+     "source": "Hiiraan Online",
+     "date": "Thu, 24 Dec 2026 04:11:48 GMT"
+    },
+    {
      "titre": "US extends trade truce agreement with China - Laodong.vn",
      "source": "Laodong.vn",
      "date": "Thu, 24 Dec 2026 04:08:40 GMT"
-    },
-    {
-     "titre": "Gold Price Forecast: XAU/USD holds $3,600 amid thin trading on Christmas Eve - FXStreet",
-     "source": "FXStreet",
-     "date": "Thu, 24 Dec 2026 03:22:16 GMT"
     }
    ],
    "source": "Google News"
@@ -74,55 +74,29 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.19,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 40,
-   "titres_24h": 85,
-   "escalade": 45,
-   "apaisement": 44,
-   "ton": 0.01,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Ukraine-Russia war latest: Christmas ceasefire begins but both sides warn they would ‘respond’ to violations - Yahoo News UK",
-     "source": "Yahoo News UK",
-     "date": "Thu, 24 Dec 2026 04:32:00 GMT"
-    },
-    {
-     "titre": "Russia launches deadly barrage against Ukraine hours before Christmas ceasefire - Modern Ghana",
-     "source": "Modern Ghana",
-     "date": "Thu, 24 Dec 2026 04:10:00 GMT"
-    },
-    {
-     "titre": "Finland shoots down flying object, probes suspected airspace violation - Al Jazeera",
-     "source": "Al Jazeera",
-     "date": "Thu, 24 Dec 2026 03:50:05 GMT"
-    },
-    {
-     "titre": "Mexican mercenary's mother longs for his return from Russia's war | Hindustan Times - Hindustan Times",
-     "source": "Hindustan Times",
-     "date": "Thu, 24 Dec 2026 03:44:36 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.64,
+   "pic_couverture": 0.55,
    "reference": "7 j",
-   "titres_6h": 7,
+   "titres_6h": 6,
    "titres_24h": 65,
-   "escalade": 7,
+   "escalade": 6,
    "apaisement": 4,
-   "ton": 0.14,
+   "ton": 0.12,
    "sens_probable": 0,
    "titres": [
-    {
-     "titre": "'Discharge duties with utmost commitment': Malaysia king orders resigning ministers to remain in office a - The Times of India",
-     "source": "The Times of India",
-     "date": "Thu, 24 Dec 2026 03:35:00 GMT"
-    },
     {
      "titre": "Russia-Ukraine Start 48-Hour Ceasefire Over Christmas - BusinessToday Malaysia",
      "source": "BusinessToday Malaysia",
@@ -137,6 +111,11 @@
      "titre": "Trump says Russia-Ukraine Christmas ceasefire is 'in effect NOW,' calls it 'step forward toward PEACE' - Fox News",
      "source": "Fox News",
      "date": "Thu, 24 Dec 2026 01:07:52 GMT"
+    },
+    {
+     "titre": "US–Iran War: Myth and Reality; Crisis of Sustainability Amidst Fluid World Order - India Narrative",
+     "source": "India Narrative",
+     "date": "Thu, 24 Dec 2026 00:32:00 GMT"
     }
    ],
    "source": "Google News"
@@ -144,34 +123,34 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.21,
+   "pic_couverture": 1.3,
    "reference": "7 j",
-   "titres_6h": 29,
+   "titres_6h": 31,
    "titres_24h": 99,
    "escalade": 16,
    "apaisement": 3,
-   "ton": 0.23,
+   "ton": 0.22,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "U.S. Spot-Bitcoin ETFs Turn to $19.8 Million of Net Inflows, Led by BlackRock - bloomingbit",
+     "source": "bloomingbit",
+     "date": "Thu, 24 Dec 2026 05:27:26 GMT"
+    },
+    {
+     "titre": "Citigroup to Issue BlackRock Bitcoin ETF-Linked Note on Dec. 29 With 39.7% Annual Yield - BigGo Finance",
+     "source": "BigGo Finance",
+     "date": "Thu, 24 Dec 2026 04:35:00 GMT"
+    },
     {
      "titre": "Crypto bull market could resume sooner than expected as cryptography upgrades and macro conditions improve: Bitwise CIO - WEEX",
      "source": "WEEX",
      "date": "Thu, 24 Dec 2026 04:23:14 GMT"
     },
     {
-     "titre": "21Shares to Shut Down Dogecoin, Sui and Hyperliquid ETFs in January 2027 - CryptoRank",
-     "source": "CryptoRank",
-     "date": "Thu, 24 Dec 2026 03:48:20 GMT"
-    },
-    {
-     "titre": "The $75 Billion Crypto ETF Boom Risks a Trail of ‘Zombie’ Funds - Livemint",
-     "source": "Livemint",
-     "date": "Thu, 24 Dec 2026 03:45:46 GMT"
-    },
-    {
-     "titre": "Citi’s Proposed Bitcoin ETF-Linked Notes Set an 80% Coupon Threshold - WEEX",
-     "source": "WEEX",
-     "date": "Thu, 24 Dec 2026 03:41:37 GMT"
+     "titre": "Paribu Reopens Withdrawals After $13.6 Million Hack - The Defiant",
+     "source": "The Defiant",
+     "date": "Thu, 24 Dec 2026 03:52:43 GMT"
     }
    ],
    "source": "Google News"
@@ -179,19 +158,24 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "élevé",
-   "pic_couverture": 2.58,
+   "pic_couverture": 2.04,
    "reference": "7 j",
-   "titres_6h": 30,
-   "titres_24h": 90,
-   "escalade": 34,
-   "apaisement": 34,
-   "ton": 0.0,
+   "titres_6h": 24,
+   "titres_24h": 89,
+   "escalade": 29,
+   "apaisement": 35,
+   "ton": -0.11,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "China says US violated WTO obligations in annual compliance report - The Straits Times",
-     "source": "The Straits Times",
-     "date": "Thu, 24 Dec 2026 03:46:00 GMT"
+     "titre": "Developing | China confirms 6-month US trade truce extension despite tensions over chip bill - South China Morning Post",
+     "source": "South China Morning Post",
+     "date": "Thu, 24 Dec 2026 04:40:49 GMT"
+    },
+    {
+     "titre": "Trump hails six-month extension of Busan trade agreement with China, credits strong relationship with Xi - The Tribune",
+     "source": "The Tribune",
+     "date": "Thu, 24 Dec 2026 03:57:54 GMT"
     },
     {
      "titre": "Aussie staple possible next target of fresh US tariffs - Yahoo News Australia",
@@ -202,11 +186,6 @@
      "titre": "Tokyo stocks up in morning on US-China trade war pause, easing oil prices - 毎日新聞",
      "source": "毎日新聞",
      "date": "Thu, 24 Dec 2026 03:35:44 GMT"
-    },
-    {
-     "titre": "'Xi Holds All the Cards': Steve Hanke Says Trump Knows US 'Would Lose a Trade War With China' Over Chip Export Bill - Benzinga",
-     "source": "Benzinga",
-     "date": "Thu, 24 Dec 2026 03:15:10 GMT"
     }
    ],
    "source": "Google News"
@@ -214,10 +193,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797485179521,
-    "c6": 11
-   },
    {
     "t": 1797487872736,
     "c6": 17
@@ -1173,13 +1148,13 @@
    {
     "t": 1798087584449,
     "c6": 8
+   },
+   {
+    "t": 1798090290019,
+    "c6": 9
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797485179521,
-    "c6": 8
-   },
    {
     "t": 1797487872736,
     "c6": 6
@@ -2135,13 +2110,13 @@
    {
     "t": 1798087584449,
     "c6": 10
+   },
+   {
+    "t": 1798090290019,
+    "c6": 12
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797485179521,
-    "c6": 23
-   },
    {
     "t": 1797487872736,
     "c6": 22
@@ -3097,13 +3072,13 @@
    {
     "t": 1798087584449,
     "c6": 40
+   },
+   {
+    "t": 1798090290019,
+    "c6": 0
    }
   ],
   "GER40": [
-   {
-    "t": 1797485179521,
-    "c6": 6
-   },
    {
     "t": 1797487872736,
     "c6": 5
@@ -4059,13 +4034,13 @@
    {
     "t": 1798087584449,
     "c6": 7
+   },
+   {
+    "t": 1798090290019,
+    "c6": 6
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797485179521,
-    "c6": 34
-   },
    {
     "t": 1797487872736,
     "c6": 27
@@ -5021,13 +4996,13 @@
    {
     "t": 1798087584449,
     "c6": 29
+   },
+   {
+    "t": 1798090290019,
+    "c6": 31
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797485179521,
-    "c6": 13
-   },
    {
     "t": 1797487872736,
     "c6": 10
@@ -5983,6 +5958,10 @@
    {
     "t": 1798087584449,
     "c6": 30
+   },
+   {
+    "t": 1798090290019,
+    "c6": 24
    }
   ]
  }
