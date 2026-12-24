@@ -14,22 +14,22 @@
    "ict": null
   },
   "BTCUSD|Asie": {
-   "jour": 1797984000000,
+   "jour": 1798070400000,
    "fait": true,
    "dir": -1,
-   "ict": 1797984300000
+   "ict": 1798070880000
   },
   "BTCUSD|Londres": {
-   "jour": 1797984000000,
-   "fait": true,
-   "dir": -1,
-   "ict": 1798013160000
+   "jour": 1798070400000,
+   "fait": false,
+   "dir": 0,
+   "ict": null
   },
   "BTCUSD|New York": {
-   "jour": 1797984000000,
-   "fait": true,
-   "dir": -1,
-   "ict": 1798036800000
+   "jour": 1798070400000,
+   "fait": false,
+   "dir": 0,
+   "ict": null
   },
   "GER40|Londres": {
    "jour": 1797984000000,
@@ -44,16 +44,16 @@
    "ict": 1798037040000
   },
   "XAUUSD|Londres": {
-   "jour": 1797984000000,
-   "fait": true,
-   "dir": -1,
-   "ict": 1798014180000
+   "jour": 1798070400000,
+   "fait": false,
+   "dir": 0,
+   "ict": null
   },
   "XAUUSD|New York": {
-   "jour": 1797984000000,
-   "fait": true,
-   "dir": 1,
-   "ict": 1798036980000
+   "jour": 1798070400000,
+   "fait": false,
+   "dir": 0,
+   "ict": null
   }
  },
  "annonce_demarrage": 1797789321906,
@@ -65,6 +65,10 @@
   {
    "t": 1798037291814,
    "m": "⚠️ GER40 : ordre refusé (REJECTED)"
+  },
+  {
+   "t": 1798070951530,
+   "m": "⚠️ BTCUSD : stop minimum Capital trop large (292 contre 74 prévu), trade écarté."
   }
  ]
 }
