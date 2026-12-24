@@ -5639,7 +5639,7 @@
   "cle": "GER40|1|26369.9",
   "t": 1798115640310,
   "type": "ZONE",
-  "statut": "ouvert",
+  "statut": "clos",
   "etapes": 1,
   "source": "ordre limite (bord de zone)",
   "limite": true,
@@ -5716,7 +5716,11 @@
    }
   ],
   "stop_courant": 26392.3,
-  "kz_be_t": 1798122024926
+  "kz_be_t": 1798122024926,
+  "issue": "break-even",
+  "r": 0,
+  "clos_le": 1798122624161,
+  "kz_libere": 1798122624161
  },
  {
   "cle": "GER40|1|26369.9",
