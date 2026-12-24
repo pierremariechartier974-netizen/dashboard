@@ -29,7 +29,7 @@
   "M15|3646.11|3649.47": 1798119911380
  },
  "derniere_entree": 1798119911380,
- "derniere_bougie": 1798134960000,
+ "derniere_bougie": 1798135080000,
  "annonce_demarrage": 1797270835903,
  "diag": [
   {
@@ -10507,6 +10507,12 @@
    "sens": "VENTE",
    "e": 3628.04,
    "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (1 unité(s) de temps)"
+  },
+  {
+   "t": 1798135020000,
+   "sens": "ACHAT",
+   "e": 3629.17,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (4 unité(s) de temps)"
   }
  ],
  "alertes": [
@@ -10517,6 +10523,10 @@
   {
    "t": 1798135032559,
    "m": "⚠️ Ordre refusé : Capital.com impose un stop d'au moins 73.30 $ (plus de 1,6 × 5 $). Trade abandonné."
+  },
+  {
+   "t": 1798135151338,
+   "m": "⚠️ Ordre refusé : Capital.com impose un stop d'au moins 73.33 $ (plus de 1,6 × 5 $). Trade abandonné."
   }
  ]
 }
