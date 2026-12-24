@@ -19,7 +19,7 @@
    "k": 1,
    "gestion": "normale",
    "be": true,
-   "maxFav": 2.9348722176422615,
+   "maxFav": 2.945177246496342,
    "fin": 1798232782696,
    "jambes": [
     {
@@ -69,7 +69,7 @@
    "k": 0,
    "gestion": "normale",
    "be": true,
-   "maxFav": 1.2401953529672656,
+   "maxFav": 1.2475950865768555,
    "fin": 1798277373776,
    "jambes": [
     {
@@ -142,6 +142,53 @@
     1.07196
    ],
    "raisons": []
+  },
+  {
+   "reprise": false,
+   "id": "XAUUSD|1|3619.14|1798134624578",
+   "symbole": "XAUUSD",
+   "epic": "GOLD",
+   "sens": "ACHAT",
+   "dir": 1,
+   "t": 1798134660632,
+   "e": 3628.76,
+   "sl": 3554.0389999999998,
+   "stop": 3554.0389999999998,
+   "R": 74.72100000000046,
+   "cibles": [
+    3822.36
+   ],
+   "k": 0,
+   "gestion": "normale",
+   "be": false,
+   "maxFav": 0,
+   "fin": 1798393860632,
+   "jambes": [
+    {
+     "nom": "TP1",
+     "taille": 0.82,
+     "tp": 3778.23,
+     "dealId": "00000000-7ce7-39db-04a5-24780055311e",
+     "niveau": 3628.76,
+     "garanti": true
+    },
+    {
+     "nom": "reste",
+     "taille": 2.46,
+     "tp": 3822.36,
+     "dealId": "00000000-7ce7-3a08-04a5-24780055311e",
+     "niveau": 3628.78,
+     "garanti": true
+    }
+   ],
+   "risque": 245.34,
+   "zone": [
+    3619.14,
+    3630.08
+   ],
+   "raisons": [
+    "contre EMA200 H1"
+   ]
   }
  ],
  "zones": {
@@ -216,6 +263,10 @@
   "USOIL|1|80.23|1798132824190": {
    "t": 1798132882294,
    "issue": "actif non suivi par le module"
+  },
+  "XAUUSD|1|3619.14|1798134624578": {
+   "t": 1798134660632,
+   "issue": "trade"
   }
  },
  "annonce_demarrage": 1797342617099,
