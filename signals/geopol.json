@@ -1,101 +1,219 @@
 {
- "le": 1798122995115,
+ "le": 1798125697564,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 1.02,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 18,
+   "titres_24h": 98,
+   "escalade": 21,
+   "apaisement": 4,
+   "ton": 0.49,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "U.S. Targets Iranian Oil Smuggling Through Iraq to Tighten Sanctions - International Business Times",
+     "source": "International Business Times",
+     "date": "Thu, 24 Dec 2026 15:10:59 GMT"
+    },
+    {
+     "titre": "Gulf Of Oman Attack: 2 Indian Sailors Missing After Projectile Hits Oil Tanker - NDTV Profit",
+     "source": "NDTV Profit",
+     "date": "Thu, 24 Dec 2026 14:33:53 GMT"
+    },
+    {
+     "titre": "U.S. Lifts Sanctions on Oil Tanker Linked to Indian Businessman - INDIA New England News",
+     "source": "INDIA New England News",
+     "date": "Thu, 24 Dec 2026 13:54:35 GMT"
+    },
+    {
+     "titre": "Houthis attack Saudi power station & oil refineries; OIC condemns strikes as terrorism amid escalating West Asia crisis - Organiser",
+     "source": "Organiser",
+     "date": "Thu, 24 Dec 2026 13:35:25 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 1.33,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 12,
+   "titres_24h": 59,
+   "escalade": 9,
+   "apaisement": 5,
+   "ton": 0.15,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "10 Countries That Could Become the Next Major Geopolitical Powers - Modern Diplomacy",
+     "source": "Modern Diplomacy",
+     "date": "Thu, 24 Dec 2026 15:01:41 GMT"
+    },
+    {
+     "titre": "Competitiveness, not tariffs alone, to drive gains from India's FTAs - Business Standard",
+     "source": "Business Standard",
+     "date": "Thu, 24 Dec 2026 14:54:03 GMT"
+    },
+    {
+     "titre": "Crude oil prices slide as Russia-Ukraine ceasefire raises hopes for peace - Abb Takk News",
+     "source": "Abb Takk News",
+     "date": "Thu, 24 Dec 2026 14:22:09 GMT"
+    },
+    {
+     "titre": "NA Morning Kickstart: Stocks rise and the USD slips as traders head into Christmas - investingLive",
+     "source": "investingLive",
+     "date": "Thu, 24 Dec 2026 13:34:09 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 1.69,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 57,
+   "titres_24h": 78,
+   "escalade": 17,
+   "apaisement": 55,
+   "ton": -0.57,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Hours into holiday ceasefire, Ukraine and Russia allege violations - The Washington Post",
+     "source": "The Washington Post",
+     "date": "Thu, 24 Dec 2026 15:14:05 GMT"
+    },
+    {
+     "titre": "Ukraine proposes that U.S. extend ceasefire with russia beyond January 7 - Zelenskyy - Ukranews",
+     "source": "Ukranews",
+     "date": "Thu, 24 Dec 2026 15:00:01 GMT"
+    },
+    {
+     "titre": "Russia, Ukraine trade accusations over Christmas ceasefire violations, exchange fallen soldiers - TRT World",
+     "source": "TRT World",
+     "date": "Thu, 24 Dec 2026 14:54:34 GMT"
+    },
+    {
+     "titre": "Turkiye drops S-400s for F-35s: Is Russia losing the global arms market? - Al Jazeera",
+     "source": "Al Jazeera",
+     "date": "Thu, 24 Dec 2026 14:47:36 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "GER40": {
    "nom": "DAX",
-   "niveau": "normal",
-   "pic_couverture": 0.0,
+   "niveau": "élevé",
+   "pic_couverture": 1.94,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 21,
+   "titres_24h": 65,
+   "escalade": 9,
+   "apaisement": 8,
+   "ton": 0.03,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Donald Trump Is in Deep Trouble Now: Attacking Iran Again Could Set Off a 'Constitutional Crisis' and Cost Him More Republicans - National Security Journal",
+     "source": "National Security Journal",
+     "date": "Thu, 24 Dec 2026 14:33:04 GMT"
+    },
+    {
+     "titre": "Zelenskyy reports ‘violations by the Russian side’ as Trump-brokered Ukraine ceasefire goes into effect - Fox News",
+     "source": "Fox News",
+     "date": "Thu, 24 Dec 2026 14:12:42 GMT"
+    },
+    {
+     "titre": "Would Russia Defend Cuba if the U.S. Intervenes Militarily? Insights from the Moscow-Havana Agreement - CubaHeadlines",
+     "source": "CubaHeadlines",
+     "date": "Thu, 24 Dec 2026 14:04:02 GMT"
+    },
+    {
+     "titre": "Christmas truce takes hold in war-weary Ukraine a day after Russian strikes kill 20 - CBC",
+     "source": "CBC",
+     "date": "Thu, 24 Dec 2026 13:02:50 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 1.53,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 37,
+   "titres_24h": 99,
+   "escalade": 19,
+   "apaisement": 1,
+   "ton": 0.3,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Crypto Sanctions Rise 70% in 2026 as Inflows to Restricted Entities Reach $59.9 Billion - FinanceFeeds",
+     "source": "FinanceFeeds",
+     "date": "Thu, 24 Dec 2026 15:06:13 GMT"
+    },
+    {
+     "titre": "Citadel Securities sues SEC over scrapping stock market’s best price rule - Crypto Briefing",
+     "source": "Crypto Briefing",
+     "date": "Thu, 24 Dec 2026 15:00:45 GMT"
+    },
+    {
+     "titre": "3x Bitcoin ETF (BITH) ETF Price and Holdings - Business Insider",
+     "source": "Business Insider",
+     "date": "Thu, 24 Dec 2026 14:37:01 GMT"
+    },
+    {
+     "titre": "U.S. Macroeconomist Says There Is No Evidence Bitcoin’s Cryptography Has Been Broken - WEEX",
+     "source": "WEEX",
+     "date": "Thu, 24 Dec 2026 14:30:23 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 1.7,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 22,
+   "titres_24h": 92,
+   "escalade": 21,
+   "apaisement": 35,
+   "ton": -0.3,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "U.S., China Agree Six-Month Truce Extension, EV Tariffs Stay at 100% - Electric Vehicles",
+     "source": "Electric Vehicles",
+     "date": "Thu, 24 Dec 2026 14:54:25 GMT"
+    },
+    {
+     "titre": "Rare Earth Stocks Sink As Trump, Congress Head To Showdown Over China - Investor's Business Daily",
+     "source": "Investor's Business Daily",
+     "date": "Thu, 24 Dec 2026 14:40:00 GMT"
+    },
+    {
+     "titre": "Trump Secures 6-Month China Trade Truce. Congress May Have Already Ruined It - 24/7 Wall St.",
+     "source": "24/7 Wall St.",
+     "date": "Thu, 24 Dec 2026 14:40:00 GMT"
+    },
+    {
+     "titre": "Trump says a new US Bill on AI chips could spark ‘large-scale’ trade war with China. Here’s why - The Indian Express",
+     "source": "The Indian Express",
+     "date": "Thu, 24 Dec 2026 14:11:27 GMT"
+    }
+   ],
    "source": "Google News"
   }
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797519683045,
-    "c6": 35
-   },
-   {
-    "t": 1797520818093,
-    "c6": 37
-   },
    {
     "t": 1797523282249,
     "c6": 0
@@ -1051,17 +1169,13 @@
    {
     "t": 1798122995115,
     "c6": 0
+   },
+   {
+    "t": 1798125697564,
+    "c6": 18
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797519683045,
-    "c6": 13
-   },
-   {
-    "t": 1797520818093,
-    "c6": 0
-   },
    {
     "t": 1797523282249,
     "c6": 20
@@ -2017,17 +2131,13 @@
    {
     "t": 1798122995115,
     "c6": 0
+   },
+   {
+    "t": 1798125697564,
+    "c6": 12
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797519683045,
-    "c6": 56
-   },
-   {
-    "t": 1797520818093,
-    "c6": 61
-   },
    {
     "t": 1797523282249,
     "c6": 61
@@ -2983,17 +3093,13 @@
    {
     "t": 1798122995115,
     "c6": 0
+   },
+   {
+    "t": 1798125697564,
+    "c6": 57
    }
   ],
   "GER40": [
-   {
-    "t": 1797519683045,
-    "c6": 18
-   },
-   {
-    "t": 1797520818093,
-    "c6": 18
-   },
    {
     "t": 1797523282249,
     "c6": 0
@@ -3949,17 +4055,13 @@
    {
     "t": 1798122995115,
     "c6": 0
+   },
+   {
+    "t": 1798125697564,
+    "c6": 21
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797519683045,
-    "c6": 0
-   },
-   {
-    "t": 1797520818093,
-    "c6": 50
-   },
    {
     "t": 1797523282249,
     "c6": 0
@@ -4915,17 +5017,13 @@
    {
     "t": 1798122995115,
     "c6": 0
+   },
+   {
+    "t": 1798125697564,
+    "c6": 37
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797519683045,
-    "c6": 14
-   },
-   {
-    "t": 1797520818093,
-    "c6": 14
-   },
    {
     "t": 1797523282249,
     "c6": 0
@@ -5881,6 +5979,10 @@
    {
     "t": 1798122995115,
     "c6": 0
+   },
+   {
+    "t": 1798125697564,
+    "c6": 22
    }
   ]
  }
