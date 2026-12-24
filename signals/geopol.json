@@ -1,37 +1,37 @@
 {
- "le": 1798134685820,
+ "le": 1798137390284,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 1.14,
+   "pic_couverture": 0.8,
    "reference": "7 j",
-   "titres_6h": 20,
-   "titres_24h": 96,
-   "escalade": 35,
-   "apaisement": 5,
-   "ton": 0.55,
+   "titres_6h": 14,
+   "titres_24h": 98,
+   "escalade": 23,
+   "apaisement": 6,
+   "ton": 0.4,
    "sens_probable": 0,
    "titres": [
-    {
-     "titre": "Oil Price Forecast — WTI ($80.63) $85.16 and Brent ($90.14) $94.90 Upside Targets on 41% Hormuz Drop - TradingNEWS",
-     "source": "TradingNEWS",
-     "date": "Thu, 24 Dec 2026 17:48:36 GMT"
-    },
     {
      "titre": "Indians Hit on Oil Tanker in Hormuz, 2 Missing - Deccan Chronicle",
      "source": "Deccan Chronicle",
      "date": "Thu, 24 Dec 2026 16:41:56 GMT"
     },
     {
-     "titre": "Oil slips as Trump eases Iran fears, but set for big annual gain - Reuters",
-     "source": "Reuters",
-     "date": "Thu, 24 Dec 2026 16:37:45 GMT"
-    },
-    {
      "titre": "Oil Steadies With Attacks on Middle Eastern Shipping in Focus - Bloomberg.com",
      "source": "Bloomberg.com",
      "date": "Thu, 24 Dec 2026 16:35:42 GMT"
+    },
+    {
+     "titre": "Oil Falls After Lebanon and Israel Agree to Ceasefire - EnergyNow.com",
+     "source": "EnergyNow.com",
+     "date": "Thu, 24 Dec 2026 16:25:04 GMT"
+    },
+    {
+     "titre": "Hormuz blockade brings Iran's oil exports to a near standstill - NoticiaCla",
+     "source": "NoticiaCla",
+     "date": "Thu, 24 Dec 2026 16:22:15 GMT"
     }
    ],
    "source": "Google News"
@@ -39,34 +39,34 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "élevé",
-   "pic_couverture": 2.01,
+   "pic_couverture": 1.9,
    "reference": "7 j",
-   "titres_6h": 18,
+   "titres_6h": 17,
    "titres_24h": 60,
-   "escalade": 9,
+   "escalade": 11,
    "apaisement": 5,
-   "ton": 0.13,
+   "ton": 0.19,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Egypt’s Soft Power Foundation salon celebrates October War victories - Ahram Online",
+     "source": "Ahram Online",
+     "date": "Thu, 24 Dec 2026 17:54:27 GMT"
+    },
     {
      "titre": "The record, the plunge and the heists: Most popular stories of gold’s worst year since 2013 - Mining.com",
      "source": "Mining.com",
      "date": "Thu, 24 Dec 2026 17:15:00 GMT"
     },
     {
-     "titre": "Press Release - Mining.com",
+     "titre": "Rare-earth stocks fall after US-China trade truce extension - Mining.com",
      "source": "Mining.com",
      "date": "Thu, 24 Dec 2026 16:44:37 GMT"
     },
     {
-     "titre": "26 miners rescued from flooded gold mine in northern Bolivia - Al Jazeera",
-     "source": "Al Jazeera",
-     "date": "Thu, 24 Dec 2026 16:36:43 GMT"
-    },
-    {
-     "titre": "LME further cuts aluminum backwardation cap in response to squeeze - Mining.com",
+     "titre": "Press Release - Mining.com",
      "source": "Mining.com",
-     "date": "Thu, 24 Dec 2026 16:29:52 GMT"
+     "date": "Thu, 24 Dec 2026 16:44:37 GMT"
     }
    ],
    "source": "Google News"
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.64,
+   "pic_couverture": 1.51,
    "reference": "7 j",
-   "titres_6h": 55,
-   "titres_24h": 86,
-   "escalade": 22,
-   "apaisement": 57,
-   "ton": -0.47,
+   "titres_6h": 51,
+   "titres_24h": 85,
+   "escalade": 18,
+   "apaisement": 58,
+   "ton": -0.56,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Ukraine Says Russia Broke Christmas Ceasefire Over 100 Times - ClashReport",
-     "source": "ClashReport",
-     "date": "Thu, 24 Dec 2026 17:48:00 GMT"
+     "titre": "Putin Says Russia-Ukraine Ceasefire Holding - Al Arabiya English",
+     "source": "Al Arabiya English",
+     "date": "Thu, 24 Dec 2026 18:26:27 GMT"
     },
     {
-     "titre": "Ukraine and Russia trade blame over violations as Christmas truce begins - Reuters",
-     "source": "Reuters",
-     "date": "Thu, 24 Dec 2026 17:43:20 GMT"
+     "titre": "Ukrainians doubtful of lasting ceasefire, but it provides a glimmer of hope - KEZI",
+     "source": "KEZI",
+     "date": "Thu, 24 Dec 2026 18:05:10 GMT"
     },
     {
-     "titre": "2-day ceasefire now underway between Russia and Ukraine - WTHR",
-     "source": "WTHR",
-     "date": "Thu, 24 Dec 2026 17:22:00 GMT"
+     "titre": "Ukraine and Russia accuse each other of violating Christmas ceasefire - Al Jazeera",
+     "source": "Al Jazeera",
+     "date": "Thu, 24 Dec 2026 18:04:22 GMT"
     },
     {
-     "titre": "Ceasefire takes hold in Ukraine, Serbia decides on new PM, Trump weighs actions in Cuba - GZERO Media",
-     "source": "GZERO Media",
-     "date": "Thu, 24 Dec 2026 17:13:02 GMT"
+     "titre": "Christmas Truce in Ukraine Mostly Holds, So Far - The New York Times",
+     "source": "The New York Times",
+     "date": "Thu, 24 Dec 2026 18:00:53 GMT"
     }
    ],
    "source": "Google News"
@@ -109,34 +109,34 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "élevé",
-   "pic_couverture": 1.83,
+   "pic_couverture": 1.84,
    "reference": "7 j",
    "titres_6h": 20,
-   "titres_24h": 64,
-   "escalade": 16,
-   "apaisement": 9,
-   "ton": 0.16,
-   "sens_probable": 0,
+   "titres_24h": 61,
+   "escalade": 19,
+   "apaisement": 8,
+   "ton": 0.26,
+   "sens_probable": -1,
    "titres": [
+    {
+     "titre": "Iran Claims More Hormuz Mine Strikes Amid Power Cuts And Russia Banking Push - Analysis - Eurasia Review",
+     "source": "Eurasia Review",
+     "date": "Thu, 24 Dec 2026 18:32:59 GMT"
+    },
     {
      "titre": "Guterres Warns of Deepening Humanitarian Crisis in Sudan Amid Drone Attacks - ClashReport",
      "source": "ClashReport",
      "date": "Thu, 24 Dec 2026 17:50:00 GMT"
     },
     {
+     "titre": "Christmas truce takes hold in war-weary Ukraine a day after Russian strikes kill 20 - CBC",
+     "source": "CBC",
+     "date": "Thu, 24 Dec 2026 17:22:45 GMT"
+    },
+    {
      "titre": "America pressured Ukraine to become nonnuclear. It cannot now walk away - The Hill",
      "source": "The Hill",
      "date": "Thu, 24 Dec 2026 17:00:00 GMT"
-    },
-    {
-     "titre": "Zakharova: New Sanctions Against Russia Reveal European Union’s Lack of Readiness for Peaceful Settlement of Ukrainian Crisis - وكالة سبأ",
-     "source": "وكالة سبأ",
-     "date": "Thu, 24 Dec 2026 16:42:12 GMT"
-    },
-    {
-     "titre": "How russian propaganda seeks to discredit Ukrainian refugees - Центр протидії дезінформації",
-     "source": "Центр протидії дезінформації",
-     "date": "Thu, 24 Dec 2026 16:27:07 GMT"
     }
    ],
    "source": "Google News"
@@ -144,15 +144,20 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.61,
+   "pic_couverture": 1.37,
    "reference": "7 j",
-   "titres_6h": 39,
+   "titres_6h": 33,
    "titres_24h": 98,
-   "escalade": 20,
+   "escalade": 21,
    "apaisement": 1,
-   "ton": 0.28,
+   "ton": 0.29,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Bitcoin Price Prediction: Is the Christmas Rally the Beginning of a Recovery? - Coinpaper",
+     "source": "Coinpaper",
+     "date": "Thu, 24 Dec 2026 18:05:53 GMT"
+    },
     {
      "titre": "UAE to Require Crypto Tax, Transaction Data Collection From 2027, Start International Sharing in 2028 - bloomingbit",
      "source": "bloomingbit",
@@ -167,11 +172,6 @@
      "titre": "XRP and SOL dominate altcoin ETF flows in 2026 as ZEC, HYPE emerge as new contenders - The Block",
      "source": "The Block",
      "date": "Thu, 24 Dec 2026 17:01:00 GMT"
-    },
-    {
-     "titre": "Bitcoin rebounds to near $50K amid broader market rise, easing quantum worries (BTC-USD) - Seeking Alpha",
-     "source": "Seeking Alpha",
-     "date": "Thu, 24 Dec 2026 17:00:53 GMT"
     }
    ],
    "source": "Google News"
@@ -179,9 +179,9 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 1.42,
+   "pic_couverture": 1.26,
    "reference": "7 j",
-   "titres_6h": 19,
+   "titres_6h": 17,
    "titres_24h": 91,
    "escalade": 21,
    "apaisement": 33,
@@ -189,24 +189,24 @@
    "sens_probable": 0,
    "titres": [
     {
+     "titre": "US, China extend trade truce - The Iola Register",
+     "source": "The Iola Register",
+     "date": "Thu, 24 Dec 2026 18:31:31 GMT"
+    },
+    {
+     "titre": "Trump to Sign Chip Export Controls Bill Despite China Trade War Warning - Newsweek",
+     "source": "Newsweek",
+     "date": "Thu, 24 Dec 2026 18:24:00 GMT"
+    },
+    {
      "titre": "US, China agree to extend trade truce for six months despite chip tensions - Reuters",
      "source": "Reuters",
-     "date": "Thu, 24 Dec 2026 17:42:32 GMT"
+     "date": "Thu, 24 Dec 2026 18:23:03 GMT"
     },
     {
      "titre": "US and China extend trade truce to July 10, 2027 - Daily Voice Of Asia",
      "source": "Daily Voice Of Asia",
      "date": "Thu, 24 Dec 2026 17:35:35 GMT"
-    },
-    {
-     "titre": "US and China reach deal to extend trade truce - Latest news from Azerbaijan",
-     "source": "Latest news from Azerbaijan",
-     "date": "Thu, 24 Dec 2026 17:11:09 GMT"
-    },
-    {
-     "titre": "Trump Warns China of Trade War Over Chip Exports! How Could Bitcoin and Cryptocurrencies Be Affected? - Cryptonews.net",
-     "source": "Cryptonews.net",
-     "date": "Thu, 24 Dec 2026 16:59:55 GMT"
     }
    ],
    "source": "Google News"
@@ -214,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797531370759,
-    "c6": 33
-   },
    {
     "t": 1797534061740,
     "c6": 37
@@ -1177,13 +1173,13 @@
    {
     "t": 1798134685820,
     "c6": 20
+   },
+   {
+    "t": 1798137390284,
+    "c6": 14
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797531370759,
-    "c6": 18
-   },
    {
     "t": 1797534061740,
     "c6": 0
@@ -2143,13 +2139,13 @@
    {
     "t": 1798134685820,
     "c6": 18
+   },
+   {
+    "t": 1798137390284,
+    "c6": 17
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797531370759,
-    "c6": 0
-   },
    {
     "t": 1797534061740,
     "c6": 60
@@ -3109,13 +3105,13 @@
    {
     "t": 1798134685820,
     "c6": 55
+   },
+   {
+    "t": 1798137390284,
+    "c6": 51
    }
   ],
   "GER40": [
-   {
-    "t": 1797531370759,
-    "c6": 19
-   },
    {
     "t": 1797534061740,
     "c6": 15
@@ -4075,13 +4071,13 @@
    {
     "t": 1798134685820,
     "c6": 20
+   },
+   {
+    "t": 1798137390284,
+    "c6": 20
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797531370759,
-    "c6": 62
-   },
    {
     "t": 1797534061740,
     "c6": 56
@@ -5041,13 +5037,13 @@
    {
     "t": 1798134685820,
     "c6": 39
+   },
+   {
+    "t": 1798137390284,
+    "c6": 33
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797531370759,
-    "c6": 9
-   },
    {
     "t": 1797534061740,
     "c6": 8
@@ -6007,6 +6003,10 @@
    {
     "t": 1798134685820,
     "c6": 19
+   },
+   {
+    "t": 1798137390284,
+    "c6": 17
    }
   ]
  }
