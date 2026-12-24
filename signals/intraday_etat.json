@@ -29,7 +29,7 @@
   "M15|3646.11|3649.47": 1798119911380
  },
  "derniere_entree": 1798119911380,
- "derniere_bougie": 1798132920000,
+ "derniere_bougie": 1798134960000,
  "annonce_demarrage": 1797270835903,
  "diag": [
   {
@@ -10405,12 +10405,118 @@
    "sens": "ACHAT",
    "e": 3634.73,
    "raison": "aucune zone sur le plus haut / bas des 10 min"
+  },
+  {
+   "t": 1798132980000,
+   "sens": "VENTE",
+   "e": 3634.04,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (1 unité(s) de temps)"
+  },
+  {
+   "t": 1798133040000,
+   "sens": "VENTE",
+   "e": 3633.83,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (1 unité(s) de temps)"
+  },
+  {
+   "t": 1798133100000,
+   "sens": "VENTE",
+   "e": 3630.62,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (1 unité(s) de temps)"
+  },
+  {
+   "t": 1798133220000,
+   "sens": "ACHAT",
+   "e": 3633.04,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (2 unité(s) de temps)"
+  },
+  {
+   "t": 1798133340000,
+   "sens": "VENTE",
+   "e": 3631.41,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (1 unité(s) de temps)"
+  },
+  {
+   "t": 1798133400000,
+   "sens": "VENTE",
+   "e": 3630.97,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (1 unité(s) de temps)"
+  },
+  {
+   "t": 1798133460000,
+   "sens": "VENTE",
+   "e": 3630.5,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (1 unité(s) de temps)"
+  },
+  {
+   "t": 1798133520000,
+   "sens": "ACHAT",
+   "e": 3631.85,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (3 unité(s) de temps)"
+  },
+  {
+   "t": 1798133580000,
+   "sens": "ACHAT",
+   "e": 3632.09,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (2 unité(s) de temps)"
+  },
+  {
+   "t": 1798133760000,
+   "sens": "VENTE",
+   "e": 3632,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (1 unité(s) de temps)"
+  },
+  {
+   "t": 1798133880000,
+   "sens": "ACHAT",
+   "e": 3632.51,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (3 unité(s) de temps)"
+  },
+  {
+   "t": 1798134060000,
+   "sens": "VENTE",
+   "e": 3632.36,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (1 unité(s) de temps)"
+  },
+  {
+   "t": 1798134420000,
+   "sens": "VENTE",
+   "e": 3631.12,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (1 unité(s) de temps)"
+  },
+  {
+   "t": 1798134480000,
+   "sens": "VENTE",
+   "e": 3630.06,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (1 unité(s) de temps)"
+  },
+  {
+   "t": 1798134540000,
+   "sens": "VENTE",
+   "e": 3628.86,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (1 unité(s) de temps)"
+  },
+  {
+   "t": 1798134600000,
+   "sens": "VENTE",
+   "e": 3628.31,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (1 unité(s) de temps)"
+  },
+  {
+   "t": 1798134780000,
+   "sens": "VENTE",
+   "e": 3628.04,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (1 unité(s) de temps)"
   }
  ],
  "alertes": [
   {
    "t": 1798105697655,
    "m": "⚠️ Ordre 5R en échec : POST /api/v1/positions : 400 error.invalid.stoploss.maxvalue: 3648.56"
+  },
+  {
+   "t": 1798135032559,
+   "m": "⚠️ Ordre refusé : Capital.com impose un stop d'au moins 73.30 $ (plus de 1,6 × 5 $). Trade abandonné."
   }
  ]
 }
