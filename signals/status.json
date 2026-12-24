@@ -1,9 +1,9 @@
 {
- "le": 1798106125023,
+ "le": 1798106424758,
  "fenetre": "kill zone de Londres",
  "setups": true,
  "actifs": {
-  "XAUUSD": "aucune demand touchée ; setup vente écarté par les règles apprises : pas de : Zone vue en H1 et H4",
+  "XAUUSD": "aucune demand touchée ; CHoCH M5 trop ancien (plus de 30 min)",
   "EURUSD": "demand H1 touchée, CHoCH M5 pas encore validé ; CHoCH M5 trop ancien (plus de 30 min)",
   "GER40": "aucune demand touchée ; supply H1 touchée, CHoCH M5 pas encore validé",
   "BTCUSD": "aucune demand touchée ; supply H4 touchée, CHoCH M5 pas encore validé",
@@ -19,7 +19,7 @@
  "bougies": {
   "BTCUSD": {
    "source": "Alpine (recalées sur Capital.com)",
-   "ecart": -34
+   "ecart": -33
   },
   "EURUSD": {
    "source": "Alpine (recalées sur Capital.com)",
