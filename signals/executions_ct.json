@@ -264,7 +264,8 @@
   ],
   "risque_usd": 125,
   "risque_pct": 0.25,
-  "solde": 50000
+  "solde": 50000,
+  "ferme": true
  },
  {
   "compte": 50002094,
@@ -329,7 +330,8 @@
   ],
   "risque_usd": 25.68,
   "risque_pct": 0.5,
-  "solde": 5135.52
+  "solde": 5135.52,
+  "ferme": true
  },
  {
   "compte": 50002093,
@@ -361,6 +363,7 @@
   ],
   "risque_usd": 250,
   "risque_pct": 0.5,
-  "solde": 50000
+  "solde": 50000,
+  "ferme": true
  }
 ]

@@ -4798,7 +4798,7 @@
   "cle": "EURUSD|-1|1.06735",
   "t": 1798043470634,
   "type": "ZONE",
-  "statut": "ouvert",
+  "statut": "clos",
   "etapes": 0,
   "source": "ordre limite (bord de zone)",
   "limite": true,
@@ -4871,7 +4871,10 @@
   "tp1_pris": false,
   "tp2_pris": false,
   "zones_opp": [],
-  "stop_courant": 1.06866
+  "stop_courant": 1.06866,
+  "issue": "stop",
+  "r": -1,
+  "clos_le": 1798077024885
  },
  {
   "cle": "XAUUSD|-1|3594.66",
@@ -5134,13 +5137,16 @@
    "m3": true,
    "m5": true
   },
-  "statut": "ouvert",
+  "statut": "clos",
   "etapes": 0,
   "stop_initial": 1.06864,
   "tp1_pris": false,
   "tp2_pris": false,
   "zones_opp": [],
-  "stop_courant": 1.06864
+  "stop_courant": 1.06864,
+  "issue": "stop",
+  "r": -1,
+  "clos_le": 1798077024885
  },
  {
   "cle": "USOIL|1|80.23",
