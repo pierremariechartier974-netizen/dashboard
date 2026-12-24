@@ -1,10 +1,10 @@
 {
- "le": 1798112424983,
+ "le": 1798112724779,
  "fenetre": "session de Londres (après-midi)",
  "setups": false,
  "actifs": {
   "XAUUSD": "zones seulement (pas de signaux automatiques à cette heure)",
-  "EURUSD": "dans la zone VENTE 1,06861 – 1,07196 : veille M1 lancée",
+  "EURUSD": "zones seulement (pas de signaux automatiques à cette heure)",
   "GER40": "zones seulement (pas de signaux automatiques à cette heure)",
   "BTCUSD": "zones seulement (pas de signaux automatiques à cette heure)",
   "USOIL": "zones seulement (pas de signaux automatiques à cette heure)"
@@ -19,7 +19,7 @@
  "bougies": {
   "BTCUSD": {
    "source": "Alpine (recalées sur Capital.com)",
-   "ecart": -28
+   "ecart": -27
   },
   "EURUSD": {
    "source": "Alpine (recalées sur Capital.com)",
@@ -39,7 +39,7 @@
   }
  },
  "stats": {
-  "signaux": 40,
+  "signaux": 41,
   "clos": 38,
   "gagnants": 15,
   "r_total": -0.02
