@@ -1,37 +1,37 @@
 {
- "le": 1798132006298,
+ "le": 1798134685820,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.96,
+   "pic_couverture": 1.14,
    "reference": "7 j",
-   "titres_6h": 17,
-   "titres_24h": 97,
-   "escalade": 22,
-   "apaisement": 6,
-   "ton": 0.4,
+   "titres_6h": 20,
+   "titres_24h": 96,
+   "escalade": 35,
+   "apaisement": 5,
+   "ton": 0.55,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Oil Price Forecast — WTI ($80.63) $85.16 and Brent ($90.14) $94.90 Upside Targets on 41% Hormuz Drop - TradingNEWS",
+     "source": "TradingNEWS",
+     "date": "Thu, 24 Dec 2026 17:48:36 GMT"
+    },
     {
      "titre": "Indians Hit on Oil Tanker in Hormuz, 2 Missing - Deccan Chronicle",
      "source": "Deccan Chronicle",
      "date": "Thu, 24 Dec 2026 16:41:56 GMT"
     },
     {
-     "titre": "Cairo confirms safety of 3 Egyptian sailors following attack on oil tanker near Iraq - Foreign Affairs - Egypt - Ahram Online",
-     "source": "Ahram Online",
-     "date": "Thu, 24 Dec 2026 15:43:57 GMT"
+     "titre": "Oil slips as Trump eases Iran fears, but set for big annual gain - Reuters",
+     "source": "Reuters",
+     "date": "Thu, 24 Dec 2026 16:37:45 GMT"
     },
     {
-     "titre": "2 Indian seafarers missing after projectile attack on oil tanker - Rediff.com",
-     "source": "Rediff.com",
-     "date": "Thu, 24 Dec 2026 14:58:56 GMT"
-    },
-    {
-     "titre": "Gulf Of Oman Attack: 2 Indian Sailors Missing After Projectile Hits Oil Tanker - NDTV Profit",
-     "source": "NDTV Profit",
-     "date": "Thu, 24 Dec 2026 14:33:53 GMT"
+     "titre": "Oil Steadies With Attacks on Middle Eastern Shipping in Focus - Bloomberg.com",
+     "source": "Bloomberg.com",
+     "date": "Thu, 24 Dec 2026 16:35:42 GMT"
     }
    ],
    "source": "Google News"
@@ -39,15 +39,25 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "élevé",
-   "pic_couverture": 2.02,
+   "pic_couverture": 2.01,
    "reference": "7 j",
    "titres_6h": 18,
-   "titres_24h": 62,
-   "escalade": 10,
+   "titres_24h": 60,
+   "escalade": 9,
    "apaisement": 5,
-   "ton": 0.17,
+   "ton": 0.13,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "The record, the plunge and the heists: Most popular stories of gold’s worst year since 2013 - Mining.com",
+     "source": "Mining.com",
+     "date": "Thu, 24 Dec 2026 17:15:00 GMT"
+    },
+    {
+     "titre": "Press Release - Mining.com",
+     "source": "Mining.com",
+     "date": "Thu, 24 Dec 2026 16:44:37 GMT"
+    },
     {
      "titre": "26 miners rescued from flooded gold mine in northern Bolivia - Al Jazeera",
      "source": "Al Jazeera",
@@ -57,51 +67,41 @@
      "titre": "LME further cuts aluminum backwardation cap in response to squeeze - Mining.com",
      "source": "Mining.com",
      "date": "Thu, 24 Dec 2026 16:29:52 GMT"
-    },
-    {
-     "titre": "The record, the plunge and the heists: Most popular stories of gold’s worst year since 2013 - Mining.com",
-     "source": "Mining.com",
-     "date": "Thu, 24 Dec 2026 16:07:30 GMT"
-    },
-    {
-     "titre": "Gold demand holds firm in India; China trade subdued ahead of holidays - Mining.com",
-     "source": "Mining.com",
-     "date": "Thu, 24 Dec 2026 15:29:37 GMT"
     }
    ],
    "source": "Google News"
   },
   "EURUSD": {
    "nom": "EUR/USD",
-   "niveau": "élevé",
-   "pic_couverture": 1.82,
+   "niveau": "normal",
+   "pic_couverture": 1.64,
    "reference": "7 j",
-   "titres_6h": 61,
-   "titres_24h": 88,
-   "escalade": 21,
-   "apaisement": 59,
-   "ton": -0.51,
-   "sens_probable": 1,
+   "titres_6h": 55,
+   "titres_24h": 86,
+   "escalade": 22,
+   "apaisement": 57,
+   "ton": -0.47,
+   "sens_probable": 0,
    "titres": [
     {
-     "titre": "Making Christmas miracles possible in Ukraine’s frontline communities - UN News",
-     "source": "UN News",
-     "date": "Thu, 24 Dec 2026 17:00:00 GMT"
+     "titre": "Ukraine Says Russia Broke Christmas Ceasefire Over 100 Times - ClashReport",
+     "source": "ClashReport",
+     "date": "Thu, 24 Dec 2026 17:48:00 GMT"
     },
     {
-     "titre": "Ukraine and Russia observe a Christmas ceasefire - WBUR",
-     "source": "WBUR",
-     "date": "Thu, 24 Dec 2026 16:58:28 GMT"
+     "titre": "Ukraine and Russia trade blame over violations as Christmas truce begins - Reuters",
+     "source": "Reuters",
+     "date": "Thu, 24 Dec 2026 17:43:20 GMT"
     },
     {
-     "titre": "Christmas ceasefire with Ukraine generally 'being observed by both sides': Putin - Anadolu Ajansı",
-     "source": "Anadolu Ajansı",
-     "date": "Thu, 24 Dec 2026 16:57:30 GMT"
+     "titre": "2-day ceasefire now underway between Russia and Ukraine - WTHR",
+     "source": "WTHR",
+     "date": "Thu, 24 Dec 2026 17:22:00 GMT"
     },
     {
-     "titre": "Kim’s arms pipeline to Putin dries up as Ukraine war shifts - TheDailyNewsOnline.com",
-     "source": "TheDailyNewsOnline.com",
-     "date": "Thu, 24 Dec 2026 16:53:00 GMT"
+     "titre": "Ceasefire takes hold in Ukraine, Serbia decides on new PM, Trump weighs actions in Cuba - GZERO Media",
+     "source": "GZERO Media",
+     "date": "Thu, 24 Dec 2026 17:13:02 GMT"
     }
    ],
    "source": "Google News"
@@ -109,19 +109,24 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "élevé",
-   "pic_couverture": 2.03,
+   "pic_couverture": 1.83,
    "reference": "7 j",
-   "titres_6h": 22,
-   "titres_24h": 63,
-   "escalade": 15,
-   "apaisement": 8,
-   "ton": 0.17,
+   "titres_6h": 20,
+   "titres_24h": 64,
+   "escalade": 16,
+   "apaisement": 9,
+   "ton": 0.16,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Video: Ukrainian Carolers Hopeful as Christmas Truce Takes Hold - The New York Times",
-     "source": "The New York Times",
-     "date": "Thu, 24 Dec 2026 16:57:42 GMT"
+     "titre": "Guterres Warns of Deepening Humanitarian Crisis in Sudan Amid Drone Attacks - ClashReport",
+     "source": "ClashReport",
+     "date": "Thu, 24 Dec 2026 17:50:00 GMT"
+    },
+    {
+     "titre": "America pressured Ukraine to become nonnuclear. It cannot now walk away - The Hill",
+     "source": "The Hill",
+     "date": "Thu, 24 Dec 2026 17:00:00 GMT"
     },
     {
      "titre": "Zakharova: New Sanctions Against Russia Reveal European Union’s Lack of Readiness for Peaceful Settlement of Ukrainian Crisis - وكالة سبأ",
@@ -129,14 +134,9 @@
      "date": "Thu, 24 Dec 2026 16:42:12 GMT"
     },
     {
-     "titre": "Middle East LNG Export Recovery Faces Shipping Crisis as Tanker Attacks Threaten Gulf Gas Supplies - Business Upturn",
-     "source": "Business Upturn",
-     "date": "Thu, 24 Dec 2026 16:04:21 GMT"
-    },
-    {
-     "titre": "The oil crisis is entering a dangerous new phase - UnHerd",
-     "source": "UnHerd",
-     "date": "Thu, 24 Dec 2026 16:04:15 GMT"
+     "titre": "How russian propaganda seeks to discredit Ukrainian refugees - Центр протидії дезінформації",
+     "source": "Центр протидії дезінформації",
+     "date": "Thu, 24 Dec 2026 16:27:07 GMT"
     }
    ],
    "source": "Google News"
@@ -144,15 +144,25 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.57,
+   "pic_couverture": 1.61,
    "reference": "7 j",
-   "titres_6h": 38,
+   "titres_6h": 39,
    "titres_24h": 98,
-   "escalade": 18,
+   "escalade": 20,
    "apaisement": 1,
-   "ton": 0.25,
+   "ton": 0.28,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "UAE to Require Crypto Tax, Transaction Data Collection From 2027, Start International Sharing in 2028 - bloomingbit",
+     "source": "bloomingbit",
+     "date": "Thu, 24 Dec 2026 17:12:22 GMT"
+    },
+    {
+     "titre": "‘Engagement Bait,’ Anthony Scaramucci Debunks Two Bitcoin Sell-Off Rumors in 48 Hours - Cryptonews.net",
+     "source": "Cryptonews.net",
+     "date": "Thu, 24 Dec 2026 17:03:45 GMT"
+    },
     {
      "titre": "XRP and SOL dominate altcoin ETF flows in 2026 as ZEC, HYPE emerge as new contenders - The Block",
      "source": "The Block",
@@ -162,16 +172,6 @@
      "titre": "Bitcoin rebounds to near $50K amid broader market rise, easing quantum worries (BTC-USD) - Seeking Alpha",
      "source": "Seeking Alpha",
      "date": "Thu, 24 Dec 2026 17:00:53 GMT"
-    },
-    {
-     "titre": "Bitcoin faces $40,000 retest after $902M in ETF outflows - Crypto News",
-     "source": "Crypto News",
-     "date": "Thu, 24 Dec 2026 17:00:00 GMT"
-    },
-    {
-     "titre": "Zcash Is Up 39% in 2026 While Bitcoin Is Down 46%. Why Has ZEC Outperformed BTC in 2026? - 24/7 Wall St.",
-     "source": "24/7 Wall St.",
-     "date": "Thu, 24 Dec 2026 16:59:00 GMT"
     }
    ],
    "source": "Google News"
@@ -179,34 +179,34 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 1.28,
+   "pic_couverture": 1.42,
    "reference": "7 j",
-   "titres_6h": 17,
-   "titres_24h": 92,
+   "titres_6h": 19,
+   "titres_24h": 91,
    "escalade": 21,
-   "apaisement": 32,
-   "ton": -0.25,
+   "apaisement": 33,
+   "ton": -0.27,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "US, China agree to extend trade truce for six months despite chip tensions - Reuters",
+     "source": "Reuters",
+     "date": "Thu, 24 Dec 2026 17:42:32 GMT"
+    },
+    {
+     "titre": "US and China extend trade truce to July 10, 2027 - Daily Voice Of Asia",
+     "source": "Daily Voice Of Asia",
+     "date": "Thu, 24 Dec 2026 17:35:35 GMT"
+    },
+    {
+     "titre": "US and China reach deal to extend trade truce - Latest news from Azerbaijan",
+     "source": "Latest news from Azerbaijan",
+     "date": "Thu, 24 Dec 2026 17:11:09 GMT"
+    },
     {
      "titre": "Trump Warns China of Trade War Over Chip Exports! How Could Bitcoin and Cryptocurrencies Be Affected? - Cryptonews.net",
      "source": "Cryptonews.net",
      "date": "Thu, 24 Dec 2026 16:59:55 GMT"
-    },
-    {
-     "titre": "US, China agree to extend trade truce for six months despite chip tensions - Reuters",
-     "source": "Reuters",
-     "date": "Thu, 24 Dec 2026 16:10:43 GMT"
-    },
-    {
-     "titre": "China accuses US of WTO violations across 12 areas amid proposed chip export control bill - ANI News",
-     "source": "ANI News",
-     "date": "Thu, 24 Dec 2026 16:00:00 GMT"
-    },
-    {
-     "titre": "U.S., China Agree to Six-Month Truce Extension, EV Tariffs Stay at 100% - Electric Vehicles",
-     "source": "Electric Vehicles",
-     "date": "Thu, 24 Dec 2026 14:54:25 GMT"
     }
    ],
    "source": "Google News"
@@ -214,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797528678848,
-    "c6": 35
-   },
    {
     "t": 1797531370759,
     "c6": 33
@@ -1177,13 +1173,13 @@
    {
     "t": 1798132006298,
     "c6": 17
+   },
+   {
+    "t": 1798134685820,
+    "c6": 20
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797528678848,
-    "c6": 0
-   },
    {
     "t": 1797531370759,
     "c6": 18
@@ -2143,13 +2139,13 @@
    {
     "t": 1798132006298,
     "c6": 18
+   },
+   {
+    "t": 1798134685820,
+    "c6": 18
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797528678848,
-    "c6": 61
-   },
    {
     "t": 1797531370759,
     "c6": 0
@@ -3109,13 +3105,13 @@
    {
     "t": 1798132006298,
     "c6": 61
+   },
+   {
+    "t": 1798134685820,
+    "c6": 55
    }
   ],
   "GER40": [
-   {
-    "t": 1797528678848,
-    "c6": 0
-   },
    {
     "t": 1797531370759,
     "c6": 19
@@ -4075,13 +4071,13 @@
    {
     "t": 1798132006298,
     "c6": 22
+   },
+   {
+    "t": 1798134685820,
+    "c6": 20
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797528678848,
-    "c6": 0
-   },
    {
     "t": 1797531370759,
     "c6": 62
@@ -5041,13 +5037,13 @@
    {
     "t": 1798132006298,
     "c6": 38
+   },
+   {
+    "t": 1798134685820,
+    "c6": 39
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797528678848,
-    "c6": 0
-   },
    {
     "t": 1797531370759,
     "c6": 9
@@ -6007,6 +6003,10 @@
    {
     "t": 1798132006298,
     "c6": 17
+   },
+   {
+    "t": 1798134685820,
+    "c6": 19
    }
   ]
  }
