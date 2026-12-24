@@ -44,7 +44,7 @@ function planManuel(e, sl, dir) {
 
 async function tg(text) {
   const tok = process.env.TELEGRAM_TOKEN, f = path.join('signals', 'telegram_chat.txt'), chat = process.env.TELEGRAM_CHAT_ID || (fs.existsSync(f) ? fs.readFileSync(f, 'utf8').trim() : '');
-  console.error('[message]', /comptes cTrader|Comptes cTrader/.test(text) ? text.replace(/\n/g, ' | ') : text.split('\n')[0]); /* 24/12 : détail des comptes cTrader gardé dans le journal */ if (!tok || !chat) { console.error('[telegram] pas de token ou de chat'); return false; }
+  console.error('[message]', /^🏦/.test(text) ? text.replace(/\n/g, ' | ') : text.split('\n')[0]); /* 24/12 : détail des comptes cTrader gardé dans le journal */ if (!tok || !chat) { console.error('[telegram] pas de token ou de chat'); return false; }
   /* envoi vérifié : jusqu'à 4 essais, le résultat est écrit dans le journal du workflow */
   for (let i = 1; i <= 4; i++) {
     try { const r = await fetch(`https://api.telegram.org/bot${tok}/sendMessage`, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ chat_id: chat, text, disable_web_page_preview: true }) }); const j = await r.json().catch(() => ({}));
