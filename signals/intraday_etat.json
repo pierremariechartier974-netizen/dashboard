@@ -27,7 +27,7 @@
   "M15|3597.61|3603.08": 1798045694754
  },
  "derniere_entree": 1798045694754,
- "derniere_bougie": 1798052280000,
+ "derniere_bougie": 1798092000000,
  "annonce_demarrage": 1797270835903,
  "diag": [
   {
@@ -8327,6 +8327,12 @@
    "sens": "ACHAT",
    "e": 3610.46,
    "raison": "aucune zone sur le plus haut / bas des 10 min"
+  },
+  {
+   "t": 1798092000000,
+   "sens": "VENTE",
+   "e": 3648.32,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (3 unité(s) de temps)"
   }
  ]
 }
