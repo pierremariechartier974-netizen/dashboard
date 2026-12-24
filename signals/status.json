@@ -1,5 +1,5 @@
 {
- "le": 1798121124289,
+ "le": 1798121424283,
  "fenetre": "session de New York",
  "setups": true,
  "actifs": {
@@ -7,7 +7,7 @@
   "EURUSD": "aucune demand touchée ; supply H4 touchée, CHoCH M5 pas encore validé",
   "GER40": "supply H1 touchée, CHoCH M5 pas encore validé ; setup achat écarté par les règles apprises : pas de : Zone dans l'OTE Fibonacci 61,8–78,6 %",
   "BTCUSD": "aucune demand touchée ; supply H4 touchée, CHoCH M5 pas encore validé",
-  "USOIL": "demand H4 touchée, CHoCH M5 pas encore validé ; aucune supply touchée"
+  "USOIL": "demand H1 touchée, CHoCH M5 pas encore validé ; CHoCH M5 trop ancien (plus de 30 min)"
  },
  "sources": {
   "BTCUSD": "Capital.com",
@@ -40,8 +40,8 @@
  },
  "stats": {
   "signaux": 43,
-  "clos": 38,
+  "clos": 39,
   "gagnants": 15,
-  "r_total": -0.02
+  "r_total": -1.02
  }
 }
