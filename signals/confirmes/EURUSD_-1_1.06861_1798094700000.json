@@ -1,0 +1,169 @@
+{
+ "cle": "EURUSD|-1|1.06861",
+ "t": 1798094700000,
+ "symbole": "EURUSD",
+ "sens": "VENTE",
+ "entree": 1.0684,
+ "stop": 1.07204,
+ "tp1": 1.06476,
+ "tp2": 1.05748,
+ "tp3": 1.0502,
+ "cible3": "liquidité",
+ "lots": 0.137,
+ "zone": [
+  1.06861,
+  1.07196
+ ],
+ "fib": {
+  "tf": "H4",
+  "f618": 1.06982,
+  "f764": 1.07064,
+  "f786": 1.07076,
+  "f886": 1.07132
+ },
+ "fvg": null,
+ "decalage": 0,
+ "confirmations": [
+  "Supply H4 1,06861 – 1,07196 (5/5)",
+  "zone de qualité",
+  "Fibonacci",
+  "tendance alignée",
+  "intermarché"
+ ],
+ "indicateurs": [
+  "DXY +0,03 % sur 1 h, corrélation -0,64 : favorable",
+  "Taux 10 ans US stable sur 1 h, corrélation -0,14 : lien faible en ce moment",
+  "S&P 500 +0,02 % sur 1 h, corrélation -0,04 : lien faible en ce moment"
+ ],
+ "v": 10,
+ "variables": {
+  "vpin_eleve": 0,
+  "flux_aligne": 0,
+  "flux_contre": 0,
+  "zone_h4": 1,
+  "zone_h1_h4": 1,
+  "zone_fraiche": 0,
+  "zone_fvg": 1,
+  "zone_fib": 1,
+  "htf_aligne": 1,
+  "htf_contre": 0,
+  "ema50_h1_aligne": 0,
+  "ema200_h1_aligne": 1,
+  "inter_aligne": 1,
+  "inter_contre": 0,
+  "biais_macro_aligne": 1,
+  "gamma_confluence": 0,
+  "achat": 0,
+  "zone_flip": 0
+ },
+ "etoiles": 5,
+ "fenetre": "session asiatique",
+ "compte": "Alpine 5 000 $",
+ "usd": 50,
+ "fin_veille": 1798099200000,
+ "type": "ZONE",
+ "source": "Capital.com",
+ "epic": "EURUSD",
+ "liq": [
+  {
+   "name": "PDH",
+   "p": 1.07031
+  },
+  {
+   "name": "PDL",
+   "p": 1.06637
+  },
+  {
+   "name": "PWH",
+   "p": 1.07904
+  },
+  {
+   "name": "PWL",
+   "p": 1.06628
+  },
+  {
+   "name": "AH",
+   "p": 1.06941
+  },
+  {
+   "name": "AL",
+   "p": 1.06728
+  },
+  {
+   "name": "EQH",
+   "p": 1.07056
+  },
+  {
+   "name": "EQL",
+   "p": 1.06686
+  }
+ ],
+ "atr": 0.0008007286762860562,
+ "obstacles": [
+  {
+   "p": 1.06772,
+   "n": "demand H1",
+   "zone": 1,
+   "majeur": false
+  },
+  {
+   "p": 1.06637,
+   "n": "PDL"
+  },
+  {
+   "p": 1.06628,
+   "n": "PWL"
+  },
+  {
+   "p": 1.06728,
+   "n": "AL"
+  },
+  {
+   "p": 1.06686,
+   "n": "EQL"
+  },
+  {
+   "p": 1.06813,
+   "n": "demand M15",
+   "zone": 1,
+   "majeur": false
+  },
+  {
+   "p": 1.06743,
+   "n": "demand M15",
+   "zone": 1,
+   "majeur": false
+  }
+ ],
+ "eurusd": 1.06872,
+ "gestion": "suivi",
+ "be_r": 1.5,
+ "tp1_r": 2,
+ "tp1_part": 0.25,
+ "cibles": [
+  {
+   "p": 1.05748,
+   "n": "extension 3R",
+   "rr": 3
+  },
+  {
+   "p": 1.0502,
+   "n": "extension 5R",
+   "rr": 5
+  }
+ ],
+ "risque_facteur": 1,
+ "frais": {
+  "spread": 0.0000700000000000145,
+  "prime": 0.0001603,
+  "r": 0.044
+ },
+ "t_potentiel": 1798090824566,
+ "confirme": {
+  "m1": true,
+  "m3": true,
+  "m5": true
+ },
+ "statut": "ouvert",
+ "etapes": 0
+}
