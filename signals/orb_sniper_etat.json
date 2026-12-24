@@ -1,24 +1,5 @@
 {
- "ouverts": [
-  {
-   "id": "BTCUSD|1798123020000|1",
-   "symbole": "BTCUSD",
-   "epic": "BTCUSD",
-   "sens": "ACHAT",
-   "dir": 1,
-   "t": 1798123092172,
-   "e": 48326.18,
-   "sl": 47995.149600000004,
-   "R": 331.030399999996,
-   "tp": 48931.00079999999,
-   "tp_r": 2,
-   "dealId": "00000000-7d11-e106-04a5-d1710055311e",
-   "taille": 0.3981,
-   "risque": 124.21,
-   "fin": 1798145100000,
-   "conf": "New York : cassure du range de 15 h 30 (48386 / 48145) avec déplacement (FVG M1)"
-  }
- ],
+ "ouverts": [],
  "S": {
   "BTCUSD|Asie": {
    "jour": 1798070400000,
@@ -58,9 +39,9 @@
   },
   "XAUUSD|New York": {
    "jour": 1798070400000,
-   "fait": false,
-   "dir": 0,
-   "ict": null
+   "fait": true,
+   "dir": -1,
+   "ict": 1798123440000
   }
  },
  "annonce_demarrage": 1798035624253,
