@@ -1,16 +1,16 @@
 {
- "le": 1798114882297,
+ "le": 1798117604159,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.99,
+   "pic_couverture": 0.83,
    "reference": "7 j",
-   "titres_6h": 18,
+   "titres_6h": 15,
    "titres_24h": 98,
-   "escalade": 15,
+   "escalade": 17,
    "apaisement": 2,
-   "ton": 0.45,
+   "ton": 0.5,
    "sens_probable": 0,
    "titres": [
     {
@@ -42,31 +42,31 @@
    "pic_couverture": 1.22,
    "reference": "7 j",
    "titres_6h": 11,
-   "titres_24h": 60,
-   "escalade": 14,
-   "apaisement": 5,
-   "ton": 0.36,
+   "titres_24h": 61,
+   "escalade": 13,
+   "apaisement": 4,
+   "ton": 0.35,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Bethlehem celebrates Christmas with hopes for post-war turnaround - France 24",
-     "source": "France 24",
-     "date": "Thu, 24 Dec 2026 11:11:41 GMT"
+     "titre": "North Korea may need foreign partners to tap vast gold reserves - IntelliNews",
+     "source": "IntelliNews",
+     "date": "Thu, 24 Dec 2026 12:45:58 GMT"
+    },
+    {
+     "titre": "Gold price jumps Rs4,400 per tola in Pakistan - Aaj English TV",
+     "source": "Aaj English TV",
+     "date": "Thu, 24 Dec 2026 12:05:16 GMT"
+    },
+    {
+     "titre": "Bethlehem celebrates Christmas with hopes for post-war turnaround - The Weekly Times",
+     "source": "The Weekly Times",
+     "date": "Thu, 24 Dec 2026 11:32:47 GMT"
     },
     {
      "titre": "One-fifth of global crude tanker capacity faces sanctions, says Clarksons - safety4sea",
      "source": "safety4sea",
      "date": "Thu, 24 Dec 2026 10:34:13 GMT"
-    },
-    {
-     "titre": "Gold Rises As Dollar Pauses Rally - Nasdaq",
-     "source": "Nasdaq",
-     "date": "Thu, 24 Dec 2026 10:08:00 GMT"
-    },
-    {
-     "titre": "What is behind Iran’s destruction of US drones in the Strait of Hormuz? - Latest news from Azerbaijan",
-     "source": "Latest news from Azerbaijan",
-     "date": "Thu, 24 Dec 2026 09:22:46 GMT"
     }
    ],
    "source": "Google News"
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.76,
+   "pic_couverture": 1.79,
    "reference": "7 j",
-   "titres_6h": 60,
+   "titres_6h": 61,
    "titres_24h": 95,
    "escalade": 25,
-   "apaisement": 50,
+   "apaisement": 51,
    "ton": -0.34,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Ukraine war, latest news. Zelensky: the ceasefire should be extended for two weeks without interruption - Il Sole 24 ORE",
-     "source": "Il Sole 24 ORE",
-     "date": "Thu, 24 Dec 2026 12:13:05 GMT"
+     "titre": "Christmas truce takes hold in war-weary Ukraine a day after Russian strikes kill 20 - CBC",
+     "source": "CBC",
+     "date": "Thu, 24 Dec 2026 13:00:47 GMT"
     },
     {
-     "titre": "Christmas truce takes hold in war-weary Ukraine, West calls for longer ceasefire - Sacramento Bee",
-     "source": "Sacramento Bee",
-     "date": "Thu, 24 Dec 2026 12:12:06 GMT"
+     "titre": "Trump signs farm bill as Russia-Ukraine Christmas ceasefire begins - kcentv.com",
+     "source": "kcentv.com",
+     "date": "Thu, 24 Dec 2026 13:00:04 GMT"
     },
     {
-     "titre": "A US-brokered Christmas truce begins between Russia and Ukraine - WSB-TV",
-     "source": "WSB-TV",
-     "date": "Thu, 24 Dec 2026 12:10:33 GMT"
+     "titre": "Russia War Risks Expanding, Clouding Trump’s Second Term - Bloomberg.com",
+     "source": "Bloomberg.com",
+     "date": "Thu, 24 Dec 2026 12:57:26 GMT"
     },
     {
-     "titre": "Stormy Christmas Eve snarls travel plans and Russia-Ukraine holiday ceasefire begins: Morning Rundown - NBC News",
-     "source": "NBC News",
-     "date": "Thu, 24 Dec 2026 12:06:37 GMT"
+     "titre": "Ukraine War, Day 1,764: SpaceX — We Are Restricting Starshield for Ukraine’s Military - EA WorldView",
+     "source": "EA WorldView",
+     "date": "Thu, 24 Dec 2026 12:52:04 GMT"
     }
    ],
    "source": "Google News"
@@ -109,48 +109,69 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 1.74,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
+   "titres_6h": 19,
+   "titres_24h": 69,
+   "escalade": 7,
+   "apaisement": 7,
    "ton": 0.0,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Zelensky reports ceasefire violations despite calm - Breakingthenews.net",
+     "source": "Breakingthenews.net",
+     "date": "Thu, 24 Dec 2026 12:48:00 GMT"
+    },
+    {
+     "titre": "IMF Approves 1.6 Billion Dollars for Ukraine and Warns of Debt Crisis - Limapagi",
+     "source": "Limapagi",
+     "date": "Thu, 24 Dec 2026 12:29:05 GMT"
+    },
+    {
+     "titre": "Why Anger Boiled Over in Europe This Year - Foreign Policy",
+     "source": "Foreign Policy",
+     "date": "Thu, 24 Dec 2026 12:02:49 GMT"
+    },
+    {
+     "titre": "Uzbek President Fires State Oil And Gas Chief As Energy Crisis Deepens - Radio Free Europe/Radio Liberty",
+     "source": "Radio Free Europe/Radio Liberty",
+     "date": "Thu, 24 Dec 2026 11:48:02 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.28,
+   "pic_couverture": 1.45,
    "reference": "7 j",
-   "titres_6h": 31,
-   "titres_24h": 100,
-   "escalade": 14,
-   "apaisement": 2,
-   "ton": 0.21,
+   "titres_6h": 35,
+   "titres_24h": 99,
+   "escalade": 15,
+   "apaisement": 1,
+   "ton": 0.23,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "21Shares, ProShares to Close 8 US-Listed Crypto ETFs Next Month - bloomingbit",
-     "source": "bloomingbit",
-     "date": "Thu, 24 Dec 2026 12:12:08 GMT"
+     "titre": "Bitcoin Climbs to $48,257 on Cheaper Oil and AI Stock Gains While Hotter Inflation Tests Holiday Rally - TipRanks",
+     "source": "TipRanks",
+     "date": "Thu, 24 Dec 2026 12:51:44 GMT"
     },
     {
-     "titre": "Meta says it will appeal Dutch court ban on its smart glasses - Crypto Briefing",
-     "source": "Crypto Briefing",
-     "date": "Thu, 24 Dec 2026 11:51:36 GMT"
+     "titre": "21shares and ProShares to Shut Down 8 Crypto ETFs as Small Funds Fail to Cover Costs - FinanceFeeds",
+     "source": "FinanceFeeds",
+     "date": "Thu, 24 Dec 2026 12:41:06 GMT"
     },
     {
-     "titre": "8 Cryptocurrency ETFs Are Being Shut Down in the US! Bitcoin, Ethereum, and These Altcoins Are On The List! - Cryptonews.net",
-     "source": "Cryptonews.net",
-     "date": "Thu, 24 Dec 2026 11:34:30 GMT"
-    },
-    {
-     "titre": "The Year in Bitcoin 2026: From a $97K High to a $40K Quantum Crash - Bitcoin News",
+     "titre": "The 24-Hour Clock: What to Do When Your Crypto Gets Hacked - Bitcoin News",
      "source": "Bitcoin News",
-     "date": "Thu, 24 Dec 2026 11:20:57 GMT"
+     "date": "Thu, 24 Dec 2026 12:37:36 GMT"
+    },
+    {
+     "titre": "21Shares, ProShares to Delist 8 US Crypto ETFs in January as Profitability Pressures Bite - BigGo Finance",
+     "source": "BigGo Finance",
+     "date": "Thu, 24 Dec 2026 12:35:00 GMT"
     }
    ],
    "source": "Google News"
@@ -158,15 +179,20 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "élevé",
-   "pic_couverture": 2.54,
+   "pic_couverture": 2.29,
    "reference": "7 j",
-   "titres_6h": 32,
-   "titres_24h": 94,
-   "escalade": 26,
-   "apaisement": 40,
-   "ton": -0.25,
+   "titres_6h": 29,
+   "titres_24h": 95,
+   "escalade": 24,
+   "apaisement": 38,
+   "ton": -0.26,
    "sens_probable": 1,
    "titres": [
+    {
+     "titre": "US, China agree to extend trade truce for six months despite chip tensions - Reuters",
+     "source": "Reuters",
+     "date": "Thu, 24 Dec 2026 12:42:36 GMT"
+    },
     {
      "titre": "US and China extend trade truce to July 10, 2027 - Daily Voice Of Asia",
      "source": "Daily Voice Of Asia",
@@ -178,14 +204,9 @@
      "date": "Thu, 24 Dec 2026 11:22:59 GMT"
     },
     {
-     "titre": "China-US trade truce extended, Beijing repeats warnings on chip curbs - Bangladesh Sangbad Sangstha (BSS)",
-     "source": "Bangladesh Sangbad Sangstha (BSS)",
-     "date": "Thu, 24 Dec 2026 10:58:14 GMT"
-    },
-    {
-     "titre": "US-China truce fails to ease trade-war risks for stocks: Chip, rare-earth shares whipsaw; farm, aerospace next? - Livemint",
-     "source": "Livemint",
-     "date": "Thu, 24 Dec 2026 10:45:42 GMT"
+     "titre": "Trump says chip export bill could cause large-scale trade war - qz.com",
+     "source": "qz.com",
+     "date": "Thu, 24 Dec 2026 11:03:45 GMT"
     }
    ],
    "source": "Google News"
@@ -193,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797511582692,
-    "c6": 28
-   },
    {
     "t": 1797514278146,
     "c6": 26
@@ -1156,13 +1173,13 @@
    {
     "t": 1798114882297,
     "c6": 18
+   },
+   {
+    "t": 1798117604159,
+    "c6": 15
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797511582692,
-    "c6": 17
-   },
    {
     "t": 1797514278146,
     "c6": 15
@@ -2122,13 +2139,13 @@
    {
     "t": 1798114882297,
     "c6": 11
+   },
+   {
+    "t": 1798117604159,
+    "c6": 11
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797511582692,
-    "c6": 49
-   },
    {
     "t": 1797514278146,
     "c6": 51
@@ -3088,13 +3105,13 @@
    {
     "t": 1798114882297,
     "c6": 60
+   },
+   {
+    "t": 1798117604159,
+    "c6": 61
    }
   ],
   "GER40": [
-   {
-    "t": 1797511582692,
-    "c6": 13
-   },
    {
     "t": 1797514278146,
     "c6": 0
@@ -4054,13 +4071,13 @@
    {
     "t": 1798114882297,
     "c6": 0
+   },
+   {
+    "t": 1798117604159,
+    "c6": 19
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797511582692,
-    "c6": 42
-   },
    {
     "t": 1797514278146,
     "c6": 0
@@ -5020,13 +5037,13 @@
    {
     "t": 1798114882297,
     "c6": 31
+   },
+   {
+    "t": 1798117604159,
+    "c6": 35
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797511582692,
-    "c6": 13
-   },
    {
     "t": 1797514278146,
     "c6": 0
@@ -5986,6 +6003,10 @@
    {
     "t": 1798114882297,
     "c6": 32
+   },
+   {
+    "t": 1798117604159,
+    "c6": 29
    }
   ]
  }
