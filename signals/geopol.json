@@ -1,18 +1,28 @@
 {
- "le": 1798079489478,
+ "le": 1798082187847,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
-   "niveau": "normal",
-   "pic_couverture": 1.78,
+   "niveau": "élevé",
+   "pic_couverture": 2.0,
    "reference": "7 j",
-   "titres_6h": 32,
+   "titres_6h": 36,
    "titres_24h": 98,
-   "escalade": 36,
-   "apaisement": 9,
-   "ton": 0.41,
-   "sens_probable": 0,
+   "escalade": 34,
+   "apaisement": 10,
+   "ton": 0.37,
+   "sens_probable": 1,
    "titres": [
+    {
+     "titre": "NYT: Iran's Crude Oil Exports Near 'Zero' Amid U.S. Maritime Blockade - news.sbs.co.kr",
+     "source": "news.sbs.co.kr",
+     "date": "Thu, 24 Dec 2026 02:34:35 GMT"
+    },
+    {
+     "titre": "Iran crude exports fall near zero amid US naval blockade - Chosunbiz",
+     "source": "Chosunbiz",
+     "date": "Thu, 24 Dec 2026 02:28:00 GMT"
+    },
     {
      "titre": "Report: US blockade brings Iran's oil exports to a near standstill - Israel National News",
      "source": "Israel National News",
@@ -22,16 +32,6 @@
      "titre": "Oil Steadies After Near 4% Drop Amid Hormuz Attacks - Briefs Finance",
      "source": "Briefs Finance",
      "date": "Thu, 24 Dec 2026 00:57:00 GMT"
-    },
-    {
-     "titre": "Live - Multiple oil tankers attacked off Iraq as threats to shipping spread across the region - Iran International",
-     "source": "Iran International",
-     "date": "Wed, 23 Dec 2026 23:53:14 GMT"
-    },
-    {
-     "titre": "From $4 billion to $300 million: Iran prepares for ‘zero oil revenues’ as US blockade cripples exports - Ynetnews",
-     "source": "Ynetnews",
-     "date": "Wed, 23 Dec 2026 23:29:22 GMT"
     }
    ],
    "source": "Google News"
@@ -42,10 +42,10 @@
    "pic_couverture": 0.78,
    "reference": "7 j",
    "titres_6h": 7,
-   "titres_24h": 50,
-   "escalade": 11,
-   "apaisement": 5,
-   "ton": 0.33,
+   "titres_24h": 62,
+   "escalade": 13,
+   "apaisement": 4,
+   "ton": 0.39,
    "sens_probable": 0,
    "titres": [
     {
@@ -66,7 +66,7 @@
     {
      "titre": "Gold Rate Today in India and Other Countries, December 24,… - theopenpress.in",
      "source": "theopenpress.in",
-     "date": "Wed, 23 Dec 2026 23:33:34 GMT"
+     "date": "Thu, 24 Dec 2026 01:14:07 GMT"
     }
    ],
    "source": "Google News"
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.47,
+   "pic_couverture": 1.25,
    "reference": "7 j",
-   "titres_6h": 49,
-   "titres_24h": 86,
-   "escalade": 50,
-   "apaisement": 47,
-   "ton": 0.04,
+   "titres_6h": 42,
+   "titres_24h": 84,
+   "escalade": 47,
+   "apaisement": 49,
+   "ton": -0.03,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Ukraine war briefing: ‘Reprehensible’ Russian strikes condemned as Christmas truce takes effect - The Guardian",
-     "source": "The Guardian",
-     "date": "Thu, 24 Dec 2026 02:24:00 GMT"
+     "titre": "Russian missile attacks on Ukraine kill at least 20 people, hours before Christmas ceasefire - Reuters",
+     "source": "Reuters",
+     "date": "Thu, 24 Dec 2026 03:08:34 GMT"
     },
     {
-     "titre": "Trump claims Russia and Ukraine ceasefire was at his 'request' - AOL.com",
-     "source": "AOL.com",
-     "date": "Thu, 24 Dec 2026 02:19:00 GMT"
-    },
-    {
-     "titre": "SpaceX says it slowed Starlink in Ukraine over ‘unauthorized drone use’ - Al Jazeera",
-     "source": "Al Jazeera",
-     "date": "Thu, 24 Dec 2026 02:15:00 GMT"
+     "titre": "Pope Leo Presses for ‘Urgent’ Dialogue As a Pathway to Peace In Ukraine During Phone Call with Zelenskyy - The Catholic Observer",
+     "source": "The Catholic Observer",
+     "date": "Thu, 24 Dec 2026 02:58:20 GMT"
     },
     {
      "titre": "Two-day Ukraine-Russia ceasefire begins - as both sides warn they will 'respond' to violations - Sky News",
      "source": "Sky News",
-     "date": "Thu, 24 Dec 2026 02:08:17 GMT"
+     "date": "Thu, 24 Dec 2026 02:55:38 GMT"
+    },
+    {
+     "titre": "Russia Ukraine War - The Bakersfield Californian",
+     "source": "The Bakersfield Californian",
+     "date": "Thu, 24 Dec 2026 02:43:07 GMT"
     }
    ],
    "source": "Google News"
@@ -109,15 +109,20 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 1.19,
+   "pic_couverture": 1.1,
    "reference": "7 j",
-   "titres_6h": 13,
-   "titres_24h": 66,
-   "escalade": 11,
+   "titres_6h": 12,
+   "titres_24h": 65,
+   "escalade": 9,
    "apaisement": 6,
-   "ton": 0.16,
+   "ton": 0.12,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Russia-Ukraine Start 48-Hour Ceasefire Over Christmas - BusinessToday Malaysia",
+     "source": "BusinessToday Malaysia",
+     "date": "Thu, 24 Dec 2026 03:01:03 GMT"
+    },
     {
      "titre": "Maduro’s son claims Venezuelan officials knew of US operation to capture his father in advance - Anadolu Ajansı",
      "source": "Anadolu Ajansı",
@@ -132,11 +137,6 @@
      "titre": "US–Iran War: Myth and Reality; Crisis of Sustainability Amidst Fluid World Order - India Narrative",
      "source": "India Narrative",
      "date": "Thu, 24 Dec 2026 00:32:00 GMT"
-    },
-    {
-     "titre": "Trump says he expects Russia, Ukraine to honor ceasefire - Breakingthenews.net",
-     "source": "Breakingthenews.net",
-     "date": "Wed, 23 Dec 2026 23:53:00 GMT"
     }
    ],
    "source": "Google News"
@@ -144,15 +144,25 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.38,
+   "pic_couverture": 1.26,
    "reference": "7 j",
-   "titres_6h": 33,
+   "titres_6h": 30,
    "titres_24h": 99,
-   "escalade": 19,
+   "escalade": 17,
    "apaisement": 0,
-   "ton": 0.28,
+   "ton": 0.26,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Philippines Sets Joint BSP-SEC Oversight to Close Crypto Regulatory Gaps - bloomingbit",
+     "source": "bloomingbit",
+     "date": "Thu, 24 Dec 2026 03:03:55 GMT"
+    },
+    {
+     "titre": "Asset Management One and Ondo explore ETF tokenisation - grafa.com",
+     "source": "grafa.com",
+     "date": "Thu, 24 Dec 2026 02:31:15 GMT"
+    },
     {
      "titre": "How Rare Could Owning One Whole Bitcoin Eventually Become? - 24/7 Wall St.",
      "source": "24/7 Wall St.",
@@ -162,41 +172,48 @@
      "titre": "$75 Billion Crypto ETF Fizzle: Wall Street Faces Wave of \"Zombie Fund\" Cleanups - 深潮TechFlow",
      "source": "深潮TechFlow",
      "date": "Thu, 24 Dec 2026 01:58:08 GMT"
-    },
-    {
-     "titre": "Fidelity, not BlackRock, is the outlier in bitcoin's latest ETF outflows - investingLive",
-     "source": "investingLive",
-     "date": "Thu, 24 Dec 2026 01:45:43 GMT"
-    },
-    {
-     "titre": "Prediction: Can XRP Reach $2 in 2027 if Bitcoin Stays Below $50,000? - 24/7 Wall St.",
-     "source": "24/7 Wall St.",
-     "date": "Thu, 24 Dec 2026 01:39:00 GMT"
     }
    ],
    "source": "Google News"
   },
   "AUDUSD": {
    "nom": "AUD/USD",
-   "niveau": "normal",
-   "pic_couverture": 0.0,
+   "niveau": "élevé",
+   "pic_couverture": 3.91,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
+   "titres_6h": 45,
+   "titres_24h": 96,
+   "escalade": 35,
+   "apaisement": 35,
    "ton": 0.0,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Chip export restrictions could trigger trade war and rattle stocks, Trump warns - KATU",
+     "source": "KATU",
+     "date": "Thu, 24 Dec 2026 03:13:17 GMT"
+    },
+    {
+     "titre": "US, China push trade truce to July 2027 - The Siasat Daily",
+     "source": "The Siasat Daily",
+     "date": "Thu, 24 Dec 2026 03:01:10 GMT"
+    },
+    {
+     "titre": "Trump’s trade war is about to boomerang as new clash with China looms - Brisbane Times",
+     "source": "Brisbane Times",
+     "date": "Thu, 24 Dec 2026 02:44:43 GMT"
+    },
+    {
+     "titre": "US and China agree to 6-month truce, but prospect of new trade war lingers - SiliconANGLE",
+     "source": "SiliconANGLE",
+     "date": "Thu, 24 Dec 2026 02:25:00 GMT"
+    }
+   ],
    "source": "Google News"
   }
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797477073536,
-    "c6": 14
-   },
    {
     "t": 1797479771324,
     "c6": 14
@@ -1152,13 +1169,13 @@
    {
     "t": 1798079489478,
     "c6": 32
+   },
+   {
+    "t": 1798082187847,
+    "c6": 36
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797477073536,
-    "c6": 8
-   },
    {
     "t": 1797479771324,
     "c6": 7
@@ -2114,13 +2131,13 @@
    {
     "t": 1798079489478,
     "c6": 7
+   },
+   {
+    "t": 1798082187847,
+    "c6": 7
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797477073536,
-    "c6": 27
-   },
    {
     "t": 1797479771324,
     "c6": 21
@@ -3076,13 +3093,13 @@
    {
     "t": 1798079489478,
     "c6": 49
+   },
+   {
+    "t": 1798082187847,
+    "c6": 42
    }
   ],
   "GER40": [
-   {
-    "t": 1797477073536,
-    "c6": 6
-   },
    {
     "t": 1797479771324,
     "c6": 6
@@ -4038,13 +4055,13 @@
    {
     "t": 1798079489478,
     "c6": 13
+   },
+   {
+    "t": 1798082187847,
+    "c6": 12
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797477073536,
-    "c6": 31
-   },
    {
     "t": 1797479771324,
     "c6": 30
@@ -5000,13 +5017,13 @@
    {
     "t": 1798079489478,
     "c6": 33
+   },
+   {
+    "t": 1798082187847,
+    "c6": 30
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797477073536,
-    "c6": 9
-   },
    {
     "t": 1797479771324,
     "c6": 8
@@ -5962,6 +5979,10 @@
    {
     "t": 1798079489478,
     "c6": 0
+   },
+   {
+    "t": 1798082187847,
+    "c6": 45
    }
   ]
  }
