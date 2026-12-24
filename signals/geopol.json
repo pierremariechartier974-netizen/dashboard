@@ -1,12 +1,12 @@
 {
- "le": 1798150270119,
+ "le": 1798152972641,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 1.0,
+   "pic_couverture": 0.77,
    "reference": "7 j",
-   "titres_6h": 17,
+   "titres_6h": 13,
    "titres_24h": 97,
    "escalade": 23,
    "apaisement": 8,
@@ -39,34 +39,34 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.35,
+   "pic_couverture": 1.14,
    "reference": "7 j",
-   "titres_6h": 12,
+   "titres_6h": 10,
    "titres_24h": 59,
    "escalade": 9,
-   "apaisement": 5,
-   "ton": 0.12,
+   "apaisement": 4,
+   "ton": 0.19,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Pope warns of Cold War era tensions in Christmas peace plea - The Independent",
+     "source": "The Independent",
+     "date": "Thu, 24 Dec 2026 22:49:00 GMT"
+    },
+    {
+     "titre": "Pope Leo appeals for unity in ‘complicated’ world in Christmas Eve sermon - BreakingNews.ie",
+     "source": "BreakingNews.ie",
+     "date": "Thu, 24 Dec 2026 22:17:56 GMT"
+    },
     {
      "titre": "New Strategy Board Game Towers of Sifnos Has Launched - Bleeding Cool News",
      "source": "Bleeding Cool News",
      "date": "Thu, 24 Dec 2026 20:13:09 GMT"
     },
     {
-     "titre": "The record, the plunge and the heists: Most popular stories of gold’s worst year since 2013 - Mining.com",
-     "source": "Mining.com",
-     "date": "Thu, 24 Dec 2026 20:03:54 GMT"
-    },
-    {
-     "titre": "Gold demand holds firm in India; China trade subdued ahead of holidays - Mining.com",
-     "source": "Mining.com",
-     "date": "Thu, 24 Dec 2026 19:39:50 GMT"
-    },
-    {
-     "titre": "U.S. and China Extend Trade Truce to July - The New York Times",
-     "source": "The New York Times",
-     "date": "Thu, 24 Dec 2026 19:32:00 GMT"
+     "titre": "Tamil Nadu Invites Bids for 60,000 Gold Coins and Silk Sarees Under Annan Seer Scheme - LiveChennai",
+     "source": "LiveChennai",
+     "date": "Thu, 24 Dec 2026 20:09:09 GMT"
     }
    ],
    "source": "Google News"
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.86,
+   "pic_couverture": 0.92,
    "reference": "7 j",
-   "titres_6h": 29,
+   "titres_6h": 31,
    "titres_24h": 83,
    "escalade": 15,
-   "apaisement": 53,
-   "ton": -0.57,
+   "apaisement": 51,
+   "ton": -0.55,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "World Aquatics Canceled Women’s Water Polo World Cup Matches Over EU’s Russia Policy - SwimSwam",
-     "source": "SwimSwam",
-     "date": "Thu, 24 Dec 2026 22:09:23 GMT"
+     "titre": "Russia unveils monument marking N. Korean troops' participation in war with Ukraine: KCNA - Yonhap News Agency",
+     "source": "Yonhap News Agency",
+     "date": "Thu, 24 Dec 2026 22:50:25 GMT"
     },
     {
-     "titre": "‘They Cannot Take Away Our Christmas’: Zelensky Sends Holiday Message to Ukrainians - Kyiv Post",
-     "source": "Kyiv Post",
-     "date": "Thu, 24 Dec 2026 21:56:15 GMT"
+     "titre": "Christmas ceasefire in Russia-Ukraine war - THV11",
+     "source": "THV11",
+     "date": "Thu, 24 Dec 2026 22:41:22 GMT"
     },
     {
-     "titre": "Could the Russia-Ukraine Christmas Truce Lead to a Longer Ceasefire? - www.dukagjini.com",
-     "source": "www.dukagjini.com",
-     "date": "Thu, 24 Dec 2026 21:44:17 GMT"
+     "titre": "Putin says ceasefire between Russia and Ukraine 'generally being observed' - Sky News",
+     "source": "Sky News",
+     "date": "Thu, 24 Dec 2026 22:39:02 GMT"
     },
     {
-     "titre": "Ukraine and Russia say Christmas ceasefire largely holding - The Times",
-     "source": "The Times",
-     "date": "Thu, 24 Dec 2026 20:43:00 GMT"
+     "titre": "Ukraine’s Air Force Struggles As The War Of The Cities Escalates - Trench Art | David Axe",
+     "source": "Trench Art | David Axe",
+     "date": "Thu, 24 Dec 2026 22:26:49 GMT"
     }
    ],
    "source": "Google News"
@@ -109,15 +109,25 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 1.46,
+   "pic_couverture": 1.09,
    "reference": "7 j",
-   "titres_6h": 16,
-   "titres_24h": 61,
-   "escalade": 15,
-   "apaisement": 10,
-   "ton": 0.12,
+   "titres_6h": 12,
+   "titres_24h": 59,
+   "escalade": 11,
+   "apaisement": 9,
+   "ton": 0.05,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "UKRAINE-CRISIS/ATTACK-KYIV-ICRC - San Mateo Daily Journal",
+     "source": "San Mateo Daily Journal",
+     "date": "Thu, 24 Dec 2026 22:17:11 GMT"
+    },
+    {
+     "titre": "US to decide in coming weeks on military action against Cuba: Trump - Anadolu Ajansı",
+     "source": "Anadolu Ajansı",
+     "date": "Thu, 24 Dec 2026 21:51:50 GMT"
+    },
     {
      "titre": "Could the Russia-Ukraine Christmas Truce Lead to a Longer Ceasefire? - www.dukagjini.com",
      "source": "www.dukagjini.com",
@@ -127,16 +137,6 @@
      "titre": "NORAD continues annual Santa-tracking tradition ahead of Christmas - Anadolu Ajansı",
      "source": "Anadolu Ajansı",
      "date": "Thu, 24 Dec 2026 21:06:01 GMT"
-    },
-    {
-     "titre": "Belarus between US diplomacy and Russian deterrence | Daily Sabah - Daily Sabah",
-     "source": "Daily Sabah",
-     "date": "Thu, 24 Dec 2026 21:05:00 GMT"
-    },
-    {
-     "titre": "Russia declares 3 ceasefires with Ukraine covering Western and Orthodox Christmas plus New Year - Anadolu Ajansı",
-     "source": "Anadolu Ajansı",
-     "date": "Thu, 24 Dec 2026 20:14:52 GMT"
     }
    ],
    "source": "Google News"
@@ -144,15 +144,25 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.14,
+   "pic_couverture": 1.18,
    "reference": "7 j",
-   "titres_6h": 27,
-   "titres_24h": 99,
-   "escalade": 16,
+   "titres_6h": 28,
+   "titres_24h": 98,
+   "escalade": 15,
    "apaisement": 1,
-   "ton": 0.24,
+   "ton": 0.23,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Crypto Market Today, Dec. 24: Bitcoin, Ethereum, and Solana Climb as Wall Street's Holiday Optimism Spills Into Crypto - Nasdaq",
+     "source": "Nasdaq",
+     "date": "Thu, 24 Dec 2026 22:41:00 GMT"
+    },
+    {
+     "titre": "iShares MSCI South Korea Tokenized ETF (Backpack Securities) Exchanges EWY Markets | Buy & Sell & Trade - CryptoRank",
+     "source": "CryptoRank",
+     "date": "Thu, 24 Dec 2026 22:37:27 GMT"
+    },
     {
      "titre": "U.S. ETF Express | T-Rex 2X Long MSTR Daily Target ETF Was the Top Gainer, Rising 14.21% - Moomoo",
      "source": "Moomoo",
@@ -162,16 +172,6 @@
      "titre": "The Year in Bitcoin 2026: From a $97K High to a $40K Quantum Crash - Cryptonews.net",
      "source": "Cryptonews.net",
      "date": "Thu, 24 Dec 2026 21:08:24 GMT"
-    },
-    {
-     "titre": "Bitcoin News: BTC Rallies 5% Despite $7.7 Billion in Annual ETF Outflows - Coinpaper",
-     "source": "Coinpaper",
-     "date": "Thu, 24 Dec 2026 20:53:01 GMT"
-    },
-    {
-     "titre": "Bloomberg Flags Zombie Crypto ETF Risk as Two-Thirds Earn Under $300K in Fees - CryptoPotato",
-     "source": "CryptoPotato",
-     "date": "Thu, 24 Dec 2026 20:24:00 GMT"
     }
    ],
    "source": "Google News"
@@ -179,24 +179,41 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 1.3,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
+   "titres_6h": 18,
+   "titres_24h": 86,
+   "escalade": 19,
+   "apaisement": 19,
    "ton": 0.0,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Trump says he’ll sign sweeping chip bills as China vows ‘resolute countermeasures’ - South China Morning Post",
+     "source": "South China Morning Post",
+     "date": "Thu, 24 Dec 2026 21:07:24 GMT"
+    },
+    {
+     "titre": "Trump to Sign AI Chip Export Bill Despite Fears of China Trade War - ClashReport",
+     "source": "ClashReport",
+     "date": "Thu, 24 Dec 2026 20:47:00 GMT"
+    },
+    {
+     "titre": "Trump says he will sign the AI chip export bill despite warning it could spark a trade war - Quartz",
+     "source": "Quartz",
+     "date": "Thu, 24 Dec 2026 20:36:13 GMT"
+    },
+    {
+     "titre": "Rare Earth Stocks Rise As Trump Says He'll Sign Export Control Bill - Investor's Business Daily",
+     "source": "Investor's Business Daily",
+     "date": "Thu, 24 Dec 2026 19:56:00 GMT"
+    }
+   ],
    "source": "Google News"
   }
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797547854158,
-    "c6": 28
-   },
    {
     "t": 1797550240241,
     "c6": 27
@@ -1152,13 +1169,13 @@
    {
     "t": 1798150270119,
     "c6": 17
+   },
+   {
+    "t": 1798152972641,
+    "c6": 13
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797547854158,
-    "c6": 14
-   },
    {
     "t": 1797550240241,
     "c6": 12
@@ -2114,13 +2131,13 @@
    {
     "t": 1798150270119,
     "c6": 12
+   },
+   {
+    "t": 1798152972641,
+    "c6": 10
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797547854158,
-    "c6": 46
-   },
    {
     "t": 1797550240241,
     "c6": 46
@@ -3076,13 +3093,13 @@
    {
     "t": 1798150270119,
     "c6": 29
+   },
+   {
+    "t": 1798152972641,
+    "c6": 31
    }
   ],
   "GER40": [
-   {
-    "t": 1797547854158,
-    "c6": 8
-   },
    {
     "t": 1797550240241,
     "c6": 4
@@ -4038,13 +4055,13 @@
    {
     "t": 1798150270119,
     "c6": 16
+   },
+   {
+    "t": 1798152972641,
+    "c6": 12
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797547854158,
-    "c6": 42
-   },
    {
     "t": 1797550240241,
     "c6": 38
@@ -5000,13 +5017,13 @@
    {
     "t": 1798150270119,
     "c6": 27
+   },
+   {
+    "t": 1798152972641,
+    "c6": 28
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797547854158,
-    "c6": 7
-   },
    {
     "t": 1797550240241,
     "c6": 4
@@ -5962,6 +5979,10 @@
    {
     "t": 1798150270119,
     "c6": 0
+   },
+   {
+    "t": 1798152972641,
+    "c6": 18
    }
   ]
  }
