@@ -19,7 +19,7 @@
    "k": 1,
    "gestion": "normale",
    "be": true,
-   "maxFav": 2.5041220115416722,
+   "maxFav": 2.9348722176422615,
    "fin": 1798232782696,
    "jambes": [
     {
@@ -69,7 +69,7 @@
    "k": 0,
    "gestion": "normale",
    "be": true,
-   "maxFav": 0.9308864880864018,
+   "maxFav": 1.2401953529672656,
    "fin": 1798277373776,
    "jambes": [
     {
@@ -116,7 +116,7 @@
    "k": 0,
    "gestion": "normale",
    "be": false,
-   "maxFav": 0.06354009077157349,
+   "maxFav": 0,
    "fin": 1798371688551,
    "jambes": [
     {
@@ -140,51 +140,6 @@
    "zone": [
     1.06861,
     1.07196
-   ],
-   "raisons": []
-  },
-  {
-   "reprise": false,
-   "id": "GER40|1|26369.9|1798115470007",
-   "symbole": "GER40",
-   "epic": "DE40",
-   "sens": "ACHAT",
-   "dir": 1,
-   "t": 1798115640310,
-   "e": 26392.3,
-   "sl": 26368.04,
-   "stop": 26368.04,
-   "R": 24.2599999999984,
-   "cibles": [
-    26837.2
-   ],
-   "k": 0,
-   "gestion": "normale",
-   "be": false,
-   "maxFav": 0.5729596042869898,
-   "fin": 1798374840310,
-   "jambes": [
-    {
-     "nom": "TP1",
-     "taille": 4.586,
-     "tp": 26440.8,
-     "dealId": "00000000-7ce5-2aa5-04a5-24780055311e",
-     "niveau": 26392.3,
-     "garanti": true
-    },
-    {
-     "nom": "reste",
-     "taille": 13.758,
-     "tp": 26837.2,
-     "dealId": "00000000-7ce5-2ab4-04a5-24780055311e",
-     "niveau": 26392.3,
-     "garanti": true
-    }
-   ],
-   "risque": 475.93,
-   "zone": [
-    26369.9,
-    26388.5
    ],
    "raisons": []
   }
@@ -258,9 +213,9 @@
    "t": 1798112488551,
    "issue": "trade"
   },
-  "GER40|1|26369.9|1798115470007": {
-   "t": 1798115640310,
-   "issue": "trade"
+  "USOIL|1|80.23|1798132824190": {
+   "t": 1798132882294,
+   "issue": "actif non suivi par le module"
   }
  },
  "annonce_demarrage": 1797342617099,
