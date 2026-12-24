@@ -1,5 +1,5 @@
 {
- "le": 1798076124760,
+ "le": 1798076424915,
  "fenetre": "session asiatique",
  "setups": true,
  "actifs": {
@@ -7,7 +7,7 @@
   "EURUSD": "aucune demand touchée ; supply H1 touchée, CHoCH M5 pas encore validé",
   "GER40": "aucune demand touchée ; CHoCH M5 trop ancien (plus de 30 min)",
   "BTCUSD": "aucune demand touchée ; supply H1 touchée, CHoCH M5 pas encore validé",
-  "USOIL": "supply H1 touchée, CHoCH M5 pas encore validé ; setup achat écarté par les règles apprises : pas de : Divergence SMT avec le DXY"
+  "USOIL": "CHoCH M5 trop ancien (plus de 30 min) ; supply H1 touchée, CHoCH M5 pas encore validé"
  },
  "sources": {
   "BTCUSD": "Capital.com",
