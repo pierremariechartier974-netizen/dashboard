@@ -1,22 +1,22 @@
 {
- "le": 1798090290019,
+ "le": 1798092999483,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.5,
+   "pic_couverture": 0.61,
    "reference": "7 j",
-   "titres_6h": 9,
+   "titres_6h": 11,
    "titres_24h": 99,
-   "escalade": 26,
+   "escalade": 27,
    "apaisement": 10,
-   "ton": 0.3,
+   "ton": 0.32,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Oil Steady With Vessel Attacks and Pace of Hormuz Flows in Focus - Energy Connects",
-     "source": "Energy Connects",
-     "date": "Thu, 24 Dec 2026 05:20:33 GMT"
+     "titre": "Four more oil tankers hit by mines in the Strait of Hormuz - TodayPress.tv",
+     "source": "TodayPress.tv",
+     "date": "Thu, 24 Dec 2026 05:57:50 GMT"
     },
     {
      "titre": "Four more \"violating\" oil tankers hit naval mines east of Strait of Hormuz, total reaches 11 in two days: Iranian Army - ANI News",
@@ -24,14 +24,14 @@
      "date": "Thu, 24 Dec 2026 05:06:00 GMT"
     },
     {
+     "titre": "Trump claims US took more oil out of the Strait of Hormuz than before the war - News24",
+     "source": "News24",
+     "date": "Thu, 24 Dec 2026 04:50:11 GMT"
+    },
+    {
      "titre": "Crude oil price today: Brent futures fall after Trump announces Russia-Ukraine Christmas ceasefire - BusinessLine",
      "source": "BusinessLine",
      "date": "Thu, 24 Dec 2026 04:16:04 GMT"
-    },
-    {
-     "titre": "NYT: Iran's Crude Oil Exports Near 'Zero' Amid U.S. Maritime Blockade - news.sbs.co.kr",
-     "source": "news.sbs.co.kr",
-     "date": "Thu, 24 Dec 2026 02:34:00 GMT"
     }
    ],
    "source": "Google News"
@@ -39,24 +39,19 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.34,
+   "pic_couverture": 1.23,
    "reference": "7 j",
-   "titres_6h": 12,
-   "titres_24h": 61,
-   "escalade": 12,
+   "titres_6h": 11,
+   "titres_24h": 59,
+   "escalade": 11,
    "apaisement": 5,
-   "ton": 0.33,
+   "ton": 0.35,
    "sens_probable": 0,
    "titres": [
     {
      "titre": "Gold lacklustre as sticky inflation reinforces Fed rate-hike bets - CNBC",
      "source": "CNBC",
      "date": "Thu, 24 Dec 2026 04:29:00 GMT"
-    },
-    {
-     "titre": "MLB's Gold Card Gives Hyun-jin Ryu Lifetime Access to Games - 매일경제",
-     "source": "매일경제",
-     "date": "Thu, 24 Dec 2026 04:18:49 GMT"
     },
     {
      "titre": "Ports, gold and power: Inside the UAE’s expanding role in Africa - Hiiraan Online",
@@ -67,6 +62,11 @@
      "titre": "US extends trade truce agreement with China - Laodong.vn",
      "source": "Laodong.vn",
      "date": "Thu, 24 Dec 2026 04:08:40 GMT"
+    },
+    {
+     "titre": "Diablo 4 Season 16 Midwinter Blight Guide: Best War Plans, Tyrael's Boons & Helltide Cinder Farming - MMOexp",
+     "source": "MMOexp",
+     "date": "Thu, 24 Dec 2026 04:01:12 GMT"
     }
    ],
    "source": "Google News"
@@ -74,27 +74,48 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 0.92,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 31,
+   "titres_24h": 88,
+   "escalade": 39,
+   "apaisement": 42,
+   "ton": -0.04,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes - Al Jazeera",
+     "source": "Al Jazeera",
+     "date": "Thu, 24 Dec 2026 05:48:45 GMT"
+    },
+    {
+     "titre": "Two-day Christmas ceasefire between Ukraine and Russia appears to hold - BBC",
+     "source": "BBC",
+     "date": "Thu, 24 Dec 2026 05:21:40 GMT"
+    },
+    {
+     "titre": "Russian Barrage Kills At Least 20 Across Ukraine Hours Before Christmas Ceasefire Begins - i24NEWS",
+     "source": "i24NEWS",
+     "date": "Thu, 24 Dec 2026 05:13:00 GMT"
+    },
+    {
+     "titre": "Ukraine News Today: Breaking Updates & Live Coverage - December 24, 2026 from Kyiv Post - Kyiv Post",
+     "source": "Kyiv Post",
+     "date": "Thu, 24 Dec 2026 05:01:49 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.55,
+   "pic_couverture": 0.45,
    "reference": "7 j",
-   "titres_6h": 6,
-   "titres_24h": 65,
-   "escalade": 6,
+   "titres_6h": 5,
+   "titres_24h": 66,
+   "escalade": 7,
    "apaisement": 4,
-   "ton": 0.12,
+   "ton": 0.19,
    "sens_probable": 0,
    "titres": [
     {
@@ -127,30 +148,30 @@
    "reference": "7 j",
    "titres_6h": 31,
    "titres_24h": 99,
-   "escalade": 16,
+   "escalade": 17,
    "apaisement": 3,
-   "ton": 0.22,
+   "ton": 0.23,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "U.S. Spot-Bitcoin ETFs Turn to $19.8 Million of Net Inflows, Led by BlackRock - bloomingbit",
-     "source": "bloomingbit",
-     "date": "Thu, 24 Dec 2026 05:27:26 GMT"
+     "titre": "Bitcoin treasury companies face a survival crisis: who will make it through to 2027? - 深潮TechFlow",
+     "source": "深潮TechFlow",
+     "date": "Thu, 24 Dec 2026 06:15:05 GMT"
     },
     {
-     "titre": "Citigroup to Issue BlackRock Bitcoin ETF-Linked Note on Dec. 29 With 39.7% Annual Yield - BigGo Finance",
+     "titre": "Circle faces claims over $280 million Drift hack - grafa.com",
+     "source": "grafa.com",
+     "date": "Thu, 24 Dec 2026 05:56:26 GMT"
+    },
+    {
+     "titre": "Bitcoin faces $9 billion Christmas options expiry - grafa.com",
+     "source": "grafa.com",
+     "date": "Thu, 24 Dec 2026 05:36:30 GMT"
+    },
+    {
+     "titre": "Bitcoin Reclaims $47,000 as ETF Outflows Slow; Zhao Calls Weakness a Cycle Low - BigGo Finance",
      "source": "BigGo Finance",
-     "date": "Thu, 24 Dec 2026 04:35:00 GMT"
-    },
-    {
-     "titre": "Crypto bull market could resume sooner than expected as cryptography upgrades and macro conditions improve: Bitwise CIO - WEEX",
-     "source": "WEEX",
-     "date": "Thu, 24 Dec 2026 04:23:14 GMT"
-    },
-    {
-     "titre": "Paribu Reopens Withdrawals After $13.6 Million Hack - The Defiant",
-     "source": "The Defiant",
-     "date": "Thu, 24 Dec 2026 03:52:43 GMT"
+     "date": "Thu, 24 Dec 2026 05:35:00 GMT"
     }
    ],
    "source": "Google News"
@@ -158,34 +179,34 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "élevé",
-   "pic_couverture": 2.04,
+   "pic_couverture": 2.27,
    "reference": "7 j",
-   "titres_6h": 24,
-   "titres_24h": 89,
-   "escalade": 29,
-   "apaisement": 35,
-   "ton": -0.11,
+   "titres_6h": 27,
+   "titres_24h": 91,
+   "escalade": 26,
+   "apaisement": 37,
+   "ton": -0.19,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "US, China agree to extend trade truce for six months despite chip tensions - Dawn",
+     "source": "Dawn",
+     "date": "Thu, 24 Dec 2026 05:53:50 GMT"
+    },
+    {
+     "titre": "US and China extend trade truce for six months amid chip export tensions - Nation Thailand",
+     "source": "Nation Thailand",
+     "date": "Thu, 24 Dec 2026 05:28:00 GMT"
+    },
+    {
+     "titre": "US and China Agree to Extend Trade Truce by Another Six Months - Bloomberg.com",
+     "source": "Bloomberg.com",
+     "date": "Thu, 24 Dec 2026 04:45:00 GMT"
+    },
     {
      "titre": "Developing | China confirms 6-month US trade truce extension despite tensions over chip bill - South China Morning Post",
      "source": "South China Morning Post",
      "date": "Thu, 24 Dec 2026 04:40:49 GMT"
-    },
-    {
-     "titre": "Trump hails six-month extension of Busan trade agreement with China, credits strong relationship with Xi - The Tribune",
-     "source": "The Tribune",
-     "date": "Thu, 24 Dec 2026 03:57:54 GMT"
-    },
-    {
-     "titre": "Aussie staple possible next target of fresh US tariffs - Yahoo News Australia",
-     "source": "Yahoo News Australia",
-     "date": "Thu, 24 Dec 2026 03:44:00 GMT"
-    },
-    {
-     "titre": "Tokyo stocks up in morning on US-China trade war pause, easing oil prices - 毎日新聞",
-     "source": "毎日新聞",
-     "date": "Thu, 24 Dec 2026 03:35:44 GMT"
     }
    ],
    "source": "Google News"
@@ -193,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797487872736,
-    "c6": 17
-   },
    {
     "t": 1797490582112,
     "c6": 19
@@ -1152,13 +1169,13 @@
    {
     "t": 1798090290019,
     "c6": 9
+   },
+   {
+    "t": 1798092999483,
+    "c6": 11
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797487872736,
-    "c6": 6
-   },
    {
     "t": 1797490582112,
     "c6": 7
@@ -2114,13 +2131,13 @@
    {
     "t": 1798090290019,
     "c6": 12
+   },
+   {
+    "t": 1798092999483,
+    "c6": 11
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797487872736,
-    "c6": 22
-   },
    {
     "t": 1797490582112,
     "c6": 21
@@ -3076,13 +3093,13 @@
    {
     "t": 1798090290019,
     "c6": 0
+   },
+   {
+    "t": 1798092999483,
+    "c6": 31
    }
   ],
   "GER40": [
-   {
-    "t": 1797487872736,
-    "c6": 5
-   },
    {
     "t": 1797490582112,
     "c6": 8
@@ -4038,13 +4055,13 @@
    {
     "t": 1798090290019,
     "c6": 6
+   },
+   {
+    "t": 1798092999483,
+    "c6": 5
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797487872736,
-    "c6": 27
-   },
    {
     "t": 1797490582112,
     "c6": 23
@@ -5000,13 +5017,13 @@
    {
     "t": 1798090290019,
     "c6": 31
+   },
+   {
+    "t": 1798092999483,
+    "c6": 31
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797487872736,
-    "c6": 10
-   },
    {
     "t": 1797490582112,
     "c6": 11
@@ -5962,6 +5979,10 @@
    {
     "t": 1798090290019,
     "c6": 24
+   },
+   {
+    "t": 1798092999483,
+    "c6": 27
    }
   ]
  }
