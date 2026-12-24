@@ -1,0 +1,139 @@
+{
+ "cle": "GER40|1|26369.9",
+ "t": 1798119900000,
+ "symbole": "GER40",
+ "sens": "ACHAT",
+ "entree": 26395,
+ "stop": 26352.5,
+ "tp1": 26437.5,
+ "tp2": 26837.2,
+ "tp3": 26837.2,
+ "cible3": "liquidité",
+ "lots": 0.11,
+ "zone": [
+  26369.9,
+  26388.5
+ ],
+ "fib": {
+  "tf": "H1",
+  "f618": 26371.3,
+  "f764": 26362.6,
+  "f786": 26361.3,
+  "f886": 26355.4
+ },
+ "fvg": null,
+ "decalage": 0,
+ "confirmations": [
+  "Demand H1 26 369,9 – 26 388,5 (4/5)",
+  "Fibonacci",
+  "tendance alignée",
+  "biais macro"
+ ],
+ "indicateurs": [
+  "S&P 500 +0,01 % sur 1 h, corrélation 0,45 : neutre",
+  "Nasdaq 100 -0,02 % sur 1 h, corrélation 0,41 : neutre"
+ ],
+ "v": 10,
+ "variables": {
+  "vpin_eleve": 0,
+  "flux_aligne": 0,
+  "flux_contre": 0,
+  "zone_h4": 0,
+  "zone_h1_h4": 0,
+  "zone_fraiche": 1,
+  "zone_fvg": 0,
+  "zone_fib": 1,
+  "htf_aligne": 1,
+  "htf_contre": 0,
+  "ema50_h1_aligne": 1,
+  "ema200_h1_aligne": 1,
+  "inter_aligne": 0,
+  "inter_contre": 0,
+  "biais_macro_aligne": 1,
+  "gamma_confluence": 0,
+  "achat": 1,
+  "zone_flip": 0
+ },
+ "etoiles": 4,
+ "fenetre": "session de Londres (après-midi)",
+ "compte": "Alpine 5 000 $",
+ "usd": 50,
+ "fin_veille": 1798149600000,
+ "type": "ZONE",
+ "source": "Capital.com",
+ "epic": "DE40",
+ "liq": [
+  {
+   "name": "PDH",
+   "p": 26421.5
+  },
+  {
+   "name": "PDL",
+   "p": 26050.9
+  },
+  {
+   "name": "PWH",
+   "p": 25514.1
+  },
+  {
+   "name": "PWL",
+   "p": 24773.8
+  },
+  {
+   "name": "AH",
+   "p": 26390.9
+  },
+  {
+   "name": "AL",
+   "p": 26348.6
+  },
+  {
+   "name": "EQL",
+   "p": 25253.9
+  }
+ ],
+ "atr": 28.507182752217837,
+ "obstacles": [
+  {
+   "p": 26837.2,
+   "n": "supply H4",
+   "zone": 1,
+   "majeur": true
+  },
+  {
+   "p": 26421.5,
+   "n": "PDH"
+  },
+  {
+   "p": 26390.9,
+   "n": "AH"
+  }
+ ],
+ "eurusd": 1.0694,
+ "gestion": "suivi",
+ "be_r": 1.5,
+ "tp1_r": 2,
+ "tp1_part": 0.25,
+ "cibles": [
+  {
+   "p": 26837.2,
+   "n": "supply H4",
+   "rr": 10.4
+  }
+ ],
+ "risque_facteur": 0.5,
+ "stop_fib": "f886",
+ "frais": {
+  "spread": 8,
+  "prime": 5.939,
+  "r": 0.14
+ },
+ "t_potentiel": 1798115470007,
+ "confirme": {
+  "m1": true,
+  "m3": true,
+  "m5": true
+ },
+ "statut": "ouvert",
+ "etapes": 0
+}
