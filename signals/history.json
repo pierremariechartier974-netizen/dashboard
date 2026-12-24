@@ -5640,7 +5640,7 @@
   "t": 1798115640310,
   "type": "ZONE",
   "statut": "ouvert",
-  "etapes": 0,
+  "etapes": 1,
   "source": "ordre limite (bord de zone)",
   "limite": true,
   "symbole": "GER40",
@@ -5715,7 +5715,8 @@
     "tf": "H4"
    }
   ],
-  "stop_courant": 26368
+  "stop_courant": 26392.3,
+  "kz_be_t": 1798122024926
  },
  {
   "cle": "GER40|1|26369.9",
