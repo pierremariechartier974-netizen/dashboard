@@ -211,5 +211,35 @@
    "nuits": 0,
    "frais_nuit": 0
   }
+ },
+ {
+  "cle": "GER40|1|26369.9",
+  "signal_t": 1798125360000,
+  "t": 1798125380838,
+  "symbole": "GER40",
+  "sens": "ACHAT",
+  "broker": "capital",
+  "compte": "334895509360947486",
+  "epic": "DE40",
+  "entree_prevue": 26462.2,
+  "prix": 26465.1,
+  "stop": 25927.2,
+  "stop_signal": 26352.7,
+  "tp": 27539.1,
+  "taille": 0.434,
+  "dealId": "00000000-7d12-7c29-04a5-c9b10055311e",
+  "dealReference": "o_813d48f4-4343-40fa-807c-d48eec1f32c1",
+  "garanti": true,
+  "dealIdTP1": null,
+  "tailleTP1": 0,
+  "dealIdTP2": "00000000-7d12-7c44-04a5-c9b10055311e",
+  "tailleTP2": 0.217,
+  "risque": 249.69,
+  "devise": "USD",
+  "solde": 50531.65,
+  "notes": [
+   "stop élargi de 26352.7 à 25927.2 (distance minimale imposée par Capital.com), taille réduite pour rester à 1 %",
+   "position TP1 non ouverte (POST /api/v1/positions : 400 error.invalid.stoploss.maxvalue: 25926.8), tout suit les cibles"
+  ]
  }
 ]
