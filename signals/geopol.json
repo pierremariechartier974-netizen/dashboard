@@ -1,18 +1,23 @@
 {
- "le": 1798224089732,
+ "le": 1798226801584,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.68,
+   "pic_couverture": 0.49,
    "reference": "7 j",
-   "titres_6h": 11,
+   "titres_6h": 8,
    "titres_24h": 63,
-   "escalade": 13,
-   "apaisement": 2,
+   "escalade": 11,
+   "apaisement": 1,
    "ton": 0.31,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Iran Pursues Oil Routes Beyond Naval Blockade - Oz Arab Media",
+     "source": "Oz Arab Media",
+     "date": "Fri, 25 Dec 2026 19:00:31 GMT"
+    },
     {
      "titre": "How is Iran exporting oil despite the US naval blockade? - Al Jazeera",
      "source": "Al Jazeera",
@@ -27,11 +32,6 @@
      "titre": "BNP activist killed in crude bomb attack during AL procession - Jagonews24",
      "source": "Jagonews24",
      "date": "Fri, 25 Dec 2026 15:46:18 GMT"
-    },
-    {
-     "titre": "Strait of Hormuz Latest News Update: Iran Claims Tankers Ablaze After Mine Strikes as Oil Holds Near $90 - International Business Times Australia",
-     "source": "International Business Times Australia",
-     "date": "Fri, 25 Dec 2026 15:05:39 GMT"
     }
    ],
    "source": "Google News"
@@ -39,18 +39,18 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.4,
+   "pic_couverture": 1.29,
    "reference": "7 j",
-   "titres_6h": 13,
-   "titres_24h": 56,
-   "escalade": 9,
+   "titres_6h": 12,
+   "titres_24h": 55,
+   "escalade": 8,
    "apaisement": 6,
-   "ton": 0.11,
+   "ton": 0.08,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Wars, Trump’s declining power and Europe’s discontent: The world in 2026 - The Age",
-     "source": "The Age",
+     "titre": "Wars, Trump’s declining power and Europe’s discontent: The world in 2026 - WAtoday",
+     "source": "WAtoday",
      "date": "Fri, 25 Dec 2026 18:00:00 GMT"
     },
     {
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.5,
+   "pic_couverture": 1.4,
    "reference": "7 j",
-   "titres_6h": 51,
-   "titres_24h": 85,
+   "titres_6h": 47,
+   "titres_24h": 87,
    "escalade": 38,
    "apaisement": 43,
    "ton": -0.07,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Ukraine war, latest news. The ceasefire expires at 22.01. The drone shot down in Finland was Russian - Il Sole 24 ORE",
-     "source": "Il Sole 24 ORE",
-     "date": "Fri, 25 Dec 2026 18:25:21 GMT"
+     "titre": "Russian attacks kill two in Ukraine as Moscow and Kyiv trade ceasefire accusations - Nacionale",
+     "source": "Nacionale",
+     "date": "Fri, 25 Dec 2026 18:58:18 GMT"
     },
     {
-     "titre": "Finland says object it shot down was likely to have been a Russian cruise missile - Reuters",
-     "source": "Reuters",
-     "date": "Fri, 25 Dec 2026 18:11:14 GMT"
+     "titre": "Christmas Truce Holds for 24 Hours, US European Command Says - Kyiv Post",
+     "source": "Kyiv Post",
+     "date": "Fri, 25 Dec 2026 18:52:17 GMT"
     },
     {
-     "titre": "Two killed in Russian attack son Ukraine amid accusations of ceasefire violations - The Independent",
-     "source": "The Independent",
-     "date": "Fri, 25 Dec 2026 18:08:00 GMT"
+     "titre": "Russia, Ukraine trade blame over Christmas cease-fire violations | Daily Sabah - Daily Sabah",
+     "source": "Daily Sabah",
+     "date": "Fri, 25 Dec 2026 18:50:00 GMT"
     },
     {
-     "titre": "Putin links war against Ukraine to Russia’s long-term survival at closed-door Kremlin meeting - The New Voice of Ukraine",
-     "source": "The New Voice of Ukraine",
-     "date": "Fri, 25 Dec 2026 18:07:00 GMT"
+     "titre": "Finland says downed object 'highly likely' Russian missile - France 24",
+     "source": "France 24",
+     "date": "Fri, 25 Dec 2026 18:41:40 GMT"
     }
    ],
    "source": "Google News"
@@ -109,15 +109,20 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 1.42,
+   "pic_couverture": 1.34,
    "reference": "7 j",
-   "titres_6h": 16,
-   "titres_24h": 56,
-   "escalade": 13,
+   "titres_6h": 15,
+   "titres_24h": 57,
+   "escalade": 12,
    "apaisement": 8,
-   "ton": 0.14,
+   "ton": 0.1,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Russia Reports 1.7 Million Military Losses as Recruitment Slows - cwibc.co.id",
+     "source": "cwibc.co.id",
+     "date": "Fri, 25 Dec 2026 18:54:00 GMT"
+    },
     {
      "titre": "Russia’s Full-Scale War Has Damaged Nearly 5,000 Kyiv Residential Buildings Since 2022 - UNITED24 Media",
      "source": "UNITED24 Media",
@@ -132,11 +137,6 @@
      "titre": "‘Cuba has the right to build its own society and to help others’ - The Militant",
      "source": "The Militant",
      "date": "Fri, 25 Dec 2026 17:09:46 GMT"
-    },
-    {
-     "titre": "Berlin revamps civil defense as German bunkers remain unready - UkrMedia News",
-     "source": "UkrMedia News",
-     "date": "Fri, 25 Dec 2026 16:34:07 GMT"
     }
    ],
    "source": "Google News"
@@ -144,34 +144,34 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.19,
+   "pic_couverture": 1.06,
    "reference": "7 j",
-   "titres_6h": 27,
-   "titres_24h": 95,
+   "titres_6h": 24,
+   "titres_24h": 96,
    "escalade": 8,
    "apaisement": 0,
    "ton": 0.14,
    "sens_probable": 0,
    "titres": [
     {
+     "titre": "Crypto's 12 biggest stories of 2026: From bitcoin's bear market to Strategy's BTC sales, tokenized stocks and the $6.3 billion Binance hack - The Block",
+     "source": "The Block",
+     "date": "Fri, 25 Dec 2026 19:01:00 GMT"
+    },
+    {
+     "titre": "Bitcoin's Wall Street Takeover Tests Its 'Decentralization' Identity… Institutional Holdings Hit Record High - BigGo Finance",
+     "source": "BigGo Finance",
+     "date": "Fri, 25 Dec 2026 18:55:00 GMT"
+    },
+    {
+     "titre": "Bitcoin’s Move Into Wall Street Puts Decentralized Ethos to the Test - bloomingbit",
+     "source": "bloomingbit",
+     "date": "Fri, 25 Dec 2026 18:39:00 GMT"
+    },
+    {
      "titre": "Why Is Bitcoin Going Up? ETF Outflows Hit $6.5B - Bitcoin Foundation",
      "source": "Bitcoin Foundation",
      "date": "Fri, 25 Dec 2026 18:08:56 GMT"
-    },
-    {
-     "titre": "US Crypto Regulation Hawks to Chair Key Senate Panels, Complicating Next Year's Legislation - bloomingbit",
-     "source": "bloomingbit",
-     "date": "Fri, 25 Dec 2026 16:47:23 GMT"
-    },
-    {
-     "titre": "Incoming Senate Chairs Put Crypto Market Legislation in Focus - TOKENPOST",
-     "source": "TOKENPOST",
-     "date": "Fri, 25 Dec 2026 16:35:09 GMT"
-    },
-    {
-     "titre": "Zcash Is Beating XRP and Solana in One Key ETF Metric - Coinpaper",
-     "source": "Coinpaper",
-     "date": "Fri, 25 Dec 2026 16:13:35 GMT"
     }
    ],
    "source": "Google News"
@@ -179,15 +179,25 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.62,
+   "pic_couverture": 0.68,
    "reference": "7 j",
-   "titres_6h": 9,
-   "titres_24h": 73,
-   "escalade": 25,
-   "apaisement": 6,
-   "ton": 0.58,
+   "titres_6h": 10,
+   "titres_24h": 66,
+   "escalade": 24,
+   "apaisement": 5,
+   "ton": 0.61,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "China threatens supply chain chaos over US chip export restrictions - www.mojkraj.hr",
+     "source": "www.mojkraj.hr",
+     "date": "Fri, 25 Dec 2026 17:21:08 GMT"
+    },
+    {
+     "titre": "China Demands that the U.S. Cease Military Threats Against Cuba and Lift the Blockade - teleSUR English",
+     "source": "teleSUR English",
+     "date": "Fri, 25 Dec 2026 16:34:41 GMT"
+    },
     {
      "titre": "China Warns of Global Economic Chaos Over Trump’s AI Chip Bill. Is Another Trade War Coming? - Open Magazine",
      "source": "Open Magazine",
@@ -197,16 +207,6 @@
      "titre": "China urges Trump to block US chip bill, warns of 'resolute' countermeasures - ET Enterprise AI",
      "source": "ET Enterprise AI",
      "date": "Fri, 25 Dec 2026 14:34:23 GMT"
-    },
-    {
-     "titre": "China Draws A Red Line Over Cuba, Beijing Warns Trump Against Military Intervention; Demands End To US Blockade And Sanctions - The Sunday Guardian",
-     "source": "The Sunday Guardian",
-     "date": "Fri, 25 Dec 2026 14:24:39 GMT"
-    },
-    {
-     "titre": "China Accuses US Of Trade Bullying, WTO Violations Despite Extended Tariff Truce - Arise News",
-     "source": "Arise News",
-     "date": "Fri, 25 Dec 2026 14:23:13 GMT"
     }
    ],
    "source": "Google News"
@@ -214,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797619894363,
-    "c6": 17
-   },
    {
     "t": 1797622590495,
     "c6": 14
@@ -1173,13 +1169,13 @@
    {
     "t": 1798224089732,
     "c6": 11
+   },
+   {
+    "t": 1798226801584,
+    "c6": 8
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797619894363,
-    "c6": 6
-   },
    {
     "t": 1797622590495,
     "c6": 8
@@ -2135,13 +2131,13 @@
    {
     "t": 1798224089732,
     "c6": 13
+   },
+   {
+    "t": 1798226801584,
+    "c6": 12
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797619894363,
-    "c6": 53
-   },
    {
     "t": 1797622590495,
     "c6": 45
@@ -3097,14 +3093,14 @@
    {
     "t": 1798224089732,
     "c6": 51
+   },
+   {
+    "t": 1798226801584,
+    "c6": 47
    }
   ],
   "GER40": [
    {
-    "t": 1797619894363,
-    "c6": 15
-   },
-   {
     "t": 1797622590495,
     "c6": 18
    },
@@ -4059,14 +4055,14 @@
    {
     "t": 1798224089732,
     "c6": 16
+   },
+   {
+    "t": 1798226801584,
+    "c6": 15
    }
   ],
   "BTCUSD": [
    {
-    "t": 1797619894363,
-    "c6": 46
-   },
-   {
     "t": 1797622590495,
     "c6": 43
    },
@@ -5021,13 +5017,13 @@
    {
     "t": 1798224089732,
     "c6": 27
+   },
+   {
+    "t": 1798226801584,
+    "c6": 24
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797619894363,
-    "c6": 5
-   },
    {
     "t": 1797622590495,
     "c6": 6
@@ -5983,6 +5979,10 @@
    {
     "t": 1798224089732,
     "c6": 9
+   },
+   {
+    "t": 1798226801584,
+    "c6": 10
    }
   ]
  }
