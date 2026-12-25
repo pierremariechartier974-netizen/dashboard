@@ -1,22 +1,27 @@
 {
- "le": 1798215690600,
+ "le": 1798216056713,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.68,
+   "pic_couverture": 0.74,
    "reference": "7 j",
-   "titres_6h": 11,
-   "titres_24h": 68,
-   "escalade": 12,
+   "titres_6h": 12,
+   "titres_24h": 65,
+   "escalade": 13,
    "apaisement": 1,
-   "ton": 0.33,
+   "ton": 0.35,
    "sens_probable": 0,
    "titres": [
     {
      "titre": "Why are tensions high between the US and Cuba right now? - BBC",
      "source": "BBC",
      "date": "Fri, 25 Dec 2026 14:55:53 GMT"
+    },
+    {
+     "titre": "China Draws A Red Line Over Cuba, Beijing Warns Trump Against Military Intervention; Demands End To US Blockade And Sanctions - The Sunday Guardian",
+     "source": "The Sunday Guardian",
+     "date": "Fri, 25 Dec 2026 14:24:39 GMT"
     },
     {
      "titre": "Iran’s oil dilemma: IRGC promises an economy beyond crude exports as sanctions bite - Business Upturn",
@@ -27,11 +32,6 @@
      "titre": "Iran’s IRGC claims two oil tankers involved in ship-to-ship transfers ‘hit mines’ near Hormuz - Rudaw",
      "source": "Rudaw",
      "date": "Fri, 25 Dec 2026 13:09:33 GMT"
-    },
-    {
-     "titre": "Twin blast rocks Hormuz: Two oil tankers go up in flames near Hormuz, IRGC warns ships of action - Mid-Day",
-     "source": "Mid-Day",
-     "date": "Fri, 25 Dec 2026 13:03:00 GMT"
     }
    ],
    "source": "Google News"
@@ -39,15 +39,36 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 1.29,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
+   "titres_6h": 12,
+   "titres_24h": 58,
+   "escalade": 6,
+   "apaisement": 6,
    "ton": 0.0,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "US-China relations and the battle against a fractured world - The Manila Times",
+     "source": "The Manila Times",
+     "date": "Fri, 25 Dec 2026 16:04:00 GMT"
+    },
+    {
+     "titre": "US European Command Says Russia-Ukraine Christmas Ceasefire Is Holding - bloomingbit",
+     "source": "bloomingbit",
+     "date": "Fri, 25 Dec 2026 15:39:26 GMT"
+    },
+    {
+     "titre": "War of words over Trinamool worker’s murder in Naihati - The Times of India",
+     "source": "The Times of India",
+     "date": "Fri, 25 Dec 2026 14:43:00 GMT"
+    },
+    {
+     "titre": "Chinese company gives employees $15 million worth of gold - Zamin.uz",
+     "source": "Zamin.uz",
+     "date": "Fri, 25 Dec 2026 14:21:00 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "EURUSD": {
@@ -68,11 +89,6 @@
      "date": "Fri, 25 Dec 2026 15:50:29 GMT"
     },
     {
-     "titre": "How Dangerous Are Kh-101 Missiles? - Newsweek",
-     "source": "Newsweek",
-     "date": "Fri, 25 Dec 2026 15:45:00 GMT"
-    },
-    {
      "titre": "US European Command Says Russia-Ukraine Christmas Ceasefire Is Holding - bloomingbit",
      "source": "bloomingbit",
      "date": "Fri, 25 Dec 2026 15:39:26 GMT"
@@ -81,6 +97,11 @@
      "titre": "Russian Oligarchs Expect Two More Years of War in Ukraine After Closed-Door Meeting With Putin - UNITED24 Media",
      "source": "UNITED24 Media",
      "date": "Fri, 25 Dec 2026 15:30:56 GMT"
+    },
+    {
+     "titre": "Russia, Ukraine trade blame over drone strikes violating Christmas ceasefire - Fox News",
+     "source": "Fox News",
+     "date": "Fri, 25 Dec 2026 15:27:46 GMT"
     }
    ],
    "source": "Google News"
@@ -88,20 +109,15 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 1.51,
+   "pic_couverture": 1.6,
    "reference": "7 j",
-   "titres_6h": 17,
-   "titres_24h": 58,
+   "titres_6h": 18,
+   "titres_24h": 57,
    "escalade": 11,
    "apaisement": 6,
-   "ton": 0.17,
+   "ton": 0.16,
    "sens_probable": 0,
    "titres": [
-    {
-     "titre": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing - BBC",
-     "source": "BBC",
-     "date": "Fri, 25 Dec 2026 16:09:00 GMT"
-    },
     {
      "titre": "US: No major long-range strikes since Ukraine ceasefire - Breakingthenews.net",
      "source": "Breakingthenews.net",
@@ -116,6 +132,11 @@
      "titre": "Pope condemns ‘darkness and cold’ suffered by children in Ukraine, elsewhere - Crux: Covering all things Catholic",
      "source": "Crux: Covering all things Catholic",
      "date": "Fri, 25 Dec 2026 14:36:09 GMT"
+    },
+    {
+     "titre": "Germany agrees to end lignite-fired power generation - oEnergetice.cz",
+     "source": "oEnergetice.cz",
+     "date": "Fri, 25 Dec 2026 14:29:09 GMT"
     }
    ],
    "source": "Google News"
@@ -127,15 +148,20 @@
    "reference": "7 j",
    "titres_6h": 25,
    "titres_24h": 96,
-   "escalade": 6,
+   "escalade": 7,
    "apaisement": 0,
-   "ton": 0.13,
+   "ton": 0.15,
    "sens_probable": 0,
    "titres": [
     {
      "titre": "Zcash Is Beating XRP and Solana in One Key ETF Metric - Coinpaper",
      "source": "Coinpaper",
      "date": "Fri, 25 Dec 2026 16:13:35 GMT"
+    },
+    {
+     "titre": "Supreme Court to weigh prediction market cases on Jan. 8 - Cryptonews",
+     "source": "Cryptonews",
+     "date": "Fri, 25 Dec 2026 16:12:53 GMT"
     },
     {
      "titre": "Fidelity’s Jurrien Timmer Says Bitcoin Is Missing Two Tailwinds. What Are They? - 24/7 Wall St.",
@@ -146,11 +172,6 @@
      "titre": "SGOV ETF Beat Bitcoin, Nvidia and Gold in 2026: Should Investors Buy Treasury ETFs for 2027? - Benzinga",
      "source": "Benzinga",
      "date": "Fri, 25 Dec 2026 15:55:49 GMT"
-    },
-    {
-     "titre": "XRP, Solana Lead Altcoin ETF Inflows as Zcash, Hyperliquid Rapidly Gain Traction - bloomingbit",
-     "source": "bloomingbit",
-     "date": "Fri, 25 Dec 2026 15:52:32 GMT"
     }
    ],
    "source": "Google News"
@@ -158,13 +179,13 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 1.11,
+   "pic_couverture": 1.04,
    "reference": "7 j",
-   "titres_6h": 16,
-   "titres_24h": 82,
+   "titres_6h": 15,
+   "titres_24h": 81,
    "escalade": 22,
-   "apaisement": 5,
-   "ton": 0.59,
+   "apaisement": 4,
+   "ton": 0.64,
    "sens_probable": 0,
    "titres": [
     {
@@ -1148,6 +1169,10 @@
    {
     "t": 1798215690600,
     "c6": 11
+   },
+   {
+    "t": 1798216056713,
+    "c6": 12
    }
   ],
   "XAUUSD": [
@@ -2106,6 +2131,10 @@
    {
     "t": 1798215690600,
     "c6": 0
+   },
+   {
+    "t": 1798216056713,
+    "c6": 12
    }
   ],
   "EURUSD": [
@@ -3063,6 +3092,10 @@
    },
    {
     "t": 1798215690600,
+    "c6": 54
+   },
+   {
+    "t": 1798216056713,
     "c6": 54
    }
   ],
@@ -4022,6 +4055,10 @@
    {
     "t": 1798215690600,
     "c6": 17
+   },
+   {
+    "t": 1798216056713,
+    "c6": 18
    }
   ],
   "BTCUSD": [
@@ -4979,6 +5016,10 @@
    },
    {
     "t": 1798215690600,
+    "c6": 25
+   },
+   {
+    "t": 1798216056713,
     "c6": 25
    }
   ],
@@ -5938,6 +5979,10 @@
    {
     "t": 1798215690600,
     "c6": 16
+   },
+   {
+    "t": 1798216056713,
+    "c6": 15
    }
   ]
  }
