@@ -1,13 +1,20 @@
 {
- "le": 1798240824759,
+ "le": 1798241124500,
  "fenetre": null,
  "setups": false,
- "actifs": {},
+ "actifs": {
+  "BTCUSD": "zones seulement (pas de signaux automatiques à cette heure)"
+ },
  "sources": {
+  "BTCUSD": "Capital.com",
   "EURUSD": "Capital.com",
   "GER40": "Capital.com"
  },
  "bougies": {
+  "BTCUSD": {
+   "source": "Alpine (recalées sur Capital.com)",
+   "ecart": -7
+  },
   "EURUSD": {
    "source": "Alpine (recalées sur Capital.com)",
    "ecart": 0.00001
