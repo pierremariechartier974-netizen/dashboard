@@ -1,16 +1,16 @@
 {
- "le": 1798176381687,
+ "le": 1798179081914,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.12,
+   "pic_couverture": 0.24,
    "reference": "7 j",
-   "titres_6h": 2,
-   "titres_24h": 98,
-   "escalade": 6,
-   "apaisement": 2,
-   "ton": 0.21,
+   "titres_6h": 4,
+   "titres_24h": 77,
+   "escalade": 4,
+   "apaisement": 1,
+   "ton": 0.16,
    "sens_probable": 0,
    "titres": [
     {
@@ -19,19 +19,19 @@
      "date": "Fri, 25 Dec 2026 04:48:33 GMT"
     },
     {
+     "titre": "IRGC: Aggressor US will face harsh response; violating oil tanker catches fire in eastern Strait of Hormuz - Parstoday English",
+     "source": "Parstoday English",
+     "date": "Fri, 25 Dec 2026 03:54:30 GMT"
+    },
+    {
+     "titre": "Iran Reports Two More Oil Tankers Caught Fire After Striking Naval Mines in Strait of Hormuz - thechronicle.com.ph",
+     "source": "thechronicle.com.ph",
+     "date": "Fri, 25 Dec 2026 02:14:30 GMT"
+    },
+    {
      "titre": "Trump: 'We control Iran oil, Hormuz'; war nears ‘tremendous victory’ — How Iran uses Iraq’s name to secretly sell oil - Gulf News",
      "source": "Gulf News",
      "date": "Fri, 25 Dec 2026 00:56:18 GMT"
-    },
-    {
-     "titre": "IRGC Navy claims 3 oil tankers suffered after 'striking naval mines' in Hormuz - Gulf News",
-     "source": "Gulf News",
-     "date": "Thu, 24 Dec 2026 23:12:08 GMT"
-    },
-    {
-     "titre": "Iran says 2 more oil tankers caught fire after striking naval mines in Strait of Hormuz - Anadolu Ajansı",
-     "source": "Anadolu Ajansı",
-     "date": "Thu, 24 Dec 2026 22:03:51 GMT"
     }
    ],
    "source": "Google News"
@@ -39,48 +39,69 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 1.43,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 13,
+   "titres_24h": 56,
+   "escalade": 8,
+   "apaisement": 4,
+   "ton": 0.17,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "2026 twist: Two numbers nobody saw coming rewrote the India story - The Economic Times",
+     "source": "The Economic Times",
+     "date": "Fri, 25 Dec 2026 05:38:06 GMT"
+    },
+    {
+     "titre": "UBS backs copper, gold and silver after brutal sell-off - The Weekly Times",
+     "source": "The Weekly Times",
+     "date": "Fri, 25 Dec 2026 05:11:27 GMT"
+    },
+    {
+     "titre": "2026: Year of Firsts for Kazakhstan - The Astana Times",
+     "source": "The Astana Times",
+     "date": "Fri, 25 Dec 2026 05:06:48 GMT"
+    },
+    {
+     "titre": "Why oil prices face a supply-versus-war test in 2027 - Invezz",
+     "source": "Invezz",
+     "date": "Fri, 25 Dec 2026 05:03:41 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.76,
+   "pic_couverture": 0.64,
    "reference": "7 j",
-   "titres_6h": 26,
-   "titres_24h": 89,
-   "escalade": 13,
-   "apaisement": 37,
-   "ton": -0.49,
+   "titres_6h": 22,
+   "titres_24h": 88,
+   "escalade": 12,
+   "apaisement": 38,
+   "ton": -0.58,
    "sens_probable": 0,
    "titres": [
     {
+     "titre": "A Ukrainian soldier prays for peace on Christmas - Al Jazeera",
+     "source": "Al Jazeera",
+     "date": "Fri, 25 Dec 2026 05:48:11 GMT"
+    },
+    {
+     "titre": "Where the Ukraine war stands as Christmas ceasefire holds - Ideastream",
+     "source": "Ideastream",
+     "date": "Fri, 25 Dec 2026 05:36:30 GMT"
+    },
+    {
      "titre": "Ukraine’s Christmas truce offers little hope of peace - Al Majalla",
      "source": "Al Majalla",
-     "date": "Fri, 25 Dec 2026 05:09:13 GMT"
+     "date": "Fri, 25 Dec 2026 05:09:03 GMT"
     },
     {
-     "titre": "Ukraine News Today: Breaking Updates & Live Coverage - December 25, 2026 from Kyiv Post - Kyiv Post",
-     "source": "Kyiv Post",
-     "date": "Fri, 25 Dec 2026 05:01:36 GMT"
-    },
-    {
-     "titre": "Blasts in Serbia Send Message to Russia’s Onetime Friends: No One Is Safe - The New York Times",
-     "source": "The New York Times",
-     "date": "Fri, 25 Dec 2026 05:01:28 GMT"
-    },
-    {
-     "titre": "DW News. . A fragile Christmas ceasefire is in force in Ukraine, even as both Kyiv and Moscow have accused the other of violations. Some Ukrainians expressed hope of a lasting peace, though most are doubtful after years of war.\n\n#DWNews - Facebook",
-     "source": "Facebook",
-     "date": "Fri, 25 Dec 2026 05:00:07 GMT"
+     "titre": "Russia and Ukraine trade violation claims as Christmas ceasefire largely holds - The SOFX Report",
+     "source": "The SOFX Report",
+     "date": "Fri, 25 Dec 2026 05:07:43 GMT"
     }
    ],
    "source": "Google News"
@@ -88,13 +109,13 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.35,
+   "pic_couverture": 0.6,
    "reference": "7 j",
-   "titres_6h": 4,
-   "titres_24h": 57,
-   "escalade": 6,
+   "titres_6h": 7,
+   "titres_24h": 58,
+   "escalade": 7,
    "apaisement": 5,
-   "ton": 0.05,
+   "ton": 0.1,
    "sens_probable": 0,
    "titres": [
     {
@@ -103,19 +124,19 @@
      "date": "Fri, 25 Dec 2026 05:15:05 GMT"
     },
     {
-     "titre": "Egypt welcomes U.S. President’s announcement of ceasefire between Russia and Ukraine - Egypt Today",
-     "source": "Egypt Today",
-     "date": "Fri, 25 Dec 2026 02:03:00 GMT"
+     "titre": "US-China Chip War Escalates: Beijing Warns Countermeasures | 'Stop Weaponising Trade & Tech, Or...' - Livemint",
+     "source": "Livemint",
+     "date": "Fri, 25 Dec 2026 04:15:13 GMT"
     },
     {
-     "titre": "Trump signs documents imposing 100% tariff on anthracite coal imports - Anadolu Ajansı",
+     "titre": "Musk's Starlink Breaks Silence On Ukraine Restrictions, Flags Unauthorised Drone Operations |Details - Livemint",
+     "source": "Livemint",
+     "date": "Fri, 25 Dec 2026 04:13:46 GMT"
+    },
+    {
+     "titre": "Russia declares 3 ceasefires with Ukraine covering Western and Orthodox Christmas plus New Year - Anadolu Ajansı",
      "source": "Anadolu Ajansı",
-     "date": "Fri, 25 Dec 2026 01:51:36 GMT"
-    },
-    {
-     "titre": "Far right back in lands of Hitler, Mussolini, Franco - DT Next",
-     "source": "DT Next",
-     "date": "Fri, 25 Dec 2026 01:38:51 GMT"
+     "date": "Fri, 25 Dec 2026 04:06:20 GMT"
     }
    ],
    "source": "Google News"
@@ -123,15 +144,20 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.55,
+   "pic_couverture": 0.42,
    "reference": "7 j",
-   "titres_6h": 13,
+   "titres_6h": 10,
    "titres_24h": 96,
    "escalade": 5,
    "apaisement": 1,
    "ton": 0.11,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "SEC and CFTC Accelerate Crypto and Prediction Market Rules as Democrats Prepare to Take Control of Congress in 2027 - KuCoin",
+     "source": "KuCoin",
+     "date": "Fri, 25 Dec 2026 04:49:03 GMT"
+    },
     {
      "titre": "Crypto Stocks in 2026: The Year the Typical Crypto Stock Lost 59% - Bitcoin News",
      "source": "Bitcoin News",
@@ -146,11 +172,6 @@
      "titre": "Bitcoin ETFs Reverse Course With Fresh Inflows: Is BTC Finally Finding Support? - CryptoRank",
      "source": "CryptoRank",
      "date": "Fri, 25 Dec 2026 03:08:39 GMT"
-    },
-    {
-     "titre": "From 2027, US crypto sellers must tell brokers which coins they sell - Cryptopolitan",
-     "source": "Cryptopolitan",
-     "date": "Fri, 25 Dec 2026 02:02:04 GMT"
     }
    ],
    "source": "Google News"
@@ -158,10 +179,10 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.92,
+   "pic_couverture": 0.77,
    "reference": "7 j",
-   "titres_6h": 13,
-   "titres_24h": 92,
+   "titres_6h": 11,
+   "titres_24h": 93,
    "escalade": 20,
    "apaisement": 12,
    "ton": 0.24,
@@ -175,7 +196,7 @@
     {
      "titre": "China accuses US of ‘weaponising’ trade as Trump to sign chip export bill - Al Jazeera",
      "source": "Al Jazeera",
-     "date": "Fri, 25 Dec 2026 05:03:45 GMT"
+     "date": "Fri, 25 Dec 2026 05:06:03 GMT"
     },
     {
      "titre": "US evangelicals target China, urge Trump to sign bill sanctioning officials over forced organ harvesting before Xmas - Organiser",
@@ -193,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797572176800,
-    "c6": 10
-   },
    {
     "t": 1797574897274,
     "c6": 13
@@ -1152,13 +1169,13 @@
    {
     "t": 1798176381687,
     "c6": 2
+   },
+   {
+    "t": 1798179081914,
+    "c6": 4
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797572176800,
-    "c6": 5
-   },
    {
     "t": 1797574897274,
     "c6": 6
@@ -2114,13 +2131,13 @@
    {
     "t": 1798176381687,
     "c6": 0
+   },
+   {
+    "t": 1798179081914,
+    "c6": 13
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797572176800,
-    "c6": 15
-   },
    {
     "t": 1797574897274,
     "c6": 15
@@ -3076,13 +3093,13 @@
    {
     "t": 1798176381687,
     "c6": 26
+   },
+   {
+    "t": 1798179081914,
+    "c6": 22
    }
   ],
   "GER40": [
-   {
-    "t": 1797572176800,
-    "c6": 6
-   },
    {
     "t": 1797574897274,
     "c6": 8
@@ -4038,13 +4055,13 @@
    {
     "t": 1798176381687,
     "c6": 4
+   },
+   {
+    "t": 1798179081914,
+    "c6": 7
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797572176800,
-    "c6": 19
-   },
    {
     "t": 1797574897274,
     "c6": 18
@@ -5000,13 +5017,13 @@
    {
     "t": 1798176381687,
     "c6": 13
+   },
+   {
+    "t": 1798179081914,
+    "c6": 10
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797572176800,
-    "c6": 6
-   },
    {
     "t": 1797574897274,
     "c6": 7
@@ -5962,6 +5979,10 @@
    {
     "t": 1798176381687,
     "c6": 13
+   },
+   {
+    "t": 1798179081914,
+    "c6": 11
    }
   ]
  }
