@@ -1,18 +1,39 @@
 {
- "le": 1798207595202,
+ "le": 1798210291240,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 0.85,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 14,
+   "titres_24h": 57,
+   "escalade": 9,
+   "apaisement": 1,
+   "ton": 0.28,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Iran’s IRGC claims two oil tankers involved in ship-to-ship transfers ‘hit mines’ near Hormuz - Rudaw",
+     "source": "Rudaw",
+     "date": "Fri, 25 Dec 2026 13:09:33 GMT"
+    },
+    {
+     "titre": "Twin blast rocks Hormuz: Two oil tankers go up in flames near Hormuz, IRGC warns ships of action - Mid-Day",
+     "source": "Mid-Day",
+     "date": "Fri, 25 Dec 2026 13:03:00 GMT"
+    },
+    {
+     "titre": "Strait of Hormuz blockade hands oil traders record payday - Le Monde.fr",
+     "source": "Le Monde.fr",
+     "date": "Fri, 25 Dec 2026 13:00:07 GMT"
+    },
+    {
+     "titre": "\"IRGC\": Explosion of two oil tankers in Strait of Hormuz - وكالة سبأ",
+     "source": "وكالة سبأ",
+     "date": "Fri, 25 Dec 2026 12:56:33 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "XAUUSD": {
@@ -21,31 +42,31 @@
    "pic_couverture": 1.41,
    "reference": "7 j",
    "titres_6h": 13,
-   "titres_24h": 59,
-   "escalade": 9,
-   "apaisement": 4,
+   "titres_24h": 58,
+   "escalade": 10,
+   "apaisement": 5,
    "ton": 0.17,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Russia lays claim to Scythian gold again — occupation “court” demands that artifacts be returned to Crimea - Українські Національні Новини (УНН)",
+     "source": "Українські Національні Новини (УНН)",
+     "date": "Fri, 25 Dec 2026 14:09:45 GMT"
+    },
     {
      "titre": "The geopolitical shocks that changed the world in 2026 - Firstpost",
      "source": "Firstpost",
      "date": "Fri, 25 Dec 2026 13:47:18 GMT"
     },
     {
+     "titre": "Europe avoids a fuel crisis, but airlines foot the bill - oEnergetice.cz",
+     "source": "oEnergetice.cz",
+     "date": "Fri, 25 Dec 2026 12:32:00 GMT"
+    },
+    {
      "titre": "Russia and Ukraine swap accusations over Christmas ceasefire - Business Recorder",
      "source": "Business Recorder",
      "date": "Fri, 25 Dec 2026 12:22:22 GMT"
-    },
-    {
-     "titre": "PIMCO Makes the Case for Peak Inflation. Is the Fed About to Overstay Its Welcome? - The Dark Side Of The Boom",
-     "source": "The Dark Side Of The Boom",
-     "date": "Fri, 25 Dec 2026 12:01:58 GMT"
-    },
-    {
-     "titre": "The Middle East in 2027: beyond American dominance - Al Majalla",
-     "source": "Al Majalla",
-     "date": "Fri, 25 Dec 2026 11:23:31 GMT"
     }
    ],
    "source": "Google News"
@@ -53,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.43,
+   "pic_couverture": 1.35,
    "reference": "7 j",
-   "titres_6h": 49,
+   "titres_6h": 46,
    "titres_24h": 86,
-   "escalade": 28,
-   "apaisement": 51,
-   "ton": -0.34,
+   "escalade": 26,
+   "apaisement": 48,
+   "ton": -0.33,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Trump Pledges More Patriot Missiles for Ukraine Via NATO After Heavy Russian Pre-Christmas Attacks - UNITED24 Media",
-     "source": "UNITED24 Media",
-     "date": "Fri, 25 Dec 2026 13:57:29 GMT"
+     "titre": "Finland summons Russian ambassador after 'serious and exceptional' violation of country's airspace - France 24",
+     "source": "France 24",
+     "date": "Fri, 25 Dec 2026 14:42:36 GMT"
     },
     {
-     "titre": "Russia Says it Remains Committed to Ukraine Ceasefire - Fana News -",
-     "source": "Fana News -",
-     "date": "Fri, 25 Dec 2026 13:48:54 GMT"
+     "titre": "Finland says downed unmanned object likely Russian missile - Euronews.com",
+     "source": "Euronews.com",
+     "date": "Fri, 25 Dec 2026 14:31:05 GMT"
     },
     {
-     "titre": "'Very serious incident': Finland says it intercepted Russian cruise missile - Israel Hayom",
-     "source": "Israel Hayom",
-     "date": "Fri, 25 Dec 2026 13:38:07 GMT"
+     "titre": "'He's exploiting Trump': Analyst on Putin's demands to end Ukraine war - Modern Ghana",
+     "source": "Modern Ghana",
+     "date": "Fri, 25 Dec 2026 14:30:00 GMT"
     },
     {
-     "titre": "Russia says ceasefire holding as both sides report thousands of violations - Al Jazeera",
-     "source": "Al Jazeera",
-     "date": "Fri, 25 Dec 2026 13:34:42 GMT"
+     "titre": "Will Trump use military action against Cuba, and will the Russia-Ukraine ceasefire hold? - Al Arabiya English",
+     "source": "Al Arabiya English",
+     "date": "Fri, 25 Dec 2026 14:11:00 GMT"
     }
    ],
    "source": "Google News"
@@ -88,19 +109,19 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 1.67,
+   "pic_couverture": 1.59,
    "reference": "7 j",
-   "titres_6h": 19,
-   "titres_24h": 54,
-   "escalade": 8,
+   "titres_6h": 18,
+   "titres_24h": 57,
+   "escalade": 7,
    "apaisement": 5,
-   "ton": 0.12,
+   "ton": 0.07,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Houthi restrictions trigger a medical waste crisis in Taiz - Anadolu Ajansı",
-     "source": "Anadolu Ajansı",
-     "date": "Fri, 25 Dec 2026 13:39:28 GMT"
+     "titre": "From Zelenskyy’s ultimatum to a crisis among Belarus’s democratic forces: Yury Drakakhrust on 2026 and what to expect in 2027 - Belsat",
+     "source": "Belsat",
+     "date": "Fri, 25 Dec 2026 13:40:00 GMT"
     },
     {
      "titre": "Pope Leo XIV Calls for End to Conflicts, Says Infant Jesus Illuminates Darkness for Children in Ukraine, Gaza, and Sudan - news.sbs.co.kr",
@@ -108,14 +129,14 @@
      "date": "Fri, 25 Dec 2026 13:02:33 GMT"
     },
     {
-     "titre": "Saudi-led coalition says Houthi drone intercepted, destroyed near Riyadh - Anadolu Ajansı",
-     "source": "Anadolu Ajansı",
-     "date": "Fri, 25 Dec 2026 13:02:13 GMT"
-    },
-    {
      "titre": "Europe avoids a fuel crisis, but airlines foot the bill - oEnergetice.cz",
      "source": "oEnergetice.cz",
      "date": "Fri, 25 Dec 2026 12:32:00 GMT"
+    },
+    {
+     "titre": "Pope Calls for Humanity in Times of War and Crisis - blue News",
+     "source": "blue News",
+     "date": "Fri, 25 Dec 2026 11:48:51 GMT"
     }
    ],
    "source": "Google News"
@@ -123,15 +144,25 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.95,
+   "pic_couverture": 0.92,
    "reference": "7 j",
-   "titres_6h": 22,
-   "titres_24h": 95,
-   "escalade": 5,
+   "titres_6h": 21,
+   "titres_24h": 94,
+   "escalade": 4,
    "apaisement": 0,
-   "ton": 0.16,
+   "ton": 0.12,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "An XRP ETF Is Combining Every 10 Shares Into One. What Happens to XRP ETF Investors Who Own Fewer Than 10 Shares? - 24/7 Wall St.",
+     "source": "24/7 Wall St.",
+     "date": "Fri, 25 Dec 2026 14:29:00 GMT"
+    },
+    {
+     "titre": "Dogecoin landed an ETF and a commodity label in 2026, but investor demand never showed - Crypto Briefing",
+     "source": "Crypto Briefing",
+     "date": "Fri, 25 Dec 2026 14:12:26 GMT"
+    },
     {
      "titre": "Crypto’s Christmas Wishlist: What the Industry Needs to Make a Comeback in 2027 - CCN.com",
      "source": "CCN.com",
@@ -141,16 +172,6 @@
      "titre": "Yearender 2026 | After a bruising 2026, crypto firms bet on regulation, trust and utility in 2027 - Deccan Herald",
      "source": "Deccan Herald",
      "date": "Fri, 25 Dec 2026 12:30:36 GMT"
-    },
-    {
-     "titre": "China moves to expand Bitcoin mining ban to hardware manufacturing, sales and storage - Crypto News",
-     "source": "Crypto News",
-     "date": "Fri, 25 Dec 2026 12:20:58 GMT"
-    },
-    {
-     "titre": "Wallet pulls $80M from Coinbase as ZachXBT says pattern may point to corporate or bank hack - Crypto Briefing",
-     "source": "Crypto Briefing",
-     "date": "Fri, 25 Dec 2026 11:58:02 GMT"
     }
    ],
    "source": "Google News"
@@ -158,34 +179,34 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 1.25,
+   "pic_couverture": 0.9,
    "reference": "7 j",
-   "titres_6h": 18,
-   "titres_24h": 89,
-   "escalade": 22,
-   "apaisement": 4,
-   "ton": 0.67,
+   "titres_6h": 13,
+   "titres_24h": 91,
+   "escalade": 21,
+   "apaisement": 5,
+   "ton": 0.57,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "China Accuses US Of Trade Bullying, WTO Violations Despite Extended Tariff Truce - Arise News",
+     "source": "Arise News",
+     "date": "Fri, 25 Dec 2026 14:23:13 GMT"
+    },
     {
      "titre": "Iran thanks China for support amid US sanctions - samaa tv",
      "source": "samaa tv",
      "date": "Fri, 25 Dec 2026 13:34:22 GMT"
     },
     {
-     "titre": "US-Cuba tensions: China urges Washington to end military threats, sanctions on Havana - CNA",
-     "source": "CNA",
-     "date": "Fri, 25 Dec 2026 12:26:27 GMT"
+     "titre": "China threatens reprisals as Trump says he'll sign chip controls law - BBC",
+     "source": "BBC",
+     "date": "Fri, 25 Dec 2026 12:50:42 GMT"
     },
     {
-     "titre": "Trump says he will sign the AI chip bill he warned could start a trade war - The Next Web",
+     "titre": "Trump says he will sign the chip export bill and rules out a veto - The Next Web",
      "source": "The Next Web",
      "date": "Fri, 25 Dec 2026 12:03:19 GMT"
-    },
-    {
-     "titre": "How American Logs Were Shut Out of China and Then Let Back In - Wood Central",
-     "source": "Wood Central",
-     "date": "Fri, 25 Dec 2026 12:01:10 GMT"
     }
    ],
    "source": "Google News"
@@ -193,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797604581288,
-    "c6": 25
-   },
    {
     "t": 1797607281121,
     "c6": 24
@@ -1148,13 +1165,13 @@
    {
     "t": 1798207595202,
     "c6": 0
+   },
+   {
+    "t": 1798210291240,
+    "c6": 14
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797604581288,
-    "c6": 10
-   },
    {
     "t": 1797607281121,
     "c6": 11
@@ -2106,13 +2123,13 @@
    {
     "t": 1798207595202,
     "c6": 13
+   },
+   {
+    "t": 1798210291240,
+    "c6": 13
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797604581288,
-    "c6": 63
-   },
    {
     "t": 1797607281121,
     "c6": 61
@@ -3064,13 +3081,13 @@
    {
     "t": 1798207595202,
     "c6": 49
+   },
+   {
+    "t": 1798210291240,
+    "c6": 46
    }
   ],
   "GER40": [
-   {
-    "t": 1797604581288,
-    "c6": 18
-   },
    {
     "t": 1797607281121,
     "c6": 17
@@ -4022,13 +4039,13 @@
    {
     "t": 1798207595202,
     "c6": 19
+   },
+   {
+    "t": 1798210291240,
+    "c6": 18
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797604581288,
-    "c6": 46
-   },
    {
     "t": 1797607281121,
     "c6": 44
@@ -4980,13 +4997,13 @@
    {
     "t": 1798207595202,
     "c6": 22
+   },
+   {
+    "t": 1798210291240,
+    "c6": 21
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797604581288,
-    "c6": 10
-   },
    {
     "t": 1797607281121,
     "c6": 10
@@ -5938,6 +5955,10 @@
    {
     "t": 1798207595202,
     "c6": 18
+   },
+   {
+    "t": 1798210291240,
+    "c6": 13
    }
   ]
  }
