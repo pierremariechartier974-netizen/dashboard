@@ -1,18 +1,28 @@
 {
- "le": 1798181776677,
+ "le": 1798184475326,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.18,
+   "pic_couverture": 0.24,
    "reference": "7 j",
-   "titres_6h": 3,
+   "titres_6h": 4,
    "titres_24h": 98,
    "escalade": 5,
-   "apaisement": 2,
-   "ton": 0.19,
+   "apaisement": 3,
+   "ton": 0.11,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Wall Street Sees Oil Falling to $75-$88 as Hormuz Reopens in 2027 - Seoul Economic Daily",
+     "source": "Seoul Economic Daily",
+     "date": "Fri, 25 Dec 2026 07:00:13 GMT"
+    },
+    {
+     "titre": "Iran: 7 'violating' oil tankers caught fire after hitting mines in Hormuz Strait - chinadailyhk",
+     "source": "chinadailyhk",
+     "date": "Fri, 25 Dec 2026 06:58:04 GMT"
+    },
     {
      "titre": "Fuel retailers face ₹1.4 trillion funding needs in FY27 as costs rise - Business Standard",
      "source": "Business Standard",
@@ -22,16 +32,6 @@
      "titre": "Trump's Christmas warning for Iran: ‘If they don't behave, they won’t be around very long’ | World News - Hindustan Times",
      "source": "Hindustan Times",
      "date": "Fri, 25 Dec 2026 04:48:33 GMT"
-    },
-    {
-     "titre": "Trump: 'We control Iran oil, Hormuz'; war nears ‘tremendous victory’ — How Iran uses Iraq’s name to secretly sell oil - Gulf News",
-     "source": "Gulf News",
-     "date": "Fri, 25 Dec 2026 00:56:18 GMT"
-    },
-    {
-     "titre": "IRGC Navy claims 3 oil tankers suffered after 'striking naval mines' in Hormuz - Gulf News",
-     "source": "Gulf News",
-     "date": "Thu, 24 Dec 2026 23:12:08 GMT"
     }
    ],
    "source": "Google News"
@@ -39,13 +39,13 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.43,
+   "pic_couverture": 1.64,
    "reference": "7 j",
-   "titres_6h": 13,
+   "titres_6h": 15,
    "titres_24h": 55,
    "escalade": 8,
    "apaisement": 3,
-   "ton": 0.22,
+   "ton": 0.21,
    "sens_probable": 0,
    "titres": [
     {
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.67,
+   "pic_couverture": 0.81,
    "reference": "7 j",
-   "titres_6h": 23,
-   "titres_24h": 88,
-   "escalade": 10,
-   "apaisement": 37,
-   "ton": -0.64,
+   "titres_6h": 28,
+   "titres_24h": 89,
+   "escalade": 15,
+   "apaisement": 36,
+   "ton": -0.47,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Russia and Ukraine trade Christmas ceasefire violation claims - Euronews.com",
-     "source": "Euronews.com",
-     "date": "Fri, 25 Dec 2026 06:51:42 GMT"
+     "titre": "Russia launches blitz on Ukraine before ceasefire, insists it is winning - Al Jazeera",
+     "source": "Al Jazeera",
+     "date": "Fri, 25 Dec 2026 07:27:28 GMT"
     },
     {
-     "titre": "The World in Brief: Russia-Ukraine Christmas ceasefire frays; America and China extend trade truce - The Economist",
-     "source": "The Economist",
-     "date": "Fri, 25 Dec 2026 06:43:40 GMT"
+     "titre": "Ukraine War, Day 1,765: Zelensky — Ceasefire Largely Holds But Some Russian Violations - EA WorldView",
+     "source": "EA WorldView",
+     "date": "Fri, 25 Dec 2026 07:17:05 GMT"
     },
     {
-     "titre": "Ukrainian front-line soldiers welcome holiday ceasefire but call it a brief respite - Reuters",
-     "source": "Reuters",
-     "date": "Fri, 25 Dec 2026 06:12:22 GMT"
+     "titre": "Russia expands entry ban list in response to EU sanctions - chinadailyhk",
+     "source": "chinadailyhk",
+     "date": "Fri, 25 Dec 2026 07:13:04 GMT"
     },
     {
-     "titre": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds - BBC",
-     "source": "BBC",
-     "date": "Fri, 25 Dec 2026 05:56:40 GMT"
+     "titre": "Russia Ukraine War Christmas - WV News",
+     "source": "WV News",
+     "date": "Fri, 25 Dec 2026 07:02:46 GMT"
     }
    ],
    "source": "Google News"
@@ -112,12 +112,22 @@
    "pic_couverture": 0.52,
    "reference": "7 j",
    "titres_6h": 6,
-   "titres_24h": 58,
+   "titres_24h": 56,
    "escalade": 5,
-   "apaisement": 5,
-   "ton": 0.0,
+   "apaisement": 4,
+   "ton": 0.06,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Russia expands entry ban list in response to EU sanctions - chinadailyhk",
+     "source": "chinadailyhk",
+     "date": "Fri, 25 Dec 2026 07:13:04 GMT"
+    },
+    {
+     "titre": "Increase in brown bear attacks as many Russian hunters fight in Ukraine - The Guardian",
+     "source": "The Guardian",
+     "date": "Fri, 25 Dec 2026 07:00:00 GMT"
+    },
     {
      "titre": "Not Netanyahu but Eisenkot: Will Trump succeed in playing peacemaker? - Latest news from Azerbaijan",
      "source": "Latest news from Azerbaijan",
@@ -126,17 +136,7 @@
     {
      "titre": "Energy-importing countries paid $680bn extra for fuel in 2026 - Financial Times",
      "source": "Financial Times",
-     "date": "Fri, 25 Dec 2026 05:03:35 GMT"
-    },
-    {
-     "titre": "US-China Chip War Escalates: Beijing Warns Countermeasures | 'Stop Weaponising Trade & Tech, Or...' - Livemint",
-     "source": "Livemint",
-     "date": "Fri, 25 Dec 2026 04:15:13 GMT"
-    },
-    {
-     "titre": "Egypt welcomes U.S. President’s announcement of ceasefire between Russia and Ukraine - Egypt Today",
-     "source": "Egypt Today",
-     "date": "Fri, 25 Dec 2026 02:03:00 GMT"
+     "date": "Fri, 25 Dec 2026 05:00:18 GMT"
     }
    ],
    "source": "Google News"
@@ -144,34 +144,34 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.42,
+   "pic_couverture": 0.46,
    "reference": "7 j",
-   "titres_6h": 10,
-   "titres_24h": 95,
-   "escalade": 3,
+   "titres_6h": 11,
+   "titres_24h": 96,
+   "escalade": 6,
    "apaisement": 1,
-   "ton": 0.06,
+   "ton": 0.15,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Bitcoin ETFs Pull In $281.7 Million. Ethereum ETFs Win the Week - TradingView",
-     "source": "TradingView",
-     "date": "Fri, 25 Dec 2026 06:11:00 GMT"
+     "titre": "XRP News Today: Ripple-Linked Evernode Shuts Down After Hack Drains 2,000+ Accounts - Coinpedia",
+     "source": "Coinpedia",
+     "date": "Fri, 25 Dec 2026 07:03:11 GMT"
     },
     {
-     "titre": "SEC and CFTC Accelerate Crypto and Prediction Market Rules as Democrats Prepare to Take Control of Congress in 2027 - KuCoin",
+     "titre": "China reportedly plans to ban Bitcoin mining machines - Crypto Briefing",
+     "source": "Crypto Briefing",
+     "date": "Fri, 25 Dec 2026 06:56:20 GMT"
+    },
+    {
+     "titre": "China’s bitcoin mining ban could reach factories supplying BTC miners worldwide - CoinDesk",
+     "source": "CoinDesk",
+     "date": "Fri, 25 Dec 2026 06:45:19 GMT"
+    },
+    {
+     "titre": "Bitcoin ETF Sees $28.17M Net Inflow, Ethereum ETF Gains $36.4M on Dec 24 - KuCoin",
      "source": "KuCoin",
-     "date": "Fri, 25 Dec 2026 04:49:03 GMT"
-    },
-    {
-     "titre": "21Shares 与 ProShares 将关闭八只美国加密 ETF - CryptoRank",
-     "source": "CryptoRank",
-     "date": "Fri, 25 Dec 2026 04:48:25 GMT"
-    },
-    {
-     "titre": "Crypto Stocks in 2026: The Year the Typical Crypto Stock Lost 59% - Bitcoin News",
-     "source": "Bitcoin News",
-     "date": "Fri, 25 Dec 2026 04:00:00 GMT"
+     "date": "Fri, 25 Dec 2026 05:44:48 GMT"
     }
    ],
    "source": "Google News"
@@ -179,15 +179,20 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.63,
+   "pic_couverture": 0.7,
    "reference": "7 j",
-   "titres_6h": 9,
-   "titres_24h": 92,
-   "escalade": 17,
-   "apaisement": 9,
-   "ton": 0.27,
+   "titres_6h": 10,
+   "titres_24h": 94,
+   "escalade": 16,
+   "apaisement": 8,
+   "ton": 0.28,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Russia expands entry ban list in response to EU sanctions - chinadailyhk",
+     "source": "chinadailyhk",
+     "date": "Fri, 25 Dec 2026 07:13:04 GMT"
+    },
     {
      "titre": "Is Trump’s New AI Chip Law About to Trigger Another US-China Trade War? - Modern Diplomacy",
      "source": "Modern Diplomacy",
@@ -202,11 +207,6 @@
      "titre": "China accuses US of ‘weaponising’ trade as Trump to sign chip export bill - Al Jazeera",
      "source": "Al Jazeera",
      "date": "Fri, 25 Dec 2026 05:06:03 GMT"
-    },
-    {
-     "titre": "Why Does China Get a Pass on Ukraine? - https://unpublished.ca/",
-     "source": "https://unpublished.ca/",
-     "date": "Fri, 25 Dec 2026 03:57:46 GMT"
     }
    ],
    "source": "Google News"
@@ -214,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797577575446,
-    "c6": 13
-   },
    {
     "t": 1797580269561,
     "c6": 15
@@ -1173,13 +1169,13 @@
    {
     "t": 1798181776677,
     "c6": 3
+   },
+   {
+    "t": 1798184475326,
+    "c6": 4
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797577575446,
-    "c6": 4
-   },
    {
     "t": 1797580269561,
     "c6": 5
@@ -2135,13 +2131,13 @@
    {
     "t": 1798181776677,
     "c6": 13
+   },
+   {
+    "t": 1798184475326,
+    "c6": 15
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797577575446,
-    "c6": 15
-   },
    {
     "t": 1797580269561,
     "c6": 16
@@ -3097,13 +3093,13 @@
    {
     "t": 1798181776677,
     "c6": 23
+   },
+   {
+    "t": 1798184475326,
+    "c6": 28
    }
   ],
   "GER40": [
-   {
-    "t": 1797577575446,
-    "c6": 10
-   },
    {
     "t": 1797580269561,
     "c6": 10
@@ -4059,13 +4055,13 @@
    {
     "t": 1798181776677,
     "c6": 6
+   },
+   {
+    "t": 1798184475326,
+    "c6": 6
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797577575446,
-    "c6": 21
-   },
    {
     "t": 1797580269561,
     "c6": 21
@@ -5021,13 +5017,13 @@
    {
     "t": 1798181776677,
     "c6": 10
+   },
+   {
+    "t": 1798184475326,
+    "c6": 11
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797577575446,
-    "c6": 7
-   },
    {
     "t": 1797580269561,
     "c6": 7
@@ -5983,6 +5979,10 @@
    {
     "t": 1798181776677,
     "c6": 9
+   },
+   {
+    "t": 1798184475326,
+    "c6": 10
    }
   ]
  }
