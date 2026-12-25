@@ -1,13 +1,13 @@
 {
- "le": 1798156524791,
- "fenetre": null,
- "setups": false,
+ "le": 1798156824915,
+ "fenetre": "session asiatique",
+ "setups": true,
  "actifs": {
-  "XAUUSD": "zones seulement (pas de signaux automatiques à cette heure)",
-  "EURUSD": "zones seulement (pas de signaux automatiques à cette heure)",
-  "GER40": "zones seulement (pas de signaux automatiques à cette heure)",
-  "BTCUSD": "zones seulement (pas de signaux automatiques à cette heure)",
-  "USOIL": "zones seulement (pas de signaux automatiques à cette heure)"
+  "XAUUSD": "marché fermé ou données en retard",
+  "EURUSD": "marché fermé ou données en retard",
+  "GER40": "marché fermé ou données en retard",
+  "BTCUSD": "CHoCH M5 trop ancien (plus de 30 min) ; aucune supply touchée",
+  "USOIL": "marché fermé ou données en retard"
  },
  "sources": {
   "BTCUSD": "Capital.com",
