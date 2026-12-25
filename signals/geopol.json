@@ -1,18 +1,23 @@
 {
- "le": 1798221387638,
+ "le": 1798224089732,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.8,
+   "pic_couverture": 0.68,
    "reference": "7 j",
-   "titres_6h": 13,
+   "titres_6h": 11,
    "titres_24h": 63,
-   "escalade": 11,
+   "escalade": 13,
    "apaisement": 2,
-   "ton": 0.26,
+   "ton": 0.31,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "How is Iran exporting oil despite the US naval blockade? - Al Jazeera",
+     "source": "Al Jazeera",
+     "date": "Fri, 25 Dec 2026 18:24:49 GMT"
+    },
     {
      "titre": "‘Cuba has the right to build its own society and to help others’ - The Militant",
      "source": "The Militant",
@@ -27,11 +32,6 @@
      "titre": "Strait of Hormuz Latest News Update: Iran Claims Tankers Ablaze After Mine Strikes as Oil Holds Near $90 - International Business Times Australia",
      "source": "International Business Times Australia",
      "date": "Fri, 25 Dec 2026 15:05:39 GMT"
-    },
-    {
-     "titre": "Why are tensions high between the US and Cuba right now? - BBC",
-     "source": "BBC",
-     "date": "Fri, 25 Dec 2026 14:55:53 GMT"
     }
    ],
    "source": "Google News"
@@ -39,34 +39,34 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.29,
+   "pic_couverture": 1.4,
    "reference": "7 j",
-   "titres_6h": 12,
+   "titres_6h": 13,
    "titres_24h": 56,
-   "escalade": 7,
+   "escalade": 9,
    "apaisement": 6,
-   "ton": 0.04,
+   "ton": 0.11,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Wars, Trump’s declining power and Europe’s discontent: The world in 2026 - The Age",
+     "source": "The Age",
+     "date": "Fri, 25 Dec 2026 18:00:00 GMT"
+    },
+    {
+     "titre": "Wall Street Banks See Gold Rising More Than 20% Next Year - 파이낸셜뉴스",
+     "source": "파이낸셜뉴스",
+     "date": "Fri, 25 Dec 2026 17:54:08 GMT"
+    },
     {
      "titre": "Why Iran’s Missile Threats Could Backfire in Europe - The Geopolitics",
      "source": "The Geopolitics",
      "date": "Fri, 25 Dec 2026 17:48:47 GMT"
     },
     {
-     "titre": "US-China relations and the battle against a fractured world - The Manila Times",
-     "source": "The Manila Times",
-     "date": "Fri, 25 Dec 2026 16:04:00 GMT"
-    },
-    {
-     "titre": "US European Command Says Russia-Ukraine Christmas Ceasefire Is Holding - bloomingbit",
-     "source": "bloomingbit",
-     "date": "Fri, 25 Dec 2026 15:39:26 GMT"
-    },
-    {
-     "titre": "Banks see gold recovering in 2027 after a 35% fall from its January record - Startup Fortune",
-     "source": "Startup Fortune",
-     "date": "Fri, 25 Dec 2026 14:56:24 GMT"
+     "titre": "Nagpur Gold Scam: Farmer And Jeweller Cheated Of ₹80 Lakh Near Kamptee Rural Hospital - Lokmat Times",
+     "source": "Lokmat Times",
+     "date": "Fri, 25 Dec 2026 16:49:34 GMT"
     }
    ],
    "source": "Google News"
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.47,
+   "pic_couverture": 1.5,
    "reference": "7 j",
-   "titres_6h": 50,
-   "titres_24h": 86,
-   "escalade": 33,
-   "apaisement": 42,
-   "ton": -0.13,
+   "titres_6h": 51,
+   "titres_24h": 85,
+   "escalade": 38,
+   "apaisement": 43,
+   "ton": -0.07,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Russia’s Full-Scale War Has Damaged Nearly 5,000 Kyiv Residential Buildings Since 2022 - UNITED24 Media",
-     "source": "UNITED24 Media",
-     "date": "Fri, 25 Dec 2026 17:47:39 GMT"
+     "titre": "Ukraine war, latest news. The ceasefire expires at 22.01. The drone shot down in Finland was Russian - Il Sole 24 ORE",
+     "source": "Il Sole 24 ORE",
+     "date": "Fri, 25 Dec 2026 18:25:21 GMT"
     },
     {
-     "titre": "Christmas ceasefire is holding, US European Command says - Arab News",
-     "source": "Arab News",
-     "date": "Fri, 25 Dec 2026 17:42:34 GMT"
+     "titre": "Finland says object it shot down was likely to have been a Russian cruise missile - Reuters",
+     "source": "Reuters",
+     "date": "Fri, 25 Dec 2026 18:11:14 GMT"
     },
     {
-     "titre": "Ukraine accuses Russia of killing two during ceasefire - The Telegraph",
-     "source": "The Telegraph",
-     "date": "Fri, 25 Dec 2026 17:41:00 GMT"
+     "titre": "Two killed in Russian attack son Ukraine amid accusations of ceasefire violations - The Independent",
+     "source": "The Independent",
+     "date": "Fri, 25 Dec 2026 18:08:00 GMT"
     },
     {
-     "titre": "Ukraine to Pay $2,200 to Families of Civilians Killed in War Starting Jan. 1 - Kyiv Post",
-     "source": "Kyiv Post",
-     "date": "Fri, 25 Dec 2026 17:36:37 GMT"
+     "titre": "Putin links war against Ukraine to Russia’s long-term survival at closed-door Kremlin meeting - The New Voice of Ukraine",
+     "source": "The New Voice of Ukraine",
+     "date": "Fri, 25 Dec 2026 18:07:00 GMT"
     }
    ],
    "source": "Google News"
@@ -109,13 +109,13 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 1.51,
+   "pic_couverture": 1.42,
    "reference": "7 j",
-   "titres_6h": 17,
-   "titres_24h": 57,
+   "titres_6h": 16,
+   "titres_24h": 56,
    "escalade": 13,
-   "apaisement": 7,
-   "ton": 0.17,
+   "apaisement": 8,
+   "ton": 0.14,
    "sens_probable": 0,
    "titres": [
     {
@@ -148,25 +148,25 @@
    "reference": "7 j",
    "titres_6h": 27,
    "titres_24h": 95,
-   "escalade": 7,
+   "escalade": 8,
    "apaisement": 0,
-   "ton": 0.13,
+   "ton": 0.14,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Coinbase confirms exploit - Yahoo Finance",
-     "source": "Yahoo Finance",
-     "date": "Fri, 25 Dec 2026 17:38:39 GMT"
-    },
-    {
-     "titre": "iShares Nasdaq 100 ETF (Coinbase) Price | IQQc Price Today, Live Chart, USD converter, Market Capitalization - CryptoRank",
-     "source": "CryptoRank",
-     "date": "Fri, 25 Dec 2026 16:57:13 GMT"
+     "titre": "Why Is Bitcoin Going Up? ETF Outflows Hit $6.5B - Bitcoin Foundation",
+     "source": "Bitcoin Foundation",
+     "date": "Fri, 25 Dec 2026 18:08:56 GMT"
     },
     {
      "titre": "US Crypto Regulation Hawks to Chair Key Senate Panels, Complicating Next Year's Legislation - bloomingbit",
      "source": "bloomingbit",
      "date": "Fri, 25 Dec 2026 16:47:23 GMT"
+    },
+    {
+     "titre": "Incoming Senate Chairs Put Crypto Market Legislation in Focus - TOKENPOST",
+     "source": "TOKENPOST",
+     "date": "Fri, 25 Dec 2026 16:35:09 GMT"
     },
     {
      "titre": "Zcash Is Beating XRP and Solana in One Key ETF Metric - Coinpaper",
@@ -179,10 +179,10 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.83,
+   "pic_couverture": 0.62,
    "reference": "7 j",
-   "titres_6h": 12,
-   "titres_24h": 78,
+   "titres_6h": 9,
+   "titres_24h": 73,
    "escalade": 25,
    "apaisement": 6,
    "ton": 0.58,
@@ -214,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797617193128,
-    "c6": 17
-   },
    {
     "t": 1797619894363,
     "c6": 17
@@ -1173,13 +1169,13 @@
    {
     "t": 1798221387638,
     "c6": 13
+   },
+   {
+    "t": 1798224089732,
+    "c6": 11
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797617193128,
-    "c6": 7
-   },
    {
     "t": 1797619894363,
     "c6": 6
@@ -2135,13 +2131,13 @@
    {
     "t": 1798221387638,
     "c6": 12
+   },
+   {
+    "t": 1798224089732,
+    "c6": 13
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797617193128,
-    "c6": 52
-   },
    {
     "t": 1797619894363,
     "c6": 53
@@ -3097,13 +3093,13 @@
    {
     "t": 1798221387638,
     "c6": 50
+   },
+   {
+    "t": 1798224089732,
+    "c6": 51
    }
   ],
   "GER40": [
-   {
-    "t": 1797617193128,
-    "c6": 17
-   },
    {
     "t": 1797619894363,
     "c6": 15
@@ -4059,13 +4055,13 @@
    {
     "t": 1798221387638,
     "c6": 17
+   },
+   {
+    "t": 1798224089732,
+    "c6": 16
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797617193128,
-    "c6": 45
-   },
    {
     "t": 1797619894363,
     "c6": 46
@@ -5020,15 +5016,15 @@
    },
    {
     "t": 1798221387638,
+    "c6": 27
+   },
+   {
+    "t": 1798224089732,
     "c6": 27
    }
   ],
   "AUDUSD": [
    {
-    "t": 1797617193128,
-    "c6": 0
-   },
-   {
     "t": 1797619894363,
     "c6": 5
    },
@@ -5983,6 +5979,10 @@
    {
     "t": 1798221387638,
     "c6": 12
+   },
+   {
+    "t": 1798224089732,
+    "c6": 9
    }
   ]
  }
