@@ -1,22 +1,27 @@
 {
- "le": 1798199481316,
+ "le": 1798202187027,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.78,
+   "pic_couverture": 0.85,
    "reference": "7 j",
-   "titres_6h": 13,
-   "titres_24h": 89,
-   "escalade": 7,
+   "titres_6h": 14,
+   "titres_24h": 92,
+   "escalade": 6,
    "apaisement": 1,
-   "ton": 0.32,
+   "ton": 0.24,
    "sens_probable": 0,
    "titres": [
     {
+     "titre": "Two oil tankers explode after hitting mines near Strait of Hormuz: Iran - Aaj English TV",
+     "source": "Aaj English TV",
+     "date": "Fri, 25 Dec 2026 12:09:04 GMT"
+    },
+    {
      "titre": "Oil Prices Today: Brent Holds Near $91 as Oil Markets Pause for Christmas - The Eastern Herald",
      "source": "The Eastern Herald",
-     "date": "Fri, 25 Dec 2026 11:43:52 GMT"
+     "date": "Fri, 25 Dec 2026 11:48:45 GMT"
     },
     {
      "titre": "Fire breaks out on Two oil Tankers east of Strait of Hormuz - وكالة سبأ",
@@ -24,14 +29,9 @@
      "date": "Fri, 25 Dec 2026 11:18:31 GMT"
     },
     {
-     "titre": "Iran says 2 oil tankers exploded after striking naval mines near Hormuz - Yeni Safak English",
-     "source": "Yeni Safak English",
-     "date": "Fri, 25 Dec 2026 09:48:32 GMT"
-    },
-    {
-     "titre": "Oil settles flat for the week even as Iran escalates ship attacks - The National",
-     "source": "The National",
-     "date": "Fri, 25 Dec 2026 09:11:15 GMT"
+     "titre": "Two Oil Tankers Explode in the Strait of Hormuz After Striking Naval Mines - شبكة يافا الإخبارية",
+     "source": "شبكة يافا الإخبارية",
+     "date": "Fri, 25 Dec 2026 10:28:35 GMT"
     }
    ],
    "source": "Google News"
@@ -39,34 +39,34 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.09,
+   "pic_couverture": 1.3,
    "reference": "7 j",
-   "titres_6h": 10,
-   "titres_24h": 58,
-   "escalade": 10,
-   "apaisement": 3,
-   "ton": 0.24,
+   "titres_6h": 12,
+   "titres_24h": 57,
+   "escalade": 9,
+   "apaisement": 5,
+   "ton": 0.14,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Russia and Ukraine swap accusations over Christmas ceasefire - Business Recorder",
+     "source": "Business Recorder",
+     "date": "Fri, 25 Dec 2026 12:22:22 GMT"
+    },
+    {
+     "titre": "Finland says object it shot down was a Russian cruise missile - Business Recorder",
+     "source": "Business Recorder",
+     "date": "Fri, 25 Dec 2026 12:17:37 GMT"
+    },
+    {
+     "titre": "PIMCO Makes the Case for Peak Inflation. Is the Fed About to Overstay Its Welcome? - The Dark Side Of The Boom",
+     "source": "The Dark Side Of The Boom",
+     "date": "Fri, 25 Dec 2026 12:01:58 GMT"
+    },
     {
      "titre": "The Middle East in 2027: beyond American dominance - Al Majalla",
      "source": "Al Majalla",
      "date": "Fri, 25 Dec 2026 11:23:31 GMT"
-    },
-    {
-     "titre": "The Political Economy of Energy Transit: How Transit States Convert Geography into Power - Modern Ghana",
-     "source": "Modern Ghana",
-     "date": "Fri, 25 Dec 2026 11:07:00 GMT"
-    },
-    {
-     "titre": "Geopolitical Shocks Drive Up Bills: Energy-Importing Countries Spend an Extra $680 Billion This Year, US Nets $72 Billion - BigGo Finance",
-     "source": "BigGo Finance",
-     "date": "Fri, 25 Dec 2026 11:05:00 GMT"
-    },
-    {
-     "titre": "Ethiopia’s $22.5bn Bombshell Rocks Egypt and the Nile - Modern Ghana",
-     "source": "Modern Ghana",
-     "date": "Fri, 25 Dec 2026 10:05:00 GMT"
     }
    ],
    "source": "Google News"
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.28,
+   "pic_couverture": 1.4,
    "reference": "7 j",
-   "titres_6h": 44,
+   "titres_6h": 48,
    "titres_24h": 95,
-   "escalade": 21,
-   "apaisement": 54,
-   "ton": -0.52,
+   "escalade": 23,
+   "apaisement": 51,
+   "ton": -0.43,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Ukraine and Russia accuse each other of violating Christmas truce - RFI",
-     "source": "RFI",
-     "date": "Fri, 25 Dec 2026 11:43:30 GMT"
+     "titre": "Frontline Still Violent, Deadly on First Day of Trump Ceasefire in Ukraine - Kyiv Post",
+     "source": "Kyiv Post",
+     "date": "Fri, 25 Dec 2026 12:32:52 GMT"
     },
     {
-     "titre": "Ukraine war, latest news. Trump: ‘The Patriots will be arriving in Kyiv; they desperately need them. Let’s hope the agreement holds.’ - Il Sole 24 ORE",
-     "source": "Il Sole 24 ORE",
-     "date": "Fri, 25 Dec 2026 11:27:02 GMT"
+     "titre": "Is Finland at war with Russia after downing a likely Russian missile? No, Stubb says no direct threat - Nacionale",
+     "source": "Nacionale",
+     "date": "Fri, 25 Dec 2026 12:30:36 GMT"
     },
     {
-     "titre": "Kyiv, Moscow trade blame over ceasefire violations - France 24",
-     "source": "France 24",
-     "date": "Fri, 25 Dec 2026 11:26:27 GMT"
+     "titre": "Finnish president says downed object was likely a Russian cruise missile - ABC News - Breaking News, Latest News and Videos",
+     "source": "ABC News - Breaking News, Latest News and Videos",
+     "date": "Fri, 25 Dec 2026 12:09:55 GMT"
     },
     {
-     "titre": "1766 Days of russia-Ukraine War – russian Casualties in Ukraine - Defense Express",
-     "source": "Defense Express",
-     "date": "Fri, 25 Dec 2026 11:24:35 GMT"
+     "titre": "Opinion | A message of Christmas hope from Kyiv - The Washington Post",
+     "source": "The Washington Post",
+     "date": "Fri, 25 Dec 2026 12:01:26 GMT"
     }
    ],
    "source": "Google News"
@@ -109,13 +109,13 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 1.3,
+   "pic_couverture": 1.57,
    "reference": "7 j",
-   "titres_6h": 15,
-   "titres_24h": 52,
-   "escalade": 6,
-   "apaisement": 7,
-   "ton": -0.05,
+   "titres_6h": 18,
+   "titres_24h": 57,
+   "escalade": 8,
+   "apaisement": 8,
+   "ton": 0.0,
    "sens_probable": 0,
    "titres": [
     {
@@ -134,9 +134,9 @@
      "date": "Fri, 25 Dec 2026 11:30:44 GMT"
     },
     {
-     "titre": "Geopolitical Shocks Drive Up Bills: Energy-Importing Countries Spend an Extra $680 Billion This Year, US Nets $72 Billion - BigGo Finance",
-     "source": "BigGo Finance",
-     "date": "Fri, 25 Dec 2026 11:05:00 GMT"
+     "titre": "The era of cheap energy is coming to an end. - Vietnam.vn",
+     "source": "Vietnam.vn",
+     "date": "Fri, 25 Dec 2026 11:09:17 GMT"
     }
    ],
    "source": "Google News"
@@ -144,34 +144,34 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.68,
+   "pic_couverture": 0.86,
    "reference": "7 j",
-   "titres_6h": 16,
+   "titres_6h": 20,
    "titres_24h": 96,
-   "escalade": 5,
-   "apaisement": 1,
-   "ton": 0.11,
+   "escalade": 7,
+   "apaisement": 0,
+   "ton": 0.21,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Yearender 2026 | After a bruising 2026, crypto firms bet on regulation, trust and utility in 2027 - Deccan Herald",
+     "source": "Deccan Herald",
+     "date": "Fri, 25 Dec 2026 12:30:36 GMT"
+    },
+    {
+     "titre": "China moves to expand Bitcoin mining ban to hardware manufacturing, sales and storage - Crypto News",
+     "source": "Crypto News",
+     "date": "Fri, 25 Dec 2026 12:20:58 GMT"
+    },
+    {
+     "titre": "Wallet pulls $80M from Coinbase as ZachXBT says pattern may point to corporate or bank hack - Crypto Briefing",
+     "source": "Crypto Briefing",
+     "date": "Fri, 25 Dec 2026 11:58:02 GMT"
+    },
     {
      "titre": "Bitcoin Price Breaks Above $50,000 on Christmas Day for First Time Since December 10 - FinanceFeeds",
      "source": "FinanceFeeds",
      "date": "Fri, 25 Dec 2026 11:16:31 GMT"
-    },
-    {
-     "titre": "Singapore, Crypto, and the Limits of Deposit Insurance - orfonline.org",
-     "source": "orfonline.org",
-     "date": "Fri, 25 Dec 2026 10:30:00 GMT"
-    },
-    {
-     "titre": "Bitcoin ETFs Finish Holiday Week With $7.6 Million Net Inflows: 10 outlets compared - NewsCord",
-     "source": "NewsCord",
-     "date": "Fri, 25 Dec 2026 10:20:54 GMT"
-    },
-    {
-     "titre": "21Shares FTSE Crypto 10 Ex-Btc Index ETF (TXBC-A) Press Releases - The Globe and Mail",
-     "source": "The Globe and Mail",
-     "date": "Fri, 25 Dec 2026 09:43:03 GMT"
     }
    ],
    "source": "Google News"
@@ -179,34 +179,34 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.97,
+   "pic_couverture": 1.18,
    "reference": "7 j",
-   "titres_6h": 14,
-   "titres_24h": 89,
-   "escalade": 20,
-   "apaisement": 8,
-   "ton": 0.43,
+   "titres_6h": 17,
+   "titres_24h": 90,
+   "escalade": 22,
+   "apaisement": 7,
+   "ton": 0.52,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Trump says he will sign the AI chip bill he warned could start a trade war - The Next Web",
+     "source": "The Next Web",
+     "date": "Fri, 25 Dec 2026 12:03:19 GMT"
+    },
+    {
+     "titre": "How American Logs Were Shut Out of China and Then Let Back In - Wood Central",
+     "source": "Wood Central",
+     "date": "Fri, 25 Dec 2026 12:01:10 GMT"
+    },
+    {
+     "titre": "China urges US to end threats against Cuba - Daily Times",
+     "source": "Daily Times",
+     "date": "Fri, 25 Dec 2026 11:55:01 GMT"
+    },
     {
      "titre": "Trump Says America And China Just Extended Their Trade Truce For Six Months — And The January Deadline Businesses Feared Is Gone - The Union Star",
      "source": "The Union Star",
      "date": "Fri, 25 Dec 2026 11:38:07 GMT"
-    },
-    {
-     "titre": "Trump Says He'll Sign AI Chip Export Bill Despite Trade War Warning - ShiftDelete.Net",
-     "source": "ShiftDelete.Net",
-     "date": "Fri, 25 Dec 2026 11:08:24 GMT"
-    },
-    {
-     "titre": "Tensions are running high over Cuba. China warns Trump: ‘There will be consequences if the US launches an attack’ - Il Sole 24 ORE",
-     "source": "Il Sole 24 ORE",
-     "date": "Fri, 25 Dec 2026 09:24:24 GMT"
-    },
-    {
-     "titre": "China urges US to end military threats, sanctions against Cuba - China Labour Bulletin",
-     "source": "China Labour Bulletin",
-     "date": "Fri, 25 Dec 2026 09:03:29 GMT"
     }
    ],
    "source": "Google News"
@@ -214,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797596482768,
-    "c6": 25
-   },
    {
     "t": 1797599169463,
     "c6": 0
@@ -1169,13 +1165,13 @@
    {
     "t": 1798199481316,
     "c6": 13
+   },
+   {
+    "t": 1798202187027,
+    "c6": 14
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797596482768,
-    "c6": 11
-   },
    {
     "t": 1797599169463,
     "c6": 14
@@ -2127,13 +2123,13 @@
    {
     "t": 1798199481316,
     "c6": 10
+   },
+   {
+    "t": 1798202187027,
+    "c6": 12
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797596482768,
-    "c6": 51
-   },
    {
     "t": 1797599169463,
     "c6": 57
@@ -3085,13 +3081,13 @@
    {
     "t": 1798199481316,
     "c6": 44
+   },
+   {
+    "t": 1798202187027,
+    "c6": 48
    }
   ],
   "GER40": [
-   {
-    "t": 1797596482768,
-    "c6": 14
-   },
    {
     "t": 1797599169463,
     "c6": 17
@@ -4043,13 +4039,13 @@
    {
     "t": 1798199481316,
     "c6": 15
+   },
+   {
+    "t": 1798202187027,
+    "c6": 18
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797596482768,
-    "c6": 42
-   },
    {
     "t": 1797599169463,
     "c6": 46
@@ -5001,13 +4997,13 @@
    {
     "t": 1798199481316,
     "c6": 16
+   },
+   {
+    "t": 1798202187027,
+    "c6": 20
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797596482768,
-    "c6": 7
-   },
    {
     "t": 1797599169463,
     "c6": 8
@@ -5959,6 +5955,10 @@
    {
     "t": 1798199481316,
     "c6": 14
+   },
+   {
+    "t": 1798202187027,
+    "c6": 17
    }
   ]
  }
