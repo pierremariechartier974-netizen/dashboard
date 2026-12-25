@@ -1,18 +1,23 @@
 {
- "le": 1798188772585,
+ "le": 1798191384984,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.53,
+   "pic_couverture": 0.65,
    "reference": "7 j",
-   "titres_6h": 9,
-   "titres_24h": 98,
-   "escalade": 2,
+   "titres_6h": 11,
+   "titres_24h": 99,
+   "escalade": 4,
    "apaisement": 1,
-   "ton": 0.06,
+   "ton": 0.17,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Oil settles flat for the week even as Iran escalates ship attacks - The National",
+     "source": "The National",
+     "date": "Fri, 25 Dec 2026 09:11:15 GMT"
+    },
     {
      "titre": "Iran says 2 oil tankers exploded after hitting naval mines near Hormuz - Anadolu Ajansı",
      "source": "Anadolu Ajansı",
@@ -27,11 +32,6 @@
      "titre": "Trump: US controls Iran's oil and Strait of Hormuz - JFeed",
      "source": "JFeed",
      "date": "Fri, 25 Dec 2026 07:49:09 GMT"
-    },
-    {
-     "titre": "Wall Street Sees Oil Falling to $75-$88 as Hormuz Reopens in 2027 - Seoul Economic Daily",
-     "source": "Seoul Economic Daily",
-     "date": "Fri, 25 Dec 2026 07:00:13 GMT"
     }
    ],
    "source": "Google News"
@@ -39,13 +39,13 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.52,
+   "pic_couverture": 1.41,
    "reference": "7 j",
-   "titres_6h": 14,
-   "titres_24h": 59,
+   "titres_6h": 13,
+   "titres_24h": 54,
    "escalade": 12,
-   "apaisement": 3,
-   "ton": 0.35,
+   "apaisement": 4,
+   "ton": 0.31,
    "sens_probable": 0,
    "titres": [
     {
@@ -54,19 +54,19 @@
      "date": "Fri, 25 Dec 2026 08:34:31 GMT"
     },
     {
+     "titre": "AI Boom Defies High Rates as Data Center Demand Outstrips Supply - 매일경제",
+     "source": "매일경제",
+     "date": "Fri, 25 Dec 2026 08:31:07 GMT"
+    },
+    {
      "titre": "Pope Leo compares global tensions to height of Cold War and appeals for unity in Christmas Eve sermon - LBC",
      "source": "LBC",
      "date": "Fri, 25 Dec 2026 08:10:57 GMT"
     },
     {
-     "titre": "Pope Leo XIV Invokes the Cold War in Sobering Christmas Eve Message to a World in Crisis - JubileeCast",
-     "source": "JubileeCast",
-     "date": "Fri, 25 Dec 2026 08:00:00 GMT"
-    },
-    {
-     "titre": "ANALYSIS - Canada diversifies trade in tariff-free sectors, while manufacturers struggle - Awani International",
-     "source": "Awani International",
-     "date": "Fri, 25 Dec 2026 06:42:08 GMT"
+     "titre": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds - Daily Mail",
+     "source": "Daily Mail",
+     "date": "Fri, 25 Dec 2026 08:02:24 GMT"
     }
    ],
    "source": "Google News"
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.9,
+   "pic_couverture": 1.01,
    "reference": "7 j",
-   "titres_6h": 31,
+   "titres_6h": 35,
    "titres_24h": 91,
-   "escalade": 18,
-   "apaisement": 38,
-   "ton": -0.42,
+   "escalade": 21,
+   "apaisement": 42,
+   "ton": -0.4,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Russia Violated the Christmas Ceasefire More Than 100 Times — Ukrainian General Staff - Мілітарний",
-     "source": "Мілітарний",
-     "date": "Fri, 25 Dec 2026 08:41:10 GMT"
+     "titre": "Russia Accuses Ukraine of 3,210 Ceasefire Violations - The Moscow Times",
+     "source": "The Moscow Times",
+     "date": "Fri, 25 Dec 2026 09:19:35 GMT"
     },
     {
-     "titre": "Ukraine and Russia trade blame over violations as Christmas truce begins - Reuters",
-     "source": "Reuters",
-     "date": "Fri, 25 Dec 2026 08:39:43 GMT"
+     "titre": "Ukraine seeks two-week ceasefire as Russia and Kyiv trade accusations - Helsinki Times",
+     "source": "Helsinki Times",
+     "date": "Fri, 25 Dec 2026 09:14:19 GMT"
     },
     {
-     "titre": "Russia Gambled on Fog and a Christmas Ceasefire—Its Massive Armored Offensive Ended in Failure - UNITED24 Media",
-     "source": "UNITED24 Media",
-     "date": "Fri, 25 Dec 2026 08:29:49 GMT"
+     "titre": "Russia launches 101 attacks on Ukrainian forces despite Christmas ceasefire, General Staff says - The Kyiv Independent",
+     "source": "The Kyiv Independent",
+     "date": "Fri, 25 Dec 2026 09:10:58 GMT"
     },
     {
-     "titre": "Russia Keeps Fighting Despite Christmas Truce, Losing Nearly 1,200 Troops in One Day - UNITED24 Media",
-     "source": "UNITED24 Media",
-     "date": "Fri, 25 Dec 2026 08:12:44 GMT"
+     "titre": "Ukraine war, latest news. Trump: ‘The Patriots will be arriving in Kyiv; they desperately need them. Let’s hope the agreement holds.’ - Il Sole 24 ORE",
+     "source": "Il Sole 24 ORE",
+     "date": "Fri, 25 Dec 2026 09:05:30 GMT"
     }
    ],
    "source": "Google News"
@@ -109,15 +109,20 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.52,
+   "pic_couverture": 0.69,
    "reference": "7 j",
-   "titres_6h": 6,
-   "titres_24h": 55,
+   "titres_6h": 8,
+   "titres_24h": 56,
    "escalade": 2,
-   "apaisement": 4,
-   "ton": -0.15,
+   "apaisement": 5,
+   "ton": -0.25,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "VDL urges respect for Christmas ceasefire - Breakingthenews.net",
+     "source": "Breakingthenews.net",
+     "date": "Fri, 25 Dec 2026 09:04:00 GMT"
+    },
     {
      "titre": "Kyrgyzstan curbs economic activity and power use to tackle fuel 'crisis' - Reuters",
      "source": "Reuters",
@@ -132,11 +137,6 @@
      "titre": "Increase in brown bear attacks as many Russian hunters fight in Ukraine - The Guardian",
      "source": "The Guardian",
      "date": "Fri, 25 Dec 2026 07:00:00 GMT"
-    },
-    {
-     "titre": "UAE welcomes announcement of temporary ceasefire between Russia, Ukraine, commends US President’s efforts - Gulf Today",
-     "source": "Gulf Today",
-     "date": "Fri, 25 Dec 2026 06:17:11 GMT"
     }
    ],
    "source": "Google News"
@@ -150,28 +150,28 @@
    "titres_24h": 96,
    "escalade": 5,
    "apaisement": 1,
-   "ton": 0.12,
+   "ton": 0.13,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "21Shares shuts six U.S. crypto ETFs holding $13.2M, including 2x HYPE, SUI and DOGE - Coinspeaker",
+     "source": "Coinspeaker",
+     "date": "Fri, 25 Dec 2026 08:52:10 GMT"
+    },
     {
      "titre": "OCC weighs changes to $1.3B stablecoin expense rule - Cryptonews",
      "source": "Cryptonews",
      "date": "Fri, 25 Dec 2026 08:44:18 GMT"
     },
     {
+     "titre": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows - TradingView",
+     "source": "TradingView",
+     "date": "Fri, 25 Dec 2026 08:44:07 GMT"
+    },
+    {
      "titre": "Daily Inflows into Bitcoin ETFs Increased Nearly 14-Fold, Weekly Flow Turned Positive - Cryptonews.net",
      "source": "Cryptonews.net",
-     "date": "Fri, 25 Dec 2026 08:19:11 GMT"
-    },
-    {
-     "titre": "Why Is Bitcoin Going Up? ETF Inflows and 3.6% Rebound - Bitcoin Foundation",
-     "source": "Bitcoin Foundation",
-     "date": "Fri, 25 Dec 2026 08:13:56 GMT"
-    },
-    {
-     "titre": "Crypto ETFs Attract $326.7 Million in Christmas Eve Inflows as Bitcoin Leads Recovery - FinanceFeeds",
-     "source": "FinanceFeeds",
-     "date": "Fri, 25 Dec 2026 08:13:07 GMT"
+     "date": "Fri, 25 Dec 2026 08:20:18 GMT"
     }
    ],
    "source": "Google News"
@@ -179,15 +179,25 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.84,
+   "pic_couverture": 0.97,
    "reference": "7 j",
-   "titres_6h": 12,
-   "titres_24h": 93,
-   "escalade": 18,
+   "titres_6h": 14,
+   "titres_24h": 90,
+   "escalade": 20,
    "apaisement": 7,
-   "ton": 0.41,
+   "ton": 0.46,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Tensions are running high over Cuba. China warns Trump: ‘There will be consequences if the US launches an attack’ - Il Sole 24 ORE",
+     "source": "Il Sole 24 ORE",
+     "date": "Fri, 25 Dec 2026 09:24:24 GMT"
+    },
+    {
+     "titre": "China Warns US To 'Cease Threats Of Force' as Trump Weighs Military Action Against Cuba - Times Now",
+     "source": "Times Now",
+     "date": "Fri, 25 Dec 2026 08:49:28 GMT"
+    },
     {
      "titre": "Chinese yuan weakens as U.S. chip restrictions spur trade war fears - Yahoo Finance",
      "source": "Yahoo Finance",
@@ -197,16 +207,6 @@
      "titre": "China backs Cuba, urges US to drop military threats and lift sanctions - Firstpost",
      "source": "Firstpost",
      "date": "Fri, 25 Dec 2026 08:28:11 GMT"
-    },
-    {
-     "titre": "China urges US to 'cease threats of force' against Cuba as Trump weighs military action - France 24",
-     "source": "France 24",
-     "date": "Fri, 25 Dec 2026 08:22:34 GMT"
-    },
-    {
-     "titre": "China urges US to cease threats of force against Cuba - 香港電台新聞網",
-     "source": "香港電台新聞網",
-     "date": "Fri, 25 Dec 2026 08:15:00 GMT"
     }
    ],
    "source": "Google News"
@@ -214,14 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797585683320,
-    "c6": 17
-   },
-   {
-    "t": 1797585888898,
-    "c6": 17
-   },
    {
     "t": 1797588369338,
     "c6": 22
@@ -1173,17 +1165,13 @@
    {
     "t": 1798188772585,
     "c6": 9
+   },
+   {
+    "t": 1798191384984,
+    "c6": 11
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797585683320,
-    "c6": 3
-   },
-   {
-    "t": 1797585888898,
-    "c6": 3
-   },
    {
     "t": 1797588369338,
     "c6": 5
@@ -2135,17 +2123,13 @@
    {
     "t": 1798188772585,
     "c6": 14
+   },
+   {
+    "t": 1798191384984,
+    "c6": 13
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797585683320,
-    "c6": 28
-   },
-   {
-    "t": 1797585888898,
-    "c6": 31
-   },
    {
     "t": 1797588369338,
     "c6": 33
@@ -3097,17 +3081,13 @@
    {
     "t": 1798188772585,
     "c6": 31
+   },
+   {
+    "t": 1798191384984,
+    "c6": 35
    }
   ],
   "GER40": [
-   {
-    "t": 1797585683320,
-    "c6": 9
-   },
-   {
-    "t": 1797585888898,
-    "c6": 8
-   },
    {
     "t": 1797588369338,
     "c6": 10
@@ -4059,17 +4039,13 @@
    {
     "t": 1798188772585,
     "c6": 6
+   },
+   {
+    "t": 1798191384984,
+    "c6": 8
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797585683320,
-    "c6": 26
-   },
-   {
-    "t": 1797585888898,
-    "c6": 26
-   },
    {
     "t": 1797588369338,
     "c6": 31
@@ -5021,17 +4997,13 @@
    {
     "t": 1798188772585,
     "c6": 14
+   },
+   {
+    "t": 1798191384984,
+    "c6": 14
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797585683320,
-    "c6": 6
-   },
-   {
-    "t": 1797585888898,
-    "c6": 9
-   },
    {
     "t": 1797588369338,
     "c6": 6
@@ -5983,6 +5955,10 @@
    {
     "t": 1798188772585,
     "c6": 12
+   },
+   {
+    "t": 1798191384984,
+    "c6": 14
    }
   ]
  }
