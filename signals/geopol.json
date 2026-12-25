@@ -1,18 +1,23 @@
 {
- "le": 1798229502759,
+ "le": 1798232191106,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.49,
+   "pic_couverture": 0.43,
    "reference": "7 j",
-   "titres_6h": 8,
-   "titres_24h": 63,
-   "escalade": 13,
-   "apaisement": 2,
-   "ton": 0.31,
+   "titres_6h": 7,
+   "titres_24h": 56,
+   "escalade": 11,
+   "apaisement": 1,
+   "ton": 0.37,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Two Oil Tankers Catch Fire After Hitting Naval Mines in Eastern Strait of Hormuz - WANA News Agency",
+     "source": "WANA News Agency",
+     "date": "Fri, 25 Dec 2026 20:11:22 GMT"
+    },
     {
      "titre": "Kepler Confirms Iran’s Blockade-Busting Exports - WANA News Agency",
      "source": "WANA News Agency",
@@ -27,11 +32,6 @@
      "titre": "How is Iran exporting oil despite the US naval blockade? - Al Jazeera",
      "source": "Al Jazeera",
      "date": "Fri, 25 Dec 2026 18:24:49 GMT"
-    },
-    {
-     "titre": "‘Cuba has the right to build its own society and to help others’ - The Militant",
-     "source": "The Militant",
-     "date": "Fri, 25 Dec 2026 17:09:46 GMT"
     }
    ],
    "source": "Google News"
@@ -39,13 +39,13 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.07,
+   "pic_couverture": 0.74,
    "reference": "7 j",
-   "titres_6h": 10,
-   "titres_24h": 55,
-   "escalade": 7,
+   "titres_6h": 7,
+   "titres_24h": 54,
+   "escalade": 6,
    "apaisement": 5,
-   "ton": 0.08,
+   "ton": 0.04,
    "sens_probable": 0,
    "titres": [
     {
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.28,
+   "pic_couverture": 1.22,
    "reference": "7 j",
-   "titres_6h": 43,
-   "titres_24h": 87,
-   "escalade": 40,
-   "apaisement": 41,
-   "ton": -0.01,
+   "titres_6h": 41,
+   "titres_24h": 86,
+   "escalade": 41,
+   "apaisement": 39,
+   "ton": 0.03,
    "sens_probable": 0,
    "titres": [
     {
      "titre": "Ukraine war, latest news. The drone shot down in Finland was Russian. The ceasefire between Moscow and Kyiv ends at 10 pm - Il Sole 24 ORE",
      "source": "Il Sole 24 ORE",
-     "date": "Fri, 25 Dec 2026 20:03:18 GMT"
+     "date": "Fri, 25 Dec 2026 20:49:12 GMT"
     },
     {
-     "titre": "Ukraine ceasefire gives six-year-old boy first glimpse of Christmas magic - Latest news from Azerbaijan",
-     "source": "Latest news from Azerbaijan",
-     "date": "Fri, 25 Dec 2026 19:28:36 GMT"
-    },
-    {
-     "titre": "Russian attacks kill two in Ukraine as Moscow and Kyiv trade ceasefire accusations - Nacionale",
-     "source": "Nacionale",
-     "date": "Fri, 25 Dec 2026 18:58:18 GMT"
-    },
-    {
-     "titre": "Christmas Truce Holds for 24 Hours, US European Command Says - Kyiv Post",
+     "titre": "Russia Used 2,949 Kamikaze Drones on Christmas Day Despite Truce, General Staff Says - Kyiv Post",
      "source": "Kyiv Post",
-     "date": "Fri, 25 Dec 2026 18:52:17 GMT"
+     "date": "Fri, 25 Dec 2026 20:46:37 GMT"
+    },
+    {
+     "titre": "Russia Slashes Anti-Poverty Funding by Two-Thirds, Prioritizes Ukraine War Veterans - UNITED24 Media",
+     "source": "UNITED24 Media",
+     "date": "Fri, 25 Dec 2026 20:39:02 GMT"
+    },
+    {
+     "titre": "Zaporizhzhia Lights Its Main Christmas Tree for the First Time Since Russia's Full-Scale Invasion - UNITED24 Media",
+     "source": "UNITED24 Media",
+     "date": "Fri, 25 Dec 2026 20:34:29 GMT"
     }
    ],
    "source": "Google News"
@@ -109,13 +109,13 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 1.52,
+   "pic_couverture": 1.08,
    "reference": "7 j",
-   "titres_6h": 17,
+   "titres_6h": 12,
    "titres_24h": 56,
-   "escalade": 11,
+   "escalade": 13,
    "apaisement": 7,
-   "ton": 0.1,
+   "ton": 0.16,
    "sens_probable": 0,
    "titres": [
     {
@@ -144,24 +144,24 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.25,
+   "pic_couverture": 1.26,
    "reference": "7 j",
    "titres_6h": 28,
    "titres_24h": 96,
-   "escalade": 8,
+   "escalade": 9,
    "apaisement": 0,
-   "ton": 0.13,
+   "ton": 0.16,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "This Oil ETF Crushed Nvidia and Bitcoin in 2026. What Could Go Wrong in 2027? - Benzinga",
+     "source": "Benzinga",
+     "date": "Fri, 25 Dec 2026 20:22:55 GMT"
+    },
     {
      "titre": "Bitcoin price today: BTC USD reclaims $50,000 as BlackRock-Fidelity ETF inflows hit $281 million and short - The Economic Times",
      "source": "The Economic Times",
      "date": "Fri, 25 Dec 2026 20:05:59 GMT"
-    },
-    {
-     "titre": "Bitcoin 2027 Outlook: Five Forces That Could Decide BTC’s Next Move - Cryptonews.net",
-     "source": "Cryptonews.net",
-     "date": "Fri, 25 Dec 2026 20:05:23 GMT"
     },
     {
      "titre": "Two-Thirds of US Crypto ETFs Earn Too Little to Break Even - Yahoo Finance",
@@ -179,13 +179,13 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.61,
+   "pic_couverture": 0.34,
    "reference": "7 j",
-   "titres_6h": 9,
-   "titres_24h": 61,
-   "escalade": 24,
-   "apaisement": 5,
-   "ton": 0.59,
+   "titres_6h": 5,
+   "titres_24h": 57,
+   "escalade": 18,
+   "apaisement": 4,
+   "ton": 0.56,
    "sens_probable": 0,
    "titres": [
     {
@@ -214,14 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797625280094,
-    "c6": 14
-   },
-   {
-    "t": 1797625680978,
-    "c6": 15
-   },
    {
     "t": 1797628291460,
     "c6": 0
@@ -1173,17 +1165,13 @@
    {
     "t": 1798229502759,
     "c6": 8
+   },
+   {
+    "t": 1798232191106,
+    "c6": 7
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797625280094,
-    "c6": 0
-   },
-   {
-    "t": 1797625680978,
-    "c6": 6
-   },
    {
     "t": 1797628291460,
     "c6": 0
@@ -2135,17 +2123,13 @@
    {
     "t": 1798229502759,
     "c6": 10
+   },
+   {
+    "t": 1798232191106,
+    "c6": 7
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797625280094,
-    "c6": 47
-   },
-   {
-    "t": 1797625680978,
-    "c6": 46
-   },
    {
     "t": 1797628291460,
     "c6": 0
@@ -3097,17 +3081,13 @@
    {
     "t": 1798229502759,
     "c6": 43
+   },
+   {
+    "t": 1798232191106,
+    "c6": 41
    }
   ],
   "GER40": [
-   {
-    "t": 1797625280094,
-    "c6": 21
-   },
-   {
-    "t": 1797625680978,
-    "c6": 22
-   },
    {
     "t": 1797628291460,
     "c6": 0
@@ -4059,17 +4039,13 @@
    {
     "t": 1798229502759,
     "c6": 17
+   },
+   {
+    "t": 1798232191106,
+    "c6": 12
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797625280094,
-    "c6": 40
-   },
-   {
-    "t": 1797625680978,
-    "c6": 43
-   },
    {
     "t": 1797628291460,
     "c6": 0
@@ -5020,19 +4996,15 @@
    },
    {
     "t": 1798229502759,
+    "c6": 28
+   },
+   {
+    "t": 1798232191106,
     "c6": 28
    }
   ],
   "AUDUSD": [
    {
-    "t": 1797625280094,
-    "c6": 0
-   },
-   {
-    "t": 1797625680978,
-    "c6": 6
-   },
-   {
     "t": 1797628291460,
     "c6": 0
    },
@@ -5983,6 +5955,10 @@
    {
     "t": 1798229502759,
     "c6": 9
+   },
+   {
+    "t": 1798232191106,
+    "c6": 5
    }
   ]
  }
