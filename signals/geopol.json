@@ -1,18 +1,23 @@
 {
- "le": 1798236661514,
+ "le": 1798239359192,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.37,
+   "pic_couverture": 0.43,
    "reference": "7 j",
-   "titres_6h": 6,
-   "titres_24h": 58,
+   "titres_6h": 7,
+   "titres_24h": 63,
    "escalade": 9,
    "apaisement": 0,
    "ton": 0.41,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Shafaq News..Iran reports fires on two oil tankers near Hormuz - شفق نيوز",
+     "source": "شفق نيوز",
+     "date": "Fri, 25 Dec 2026 22:44:28 GMT"
+    },
     {
      "titre": "Two oil tankers catch fire after striking naval mines in Strait of Hormuz - İlke Haber Ajansı",
      "source": "İlke Haber Ajansı",
@@ -27,11 +32,6 @@
      "titre": "Kepler Confirms Iran’s Blockade-Busting Exports - WANA News Agency",
      "source": "WANA News Agency",
      "date": "Fri, 25 Dec 2026 19:26:02 GMT"
-    },
-    {
-     "titre": "Iran Pursues Oil Routes Beyond Naval Blockade - Oz Arab Media",
-     "source": "Oz Arab Media",
-     "date": "Fri, 25 Dec 2026 19:00:31 GMT"
     }
    ],
    "source": "Google News"
@@ -39,13 +39,13 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.85,
+   "pic_couverture": 0.64,
    "reference": "7 j",
-   "titres_6h": 8,
-   "titres_24h": 57,
-   "escalade": 6,
+   "titres_6h": 6,
+   "titres_24h": 56,
+   "escalade": 5,
    "apaisement": 4,
-   "ton": 0.08,
+   "ton": 0.05,
    "sens_probable": 0,
    "titres": [
     {
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.12,
+   "pic_couverture": 1.18,
    "reference": "7 j",
-   "titres_6h": 38,
-   "titres_24h": 90,
-   "escalade": 44,
+   "titres_6h": 40,
+   "titres_24h": 92,
+   "escalade": 42,
    "apaisement": 37,
-   "ton": 0.1,
+   "ton": 0.07,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Russia, Ukraine swap accusations over Christmas ceasefire - CBC",
-     "source": "CBC",
-     "date": "Fri, 25 Dec 2026 21:23:47 GMT"
+     "titre": "Ukrainian mother determined to keep Christmas spirit alive despite war with Russia: \"They can't break us\" - CBS News",
+     "source": "CBS News",
+     "date": "Fri, 25 Dec 2026 22:35:34 GMT"
     },
     {
-     "titre": "Finland Says Missile It Shot Down Dec. 23 Was Likely Russian - Bloomberg.com",
-     "source": "Bloomberg.com",
-     "date": "Fri, 25 Dec 2026 21:22:51 GMT"
+     "titre": "DW News. . Ukrainians took to the streets of Kyiv in traditional costumes to celebrate Christmas during a US-brokered ceasefire with Russia. The 48-hour truce was largely a success, despite reported violations by both sides. #dwnews - Facebook",
+     "source": "Facebook",
+     "date": "Fri, 25 Dec 2026 22:30:25 GMT"
     },
     {
-     "titre": "Russia-Ukraine Christmas ceasefire expires - Anadolu Ajansı",
-     "source": "Anadolu Ajansı",
-     "date": "Fri, 25 Dec 2026 21:19:40 GMT"
+     "titre": "Russia launches ballistic missiles at Kyiv shortly after Christmas ceasefire ends - The Kyiv Independent",
+     "source": "The Kyiv Independent",
+     "date": "Fri, 25 Dec 2026 22:21:48 GMT"
     },
     {
-     "titre": "Russia-Ukraine Christmas truce ends despite requests for an extension - NBC News",
-     "source": "NBC News",
-     "date": "Fri, 25 Dec 2026 21:07:19 GMT"
+     "titre": "Christmas truce between Russia and Ukraine comes to end - AFP.com",
+     "source": "AFP.com",
+     "date": "Fri, 25 Dec 2026 22:04:12 GMT"
     }
    ],
    "source": "Google News"
@@ -113,15 +113,15 @@
    "reference": "7 j",
    "titres_6h": 11,
    "titres_24h": 56,
-   "escalade": 10,
-   "apaisement": 5,
-   "ton": 0.14,
+   "escalade": 12,
+   "apaisement": 4,
+   "ton": 0.24,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "| Kyabram Free Press - Kyabram Free Press",
-     "source": "Kyabram Free Press",
-     "date": "Fri, 25 Dec 2026 21:41:45 GMT"
+     "titre": "Vladimir Putin responds to Burnham after being confronted over illegal Ukraine invasion - The Mirror",
+     "source": "The Mirror",
+     "date": "Fri, 25 Dec 2026 21:29:00 GMT"
     },
     {
      "titre": "Putin criticises Burnham’s ‘inappropriate’ G20 Ukraine intervention - LBC",
@@ -144,15 +144,36 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 0.8,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
+   "titres_6h": 18,
+   "titres_24h": 97,
+   "escalade": 8,
    "apaisement": 0,
-   "ton": 0.0,
+   "ton": 0.15,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Six Days Left: Can Bitcoin Still Hit Bernstein’s $125,000 Target? - CryptoRank",
+     "source": "CryptoRank",
+     "date": "Fri, 25 Dec 2026 22:37:35 GMT"
+    },
+    {
+     "titre": "Why Did Bitwise's Dogecoin ETF Fail? SEC Filings Reveal the Numbers - CryptoRank",
+     "source": "CryptoRank",
+     "date": "Fri, 25 Dec 2026 20:58:15 GMT"
+    },
+    {
+     "titre": "Bitcoin ETF Outflows, Prediction Market Boom Among Five Crypto Shifts for 2026 - bloomingbit",
+     "source": "bloomingbit",
+     "date": "Fri, 25 Dec 2026 20:52:45 GMT"
+    },
+    {
+     "titre": "This Oil ETF Crushed Nvidia and Bitcoin in 2026. What Could Go Wrong in 2027? - Benzinga",
+     "source": "Benzinga",
+     "date": "Fri, 25 Dec 2026 20:22:55 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "AUDUSD": {
@@ -168,6 +189,11 @@
    "sens_probable": 0,
    "titres": [
     {
+     "titre": "China, Russia and Iran Deepen Their Foothold in Nicaragua Ahead of New U.S. Tariffs, Analysis Warns - Latin Times",
+     "source": "Latin Times",
+     "date": "Fri, 25 Dec 2026 22:24:35 GMT"
+    },
+    {
      "titre": "What Has Trump’s Trade War Ever Done For Us? - Foreign Policy",
      "source": "Foreign Policy",
      "date": "Fri, 25 Dec 2026 20:55:05 GMT"
@@ -181,11 +207,6 @@
      "titre": "US, China extend trade truce by six months amid fresh chip tensions - Profit by Pakistan Today",
      "source": "Profit by Pakistan Today",
      "date": "Fri, 25 Dec 2026 17:49:01 GMT"
-    },
-    {
-     "titre": "China threatens supply chain chaos over US chip export restrictions - www.mojkraj.hr",
-     "source": "www.mojkraj.hr",
-     "date": "Fri, 25 Dec 2026 17:21:08 GMT"
     }
    ],
    "source": "Google News"
@@ -193,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797633658036,
-    "c6": 11
-   },
    {
     "t": 1797636369473,
     "c6": 8
@@ -1148,13 +1165,13 @@
    {
     "t": 1798236661514,
     "c6": 6
+   },
+   {
+    "t": 1798239359192,
+    "c6": 7
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797633658036,
-    "c6": 4
-   },
    {
     "t": 1797636369473,
     "c6": 2
@@ -2106,13 +2123,13 @@
    {
     "t": 1798236661514,
     "c6": 8
+   },
+   {
+    "t": 1798239359192,
+    "c6": 6
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797633658036,
-    "c6": 36
-   },
    {
     "t": 1797636369473,
     "c6": 36
@@ -3064,13 +3081,13 @@
    {
     "t": 1798236661514,
     "c6": 38
+   },
+   {
+    "t": 1798239359192,
+    "c6": 40
    }
   ],
   "GER40": [
-   {
-    "t": 1797633658036,
-    "c6": 16
-   },
    {
     "t": 1797636369473,
     "c6": 15
@@ -4021,15 +4038,15 @@
    },
    {
     "t": 1798236661514,
+    "c6": 11
+   },
+   {
+    "t": 1798239359192,
     "c6": 11
    }
   ],
   "BTCUSD": [
    {
-    "t": 1797633658036,
-    "c6": 25
-   },
-   {
     "t": 1797636369473,
     "c6": 25
    },
@@ -4980,13 +4997,13 @@
    {
     "t": 1798236661514,
     "c6": 0
+   },
+   {
+    "t": 1798239359192,
+    "c6": 18
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797633658036,
-    "c6": 4
-   },
    {
     "t": 1797636369473,
     "c6": 7
@@ -5937,6 +5954,10 @@
    },
    {
     "t": 1798236661514,
+    "c6": 6
+   },
+   {
+    "t": 1798239359192,
     "c6": 6
    }
   ]
