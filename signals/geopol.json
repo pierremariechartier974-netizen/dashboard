@@ -1,5 +1,5 @@
 {
- "le": 1798226801584,
+ "le": 1798229502759,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
@@ -8,11 +8,16 @@
    "reference": "7 j",
    "titres_6h": 8,
    "titres_24h": 63,
-   "escalade": 11,
-   "apaisement": 1,
+   "escalade": 13,
+   "apaisement": 2,
    "ton": 0.31,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Kepler Confirms Iran’s Blockade-Busting Exports - WANA News Agency",
+     "source": "WANA News Agency",
+     "date": "Fri, 25 Dec 2026 19:26:02 GMT"
+    },
     {
      "titre": "Iran Pursues Oil Routes Beyond Naval Blockade - Oz Arab Media",
      "source": "Oz Arab Media",
@@ -27,11 +32,6 @@
      "titre": "‘Cuba has the right to build its own society and to help others’ - The Militant",
      "source": "The Militant",
      "date": "Fri, 25 Dec 2026 17:09:46 GMT"
-    },
-    {
-     "titre": "BNP activist killed in crude bomb attack during AL procession - Jagonews24",
-     "source": "Jagonews24",
-     "date": "Fri, 25 Dec 2026 15:46:18 GMT"
     }
    ],
    "source": "Google News"
@@ -39,18 +39,18 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.29,
+   "pic_couverture": 1.07,
    "reference": "7 j",
-   "titres_6h": 12,
+   "titres_6h": 10,
    "titres_24h": 55,
-   "escalade": 8,
-   "apaisement": 6,
+   "escalade": 7,
+   "apaisement": 5,
    "ton": 0.08,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Wars, Trump’s declining power and Europe’s discontent: The world in 2026 - WAtoday",
-     "source": "WAtoday",
+     "titre": "Wars, Trump’s declining power and Europe’s discontent: The world in 2026 - The Age",
+     "source": "The Age",
      "date": "Fri, 25 Dec 2026 18:00:00 GMT"
     },
     {
@@ -74,15 +74,25 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.4,
+   "pic_couverture": 1.28,
    "reference": "7 j",
-   "titres_6h": 47,
+   "titres_6h": 43,
    "titres_24h": 87,
-   "escalade": 38,
-   "apaisement": 43,
-   "ton": -0.07,
+   "escalade": 40,
+   "apaisement": 41,
+   "ton": -0.01,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Ukraine war, latest news. The drone shot down in Finland was Russian. The ceasefire between Moscow and Kyiv ends at 10 pm - Il Sole 24 ORE",
+     "source": "Il Sole 24 ORE",
+     "date": "Fri, 25 Dec 2026 20:03:18 GMT"
+    },
+    {
+     "titre": "Ukraine ceasefire gives six-year-old boy first glimpse of Christmas magic - Latest news from Azerbaijan",
+     "source": "Latest news from Azerbaijan",
+     "date": "Fri, 25 Dec 2026 19:28:36 GMT"
+    },
     {
      "titre": "Russian attacks kill two in Ukraine as Moscow and Kyiv trade ceasefire accusations - Nacionale",
      "source": "Nacionale",
@@ -92,16 +102,6 @@
      "titre": "Christmas Truce Holds for 24 Hours, US European Command Says - Kyiv Post",
      "source": "Kyiv Post",
      "date": "Fri, 25 Dec 2026 18:52:17 GMT"
-    },
-    {
-     "titre": "Russia, Ukraine trade blame over Christmas cease-fire violations | Daily Sabah - Daily Sabah",
-     "source": "Daily Sabah",
-     "date": "Fri, 25 Dec 2026 18:50:00 GMT"
-    },
-    {
-     "titre": "Finland says downed object 'highly likely' Russian missile - France 24",
-     "source": "France 24",
-     "date": "Fri, 25 Dec 2026 18:41:40 GMT"
     }
    ],
    "source": "Google News"
@@ -109,34 +109,34 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 1.34,
+   "pic_couverture": 1.52,
    "reference": "7 j",
-   "titres_6h": 15,
-   "titres_24h": 57,
-   "escalade": 12,
-   "apaisement": 8,
+   "titres_6h": 17,
+   "titres_24h": 56,
+   "escalade": 11,
+   "apaisement": 7,
    "ton": 0.1,
    "sens_probable": 0,
    "titres": [
     {
+     "titre": "Pope Leo XIV highlights plight of children in Ukraine, Gaza and Sudan in Christmas Day address - The Eastleigh Voice",
+     "source": "The Eastleigh Voice",
+     "date": "Fri, 25 Dec 2026 20:00:32 GMT"
+    },
+    {
+     "titre": "Energy Importers Spend 911 Trillion Won More on Fuel This Year - 파이낸셜뉴스",
+     "source": "파이낸셜뉴스",
+     "date": "Fri, 25 Dec 2026 19:05:42 GMT"
+    },
+    {
+     "titre": "PERSPECTIVE: Iran War Risks Fracturing Saudi-Russia Oil Pact: Bousso - EnergyNow.com",
+     "source": "EnergyNow.com",
+     "date": "Fri, 25 Dec 2026 18:59:53 GMT"
+    },
+    {
      "titre": "Russia Reports 1.7 Million Military Losses as Recruitment Slows - cwibc.co.id",
      "source": "cwibc.co.id",
      "date": "Fri, 25 Dec 2026 18:54:00 GMT"
-    },
-    {
-     "titre": "Russia’s Full-Scale War Has Damaged Nearly 5,000 Kyiv Residential Buildings Since 2022 - UNITED24 Media",
-     "source": "UNITED24 Media",
-     "date": "Fri, 25 Dec 2026 17:47:39 GMT"
-    },
-    {
-     "titre": "Germany is quietly preparing for possible war but keeping citizens in the dark – Media - RBC-Ukraine",
-     "source": "RBC-Ukraine",
-     "date": "Fri, 25 Dec 2026 17:15:00 GMT"
-    },
-    {
-     "titre": "‘Cuba has the right to build its own society and to help others’ - The Militant",
-     "source": "The Militant",
-     "date": "Fri, 25 Dec 2026 17:09:46 GMT"
     }
    ],
    "source": "Google News"
@@ -144,34 +144,34 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.06,
+   "pic_couverture": 1.25,
    "reference": "7 j",
-   "titres_6h": 24,
+   "titres_6h": 28,
    "titres_24h": 96,
    "escalade": 8,
    "apaisement": 0,
-   "ton": 0.14,
+   "ton": 0.13,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Bitcoin price today: BTC USD reclaims $50,000 as BlackRock-Fidelity ETF inflows hit $281 million and short - The Economic Times",
+     "source": "The Economic Times",
+     "date": "Fri, 25 Dec 2026 20:05:59 GMT"
+    },
+    {
+     "titre": "Bitcoin 2027 Outlook: Five Forces That Could Decide BTC’s Next Move - Cryptonews.net",
+     "source": "Cryptonews.net",
+     "date": "Fri, 25 Dec 2026 20:05:23 GMT"
+    },
+    {
+     "titre": "Two-Thirds of US Crypto ETFs Earn Too Little to Break Even - Yahoo Finance",
+     "source": "Yahoo Finance",
+     "date": "Fri, 25 Dec 2026 19:37:00 GMT"
+    },
     {
      "titre": "Crypto's 12 biggest stories of 2026: From bitcoin's bear market to Strategy's BTC sales, tokenized stocks and the $6.3 billion Binance hack - The Block",
      "source": "The Block",
      "date": "Fri, 25 Dec 2026 19:01:00 GMT"
-    },
-    {
-     "titre": "Bitcoin's Wall Street Takeover Tests Its 'Decentralization' Identity… Institutional Holdings Hit Record High - BigGo Finance",
-     "source": "BigGo Finance",
-     "date": "Fri, 25 Dec 2026 18:55:00 GMT"
-    },
-    {
-     "titre": "Bitcoin’s Move Into Wall Street Puts Decentralized Ethos to the Test - bloomingbit",
-     "source": "bloomingbit",
-     "date": "Fri, 25 Dec 2026 18:39:00 GMT"
-    },
-    {
-     "titre": "Why Is Bitcoin Going Up? ETF Outflows Hit $6.5B - Bitcoin Foundation",
-     "source": "Bitcoin Foundation",
-     "date": "Fri, 25 Dec 2026 18:08:56 GMT"
     }
    ],
    "source": "Google News"
@@ -179,15 +179,20 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.68,
+   "pic_couverture": 0.61,
    "reference": "7 j",
-   "titres_6h": 10,
-   "titres_24h": 66,
+   "titres_6h": 9,
+   "titres_24h": 61,
    "escalade": 24,
    "apaisement": 5,
-   "ton": 0.61,
+   "ton": 0.59,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Iran thanks China for support amid US sanctions - samaa tv",
+     "source": "samaa tv",
+     "date": "Fri, 25 Dec 2026 18:57:33 GMT"
+    },
     {
      "titre": "China threatens supply chain chaos over US chip export restrictions - www.mojkraj.hr",
      "source": "www.mojkraj.hr",
@@ -199,14 +204,9 @@
      "date": "Fri, 25 Dec 2026 16:34:41 GMT"
     },
     {
-     "titre": "China Warns of Global Economic Chaos Over Trump’s AI Chip Bill. Is Another Trade War Coming? - Open Magazine",
-     "source": "Open Magazine",
-     "date": "Fri, 25 Dec 2026 15:08:53 GMT"
-    },
-    {
-     "titre": "China urges Trump to block US chip bill, warns of 'resolute' countermeasures - ET Enterprise AI",
-     "source": "ET Enterprise AI",
-     "date": "Fri, 25 Dec 2026 14:34:23 GMT"
+     "titre": "Trump says he will sign bill curbing China's access to US AI chips - Newswav",
+     "source": "Newswav",
+     "date": "Fri, 25 Dec 2026 15:56:09 GMT"
     }
    ],
    "source": "Google News"
@@ -214,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797622590495,
-    "c6": 14
-   },
    {
     "t": 1797625280094,
     "c6": 14
@@ -1173,13 +1169,13 @@
    {
     "t": 1798226801584,
     "c6": 8
+   },
+   {
+    "t": 1798229502759,
+    "c6": 8
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797622590495,
-    "c6": 8
-   },
    {
     "t": 1797625280094,
     "c6": 0
@@ -2135,13 +2131,13 @@
    {
     "t": 1798226801584,
     "c6": 12
+   },
+   {
+    "t": 1798229502759,
+    "c6": 10
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797622590495,
-    "c6": 45
-   },
    {
     "t": 1797625280094,
     "c6": 47
@@ -3097,14 +3093,14 @@
    {
     "t": 1798226801584,
     "c6": 47
+   },
+   {
+    "t": 1798229502759,
+    "c6": 43
    }
   ],
   "GER40": [
    {
-    "t": 1797622590495,
-    "c6": 18
-   },
-   {
     "t": 1797625280094,
     "c6": 21
    },
@@ -4059,14 +4055,14 @@
    {
     "t": 1798226801584,
     "c6": 15
+   },
+   {
+    "t": 1798229502759,
+    "c6": 17
    }
   ],
   "BTCUSD": [
    {
-    "t": 1797622590495,
-    "c6": 43
-   },
-   {
     "t": 1797625280094,
     "c6": 40
    },
@@ -5021,13 +5017,13 @@
    {
     "t": 1798226801584,
     "c6": 24
+   },
+   {
+    "t": 1798229502759,
+    "c6": 28
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797622590495,
-    "c6": 6
-   },
    {
     "t": 1797625280094,
     "c6": 0
@@ -5983,6 +5979,10 @@
    {
     "t": 1798226801584,
     "c6": 10
+   },
+   {
+    "t": 1798229502759,
+    "c6": 9
    }
   ]
  }
