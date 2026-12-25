@@ -1,16 +1,16 @@
 {
- "le": 1798162921539,
+ "le": 1798165602654,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.71,
+   "pic_couverture": 0.47,
    "reference": "7 j",
-   "titres_6h": 12,
+   "titres_6h": 8,
    "titres_24h": 97,
-   "escalade": 23,
-   "apaisement": 6,
-   "ton": 0.42,
+   "escalade": 21,
+   "apaisement": 5,
+   "ton": 0.38,
    "sens_probable": 0,
    "titres": [
     {
@@ -24,14 +24,14 @@
      "date": "Thu, 24 Dec 2026 23:12:08 GMT"
     },
     {
+     "titre": "Beyond Hormuz The Chokepoints Still Holding Global Energy Hostage - Crude Oil Prices Today | OilPrice.com",
+     "source": "Crude Oil Prices Today | OilPrice.com",
+     "date": "Thu, 24 Dec 2026 22:00:00 GMT"
+    },
+    {
      "titre": "Iran says 2 more oil tankers caught fire after striking naval mines in Strait of Hormuz - Anadolu Ajansı",
      "source": "Anadolu Ajansı",
      "date": "Thu, 24 Dec 2026 21:58:02 GMT"
-    },
-    {
-     "titre": "Why are tensions high between the US and Cuba right now? - BBC",
-     "source": "BBC",
-     "date": "Thu, 24 Dec 2026 21:56:13 GMT"
     }
    ],
    "source": "Google News"
@@ -44,29 +44,29 @@
    "titres_6h": 9,
    "titres_24h": 61,
    "escalade": 10,
-   "apaisement": 5,
-   "ton": 0.2,
+   "apaisement": 4,
+   "ton": 0.24,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Argentina’s Milei bets on Trump ties to ‘recover’ Falklands from UK - South China Morning Post",
+     "source": "South China Morning Post",
+     "date": "Fri, 25 Dec 2026 02:07:42 GMT"
+    },
+    {
+     "titre": "How the wars of 2026 are reshaping China’s military strategy for the year ahead - South China Morning Post",
+     "source": "South China Morning Post",
+     "date": "Fri, 25 Dec 2026 02:00:12 GMT"
+    },
     {
      "titre": "Tamil Nadu Invites Bids for 60,000 Gold Coins and Silk Sarees Under Annan Seer Scheme - LiveChennai",
      "source": "LiveChennai",
      "date": "Fri, 25 Dec 2026 00:27:47 GMT"
     },
     {
-     "titre": "Buncrana's gifts at Christmas - Bracelet gold charms, bikes, dolls and a fountain pen for a poet - Derry Journal",
-     "source": "Derry Journal",
-     "date": "Fri, 25 Dec 2026 00:00:00 GMT"
-    },
-    {
-     "titre": "Under a soaring Christmas tree decorated in red and gold, many Palestinians said they felt a renewed sense of hope that the worst fighting in Gaza is over after years of war. https://tinyurl.com/33vp37tw - Facebook",
-     "source": "Facebook",
-     "date": "Thu, 24 Dec 2026 23:48:08 GMT"
-    },
-    {
-     "titre": "Pope warns of Cold War era tensions in Christmas peace plea - The Independent",
-     "source": "The Independent",
-     "date": "Thu, 24 Dec 2026 22:49:00 GMT"
+     "titre": "The War Wagon 4K UHD Review: An Entertaining Heist Film Set in the Old West - Cinema Sentries",
+     "source": "Cinema Sentries",
+     "date": "Fri, 25 Dec 2026 00:27:28 GMT"
     }
    ],
    "source": "Google News"
@@ -74,19 +74,24 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.67,
+   "pic_couverture": 0.7,
    "reference": "7 j",
-   "titres_6h": 23,
-   "titres_24h": 85,
-   "escalade": 18,
-   "apaisement": 49,
-   "ton": -0.48,
+   "titres_6h": 24,
+   "titres_24h": 86,
+   "escalade": 16,
+   "apaisement": 44,
+   "ton": -0.47,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Russia bars 15 Japanese from entry indefinitely over Japan sanctions - Japan Wire by Kyodo News",
-     "source": "Japan Wire by Kyodo News",
-     "date": "Fri, 25 Dec 2026 01:15:47 GMT"
+     "titre": "Egypt welcomes U.S. President’s announcement of ceasefire between Russia and Ukraine - Egypt Today",
+     "source": "Egypt Today",
+     "date": "Fri, 25 Dec 2026 02:03:00 GMT"
+    },
+    {
+     "titre": "Ukraine war briefing: Russia has received ‘no other’ truce requests, Putin says, as first ceasefire appears to hold - The Guardian",
+     "source": "The Guardian",
+     "date": "Fri, 25 Dec 2026 01:48:00 GMT"
     },
     {
      "titre": "Ukrainian front-line soldiers welcome holiday ceasefire as brief respite - The Jerusalem Post",
@@ -97,11 +102,6 @@
      "titre": "Christmas ceasefire brings brief pause to Ukraine War - NBC News",
      "source": "NBC News",
      "date": "Fri, 25 Dec 2026 00:17:29 GMT"
-    },
-    {
-     "titre": "Temporary Christmas ceasefire in effect for Ukraine, Russia - WSMV",
-     "source": "WSMV",
-     "date": "Fri, 25 Dec 2026 00:03:00 GMT"
     }
    ],
    "source": "Google News"
@@ -109,13 +109,13 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.8,
+   "pic_couverture": 0.7,
    "reference": "7 j",
-   "titres_6h": 9,
+   "titres_6h": 8,
    "titres_24h": 59,
    "escalade": 10,
-   "apaisement": 8,
-   "ton": 0.08,
+   "apaisement": 7,
+   "ton": 0.12,
    "sens_probable": 0,
    "titres": [
     {
@@ -144,15 +144,25 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.01,
+   "pic_couverture": 0.97,
    "reference": "7 j",
-   "titres_6h": 24,
-   "titres_24h": 97,
-   "escalade": 12,
-   "apaisement": 1,
-   "ton": 0.19,
+   "titres_6h": 23,
+   "titres_24h": 99,
+   "escalade": 10,
+   "apaisement": 2,
+   "ton": 0.14,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "From 2027, US crypto sellers must tell brokers which coins they sell - Cryptopolitan",
+     "source": "Cryptopolitan",
+     "date": "Fri, 25 Dec 2026 02:02:04 GMT"
+    },
+    {
+     "titre": "Asia's tokenization push gains momentum in 2026 as Singapore and Hong Kong lead the way - The Block",
+     "source": "The Block",
+     "date": "Fri, 25 Dec 2026 02:01:00 GMT"
+    },
     {
      "titre": "Israel Sanctions 53 Crypto Wallets Linked to Iran and Its Proxies - bloomingbit",
      "source": "bloomingbit",
@@ -162,16 +172,6 @@
      "titre": "21Shares to liquidate six US-listed crypto ETFs - grafa.com",
      "source": "grafa.com",
      "date": "Fri, 25 Dec 2026 01:22:04 GMT"
-    },
-    {
-     "titre": "Texas city near Houston is eyeing a ban on Bitcoin ATMs as scams skyrocket - Chron",
-     "source": "Chron",
-     "date": "Fri, 25 Dec 2026 00:41:12 GMT"
-    },
-    {
-     "titre": "Year-end bitcoin slide hands holders losses they can still harvest - Cryptopolitan",
-     "source": "Cryptopolitan",
-     "date": "Fri, 25 Dec 2026 00:20:57 GMT"
     }
    ],
    "source": "Google News"
@@ -179,15 +179,20 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.93,
+   "pic_couverture": 0.78,
    "reference": "7 j",
-   "titres_6h": 13,
-   "titres_24h": 85,
+   "titres_6h": 11,
+   "titres_24h": 86,
    "escalade": 18,
    "apaisement": 12,
    "ton": 0.21,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "US, China Extend Trade Truce Amid Chip Ban Clash - The Avenue Mail",
+     "source": "The Avenue Mail",
+     "date": "Fri, 25 Dec 2026 02:00:07 GMT"
+    },
     {
      "titre": "US, China extend trade truce to keep tariffs lower - WUSA9",
      "source": "WUSA9",
@@ -202,11 +207,6 @@
      "titre": "Trump To Sign Bill Tightening AI Chip Exports To China Despite Trade War Fears - - TVC News",
      "source": "TVC News",
      "date": "Fri, 25 Dec 2026 00:46:00 GMT"
-    },
-    {
-     "titre": "Trump caves to Congress, vows to sign China chip crackdown despite trade war fears - New York Post",
-     "source": "New York Post",
-     "date": "Thu, 24 Dec 2026 22:48:19 GMT"
     }
    ],
    "source": "Google News"
@@ -214,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797560794156,
-    "c6": 15
-   },
    {
     "t": 1797561607968,
     "c6": 14
@@ -1173,13 +1169,13 @@
    {
     "t": 1798162921539,
     "c6": 12
+   },
+   {
+    "t": 1798165602654,
+    "c6": 8
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797560794156,
-    "c6": 8
-   },
    {
     "t": 1797561607968,
     "c6": 9
@@ -2135,13 +2131,13 @@
    {
     "t": 1798162921539,
     "c6": 9
+   },
+   {
+    "t": 1798165602654,
+    "c6": 9
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797560794156,
-    "c6": 26
-   },
    {
     "t": 1797561607968,
     "c6": 26
@@ -3097,13 +3093,13 @@
    {
     "t": 1798162921539,
     "c6": 23
+   },
+   {
+    "t": 1798165602654,
+    "c6": 24
    }
   ],
   "GER40": [
-   {
-    "t": 1797560794156,
-    "c6": 3
-   },
    {
     "t": 1797561607968,
     "c6": 4
@@ -4059,13 +4055,13 @@
    {
     "t": 1798162921539,
     "c6": 9
+   },
+   {
+    "t": 1798165602654,
+    "c6": 8
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797560794156,
-    "c6": 31
-   },
    {
     "t": 1797561607968,
     "c6": 29
@@ -5021,13 +5017,13 @@
    {
     "t": 1798162921539,
     "c6": 24
+   },
+   {
+    "t": 1798165602654,
+    "c6": 23
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797560794156,
-    "c6": 9
-   },
    {
     "t": 1797561607968,
     "c6": 9
@@ -5983,6 +5979,10 @@
    {
     "t": 1798162921539,
     "c6": 13
+   },
+   {
+    "t": 1798165602654,
+    "c6": 11
    }
   ]
  }
