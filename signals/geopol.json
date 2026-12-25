@@ -1,223 +1,93 @@
 {
- "le": 1798168298464,
+ "le": 1798170999723,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.3,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 5,
-   "titres_24h": 97,
-   "escalade": 18,
-   "apaisement": 5,
-   "ton": 0.33,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Trump: 'We control Iran oil, Hormuz'; war nears ‘tremendous victory’ — How Iran uses Iraq’s name to secretly sell oil - Gulf News",
-     "source": "Gulf News",
-     "date": "Fri, 25 Dec 2026 00:56:18 GMT"
-    },
-    {
-     "titre": "IRGC Navy claims 3 oil tankers suffered after 'striking naval mines' in Hormuz - Gulf News",
-     "source": "Gulf News",
-     "date": "Thu, 24 Dec 2026 23:12:08 GMT"
-    },
-    {
-     "titre": "Iran says 2 more oil tankers caught fire after striking naval mines in Strait of Hormuz - Anadolu Ajansı",
-     "source": "Anadolu Ajansı",
-     "date": "Thu, 24 Dec 2026 22:03:51 GMT"
-    },
-    {
-     "titre": "Beyond Hormuz The Chokepoints Still Holding Global Energy Hostage - Crude Oil Prices Today | OilPrice.com",
-     "source": "Crude Oil Prices Today | OilPrice.com",
-     "date": "Thu, 24 Dec 2026 22:00:00 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.33,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 12,
-   "titres_24h": 61,
-   "escalade": 10,
-   "apaisement": 5,
-   "ton": 0.2,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Trump Tariffs: US President Announces 100% Coal Import Duty - NDTV Profit",
-     "source": "NDTV Profit",
-     "date": "Fri, 25 Dec 2026 02:56:27 GMT"
-    },
-    {
-     "titre": "Gold Rate Today, December 25: Check 18, 22 and 24 carat gold prices in Chennai, Mumbai, Delhi, Kolkata and other cities - The Indian Express",
-     "source": "The Indian Express",
-     "date": "Fri, 25 Dec 2026 02:44:33 GMT"
-    },
-    {
-     "titre": "Pope Leo warns of Cold War-like global tensions in Christmas Eve appeal for compassion - The Vibes",
-     "source": "The Vibes",
-     "date": "Fri, 25 Dec 2026 02:28:00 GMT"
-    },
-    {
-     "titre": "Argentina’s Milei bets on Trump ties to ‘recover’ Falklands from UK - South China Morning Post",
-     "source": "South China Morning Post",
-     "date": "Fri, 25 Dec 2026 02:07:42 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.7,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 24,
-   "titres_24h": 87,
-   "escalade": 16,
-   "apaisement": 40,
-   "ton": -0.44,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Russia-Ukraine Cease-Fire Mostly Holding As Kremlin Rebuffs Calls For Extension - Radio Free Europe/Radio Liberty",
-     "source": "Radio Free Europe/Radio Liberty",
-     "date": "Fri, 25 Dec 2026 02:47:05 GMT"
-    },
-    {
-     "titre": "Egypt welcomes U.S. President’s announcement of ceasefire between Russia and Ukraine - Egypt Today",
-     "source": "Egypt Today",
-     "date": "Fri, 25 Dec 2026 02:03:00 GMT"
-    },
-    {
-     "titre": "RAW: FL: TRUMP UKRAINE RUSSIA CEASEFIRE - Local 3 News",
-     "source": "Local 3 News",
-     "date": "Fri, 25 Dec 2026 01:53:15 GMT"
-    },
-    {
-     "titre": "Ukraine war briefing: Russia has received ‘no other’ truce requests, Putin says, as first ceasefire appears to hold - The Guardian",
-     "source": "The Guardian",
-     "date": "Fri, 25 Dec 2026 01:48:00 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.52,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 6,
-   "titres_24h": 58,
-   "escalade": 10,
-   "apaisement": 7,
-   "ton": 0.12,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Egypt welcomes U.S. President’s announcement of ceasefire between Russia and Ukraine - Egypt Today",
-     "source": "Egypt Today",
-     "date": "Fri, 25 Dec 2026 02:03:00 GMT"
-    },
-    {
-     "titre": "Russia and Ukraine accuse each other of violating Christmas ceasefire - WGN-TV",
-     "source": "WGN-TV",
-     "date": "Thu, 24 Dec 2026 23:03:04 GMT"
-    },
-    {
-     "titre": "Russia expands entry ban list in response to EU sanctions, imposes entry ban over Japan's sanctions - 巴士的報",
-     "source": "巴士的報",
-     "date": "Thu, 24 Dec 2026 22:34:00 GMT"
-    },
-    {
-     "titre": "UKRAINE-CRISIS/ATTACK-KYIV-ICRC - San Mateo Daily Journal",
-     "source": "San Mateo Daily Journal",
-     "date": "Thu, 24 Dec 2026 22:17:11 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.8,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 19,
-   "titres_24h": 98,
-   "escalade": 7,
-   "apaisement": 2,
-   "ton": 0.1,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Bitcoin ETFs Reverse Course With Fresh Inflows: Is BTC Finally Finding Support? - CryptoRank",
-     "source": "CryptoRank",
-     "date": "Fri, 25 Dec 2026 03:08:39 GMT"
-    },
-    {
-     "titre": "From 2027, US crypto sellers must tell brokers which coins they sell - Cryptopolitan",
-     "source": "Cryptopolitan",
-     "date": "Fri, 25 Dec 2026 02:02:04 GMT"
-    },
-    {
-     "titre": "Asia's tokenization push gains momentum in 2026 as Singapore and Hong Kong lead the way - The Block",
-     "source": "The Block",
-     "date": "Fri, 25 Dec 2026 02:01:00 GMT"
-    },
-    {
-     "titre": "Israel Sanctions 53 Crypto Wallets Linked to Iran and Its Proxies - bloomingbit",
-     "source": "bloomingbit",
-     "date": "Fri, 25 Dec 2026 01:32:04 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.71,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 10,
-   "titres_24h": 86,
-   "escalade": 20,
-   "apaisement": 12,
-   "ton": 0.25,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Trump, China agree to pause trade war for another 6 months - Yahoo",
-     "source": "Yahoo",
-     "date": "Fri, 25 Dec 2026 02:04:00 GMT"
-    },
-    {
-     "titre": "US, China Extend Trade Truce Amid Chip Ban Clash - The Avenue Mail",
-     "source": "The Avenue Mail",
-     "date": "Fri, 25 Dec 2026 02:00:07 GMT"
-    },
-    {
-     "titre": "US, China extend trade truce to keep tariffs lower - Yahoo",
-     "source": "Yahoo",
-     "date": "Fri, 25 Dec 2026 01:13:00 GMT"
-    },
-    {
-     "titre": "US and China extend trade truce to July 10, 2027 - Daily Voice Of Asia",
-     "source": "Daily Voice Of Asia",
-     "date": "Fri, 25 Dec 2026 01:04:33 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   }
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797564098459,
-    "c6": 12
-   },
    {
     "t": 1797566776002,
     "c6": 9
@@ -1173,13 +1043,13 @@
    {
     "t": 1798168298464,
     "c6": 5
+   },
+   {
+    "t": 1798170999723,
+    "c6": 0
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797564098459,
-    "c6": 9
-   },
    {
     "t": 1797566776002,
     "c6": 5
@@ -2135,13 +2005,13 @@
    {
     "t": 1798168298464,
     "c6": 12
+   },
+   {
+    "t": 1798170999723,
+    "c6": 0
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797564098459,
-    "c6": 21
-   },
    {
     "t": 1797566776002,
     "c6": 18
@@ -3097,13 +2967,13 @@
    {
     "t": 1798168298464,
     "c6": 24
+   },
+   {
+    "t": 1798170999723,
+    "c6": 0
    }
   ],
   "GER40": [
-   {
-    "t": 1797564098459,
-    "c6": 5
-   },
    {
     "t": 1797566776002,
     "c6": 4
@@ -4059,13 +3929,13 @@
    {
     "t": 1798168298464,
     "c6": 6
+   },
+   {
+    "t": 1798170999723,
+    "c6": 0
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797564098459,
-    "c6": 29
-   },
    {
     "t": 1797566776002,
     "c6": 25
@@ -5021,13 +4891,13 @@
    {
     "t": 1798168298464,
     "c6": 19
+   },
+   {
+    "t": 1798170999723,
+    "c6": 0
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797564098459,
-    "c6": 10
-   },
    {
     "t": 1797566776002,
     "c6": 10
@@ -5983,6 +5853,10 @@
    {
     "t": 1798168298464,
     "c6": 10
+   },
+   {
+    "t": 1798170999723,
+    "c6": 0
    }
   ]
  }
