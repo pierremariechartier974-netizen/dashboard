@@ -1,16 +1,16 @@
 {
- "le": 1798155752145,
+ "le": 1798158385976,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.83,
+   "pic_couverture": 0.71,
    "reference": "7 j",
-   "titres_6h": 14,
+   "titres_6h": 12,
    "titres_24h": 97,
    "escalade": 24,
    "apaisement": 6,
-   "ton": 0.38,
+   "ton": 0.43,
    "sens_probable": 0,
    "titres": [
     {
@@ -29,9 +29,9 @@
      "date": "Thu, 24 Dec 2026 21:56:13 GMT"
     },
     {
-     "titre": "'IRGC is lying': Scott Bessent junks Iran's claims of oil tankers hitting mines in Strait... - Moneycontrol.com",
-     "source": "Moneycontrol.com",
-     "date": "Thu, 24 Dec 2026 20:45:47 GMT"
+     "titre": "TEMPORARY DEAL - US Eases Russia Oil Sanctions to Tame Price Surge, Riling European Allies - EnergyNow",
+     "source": "EnergyNow",
+     "date": "Thu, 24 Dec 2026 20:52:46 GMT"
     }
    ],
    "source": "Google News"
@@ -39,15 +39,25 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.13,
+   "pic_couverture": 1.12,
    "reference": "7 j",
    "titres_6h": 10,
    "titres_24h": 62,
-   "escalade": 10,
-   "apaisement": 6,
-   "ton": 0.14,
+   "escalade": 11,
+   "apaisement": 5,
+   "ton": 0.23,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Buncrana's gifts at Christmas - Bracelet gold charms, bikes, dolls and a fountain pen for a poet - Derry Journal",
+     "source": "Derry Journal",
+     "date": "Fri, 25 Dec 2026 00:00:00 GMT"
+    },
+    {
+     "titre": "Under a soaring Christmas tree decorated in red and gold, many Palestinians said they felt a renewed sense of hope that the worst fighting in Gaza is over after years of war. https://tinyurl.com/33vp37tw - Facebook",
+     "source": "Facebook",
+     "date": "Thu, 24 Dec 2026 23:48:08 GMT"
+    },
     {
      "titre": "Oil Ends Flat as Trump Dials Back Iran Threat; Brent Still Set for 48% Annual Gain - BigGo Finance",
      "source": "BigGo Finance",
@@ -57,16 +67,6 @@
      "titre": "Pope warns of Cold War era tensions in Christmas peace plea - The Independent",
      "source": "The Independent",
      "date": "Thu, 24 Dec 2026 22:49:00 GMT"
-    },
-    {
-     "titre": "New Strategy Board Game Towers of Sifnos Has Launched - Bleeding Cool News",
-     "source": "Bleeding Cool News",
-     "date": "Thu, 24 Dec 2026 20:13:09 GMT"
-    },
-    {
-     "titre": "The record, the plunge and the heists: Most popular stories of gold’s worst year since 2013 - Mining.com",
-     "source": "Mining.com",
-     "date": "Thu, 24 Dec 2026 20:03:54 GMT"
     }
    ],
    "source": "Google News"
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.83,
+   "pic_couverture": 0.82,
    "reference": "7 j",
    "titres_6h": 28,
-   "titres_24h": 85,
-   "escalade": 17,
+   "titres_24h": 87,
+   "escalade": 19,
    "apaisement": 50,
-   "ton": -0.49,
+   "ton": -0.46,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Christmas ceasefire brings brief pause to Ukraine War - NBC News",
+     "source": "NBC News",
+     "date": "Fri, 25 Dec 2026 00:17:29 GMT"
+    },
+    {
+     "titre": "Temporary Christmas ceasefire in effect for Ukraine, Russia - WSMV",
+     "source": "WSMV",
+     "date": "Fri, 25 Dec 2026 00:03:00 GMT"
+    },
+    {
+     "titre": "Ukraine and Russia trade blame over violations as Christmas truce begins - Reuters",
+     "source": "Reuters",
+     "date": "Thu, 24 Dec 2026 23:41:37 GMT"
+    },
     {
      "titre": "Where the Ukraine war stands as Christmas ceasefire holds - THIRTEEN - New York Public Media",
      "source": "THIRTEEN - New York Public Media",
      "date": "Thu, 24 Dec 2026 23:40:48 GMT"
-    },
-    {
-     "titre": "Ukraine, Russia begin temporary holiday ceasefire - kcentv.com",
-     "source": "kcentv.com",
-     "date": "Thu, 24 Dec 2026 23:22:19 GMT"
-    },
-    {
-     "titre": "Ukraine News Today: Breaking Updates & Live Coverage - December 25, 2026 from Kyiv Post - Kyiv Post",
-     "source": "Kyiv Post",
-     "date": "Thu, 24 Dec 2026 23:03:34 GMT"
-    },
-    {
-     "titre": "Diesel slips below $5 just in time for Christmas - Marketplace.org",
-     "source": "Marketplace.org",
-     "date": "Thu, 24 Dec 2026 23:00:00 GMT"
     }
    ],
    "source": "Google News"
@@ -109,13 +109,13 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.99,
+   "pic_couverture": 0.9,
    "reference": "7 j",
-   "titres_6h": 11,
+   "titres_6h": 10,
    "titres_24h": 59,
-   "escalade": 10,
-   "apaisement": 10,
-   "ton": 0.0,
+   "escalade": 9,
+   "apaisement": 11,
+   "ton": -0.07,
    "sens_probable": 0,
    "titres": [
     {
@@ -144,15 +144,25 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.1,
+   "pic_couverture": 0.97,
    "reference": "7 j",
-   "titres_6h": 26,
-   "titres_24h": 98,
+   "titres_6h": 23,
+   "titres_24h": 99,
    "escalade": 14,
    "apaisement": 1,
-   "ton": 0.21,
+   "ton": 0.22,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Year-end bitcoin slide hands holders losses they can still harvest - Cryptopolitan",
+     "source": "Cryptopolitan",
+     "date": "Fri, 25 Dec 2026 00:20:57 GMT"
+    },
+    {
+     "titre": "Ondo Finance targets Japan’s $840 billion ETF market - grafa.com",
+     "source": "grafa.com",
+     "date": "Thu, 24 Dec 2026 23:35:00 GMT"
+    },
     {
      "titre": "Crypto Stocks in 2026: The Year the Typical Crypto Stock Lost 59% - Bitcoin News",
      "source": "Bitcoin News",
@@ -162,16 +172,6 @@
      "titre": "Crypto ETF boom spawns ‘zombie’ funds fears - KLSE Screener",
      "source": "KLSE Screener",
      "date": "Thu, 24 Dec 2026 23:09:56 GMT"
-    },
-    {
-     "titre": "Judge Refuses to Dismiss Drift Hack Lawsuit Against Circle - CoinMarketCap",
-     "source": "CoinMarketCap",
-     "date": "Thu, 24 Dec 2026 23:00:00 GMT"
-    },
-    {
-     "titre": "Bitcoin's Holiday Rally Stalls Near $50,000 as $9.5 Billion Options Expiry Looms - BigGo Finance",
-     "source": "BigGo Finance",
-     "date": "Thu, 24 Dec 2026 22:54:50 GMT"
     }
    ],
    "source": "Google News"
@@ -179,13 +179,13 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 1.37,
+   "pic_couverture": 1.36,
    "reference": "7 j",
    "titres_6h": 19,
-   "titres_24h": 86,
-   "escalade": 18,
-   "apaisement": 21,
-   "ton": -0.09,
+   "titres_24h": 85,
+   "escalade": 19,
+   "apaisement": 18,
+   "ton": 0.03,
    "sens_probable": 0,
    "titres": [
     {
@@ -194,14 +194,14 @@
      "date": "Thu, 24 Dec 2026 23:35:12 GMT"
     },
     {
-     "titre": "US and China extend trade truce despite growing tensions over computer chips - ABC7 New York",
-     "source": "ABC7 New York",
-     "date": "Thu, 24 Dec 2026 23:12:33 GMT"
-    },
-    {
      "titre": "Trump caves to Congress, vows to sign China chip crackdown despite trade war fears - New York Post",
      "source": "New York Post",
      "date": "Thu, 24 Dec 2026 22:48:19 GMT"
+    },
+    {
+     "titre": "Tariffs Were Set to Snap Back in January — Now the US and China Just Bought Six More Months - BreakNLinks",
+     "source": "BreakNLinks",
+     "date": "Thu, 24 Dec 2026 21:58:03 GMT"
     },
     {
      "titre": "Trump says he’ll sign sweeping chip bills as China vows ‘resolute countermeasures’ - South China Morning Post",
@@ -214,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797552677235,
-    "c6": 28
-   },
    {
     "t": 1797555379124,
     "c6": 19
@@ -1173,13 +1169,13 @@
    {
     "t": 1798155752145,
     "c6": 14
+   },
+   {
+    "t": 1798158385976,
+    "c6": 12
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797552677235,
-    "c6": 0
-   },
    {
     "t": 1797555379124,
     "c6": 9
@@ -2135,13 +2131,13 @@
    {
     "t": 1798155752145,
     "c6": 10
+   },
+   {
+    "t": 1798158385976,
+    "c6": 10
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797552677235,
-    "c6": 38
-   },
    {
     "t": 1797555379124,
     "c6": 31
@@ -3097,13 +3093,13 @@
    {
     "t": 1798155752145,
     "c6": 28
+   },
+   {
+    "t": 1798158385976,
+    "c6": 28
    }
   ],
   "GER40": [
-   {
-    "t": 1797552677235,
-    "c6": 4
-   },
    {
     "t": 1797555379124,
     "c6": 4
@@ -4059,13 +4055,13 @@
    {
     "t": 1798155752145,
     "c6": 11
+   },
+   {
+    "t": 1798158385976,
+    "c6": 10
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797552677235,
-    "c6": 33
-   },
    {
     "t": 1797555379124,
     "c6": 28
@@ -5021,13 +5017,13 @@
    {
     "t": 1798155752145,
     "c6": 26
+   },
+   {
+    "t": 1798158385976,
+    "c6": 23
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797552677235,
-    "c6": 6
-   },
    {
     "t": 1797555379124,
     "c6": 7
@@ -5982,6 +5978,10 @@
    },
    {
     "t": 1798155752145,
+    "c6": 19
+   },
+   {
+    "t": 1798158385976,
     "c6": 19
    }
   ]
