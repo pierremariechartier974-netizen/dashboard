@@ -1,37 +1,37 @@
 {
- "le": 1798179081914,
+ "le": 1798181776677,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.24,
+   "pic_couverture": 0.18,
    "reference": "7 j",
-   "titres_6h": 4,
-   "titres_24h": 77,
-   "escalade": 4,
-   "apaisement": 1,
-   "ton": 0.16,
+   "titres_6h": 3,
+   "titres_24h": 98,
+   "escalade": 5,
+   "apaisement": 2,
+   "ton": 0.19,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Fuel retailers face ₹1.4 trillion funding needs in FY27 as costs rise - Business Standard",
+     "source": "Business Standard",
+     "date": "Fri, 25 Dec 2026 06:12:51 GMT"
+    },
     {
      "titre": "Trump's Christmas warning for Iran: ‘If they don't behave, they won’t be around very long’ | World News - Hindustan Times",
      "source": "Hindustan Times",
      "date": "Fri, 25 Dec 2026 04:48:33 GMT"
     },
     {
-     "titre": "IRGC: Aggressor US will face harsh response; violating oil tanker catches fire in eastern Strait of Hormuz - Parstoday English",
-     "source": "Parstoday English",
-     "date": "Fri, 25 Dec 2026 03:54:30 GMT"
-    },
-    {
-     "titre": "Iran Reports Two More Oil Tankers Caught Fire After Striking Naval Mines in Strait of Hormuz - thechronicle.com.ph",
-     "source": "thechronicle.com.ph",
-     "date": "Fri, 25 Dec 2026 02:14:30 GMT"
-    },
-    {
      "titre": "Trump: 'We control Iran oil, Hormuz'; war nears ‘tremendous victory’ — How Iran uses Iraq’s name to secretly sell oil - Gulf News",
      "source": "Gulf News",
      "date": "Fri, 25 Dec 2026 00:56:18 GMT"
+    },
+    {
+     "titre": "IRGC Navy claims 3 oil tankers suffered after 'striking naval mines' in Hormuz - Gulf News",
+     "source": "Gulf News",
+     "date": "Thu, 24 Dec 2026 23:12:08 GMT"
     }
    ],
    "source": "Google News"
@@ -42,12 +42,17 @@
    "pic_couverture": 1.43,
    "reference": "7 j",
    "titres_6h": 13,
-   "titres_24h": 56,
+   "titres_24h": 55,
    "escalade": 8,
-   "apaisement": 4,
-   "ton": 0.17,
+   "apaisement": 3,
+   "ton": 0.22,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "ANALYSIS - Canada diversifies trade in tariff-free sectors, while manufacturers struggle - Awani International",
+     "source": "Awani International",
+     "date": "Fri, 25 Dec 2026 06:42:08 GMT"
+    },
     {
      "titre": "2026 twist: Two numbers nobody saw coming rewrote the India story - The Economic Times",
      "source": "The Economic Times",
@@ -62,11 +67,6 @@
      "titre": "2026: Year of Firsts for Kazakhstan - The Astana Times",
      "source": "The Astana Times",
      "date": "Fri, 25 Dec 2026 05:06:48 GMT"
-    },
-    {
-     "titre": "Why oil prices face a supply-versus-war test in 2027 - Invezz",
-     "source": "Invezz",
-     "date": "Fri, 25 Dec 2026 05:03:41 GMT"
     }
    ],
    "source": "Google News"
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.64,
+   "pic_couverture": 0.67,
    "reference": "7 j",
-   "titres_6h": 22,
+   "titres_6h": 23,
    "titres_24h": 88,
-   "escalade": 12,
-   "apaisement": 38,
-   "ton": -0.58,
+   "escalade": 10,
+   "apaisement": 37,
+   "ton": -0.64,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "A Ukrainian soldier prays for peace on Christmas - Al Jazeera",
-     "source": "Al Jazeera",
-     "date": "Fri, 25 Dec 2026 05:48:11 GMT"
+     "titre": "Russia and Ukraine trade Christmas ceasefire violation claims - Euronews.com",
+     "source": "Euronews.com",
+     "date": "Fri, 25 Dec 2026 06:51:42 GMT"
     },
     {
-     "titre": "Where the Ukraine war stands as Christmas ceasefire holds - Ideastream",
-     "source": "Ideastream",
-     "date": "Fri, 25 Dec 2026 05:36:30 GMT"
+     "titre": "The World in Brief: Russia-Ukraine Christmas ceasefire frays; America and China extend trade truce - The Economist",
+     "source": "The Economist",
+     "date": "Fri, 25 Dec 2026 06:43:40 GMT"
     },
     {
-     "titre": "Ukraine’s Christmas truce offers little hope of peace - Al Majalla",
-     "source": "Al Majalla",
-     "date": "Fri, 25 Dec 2026 05:09:03 GMT"
+     "titre": "Ukrainian front-line soldiers welcome holiday ceasefire but call it a brief respite - Reuters",
+     "source": "Reuters",
+     "date": "Fri, 25 Dec 2026 06:12:22 GMT"
     },
     {
-     "titre": "Russia and Ukraine trade violation claims as Christmas ceasefire largely holds - The SOFX Report",
-     "source": "The SOFX Report",
-     "date": "Fri, 25 Dec 2026 05:07:43 GMT"
+     "titre": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds - BBC",
+     "source": "BBC",
+     "date": "Fri, 25 Dec 2026 05:56:40 GMT"
     }
    ],
    "source": "Google News"
@@ -109,13 +109,13 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.6,
+   "pic_couverture": 0.52,
    "reference": "7 j",
-   "titres_6h": 7,
+   "titres_6h": 6,
    "titres_24h": 58,
-   "escalade": 7,
+   "escalade": 5,
    "apaisement": 5,
-   "ton": 0.1,
+   "ton": 0.0,
    "sens_probable": 0,
    "titres": [
     {
@@ -124,19 +124,19 @@
      "date": "Fri, 25 Dec 2026 05:15:05 GMT"
     },
     {
+     "titre": "Energy-importing countries paid $680bn extra for fuel in 2026 - Financial Times",
+     "source": "Financial Times",
+     "date": "Fri, 25 Dec 2026 05:03:35 GMT"
+    },
+    {
      "titre": "US-China Chip War Escalates: Beijing Warns Countermeasures | 'Stop Weaponising Trade & Tech, Or...' - Livemint",
      "source": "Livemint",
      "date": "Fri, 25 Dec 2026 04:15:13 GMT"
     },
     {
-     "titre": "Musk's Starlink Breaks Silence On Ukraine Restrictions, Flags Unauthorised Drone Operations |Details - Livemint",
-     "source": "Livemint",
-     "date": "Fri, 25 Dec 2026 04:13:46 GMT"
-    },
-    {
-     "titre": "Russia declares 3 ceasefires with Ukraine covering Western and Orthodox Christmas plus New Year - Anadolu Ajansı",
-     "source": "Anadolu Ajansı",
-     "date": "Fri, 25 Dec 2026 04:06:20 GMT"
+     "titre": "Egypt welcomes U.S. President’s announcement of ceasefire between Russia and Ukraine - Egypt Today",
+     "source": "Egypt Today",
+     "date": "Fri, 25 Dec 2026 02:03:00 GMT"
     }
    ],
    "source": "Google News"
@@ -147,31 +147,31 @@
    "pic_couverture": 0.42,
    "reference": "7 j",
    "titres_6h": 10,
-   "titres_24h": 96,
-   "escalade": 5,
+   "titres_24h": 95,
+   "escalade": 3,
    "apaisement": 1,
-   "ton": 0.11,
+   "ton": 0.06,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Bitcoin ETFs Pull In $281.7 Million. Ethereum ETFs Win the Week - TradingView",
+     "source": "TradingView",
+     "date": "Fri, 25 Dec 2026 06:11:00 GMT"
+    },
     {
      "titre": "SEC and CFTC Accelerate Crypto and Prediction Market Rules as Democrats Prepare to Take Control of Congress in 2027 - KuCoin",
      "source": "KuCoin",
      "date": "Fri, 25 Dec 2026 04:49:03 GMT"
     },
     {
+     "titre": "21Shares 与 ProShares 将关闭八只美国加密 ETF - CryptoRank",
+     "source": "CryptoRank",
+     "date": "Fri, 25 Dec 2026 04:48:25 GMT"
+    },
+    {
      "titre": "Crypto Stocks in 2026: The Year the Typical Crypto Stock Lost 59% - Bitcoin News",
      "source": "Bitcoin News",
      "date": "Fri, 25 Dec 2026 04:00:00 GMT"
-    },
-    {
-     "titre": "数据：美国比特币ETF今日净流入1419枚BTC - CryptoRank",
-     "source": "CryptoRank",
-     "date": "Fri, 25 Dec 2026 03:10:33 GMT"
-    },
-    {
-     "titre": "Bitcoin ETFs Reverse Course With Fresh Inflows: Is BTC Finally Finding Support? - CryptoRank",
-     "source": "CryptoRank",
-     "date": "Fri, 25 Dec 2026 03:08:39 GMT"
     }
    ],
    "source": "Google News"
@@ -179,15 +179,20 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.77,
+   "pic_couverture": 0.63,
    "reference": "7 j",
-   "titres_6h": 11,
-   "titres_24h": 93,
-   "escalade": 20,
-   "apaisement": 12,
-   "ton": 0.24,
+   "titres_6h": 9,
+   "titres_24h": 92,
+   "escalade": 17,
+   "apaisement": 9,
+   "ton": 0.27,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Is Trump’s New AI Chip Law About to Trigger Another US-China Trade War? - Modern Diplomacy",
+     "source": "Modern Diplomacy",
+     "date": "Fri, 25 Dec 2026 06:35:37 GMT"
+    },
     {
      "titre": "Trump says will not veto US chip export control bill - eNCA",
      "source": "eNCA",
@@ -197,11 +202,6 @@
      "titre": "China accuses US of ‘weaponising’ trade as Trump to sign chip export bill - Al Jazeera",
      "source": "Al Jazeera",
      "date": "Fri, 25 Dec 2026 05:06:03 GMT"
-    },
-    {
-     "titre": "US evangelicals target China, urge Trump to sign bill sanctioning officials over forced organ harvesting before Xmas - Organiser",
-     "source": "Organiser",
-     "date": "Fri, 25 Dec 2026 04:03:01 GMT"
     },
     {
      "titre": "Why Does China Get a Pass on Ukraine? - https://unpublished.ca/",
@@ -214,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797574897274,
-    "c6": 13
-   },
    {
     "t": 1797577575446,
     "c6": 13
@@ -1173,13 +1169,13 @@
    {
     "t": 1798179081914,
     "c6": 4
+   },
+   {
+    "t": 1798181776677,
+    "c6": 3
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797574897274,
-    "c6": 6
-   },
    {
     "t": 1797577575446,
     "c6": 4
@@ -2135,13 +2131,13 @@
    {
     "t": 1798179081914,
     "c6": 13
+   },
+   {
+    "t": 1798181776677,
+    "c6": 13
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797574897274,
-    "c6": 15
-   },
    {
     "t": 1797577575446,
     "c6": 15
@@ -3097,13 +3093,13 @@
    {
     "t": 1798179081914,
     "c6": 22
+   },
+   {
+    "t": 1798181776677,
+    "c6": 23
    }
   ],
   "GER40": [
-   {
-    "t": 1797574897274,
-    "c6": 8
-   },
    {
     "t": 1797577575446,
     "c6": 10
@@ -4059,13 +4055,13 @@
    {
     "t": 1798179081914,
     "c6": 7
+   },
+   {
+    "t": 1798181776677,
+    "c6": 6
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797574897274,
-    "c6": 18
-   },
    {
     "t": 1797577575446,
     "c6": 21
@@ -5021,13 +5017,13 @@
    {
     "t": 1798179081914,
     "c6": 10
+   },
+   {
+    "t": 1798181776677,
+    "c6": 10
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797574897274,
-    "c6": 7
-   },
    {
     "t": 1797577575446,
     "c6": 7
@@ -5983,6 +5979,10 @@
    {
     "t": 1798179081914,
     "c6": 11
+   },
+   {
+    "t": 1798181776677,
+    "c6": 9
    }
   ]
  }
