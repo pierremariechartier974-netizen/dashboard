@@ -1,22 +1,27 @@
 {
- "le": 1798194093143,
+ "le": 1798196788013,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.65,
+   "pic_couverture": 0.78,
    "reference": "7 j",
-   "titres_6h": 11,
+   "titres_6h": 13,
    "titres_24h": 98,
-   "escalade": 4,
+   "escalade": 5,
    "apaisement": 1,
-   "ton": 0.19,
+   "ton": 0.22,
    "sens_probable": 0,
    "titres": [
     {
      "titre": "Iran says 2 oil tankers exploded after striking naval mines near Hormuz - Yeni Safak English",
      "source": "Yeni Safak English",
      "date": "Fri, 25 Dec 2026 09:48:32 GMT"
+    },
+    {
+     "titre": "Two Oil Tankers Hit Mines in Strait of Hormuz – Iran's IRGC - www.nampa.org",
+     "source": "www.nampa.org",
+     "date": "Fri, 25 Dec 2026 09:33:21 GMT"
     },
     {
      "titre": "Oil settles flat for the week even as Iran escalates ship attacks - The National",
@@ -27,11 +32,6 @@
      "titre": "Iran says 2 oil tankers exploded after hitting naval mines near Hormuz - Anadolu Ajansı",
      "source": "Anadolu Ajansı",
      "date": "Fri, 25 Dec 2026 08:42:21 GMT"
-    },
-    {
-     "titre": "Two oil tankers explode after hitting naval mines in Strait of Hormuz - Report.az",
-     "source": "Report.az",
-     "date": "Fri, 25 Dec 2026 08:39:48 GMT"
     }
    ],
    "source": "Google News"
@@ -39,13 +39,13 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.41,
+   "pic_couverture": 0.76,
    "reference": "7 j",
-   "titres_6h": 13,
-   "titres_24h": 59,
-   "escalade": 13,
-   "apaisement": 4,
-   "ton": 0.32,
+   "titres_6h": 7,
+   "titres_24h": 57,
+   "escalade": 11,
+   "apaisement": 3,
+   "ton": 0.31,
    "sens_probable": 0,
    "titres": [
     {
@@ -64,7 +64,7 @@
      "date": "Fri, 25 Dec 2026 08:10:57 GMT"
     },
     {
-     "titre": "Pope prays for 'peace of Christmas' all over the world as Ukraine and Russia's 48-hour ceasefire holds - Daily Mail",
+     "titre": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds - Daily Mail",
      "source": "Daily Mail",
      "date": "Fri, 25 Dec 2026 08:02:24 GMT"
     }
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.99,
+   "pic_couverture": 1.19,
    "reference": "7 j",
-   "titres_6h": 34,
-   "titres_24h": 91,
+   "titres_6h": 41,
+   "titres_24h": 93,
    "escalade": 21,
-   "apaisement": 44,
-   "ton": -0.43,
+   "apaisement": 49,
+   "ton": -0.46,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Russia, Ukraine trade accusations of violating Christmas ceasefire - Anadolu Ajansı",
-     "source": "Anadolu Ajansı",
-     "date": "Fri, 25 Dec 2026 10:20:45 GMT"
-    },
-    {
-     "titre": "1766 Days of russia-Ukraine War – russian Casualties in Ukraine - Defense Express",
-     "source": "Defense Express",
-     "date": "Fri, 25 Dec 2026 10:14:14 GMT"
-    },
-    {
-     "titre": "“Our People Are Family Too”: Christmas Through the Eyes of Ukraine’s Defenders and Their Families - UNITED24 Media",
+     "titre": "While the Christmas Ceasefire Is in Effect, Russia Is Reportedly Moving Weapons to Occupied Crimea - UNITED24 Media",
      "source": "UNITED24 Media",
-     "date": "Fri, 25 Dec 2026 10:05:04 GMT"
+     "date": "Fri, 25 Dec 2026 11:03:10 GMT"
     },
     {
-     "titre": "Ukraine war, latest news. Trump: ‘The Patriots will be arriving in Kyiv; they desperately need them. Let’s hope the agreement holds.’ - Il Sole 24 ORE",
-     "source": "Il Sole 24 ORE",
-     "date": "Fri, 25 Dec 2026 09:59:48 GMT"
+     "titre": "Ukraine News Today: Breaking Updates & Live Coverage - December 25, 2026 from Kyiv Post - Kyiv Post",
+     "source": "Kyiv Post",
+     "date": "Fri, 25 Dec 2026 11:01:36 GMT"
+    },
+    {
+     "titre": "Russia-Ukraine war latest: Moscow, Kyiv trade accusations over Christmas truce violations - Latest news from Azerbaijan",
+     "source": "Latest news from Azerbaijan",
+     "date": "Fri, 25 Dec 2026 10:47:09 GMT"
+    },
+    {
+     "titre": "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations - ABC News - Breaking News, Latest News and Videos",
+     "source": "ABC News - Breaking News, Latest News and Videos",
+     "date": "Fri, 25 Dec 2026 10:45:12 GMT"
     }
    ],
    "source": "Google News"
@@ -109,15 +109,25 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.95,
+   "pic_couverture": 1.13,
    "reference": "7 j",
-   "titres_6h": 11,
+   "titres_6h": 13,
    "titres_24h": 55,
-   "escalade": 4,
+   "escalade": 5,
    "apaisement": 7,
-   "ton": -0.2,
+   "ton": -0.11,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Explosive 2027: Western order faces crisis amid Trump pivot and Russia warning - Bankingnews",
+     "source": "Bankingnews",
+     "date": "Fri, 25 Dec 2026 10:42:38 GMT"
+    },
+    {
+     "titre": "Russia, Ukraine trade accusations of violating Christmas ceasefire - Anadolu Ajansı",
+     "source": "Anadolu Ajansı",
+     "date": "Fri, 25 Dec 2026 10:19:58 GMT"
+    },
     {
      "titre": "Pope Leo XIV calls for 'peace of Christmas' as Russia-Ukraine ceasefire continues to hold - GB News",
      "source": "GB News",
@@ -127,16 +137,6 @@
      "titre": "Russia reports over 3,500 Ukrainian ceasefire violations - Breakingthenews.net",
      "source": "Breakingthenews.net",
      "date": "Fri, 25 Dec 2026 09:45:00 GMT"
-    },
-    {
-     "titre": "With threats rising, crisis-response advocate touts German volunteer model for Canada - CHAT News Today",
-     "source": "CHAT News Today",
-     "date": "Fri, 25 Dec 2026 09:12:16 GMT"
-    },
-    {
-     "titre": "VDL urges respect for Christmas ceasefire - Breakingthenews.net",
-     "source": "Breakingthenews.net",
-     "date": "Fri, 25 Dec 2026 09:04:00 GMT"
     }
    ],
    "source": "Google News"
@@ -144,15 +144,20 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.97,
+   "pic_couverture": 0.64,
    "reference": "7 j",
-   "titres_6h": 23,
-   "titres_24h": 98,
-   "escalade": 8,
+   "titres_6h": 15,
+   "titres_24h": 96,
+   "escalade": 5,
    "apaisement": 1,
-   "ton": 0.17,
+   "ton": 0.12,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Singapore, Crypto, and the Limits of Deposit Insurance - orfonline.org",
+     "source": "orfonline.org",
+     "date": "Fri, 25 Dec 2026 10:30:00 GMT"
+    },
     {
      "titre": "Bitcoin taps $50K for first time in two weeks as Santa rally holds - TradingView",
      "source": "TradingView",
@@ -162,11 +167,6 @@
      "titre": "Why Is Bitcoin Going Up? ETFs Draw $281.7M - Bitcoin Foundation",
      "source": "Bitcoin Foundation",
      "date": "Fri, 25 Dec 2026 09:38:49 GMT"
-    },
-    {
-     "titre": "Crypto: Russia’s largest bank officially launches Bitcoin and Ethereum trading - Cointribune",
-     "source": "Cointribune",
-     "date": "Fri, 25 Dec 2026 09:30:07 GMT"
     },
     {
      "titre": "REGULATION | China Moves to Extend Bitcoin Mining Ban to Hardware Supply Chain - BitKE",
@@ -179,11 +179,11 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.91,
+   "pic_couverture": 0.77,
    "reference": "7 j",
-   "titres_6h": 13,
-   "titres_24h": 93,
-   "escalade": 20,
+   "titres_6h": 11,
+   "titres_24h": 84,
+   "escalade": 19,
    "apaisement": 7,
    "ton": 0.46,
    "sens_probable": 0,
@@ -194,6 +194,11 @@
      "date": "Fri, 25 Dec 2026 09:24:24 GMT"
     },
     {
+     "titre": "China Says US Should 'Cease Threats Of Force' Against Cuba - Cambodianess",
+     "source": "Cambodianess",
+     "date": "Fri, 25 Dec 2026 09:17:04 GMT"
+    },
+    {
      "titre": "China Warns US To 'Cease Threats Of Force' as Trump Weighs Military Action Against Cuba - Times Now",
      "source": "Times Now",
      "date": "Fri, 25 Dec 2026 08:49:28 GMT"
@@ -202,11 +207,6 @@
      "titre": "Chinese yuan weakens as U.S. chip restrictions spur trade war fears - Yahoo Finance",
      "source": "Yahoo Finance",
      "date": "Fri, 25 Dec 2026 08:37:09 GMT"
-    },
-    {
-     "titre": "China backs Cuba, urges US to drop military threats and lift sanctions - Firstpost",
-     "source": "Firstpost",
-     "date": "Fri, 25 Dec 2026 08:28:11 GMT"
     }
    ],
    "source": "Google News"
@@ -214,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797591079408,
-    "c6": 23
-   },
    {
     "t": 1797593776017,
     "c6": 24
@@ -1169,13 +1165,13 @@
    {
     "t": 1798194093143,
     "c6": 11
+   },
+   {
+    "t": 1798196788013,
+    "c6": 13
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797591079408,
-    "c6": 10
-   },
    {
     "t": 1797593776017,
     "c6": 10
@@ -2127,13 +2123,13 @@
    {
     "t": 1798194093143,
     "c6": 13
+   },
+   {
+    "t": 1798196788013,
+    "c6": 7
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797591079408,
-    "c6": 41
-   },
    {
     "t": 1797593776017,
     "c6": 47
@@ -3085,13 +3081,13 @@
    {
     "t": 1798194093143,
     "c6": 34
+   },
+   {
+    "t": 1798196788013,
+    "c6": 41
    }
   ],
   "GER40": [
-   {
-    "t": 1797591079408,
-    "c6": 13
-   },
    {
     "t": 1797593776017,
     "c6": 14
@@ -4043,13 +4039,13 @@
    {
     "t": 1798194093143,
     "c6": 11
+   },
+   {
+    "t": 1798196788013,
+    "c6": 13
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797591079408,
-    "c6": 38
-   },
    {
     "t": 1797593776017,
     "c6": 39
@@ -5001,13 +4997,13 @@
    {
     "t": 1798194093143,
     "c6": 23
+   },
+   {
+    "t": 1798196788013,
+    "c6": 15
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797591079408,
-    "c6": 6
-   },
    {
     "t": 1797593776017,
     "c6": 8
@@ -5959,6 +5955,10 @@
    {
     "t": 1798194093143,
     "c6": 13
+   },
+   {
+    "t": 1798196788013,
+    "c6": 11
    }
   ]
  }
