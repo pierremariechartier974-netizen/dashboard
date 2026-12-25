@@ -1,62 +1,41 @@
 {
- "le": 1798204888781,
+ "le": 1798207595202,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.97,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 16,
-   "titres_24h": 97,
-   "escalade": 11,
-   "apaisement": 2,
-   "ton": 0.32,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Iran’s IRGC claims two oil tankers involved in ship-to-ship transfers ‘hit mines’ near Hormuz - Rudaw",
-     "source": "Rudaw",
-     "date": "Fri, 25 Dec 2026 13:09:33 GMT"
-    },
-    {
-     "titre": "Twin blast rocks Hormuz: Two oil tankers go up in flames near Hormuz, IRGC warns ships of action - Mid-Day",
-     "source": "Mid-Day",
-     "date": "Fri, 25 Dec 2026 13:03:00 GMT"
-    },
-    {
-     "titre": "Strait of Hormuz blockade hands oil traders record payday - Le Monde.fr",
-     "source": "Le Monde.fr",
-     "date": "Fri, 25 Dec 2026 13:00:07 GMT"
-    },
-    {
-     "titre": "\"IRGC\": Explosion of two oil tankers in Strait of Hormuz - وكالة سبأ",
-     "source": "وكالة سبأ",
-     "date": "Fri, 25 Dec 2026 12:56:33 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.19,
+   "pic_couverture": 1.41,
    "reference": "7 j",
-   "titres_6h": 11,
+   "titres_6h": 13,
    "titres_24h": 59,
    "escalade": 9,
    "apaisement": 4,
-   "ton": 0.19,
+   "ton": 0.17,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "The geopolitical shocks that changed the world in 2026 - Firstpost",
+     "source": "Firstpost",
+     "date": "Fri, 25 Dec 2026 13:47:18 GMT"
+    },
     {
      "titre": "Russia and Ukraine swap accusations over Christmas ceasefire - Business Recorder",
      "source": "Business Recorder",
      "date": "Fri, 25 Dec 2026 12:22:22 GMT"
-    },
-    {
-     "titre": "Finland says object it shot down was a Russian cruise missile - Business Recorder",
-     "source": "Business Recorder",
-     "date": "Fri, 25 Dec 2026 12:17:37 GMT"
     },
     {
      "titre": "PIMCO Makes the Case for Peak Inflation. Is the Fed About to Overstay Its Welcome? - The Dark Side Of The Boom",
@@ -74,47 +53,89 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 1.43,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 49,
+   "titres_24h": 86,
+   "escalade": 28,
+   "apaisement": 51,
+   "ton": -0.34,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Trump Pledges More Patriot Missiles for Ukraine Via NATO After Heavy Russian Pre-Christmas Attacks - UNITED24 Media",
+     "source": "UNITED24 Media",
+     "date": "Fri, 25 Dec 2026 13:57:29 GMT"
+    },
+    {
+     "titre": "Russia Says it Remains Committed to Ukraine Ceasefire - Fana News -",
+     "source": "Fana News -",
+     "date": "Fri, 25 Dec 2026 13:48:54 GMT"
+    },
+    {
+     "titre": "'Very serious incident': Finland says it intercepted Russian cruise missile - Israel Hayom",
+     "source": "Israel Hayom",
+     "date": "Fri, 25 Dec 2026 13:38:07 GMT"
+    },
+    {
+     "titre": "Russia says ceasefire holding as both sides report thousands of violations - Al Jazeera",
+     "source": "Al Jazeera",
+     "date": "Fri, 25 Dec 2026 13:34:42 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 1.67,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 19,
+   "titres_24h": 54,
+   "escalade": 8,
+   "apaisement": 5,
+   "ton": 0.12,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Houthi restrictions trigger a medical waste crisis in Taiz - Anadolu Ajansı",
+     "source": "Anadolu Ajansı",
+     "date": "Fri, 25 Dec 2026 13:39:28 GMT"
+    },
+    {
+     "titre": "Pope Leo XIV Calls for End to Conflicts, Says Infant Jesus Illuminates Darkness for Children in Ukraine, Gaza, and Sudan - news.sbs.co.kr",
+     "source": "news.sbs.co.kr",
+     "date": "Fri, 25 Dec 2026 13:02:33 GMT"
+    },
+    {
+     "titre": "Saudi-led coalition says Houthi drone intercepted, destroyed near Riyadh - Anadolu Ajansı",
+     "source": "Anadolu Ajansı",
+     "date": "Fri, 25 Dec 2026 13:02:13 GMT"
+    },
+    {
+     "titre": "Europe avoids a fuel crisis, but airlines foot the bill - oEnergetice.cz",
+     "source": "oEnergetice.cz",
+     "date": "Fri, 25 Dec 2026 12:32:00 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.9,
+   "pic_couverture": 0.95,
    "reference": "7 j",
-   "titres_6h": 21,
-   "titres_24h": 96,
-   "escalade": 6,
+   "titres_6h": 22,
+   "titres_24h": 95,
+   "escalade": 5,
    "apaisement": 0,
-   "ton": 0.18,
+   "ton": 0.16,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Budget 2027: Simplifying Crypto Tax Compliance For India's Expanding Digital Asset Investor Base - BW Businessworld",
-     "source": "BW Businessworld",
-     "date": "Fri, 25 Dec 2026 12:37:55 GMT"
+     "titre": "Crypto’s Christmas Wishlist: What the Industry Needs to Make a Comeback in 2027 - CCN.com",
+     "source": "CCN.com",
+     "date": "Fri, 25 Dec 2026 13:07:16 GMT"
     },
     {
      "titre": "Yearender 2026 | After a bruising 2026, crypto firms bet on regulation, trust and utility in 2027 - Deccan Herald",
@@ -137,15 +158,25 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 1.11,
+   "pic_couverture": 1.25,
    "reference": "7 j",
-   "titres_6h": 16,
+   "titres_6h": 18,
    "titres_24h": 89,
-   "escalade": 21,
-   "apaisement": 5,
-   "ton": 0.59,
+   "escalade": 22,
+   "apaisement": 4,
+   "ton": 0.67,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Iran thanks China for support amid US sanctions - samaa tv",
+     "source": "samaa tv",
+     "date": "Fri, 25 Dec 2026 13:34:22 GMT"
+    },
+    {
+     "titre": "US-Cuba tensions: China urges Washington to end military threats, sanctions on Havana - CNA",
+     "source": "CNA",
+     "date": "Fri, 25 Dec 2026 12:26:27 GMT"
+    },
     {
      "titre": "Trump says he will sign the AI chip bill he warned could start a trade war - The Next Web",
      "source": "The Next Web",
@@ -155,16 +186,6 @@
      "titre": "How American Logs Were Shut Out of China and Then Let Back In - Wood Central",
      "source": "Wood Central",
      "date": "Fri, 25 Dec 2026 12:01:10 GMT"
-    },
-    {
-     "titre": "China urges US to end threats against Cuba - Daily Times",
-     "source": "Daily Times",
-     "date": "Fri, 25 Dec 2026 11:55:01 GMT"
-    },
-    {
-     "titre": "Trump Says America And China Just Extended Their Trade Truce For Six Months — And The January Deadline Businesses Feared Is Gone - The Union Star",
-     "source": "The Union Star",
-     "date": "Fri, 25 Dec 2026 11:38:07 GMT"
     }
    ],
    "source": "Google News"
@@ -172,10 +193,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797601875387,
-    "c6": 21
-   },
    {
     "t": 1797604581288,
     "c6": 25
@@ -1127,13 +1144,13 @@
    {
     "t": 1798204888781,
     "c6": 16
+   },
+   {
+    "t": 1798207595202,
+    "c6": 0
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797601875387,
-    "c6": 12
-   },
    {
     "t": 1797604581288,
     "c6": 10
@@ -2085,13 +2102,13 @@
    {
     "t": 1798204888781,
     "c6": 11
+   },
+   {
+    "t": 1798207595202,
+    "c6": 13
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797601875387,
-    "c6": 0
-   },
    {
     "t": 1797604581288,
     "c6": 63
@@ -3043,13 +3060,13 @@
    {
     "t": 1798204888781,
     "c6": 0
+   },
+   {
+    "t": 1798207595202,
+    "c6": 49
    }
   ],
   "GER40": [
-   {
-    "t": 1797601875387,
-    "c6": 18
-   },
    {
     "t": 1797604581288,
     "c6": 18
@@ -4001,13 +4018,13 @@
    {
     "t": 1798204888781,
     "c6": 0
+   },
+   {
+    "t": 1798207595202,
+    "c6": 19
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797601875387,
-    "c6": 46
-   },
    {
     "t": 1797604581288,
     "c6": 46
@@ -4959,13 +4976,13 @@
    {
     "t": 1798204888781,
     "c6": 21
+   },
+   {
+    "t": 1798207595202,
+    "c6": 22
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797601875387,
-    "c6": 7
-   },
    {
     "t": 1797604581288,
     "c6": 10
@@ -5917,6 +5934,10 @@
    {
     "t": 1798204888781,
     "c6": 16
+   },
+   {
+    "t": 1798207595202,
+    "c6": 18
    }
   ]
  }
