@@ -1,16 +1,16 @@
 {
- "le": 1798325927093,
+ "le": 1798328471420,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.51,
+   "pic_couverture": 0.19,
    "reference": "7 j",
-   "titres_6h": 8,
-   "titres_24h": 72,
-   "escalade": 9,
+   "titres_6h": 3,
+   "titres_24h": 73,
+   "escalade": 7,
    "apaisement": 0,
-   "ton": 0.31,
+   "ton": 0.33,
    "sens_probable": 0,
    "titres": [
     {
@@ -39,69 +39,48 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.78,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 8,
-   "titres_24h": 58,
-   "escalade": 10,
-   "apaisement": 3,
-   "ton": 0.29,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "WEEKLY RECAP: Holiday season begins amid global tensions - Breakingthenews.net",
-     "source": "Breakingthenews.net",
-     "date": "Sat, 26 Dec 2026 22:00:00 GMT"
-    },
-    {
-     "titre": "‘White gold of the desert’: Why camel milk could be going global - ԱՐՑԱԽ ԼՐԱՏՎԱԿԱՆ",
-     "source": "ԱՐՑԱԽ ԼՐԱՏՎԱԿԱՆ",
-     "date": "Sat, 26 Dec 2026 20:43:05 GMT"
-    },
-    {
-     "titre": "Five major geopolitical events to watch next week - Latest news from Azerbaijan",
-     "source": "Latest news from Azerbaijan",
-     "date": "Sat, 26 Dec 2026 20:19:51 GMT"
-    },
-    {
-     "titre": "SAF’s Politics of Manufacturing Aggression, to What End? - horn review",
-     "source": "horn review",
-     "date": "Sat, 26 Dec 2026 19:36:00 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.04,
+   "pic_couverture": 0.88,
    "reference": "7 j",
-   "titres_6h": 38,
-   "titres_24h": 86,
-   "escalade": 56,
-   "apaisement": 41,
-   "ton": 0.22,
+   "titres_6h": 32,
+   "titres_24h": 84,
+   "escalade": 53,
+   "apaisement": 40,
+   "ton": 0.2,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Poland says Russian drone crashed on its territory - South China Morning Post",
-     "source": "South China Morning Post",
-     "date": "Sat, 26 Dec 2026 22:15:27 GMT"
+     "titre": "Russia preparing 'massive' strikes on Ukraine ahead of New Year's ceasefire, Zelensky says - The Kyiv Independent",
+     "source": "The Kyiv Independent",
+     "date": "Sat, 26 Dec 2026 23:28:25 GMT"
     },
     {
-     "titre": "Russia Resumes Ukraine Attacks After Two-Day Christmas Truce - Bloomberg.com",
-     "source": "Bloomberg.com",
-     "date": "Sat, 26 Dec 2026 21:45:51 GMT"
-    },
-    {
-     "titre": "Poland and Finland report new Russian military airspace violations - Al Jazeera",
+     "titre": "How Europe’s security organisation narrowly avoided a breakdown - Al Jazeera",
      "source": "Al Jazeera",
-     "date": "Sat, 26 Dec 2026 21:32:58 GMT"
+     "date": "Sat, 26 Dec 2026 23:15:00 GMT"
     },
     {
-     "titre": "Russia resumes strikes on Ukraine hours after Christmas ceasefire ends - WHAS11",
-     "source": "WHAS11",
-     "date": "Sat, 26 Dec 2026 21:09:00 GMT"
+     "titre": "Another Russian drone enters NATO airspace, Poland says - Washington Examiner",
+     "source": "Washington Examiner",
+     "date": "Sat, 26 Dec 2026 23:06:33 GMT"
+    },
+    {
+     "titre": "Finland calls Russia top 'security threat', says direct talks with Putin needed - A News",
+     "source": "A News",
+     "date": "Sat, 26 Dec 2026 22:57:11 GMT"
     }
    ],
    "source": "Google News"
@@ -109,15 +88,20 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.93,
+   "pic_couverture": 0.76,
    "reference": "7 j",
-   "titres_6h": 11,
-   "titres_24h": 62,
-   "escalade": 11,
-   "apaisement": 6,
+   "titres_6h": 9,
+   "titres_24h": 64,
+   "escalade": 10,
+   "apaisement": 5,
    "ton": 0.15,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "How Europe’s security organisation narrowly avoided a breakdown - Al Jazeera",
+     "source": "Al Jazeera",
+     "date": "Sat, 26 Dec 2026 23:15:00 GMT"
+    },
     {
      "titre": "China called on the United States to stop threatening Cuba amid Trump's statements about a possible military operation - Українські Національні Новини (УНН)",
      "source": "Українські Національні Новини (УНН)",
@@ -132,11 +116,6 @@
      "titre": "Russia faces its worst industrial demand crisis in more than 30 years – Media - RBC-Ukraine",
      "source": "RBC-Ukraine",
      "date": "Sat, 26 Dec 2026 21:10:00 GMT"
-    },
-    {
-     "titre": "President Erdoğan: In 2027, the wind will blow behind those who invest, produce, and export. - Haberler.com",
-     "source": "Haberler.com",
-     "date": "Sat, 26 Dec 2026 20:56:45 GMT"
     }
    ],
    "source": "Google News"
@@ -147,31 +126,31 @@
    "pic_couverture": 0.71,
    "reference": "7 j",
    "titres_6h": 16,
-   "titres_24h": 96,
+   "titres_24h": 95,
    "escalade": 10,
    "apaisement": 0,
-   "ton": 0.2,
+   "ton": 0.22,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "China Drafts Rules to Extend Crypto Mining Ban Across Rig and Pool Supply Chain - PrimeXBT",
+     "source": "PrimeXBT",
+     "date": "Sat, 26 Dec 2026 23:01:51 GMT"
+    },
+    {
+     "titre": "Bitcoin ETF short interest hits record high, raising questions about a bottom - Crypto Briefing",
+     "source": "Crypto Briefing",
+     "date": "Sat, 26 Dec 2026 22:56:53 GMT"
+    },
     {
      "titre": "Bitcoin slid from its October 2025 peak of $126... - Pluang",
      "source": "Pluang",
      "date": "Sat, 26 Dec 2026 22:54:33 GMT"
     },
     {
-     "titre": "Chinese tech firms reportedly ban Anthropic from AI models in response to Claude ban - Crypto Briefing",
-     "source": "Crypto Briefing",
-     "date": "Sat, 26 Dec 2026 22:07:01 GMT"
-    },
-    {
-     "titre": "Bitcoin slipped below $50,000 as crypto prices eased, despite a modest rebound in U.S. spot Bitcoin ETF inflows. - Pluang",
-     "source": "Pluang",
-     "date": "Sat, 26 Dec 2026 22:04:33 GMT"
-    },
-    {
-     "titre": "Bitcoin hovers near $50,000 after brief holiday push above the mark - Crypto Briefing",
-     "source": "Crypto Briefing",
-     "date": "Sat, 26 Dec 2026 22:00:42 GMT"
+     "titre": "Crypto Market Today, Dec. 26: Crypto Markets Show Signs of Life as Bitcoin Holds Near $50,000 Heading Into 2027 - Nasdaq",
+     "source": "Nasdaq",
+     "date": "Sat, 26 Dec 2026 22:16:00 GMT"
     }
    ],
    "source": "Google News"
@@ -179,45 +158,20 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.46,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 7,
-   "titres_24h": 49,
-   "escalade": 13,
-   "apaisement": 2,
-   "ton": 0.65,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "China called on the United States to stop threatening Cuba amid Trump's statements about a possible military operation - Українські Національні Новини (УНН)",
-     "source": "Українські Національні Новини (УНН)",
-     "date": "Sat, 26 Dec 2026 22:16:18 GMT"
-    },
-    {
-     "titre": "China urges Trump to abandon military threats against Cuba and lift sanctions - RBC-Ukraine",
-     "source": "RBC-Ukraine",
-     "date": "Sat, 26 Dec 2026 21:30:00 GMT"
-    },
-    {
-     "titre": "Liam Neeson's recent film raises question of cost versus profit for Australia - ABC News & Headlines – Australian Broadcasting Corporation",
-     "source": "ABC News & Headlines – Australian Broadcasting Corporation",
-     "date": "Sat, 26 Dec 2026 21:10:42 GMT"
-    },
-    {
-     "titre": "US-Cuba Tensions Raise New Risks for Bitcoin and Global Markets - Cryptonews.net",
-     "source": "Cryptonews.net",
-     "date": "Sat, 26 Dec 2026 20:30:04 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   }
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797723666228,
-    "c6": 8
-   },
    {
     "t": 1797726365614,
     "c6": 7
@@ -1165,13 +1119,13 @@
    {
     "t": 1798325927093,
     "c6": 8
+   },
+   {
+    "t": 1798328471420,
+    "c6": 3
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797723666228,
-    "c6": 7
-   },
    {
     "t": 1797726365614,
     "c6": 8
@@ -2119,13 +2073,13 @@
    {
     "t": 1798325927093,
     "c6": 8
+   },
+   {
+    "t": 1798328471420,
+    "c6": 0
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797723666228,
-    "c6": 0
-   },
    {
     "t": 1797726365614,
     "c6": 32
@@ -3073,13 +3027,13 @@
    {
     "t": 1798325927093,
     "c6": 38
+   },
+   {
+    "t": 1798328471420,
+    "c6": 32
    }
   ],
   "GER40": [
-   {
-    "t": 1797723666228,
-    "c6": 9
-   },
    {
     "t": 1797726365614,
     "c6": 7
@@ -4027,13 +3981,13 @@
    {
     "t": 1798325927093,
     "c6": 11
+   },
+   {
+    "t": 1798328471420,
+    "c6": 9
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797723666228,
-    "c6": 20
-   },
    {
     "t": 1797726365614,
     "c6": 17
@@ -4980,15 +4934,15 @@
    },
    {
     "t": 1798325927093,
+    "c6": 16
+   },
+   {
+    "t": 1798328471420,
     "c6": 16
    }
   ],
   "AUDUSD": [
    {
-    "t": 1797723666228,
-    "c6": 0
-   },
-   {
     "t": 1797726365614,
     "c6": 4
    },
@@ -5935,6 +5889,10 @@
    {
     "t": 1798325927093,
     "c6": 7
+   },
+   {
+    "t": 1798328471420,
+    "c6": 0
    }
   ]
  }
