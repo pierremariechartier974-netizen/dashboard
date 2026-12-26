@@ -1,52 +1,52 @@
 {
- "le": 1798284372671,
+ "le": 1798287068450,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 1.77,
+   "pic_couverture": 1.78,
    "reference": "7 j",
    "titres_6h": 27,
-   "titres_24h": 62,
+   "titres_24h": 63,
    "escalade": 9,
-   "apaisement": 1,
-   "ton": 0.23,
+   "apaisement": 3,
+   "ton": 0.15,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "IRGC: Two oil tankers hit mines in Hormuz despite US air cover - Howl.link",
+     "source": "Howl.link",
+     "date": "Sat, 26 Dec 2026 12:03:37 GMT"
+    },
+    {
+     "titre": "Iranian navy: oil tanker hits mine near Strait of Hormuz | Middle East News - Yeni Safak English",
+     "source": "Yeni Safak English",
+     "date": "Sat, 26 Dec 2026 11:31:00 GMT"
+    },
     {
      "titre": "Iranian Navy says third oil tanker catches fire near Strait of Hormuz - Report.az",
      "source": "Report.az",
      "date": "Sat, 26 Dec 2026 11:23:01 GMT"
     },
     {
-     "titre": "Iran’s IRGC Reports Explosions and Fires Aboard Two Oil Tankers in Strait of Hormuz, Blames Naval Mines - Hindusthan Samachar English",
-     "source": "Hindusthan Samachar English",
-     "date": "Sat, 26 Dec 2026 11:09:53 GMT"
-    },
-    {
-     "titre": "Two more oil tankers hit mines in Strait of Hormuz - Apa.az",
-     "source": "Apa.az",
-     "date": "Sat, 26 Dec 2026 11:06:00 GMT"
-    },
-    {
-     "titre": "Shafaq News..Third oil tanker hit by mine east of Hormuz - شفق نيوز",
-     "source": "شفق نيوز",
-     "date": "Sat, 26 Dec 2026 10:20:41 GMT"
+     "titre": "Japanese, French and Omani Vessels Cross the Strait of Hormuz - EnergyNow.com",
+     "source": "EnergyNow.com",
+     "date": "Sat, 26 Dec 2026 11:12:34 GMT"
     }
    ],
    "source": "Google News"
   },
   "XAUUSD": {
    "nom": "Or",
-   "niveau": "élevé",
-   "pic_couverture": 2.07,
+   "niveau": "normal",
+   "pic_couverture": 1.55,
    "reference": "7 j",
-   "titres_6h": 20,
-   "titres_24h": 59,
-   "escalade": 12,
-   "apaisement": 3,
-   "ton": 0.27,
-   "sens_probable": 1,
+   "titres_6h": 15,
+   "titres_24h": 57,
+   "escalade": 14,
+   "apaisement": 4,
+   "ton": 0.31,
+   "sens_probable": 0,
    "titres": [
     {
      "titre": "Marines, Metals and Modernisation: Trump’s New Geopolitical Dilemma - Modern Ghana",
@@ -56,7 +56,7 @@
     {
      "titre": "Beijing’s Amazon Gold Underwrites Tehran’s Sanctions Evasion - Middle East Forum",
      "source": "Middle East Forum",
-     "date": "Sat, 26 Dec 2026 11:03:45 GMT"
+     "date": "Sat, 26 Dec 2026 11:05:09 GMT"
     },
     {
      "titre": "Gold price falls by Rs. 1,000 to Rs. 386,136 per tola in Pakistan - UrduPoint",
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.54,
+   "pic_couverture": 1.56,
    "reference": "7 j",
-   "titres_6h": 54,
+   "titres_6h": 55,
    "titres_24h": 98,
    "escalade": 51,
-   "apaisement": 55,
-   "ton": -0.05,
+   "apaisement": 56,
+   "ton": -0.07,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Russian strikes pummel Ukraine as Christmas ceasefire expires - NBC News",
-     "source": "NBC News",
-     "date": "Sat, 26 Dec 2026 11:17:02 GMT"
+     "titre": "Poland builds up border defences as Russia’s war threatens to spread - The Globe and Mail",
+     "source": "The Globe and Mail",
+     "date": "Sat, 26 Dec 2026 12:00:00 GMT"
     },
     {
-     "titre": "Ukraine Ceasefire Ends Without Extension After Trump Calls It a ‘Christmas Gift’ - fish4news.co.uk",
-     "source": "fish4news.co.uk",
-     "date": "Sat, 26 Dec 2026 11:04:12 GMT"
+     "titre": "2 killed as Russia, Ukraine report renewed strikes after Christmas ceasefire - Anadolu Ajansı",
+     "source": "Anadolu Ajansı",
+     "date": "Sat, 26 Dec 2026 11:59:58 GMT"
     },
     {
-     "titre": "Ukraine News Today: Breaking Updates & Live Coverage - December 26, 2026 from Kyiv Post - Kyiv Post",
-     "source": "Kyiv Post",
-     "date": "Sat, 26 Dec 2026 11:02:02 GMT"
+     "titre": "Russian attacks kill 1, injure 13 as Christmas ceasefire ends - NewsNation",
+     "source": "NewsNation",
+     "date": "Sat, 26 Dec 2026 11:40:58 GMT"
     },
     {
-     "titre": "Estonia is not waiting for the war in Ukraine to end - Defence24.com",
-     "source": "Defence24.com",
-     "date": "Sat, 26 Dec 2026 11:00:00 GMT"
+     "titre": "Russia attacks Kyiv after Christmas ceasefire, one person killed - Reuters",
+     "source": "Reuters",
+     "date": "Sat, 26 Dec 2026 11:27:35 GMT"
     }
    ],
    "source": "Google News"
@@ -109,34 +109,34 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 1.2,
+   "pic_couverture": 1.55,
    "reference": "7 j",
-   "titres_6h": 14,
-   "titres_24h": 56,
-   "escalade": 12,
-   "apaisement": 6,
-   "ton": 0.25,
+   "titres_6h": 18,
+   "titres_24h": 57,
+   "escalade": 14,
+   "apaisement": 7,
+   "ton": 0.24,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Poland builds up border defences as Russia’s war threatens to spread - The Globe and Mail",
+     "source": "The Globe and Mail",
+     "date": "Sat, 26 Dec 2026 12:00:00 GMT"
+    },
+    {
+     "titre": "Sybiha: Ceasefire is no excuse to delay Ukraine support - Breakingthenews.net",
+     "source": "Breakingthenews.net",
+     "date": "Sat, 26 Dec 2026 11:55:00 GMT"
+    },
+    {
+     "titre": "Ukrainian Red Cross Society backed by France and EU supplies generators to social facilities - Interfax-Ukraine",
+     "source": "Interfax-Ukraine",
+     "date": "Sat, 26 Dec 2026 11:47:05 GMT"
+    },
     {
      "titre": "Russia strikes Kyiv an hour after Christmas truce ends; Finland investigates suspected airspace violation - Firstpost",
      "source": "Firstpost",
      "date": "Sat, 26 Dec 2026 11:06:37 GMT"
-    },
-    {
-     "titre": "Russia: Ukraine violated ceasefire 5,924 times - Breakingthenews.net",
-     "source": "Breakingthenews.net",
-     "date": "Sat, 26 Dec 2026 10:00:00 GMT"
-    },
-    {
-     "titre": "Cuba war fears erupt as US warship spotted after 'invasion' threats - Daily Express",
-     "source": "Daily Express",
-     "date": "Sat, 26 Dec 2026 09:48:00 GMT"
-    },
-    {
-     "titre": "Israel under Eisenkot: A change of guard, not necessarily a change of course - Firstpost",
-     "source": "Firstpost",
-     "date": "Sat, 26 Dec 2026 09:46:38 GMT"
     }
    ],
    "source": "Google News"
@@ -144,34 +144,34 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.03,
+   "pic_couverture": 1.12,
    "reference": "7 j",
-   "titres_6h": 23,
+   "titres_6h": 25,
    "titres_24h": 98,
-   "escalade": 8,
+   "escalade": 6,
    "apaisement": 1,
-   "ton": 0.2,
+   "ton": 0.15,
    "sens_probable": 0,
    "titres": [
     {
      "titre": "Bitcoin ETFs in 2026: Record Outflows and the First Losing Year - Bitcoin News",
      "source": "Bitcoin News",
-     "date": "Sat, 26 Dec 2026 11:07:26 GMT"
+     "date": "Sat, 26 Dec 2026 11:59:35 GMT"
     },
     {
-     "titre": "BlackRock’s IBIT took 87.8% of overnight Bitcoin ETF dollar volume through Dec. 23 - PrimeXBT",
-     "source": "PrimeXBT",
-     "date": "Sat, 26 Dec 2026 11:02:09 GMT"
+     "titre": "Bitcoin rebounds, but ETF outflows and extreme ... - Pluang",
+     "source": "Pluang",
+     "date": "Sat, 26 Dec 2026 11:41:51 GMT"
     },
     {
-     "titre": "BlackRock controls nearly nine out of every ten dollars traded in Bitcoin ETFs overnight - CryptoSlate",
-     "source": "CryptoSlate",
-     "date": "Sat, 26 Dec 2026 10:45:38 GMT"
+     "titre": "Bitcoin recovered from seven 50% drops, Bloomberg analyst says, urging scrutiny of ETF holdings - TOKENPOST",
+     "source": "TOKENPOST",
+     "date": "Sat, 26 Dec 2026 11:40:30 GMT"
     },
     {
-     "titre": "Crypto: Zcash Crushes XRP and Solana in ETF Inflows - Cointribune",
-     "source": "Cointribune",
-     "date": "Sat, 26 Dec 2026 10:34:53 GMT"
+     "titre": "Bitcoin has recovered from seven 50% declines, while Balchunas urges ETF investors to check holdings and fees. - Pluang",
+     "source": "Pluang",
+     "date": "Sat, 26 Dec 2026 11:39:51 GMT"
     }
    ],
    "source": "Google News"
@@ -179,19 +179,24 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.47,
+   "pic_couverture": 0.54,
    "reference": "7 j",
-   "titres_6h": 7,
-   "titres_24h": 48,
-   "escalade": 12,
-   "apaisement": 4,
-   "ton": 0.47,
+   "titres_6h": 8,
+   "titres_24h": 50,
+   "escalade": 13,
+   "apaisement": 5,
+   "ton": 0.42,
    "sens_probable": 0,
    "titres": [
     {
      "titre": "Beijing’s Amazon Gold Underwrites Tehran’s Sanctions Evasion - Middle East Forum",
      "source": "Middle East Forum",
-     "date": "Sat, 26 Dec 2026 11:03:45 GMT"
+     "date": "Sat, 26 Dec 2026 11:05:09 GMT"
+    },
+    {
+     "titre": "BREAKING: Iran Hits Back At Australia, Declares Royal Australian Navy A ‘Terrorist Organisation’ In Dramatic Escalation Of Diplomatic Tensions - The Sunday Guardian",
+     "source": "The Sunday Guardian",
+     "date": "Sat, 26 Dec 2026 11:03:26 GMT"
     },
     {
      "titre": "Given No Choice by Trump – Canada Embraces Asia to Save Auto Heartland Squeezed by U.S. Tariffs - EnergyNow.com",
@@ -202,11 +207,6 @@
      "titre": "Opinion | China is raising property sector’s profile, but don’t expect more stimulus - South China Morning Post",
      "source": "South China Morning Post",
      "date": "Sat, 26 Dec 2026 08:30:08 GMT"
-    },
-    {
-     "titre": "China Demands that the U.S. Cease Military Threats Against Cuba and Lift the Blockade - Radio Rebelde -",
-     "source": "Radio Rebelde -",
-     "date": "Sat, 26 Dec 2026 07:09:38 GMT"
     }
    ],
    "source": "Google News"
@@ -214,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797681977444,
-    "c6": 38
-   },
    {
     "t": 1797684658790,
     "c6": 36
@@ -1169,13 +1165,13 @@
    {
     "t": 1798284372671,
     "c6": 27
+   },
+   {
+    "t": 1798287068450,
+    "c6": 27
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797681977444,
-    "c6": 10
-   },
    {
     "t": 1797684658790,
     "c6": 10
@@ -2127,13 +2123,13 @@
    {
     "t": 1798284372671,
     "c6": 20
+   },
+   {
+    "t": 1798287068450,
+    "c6": 15
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797681977444,
-    "c6": 32
-   },
    {
     "t": 1797684658790,
     "c6": 41
@@ -3085,14 +3081,14 @@
    {
     "t": 1798284372671,
     "c6": 54
+   },
+   {
+    "t": 1798287068450,
+    "c6": 55
    }
   ],
   "GER40": [
    {
-    "t": 1797681977444,
-    "c6": 16
-   },
-   {
     "t": 1797684658790,
     "c6": 17
    },
@@ -4043,14 +4039,14 @@
    {
     "t": 1798284372671,
     "c6": 14
+   },
+   {
+    "t": 1798287068450,
+    "c6": 18
    }
   ],
   "BTCUSD": [
    {
-    "t": 1797681977444,
-    "c6": 21
-   },
-   {
     "t": 1797684658790,
     "c6": 20
    },
@@ -5001,13 +4997,13 @@
    {
     "t": 1798284372671,
     "c6": 23
+   },
+   {
+    "t": 1798287068450,
+    "c6": 25
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797681977444,
-    "c6": 7
-   },
    {
     "t": 1797684658790,
     "c6": 8
@@ -5959,6 +5955,10 @@
    {
     "t": 1798284372671,
     "c6": 7
+   },
+   {
+    "t": 1798287068450,
+    "c6": 8
    }
   ]
  }
