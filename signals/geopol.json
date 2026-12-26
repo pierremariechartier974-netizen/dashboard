@@ -1,18 +1,23 @@
 {
- "le": 1798265175692,
+ "le": 1798267872686,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.69,
+   "pic_couverture": 0.63,
    "reference": "7 j",
-   "titres_6h": 11,
-   "titres_24h": 93,
-   "escalade": 8,
+   "titres_6h": 10,
+   "titres_24h": 89,
+   "escalade": 7,
    "apaisement": 0,
-   "ton": 0.36,
+   "ton": 0.33,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "IRGC said four oil tankers struck naval mines near Strait of Hormuz - ABNA English",
+     "source": "ABNA English",
+     "date": "Sat, 26 Dec 2026 05:56:00 GMT"
+    },
     {
      "titre": "4 non-compliant oil tankers explode in Hormuz after mines hit - Mehr News Agency",
      "source": "Mehr News Agency",
@@ -27,11 +32,6 @@
      "titre": "Four rogue oil tankers explode, catch fire in Strait of Hormuz - Parstoday English",
      "source": "Parstoday English",
      "date": "Sat, 26 Dec 2026 05:28:05 GMT"
-    },
-    {
-     "titre": "2 violating tankers catch fire in west Hormuz after mines hit - Mehr News Agency",
-     "source": "Mehr News Agency",
-     "date": "Sat, 26 Dec 2026 04:56:00 GMT"
     }
    ],
    "source": "Google News"
@@ -43,30 +43,30 @@
    "reference": "7 j",
    "titres_6h": 11,
    "titres_24h": 56,
-   "escalade": 12,
+   "escalade": 14,
    "apaisement": 5,
-   "ton": 0.32,
+   "ton": 0.36,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "South Korea to begin work on nuclear-powered submarine, seeks US fuel - Business Recorder",
+     "source": "Business Recorder",
+     "date": "Sat, 26 Dec 2026 06:35:37 GMT"
+    },
     {
      "titre": "Giorgi Gvalia: Georgia’s Geopolitical Choices Will Shape its European Future - INTERVIEW - Caspian Post",
      "source": "Caspian Post",
      "date": "Sat, 26 Dec 2026 05:59:22 GMT"
     },
     {
+     "titre": "Government plans Rs1.58 trillion borrowing to cut industrial electricity tariffs by 22%: report - Investify",
+     "source": "Investify",
+     "date": "Sat, 26 Dec 2026 05:51:30 GMT"
+    },
+    {
      "titre": "Russia launches ballistic missile attack on Kyiv after Christmas truce expires - Hiru News",
      "source": "Hiru News",
      "date": "Sat, 26 Dec 2026 05:38:46 GMT"
-    },
-    {
-     "titre": "Gold Rate Today, December 26: Check 18, 22 and 24 carat gold prices in Chennai, Mumbai, Delhi, Kolkata and other cities - The Indian Express",
-     "source": "The Indian Express",
-     "date": "Sat, 26 Dec 2026 05:10:18 GMT"
-    },
-    {
-     "titre": "'This Quagmire Must End': Sen. Duckworth Renews Calls To End Iran War - HuffPost",
-     "source": "HuffPost",
-     "date": "Sat, 26 Dec 2026 04:49:04 GMT"
     }
    ],
    "source": "Google News"
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.25,
+   "pic_couverture": 1.3,
    "reference": "7 j",
-   "titres_6h": 43,
+   "titres_6h": 45,
    "titres_24h": 97,
-   "escalade": 51,
-   "apaisement": 41,
-   "ton": 0.14,
+   "escalade": 53,
+   "apaisement": 46,
+   "ton": 0.1,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Russian missiles strike Kyiv after Christmas ceasefire ends - Latest news from Azerbaijan",
+     "source": "Latest news from Azerbaijan",
+     "date": "Sat, 26 Dec 2026 06:45:47 GMT"
+    },
+    {
+     "titre": "Russia launches strikes on Kyiv shortly after Christmas ceasefire ends - Washington Examiner",
+     "source": "Washington Examiner",
+     "date": "Sat, 26 Dec 2026 06:07:58 GMT"
+    },
+    {
+     "titre": "Shafaq News..Russia claims strikes on power plant, ship after Christmas truce - شفق نيوز",
+     "source": "شفق نيوز",
+     "date": "Sat, 26 Dec 2026 05:56:25 GMT"
+    },
     {
      "titre": "The World in Brief: Russia strikes Ukraine after ceasefire ends; festive warnings on AI - The Economist",
      "source": "The Economist",
      "date": "Sat, 26 Dec 2026 05:48:56 GMT"
-    },
-    {
-     "titre": "Russia strikes leave much of Kyiv without water after Christmas ceasefire ends, says city mayor - Capital FM Africa",
-     "source": "Capital FM Africa",
-     "date": "Sat, 26 Dec 2026 05:23:39 GMT"
-    },
-    {
-     "titre": "Ukrainian mother determined to keep Christmas spirit alive despite war with Russia: \"They can't break us\" - CBS News",
-     "source": "CBS News",
-     "date": "Sat, 26 Dec 2026 05:15:20 GMT"
-    },
-    {
-     "titre": "Kyiv hit with missiles shortly after Christmas ceasefire ends, says mayor - The Guardian",
-     "source": "The Guardian",
-     "date": "Sat, 26 Dec 2026 05:10:00 GMT"
     }
    ],
    "source": "Google News"
@@ -109,19 +109,19 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.86,
+   "pic_couverture": 0.69,
    "reference": "7 j",
-   "titres_6h": 10,
-   "titres_24h": 51,
+   "titres_6h": 8,
+   "titres_24h": 50,
    "escalade": 8,
    "apaisement": 3,
-   "ton": 0.31,
+   "ton": 0.33,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Pope Leo asks the world to wake up to children suffering in Sudan, Gaza and Ukraine - 3News",
-     "source": "3News",
-     "date": "Sat, 26 Dec 2026 05:27:26 GMT"
+     "titre": "Brussels goes quiet for Christmas. EU crisis room does not - EU Perspectives",
+     "source": "EU Perspectives",
+     "date": "Sat, 26 Dec 2026 06:10:27 GMT"
     },
     {
      "titre": "Russia reports 'group strike' after ceasefire end - Breakingthenews.net",
@@ -144,15 +144,25 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.27,
+   "pic_couverture": 0.18,
    "reference": "7 j",
-   "titres_6h": 6,
+   "titres_6h": 4,
    "titres_24h": 99,
-   "escalade": 3,
+   "escalade": 4,
    "apaisement": 0,
-   "ton": 0.13,
+   "ton": 0.18,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Bybit Freezes $600,000 Linked to Coinbase Hack - bloomingbit",
+     "source": "bloomingbit",
+     "date": "Sat, 26 Dec 2026 06:23:13 GMT"
+    },
+    {
+     "titre": "Bitcoin Supply-Demand Turning Point as BTC Price Eyes Recovery after ETF Inflows Surge - FXLeaders",
+     "source": "FXLeaders",
+     "date": "Sat, 26 Dec 2026 05:58:47 GMT"
+    },
     {
      "titre": "Tokenized stocks surge 501% as SEC rethinks U.S. trading rules – Details - AMBCrypto",
      "source": "AMBCrypto",
@@ -162,16 +172,6 @@
      "titre": "Two transformations in crypto markets: the licensing era in Europe, tokenization in stocks - Haberler.com",
      "source": "Haberler.com",
      "date": "Sat, 26 Dec 2026 01:17:13 GMT"
-    },
-    {
-     "titre": "Crypto Fear & Greed Index Rises to 15 Amid Weak Bitcoin Sentiment - KuCoin",
-     "source": "KuCoin",
-     "date": "Sat, 26 Dec 2026 00:34:48 GMT"
-    },
-    {
-     "titre": "Sanctions and AML Labels: Why Crypto Transactions Are Scrutinized More Closely - CoinSpot.io",
-     "source": "CoinSpot.io",
-     "date": "Sat, 26 Dec 2026 00:30:09 GMT"
     }
    ],
    "source": "Google News"
@@ -179,34 +179,34 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.33,
+   "pic_couverture": 0.4,
    "reference": "7 j",
-   "titres_6h": 5,
-   "titres_24h": 49,
-   "escalade": 10,
-   "apaisement": 1,
-   "ton": 0.9,
+   "titres_6h": 6,
+   "titres_24h": 50,
+   "escalade": 12,
+   "apaisement": 2,
+   "ton": 0.77,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "U.S. and China extend trade truce through July 10, 2027 - dukagjini.com",
+     "source": "dukagjini.com",
+     "date": "Sat, 26 Dec 2026 06:36:08 GMT"
+    },
+    {
+     "titre": "China Warns US Chip Controls Could Disrupt Global Supply Chains - Kurdistan24",
+     "source": "Kurdistan24",
+     "date": "Sat, 26 Dec 2026 06:21:04 GMT"
+    },
     {
      "titre": "China calls on Washington to end threats and lift sanctions on Cuba - Goa Chronicle",
      "source": "Goa Chronicle",
      "date": "Sat, 26 Dec 2026 04:48:46 GMT"
     },
     {
-     "titre": "US-China AI Chip Curbs: Trump Reverses Course on 3-Act Bill He Warned Could Cause a “Large-Scale Trade War” - NiftyTrader",
-     "source": "NiftyTrader",
-     "date": "Sat, 26 Dec 2026 03:24:23 GMT"
-    },
-    {
-     "titre": "China’s foreign ministry urges US to stop threatening Cuba with force - 联合早报",
-     "source": "联合早报",
-     "date": "Sat, 26 Dec 2026 01:06:04 GMT"
-    },
-    {
-     "titre": "Brussels takes China’s dairy tariffs to global trade watchdog - EU Perspectives",
-     "source": "EU Perspectives",
-     "date": "Sat, 26 Dec 2026 00:46:50 GMT"
+     "titre": "Trump set to add new sweeping tariffs, undeterred by midterms defeat: report - DD News",
+     "source": "DD News",
+     "date": "Sat, 26 Dec 2026 03:27:36 GMT"
     }
    ],
    "source": "Google News"
@@ -214,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797661272846,
-    "c6": 15
-   },
    {
     "t": 1797663967341,
     "c6": 20
@@ -1169,13 +1165,13 @@
    {
     "t": 1798265175692,
     "c6": 11
+   },
+   {
+    "t": 1798267872686,
+    "c6": 10
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797661272846,
-    "c6": 0
-   },
    {
     "t": 1797663967341,
     "c6": 8
@@ -2127,13 +2123,13 @@
    {
     "t": 1798265175692,
     "c6": 11
+   },
+   {
+    "t": 1798267872686,
+    "c6": 11
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797661272846,
-    "c6": 17
-   },
    {
     "t": 1797663967341,
     "c6": 18
@@ -3085,14 +3081,14 @@
    {
     "t": 1798265175692,
     "c6": 43
+   },
+   {
+    "t": 1798267872686,
+    "c6": 45
    }
   ],
   "GER40": [
    {
-    "t": 1797661272846,
-    "c6": 3
-   },
-   {
     "t": 1797663967341,
     "c6": 3
    },
@@ -4043,14 +4039,14 @@
    {
     "t": 1798265175692,
     "c6": 10
+   },
+   {
+    "t": 1798267872686,
+    "c6": 8
    }
   ],
   "BTCUSD": [
    {
-    "t": 1797661272846,
-    "c6": 10
-   },
-   {
     "t": 1797663967341,
     "c6": 11
    },
@@ -5001,13 +4997,13 @@
    {
     "t": 1798265175692,
     "c6": 6
+   },
+   {
+    "t": 1798267872686,
+    "c6": 4
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797661272846,
-    "c6": 12
-   },
    {
     "t": 1797663967341,
     "c6": 10
@@ -5959,6 +5955,10 @@
    {
     "t": 1798265175692,
     "c6": 5
+   },
+   {
+    "t": 1798267872686,
+    "c6": 6
    }
   ]
  }
