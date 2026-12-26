@@ -1,51 +1,30 @@
 {
- "le": 1798296630533,
+ "le": 1798299074517,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
-   "niveau": "élevé",
-   "pic_couverture": 2.4,
+   "niveau": "normal",
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 36,
-   "titres_24h": 74,
-   "escalade": 12,
-   "apaisement": 3,
-   "ton": 0.18,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Iran says five oil tankers ablaze after hitting mines in Hormuz Strait on Boxing Day - The Star",
-     "source": "The Star",
-     "date": "Sat, 26 Dec 2026 13:05:00 GMT"
-    },
-    {
-     "titre": "Iranian Media Reports Four Oil Tankers Collide with Mines Near Strait of Hormuz - news.sbs.co.kr",
-     "source": "news.sbs.co.kr",
-     "date": "Sat, 26 Dec 2026 13:00:22 GMT"
-    },
-    {
-     "titre": "Iranian Revolutionary Guard: Two Oil Tankers Explode West of Strait of Hormuz - وكالة سبأ",
-     "source": "وكالة سبأ",
-     "date": "Sat, 26 Dec 2026 12:20:40 GMT"
-    },
-    {
-     "titre": "Two Oil Tankers Explode in Western Strait of Hormuz - WANA News Agency",
-     "source": "WANA News Agency",
-     "date": "Sat, 26 Dec 2026 12:15:21 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "XAUUSD": {
    "nom": "Or",
    "niveau": "élevé",
-   "pic_couverture": 2.17,
+   "pic_couverture": 1.95,
    "reference": "7 j",
-   "titres_6h": 21,
+   "titres_6h": 19,
    "titres_24h": 59,
-   "escalade": 14,
-   "apaisement": 3,
-   "ton": 0.29,
+   "escalade": 18,
+   "apaisement": 2,
+   "ton": 0.43,
    "sens_probable": 1,
    "titres": [
     {
@@ -54,19 +33,19 @@
      "date": "Sat, 26 Dec 2026 14:42:00 GMT"
     },
     {
+     "titre": "[UPDATED] Two women killed by shrapnel from intercepted Houthi missile in Riyadh region - NST Online",
+     "source": "NST Online",
+     "date": "Sat, 26 Dec 2026 14:32:06 GMT"
+    },
+    {
      "titre": "The Ukraine war and the EU’s imperial ambitions - Counterfire",
      "source": "Counterfire",
-     "date": "Sat, 26 Dec 2026 14:26:15 GMT"
+     "date": "Sat, 26 Dec 2026 14:26:45 GMT"
     },
     {
      "titre": "Russian missile strikes kill one and injure 13 in Kyiv - Hiru News",
      "source": "Hiru News",
      "date": "Sat, 26 Dec 2026 12:57:22 GMT"
-    },
-    {
-     "titre": "Ousted Bangladeshi PM Hasina reaffirms return plan, government dismisses it - Aaj English TV",
-     "source": "Aaj English TV",
-     "date": "Sat, 26 Dec 2026 12:56:48 GMT"
     }
    ],
    "source": "Google News"
@@ -74,34 +53,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.61,
+   "pic_couverture": 1.58,
    "reference": "7 j",
-   "titres_6h": 57,
-   "titres_24h": 92,
-   "escalade": 54,
-   "apaisement": 56,
-   "ton": -0.03,
+   "titres_6h": 56,
+   "titres_24h": 93,
+   "escalade": 55,
+   "apaisement": 58,
+   "ton": -0.04,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Russia Strikes Kyiv as Truce Ends; Finland Downs Russian Missile - La Voce di New York",
+     "source": "La Voce di New York",
+     "date": "Sat, 26 Dec 2026 15:22:41 GMT"
+    },
+    {
+     "titre": "Finland investigates suspected Russian airspace violation on Christmas evening, minister says - The Kyiv Independent",
+     "source": "The Kyiv Independent",
+     "date": "Sat, 26 Dec 2026 15:01:42 GMT"
+    },
+    {
+     "titre": "Inside the underground network helping thousands of Russian soldiers desert the Ukraine war - The Independent",
+     "source": "The Independent",
+     "date": "Sat, 26 Dec 2026 14:47:00 GMT"
+    },
     {
      "titre": "Russian strikes pummel Ukraine as Christmas ceasefire expires - NBC News",
      "source": "NBC News",
      "date": "Sat, 26 Dec 2026 14:45:49 GMT"
-    },
-    {
-     "titre": "Russia strikes Kyiv after Christmas ceasefire, leaving 3,000 buildings without heat - Türkiye Today",
-     "source": "Türkiye Today",
-     "date": "Sat, 26 Dec 2026 14:39:54 GMT"
-    },
-    {
-     "titre": "A Guitar, a Diary a Piece of Home – What Ukrainians Took When They Fled Russia’s War - Kyiv Post",
-     "source": "Kyiv Post",
-     "date": "Sat, 26 Dec 2026 14:36:49 GMT"
-    },
-    {
-     "titre": "Russia attacks leave Kyiv apartments damaged after Christmas ceasefire - Reuters",
-     "source": "Reuters",
-     "date": "Sat, 26 Dec 2026 14:34:25 GMT"
     }
    ],
    "source": "Google News"
@@ -109,15 +88,20 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 1.73,
+   "pic_couverture": 1.64,
    "reference": "7 j",
-   "titres_6h": 20,
-   "titres_24h": 56,
+   "titres_6h": 19,
+   "titres_24h": 54,
    "escalade": 9,
    "apaisement": 5,
    "ton": 0.14,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "President Erdoğan: In 2027, the wind will blow behind those who invest, produce, and export. - Haberler.com",
+     "source": "Haberler.com",
+     "date": "Sat, 26 Dec 2026 15:15:33 GMT"
+    },
     {
      "titre": "Zelensky: Russia's ceasefire breach demands firm response - Breakingthenews.net",
      "source": "Breakingthenews.net",
@@ -132,11 +116,6 @@
      "titre": "Iraq’s Kataib Hezbollah warns Baghdad residents near US embassy to move away - Firstpost",
      "source": "Firstpost",
      "date": "Sat, 26 Dec 2026 13:21:30 GMT"
-    },
-    {
-     "titre": "The depletion of European natural gas reserves slowed this month - Bloomberg - Українські Національні Новини (УНН)",
-     "source": "Українські Національні Новини (УНН)",
-     "date": "Sat, 26 Dec 2026 13:21:05 GMT"
     }
    ],
    "source": "Google News"
@@ -144,15 +123,20 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.58,
+   "pic_couverture": 1.68,
    "reference": "7 j",
-   "titres_6h": 35,
+   "titres_6h": 37,
    "titres_24h": 98,
    "escalade": 10,
    "apaisement": 1,
-   "ton": 0.2,
+   "ton": 0.18,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Bitcoin’s Support Near $50,000: What Could Break It and What Could Sustain It? - 24/7 Wall St.",
+     "source": "24/7 Wall St.",
+     "date": "Sat, 26 Dec 2026 15:20:00 GMT"
+    },
     {
      "titre": "Bitcoin ETFs Attract $281.7 Million on Christmas Eve but December Outflows Remain Near $1.7 Billion - FinanceFeeds",
      "source": "FinanceFeeds",
@@ -167,11 +151,6 @@
      "titre": "MiCA crypto register has faulty links in 100 entries - The Cryptonomist",
      "source": "The Cryptonomist",
      "date": "Sat, 26 Dec 2026 13:49:42 GMT"
-    },
-    {
-     "titre": "Bitcoin 2026 Wrapped: A Year of Heavy Losses, ETF Shifts and Major Developments - TechJuice",
-     "source": "TechJuice",
-     "date": "Sat, 26 Dec 2026 13:22:41 GMT"
     }
    ],
    "source": "Google News"
@@ -179,13 +158,13 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.4,
+   "pic_couverture": 0.27,
    "reference": "7 j",
-   "titres_6h": 6,
-   "titres_24h": 50,
-   "escalade": 15,
-   "apaisement": 4,
-   "ton": 0.5,
+   "titres_6h": 4,
+   "titres_24h": 49,
+   "escalade": 14,
+   "apaisement": 3,
+   "ton": 0.55,
    "sens_probable": 0,
    "titres": [
     {
@@ -214,10 +193,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797692466946,
-    "c6": 0
-   },
    {
     "t": 1797695170695,
     "c6": 23
@@ -1173,13 +1148,13 @@
    {
     "t": 1798296630533,
     "c6": 36
+   },
+   {
+    "t": 1798299074517,
+    "c6": 0
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797692466946,
-    "c6": 7
-   },
    {
     "t": 1797695170695,
     "c6": 10
@@ -2135,13 +2110,13 @@
    {
     "t": 1798296630533,
     "c6": 21
+   },
+   {
+    "t": 1798299074517,
+    "c6": 19
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797692466946,
-    "c6": 40
-   },
    {
     "t": 1797695170695,
     "c6": 44
@@ -3097,14 +3072,14 @@
    {
     "t": 1798296630533,
     "c6": 57
+   },
+   {
+    "t": 1798299074517,
+    "c6": 56
    }
   ],
   "GER40": [
    {
-    "t": 1797692466946,
-    "c6": 0
-   },
-   {
     "t": 1797695170695,
     "c6": 17
    },
@@ -4059,14 +4034,14 @@
    {
     "t": 1798296630533,
     "c6": 20
+   },
+   {
+    "t": 1798299074517,
+    "c6": 19
    }
   ],
   "BTCUSD": [
    {
-    "t": 1797692466946,
-    "c6": 17
-   },
-   {
     "t": 1797695170695,
     "c6": 17
    },
@@ -5021,13 +4996,13 @@
    {
     "t": 1798296630533,
     "c6": 35
+   },
+   {
+    "t": 1798299074517,
+    "c6": 37
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797692466946,
-    "c6": 6
-   },
    {
     "t": 1797695170695,
     "c6": 5
@@ -5983,6 +5958,10 @@
    {
     "t": 1798296630533,
     "c6": 6
+   },
+   {
+    "t": 1798299074517,
+    "c6": 4
    }
   ]
  }
