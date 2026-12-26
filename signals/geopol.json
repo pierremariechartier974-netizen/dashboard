@@ -1,5 +1,5 @@
 {
- "le": 1798247471404,
+ "le": 1798248969722,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
@@ -7,12 +7,17 @@
    "pic_couverture": 0.55,
    "reference": "7 j",
    "titres_6h": 9,
-   "titres_24h": 74,
-   "escalade": 8,
+   "titres_24h": 70,
+   "escalade": 7,
    "apaisement": 0,
-   "ton": 0.44,
+   "ton": 0.39,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Iran says 4 oil tankers damaged by mines in Hormuz - NewsBytes",
+     "source": "NewsBytes",
+     "date": "Sat, 26 Dec 2026 01:13:57 GMT"
+    },
     {
      "titre": "Iran claims four oil tankers hit naval mines in Strait of Hormuz in a single day - The Economic Times",
      "source": "The Economic Times",
@@ -27,11 +32,6 @@
      "titre": "Iran Claims 2 More Oil Tankers Explode In Strait Of Hormuz - NDTV",
      "source": "NDTV",
      "date": "Sat, 26 Dec 2026 00:06:30 GMT"
-    },
-    {
-     "titre": "Shafaq News..Iran reports fires on two oil tankers near Hormuz - شفق نيوز",
-     "source": "شفق نيوز",
-     "date": "Fri, 25 Dec 2026 22:44:28 GMT"
     }
    ],
    "source": "Google News"
@@ -39,10 +39,10 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.05,
+   "pic_couverture": 1.04,
    "reference": "7 j",
    "titres_6h": 10,
-   "titres_24h": 54,
+   "titres_24h": 55,
    "escalade": 14,
    "apaisement": 5,
    "ton": 0.41,
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.02,
+   "pic_couverture": 1.28,
    "reference": "7 j",
-   "titres_6h": 35,
-   "titres_24h": 92,
-   "escalade": 47,
-   "apaisement": 37,
-   "ton": 0.14,
+   "titres_6h": 44,
+   "titres_24h": 93,
+   "escalade": 51,
+   "apaisement": 40,
+   "ton": 0.15,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Russia Strikes Kyiv Minutes After Christmas Ceasefire Ends - ClashReport",
-     "source": "ClashReport",
-     "date": "Sat, 26 Dec 2026 01:05:00 GMT"
+     "titre": "Russia launches new attack on Ukraine ending holiday ceasefire - NBC News",
+     "source": "NBC News",
+     "date": "Sat, 26 Dec 2026 01:29:52 GMT"
     },
     {
-     "titre": "Russia launches attack on Ukraine moments after end of ceasefire - The Jerusalem Post",
-     "source": "The Jerusalem Post",
-     "date": "Sat, 26 Dec 2026 01:03:38 GMT"
+     "titre": "Russia attacks Kyiv with missiles after Christmas ceasefire ends, mayor says - CBS News",
+     "source": "CBS News",
+     "date": "Sat, 26 Dec 2026 01:29:37 GMT"
     },
     {
-     "titre": "Ukraine-Russia Christmas ceasefire ends - WPLG Local 10",
-     "source": "WPLG Local 10",
-     "date": "Sat, 26 Dec 2026 00:59:24 GMT"
+     "titre": "Christmas truce in Ukraine ends: what the first ceasefire changed - Around Prague",
+     "source": "Around Prague",
+     "date": "Sat, 26 Dec 2026 01:28:54 GMT"
     },
     {
-     "titre": "Kyiv mayor says city hit by missiles after Christmas ceasefire - Yahoo",
-     "source": "Yahoo",
-     "date": "Sat, 26 Dec 2026 00:50:00 GMT"
+     "titre": "Russia launches missile strikes against Kyiv hours after Christmas truce with Ukraine ended - Firstpost",
+     "source": "Firstpost",
+     "date": "Sat, 26 Dec 2026 01:19:46 GMT"
     }
    ],
    "source": "Google News"
@@ -109,13 +109,13 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.71,
+   "pic_couverture": 0.62,
    "reference": "7 j",
-   "titres_6h": 8,
-   "titres_24h": 56,
-   "escalade": 9,
+   "titres_6h": 7,
+   "titres_24h": 55,
+   "escalade": 8,
    "apaisement": 3,
-   "ton": 0.24,
+   "ton": 0.22,
    "sens_probable": 0,
    "titres": [
     {
@@ -150,7 +150,7 @@
    "titres_24h": 98,
    "escalade": 5,
    "apaisement": 0,
-   "ton": 0.1,
+   "ton": 0.11,
    "sens_probable": 0,
    "titres": [
     {
@@ -179,15 +179,20 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.27,
+   "pic_couverture": 0.4,
    "reference": "7 j",
-   "titres_6h": 4,
+   "titres_6h": 6,
    "titres_24h": 57,
-   "escalade": 14,
+   "escalade": 16,
    "apaisement": 2,
-   "ton": 0.63,
+   "ton": 0.7,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "China’s foreign ministry urges US to stop threatening Cuba with force - 联合早报",
+     "source": "联合早报",
+     "date": "Sat, 26 Dec 2026 01:06:04 GMT"
+    },
     {
      "titre": "Trump To Sign China Chip Curbs Despite His Own Warning Of Potential \"Large-Scale Trade War\" - Foreign Policy Journal",
      "source": "Foreign Policy Journal",
@@ -202,11 +207,6 @@
      "titre": "BBC analysis: New trade war between the US and China, at risk of a market of 4.2 trillion dollars - Balkanweb.com",
      "source": "Balkanweb.com",
      "date": "Fri, 25 Dec 2026 21:35:00 GMT"
-    },
-    {
-     "titre": "What Has Trump’s Trade War Ever Done For Us? - Foreign Policy",
-     "source": "Foreign Policy",
-     "date": "Fri, 25 Dec 2026 20:55:05 GMT"
     }
    ],
    "source": "Google News"
@@ -214,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797643287017,
-    "c6": 15
-   },
    {
     "t": 1797645959565,
     "c6": 19
@@ -1169,13 +1165,13 @@
    {
     "t": 1798247471404,
     "c6": 9
+   },
+   {
+    "t": 1798248969722,
+    "c6": 9
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797643287017,
-    "c6": 7
-   },
    {
     "t": 1797645959565,
     "c6": 7
@@ -2127,13 +2123,13 @@
    {
     "t": 1798247471404,
     "c6": 10
+   },
+   {
+    "t": 1798248969722,
+    "c6": 10
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797643287017,
-    "c6": 33
-   },
    {
     "t": 1797645959565,
     "c6": 28
@@ -3085,13 +3081,13 @@
    {
     "t": 1798247471404,
     "c6": 35
+   },
+   {
+    "t": 1798248969722,
+    "c6": 44
    }
   ],
   "GER40": [
-   {
-    "t": 1797643287017,
-    "c6": 4
-   },
    {
     "t": 1797645959565,
     "c6": 0
@@ -4043,13 +4039,13 @@
    {
     "t": 1798247471404,
     "c6": 8
+   },
+   {
+    "t": 1798248969722,
+    "c6": 7
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797643287017,
-    "c6": 23
-   },
    {
     "t": 1797645959565,
     "c6": 24
@@ -5000,15 +4996,15 @@
    },
    {
     "t": 1798247471404,
+    "c6": 15
+   },
+   {
+    "t": 1798248969722,
     "c6": 15
    }
   ],
   "AUDUSD": [
    {
-    "t": 1797643287017,
-    "c6": 7
-   },
-   {
     "t": 1797645959565,
     "c6": 6
    },
@@ -5959,6 +5955,10 @@
    {
     "t": 1798247471404,
     "c6": 4
+   },
+   {
+    "t": 1798248969722,
+    "c6": 6
    }
   ]
  }
