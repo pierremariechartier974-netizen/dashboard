@@ -1,16 +1,16 @@
 {
- "le": 1798318280788,
+ "le": 1798320980972,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.58,
+   "pic_couverture": 0.45,
    "reference": "7 j",
-   "titres_6h": 9,
-   "titres_24h": 81,
-   "escalade": 16,
+   "titres_6h": 7,
+   "titres_24h": 78,
+   "escalade": 12,
    "apaisement": 3,
-   "ton": 0.25,
+   "ton": 0.22,
    "sens_probable": 0,
    "titres": [
     {
@@ -39,15 +39,20 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.9,
+   "pic_couverture": 0.99,
    "reference": "7 j",
-   "titres_6h": 9,
-   "titres_24h": 60,
-   "escalade": 14,
-   "apaisement": 4,
-   "ton": 0.33,
+   "titres_6h": 10,
+   "titres_24h": 59,
+   "escalade": 11,
+   "apaisement": 3,
+   "ton": 0.32,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Gold prices higher - Business Recorder",
+     "source": "Business Recorder",
+     "date": "Sat, 26 Dec 2026 21:08:36 GMT"
+    },
     {
      "titre": "Five major geopolitical events to watch next week - Latest news from Azerbaijan",
      "source": "Latest news from Azerbaijan",
@@ -57,11 +62,6 @@
      "titre": "SAF’s Politics of Manufacturing Aggression, to What End? - horn review",
      "source": "horn review",
      "date": "Sat, 26 Dec 2026 19:36:00 GMT"
-    },
-    {
-     "titre": "Kyiv Christmas Ceasefire: Ukraine Seeks Longer Truce as Talks Continue - theopenpress.in",
-     "source": "theopenpress.in",
-     "date": "Sat, 26 Dec 2026 19:33:25 GMT"
     },
     {
      "titre": "The Ukraine war and the EU’s imperial ambitions - Stop the War",
@@ -77,31 +77,31 @@
    "pic_couverture": 1.16,
    "reference": "7 j",
    "titres_6h": 42,
-   "titres_24h": 87,
-   "escalade": 58,
-   "apaisement": 46,
-   "ton": 0.16,
+   "titres_24h": 88,
+   "escalade": 62,
+   "apaisement": 45,
+   "ton": 0.22,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Christmas ceasefire broken as strikes resume - Briefs Finance",
-     "source": "Briefs Finance",
-     "date": "Sat, 26 Dec 2026 20:38:00 GMT"
+     "titre": "Poland and Finland report new Russian military airspace violations - Al Jazeera",
+     "source": "Al Jazeera",
+     "date": "Sat, 26 Dec 2026 21:32:58 GMT"
     },
     {
-     "titre": "Russia, Ukraine in mutual attacks post-ceasefire; Zelensky lashes out - Yahoo",
-     "source": "Yahoo",
-     "date": "Sat, 26 Dec 2026 20:33:17 GMT"
+     "titre": "Russia resumes strikes on Ukraine hours after Christmas ceasefire ends - WHAS11",
+     "source": "WHAS11",
+     "date": "Sat, 26 Dec 2026 21:09:00 GMT"
     },
     {
-     "titre": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1 - AP News",
-     "source": "AP News",
-     "date": "Sat, 26 Dec 2026 20:29:00 GMT"
+     "titre": "Russia Resumes Strikes on Ukraine After Christmas Ceasefire Ends - International Business Times",
+     "source": "International Business Times",
+     "date": "Sat, 26 Dec 2026 21:08:48 GMT"
     },
     {
-     "titre": "AP sources: European security body breaks leadership stalemate that threatened its monitoring role in Ukraine - PBS",
-     "source": "PBS",
-     "date": "Sat, 26 Dec 2026 20:25:00 GMT"
+     "titre": "The New York Times. . Russia attacked Ukraine’s capital on Saturday after a Christmas cease-fire ended. The strikes in Kyiv killed one person and injured 13, rescuers said. https://nytimes.visitlink.me/n3Rrku - Facebook",
+     "source": "Facebook",
+     "date": "Sat, 26 Dec 2026 20:50:04 GMT"
     }
    ],
    "source": "Google News"
@@ -109,15 +109,20 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.86,
+   "pic_couverture": 0.68,
    "reference": "7 j",
-   "titres_6h": 10,
-   "titres_24h": 60,
-   "escalade": 12,
+   "titres_6h": 8,
+   "titres_24h": 64,
+   "escalade": 11,
    "apaisement": 7,
-   "ton": 0.14,
+   "ton": 0.11,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Russia faces its worst industrial demand crisis in more than 30 years – Media - RBC-Ukraine",
+     "source": "RBC-Ukraine",
+     "date": "Sat, 26 Dec 2026 21:10:00 GMT"
+    },
     {
      "titre": "Zelensky warns of ‘massive’ Russian attack before New Year as Christmas truce ends - The Independent",
      "source": "The Independent",
@@ -132,11 +137,6 @@
      "titre": "Kyiv faces renewed power and water outages after Christmas truce ends - NewsGhana",
      "source": "NewsGhana",
      "date": "Sat, 26 Dec 2026 18:59:48 GMT"
-    },
-    {
-     "titre": "Russia and Belarus — Two Armies, One Defence Strategy - https://debuglies.com",
-     "source": "https://debuglies.com",
-     "date": "Sat, 26 Dec 2026 17:39:49 GMT"
     }
    ],
    "source": "Google News"
@@ -144,48 +144,69 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 0.98,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
+   "titres_6h": 22,
+   "titres_24h": 92,
+   "escalade": 10,
    "apaisement": 0,
-   "ton": 0.0,
+   "ton": 0.16,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Bitcoin Supply-Demand Turning Point as BTC Price Eyes Recovery after ETF Inflows Soar - FXLeaders",
+     "source": "FXLeaders",
+     "date": "Sat, 26 Dec 2026 21:01:17 GMT"
+    },
+    {
+     "titre": "Coinbase sees Fed hikes and quantum risks weighing on crypto into 2027 despite on-chain growth - Crypto Reporter",
+     "source": "Crypto Reporter",
+     "date": "Sat, 26 Dec 2026 20:24:05 GMT"
+    },
+    {
+     "titre": "Bitcoin (BTC) Price Prediction for December 2026 and 2026–2030 - YouHodler",
+     "source": "YouHodler",
+     "date": "Sat, 26 Dec 2026 20:08:07 GMT"
+    },
+    {
+     "titre": "Bitcoin’s Institutional Adoption Raises Decentralization Concerns - TechJuice",
+     "source": "TechJuice",
+     "date": "Sat, 26 Dec 2026 19:51:48 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.47,
+   "pic_couverture": 0.6,
    "reference": "7 j",
-   "titres_6h": 7,
-   "titres_24h": 45,
-   "escalade": 10,
-   "apaisement": 1,
-   "ton": 0.64,
+   "titres_6h": 9,
+   "titres_24h": 48,
+   "escalade": 11,
+   "apaisement": 2,
+   "ton": 0.6,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "China urges Trump to abandon military threats against Cuba and lift sanctions - RBC-Ukraine",
+     "source": "RBC-Ukraine",
+     "date": "Sat, 26 Dec 2026 21:30:00 GMT"
+    },
+    {
+     "titre": "Liam Neeson's recent film raises question of cost versus profit for Australia - ABC News & Headlines – Australian Broadcasting Corporation",
+     "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+     "date": "Sat, 26 Dec 2026 21:10:42 GMT"
+    },
     {
      "titre": "US-Cuba Tensions Raise New Risks for Bitcoin and Global Markets - Cryptonews.net",
      "source": "Cryptonews.net",
      "date": "Sat, 26 Dec 2026 20:30:04 GMT"
     },
     {
-     "titre": "China Urges US To End Military Threats Against Cuba, Saying Some Americans Warned of “Unforeseeable Consequences” - NewsBreak: Local News & Alerts",
-     "source": "NewsBreak: Local News & Alerts",
-     "date": "Sat, 26 Dec 2026 18:36:58 GMT"
-    },
-    {
-     "titre": "Why are tensions high between the US and Cuba right now? - BBC",
-     "source": "BBC",
-     "date": "Sat, 26 Dec 2026 17:10:46 GMT"
-    },
-    {
-     "titre": "Trump’s chip war with China leaves Burnham facing an impossible choice - The i Paper",
-     "source": "The i Paper",
-     "date": "Sat, 26 Dec 2026 16:55:43 GMT"
+     "titre": "US-China Truce Extended to July, but the 100% Chinese EV Tariff Stays - EVXL.co",
+     "source": "EVXL.co",
+     "date": "Sat, 26 Dec 2026 20:02:00 GMT"
     }
    ],
    "source": "Google News"
@@ -193,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797714669548,
-    "c6": 13
-   },
    {
     "t": 1797717376297,
     "c6": 0
@@ -1148,13 +1165,13 @@
    {
     "t": 1798318280788,
     "c6": 9
+   },
+   {
+    "t": 1798320980972,
+    "c6": 7
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797714669548,
-    "c6": 4
-   },
    {
     "t": 1797717376297,
     "c6": 0
@@ -2106,13 +2123,13 @@
    {
     "t": 1798318280788,
     "c6": 9
+   },
+   {
+    "t": 1798320980972,
+    "c6": 10
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797714669548,
-    "c6": 36
-   },
    {
     "t": 1797717376297,
     "c6": 0
@@ -3064,13 +3081,13 @@
    {
     "t": 1798318280788,
     "c6": 42
+   },
+   {
+    "t": 1798320980972,
+    "c6": 42
    }
   ],
   "GER40": [
-   {
-    "t": 1797714669548,
-    "c6": 12
-   },
    {
     "t": 1797717376297,
     "c6": 0
@@ -4022,14 +4039,14 @@
    {
     "t": 1798318280788,
     "c6": 10
+   },
+   {
+    "t": 1798320980972,
+    "c6": 8
    }
   ],
   "BTCUSD": [
    {
-    "t": 1797714669548,
-    "c6": 23
-   },
-   {
     "t": 1797717376297,
     "c6": 0
    },
@@ -4980,14 +4997,14 @@
    {
     "t": 1798318280788,
     "c6": 0
+   },
+   {
+    "t": 1798320980972,
+    "c6": 22
    }
   ],
   "AUDUSD": [
    {
-    "t": 1797714669548,
-    "c6": 3
-   },
-   {
     "t": 1797717376297,
     "c6": 0
    },
@@ -5938,6 +5955,10 @@
    {
     "t": 1798318280788,
     "c6": 7
+   },
+   {
+    "t": 1798320980972,
+    "c6": 9
    }
   ]
  }
