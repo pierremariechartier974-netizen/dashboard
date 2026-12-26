@@ -1,9 +1,9 @@
 {
- "le": 1798282523581,
- "fenetre": "kill zone de Londres",
- "setups": true,
+ "le": 1798282823653,
+ "fenetre": "session de Londres (après-midi)",
+ "setups": false,
  "actifs": {
-  "BTCUSD": "stop trop large (entrée tardive) ; supply H1 touchée, CHoCH M5 pas encore validé"
+  "BTCUSD": "zones seulement (pas de signaux automatiques à cette heure)"
  },
  "sources": {
   "BTCUSD": "Capital.com",
@@ -12,12 +12,12 @@
  },
  "bougies": {
   "BTCUSD": {
-   "source": "Capital.com",
-   "ecart": null
+   "source": "Alpine (recalées sur Capital.com)",
+   "ecart": -16
   },
   "EURUSD": {
-   "source": "Capital.com",
-   "ecart": null
+   "source": "Alpine (recalées sur Capital.com)",
+   "ecart": 0.00001
   },
   "GER40": {
    "source": "Capital.com",
