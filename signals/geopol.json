@@ -1,16 +1,16 @@
 {
- "le": 1798309877653,
+ "le": 1798312567758,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.59,
+   "pic_couverture": 0.46,
    "reference": "7 j",
-   "titres_6h": 9,
-   "titres_24h": 79,
-   "escalade": 14,
+   "titres_6h": 7,
+   "titres_24h": 77,
+   "escalade": 13,
    "apaisement": 3,
-   "ton": 0.21,
+   "ton": 0.2,
    "sens_probable": 0,
    "titres": [
     {
@@ -39,15 +39,25 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.22,
+   "pic_couverture": 1.01,
    "reference": "7 j",
-   "titres_6h": 12,
-   "titres_24h": 58,
+   "titres_6h": 10,
+   "titres_24h": 53,
    "escalade": 13,
-   "apaisement": 4,
-   "ton": 0.28,
+   "apaisement": 3,
+   "ton": 0.4,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "The Ukraine war and the EU’s imperial ambitions - Stop the War",
+     "source": "Stop the War",
+     "date": "Sat, 26 Dec 2026 19:10:19 GMT"
+    },
+    {
+     "titre": "Gold Price Heads for Worst Year Since 2013 as Fed Hikes Bite - ClashReport",
+     "source": "ClashReport",
+     "date": "Sat, 26 Dec 2026 19:02:00 GMT"
+    },
     {
      "titre": "Kyiv Christmas Ceasefire: Ukraine Seeks Longer Truce as Talks Continue - theopenpress.in",
      "source": "theopenpress.in",
@@ -57,16 +67,6 @@
      "titre": "Russia Hits Kyiv With Missiles After Christmas Truce Ends, Killing 1 - HuffPost",
      "source": "HuffPost",
      "date": "Sat, 26 Dec 2026 15:38:41 GMT"
-    },
-    {
-     "titre": "Hoylake RNLI crew secure wins teapot in annual tug of war - BBC",
-     "source": "BBC",
-     "date": "Sat, 26 Dec 2026 14:54:32 GMT"
-    },
-    {
-     "titre": "HMS Victory: U.K. Weighs Salvage of 1744 Wreck With £1.1B Gold - ClashReport",
-     "source": "ClashReport",
-     "date": "Sat, 26 Dec 2026 14:42:00 GMT"
     }
    ],
    "source": "Google News"
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.53,
+   "pic_couverture": 1.42,
    "reference": "7 j",
-   "titres_6h": 55,
-   "titres_24h": 94,
-   "escalade": 59,
-   "apaisement": 53,
-   "ton": 0.07,
+   "titres_6h": 51,
+   "titres_24h": 93,
+   "escalade": 58,
+   "apaisement": 50,
+   "ton": 0.1,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Russia strikes Ukraine as holiday ceasefire ends - Fox News",
-     "source": "Fox News",
-     "date": "Sat, 26 Dec 2026 18:19:40 GMT"
+     "titre": "European security body breaks leadership stalemate that could hamper monitoring in Ukraine - Midland Daily News",
+     "source": "Midland Daily News",
+     "date": "Sat, 26 Dec 2026 19:07:30 GMT"
     },
     {
-     "titre": "Zelenskiy warns Russia may launch 'massive attack' before New Year - Reuters",
-     "source": "Reuters",
-     "date": "Sat, 26 Dec 2026 18:14:07 GMT"
+     "titre": "Ukraine’s Christmas ceasefire ends with missiles and drones - The Washington Post",
+     "source": "The Washington Post",
+     "date": "Sat, 26 Dec 2026 18:59:13 GMT"
     },
     {
-     "titre": "Russia strikes Ukraine after Christmas ceasefire expires - Modern Ghana",
-     "source": "Modern Ghana",
-     "date": "Sat, 26 Dec 2026 17:50:00 GMT"
+     "titre": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant - Al Jazeera",
+     "source": "Al Jazeera",
+     "date": "Sat, 26 Dec 2026 18:50:04 GMT"
     },
     {
-     "titre": "Russia pounds Kyiv with missiles shortly after first Christmas ceasefire ends - Reuters",
-     "source": "Reuters",
-     "date": "Sat, 26 Dec 2026 17:35:47 GMT"
+     "titre": "Russian Strikes Leave Much of Kyiv Without Water, Power and Heat After Christmas Truce Ends - NBC Palm Springs",
+     "source": "NBC Palm Springs",
+     "date": "Sat, 26 Dec 2026 18:37:51 GMT"
     }
    ],
    "source": "Google News"
@@ -109,10 +109,10 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 1.47,
+   "pic_couverture": 1.13,
    "reference": "7 j",
-   "titres_6h": 17,
-   "titres_24h": 57,
+   "titres_6h": 13,
+   "titres_24h": 59,
    "escalade": 12,
    "apaisement": 5,
    "ton": 0.2,
@@ -131,7 +131,7 @@
     {
      "titre": "President Erdoğan: In 2027, the wind will blow behind those who invest, produce, and export. - Haberler.com",
      "source": "Haberler.com",
-     "date": "Sat, 26 Dec 2026 15:15:33 GMT"
+     "date": "Sat, 26 Dec 2026 15:33:45 GMT"
     },
     {
      "titre": "Maldives clarifies Christmas curbs, says tourists can celebrate as usual after US criticism - Firstpost",
@@ -144,34 +144,34 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.94,
+   "pic_couverture": 1.12,
    "reference": "7 j",
-   "titres_6h": 21,
-   "titres_24h": 97,
-   "escalade": 9,
-   "apaisement": 1,
-   "ton": 0.13,
+   "titres_6h": 25,
+   "titres_24h": 96,
+   "escalade": 11,
+   "apaisement": 2,
+   "ton": 0.14,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "The North Korean FaceStealer Hack Was a Feat of Evil Genius - Gizmodo",
+     "source": "Gizmodo",
+     "date": "Sat, 26 Dec 2026 19:11:48 GMT"
+    },
+    {
+     "titre": "North Korean hackers breached two Binance executives' computers before separate group stole $6.3 billion: WSJ - The Block",
+     "source": "The Block",
+     "date": "Sat, 26 Dec 2026 19:09:56 GMT"
+    },
+    {
+     "titre": "Deal of the Year 2026: Mastercard's $1.8B BVNK Acquisition Takes the Crown - Bitcoin News",
+     "source": "Bitcoin News",
+     "date": "Sat, 26 Dec 2026 19:09:30 GMT"
+    },
     {
      "titre": "Coinbase loses $86 million, more than last quarter's operating income, to Christmas Day hack: onchain data - The Block",
      "source": "The Block",
      "date": "Sat, 26 Dec 2026 18:12:39 GMT"
-    },
-    {
-     "titre": "XRP or Solana: Which Has Benefited More From ETF Demand Since Launch? - Yahoo Finance",
-     "source": "Yahoo Finance",
-     "date": "Sat, 26 Dec 2026 16:53:39 GMT"
-    },
-    {
-     "titre": "KOL of the Year 2026: The Crypto Personalities Whose Takes Shaped a Chaotic Year - Bitcoin News",
-     "source": "Bitcoin News",
-     "date": "Sat, 26 Dec 2026 16:41:14 GMT"
-    },
-    {
-     "titre": "BlackRock's IBIT Takes 87.8% of Overnight Volume as Bitcoin ETF Liquidity Concentrates After Hours - BigGo Finance",
-     "source": "BigGo Finance",
-     "date": "Sat, 26 Dec 2026 16:35:00 GMT"
     }
    ],
    "source": "Google News"
@@ -179,13 +179,13 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.33,
+   "pic_couverture": 0.4,
    "reference": "7 j",
-   "titres_6h": 5,
-   "titres_24h": 46,
-   "escalade": 12,
-   "apaisement": 2,
-   "ton": 0.59,
+   "titres_6h": 6,
+   "titres_24h": 44,
+   "escalade": 11,
+   "apaisement": 1,
+   "ton": 0.71,
    "sens_probable": 0,
    "titres": [
     {
@@ -199,14 +199,14 @@
      "date": "Sat, 26 Dec 2026 16:30:00 GMT"
     },
     {
+     "titre": "\"Chip War\" - China Threatens the US - Vox News Albania",
+     "source": "Vox News Albania",
+     "date": "Sat, 26 Dec 2026 16:22:21 GMT"
+    },
+    {
      "titre": "China urges Washington to end threats, blockade and sanctions against Cuba - 24NewsHD",
      "source": "24NewsHD",
      "date": "Sat, 26 Dec 2026 15:29:15 GMT"
-    },
-    {
-     "titre": "China Urges US to Halt Military Threats and Sanctions Against Cuba - خبرگزاری اطلس",
-     "source": "خبرگزاری اطلس",
-     "date": "Sat, 26 Dec 2026 14:30:17 GMT"
     }
    ],
    "source": "Google News"
@@ -214,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797705977614,
-    "c6": 19
-   },
    {
     "t": 1797708671268,
     "c6": 17
@@ -1169,13 +1165,13 @@
    {
     "t": 1798309877653,
     "c6": 9
+   },
+   {
+    "t": 1798312567758,
+    "c6": 7
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797705977614,
-    "c6": 7
-   },
    {
     "t": 1797708671268,
     "c6": 0
@@ -2127,13 +2123,13 @@
    {
     "t": 1798309877653,
     "c6": 12
+   },
+   {
+    "t": 1798312567758,
+    "c6": 10
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797705977614,
-    "c6": 42
-   },
    {
     "t": 1797708671268,
     "c6": 40
@@ -3085,14 +3081,14 @@
    {
     "t": 1798309877653,
     "c6": 55
+   },
+   {
+    "t": 1798312567758,
+    "c6": 51
    }
   ],
   "GER40": [
    {
-    "t": 1797705977614,
-    "c6": 14
-   },
-   {
     "t": 1797708671268,
     "c6": 0
    },
@@ -4043,14 +4039,14 @@
    {
     "t": 1798309877653,
     "c6": 17
+   },
+   {
+    "t": 1798312567758,
+    "c6": 13
    }
   ],
   "BTCUSD": [
    {
-    "t": 1797705977614,
-    "c6": 15
-   },
-   {
     "t": 1797708671268,
     "c6": 24
    },
@@ -5001,14 +4997,14 @@
    {
     "t": 1798309877653,
     "c6": 21
+   },
+   {
+    "t": 1798312567758,
+    "c6": 25
    }
   ],
   "AUDUSD": [
    {
-    "t": 1797705977614,
-    "c6": 2
-   },
-   {
     "t": 1797708671268,
     "c6": 1
    },
@@ -5959,6 +5955,10 @@
    {
     "t": 1798309877653,
     "c6": 5
+   },
+   {
+    "t": 1798312567758,
+    "c6": 6
    }
   ]
  }
