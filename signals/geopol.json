@@ -1,16 +1,16 @@
 {
- "le": 1798323671873,
+ "le": 1798325927093,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.58,
+   "pic_couverture": 0.51,
    "reference": "7 j",
-   "titres_6h": 9,
-   "titres_24h": 77,
-   "escalade": 10,
-   "apaisement": 1,
-   "ton": 0.26,
+   "titres_6h": 8,
+   "titres_24h": 72,
+   "escalade": 9,
+   "apaisement": 0,
+   "ton": 0.31,
    "sens_probable": 0,
    "titres": [
     {
@@ -24,14 +24,14 @@
      "date": "Sat, 26 Dec 2026 19:57:18 GMT"
     },
     {
-     "titre": "Goldman Sachs Reports Resilient Middle Eastern Oil Exports Amid Strait of Hormuz Disruptions - Head Topics",
-     "source": "Head Topics",
-     "date": "Sat, 26 Dec 2026 19:43:00 GMT"
-    },
-    {
      "titre": "Middle East Oil Export Resilient Despite Hormuz Disruptions- Goldman - LEADERSHIP Newspapers",
      "source": "LEADERSHIP Newspapers",
      "date": "Sat, 26 Dec 2026 19:38:43 GMT"
+    },
+    {
+     "titre": "As the U.S. military closes in, Trump says the quiet part out loud: 'Cuba doesn’t have oil' - Fortune",
+     "source": "Fortune",
+     "date": "Sat, 26 Dec 2026 17:32:00 GMT"
     }
    ],
    "source": "Google News"
@@ -39,19 +39,24 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.98,
+   "pic_couverture": 0.78,
    "reference": "7 j",
-   "titres_6h": 10,
-   "titres_24h": 57,
-   "escalade": 11,
+   "titres_6h": 8,
+   "titres_24h": 58,
+   "escalade": 10,
    "apaisement": 3,
-   "ton": 0.32,
+   "ton": 0.29,
    "sens_probable": 0,
    "titres": [
     {
      "titre": "WEEKLY RECAP: Holiday season begins amid global tensions - Breakingthenews.net",
      "source": "Breakingthenews.net",
      "date": "Sat, 26 Dec 2026 22:00:00 GMT"
+    },
+    {
+     "titre": "‘White gold of the desert’: Why camel milk could be going global - ԱՐՑԱԽ ԼՐԱՏՎԱԿԱՆ",
+     "source": "ԱՐՑԱԽ ԼՐԱՏՎԱԿԱՆ",
+     "date": "Sat, 26 Dec 2026 20:43:05 GMT"
     },
     {
      "titre": "Five major geopolitical events to watch next week - Latest news from Azerbaijan",
@@ -62,11 +67,6 @@
      "titre": "SAF’s Politics of Manufacturing Aggression, to What End? - horn review",
      "source": "horn review",
      "date": "Sat, 26 Dec 2026 19:36:00 GMT"
-    },
-    {
-     "titre": "The Ukraine war and the EU’s imperial ambitions - Stop the War",
-     "source": "Stop the War",
-     "date": "Sat, 26 Dec 2026 19:10:16 GMT"
     }
    ],
    "source": "Google News"
@@ -74,13 +74,13 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.12,
+   "pic_couverture": 1.04,
    "reference": "7 j",
-   "titres_6h": 41,
-   "titres_24h": 85,
-   "escalade": 58,
+   "titres_6h": 38,
+   "titres_24h": 86,
+   "escalade": 56,
    "apaisement": 41,
-   "ton": 0.24,
+   "ton": 0.22,
    "sens_probable": 0,
    "titres": [
     {
@@ -109,13 +109,13 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.85,
+   "pic_couverture": 0.93,
    "reference": "7 j",
-   "titres_6h": 10,
-   "titres_24h": 63,
+   "titres_6h": 11,
+   "titres_24h": 62,
    "escalade": 11,
    "apaisement": 6,
-   "ton": 0.14,
+   "ton": 0.15,
    "sens_probable": 0,
    "titres": [
     {
@@ -134,9 +134,9 @@
      "date": "Sat, 26 Dec 2026 21:10:00 GMT"
     },
     {
-     "titre": "Biden says world faces nuclear 'Armageddon' as Putin 'isn't joking' about attack - The Sun",
-     "source": "The Sun",
-     "date": "Sat, 26 Dec 2026 19:51:48 GMT"
+     "titre": "President Erdoğan: In 2027, the wind will blow behind those who invest, produce, and export. - Haberler.com",
+     "source": "Haberler.com",
+     "date": "Sat, 26 Dec 2026 20:56:45 GMT"
     }
    ],
    "source": "Google News"
@@ -144,15 +144,20 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.89,
+   "pic_couverture": 0.71,
    "reference": "7 j",
-   "titres_6h": 20,
+   "titres_6h": 16,
    "titres_24h": 96,
    "escalade": 10,
    "apaisement": 0,
    "ton": 0.2,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Bitcoin slid from its October 2025 peak of $126... - Pluang",
+     "source": "Pluang",
+     "date": "Sat, 26 Dec 2026 22:54:33 GMT"
+    },
     {
      "titre": "Chinese tech firms reportedly ban Anthropic from AI models in response to Claude ban - Crypto Briefing",
      "source": "Crypto Briefing",
@@ -167,11 +172,6 @@
      "titre": "Bitcoin hovers near $50,000 after brief holiday push above the mark - Crypto Briefing",
      "source": "Crypto Briefing",
      "date": "Sat, 26 Dec 2026 22:00:42 GMT"
-    },
-    {
-     "titre": "Crypto Market Today, Dec. 26: Crypto Markets Show Signs of Life as Bitcoin Holds Near $50,000 Heading Into 2027 - The Motley Fool",
-     "source": "The Motley Fool",
-     "date": "Sat, 26 Dec 2026 21:56:03 GMT"
     }
    ],
    "source": "Google News"
@@ -179,15 +179,20 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.6,
+   "pic_couverture": 0.46,
    "reference": "7 j",
-   "titres_6h": 9,
-   "titres_24h": 48,
-   "escalade": 11,
+   "titres_6h": 7,
+   "titres_24h": 49,
+   "escalade": 13,
    "apaisement": 2,
-   "ton": 0.6,
+   "ton": 0.65,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "China called on the United States to stop threatening Cuba amid Trump's statements about a possible military operation - Українські Національні Новини (УНН)",
+     "source": "Українські Національні Новини (УНН)",
+     "date": "Sat, 26 Dec 2026 22:16:18 GMT"
+    },
     {
      "titre": "China urges Trump to abandon military threats against Cuba and lift sanctions - RBC-Ukraine",
      "source": "RBC-Ukraine",
@@ -202,11 +207,6 @@
      "titre": "US-Cuba Tensions Raise New Risks for Bitcoin and Global Markets - Cryptonews.net",
      "source": "Cryptonews.net",
      "date": "Sat, 26 Dec 2026 20:30:04 GMT"
-    },
-    {
-     "titre": "US-China Truce Extended to July, but the 100% Chinese EV Tariff Stays - EVXL.co",
-     "source": "EVXL.co",
-     "date": "Sat, 26 Dec 2026 20:02:00 GMT"
     }
    ],
    "source": "Google News"
@@ -214,14 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797720059111,
-    "c6": 11
-   },
-   {
-    "t": 1797720971116,
-    "c6": 9
-   },
    {
     "t": 1797723666228,
     "c6": 8
@@ -1169,17 +1161,13 @@
    {
     "t": 1798323671873,
     "c6": 9
+   },
+   {
+    "t": 1798325927093,
+    "c6": 8
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797720059111,
-    "c6": 0
-   },
-   {
-    "t": 1797720971116,
-    "c6": 8
-   },
    {
     "t": 1797723666228,
     "c6": 7
@@ -2127,17 +2115,13 @@
    {
     "t": 1798323671873,
     "c6": 10
+   },
+   {
+    "t": 1798325927093,
+    "c6": 8
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797720059111,
-    "c6": 32
-   },
-   {
-    "t": 1797720971116,
-    "c6": 32
-   },
    {
     "t": 1797723666228,
     "c6": 0
@@ -3085,17 +3069,13 @@
    {
     "t": 1798323671873,
     "c6": 41
+   },
+   {
+    "t": 1798325927093,
+    "c6": 38
    }
   ],
   "GER40": [
-   {
-    "t": 1797720059111,
-    "c6": 11
-   },
-   {
-    "t": 1797720971116,
-    "c6": 12
-   },
    {
     "t": 1797723666228,
     "c6": 9
@@ -4043,18 +4023,14 @@
    {
     "t": 1798323671873,
     "c6": 10
+   },
+   {
+    "t": 1798325927093,
+    "c6": 11
    }
   ],
   "BTCUSD": [
    {
-    "t": 1797720059111,
-    "c6": 19
-   },
-   {
-    "t": 1797720971116,
-    "c6": 19
-   },
-   {
     "t": 1797723666228,
     "c6": 20
    },
@@ -5001,18 +4977,14 @@
    {
     "t": 1798323671873,
     "c6": 20
+   },
+   {
+    "t": 1798325927093,
+    "c6": 16
    }
   ],
   "AUDUSD": [
    {
-    "t": 1797720059111,
-    "c6": 5
-   },
-   {
-    "t": 1797720971116,
-    "c6": 5
-   },
-   {
     "t": 1797723666228,
     "c6": 0
    },
@@ -5959,6 +5931,10 @@
    {
     "t": 1798323671873,
     "c6": 9
+   },
+   {
+    "t": 1798325927093,
+    "c6": 7
    }
   ]
  }
