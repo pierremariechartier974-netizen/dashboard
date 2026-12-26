@@ -1,18 +1,28 @@
 {
- "le": 1798312960966,
+ "le": 1798315573181,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.52,
+   "pic_couverture": 0.59,
    "reference": "7 j",
-   "titres_6h": 8,
-   "titres_24h": 79,
-   "escalade": 13,
+   "titres_6h": 9,
+   "titres_24h": 81,
+   "escalade": 15,
    "apaisement": 3,
-   "ton": 0.19,
+   "ton": 0.23,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Goldman Sachs Reports Resilient Middle Eastern Oil Exports Amid Strait of Hormuz Disruptions - Head Topics",
+     "source": "Head Topics",
+     "date": "Sat, 26 Dec 2026 19:43:00 GMT"
+    },
+    {
+     "titre": "Middle East Oil Export Resilient Despite Hormuz Disruptions- Goldman - LEADERSHIP Newspapers",
+     "source": "LEADERSHIP Newspapers",
+     "date": "Sat, 26 Dec 2026 19:38:43 GMT"
+    },
     {
      "titre": "Trump blockade threatens to wipe out Iran’s oil revenue, lawmaker warns - New York Post",
      "source": "New York Post",
@@ -22,16 +32,6 @@
      "titre": "Iran says oil tanker ablaze after sea mine collision in Hormuz - Al Jazeera",
      "source": "Al Jazeera",
      "date": "Sat, 26 Dec 2026 17:13:26 GMT"
-    },
-    {
-     "titre": "Why are tensions high between the US and Cuba right now? - BBC",
-     "source": "BBC",
-     "date": "Sat, 26 Dec 2026 17:10:46 GMT"
-    },
-    {
-     "titre": "Securing Kuwait’s oil exports: Overseas storage or alternatives beyond Hormuz? - Kuwait Times",
-     "source": "Kuwait Times",
-     "date": "Sat, 26 Dec 2026 15:33:46 GMT"
     }
    ],
    "source": "Google News"
@@ -39,34 +39,34 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.01,
+   "pic_couverture": 0.9,
    "reference": "7 j",
-   "titres_6h": 10,
-   "titres_24h": 57,
+   "titres_6h": 9,
+   "titres_24h": 58,
    "escalade": 13,
-   "apaisement": 4,
-   "ton": 0.31,
+   "apaisement": 2,
+   "ton": 0.41,
    "sens_probable": 0,
    "titres": [
     {
+     "titre": "SAF’s Politics of Manufacturing Aggression, to What End? - horn review",
+     "source": "horn review",
+     "date": "Sat, 26 Dec 2026 19:36:00 GMT"
+    },
+    {
+     "titre": "Kyiv Christmas Ceasefire: Ukraine Seeks Longer Truce as Talks Continue - theopenpress.in",
+     "source": "theopenpress.in",
+     "date": "Sat, 26 Dec 2026 19:33:25 GMT"
+    },
+    {
      "titre": "The Ukraine war and the EU’s imperial ambitions - Stop the War",
      "source": "Stop the War",
-     "date": "Sat, 26 Dec 2026 19:10:19 GMT"
+     "date": "Sat, 26 Dec 2026 19:10:16 GMT"
     },
     {
      "titre": "Gold Price Heads for Worst Year Since 2013 as Fed Hikes Bite - ClashReport",
      "source": "ClashReport",
      "date": "Sat, 26 Dec 2026 19:02:00 GMT"
-    },
-    {
-     "titre": "Senate Approves 97 Bills in 2026 Key Legislation and Reforms - Aaj News - Aaj English TV",
-     "source": "Aaj English TV",
-     "date": "Sat, 26 Dec 2026 17:07:06 GMT"
-    },
-    {
-     "titre": "Kyiv Christmas Ceasefire: Ukraine Seeks Longer Truce as Talks Continue - theopenpress.in",
-     "source": "theopenpress.in",
-     "date": "Sat, 26 Dec 2026 16:51:29 GMT"
     }
    ],
    "source": "Google News"
@@ -74,24 +74,24 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.42,
+   "pic_couverture": 1.28,
    "reference": "7 j",
-   "titres_6h": 51,
-   "titres_24h": 90,
-   "escalade": 58,
-   "apaisement": 50,
+   "titres_6h": 46,
+   "titres_24h": 89,
+   "escalade": 55,
+   "apaisement": 47,
    "ton": 0.11,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Ukraine’s Zelenskyy warns Russia could launch ‘massive attack a few days before New Year’s’ - WFIW",
-     "source": "WFIW",
-     "date": "Sat, 26 Dec 2026 19:16:43 GMT"
+     "titre": "The persistent Starlink slowdown leaving Ukraine even more exposed - The Times",
+     "source": "The Times",
+     "date": "Sat, 26 Dec 2026 20:00:00 GMT"
     },
     {
-     "titre": "Ukraine’s Christmas ceasefire ends with missiles and drones - The Washington Post",
-     "source": "The Washington Post",
-     "date": "Sat, 26 Dec 2026 18:59:13 GMT"
+     "titre": "Russia Ukraine War - GazetteXtra",
+     "source": "GazetteXtra",
+     "date": "Sat, 26 Dec 2026 19:29:02 GMT"
     },
     {
      "titre": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant - Al Jazeera",
@@ -109,15 +109,20 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.95,
+   "pic_couverture": 0.86,
    "reference": "7 j",
-   "titres_6h": 11,
-   "titres_24h": 59,
-   "escalade": 11,
-   "apaisement": 5,
-   "ton": 0.17,
+   "titres_6h": 10,
+   "titres_24h": 60,
+   "escalade": 13,
+   "apaisement": 6,
+   "ton": 0.19,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Zelensky warns of ‘massive’ Russian attack before New Year as Christmas truce ends - The Independent",
+     "source": "The Independent",
+     "date": "Sat, 26 Dec 2026 19:38:00 GMT"
+    },
     {
      "titre": "More people convicted of rape without forensic evidence or eyewitnesses - Howl.link",
      "source": "Howl.link",
@@ -132,11 +137,6 @@
      "titre": "President Erdoğan: In 2027, the wind will blow behind those who invest, produce, and export. - Haberler.com",
      "source": "Haberler.com",
      "date": "Sat, 26 Dec 2026 15:33:45 GMT"
-    },
-    {
-     "titre": "Maldives clarifies Christmas curbs, says tourists can celebrate as usual after US criticism - Firstpost",
-     "source": "Firstpost",
-     "date": "Sat, 26 Dec 2026 15:12:11 GMT"
     }
    ],
    "source": "Google News"
@@ -144,15 +144,20 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.99,
+   "pic_couverture": 0.86,
    "reference": "7 j",
-   "titres_6h": 22,
-   "titres_24h": 98,
+   "titres_6h": 19,
+   "titres_24h": 94,
    "escalade": 12,
    "apaisement": 1,
    "ton": 0.17,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Bitcoin’s Institutional Adoption Raises Decentralization Concerns - TechJuice",
+     "source": "TechJuice",
+     "date": "Sat, 26 Dec 2026 19:51:48 GMT"
+    },
     {
      "titre": "The North Korean FaceStealer Hack Was a Feat of Evil Genius - Gizmodo",
      "source": "Gizmodo",
@@ -162,11 +167,6 @@
      "titre": "North Korean hackers breached two Binance executives' computers before separate group stole $6.3 billion: WSJ - The Block",
      "source": "The Block",
      "date": "Sat, 26 Dec 2026 19:09:56 GMT"
-    },
-    {
-     "titre": "Bitcoin’s Institutional Adoption Raises Decentralization Concerns - TechJuice",
-     "source": "TechJuice",
-     "date": "Sat, 26 Dec 2026 18:40:49 GMT"
     },
     {
      "titre": "China plans another drastic Bitcoin move after 5 years - Yahoo Finance",
@@ -179,15 +179,20 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.4,
+   "pic_couverture": 0.47,
    "reference": "7 j",
-   "titres_6h": 6,
-   "titres_24h": 45,
-   "escalade": 11,
+   "titres_6h": 7,
+   "titres_24h": 47,
+   "escalade": 12,
    "apaisement": 1,
-   "ton": 0.71,
+   "ton": 0.69,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "China Urges US To End Military Threats Against Cuba, Saying Some Americans Warned of “Unforeseeable Consequences” - NewsBreak: Local News & Alerts",
+     "source": "NewsBreak: Local News & Alerts",
+     "date": "Sat, 26 Dec 2026 18:36:58 GMT"
+    },
     {
      "titre": "Why are tensions high between the US and Cuba right now? - BBC",
      "source": "BBC",
@@ -202,11 +207,6 @@
      "titre": "China warns Trump's chip law could disrupt global semiconductor supply chains - The Business Standard",
      "source": "The Business Standard",
      "date": "Sat, 26 Dec 2026 16:30:00 GMT"
-    },
-    {
-     "titre": "\"Chip War\" - China Threatens the US - Vox News Albania",
-     "source": "Vox News Albania",
-     "date": "Sat, 26 Dec 2026 16:22:21 GMT"
     }
    ],
    "source": "Google News"
@@ -214,14 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797708671268,
-    "c6": 17
-   },
-   {
-    "t": 1797709399515,
-    "c6": 19
-   },
    {
     "t": 1797711967224,
     "c6": 16
@@ -1173,17 +1165,13 @@
    {
     "t": 1798312960966,
     "c6": 8
+   },
+   {
+    "t": 1798315573181,
+    "c6": 9
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797708671268,
-    "c6": 0
-   },
-   {
-    "t": 1797709399515,
-    "c6": 8
-   },
    {
     "t": 1797711967224,
     "c6": 7
@@ -2135,17 +2123,13 @@
    {
     "t": 1798312960966,
     "c6": 10
+   },
+   {
+    "t": 1798315573181,
+    "c6": 9
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797708671268,
-    "c6": 40
-   },
-   {
-    "t": 1797709399515,
-    "c6": 40
-   },
    {
     "t": 1797711967224,
     "c6": 38
@@ -3097,17 +3081,13 @@
    {
     "t": 1798312960966,
     "c6": 51
+   },
+   {
+    "t": 1798315573181,
+    "c6": 46
    }
   ],
   "GER40": [
-   {
-    "t": 1797708671268,
-    "c6": 0
-   },
-   {
-    "t": 1797709399515,
-    "c6": 14
-   },
    {
     "t": 1797711967224,
     "c6": 15
@@ -4059,18 +4039,14 @@
    {
     "t": 1798312960966,
     "c6": 11
+   },
+   {
+    "t": 1798315573181,
+    "c6": 10
    }
   ],
   "BTCUSD": [
    {
-    "t": 1797708671268,
-    "c6": 24
-   },
-   {
-    "t": 1797709399515,
-    "c6": 24
-   },
-   {
     "t": 1797711967224,
     "c6": 20
    },
@@ -5021,18 +4997,14 @@
    {
     "t": 1798312960966,
     "c6": 22
+   },
+   {
+    "t": 1798315573181,
+    "c6": 19
    }
   ],
   "AUDUSD": [
    {
-    "t": 1797708671268,
-    "c6": 1
-   },
-   {
-    "t": 1797709399515,
-    "c6": 1
-   },
-   {
     "t": 1797711967224,
     "c6": 3
    },
@@ -5983,6 +5955,10 @@
    {
     "t": 1798312960966,
     "c6": 6
+   },
+   {
+    "t": 1798315573181,
+    "c6": 7
    }
   ]
  }
