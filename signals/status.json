@@ -1,9 +1,9 @@
 {
- "le": 1798272924680,
+ "le": 1798273224737,
  "fenetre": "kill zone de Londres",
  "setups": true,
  "actifs": {
-  "BTCUSD": "demand H1 touchée, CHoCH M5 pas encore validé ; aucune supply touchée"
+  "BTCUSD": "aucune demand touchée ; aucune supply touchée"
  },
  "sources": {
   "BTCUSD": "Capital.com",
@@ -12,12 +12,12 @@
  },
  "bougies": {
   "BTCUSD": {
-   "source": "Capital.com",
-   "ecart": null
+   "source": "Alpine (recalées sur Capital.com)",
+   "ecart": -14
   },
   "EURUSD": {
-   "source": "Capital.com",
-   "ecart": null
+   "source": "Alpine (recalées sur Capital.com)",
+   "ecart": 0.00001
   },
   "GER40": {
    "source": "Capital.com",
