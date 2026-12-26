@@ -310,6 +310,7 @@ check('Ordres limites DAX à 0,5 % sur Upcomers OR DAX uniquement (prise partiel
 check('Ordre limite refusé pour obstacle avant 2R sur l\'or : confié à la reprise après obstacle (même filtres, risque de l\'ordre limite)', /reprise_limite: true/.test(lire('limite/vers_principal.js')) && /!h\.reprise_limite/.test(lire('scan.js')) && /statut: 'non pris \(obstacle avant 2R\)'/.test(lire('limite/vers_principal.js')), 'reprise des ordres limites');
 check('Briefing de New York 30 min avant la kill zone US (Wall Street)', /kzUS\(s\) - 30 \* 6e4/.test(lire('scan.js')), 'briefing NY');
 check('ORB aussi sur « Test sniper » (profil sniper, état et journal séparés), « Test ORB » inchangé', JSON.parse(lire('execution.json')).orb.profils.sniper.capital_compte_id === JSON.parse(lire('execution.json')).sniper.capital_compte_id && /orb\$\{SUF\}_etat\.json/.test(lire('orb/orb_live.js')) && /ORB_PROFIL: sniper/.test(lire('.github/workflows/orb-sniper.yml')) && !/ORB_PROFIL/.test(lire('.github/workflows/orb-5min.yml')), 'profil ORB sniper');
+check('Pas de nouveau trade sur les comptes réels les 24 et 31 décembre (démos inchangées)', JSON.stringify(JSON.parse(lire('execution.json')).jours_sans_trade_reel) === '["12-24","12-31"]' && /jours_sans_trade_reel/.test(lire('ctrader_comptes.js')), 'jours sans trade');
 console.log(`Contrôle complet : ${ok.length} points OK, ${ko.length} problème(s)`);
 if (ko.length) { console.log('PROBLÈMES :\n- ' + ko.join('\n- ')); process.exitCode = 1; }
 else console.log('Tout est cohérent.');

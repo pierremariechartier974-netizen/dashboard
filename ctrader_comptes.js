@@ -45,6 +45,8 @@ function risqueOuvert(A, pos) {
 function garde(A, sig, plan, now, solde, e, pos) {
   if (A.pause_jusqu_au && now < Date.parse(A.pause_jusqu_au)) return `compte en pause (cool-down) jusqu'au ${new Date(Date.parse(A.pause_jusqu_au)).toLocaleString('fr-FR', { timeZone: 'Indian/Reunion', weekday: 'long', day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit' })}`;
   if (!(A.actifs || CONF.actifs_autorises).includes(sig.symbole)) return `${sig.symbole} non autorisé sur ce compte`;
+  { /* 26/12 (Pierre) : pas de nouveau trade sur les comptes réels les 24 et 31 décembre (liquidité faible, Francfort fermée) ; date de La Réunion */
+    const j = new Date(now + 4 * 36e5).toISOString().slice(5, 10); if ((CONF.jours_sans_trade_reel || []).includes(j)) return `pas de nouveau trade le ${j.slice(3)}/${j.slice(0, 2)} sur les comptes réels (veille de fête, liquidité faible)`; }
   if ((sig.exclure_comptes || []).includes(+A.compte)) return 'trade d\'origine déjà pris sur ce compte (pas de reprise en double)';
   if (sig.limite && !(A.limite || []).includes(sig.symbole)) return `ordre limite ${sig.symbole} non prévu sur ce compte`; /* 21/12 : ordres limites par compte (Alpine : or ; Upcomers : leurs actifs) */
   const s = soir(A, now); if (s) return 'fin de journée PTB (positions fermées le soir) : pas de nouveau trade avant 18 h New York';
