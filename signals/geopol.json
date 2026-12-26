@@ -1,18 +1,28 @@
 {
- "le": 1798244772943,
+ "le": 1798247471404,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.43,
+   "pic_couverture": 0.55,
    "reference": "7 j",
-   "titres_6h": 7,
-   "titres_24h": 70,
-   "escalade": 10,
+   "titres_6h": 9,
+   "titres_24h": 74,
+   "escalade": 8,
    "apaisement": 0,
-   "ton": 0.5,
+   "ton": 0.44,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Iran claims four oil tankers hit naval mines in Strait of Hormuz in a single day - The Economic Times",
+     "source": "The Economic Times",
+     "date": "Sat, 26 Dec 2026 00:59:12 GMT"
+    },
+    {
+     "titre": "BNP activist killed in crude bomb attack during AL procession - Daily Sun",
+     "source": "Daily Sun",
+     "date": "Sat, 26 Dec 2026 00:30:42 GMT"
+    },
     {
      "titre": "Iran Claims 2 More Oil Tankers Explode In Strait Of Hormuz - NDTV",
      "source": "NDTV",
@@ -22,16 +32,6 @@
      "titre": "Shafaq News..Iran reports fires on two oil tankers near Hormuz - شفق نيوز",
      "source": "شفق نيوز",
      "date": "Fri, 25 Dec 2026 22:44:28 GMT"
-    },
-    {
-     "titre": "Three oil tankers hit mines in the Strait of Hormuz · Near East News - Yakın Doğu Haber",
-     "source": "Yakın Doğu Haber",
-     "date": "Fri, 25 Dec 2026 22:06:13 GMT"
-    },
-    {
-     "titre": "Two oil tankers catch fire after striking naval mines in Strait of Hormuz - İlke Haber Ajansı",
-     "source": "İlke Haber Ajansı",
-     "date": "Fri, 25 Dec 2026 20:52:52 GMT"
     }
    ],
    "source": "Google News"
@@ -39,15 +39,20 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.84,
+   "pic_couverture": 1.05,
    "reference": "7 j",
-   "titres_6h": 8,
-   "titres_24h": 56,
-   "escalade": 11,
-   "apaisement": 3,
-   "ton": 0.38,
+   "titres_6h": 10,
+   "titres_24h": 54,
+   "escalade": 14,
+   "apaisement": 5,
+   "ton": 0.41,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Missile strikes reported in Kyiv moments after Christmas ceasefire ends - ABC News & Headlines – Australian Broadcasting Corporation",
+     "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+     "date": "Sat, 26 Dec 2026 00:52:28 GMT"
+    },
     {
      "titre": "Reducing industrial electricity tariffs: PM orders PD to negotiate financing on the best possible terms - Business Recorder",
      "source": "Business Recorder",
@@ -59,14 +64,9 @@
      "date": "Sat, 26 Dec 2026 00:16:27 GMT"
     },
     {
-     "titre": "Al Jazeera slams Pakistan ban as 'serious escalation' - NST Online",
-     "source": "NST Online",
-     "date": "Fri, 25 Dec 2026 23:45:59 GMT"
-    },
-    {
-     "titre": "Iran war, tariffs may make this December priciest in 20 years: economist - Crypto Briefing",
-     "source": "Crypto Briefing",
-     "date": "Fri, 25 Dec 2026 23:13:28 GMT"
+     "titre": "Russia Wastes No Time Returning To War After U.S.-Brokered Ceasefire Ends - HuffPost",
+     "source": "HuffPost",
+     "date": "Sat, 26 Dec 2026 00:14:40 GMT"
     }
    ],
    "source": "Google News"
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.11,
+   "pic_couverture": 1.02,
    "reference": "7 j",
-   "titres_6h": 38,
-   "titres_24h": 93,
+   "titres_6h": 35,
+   "titres_24h": 92,
    "escalade": 47,
-   "apaisement": 36,
-   "ton": 0.16,
+   "apaisement": 37,
+   "ton": 0.14,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Russia Wastes No Time Returning To War After U.S.-Brokered Ceasefire Ends - HuffPost",
-     "source": "HuffPost",
-     "date": "Sat, 26 Dec 2026 00:14:40 GMT"
+     "titre": "Russia Strikes Kyiv Minutes After Christmas Ceasefire Ends - ClashReport",
+     "source": "ClashReport",
+     "date": "Sat, 26 Dec 2026 01:05:00 GMT"
     },
     {
-     "titre": "Russia launches new attack on Ukraine as Christmas ceasefire expires - NBC News",
-     "source": "NBC News",
-     "date": "Sat, 26 Dec 2026 00:01:20 GMT"
+     "titre": "Russia launches attack on Ukraine moments after end of ceasefire - The Jerusalem Post",
+     "source": "The Jerusalem Post",
+     "date": "Sat, 26 Dec 2026 01:03:38 GMT"
     },
     {
-     "titre": "Ukrainian mother determined to keep Christmas spirit alive despite war with Russia: \"They can't break us\" - CBS News",
-     "source": "CBS News",
-     "date": "Fri, 25 Dec 2026 23:55:26 GMT"
+     "titre": "Ukraine-Russia Christmas ceasefire ends - WPLG Local 10",
+     "source": "WPLG Local 10",
+     "date": "Sat, 26 Dec 2026 00:59:24 GMT"
     },
     {
-     "titre": "Finland reports new suspected Russian plane violation following protest over downed missile - TRT World",
-     "source": "TRT World",
-     "date": "Fri, 25 Dec 2026 23:55:15 GMT"
+     "titre": "Kyiv mayor says city hit by missiles after Christmas ceasefire - Yahoo",
+     "source": "Yahoo",
+     "date": "Sat, 26 Dec 2026 00:50:00 GMT"
     }
    ],
    "source": "Google News"
@@ -112,12 +112,17 @@
    "pic_couverture": 0.71,
    "reference": "7 j",
    "titres_6h": 8,
-   "titres_24h": 53,
-   "escalade": 7,
+   "titres_24h": 56,
+   "escalade": 9,
    "apaisement": 3,
-   "ton": 0.16,
+   "ton": 0.24,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Europe Announces Complete Cutoff of Russian Gas Starting New Year...Can It Withstand Severe Cold? [Current Affairs Show] - 아시아경제",
+     "source": "아시아경제",
+     "date": "Sat, 26 Dec 2026 00:30:00 GMT"
+    },
     {
      "titre": "Russia targets Kyiv with missiles as Christmas ceasefire expires | World News - Hindustan Times",
      "source": "Hindustan Times",
@@ -129,14 +134,9 @@
      "date": "Sat, 26 Dec 2026 00:05:00 GMT"
     },
     {
-     "titre": "Putin criticises Burnham’s ‘inappropriate’ G20 Ukraine intervention - LBC",
-     "source": "LBC",
-     "date": "Fri, 25 Dec 2026 21:26:12 GMT"
-    },
-    {
-     "titre": "Putin will 'weaponise' cost of living crisis & make UK food prices soar - The Irish Sun",
-     "source": "The Irish Sun",
-     "date": "Fri, 25 Dec 2026 21:22:36 GMT"
+     "titre": "NATO to keep strengthening eastern defences after suspected missile incident in Finland - www.dukagjini.com",
+     "source": "www.dukagjini.com",
+     "date": "Fri, 25 Dec 2026 23:05:54 GMT"
     }
    ],
    "source": "Google News"
@@ -144,15 +144,20 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.85,
+   "pic_couverture": 0.67,
    "reference": "7 j",
-   "titres_6h": 19,
+   "titres_6h": 15,
    "titres_24h": 98,
-   "escalade": 6,
+   "escalade": 5,
    "apaisement": 0,
-   "ton": 0.12,
+   "ton": 0.1,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Crypto Fear & Greed Index Rises to 15 Amid Weak Bitcoin Sentiment - KuCoin",
+     "source": "KuCoin",
+     "date": "Sat, 26 Dec 2026 00:34:48 GMT"
+    },
     {
      "titre": "Crypto Markets Today: Ukraine’s crypto law is published as bitcoin funds add $281.7 million - TechBullion",
      "source": "TechBullion",
@@ -167,11 +172,6 @@
      "titre": "21Shares to Liquidate 2x Dogecoin ETF TXXD After Assets Shrink to $1.37 Million - BigGo Finance",
      "source": "BigGo Finance",
      "date": "Fri, 25 Dec 2026 23:55:00 GMT"
-    },
-    {
-     "titre": "Lido begins 20-day Ethereum validator reshuffle after hack - Cryptopolitan",
-     "source": "Cryptopolitan",
-     "date": "Fri, 25 Dec 2026 23:46:10 GMT"
     }
    ],
    "source": "Google News"
@@ -179,15 +179,20 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.33,
+   "pic_couverture": 0.27,
    "reference": "7 j",
-   "titres_6h": 5,
+   "titres_6h": 4,
    "titres_24h": 57,
-   "escalade": 16,
-   "apaisement": 3,
-   "ton": 0.62,
+   "escalade": 14,
+   "apaisement": 2,
+   "ton": 0.63,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Trump To Sign China Chip Curbs Despite His Own Warning Of Potential \"Large-Scale Trade War\" - Foreign Policy Journal",
+     "source": "Foreign Policy Journal",
+     "date": "Sat, 26 Dec 2026 00:34:00 GMT"
+    },
     {
      "titre": "China, Russia and Iran Deepen Their Foothold in Nicaragua Ahead of New U.S. Tariffs, Analysis Warns - Latin Times",
      "source": "Latin Times",
@@ -202,11 +207,6 @@
      "titre": "What Has Trump’s Trade War Ever Done For Us? - Foreign Policy",
      "source": "Foreign Policy",
      "date": "Fri, 25 Dec 2026 20:55:05 GMT"
-    },
-    {
-     "titre": "Trump says he will sign the AI chip bill he warned could start a trade war - The Next Web",
-     "source": "The Next Web",
-     "date": "Fri, 25 Dec 2026 19:01:19 GMT"
     }
    ],
    "source": "Google News"
@@ -214,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797640567160,
-    "c6": 10
-   },
    {
     "t": 1797643287017,
     "c6": 15
@@ -1169,13 +1165,13 @@
    {
     "t": 1798244772943,
     "c6": 7
+   },
+   {
+    "t": 1798247471404,
+    "c6": 9
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797640567160,
-    "c6": 4
-   },
    {
     "t": 1797643287017,
     "c6": 7
@@ -2127,13 +2123,13 @@
    {
     "t": 1798244772943,
     "c6": 8
+   },
+   {
+    "t": 1798247471404,
+    "c6": 10
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797640567160,
-    "c6": 32
-   },
    {
     "t": 1797643287017,
     "c6": 33
@@ -3085,13 +3081,13 @@
    {
     "t": 1798244772943,
     "c6": 38
+   },
+   {
+    "t": 1798247471404,
+    "c6": 35
    }
   ],
   "GER40": [
-   {
-    "t": 1797640567160,
-    "c6": 7
-   },
    {
     "t": 1797643287017,
     "c6": 4
@@ -4042,15 +4038,15 @@
    },
    {
     "t": 1798244772943,
+    "c6": 8
+   },
+   {
+    "t": 1798247471404,
     "c6": 8
    }
   ],
   "BTCUSD": [
    {
-    "t": 1797640567160,
-    "c6": 18
-   },
-   {
     "t": 1797643287017,
     "c6": 23
    },
@@ -5001,13 +4997,13 @@
    {
     "t": 1798244772943,
     "c6": 19
+   },
+   {
+    "t": 1798247471404,
+    "c6": 15
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797640567160,
-    "c6": 7
-   },
    {
     "t": 1797643287017,
     "c6": 7
@@ -5959,6 +5955,10 @@
    {
     "t": 1798244772943,
     "c6": 5
+   },
+   {
+    "t": 1798247471404,
+    "c6": 4
    }
   ]
  }
