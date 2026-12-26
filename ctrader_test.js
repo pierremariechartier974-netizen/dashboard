@@ -19,7 +19,7 @@ async function tg(text) {
       for (const s of H.filter(x => x.gestion === 'suivi' && x.statut !== 'clos' && (x.etapes || 0) >= 1)) { const o = await CTX.deplacer(s.cle, s.t, s.stop_courant, !!s.tp1_pris, !!s.tp2_pris); console.log('[resync]', s.cle, s.stop_courant, JSON.stringify(o)); }
     } else if (action === 'deals') { /* 23/12 : lecture seule des exécutions d'un compte sur 48 h (prix, résultat net) */
       const c = await CT.session(compte, false);
-      try { const r = await c.send(2133, { ctidTraderAccountId: +compte, fromTimestamp: Date.now() - 48 * 36e5, toTimestamp: Date.now(), maxRows: 200 });
+      try { const r = await c.send(2133, { ctidTraderAccountId: +compte, fromTimestamp: Date.now() - (+process.env.CLE || 2) * 864e5, toTimestamp: Date.now(), maxRows: 500 });
         for (const d of r.deal || []) { const cp = d.closePositionDetail || null, md = Math.pow(10, (cp && cp.moneyDigits) || 2);
           console.log('[deal]', JSON.stringify({ quand: new Date(Number(d.executionTimestamp)).toISOString(), position: d.positionId, sens: d.tradeSide === 2 ? 'VENTE' : 'ACHAT', volume: d.filledVolume, prix: d.executionPrice, label: d.label, cloture: cp ? { entree: cp.entryPrice, brut: Number(cp.grossProfit) / md, swap: Number(cp.swap) / md, commission: Number(cp.commission) / md } : null })); }
       } finally { c.close(); }
