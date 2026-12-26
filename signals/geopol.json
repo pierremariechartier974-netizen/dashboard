@@ -1,16 +1,16 @@
 {
- "le": 1798307177208,
+ "le": 1798309877653,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.99,
+   "pic_couverture": 0.59,
    "reference": "7 j",
-   "titres_6h": 15,
-   "titres_24h": 80,
+   "titres_6h": 9,
+   "titres_24h": 79,
    "escalade": 14,
    "apaisement": 3,
-   "ton": 0.2,
+   "ton": 0.21,
    "sens_probable": 0,
    "titres": [
     {
@@ -21,7 +21,7 @@
     {
      "titre": "Iran says oil tanker ablaze after sea mine collision in Hormuz - Al Jazeera",
      "source": "Al Jazeera",
-     "date": "Sat, 26 Dec 2026 16:59:13 GMT"
+     "date": "Sat, 26 Dec 2026 17:13:26 GMT"
     },
     {
      "titre": "Securing Kuwait’s oil exports: Overseas storage or alternatives beyond Hormuz? - Kuwait Times",
@@ -39,17 +39,17 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.42,
+   "pic_couverture": 1.22,
    "reference": "7 j",
-   "titres_6h": 14,
-   "titres_24h": 57,
-   "escalade": 14,
-   "apaisement": 3,
-   "ton": 0.33,
+   "titres_6h": 12,
+   "titres_24h": 58,
+   "escalade": 13,
+   "apaisement": 4,
+   "ton": 0.28,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Kyiv Christmas Ceasefire and Ukraine Peace Talks - theopenpress.in",
+     "titre": "Kyiv Christmas Ceasefire: Ukraine Seeks Longer Truce as Talks Continue - theopenpress.in",
      "source": "theopenpress.in",
      "date": "Sat, 26 Dec 2026 16:51:29 GMT"
     },
@@ -59,7 +59,7 @@
      "date": "Sat, 26 Dec 2026 15:38:41 GMT"
     },
     {
-     "titre": "Lifeboat crew wins teapot in annual tug of war - BBC",
+     "titre": "Hoylake RNLI crew secure wins teapot in annual tug of war - BBC",
      "source": "BBC",
      "date": "Sat, 26 Dec 2026 14:54:32 GMT"
     },
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.51,
+   "pic_couverture": 1.53,
    "reference": "7 j",
-   "titres_6h": 54,
-   "titres_24h": 93,
-   "escalade": 58,
-   "apaisement": 54,
-   "ton": 0.05,
+   "titres_6h": 55,
+   "titres_24h": 94,
+   "escalade": 59,
+   "apaisement": 53,
+   "ton": 0.07,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Russia launches deadly strikes on Ukraine as Christmas truce ends - DW.com",
-     "source": "DW.com",
-     "date": "Sat, 26 Dec 2026 17:32:22 GMT"
-    },
-    {
-     "titre": "Russia strikes Ukraine capital, ending 48-hour Christmas ceasefire - USA Today",
-     "source": "USA Today",
-     "date": "Sat, 26 Dec 2026 17:10:24 GMT"
-    },
-    {
-     "titre": "Russia Fails to Capture Lyman—Gerasimov Reportedly Fires an Entire Army’s Commander - UNITED24 Media",
-     "source": "UNITED24 Media",
-     "date": "Sat, 26 Dec 2026 17:08:39 GMT"
-    },
-    {
-     "titre": "Russia strikes Kyiv after Christmas ceasefire ends - Fox News",
+     "titre": "Russia strikes Ukraine as holiday ceasefire ends - Fox News",
      "source": "Fox News",
-     "date": "Sat, 26 Dec 2026 17:06:27 GMT"
+     "date": "Sat, 26 Dec 2026 18:19:40 GMT"
+    },
+    {
+     "titre": "Zelenskiy warns Russia may launch 'massive attack' before New Year - Reuters",
+     "source": "Reuters",
+     "date": "Sat, 26 Dec 2026 18:14:07 GMT"
+    },
+    {
+     "titre": "Russia strikes Ukraine after Christmas ceasefire expires - Modern Ghana",
+     "source": "Modern Ghana",
+     "date": "Sat, 26 Dec 2026 17:50:00 GMT"
+    },
+    {
+     "titre": "Russia pounds Kyiv with missiles shortly after first Christmas ceasefire ends - Reuters",
+     "source": "Reuters",
+     "date": "Sat, 26 Dec 2026 17:35:47 GMT"
     }
    ],
    "source": "Google News"
@@ -109,19 +109,24 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 1.74,
+   "pic_couverture": 1.47,
    "reference": "7 j",
-   "titres_6h": 20,
-   "titres_24h": 59,
+   "titres_6h": 17,
+   "titres_24h": 57,
    "escalade": 12,
-   "apaisement": 4,
-   "ton": 0.21,
+   "apaisement": 5,
+   "ton": 0.2,
    "sens_probable": 0,
    "titres": [
     {
      "titre": "More people convicted of rape without forensic evidence or eyewitnesses - Howl.link",
      "source": "Howl.link",
      "date": "Sat, 26 Dec 2026 17:21:56 GMT"
+    },
+    {
+     "titre": "Kyiv hit by Russia after truce ends, Finland probes suspected Russian airspace breach - CBC",
+     "source": "CBC",
+     "date": "Sat, 26 Dec 2026 16:18:45 GMT"
     },
     {
      "titre": "President Erdoğan: In 2027, the wind will blow behind those who invest, produce, and export. - Haberler.com",
@@ -132,11 +137,6 @@
      "titre": "Maldives clarifies Christmas curbs, says tourists can celebrate as usual after US criticism - Firstpost",
      "source": "Firstpost",
      "date": "Sat, 26 Dec 2026 15:12:11 GMT"
-    },
-    {
-     "titre": "West Asia crisis shapes India's energy landscape in 2026 as fuel imports diversify and domestic exploration gains momentum - India's News.Net",
-     "source": "India's News.Net",
-     "date": "Sat, 26 Dec 2026 15:03:00 GMT"
     }
    ],
    "source": "Google News"
@@ -144,32 +144,32 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.17,
+   "pic_couverture": 0.94,
    "reference": "7 j",
-   "titres_6h": 26,
-   "titres_24h": 99,
-   "escalade": 10,
+   "titres_6h": 21,
+   "titres_24h": 97,
+   "escalade": 9,
    "apaisement": 1,
-   "ton": 0.15,
+   "ton": 0.13,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Top 10 Countries Where Cryptocurrency Is Restricted or Banned in 2026 - The Crypto Times",
-     "source": "The Crypto Times",
-     "date": "Sat, 26 Dec 2026 17:40:39 GMT"
+     "titre": "Coinbase loses $86 million, more than last quarter's operating income, to Christmas Day hack: onchain data - The Block",
+     "source": "The Block",
+     "date": "Sat, 26 Dec 2026 18:12:39 GMT"
     },
     {
-     "titre": "XRP or Solana: Which Has Benefited More From ETF Demand Since Launch? - 24/7 Wall St.",
-     "source": "24/7 Wall St.",
-     "date": "Sat, 26 Dec 2026 16:53:00 GMT"
+     "titre": "XRP or Solana: Which Has Benefited More From ETF Demand Since Launch? - Yahoo Finance",
+     "source": "Yahoo Finance",
+     "date": "Sat, 26 Dec 2026 16:53:39 GMT"
+    },
+    {
+     "titre": "KOL of the Year 2026: The Crypto Personalities Whose Takes Shaped a Chaotic Year - Bitcoin News",
+     "source": "Bitcoin News",
+     "date": "Sat, 26 Dec 2026 16:41:14 GMT"
     },
     {
      "titre": "BlackRock's IBIT Takes 87.8% of Overnight Volume as Bitcoin ETF Liquidity Concentrates After Hours - BigGo Finance",
-     "source": "BigGo Finance",
-     "date": "Sat, 26 Dec 2026 16:35:00 GMT"
-    },
-    {
-     "titre": "XRP, Solana ETFs Pull In $1.22 Billion in 2026 as Bitcoin and Ether Funds Bleed - BigGo Finance",
      "source": "BigGo Finance",
      "date": "Sat, 26 Dec 2026 16:35:00 GMT"
     }
@@ -179,15 +179,25 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.2,
+   "pic_couverture": 0.33,
    "reference": "7 j",
-   "titres_6h": 3,
-   "titres_24h": 49,
+   "titres_6h": 5,
+   "titres_24h": 46,
    "escalade": 12,
    "apaisement": 2,
    "ton": 0.59,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Trump’s chip war with China leaves Burnham facing an impossible choice - The i Paper",
+     "source": "The i Paper",
+     "date": "Sat, 26 Dec 2026 16:55:43 GMT"
+    },
+    {
+     "titre": "China warns Trump's chip law could disrupt global semiconductor supply chains - The Business Standard",
+     "source": "The Business Standard",
+     "date": "Sat, 26 Dec 2026 16:30:00 GMT"
+    },
     {
      "titre": "China urges Washington to end threats, blockade and sanctions against Cuba - 24NewsHD",
      "source": "24NewsHD",
@@ -197,16 +207,6 @@
      "titre": "China Urges US to Halt Military Threats and Sanctions Against Cuba - خبرگزاری اطلس",
      "source": "خبرگزاری اطلس",
      "date": "Sat, 26 Dec 2026 14:30:17 GMT"
-    },
-    {
-     "titre": "TRUMP-XI POWER GAMES: The Friendship, The Trade War and the Battle for Global Power | Explained - Moneycontrol.com",
-     "source": "Moneycontrol.com",
-     "date": "Sat, 26 Dec 2026 13:18:17 GMT"
-    },
-    {
-     "titre": "Beijing’s Amazon Gold Underwrites Tehran’s Sanctions Evasion - Middle East Forum",
-     "source": "Middle East Forum",
-     "date": "Sat, 26 Dec 2026 11:05:09 GMT"
     }
    ],
    "source": "Google News"
@@ -214,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797703275184,
-    "c6": 16
-   },
    {
     "t": 1797705977614,
     "c6": 19
@@ -1169,13 +1165,13 @@
    {
     "t": 1798307177208,
     "c6": 15
+   },
+   {
+    "t": 1798309877653,
+    "c6": 9
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797703275184,
-    "c6": 8
-   },
    {
     "t": 1797705977614,
     "c6": 7
@@ -2127,13 +2123,13 @@
    {
     "t": 1798307177208,
     "c6": 14
+   },
+   {
+    "t": 1798309877653,
+    "c6": 12
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797703275184,
-    "c6": 0
-   },
    {
     "t": 1797705977614,
     "c6": 42
@@ -3085,14 +3081,14 @@
    {
     "t": 1798307177208,
     "c6": 54
+   },
+   {
+    "t": 1798309877653,
+    "c6": 55
    }
   ],
   "GER40": [
    {
-    "t": 1797703275184,
-    "c6": 15
-   },
-   {
     "t": 1797705977614,
     "c6": 14
    },
@@ -4043,14 +4039,14 @@
    {
     "t": 1798307177208,
     "c6": 20
+   },
+   {
+    "t": 1798309877653,
+    "c6": 17
    }
   ],
   "BTCUSD": [
    {
-    "t": 1797703275184,
-    "c6": 0
-   },
-   {
     "t": 1797705977614,
     "c6": 15
    },
@@ -5001,13 +4997,13 @@
    {
     "t": 1798307177208,
     "c6": 26
+   },
+   {
+    "t": 1798309877653,
+    "c6": 21
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797703275184,
-    "c6": 3
-   },
    {
     "t": 1797705977614,
     "c6": 2
@@ -5959,6 +5955,10 @@
    {
     "t": 1798307177208,
     "c6": 3
+   },
+   {
+    "t": 1798309877653,
+    "c6": 5
    }
   ]
  }
