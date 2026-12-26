@@ -1,860 +1,860 @@
 {
- "genere_le": "2026-12-19T22:33:45.474Z",
+ "genere_le": "2026-12-26T19:46:45.079Z",
  "echantillons": {
-  "archive": 1294,
-  "utilisables": 1176,
-  "nouveaux_backtest": 588,
-  "signaux_reels": 10
+  "archive": 1470,
+  "utilisables": 1343,
+  "nouveaux_backtest": 587,
+  "signaux_reels": 16
  },
  "periode": {
   "debut": "2026-09-17",
-  "fin": "2026-12-19"
+  "fin": "2026-12-25"
  },
  "par_confirmation": [
-  {
-   "variable": "inter_contre",
-   "libelle": "Intermarché contre le trade",
-   "avec": {
-    "n": 107,
-    "reussite": 0.308,
-    "r_moyen": 0.209,
-    "r_total": 22.32,
-    "stops": 46
-   },
-   "sans": {
-    "n": 1069,
-    "reussite": 0.239,
-    "r_moyen": -0.056,
-    "r_total": -59.37,
-    "stops": 571
-   },
-   "ecart_r": 0.265
-  },
   {
    "variable": "ema200_h1_aligne",
    "libelle": "Prix du bon côté de l'EMA200 H1",
    "avec": {
-    "n": 562,
-    "reussite": 0.292,
-    "r_moyen": 0.104,
-    "r_total": 58.41,
-    "stops": 269
+    "n": 640,
+    "reussite": 0.294,
+    "r_moyen": 0.121,
+    "r_total": 77.3,
+    "stops": 303
    },
    "sans": {
-    "n": 614,
-    "reussite": 0.202,
-    "r_moyen": -0.155,
-    "r_total": -95.46,
-    "stops": 348
+    "n": 703,
+    "reussite": 0.193,
+    "r_moyen": -0.17,
+    "r_total": -119.78,
+    "stops": 401
    },
-   "ecart_r": 0.259
-  },
-  {
-   "variable": "sweep_asie",
-   "libelle": "Sweep du range asiatique",
-   "avec": {
-    "n": 237,
-    "reussite": 0.304,
-    "r_moyen": 0.154,
-    "r_total": 36.5,
-    "stops": 107
-   },
-   "sans": {
-    "n": 939,
-    "reussite": 0.23,
-    "r_moyen": -0.078,
-    "r_total": -73.55,
-    "stops": 510
-   },
-   "ecart_r": 0.232
+   "ecart_r": 0.291
   },
   {
    "variable": "ema50_h4_pente",
    "libelle": "Pente EMA50 H4 dans le sens",
    "avec": {
-    "n": 562,
-    "reussite": 0.281,
-    "r_moyen": 0.086,
-    "r_total": 48.28,
-    "stops": 270
+    "n": 635,
+    "reussite": 0.283,
+    "r_moyen": 0.095,
+    "r_total": 60.6,
+    "stops": 304
    },
    "sans": {
-    "n": 614,
-    "reussite": 0.212,
-    "r_moyen": -0.139,
-    "r_total": -85.33,
-    "stops": 347
+    "n": 708,
+    "reussite": 0.203,
+    "r_moyen": -0.146,
+    "r_total": -103.07,
+    "stops": 400
    },
-   "ecart_r": 0.225
+   "ecart_r": 0.241
   },
   {
    "variable": "ema20_50_aligne",
    "libelle": "EMA20/EMA50 H1 alignées",
    "avec": {
-    "n": 548,
-    "reussite": 0.277,
-    "r_moyen": 0.067,
-    "r_total": 36.69,
-    "stops": 266
+    "n": 616,
+    "reussite": 0.281,
+    "r_moyen": 0.082,
+    "r_total": 50.42,
+    "stops": 297
    },
    "sans": {
-    "n": 628,
-    "reussite": 0.217,
-    "r_moyen": -0.117,
-    "r_total": -73.74,
-    "stops": 351
+    "n": 727,
+    "reussite": 0.208,
+    "r_moyen": -0.128,
+    "r_total": -92.9,
+    "stops": 407
    },
-   "ecart_r": 0.184
+   "ecart_r": 0.21
+  },
+  {
+   "variable": "sweep_asie",
+   "libelle": "Sweep du range asiatique",
+   "avec": {
+    "n": 263,
+    "reussite": 0.293,
+    "r_moyen": 0.134,
+    "r_total": 35.14,
+    "stops": 120
+   },
+   "sans": {
+    "n": 1080,
+    "reussite": 0.229,
+    "r_moyen": -0.072,
+    "r_total": -77.62,
+    "stops": 584
+   },
+   "ecart_r": 0.206
   },
   {
    "variable": "ema_dans_zone",
    "libelle": "EMA50 H1 dans la zone",
    "avec": {
-    "n": 488,
-    "reussite": 0.289,
-    "r_moyen": 0.068,
-    "r_total": 33.31,
-    "stops": 238
+    "n": 541,
+    "reussite": 0.29,
+    "r_moyen": 0.082,
+    "r_total": 44.13,
+    "stops": 261
    },
    "sans": {
-    "n": 688,
-    "reussite": 0.214,
-    "r_moyen": -0.102,
-    "r_total": -70.36,
-    "stops": 379
+    "n": 802,
+    "reussite": 0.208,
+    "r_moyen": -0.108,
+    "r_total": -86.6,
+    "stops": 443
    },
-   "ecart_r": 0.17
+   "ecart_r": 0.19
+  },
+  {
+   "variable": "inter_contre",
+   "libelle": "Intermarché contre le trade",
+   "avec": {
+    "n": 121,
+    "reussite": 0.289,
+    "r_moyen": 0.134,
+    "r_total": 16.23,
+    "stops": 57
+   },
+   "sans": {
+    "n": 1222,
+    "reussite": 0.236,
+    "r_moyen": -0.048,
+    "r_total": -58.71,
+    "stops": 647
+   },
+   "ecart_r": 0.182
   },
   {
    "variable": "zone_flip",
    "libelle": "Zone flip (ancienne zone cassée)",
    "avec": {
-    "n": 281,
-    "reussite": 0.267,
-    "r_moyen": 0.085,
-    "r_total": 23.77,
-    "stops": 132
+    "n": 314,
+    "reussite": 0.277,
+    "r_moyen": 0.104,
+    "r_total": 32.52,
+    "stops": 148
    },
    "sans": {
-    "n": 895,
-    "reussite": 0.238,
-    "r_moyen": -0.068,
-    "r_total": -60.82,
-    "stops": 485
+    "n": 1029,
+    "reussite": 0.23,
+    "r_moyen": -0.073,
+    "r_total": -74.99,
+    "stops": 556
    },
-   "ecart_r": 0.153
+   "ecart_r": 0.177
   },
   {
    "variable": "ema50_h1_aligne",
    "libelle": "Prix du bon côté de l'EMA50 H1",
    "avec": {
-    "n": 503,
-    "reussite": 0.272,
-    "r_moyen": 0.044,
-    "r_total": 21.99,
-    "stops": 250
+    "n": 579,
+    "reussite": 0.275,
+    "r_moyen": 0.061,
+    "r_total": 35.58,
+    "stops": 285
    },
    "sans": {
-    "n": 673,
-    "reussite": 0.224,
-    "r_moyen": -0.088,
-    "r_total": -59.04,
-    "stops": 367
+    "n": 764,
+    "reussite": 0.216,
+    "r_moyen": -0.102,
+    "r_total": -78.05,
+    "stops": 419
    },
-   "ecart_r": 0.132
+   "ecart_r": 0.163
   },
   {
    "variable": "kz_us",
    "libelle": "Kill zone US (16h-19h)",
    "avec": {
-    "n": 135,
-    "reussite": 0.289,
-    "r_moyen": 0.078,
-    "r_total": 10.48,
-    "stops": 66
+    "n": 137,
+    "reussite": 0.285,
+    "r_moyen": 0.098,
+    "r_total": 13.42,
+    "stops": 65
    },
    "sans": {
-    "n": 1041,
-    "reussite": 0.239,
+    "n": 1206,
+    "reussite": 0.236,
     "r_moyen": -0.046,
-    "r_total": -47.53,
-    "stops": 551
+    "r_total": -55.9,
+    "stops": 639
    },
-   "ecart_r": 0.124
+   "ecart_r": 0.144
   },
   {
    "variable": "htf_aligne",
    "libelle": "Structure H4/H1 alignée",
    "avec": {
-    "n": 587,
+    "n": 666,
     "reussite": 0.273,
-    "r_moyen": 0.023,
-    "r_total": 13.48,
-    "stops": 303
+    "r_moyen": 0.038,
+    "r_total": 25.6,
+    "stops": 340
    },
    "sans": {
-    "n": 589,
-    "reussite": 0.217,
-    "r_moyen": -0.086,
-    "r_total": -50.53,
-    "stops": 314
+    "n": 677,
+    "reussite": 0.21,
+    "r_moyen": -0.101,
+    "r_total": -68.08,
+    "stops": 364
    },
-   "ecart_r": 0.109
-  },
-  {
-   "variable": "zone_asie",
-   "libelle": "Réaction au haut/bas asiatique",
-   "avec": {
-    "n": 223,
-    "reussite": 0.274,
-    "r_moyen": 0.042,
-    "r_total": 9.44,
-    "stops": 112
-   },
-   "sans": {
-    "n": 953,
-    "reussite": 0.238,
-    "r_moyen": -0.049,
-    "r_total": -46.49,
-    "stops": 505
-   },
-   "ecart_r": 0.091
+   "ecart_r": 0.139
   },
   {
    "variable": "zone_fraiche",
    "libelle": "Zone fraîche",
    "avec": {
-    "n": 329,
-    "reussite": 0.267,
-    "r_moyen": 0.031,
-    "r_total": 10.31,
-    "stops": 164
+    "n": 387,
+    "reussite": 0.264,
+    "r_moyen": 0.046,
+    "r_total": 17.64,
+    "stops": 191
    },
    "sans": {
-    "n": 847,
-    "reussite": 0.236,
-    "r_moyen": -0.056,
-    "r_total": -47.36,
-    "stops": 453
+    "n": 956,
+    "reussite": 0.232,
+    "r_moyen": -0.063,
+    "r_total": -60.11,
+    "stops": 513
    },
-   "ecart_r": 0.087
+   "ecart_r": 0.109
   },
   {
    "variable": "inter_aligne",
    "libelle": "Intermarché aligné (DXY, taux, indices)",
    "avec": {
-    "n": 284,
-    "reussite": 0.254,
-    "r_moyen": 0.018,
-    "r_total": 5.07,
-    "stops": 136
+    "n": 329,
+    "reussite": 0.258,
+    "r_moyen": 0.041,
+    "r_total": 13.41,
+    "stops": 156
    },
    "sans": {
-    "n": 892,
-    "reussite": 0.242,
-    "r_moyen": -0.047,
-    "r_total": -42.12,
-    "stops": 481
+    "n": 1014,
+    "reussite": 0.236,
+    "r_moyen": -0.055,
+    "r_total": -55.89,
+    "stops": 548
    },
-   "ecart_r": 0.065
+   "ecart_r": 0.096
   },
   {
    "variable": "fvg_m5",
    "libelle": "FVG M5",
    "avec": {
-    "n": 910,
-    "reussite": 0.249,
-    "r_moyen": -0.02,
-    "r_total": -17.86,
-    "stops": 475
+    "n": 1032,
+    "reussite": 0.25,
+    "r_moyen": -0.015,
+    "r_total": -15.69,
+    "stops": 538
    },
    "sans": {
-    "n": 266,
-    "reussite": 0.229,
-    "r_moyen": -0.072,
-    "r_total": -19.19,
-    "stops": 142
+    "n": 311,
+    "reussite": 0.212,
+    "r_moyen": -0.086,
+    "r_total": -26.79,
+    "stops": 166
    },
-   "ecart_r": 0.052
+   "ecart_r": 0.071
+  },
+  {
+   "variable": "zone_asie",
+   "libelle": "Réaction au haut/bas asiatique",
+   "avec": {
+    "n": 260,
+    "reussite": 0.258,
+    "r_moyen": 0.023,
+    "r_total": 6.1,
+    "stops": 131
+   },
+   "sans": {
+    "n": 1083,
+    "reussite": 0.237,
+    "r_moyen": -0.045,
+    "r_total": -48.58,
+    "stops": 573
+   },
+   "ecart_r": 0.068
   },
   {
    "variable": "obst_mineur_2r",
    "libelle": "Obstacle mineur avant 2R",
    "avec": {
-    "n": 273,
-    "reussite": 0.267,
-    "r_moyen": 0.008,
-    "r_total": 2.15,
-    "stops": 144
-   },
-   "sans": {
-    "n": 903,
-    "reussite": 0.238,
-    "r_moyen": -0.043,
-    "r_total": -39.2,
-    "stops": 473
-   },
-   "ecart_r": 0.051
-  },
-  {
-   "variable": "sweep",
-   "libelle": "Sweep de liquidité",
-   "avec": {
-    "n": 393,
-    "reussite": 0.262,
+    "n": 298,
+    "reussite": 0.258,
     "r_moyen": 0.001,
-    "r_total": 0.26,
-    "stops": 207
+    "r_total": 0.2,
+    "stops": 156
    },
    "sans": {
-    "n": 783,
+    "n": 1045,
     "reussite": 0.236,
-    "r_moyen": -0.048,
-    "r_total": -37.31,
-    "stops": 410
+    "r_moyen": -0.041,
+    "r_total": -42.68,
+    "stops": 548
    },
-   "ecart_r": 0.049
-  },
-  {
-   "variable": "kz_londres",
-   "libelle": "Kill zone de Londres",
-   "avec": {
-    "n": 178,
-    "reussite": 0.27,
-    "r_moyen": 0.007,
-    "r_total": 1.28,
-    "stops": 93
-   },
-   "sans": {
-    "n": 998,
-    "reussite": 0.24,
-    "r_moyen": -0.038,
-    "r_total": -38.33,
-    "stops": 524
-   },
-   "ecart_r": 0.045
-  },
-  {
-   "variable": "sweep_semaine",
-   "libelle": "Sweep PWH/PWL",
-   "avec": {
-    "n": 38,
-    "reussite": 0.289,
-    "r_moyen": 0.008,
-    "r_total": 0.31,
-    "stops": 22
-   },
-   "sans": {
-    "n": 1138,
-    "reussite": 0.243,
-    "r_moyen": -0.033,
-    "r_total": -37.37,
-    "stops": 595
-   },
-   "ecart_r": 0.041
+   "ecart_r": 0.042
   },
   {
    "variable": "fvg_m15",
    "libelle": "FVG M15 non comblée dans la zone",
    "avec": {
-    "n": 482,
-    "reussite": 0.259,
-    "r_moyen": -0.014,
-    "r_total": -6.81,
-    "stops": 252
+    "n": 544,
+    "reussite": 0.257,
+    "r_moyen": -0.01,
+    "r_total": -5.53,
+    "stops": 284
    },
    "sans": {
-    "n": 694,
-    "reussite": 0.235,
-    "r_moyen": -0.044,
-    "r_total": -30.24,
-    "stops": 365
+    "n": 799,
+    "reussite": 0.23,
+    "r_moyen": -0.046,
+    "r_total": -36.95,
+    "stops": 420
    },
-   "ecart_r": 0.03
-  },
-  {
-   "variable": "rsi_divergence",
-   "libelle": "Divergence RSI M5",
-   "avec": {
-    "n": 307,
-    "reussite": 0.264,
-    "r_moyen": -0.011,
-    "r_total": -3.5,
-    "stops": 161
-   },
-   "sans": {
-    "n": 869,
-    "reussite": 0.238,
-    "r_moyen": -0.039,
-    "r_total": -33.55,
-    "stops": 456
-   },
-   "ecart_r": 0.028
-  },
-  {
-   "variable": "zone_fib",
-   "libelle": "Zone dans le retracement Fibonacci 50–88,6 %",
-   "avec": {
-    "n": 746,
-    "reussite": 0.243,
-    "r_moyen": -0.026,
-    "r_total": -19.08,
-    "stops": 387
-   },
-   "sans": {
-    "n": 430,
-    "reussite": 0.249,
-    "r_moyen": -0.042,
-    "r_total": -17.98,
-    "stops": 230
-   },
-   "ecart_r": 0.016
-  },
-  {
-   "variable": "rsi_m5_extreme",
-   "libelle": "RSI M5 extrême au sweep",
-   "avec": {
-    "n": 305,
-    "reussite": 0.246,
-    "r_moyen": -0.041,
-    "r_total": -12.57,
-    "stops": 164
-   },
-   "sans": {
-    "n": 871,
-    "reussite": 0.245,
-    "r_moyen": -0.028,
-    "r_total": -24.48,
-    "stops": 453
-   },
-   "ecart_r": -0.013
+   "ecart_r": 0.036
   },
   {
    "variable": "zone_h4",
    "libelle": "Zone H4",
    "avec": {
-    "n": 417,
-    "reussite": 0.252,
-    "r_moyen": -0.044,
-    "r_total": -18.46,
-    "stops": 226
+    "n": 472,
+    "reussite": 0.258,
+    "r_moyen": -0.01,
+    "r_total": -4.81,
+    "stops": 249
    },
    "sans": {
-    "n": 759,
-    "reussite": 0.241,
-    "r_moyen": -0.024,
-    "r_total": -18.59,
-    "stops": 391
+    "n": 871,
+    "reussite": 0.232,
+    "r_moyen": -0.043,
+    "r_total": -37.67,
+    "stops": 455
    },
-   "ecart_r": -0.02
+   "ecart_r": 0.033
+  },
+  {
+   "variable": "rsi_divergence",
+   "libelle": "Divergence RSI M5",
+   "avec": {
+    "n": 349,
+    "reussite": 0.261,
+    "r_moyen": -0.007,
+    "r_total": -2.53,
+    "stops": 182
+   },
+   "sans": {
+    "n": 994,
+    "reussite": 0.234,
+    "r_moyen": -0.04,
+    "r_total": -39.94,
+    "stops": 522
+   },
+   "ecart_r": 0.033
   },
   {
    "variable": "fvg_htf_ote",
    "libelle": "FVG M15/M30 dans l'OTE",
    "avec": {
-    "n": 311,
-    "reussite": 0.232,
-    "r_moyen": -0.046,
-    "r_total": -14.34,
-    "stops": 161
+    "n": 346,
+    "reussite": 0.243,
+    "r_moyen": -0.008,
+    "r_total": -2.93,
+    "stops": 175
    },
    "sans": {
-    "n": 865,
-    "reussite": 0.25,
-    "r_moyen": -0.026,
-    "r_total": -22.71,
-    "stops": 456
+    "n": 997,
+    "reussite": 0.241,
+    "r_moyen": -0.04,
+    "r_total": -39.54,
+    "stops": 529
    },
-   "ecart_r": -0.02
+   "ecart_r": 0.032
+  },
+  {
+   "variable": "sweep",
+   "libelle": "Sweep de liquidité",
+   "avec": {
+    "n": 447,
+    "reussite": 0.253,
+    "r_moyen": -0.014,
+    "r_total": -6.23,
+    "stops": 235
+   },
+   "sans": {
+    "n": 896,
+    "reussite": 0.235,
+    "r_moyen": -0.04,
+    "r_total": -36.25,
+    "stops": 469
+   },
+   "ecart_r": 0.026
+  },
+  {
+   "variable": "zone_fib",
+   "libelle": "Zone dans le retracement Fibonacci 50–88,6 %",
+   "avec": {
+    "n": 853,
+    "reussite": 0.242,
+    "r_moyen": -0.024,
+    "r_total": -20.62,
+    "stops": 444
+   },
+   "sans": {
+    "n": 490,
+    "reussite": 0.241,
+    "r_moyen": -0.045,
+    "r_total": -21.86,
+    "stops": 260
+   },
+   "ecart_r": 0.021
+  },
+  {
+   "variable": "kz_londres",
+   "libelle": "Kill zone de Londres",
+   "avec": {
+    "n": 206,
+    "reussite": 0.252,
+    "r_moyen": -0.015,
+    "r_total": -3.18,
+    "stops": 108
+   },
+   "sans": {
+    "n": 1137,
+    "reussite": 0.239,
+    "r_moyen": -0.035,
+    "r_total": -39.3,
+    "stops": 596
+   },
+   "ecart_r": 0.02
   },
   {
    "variable": "flux_contre",
    "libelle": "Flux contre le trade (BTC)",
    "avec": {
-    "n": 44,
-    "reussite": 0.227,
-    "r_moyen": -0.056,
-    "r_total": -2.46,
+    "n": 46,
+    "reussite": 0.217,
+    "r_moyen": -0.032,
+    "r_total": -1.45,
     "stops": 24
    },
    "sans": {
-    "n": 1132,
-    "reussite": 0.246,
-    "r_moyen": -0.031,
-    "r_total": -34.59,
-    "stops": 593
+    "n": 1297,
+    "reussite": 0.242,
+    "r_moyen": -0.032,
+    "r_total": -41.02,
+    "stops": 680
    },
-   "ecart_r": -0.025
+   "ecart_r": 0
   },
   {
-   "variable": "confluence_asie",
-   "libelle": "Zone alignée sur le haut/bas asiatique",
+   "variable": "sweep_semaine",
+   "libelle": "Sweep PWH/PWL",
    "avec": {
-    "n": 652,
-    "reussite": 0.238,
-    "r_moyen": -0.049,
-    "r_total": -31.91,
-    "stops": 345
+    "n": 46,
+    "reussite": 0.261,
+    "r_moyen": -0.034,
+    "r_total": -1.59,
+    "stops": 26
    },
    "sans": {
-    "n": 524,
-    "reussite": 0.254,
-    "r_moyen": -0.01,
-    "r_total": -5.14,
-    "stops": 272
+    "n": 1297,
+    "reussite": 0.241,
+    "r_moyen": -0.032,
+    "r_total": -40.89,
+    "stops": 678
    },
-   "ecart_r": -0.039
+   "ecart_r": -0.002
   },
   {
-   "variable": "session_asie",
-   "libelle": "Session asiatique",
+   "variable": "rsi_m5_extreme",
+   "libelle": "RSI M5 extrême au sweep",
    "avec": {
-    "n": 299,
-    "reussite": 0.221,
-    "r_moyen": -0.065,
-    "r_total": -19.58,
-    "stops": 159
+    "n": 351,
+    "reussite": 0.239,
+    "r_moyen": -0.047,
+    "r_total": -16.67,
+    "stops": 188
    },
    "sans": {
-    "n": 877,
-    "reussite": 0.253,
-    "r_moyen": -0.02,
-    "r_total": -17.47,
-    "stops": 458
+    "n": 992,
+    "reussite": 0.242,
+    "r_moyen": -0.026,
+    "r_total": -25.81,
+    "stops": 516
    },
-   "ecart_r": -0.045
+   "ecart_r": -0.021
   },
   {
    "variable": "fvg_m30",
    "libelle": "FVG M30 non comblée dans la zone",
    "avec": {
-    "n": 383,
-    "reussite": 0.235,
-    "r_moyen": -0.062,
-    "r_total": -23.66,
-    "stops": 207
+    "n": 423,
+    "reussite": 0.241,
+    "r_moyen": -0.053,
+    "r_total": -22.22,
+    "stops": 230
    },
    "sans": {
-    "n": 793,
-    "reussite": 0.25,
-    "r_moyen": -0.017,
-    "r_total": -13.39,
-    "stops": 410
+    "n": 920,
+    "reussite": 0.241,
+    "r_moyen": -0.022,
+    "r_total": -20.25,
+    "stops": 474
    },
-   "ecart_r": -0.045
+   "ecart_r": -0.031
   },
   {
-   "variable": "rsi_h1_pullback",
-   "libelle": "RSI H1 en repli",
+   "variable": "confluence_asie",
+   "libelle": "Zone alignée sur le haut/bas asiatique",
    "avec": {
-    "n": 585,
-    "reussite": 0.243,
-    "r_moyen": -0.055,
-    "r_total": -31.91,
-    "stops": 315
+    "n": 748,
+    "reussite": 0.239,
+    "r_moyen": -0.046,
+    "r_total": -34.1,
+    "stops": 396
    },
    "sans": {
-    "n": 591,
-    "reussite": 0.247,
-    "r_moyen": -0.009,
-    "r_total": -5.14,
-    "stops": 302
+    "n": 595,
+    "reussite": 0.244,
+    "r_moyen": -0.014,
+    "r_total": -8.37,
+    "stops": 308
    },
-   "ecart_r": -0.046
+   "ecart_r": -0.032
   },
   {
    "variable": "obst_majeur_2r",
    "libelle": "Obstacle majeur avant 2R",
    "avec": {
-    "n": 341,
-    "reussite": 0.229,
-    "r_moyen": -0.071,
-    "r_total": -24.05,
-    "stops": 182
+    "n": 396,
+    "reussite": 0.232,
+    "r_moyen": -0.056,
+    "r_total": -22.1,
+    "stops": 210
    },
    "sans": {
-    "n": 835,
-    "reussite": 0.251,
-    "r_moyen": -0.016,
-    "r_total": -13,
-    "stops": 435
+    "n": 947,
+    "reussite": 0.245,
+    "r_moyen": -0.022,
+    "r_total": -20.38,
+    "stops": 494
    },
-   "ecart_r": -0.055
+   "ecart_r": -0.034
+  },
+  {
+   "variable": "session_asie",
+   "libelle": "Session asiatique",
+   "avec": {
+    "n": 345,
+    "reussite": 0.217,
+    "r_moyen": -0.077,
+    "r_total": -26.53,
+    "stops": 185
+   },
+   "sans": {
+    "n": 998,
+    "reussite": 0.249,
+    "r_moyen": -0.016,
+    "r_total": -15.94,
+    "stops": 519
+   },
+   "ecart_r": -0.061
+  },
+  {
+   "variable": "rsi_h1_pullback",
+   "libelle": "RSI H1 en repli",
+   "avec": {
+    "n": 658,
+    "reussite": 0.234,
+    "r_moyen": -0.065,
+    "r_total": -42.74,
+    "stops": 354
+   },
+   "sans": {
+    "n": 685,
+    "reussite": 0.248,
+    "r_moyen": 0,
+    "r_total": 0.26,
+    "stops": 350
+   },
+   "ecart_r": -0.065
   },
   {
    "variable": "zone_ote",
    "libelle": "Zone dans l'OTE Fibonacci 61,8–78,6 %",
    "avec": {
-    "n": 581,
+    "n": 665,
     "reussite": 0.238,
-    "r_moyen": -0.075,
-    "r_total": -43.58,
-    "stops": 317
+    "r_moyen": -0.069,
+    "r_total": -45.67,
+    "stops": 362
    },
    "sans": {
-    "n": 595,
-    "reussite": 0.252,
-    "r_moyen": 0.011,
-    "r_total": 6.53,
-    "stops": 300
+    "n": 678,
+    "reussite": 0.245,
+    "r_moyen": 0.005,
+    "r_total": 3.19,
+    "stops": 342
    },
-   "ecart_r": -0.086
-  },
-  {
-   "variable": "obst_m15_2r",
-   "libelle": "Zone M15 opposée avant 2R",
-   "avec": {
-    "n": 873,
-    "reussite": 0.237,
-    "r_moyen": -0.054,
-    "r_total": -46.73,
-    "stops": 459
-   },
-   "sans": {
-    "n": 303,
-    "reussite": 0.267,
-    "r_moyen": 0.032,
-    "r_total": 9.68,
-    "stops": 158
-   },
-   "ecart_r": -0.086
-  },
-  {
-   "variable": "htf_contre",
-   "libelle": "Structure H4/H1 contraire",
-   "avec": {
-    "n": 589,
-    "reussite": 0.217,
-    "r_moyen": -0.086,
-    "r_total": -50.53,
-    "stops": 314
-   },
-   "sans": {
-    "n": 587,
-    "reussite": 0.273,
-    "r_moyen": 0.023,
-    "r_total": 13.48,
-    "stops": 303
-   },
-   "ecart_r": -0.109
+   "ecart_r": -0.074
   },
   {
    "variable": "zone_h1_h4",
    "libelle": "Zone vue en H1 et H4",
    "avec": {
-    "n": 417,
-    "reussite": 0.228,
-    "r_moyen": -0.122,
-    "r_total": -50.68,
-    "stops": 234
+    "n": 452,
+    "reussite": 0.232,
+    "r_moyen": -0.108,
+    "r_total": -48.97,
+    "stops": 254
    },
    "sans": {
-    "n": 759,
-    "reussite": 0.254,
-    "r_moyen": 0.018,
-    "r_total": 13.63,
-    "stops": 383
+    "n": 891,
+    "reussite": 0.246,
+    "r_moyen": 0.007,
+    "r_total": 6.49,
+    "stops": 450
    },
-   "ecart_r": -0.14
+   "ecart_r": -0.115
   },
   {
-   "variable": "flux_aligne",
-   "libelle": "Flux acheteur/vendeur dans le sens du trade (BTC)",
+   "variable": "obst_m15_2r",
+   "libelle": "Zone M15 opposée avant 2R",
    "avec": {
-    "n": 78,
-    "reussite": 0.231,
-    "r_moyen": -0.165,
-    "r_total": -12.85,
-    "stops": 47
+    "n": 976,
+    "reussite": 0.227,
+    "r_moyen": -0.068,
+    "r_total": -66.8,
+    "stops": 515
    },
    "sans": {
-    "n": 1098,
-    "reussite": 0.246,
-    "r_moyen": -0.022,
-    "r_total": -24.2,
-    "stops": 570
+    "n": 367,
+    "reussite": 0.278,
+    "r_moyen": 0.066,
+    "r_total": 24.33,
+    "stops": 189
    },
-   "ecart_r": -0.143
+   "ecart_r": -0.134
+  },
+  {
+   "variable": "htf_contre",
+   "libelle": "Structure H4/H1 contraire",
+   "avec": {
+    "n": 677,
+    "reussite": 0.21,
+    "r_moyen": -0.101,
+    "r_total": -68.08,
+    "stops": 364
+   },
+   "sans": {
+    "n": 666,
+    "reussite": 0.273,
+    "r_moyen": 0.038,
+    "r_total": 25.6,
+    "stops": 340
+   },
+   "ecart_r": -0.139
   },
   {
    "variable": "zone_fvg",
    "libelle": "FVG dans la zone",
    "avec": {
-    "n": 443,
-    "reussite": 0.214,
-    "r_moyen": -0.126,
-    "r_total": -55.83,
-    "stops": 246
+    "n": 508,
+    "reussite": 0.215,
+    "r_moyen": -0.122,
+    "r_total": -61.97,
+    "stops": 282
    },
    "sans": {
-    "n": 733,
-    "reussite": 0.263,
-    "r_moyen": 0.026,
-    "r_total": 18.78,
-    "stops": 371
+    "n": 835,
+    "reussite": 0.257,
+    "r_moyen": 0.023,
+    "r_total": 19.49,
+    "stops": 422
    },
-   "ecart_r": -0.152
+   "ecart_r": -0.145
+  },
+  {
+   "variable": "flux_aligne",
+   "libelle": "Flux acheteur/vendeur dans le sens du trade (BTC)",
+   "avec": {
+    "n": 84,
+    "reussite": 0.226,
+    "r_moyen": -0.192,
+    "r_total": -16.12,
+    "stops": 52
+   },
+   "sans": {
+    "n": 1259,
+    "reussite": 0.242,
+    "r_moyen": -0.021,
+    "r_total": -26.36,
+    "stops": 652
+   },
+   "ecart_r": -0.171
+  },
+  {
+   "variable": "liq_proche",
+   "libelle": "Liquidité non prise collée au stop",
+   "avec": {
+    "n": 546,
+    "reussite": 0.198,
+    "r_moyen": -0.169,
+    "r_total": -92.28,
+    "stops": 312
+   },
+   "sans": {
+    "n": 797,
+    "reussite": 0.271,
+    "r_moyen": 0.062,
+    "r_total": 49.8,
+    "stops": 392
+   },
+   "ecart_r": -0.231
+  },
+  {
+   "variable": "achat",
+   "libelle": "Achat (vs vente)",
+   "avec": {
+    "n": 646,
+    "reussite": 0.214,
+    "r_moyen": -0.157,
+    "r_total": -101.27,
+    "stops": 379
+   },
+   "sans": {
+    "n": 697,
+    "reussite": 0.267,
+    "r_moyen": 0.084,
+    "r_total": 58.79,
+    "stops": 325
+   },
+   "ecart_r": -0.241
   },
   {
    "variable": "vpin_eleve",
    "libelle": "VPIN élevé (BTC)",
    "avec": {
     "n": 55,
-    "reussite": 0.182,
-    "r_moyen": -0.201,
-    "r_total": -11.05,
-    "stops": 32
+    "reussite": 0.145,
+    "r_moyen": -0.276,
+    "r_total": -15.17,
+    "stops": 33
    },
    "sans": {
-    "n": 1121,
-    "reussite": 0.248,
-    "r_moyen": -0.023,
-    "r_total": -26,
-    "stops": 585
+    "n": 1288,
+    "reussite": 0.245,
+    "r_moyen": -0.021,
+    "r_total": -27.3,
+    "stops": 671
    },
-   "ecart_r": -0.178
-  },
-  {
-   "variable": "liq_proche",
-   "libelle": "Liquidité non prise collée au stop",
-   "avec": {
-    "n": 473,
-    "reussite": 0.209,
-    "r_moyen": -0.141,
-    "r_total": -66.92,
-    "stops": 265
-   },
-   "sans": {
-    "n": 703,
-    "reussite": 0.269,
-    "r_moyen": 0.042,
-    "r_total": 29.87,
-    "stops": 352
-   },
-   "ecart_r": -0.183
-  },
-  {
-   "variable": "achat",
-   "libelle": "Achat (vs vente)",
-   "avec": {
-    "n": 570,
-    "reussite": 0.214,
-    "r_moyen": -0.155,
-    "r_total": -88.34,
-    "stops": 331
-   },
-   "sans": {
-    "n": 606,
-    "reussite": 0.274,
-    "r_moyen": 0.085,
-    "r_total": 51.29,
-    "stops": 286
-   },
-   "ecart_r": -0.24
+   "ecart_r": -0.255
   },
   {
    "variable": "sweep_jour",
    "libelle": "Sweep PDH/PDL",
    "avec": {
-    "n": 116,
-    "reussite": 0.172,
-    "r_moyen": -0.298,
-    "r_total": -34.55,
-    "stops": 76
+    "n": 136,
+    "reussite": 0.176,
+    "r_moyen": -0.278,
+    "r_total": -37.79,
+    "stops": 87
    },
    "sans": {
-    "n": 1060,
-    "reussite": 0.253,
-    "r_moyen": -0.002,
-    "r_total": -2.5,
-    "stops": 541
+    "n": 1207,
+    "reussite": 0.249,
+    "r_moyen": -0.004,
+    "r_total": -4.69,
+    "stops": 617
    },
-   "ecart_r": -0.296
+   "ecart_r": -0.274
   },
   {
    "variable": "smt_dxy",
    "libelle": "Divergence SMT avec le DXY",
    "avec": {
-    "n": 281,
-    "reussite": 0.164,
-    "r_moyen": -0.268,
-    "r_total": -75.26,
-    "stops": 173
+    "n": 326,
+    "reussite": 0.16,
+    "r_moyen": -0.282,
+    "r_total": -91.88,
+    "stops": 203
    },
    "sans": {
-    "n": 895,
-    "reussite": 0.27,
-    "r_moyen": 0.043,
-    "r_total": 38.21,
-    "stops": 444
+    "n": 1017,
+    "reussite": 0.267,
+    "r_moyen": 0.049,
+    "r_total": 49.41,
+    "stops": 501
    },
-   "ecart_r": -0.311
+   "ecart_r": -0.331
   }
  ],
  "par_session": {
   "session_asiatique": {
-   "n": 299,
-   "reussite": 0.221,
-   "r_moyen": -0.065,
-   "r_total": -19.58,
-   "stops": 159
+   "n": 348,
+   "reussite": 0.216,
+   "r_moyen": -0.07,
+   "r_total": -24.52,
+   "stops": 185
   },
   "kill_zone_londres": {
-   "n": 210,
-   "reussite": 0.281,
-   "r_moyen": 0.031,
-   "r_total": 6.55,
-   "stops": 109
+   "n": 244,
+   "reussite": 0.266,
+   "r_moyen": 0.01,
+   "r_total": 2.56,
+   "stops": 127
   },
   "new_york_16h_19h": {
-   "n": 206,
-   "reussite": 0.262,
-   "r_moyen": -0.049,
-   "r_total": -10.19,
-   "stops": 115
+   "n": 225,
+   "reussite": 0.253,
+   "r_moyen": -0.074,
+   "r_total": -16.59,
+   "stops": 128
   },
   "new_york_19h_01h": {
-   "n": 254,
-   "reussite": 0.248,
-   "r_moyen": 0.055,
-   "r_total": 13.98,
-   "stops": 116
+   "n": 288,
+   "reussite": 0.257,
+   "r_moyen": 0.093,
+   "r_total": 26.73,
+   "stops": 128
   },
   "hors_horaires": {
-   "n": 207,
-   "reussite": 0.222,
-   "r_moyen": -0.134,
-   "r_total": -27.81,
-   "stops": 118
+   "n": 238,
+   "reussite": 0.223,
+   "r_moyen": -0.129,
+   "r_total": -30.64,
+   "stops": 136
   }
  },
  "liquidite": {
-  "setups": 348,
+  "setups": 390,
   "sans_liquidite_collee": {
-   "n": 217,
-   "reussite": 0.313,
-   "r_moyen": 0.164,
-   "r_total": 35.63,
-   "stops": 101
+   "n": 244,
+   "reussite": 0.324,
+   "r_moyen": 0.212,
+   "r_total": 51.71,
+   "stops": 110
   },
   "avec_liquidite_collee": {
-   "n": 131,
-   "reussite": 0.229,
-   "r_moyen": -0.118,
-   "r_total": -15.4,
-   "stops": 72
+   "n": 146,
+   "reussite": 0.24,
+   "r_moyen": -0.094,
+   "r_total": -13.7,
+   "stops": 79
   },
-  "stops_chasses": 26,
+  "stops_chasses": 31,
   "variantes": {
-   "rien": -0.118,
-   "stop_au_dela": -0.186,
-   "attendre_sweep": -0.024
+   "rien": -0.094,
+   "stop_au_dela": -0.18,
+   "attendre_sweep": -0.063
   },
-  "sweep_manques": 92,
+  "sweep_manques": 101,
   "marges": {
-   "0.15": -0.227,
-   "0.3": -0.186,
-   "0.5": -0.204
+   "0.15": -0.208,
+   "0.3": -0.18,
+   "0.5": -0.194
   },
   "marge_retenue": 0.3,
   "choix": "attendre_sweep",
@@ -862,153 +862,153 @@
  },
  "sorties": {
   "qualite": {
-   "n": 183,
+   "n": 200,
    "fixe2": {
-    "r_moyen": 0.142,
-    "total": 26,
+    "r_moyen": 0.19,
+    "total": 38,
     "max": 2,
     "plus_de_5R": 0
    },
    "c1": {
-    "r_moyen": 0.253,
-    "total": 46.3,
+    "r_moyen": 0.272,
+    "total": 54.3,
     "max": 18.64,
     "plus_de_5R": 1
    },
    "c2": {
-    "r_moyen": 0.218,
-    "total": 39.9,
-    "max": 21.27,
-    "plus_de_5R": 5
-   },
-   "c3": {
-    "r_moyen": 0.307,
-    "total": 56.2,
-    "max": 21.27,
-    "plus_de_5R": 9
-   },
-   "mix": {
-    "r_moyen": 0.236,
-    "total": 43.2,
-    "max": 19.96,
-    "plus_de_5R": 4
-   },
-   "suivi": {
-    "r_moyen": 0.422,
-    "total": 77.3,
-    "max": 18.64,
-    "plus_de_5R": 12
-   },
-   "suivi_be1": {
-    "r_moyen": 0.422,
-    "total": 77.3,
-    "max": 18.64,
-    "plus_de_5R": 12
-   },
-   "suivi_be15": {
-    "r_moyen": 0.642,
-    "total": 117.5,
-    "max": 20.98,
-    "plus_de_5R": 15
-   },
-   "suivi_be2": {
-    "r_moyen": 0.594,
-    "total": 108.7,
-    "max": 20.98,
-    "plus_de_5R": 15
-   },
-   "retour_sortie": {
-    "r_moyen": 0.192,
-    "total": 35.2,
-    "max": 18.64,
-    "plus_de_5R": 5
-   },
-   "retour_secu": {
-    "r_moyen": 0.288,
-    "total": 52.7,
-    "max": 18.64,
-    "plus_de_5R": 8
-   },
-   "olv5": {
-    "r_moyen": 0.435,
-    "total": 53.9,
-    "max": 5.76,
-    "plus_de_5R": 2
-   },
-   "excursion_mediane": 1.06
-  },
-  "etoiles_4_5": {
-   "n": 338,
-   "fixe2": {
-    "r_moyen": 0.08,
-    "total": 27,
-    "max": 2,
-    "plus_de_5R": 0
-   },
-   "c1": {
-    "r_moyen": 0.068,
-    "total": 22.8,
-    "max": 18.64,
-    "plus_de_5R": 2
-   },
-   "c2": {
-    "r_moyen": 0.022,
-    "total": 7.3,
+    "r_moyen": 0.286,
+    "total": 57.1,
     "max": 21.27,
     "plus_de_5R": 6
    },
    "c3": {
-    "r_moyen": 0.101,
-    "total": 34,
+    "r_moyen": 0.348,
+    "total": 69.5,
     "max": 21.27,
-    "plus_de_5R": 12
+    "plus_de_5R": 11
    },
    "mix": {
-    "r_moyen": 0.045,
-    "total": 15.1,
+    "r_moyen": 0.279,
+    "total": 55.7,
+    "max": 19.96,
+    "plus_de_5R": 4
+   },
+   "suivi": {
+    "r_moyen": 0.441,
+    "total": 88.2,
+    "max": 18.64,
+    "plus_de_5R": 12
+   },
+   "suivi_be1": {
+    "r_moyen": 0.441,
+    "total": 88.2,
+    "max": 18.64,
+    "plus_de_5R": 12
+   },
+   "suivi_be15": {
+    "r_moyen": 0.649,
+    "total": 129.8,
+    "max": 20.98,
+    "plus_de_5R": 15
+   },
+   "suivi_be2": {
+    "r_moyen": 0.617,
+    "total": 123.4,
+    "max": 20.98,
+    "plus_de_5R": 15
+   },
+   "retour_sortie": {
+    "r_moyen": 0.174,
+    "total": 34.7,
+    "max": 18.64,
+    "plus_de_5R": 5
+   },
+   "retour_secu": {
+    "r_moyen": 0.283,
+    "total": 56.6,
+    "max": 18.64,
+    "plus_de_5R": 8
+   },
+   "olv5": {
+    "r_moyen": 0.466,
+    "total": 71.4,
+    "max": 5.69,
+    "plus_de_5R": 2
+   },
+   "excursion_mediane": 1.15
+  },
+  "etoiles_4_5": {
+   "n": 374,
+   "fixe2": {
+    "r_moyen": 0.12,
+    "total": 45,
+    "max": 2,
+    "plus_de_5R": 0
+   },
+   "c1": {
+    "r_moyen": 0.119,
+    "total": 44.4,
+    "max": 18.64,
+    "plus_de_5R": 2
+   },
+   "c2": {
+    "r_moyen": 0.097,
+    "total": 36.4,
+    "max": 21.27,
+    "plus_de_5R": 7
+   },
+   "c3": {
+    "r_moyen": 0.168,
+    "total": 63,
+    "max": 21.27,
+    "plus_de_5R": 15
+   },
+   "mix": {
+    "r_moyen": 0.108,
+    "total": 40.4,
     "max": 19.96,
     "plus_de_5R": 5
    },
    "suivi": {
-    "r_moyen": 0.138,
-    "total": 46.8,
+    "r_moyen": 0.181,
+    "total": 67.8,
     "max": 18.64,
-    "plus_de_5R": 14
+    "plus_de_5R": 15
    },
    "suivi_be1": {
-    "r_moyen": 0.138,
-    "total": 46.8,
+    "r_moyen": 0.181,
+    "total": 67.8,
     "max": 18.64,
-    "plus_de_5R": 14
+    "plus_de_5R": 15
    },
    "suivi_be15": {
-    "r_moyen": 0.292,
-    "total": 98.8,
+    "r_moyen": 0.324,
+    "total": 121.3,
     "max": 20.98,
-    "plus_de_5R": 20
+    "plus_de_5R": 21
    },
    "suivi_be2": {
-    "r_moyen": 0.24,
-    "total": 81.1,
+    "r_moyen": 0.28,
+    "total": 104.8,
     "max": 20.98,
-    "plus_de_5R": 20
+    "plus_de_5R": 21
    },
    "retour_sortie": {
-    "r_moyen": 0.08,
-    "total": 26.9,
+    "r_moyen": 0.09,
+    "total": 33.8,
     "max": 18.64,
-    "plus_de_5R": 7
+    "plus_de_5R": 8
    },
    "retour_secu": {
-    "r_moyen": 0.122,
-    "total": 41.2,
+    "r_moyen": 0.143,
+    "total": 53.4,
     "max": 18.64,
-    "plus_de_5R": 10
+    "plus_de_5R": 11
    },
    "olv5": {
-    "r_moyen": 0.232,
-    "total": 54.3,
-    "max": 10.85,
+    "r_moyen": 0.28,
+    "total": 82.8,
+    "max": 10.65,
     "plus_de_5R": 3
    },
    "excursion_mediane": 1.01
@@ -1016,32 +1016,32 @@
   "choix": "suivi_be15",
   "be_retenu": 1.5,
   "olinvest": {
-   "n": 338,
-   "olinvest_5R": 0.232,
-   "actuelle": 0.278,
-   "longue_be15": 0.292,
-   "fixe3": 0.192
+   "n": 374,
+   "olinvest_5R": 0.28,
+   "actuelle": 0.309,
+   "longue_be15": 0.324,
+   "fixe3": 0.206
   },
   "obstacles": {
    "aucun": {
-    "n": 173,
-    "r": 0.233
-   },
-   "m15": {
-    "n": 244,
-    "r": 0.034
-   },
-   "m15_sans_autre": {
-    "n": 115,
-    "r": -0.078
-   },
-   "mineur": {
-    "n": 94,
+    "n": 190,
     "r": 0.2
    },
+   "m15": {
+    "n": 259,
+    "r": 0.002
+   },
+   "m15_sans_autre": {
+    "n": 124,
+    "r": -0.141
+   },
+   "mineur": {
+    "n": 100,
+    "r": 0.26
+   },
    "majeur": {
-    "n": 71,
-    "r": -0.173
+    "n": 84,
+    "r": 0.045
    }
   }
  },
@@ -1055,27 +1055,27 @@
     "stops": 6
    },
    "tous": {
-    "n": 58,
-    "reussite": 0.259,
-    "r_moyen": -0.081,
-    "r_total": -4.71,
+    "n": 60,
+    "reussite": 0.25,
+    "r_moyen": -0.058,
+    "r_total": -3.5,
     "stops": 33
    }
   },
   "EURUSD": {
    "direct": {
-    "n": 46,
-    "reussite": 0.283,
-    "r_moyen": 0.182,
-    "r_total": 8.38,
-    "stops": 21
+    "n": 48,
+    "reussite": 0.271,
+    "r_moyen": 0.133,
+    "r_total": 6.38,
+    "stops": 23
    },
    "tous": {
-    "n": 186,
-    "reussite": 0.237,
-    "r_moyen": 0.005,
-    "r_total": 0.84,
-    "stops": 94
+    "n": 197,
+    "reussite": 0.234,
+    "r_moyen": -0.009,
+    "r_total": -1.76,
+    "stops": 101
    }
   },
   "AUDUSD": {
@@ -1096,50 +1096,50 @@
   },
   "XAUUSD": {
    "direct": {
-    "n": 62,
-    "reussite": 0.5,
-    "r_moyen": 0.689,
-    "r_total": 42.7,
+    "n": 64,
+    "reussite": 0.484,
+    "r_moyen": 0.683,
+    "r_total": 43.7,
     "stops": 16
    },
    "tous": {
-    "n": 385,
-    "reussite": 0.265,
-    "r_moyen": 0.03,
-    "r_total": 11.73,
-    "stops": 188
+    "n": 411,
+    "reussite": 0.253,
+    "r_moyen": 0.007,
+    "r_total": 2.89,
+    "stops": 204
    }
   },
   "USOIL": {
    "direct": {
-    "n": 39,
-    "reussite": 0.205,
-    "r_moyen": -0.217,
-    "r_total": -8.45,
-    "stops": 24
+    "n": 64,
+    "reussite": 0.188,
+    "r_moyen": -0.162,
+    "r_total": -10.35,
+    "stops": 35
    },
    "tous": {
-    "n": 189,
-    "reussite": 0.238,
-    "r_moyen": -0.038,
-    "r_total": -7.25,
-    "stops": 99
+    "n": 300,
+    "reussite": 0.237,
+    "r_moyen": -0.019,
+    "r_total": -5.85,
+    "stops": 154
    }
   },
   "BTCUSD": {
    "direct": {
-    "n": 32,
-    "reussite": 0.313,
-    "r_moyen": 0.116,
-    "r_total": 3.72,
-    "stops": 16
+    "n": 37,
+    "reussite": 0.324,
+    "r_moyen": 0.089,
+    "r_total": 3.3,
+    "stops": 20
    },
    "tous": {
-    "n": 210,
-    "reussite": 0.229,
-    "r_moyen": -0.136,
-    "r_total": -28.66,
-    "stops": 123
+    "n": 227,
+    "reussite": 0.238,
+    "r_moyen": -0.111,
+    "r_total": -25.26,
+    "stops": 132
    }
   }
  },
@@ -1156,9 +1156,9 @@
   "actif": true
  },
  "iv_haute": {
-  "n": 91,
-  "longue": -0.245,
-  "sortie_3r": -0.066,
+  "n": 121,
+  "longue": -0.198,
+  "sortie_3r": -0.074,
   "reference": "gestion longue",
   "active": true
  },
@@ -1172,132 +1172,132 @@
   "proposees": [
    "Prix du bon côté de l'EMA200 H1 requis",
    "pas de : Liquidité non prise collée au stop",
-   "FVG M5 requis"
+   "pas de : Divergence RSI M5"
   ],
   "comparaison_test": {
    "sans_filtre": {
-    "n": 330,
-    "reussite": 0.224,
+    "n": 378,
+    "reussite": 0.22,
     "r_moyen": -0.12,
-    "r_total": -39.46,
-    "stops": 185
+    "r_total": -45.34,
+    "stops": 214
    },
    "regles_precedentes": {
-    "n": 70,
-    "reussite": 0.243,
-    "r_moyen": 0.01,
-    "r_total": 0.69,
-    "stops": 34
+    "n": 86,
+    "reussite": 0.233,
+    "r_moyen": -0.004,
+    "r_total": -0.36,
+    "stops": 43
    },
    "regles_proposees": {
-    "n": 85,
-    "reussite": 0.306,
-    "r_moyen": 0.002,
-    "r_total": 0.17,
-    "stops": 46
+    "n": 83,
+    "reussite": 0.277,
+    "r_moyen": 0.029,
+    "r_total": 2.44,
+    "stops": 44
    }
   },
   "scanner_en_direct": {
-   "n": 225,
-   "reussite": 0.342,
-   "r_moyen": 0.241,
-   "r_total": 54.15,
-   "stops": 99
+   "n": 259,
+   "reussite": 0.32,
+   "r_moyen": 0.196,
+   "r_total": 50.83,
+   "stops": 116
   },
   "toutes_heures": {
-   "n": 261,
-   "reussite": 0.33,
-   "r_moyen": 0.196,
-   "r_total": 51.05,
-   "stops": 119
+   "n": 298,
+   "reussite": 0.312,
+   "r_moyen": 0.168,
+   "r_total": 50.18,
+   "stops": 136
   },
   "tous_les_setups": {
-   "n": 1176,
-   "reussite": 0.245,
+   "n": 1343,
+   "reussite": 0.241,
    "r_moyen": -0.032,
-   "r_total": -37.05,
-   "stops": 617
+   "r_total": -42.48,
+   "stops": 704
   },
   "echantillons": {
-   "entrainement": 769,
-   "test": 330
+   "entrainement": 879,
+   "test": 378
   }
  },
  "modele": {
   "actif": false,
   "affichage": true,
   "echantillons": {
-   "entrainement": 823,
-   "test": 353
+   "entrainement": 940,
+   "test": 403
   },
   "test": {
    "regles_seules": {
-    "n": 71,
-    "reussite": 0.239,
+    "n": 86,
+    "reussite": 0.233,
     "r_moyen": -0.004,
-    "r_total": -0.31,
-    "stops": 35
+    "r_total": -0.36,
+    "stops": 43
    },
    "regles_plus_modele": {
-    "n": 34,
-    "reussite": 0.265,
-    "r_moyen": -0.031,
-    "r_total": -1.06,
-    "stops": 18
+    "n": 40,
+    "reussite": 0.275,
+    "r_moyen": 0,
+    "r_total": -0.01,
+    "stops": 22
    }
   },
-  "gain_r_moyen": -0.027,
-  "decision": "Modèle en observation : probabilité affichée dans les alertes, sans filtrage (gain sur le test -0.03 R sur 34 trades ; il faut au moins +0,15 R sur 30 trades).",
+  "gain_r_moyen": 0.004,
+  "decision": "Modèle en observation : probabilité affichée dans les alertes, sans filtrage (gain sur le test +0.00 R sur 40 trades ; il faut au moins +0,15 R sur 30 trades).",
   "importance": [
    {
     "variable": "smt_dxy",
     "libelle": "Divergence SMT avec le DXY",
-    "poids": -0.221
+    "poids": -0.229
    },
    {
     "variable": "ema_dans_zone",
     "libelle": "EMA50 H1 dans la zone",
-    "poids": 0.189
+    "poids": 0.177
    },
    {
     "variable": "ema200_h1_aligne",
     "libelle": "Prix du bon côté de l'EMA200 H1",
-    "poids": 0.151
-   },
-   {
-    "variable": "rsi_h1_pullback",
-    "libelle": "RSI H1 en repli",
-    "poids": 0.114
-   },
-   {
-    "variable": "sweep_jour",
-    "libelle": "Sweep PDH/PDL",
-    "poids": -0.113
-   },
-   {
-    "variable": "inter_contre",
-    "libelle": "Intermarché contre le trade",
-    "poids": 0.092
+    "poids": 0.166
    },
    {
     "variable": "liq_proche",
     "libelle": "Liquidité non prise collée au stop",
-    "poids": -0.092
+    "poids": -0.118
+   },
+   {
+    "variable": "sweep_jour",
+    "libelle": "Sweep PDH/PDL",
+    "poids": -0.111
+   },
+   {
+    "variable": "rsi_h1_pullback",
+    "libelle": "RSI H1 en repli",
+    "poids": 0.109
    },
    {
     "variable": "zone_h1_h4",
     "libelle": "Zone vue en H1 et H4",
-    "poids": -0.088
+    "poids": -0.094
    },
    {
-    "variable": "sweep_asie",
-    "libelle": "Sweep du range asiatique",
-    "poids": 0.082
+    "variable": "obst_m15_2r",
+    "libelle": "Zone M15 opposée avant 2R",
+    "poids": -0.094
    },
    {
-    "variable": "sweep_semaine",
-    "libelle": "Sweep PWH/PWL",
-    "poids": 0.082
+    "variable": "zone_qualite",
+    "libelle": "zone_qualite",
+    "poids": 0.093
+   },
+   {
+    "variable": "vpin_eleve",
+    "libelle": "VPIN élevé (BTC)",
+    "poids": -0.093
    }
   ]
  },
@@ -1306,75 +1306,75 @@
    "ouverture": "ouverture de Francfort",
    "actif": "GER40",
    "jours": 60,
-   "impulsions_nettes": 35,
+   "impulsions_nettes": 36,
    "retours_au_50": 14,
-   "frequence_retour": 0.4,
+   "frequence_retour": 0.39,
    "resultats": {
     "n": 14,
     "reussite": 0.214,
-    "r_moyen": -0.054,
-    "r_total": -0.75,
-    "stops": 7
+    "r_moyen": 0.036,
+    "r_total": 0.5,
+    "stops": 6
    }
   },
   {
    "ouverture": "ouverture de Londres",
    "actif": "XAUUSD",
-   "jours": 49,
-   "impulsions_nettes": 34,
-   "retours_au_50": 24,
-   "frequence_retour": 0.71,
+   "jours": 48,
+   "impulsions_nettes": 33,
+   "retours_au_50": 23,
+   "frequence_retour": 0.7,
    "resultats": {
-    "n": 24,
-    "reussite": 0.333,
-    "r_moyen": 0.169,
-    "r_total": 4.05,
+    "n": 23,
+    "reussite": 0.348,
+    "r_moyen": 0.165,
+    "r_total": 3.8,
     "stops": 11
    }
   },
   {
    "ouverture": "ouverture de Londres",
    "actif": "EURUSD",
-   "jours": 59,
-   "impulsions_nettes": 42,
-   "retours_au_50": 17,
-   "frequence_retour": 0.4,
+   "jours": 58,
+   "impulsions_nettes": 41,
+   "retours_au_50": 15,
+   "frequence_retour": 0.37,
    "resultats": {
-    "n": 17,
-    "reussite": 0.412,
-    "r_moyen": 0.474,
-    "r_total": 8.05,
-    "stops": 6
+    "n": 15,
+    "reussite": 0.333,
+    "r_moyen": 0.193,
+    "r_total": 2.9,
+    "stops": 7
    }
   },
   {
    "ouverture": "ouverture de New York",
    "actif": "XAUUSD",
    "jours": 50,
-   "impulsions_nettes": 32,
-   "retours_au_50": 21,
-   "frequence_retour": 0.66,
+   "impulsions_nettes": 35,
+   "retours_au_50": 24,
+   "frequence_retour": 0.69,
    "resultats": {
-    "n": 21,
-    "reussite": 0.333,
-    "r_moyen": 0.221,
-    "r_total": 4.65,
-    "stops": 10
+    "n": 24,
+    "reussite": 0.292,
+    "r_moyen": 0.069,
+    "r_total": 1.65,
+    "stops": 13
    }
   },
   {
    "ouverture": "ouverture de New York",
    "actif": "EURUSD",
-   "jours": 59,
-   "impulsions_nettes": 47,
-   "retours_au_50": 27,
-   "frequence_retour": 0.57,
+   "jours": 58,
+   "impulsions_nettes": 44,
+   "retours_au_50": 26,
+   "frequence_retour": 0.59,
    "resultats": {
-    "n": 27,
-    "reussite": 0.333,
-    "r_moyen": 0.148,
-    "r_total": 4,
-    "stops": 13
+    "n": 26,
+    "reussite": 0.385,
+    "r_moyen": 0.138,
+    "r_total": 3.6,
+    "stops": 14
    }
   },
   {
@@ -1385,25 +1385,25 @@
    "retours_au_50": 24,
    "frequence_retour": 0.62,
    "resultats": {
-    "n": 23,
-    "reussite": 0.217,
-    "r_moyen": -0.113,
-    "r_total": -2.6,
-    "stops": 13
+    "n": 24,
+    "reussite": 0.208,
+    "r_moyen": -0.15,
+    "r_total": -3.6,
+    "stops": 14
    }
   },
   {
    "ouverture": "ouverture de New York",
    "actif": "BTCUSD",
    "jours": 43,
-   "impulsions_nettes": 28,
-   "retours_au_50": 16,
-   "frequence_retour": 0.57,
+   "impulsions_nettes": 27,
+   "retours_au_50": 14,
+   "frequence_retour": 0.52,
    "resultats": {
-    "n": 16,
-    "reussite": 0.375,
-    "r_moyen": 0.303,
-    "r_total": 4.85,
+    "n": 14,
+    "reussite": 0.357,
+    "r_moyen": 0.189,
+    "r_total": 2.65,
     "stops": 7
    }
   }
@@ -1414,5 +1414,5 @@
   "Annonces économiques non filtrées dans le passé.",
   "Exécution simulée au cours de clôture, sans spread ni glissement ; une bougie qui touche le stop et un TP compte comme un stop."
  ],
- "duree_s": 13.7
+ "duree_s": 8.1
 }
