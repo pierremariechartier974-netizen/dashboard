@@ -1,5 +1,5 @@
 {
- "le": 1798251671216,
+ "le": 1798254373692,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
@@ -7,12 +7,17 @@
    "pic_couverture": 0.56,
    "reference": "7 j",
    "titres_6h": 9,
-   "titres_24h": 69,
-   "escalade": 6,
+   "titres_24h": 77,
+   "escalade": 5,
    "apaisement": 0,
-   "ton": 0.35,
+   "ton": 0.33,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "US-Iran War: IRGC Claims Two More Oil Tankers Exploded After Hitting Mines Near Hormuz - NDTV Profit",
+     "source": "NDTV Profit",
+     "date": "Sat, 26 Dec 2026 02:18:23 GMT"
+    },
     {
      "titre": "IRGC claims 2 more oil tankers exploded after striking naval mines near Strait of Hormuz - News On AIR",
      "source": "News On AIR",
@@ -27,11 +32,6 @@
      "titre": "Iran claims four oil tankers hit naval mines in Strait of Hormuz in a single day - The Economic Times",
      "source": "The Economic Times",
      "date": "Sat, 26 Dec 2026 00:59:12 GMT"
-    },
-    {
-     "titre": "BNP activist killed in crude bomb attack during AL procession - Daily Sun",
-     "source": "Daily Sun",
-     "date": "Sat, 26 Dec 2026 00:30:42 GMT"
     }
    ],
    "source": "Google News"
@@ -39,48 +39,69 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 1.15,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 11,
+   "titres_24h": 54,
+   "escalade": 11,
+   "apaisement": 4,
+   "ton": 0.33,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "US Warship Spotted Near Cuba: Should Oil Markets Brace For A Geopolitical Shock? - Times Now",
+     "source": "Times Now",
+     "date": "Sat, 26 Dec 2026 02:41:07 GMT"
+    },
+    {
+     "titre": "Record in Jan, slump by Dec: How gold performed in 2026 in Hyderabad - The Siasat Daily",
+     "source": "The Siasat Daily",
+     "date": "Sat, 26 Dec 2026 02:30:00 GMT"
+    },
+    {
+     "titre": "Reducing industrial electricity tariffs: PM orders PD to negotiate financing on the best possible terms - Business Recorder",
+     "source": "Business Recorder",
+     "date": "Sat, 26 Dec 2026 00:16:28 GMT"
+    },
+    {
+     "titre": "The wrong war’s dirty dividend - Business Recorder",
+     "source": "Business Recorder",
+     "date": "Sat, 26 Dec 2026 00:16:27 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.16,
+   "pic_couverture": 1.37,
    "reference": "7 j",
-   "titres_6h": 40,
-   "titres_24h": 90,
-   "escalade": 47,
-   "apaisement": 38,
-   "ton": 0.13,
+   "titres_6h": 47,
+   "titres_24h": 95,
+   "escalade": 52,
+   "apaisement": 44,
+   "ton": 0.1,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Russian missile attack hits Kyiv after Christmas truce ends, says mayor - Al Jazeera",
-     "source": "Al Jazeera",
-     "date": "Sat, 26 Dec 2026 01:39:27 GMT"
+     "titre": "Russia Hammers Kyiv Minutes After Cease-Fire Ends - The New York Times",
+     "source": "The New York Times",
+     "date": "Sat, 26 Dec 2026 02:52:16 GMT"
     },
     {
-     "titre": "Russia launches new attack on Ukraine ending holiday ceasefire - NBC News",
+     "titre": "Dec. 25: Severe flooding, Russia-Ukraine ceasefire ends - NBC News",
      "source": "NBC News",
-     "date": "Sat, 26 Dec 2026 01:29:52 GMT"
+     "date": "Sat, 26 Dec 2026 02:38:33 GMT"
     },
     {
-     "titre": "Russia attacks Kyiv with missiles after Christmas ceasefire ends, mayor says - CBS News",
-     "source": "CBS News",
-     "date": "Sat, 26 Dec 2026 01:29:37 GMT"
+     "titre": "How Big Is Russia’s Shadow Fleet? - The Defense Post",
+     "source": "The Defense Post",
+     "date": "Sat, 26 Dec 2026 02:34:02 GMT"
     },
     {
-     "titre": "Christmas truce in Ukraine ends: what the first ceasefire changed - Around Prague",
-     "source": "Around Prague",
-     "date": "Sat, 26 Dec 2026 01:28:54 GMT"
+     "titre": "Increase in brown bear attacks as many Russian hunters fight in Ukraine - The Guardian",
+     "source": "The Guardian",
+     "date": "Sat, 26 Dec 2026 02:30:00 GMT"
     }
    ],
    "source": "Google News"
@@ -88,15 +109,25 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.61,
+   "pic_couverture": 0.7,
    "reference": "7 j",
-   "titres_6h": 7,
+   "titres_6h": 8,
    "titres_24h": 52,
-   "escalade": 9,
-   "apaisement": 3,
-   "ton": 0.26,
+   "escalade": 8,
+   "apaisement": 2,
+   "ton": 0.3,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Pope Leo XIV called on the world to wake up in his Christmas message and spoke of the suffering of children in Ukraine - Українські Національні Новини (УНН)",
+     "source": "Українські Національні Новини (УНН)",
+     "date": "Sat, 26 Dec 2026 02:55:54 GMT"
+    },
+    {
+     "titre": "Increase in brown bear attacks as many Russian hunters fight in Ukraine - The Guardian",
+     "source": "The Guardian",
+     "date": "Sat, 26 Dec 2026 02:30:00 GMT"
+    },
     {
      "titre": "Europe Announces Complete Cutoff of Russian Gas Starting New Year...Can It Withstand Severe Cold? [Current Affairs Show] - 아시아경제",
      "source": "아시아경제",
@@ -106,16 +137,6 @@
      "titre": "Russia targets Kyiv with missiles as Christmas ceasefire expires | World News - Hindustan Times",
      "source": "Hindustan Times",
      "date": "Sat, 26 Dec 2026 00:11:49 GMT"
-    },
-    {
-     "titre": "Britain to overtake German economy ‘within 20 years’ - The Times",
-     "source": "The Times",
-     "date": "Sat, 26 Dec 2026 00:05:00 GMT"
-    },
-    {
-     "titre": "NATO to keep strengthening eastern defences after suspected missile incident in Finland - www.dukagjini.com",
-     "source": "www.dukagjini.com",
-     "date": "Fri, 25 Dec 2026 23:05:54 GMT"
     }
    ],
    "source": "Google News"
@@ -123,34 +144,34 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.53,
+   "pic_couverture": 0.45,
    "reference": "7 j",
-   "titres_6h": 12,
+   "titres_6h": 10,
    "titres_24h": 98,
    "escalade": 5,
    "apaisement": 0,
-   "ton": 0.11,
+   "ton": 0.12,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Two transformations in crypto markets: the licensing era in Europe, tokenization in stocks - Haberler.com",
+     "source": "Haberler.com",
+     "date": "Sat, 26 Dec 2026 01:17:13 GMT"
+    },
     {
      "titre": "Crypto Fear & Greed Index Rises to 15 Amid Weak Bitcoin Sentiment - KuCoin",
      "source": "KuCoin",
      "date": "Sat, 26 Dec 2026 00:34:48 GMT"
     },
     {
+     "titre": "Sanctions and AML labels: how crypto transactions are checked - CoinSpot.io",
+     "source": "CoinSpot.io",
+     "date": "Sat, 26 Dec 2026 00:30:09 GMT"
+    },
+    {
      "titre": "Crypto Markets Today: Ukraine’s crypto law is published as bitcoin funds add $281.7 million - TechBullion",
      "source": "TechBullion",
      "date": "Sat, 26 Dec 2026 00:06:34 GMT"
-    },
-    {
-     "titre": "Bitcoin Supply-Demand Turning Point as BTC Eyes Recovery after ETF Inflows Surge - FXLeaders",
-     "source": "FXLeaders",
-     "date": "Sat, 26 Dec 2026 00:03:08 GMT"
-    },
-    {
-     "titre": "21Shares to Liquidate 2x Dogecoin ETF TXXD After Assets Shrink to $1.37 Million - BigGo Finance",
-     "source": "BigGo Finance",
-     "date": "Fri, 25 Dec 2026 23:55:00 GMT"
     }
    ],
    "source": "Google News"
@@ -161,16 +182,21 @@
    "pic_couverture": 0.33,
    "reference": "7 j",
    "titres_6h": 5,
-   "titres_24h": 52,
+   "titres_24h": 55,
    "escalade": 14,
-   "apaisement": 2,
-   "ton": 0.71,
+   "apaisement": 1,
+   "ton": 0.81,
    "sens_probable": 0,
    "titres": [
     {
      "titre": "China’s foreign ministry urges US to stop threatening Cuba with force - 联合早报",
      "source": "联合早报",
      "date": "Sat, 26 Dec 2026 01:06:04 GMT"
+    },
+    {
+     "titre": "Brussels takes China’s dairy tariffs to global trade watchdog - EU Perspectives",
+     "source": "EU Perspectives",
+     "date": "Sat, 26 Dec 2026 00:46:50 GMT"
     },
     {
      "titre": "Trump To Sign China Chip Curbs Despite His Own Warning Of Potential \"Large-Scale Trade War\" - Foreign Policy Journal",
@@ -181,11 +207,6 @@
      "titre": "China, Russia and Iran Deepen Their Foothold in Nicaragua Ahead of New U.S. Tariffs, Analysis Warns - Latin Times",
      "source": "Latin Times",
      "date": "Fri, 25 Dec 2026 22:24:35 GMT"
-    },
-    {
-     "titre": "BBC analysis: New trade war between the US and China, at risk of a market of 4.2 trillion dollars - Balkanweb.com",
-     "source": "Balkanweb.com",
-     "date": "Fri, 25 Dec 2026 21:35:00 GMT"
     }
    ],
    "source": "Google News"
@@ -193,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797648684088,
-    "c6": 18
-   },
    {
     "t": 1797651370730,
     "c6": 19
@@ -1148,13 +1165,13 @@
    {
     "t": 1798251671216,
     "c6": 9
+   },
+   {
+    "t": 1798254373692,
+    "c6": 9
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797648684088,
-    "c6": 9
-   },
    {
     "t": 1797651370730,
     "c6": 8
@@ -2106,13 +2123,13 @@
    {
     "t": 1798251671216,
     "c6": 0
+   },
+   {
+    "t": 1798254373692,
+    "c6": 11
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797648684088,
-    "c6": 26
-   },
    {
     "t": 1797651370730,
     "c6": 26
@@ -3064,14 +3081,14 @@
    {
     "t": 1798251671216,
     "c6": 40
+   },
+   {
+    "t": 1798254373692,
+    "c6": 47
    }
   ],
   "GER40": [
    {
-    "t": 1797648684088,
-    "c6": 4
-   },
-   {
     "t": 1797651370730,
     "c6": 3
    },
@@ -4022,14 +4039,14 @@
    {
     "t": 1798251671216,
     "c6": 7
+   },
+   {
+    "t": 1798254373692,
+    "c6": 8
    }
   ],
   "BTCUSD": [
    {
-    "t": 1797648684088,
-    "c6": 26
-   },
-   {
     "t": 1797651370730,
     "c6": 25
    },
@@ -4980,13 +4997,13 @@
    {
     "t": 1798251671216,
     "c6": 12
+   },
+   {
+    "t": 1798254373692,
+    "c6": 10
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797648684088,
-    "c6": 8
-   },
    {
     "t": 1797651370730,
     "c6": 8
@@ -5937,6 +5954,10 @@
    },
    {
     "t": 1798251671216,
+    "c6": 5
+   },
+   {
+    "t": 1798254373692,
     "c6": 5
    }
   ]
