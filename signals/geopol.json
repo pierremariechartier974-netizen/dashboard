@@ -1,18 +1,23 @@
 {
- "le": 1798257077323,
+ "le": 1798259785363,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.62,
+   "pic_couverture": 0.5,
    "reference": "7 j",
-   "titres_6h": 10,
-   "titres_24h": 79,
+   "titres_6h": 8,
+   "titres_24h": 80,
    "escalade": 6,
    "apaisement": 0,
-   "ton": 0.38,
+   "ton": 0.35,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Two More Oil Tankers Explode West of Strait of Hormuz - WANA News Agency",
+     "source": "WANA News Agency",
+     "date": "Sat, 26 Dec 2026 03:58:46 GMT"
+    },
     {
      "titre": "US-Iran War: IRGC Claims Two More Oil Tankers Exploded After Hitting Mines Near Hormuz - NDTV Profit",
      "source": "NDTV Profit",
@@ -27,11 +32,6 @@
      "titre": "NEITI Audit: 16 Oil Companies Risk Senate Sanctions Over Failure To Appear Before Panel - LEADERSHIP Newspapers",
      "source": "LEADERSHIP Newspapers",
      "date": "Sat, 26 Dec 2026 01:35:23 GMT"
-    },
-    {
-     "titre": "Iran says 4 oil tankers damaged by mines in Hormuz - NewsBytes",
-     "source": "NewsBytes",
-     "date": "Sat, 26 Dec 2026 01:13:57 GMT"
     }
    ],
    "source": "Google News"
@@ -39,20 +39,15 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.25,
+   "pic_couverture": 1.15,
    "reference": "7 j",
-   "titres_6h": 12,
-   "titres_24h": 51,
-   "escalade": 10,
+   "titres_6h": 11,
+   "titres_24h": 53,
+   "escalade": 12,
    "apaisement": 5,
-   "ton": 0.22,
+   "ton": 0.33,
    "sens_probable": 0,
    "titres": [
-    {
-     "titre": "Pope Leo’s Christmas message: ‘Wake-up call’ needed on AI - Hiru News",
-     "source": "Hiru News",
-     "date": "Sat, 26 Dec 2026 03:42:33 GMT"
-    },
     {
      "titre": "US Warship Spotted Near Cuba: Should Oil Markets Brace For A Geopolitical Shock? - Times Now",
      "source": "Times Now",
@@ -64,9 +59,14 @@
      "date": "Sat, 26 Dec 2026 02:30:00 GMT"
     },
     {
-     "titre": "Ukraine violates X-mas truce 3,556 times - The Daily Star",
-     "source": "The Daily Star",
-     "date": "Sat, 26 Dec 2026 01:11:48 GMT"
+     "titre": "Crude Oil and Nasdaq Outlook: Geopolitical and Cyber Risks in Focus - Forex.com",
+     "source": "Forex.com",
+     "date": "Sat, 26 Dec 2026 01:59:13 GMT"
+    },
+    {
+     "titre": "Missile strikes reported in Kyiv moments after Christmas ceasefire ends - ABC News & Headlines – Australian Broadcasting Corporation",
+     "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+     "date": "Sat, 26 Dec 2026 00:52:28 GMT"
     }
    ],
    "source": "Google News"
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.28,
+   "pic_couverture": 1.22,
    "reference": "7 j",
-   "titres_6h": 44,
+   "titres_6h": 42,
    "titres_24h": 96,
-   "escalade": 51,
-   "apaisement": 43,
+   "escalade": 52,
+   "apaisement": 44,
    "ton": 0.11,
    "sens_probable": 0,
    "titres": [
     {
+     "titre": "Christmas truce ends, Russian missiles strike Kyiv; uncertainty looms over upcoming holiday ceasefires - The Statesman",
+     "source": "The Statesman",
+     "date": "Sat, 26 Dec 2026 04:08:00 GMT"
+    },
+    {
+     "titre": "'Inappropriate': Putin slams Burnham for confronting him on Ukraine war at G20 Summit - Firstpost",
+     "source": "Firstpost",
+     "date": "Sat, 26 Dec 2026 03:59:42 GMT"
+    },
+    {
+     "titre": "Russian missiles and drones pummel Ukraine as Christmas truce ends - CNN",
+     "source": "CNN",
+     "date": "Sat, 26 Dec 2026 03:43:00 GMT"
+    },
+    {
      "titre": "Kyiv attacked by missiles as Christmas ceasefire ends - Al Jazeera",
      "source": "Al Jazeera",
      "date": "Sat, 26 Dec 2026 03:32:50 GMT"
-    },
-    {
-     "titre": "Ukraine war briefing: Finland reports new suspected Russian violation of its airspace - The Guardian",
-     "source": "The Guardian",
-     "date": "Sat, 26 Dec 2026 03:22:00 GMT"
-    },
-    {
-     "titre": "Explained: Kyiv Rocked by Blasts After Christmas Ceasefire Ends – What’s Next for Trump’s Ukraine Peace Plan? - Open Magazine",
-     "source": "Open Magazine",
-     "date": "Sat, 26 Dec 2026 03:04:52 GMT"
-    },
-    {
-     "titre": "Russia Hammers Kyiv Minutes After Cease-Fire Ends - The New York Times",
-     "source": "The New York Times",
-     "date": "Sat, 26 Dec 2026 02:52:16 GMT"
     }
    ],
    "source": "Google News"
@@ -112,12 +112,17 @@
    "pic_couverture": 0.61,
    "reference": "7 j",
    "titres_6h": 7,
-   "titres_24h": 52,
+   "titres_24h": 50,
    "escalade": 8,
-   "apaisement": 1,
+   "apaisement": 2,
    "ton": 0.35,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "'Inappropriate': Putin slams Burnham for confronting him on Ukraine war at G20 Summit - Firstpost",
+     "source": "Firstpost",
+     "date": "Sat, 26 Dec 2026 03:59:42 GMT"
+    },
     {
      "titre": "Pope Leo XIV called on the world to wake up in his Christmas message and spoke of the suffering of children in Ukraine - Українські Національні Новини (УНН)",
      "source": "Українські Національні Новини (УНН)",
@@ -129,14 +134,9 @@
      "date": "Sat, 26 Dec 2026 02:30:00 GMT"
     },
     {
-     "titre": "Europe Announces Complete Cutoff of Russian Gas Starting New Year...Can It Withstand Severe Cold? [Current Affairs Show] - 아시아경제",
-     "source": "아시아경제",
-     "date": "Sat, 26 Dec 2026 00:30:00 GMT"
-    },
-    {
-     "titre": "Russia targets Kyiv with missiles as Christmas ceasefire expires | World News - Hindustan Times",
-     "source": "Hindustan Times",
-     "date": "Sat, 26 Dec 2026 00:11:49 GMT"
+     "titre": "Video | Year Ender 2026: Iran War, Hormuz Crisis and the Uncertain Road to Peace in West Asia - NDTV",
+     "source": "NDTV",
+     "date": "Sat, 26 Dec 2026 02:26:53 GMT"
     }
    ],
    "source": "Google News"
@@ -148,9 +148,9 @@
    "reference": "7 j",
    "titres_6h": 9,
    "titres_24h": 99,
-   "escalade": 5,
+   "escalade": 3,
    "apaisement": 0,
-   "ton": 0.14,
+   "ton": 0.11,
    "sens_probable": 0,
    "titres": [
     {
@@ -179,13 +179,13 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.33,
+   "pic_couverture": 0.27,
    "reference": "7 j",
-   "titres_6h": 5,
-   "titres_24h": 56,
-   "escalade": 12,
+   "titres_6h": 4,
+   "titres_24h": 54,
+   "escalade": 11,
    "apaisement": 1,
-   "ton": 0.79,
+   "ton": 0.83,
    "sens_probable": 0,
    "titres": [
     {
@@ -214,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797654072116,
-    "c6": 17
-   },
    {
     "t": 1797656077247,
     "c6": 18
@@ -1169,13 +1165,13 @@
    {
     "t": 1798257077323,
     "c6": 10
+   },
+   {
+    "t": 1798259785363,
+    "c6": 8
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797654072116,
-    "c6": 9
-   },
    {
     "t": 1797656077247,
     "c6": 8
@@ -2127,13 +2123,13 @@
    {
     "t": 1798257077323,
     "c6": 12
+   },
+   {
+    "t": 1798259785363,
+    "c6": 11
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797654072116,
-    "c6": 25
-   },
    {
     "t": 1797656077247,
     "c6": 25
@@ -3085,13 +3081,13 @@
    {
     "t": 1798257077323,
     "c6": 44
+   },
+   {
+    "t": 1798259785363,
+    "c6": 42
    }
   ],
   "GER40": [
-   {
-    "t": 1797654072116,
-    "c6": 2
-   },
    {
     "t": 1797656077247,
     "c6": 1
@@ -4042,15 +4038,15 @@
    },
    {
     "t": 1798257077323,
+    "c6": 7
+   },
+   {
+    "t": 1798259785363,
     "c6": 7
    }
   ],
   "BTCUSD": [
    {
-    "t": 1797654072116,
-    "c6": 20
-   },
-   {
     "t": 1797656077247,
     "c6": 19
    },
@@ -5001,13 +4997,13 @@
    {
     "t": 1798257077323,
     "c6": 9
+   },
+   {
+    "t": 1798259785363,
+    "c6": 9
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797654072116,
-    "c6": 9
-   },
    {
     "t": 1797656077247,
     "c6": 12
@@ -5959,6 +5955,10 @@
    {
     "t": 1798257077323,
     "c6": 5
+   },
+   {
+    "t": 1798259785363,
+    "c6": 4
    }
   ]
  }
