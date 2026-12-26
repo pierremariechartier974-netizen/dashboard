@@ -1,79 +1,142 @@
 {
- "le": 1798304471454,
+ "le": 1798307177208,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 0.99,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 15,
+   "titres_24h": 80,
+   "escalade": 14,
+   "apaisement": 3,
+   "ton": 0.2,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Trump blockade threatens to wipe out Iran’s oil revenue, lawmaker warns - New York Post",
+     "source": "New York Post",
+     "date": "Sat, 26 Dec 2026 17:30:00 GMT"
+    },
+    {
+     "titre": "Iran says oil tanker ablaze after sea mine collision in Hormuz - Al Jazeera",
+     "source": "Al Jazeera",
+     "date": "Sat, 26 Dec 2026 16:59:13 GMT"
+    },
+    {
+     "titre": "Securing Kuwait’s oil exports: Overseas storage or alternatives beyond Hormuz? - Kuwait Times",
+     "source": "Kuwait Times",
+     "date": "Sat, 26 Dec 2026 15:33:46 GMT"
+    },
+    {
+     "titre": "Video: Egyptian sailors return home following drone attack on oil tanker - Egypt Independent",
+     "source": "Egypt Independent",
+     "date": "Sat, 26 Dec 2026 15:25:56 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 1.42,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 14,
+   "titres_24h": 57,
+   "escalade": 14,
+   "apaisement": 3,
+   "ton": 0.33,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Kyiv Christmas Ceasefire and Ukraine Peace Talks - theopenpress.in",
+     "source": "theopenpress.in",
+     "date": "Sat, 26 Dec 2026 16:51:29 GMT"
+    },
+    {
+     "titre": "Russia Hits Kyiv With Missiles After Christmas Truce Ends, Killing 1 - HuffPost",
+     "source": "HuffPost",
+     "date": "Sat, 26 Dec 2026 15:38:41 GMT"
+    },
+    {
+     "titre": "Lifeboat crew wins teapot in annual tug of war - BBC",
+     "source": "BBC",
+     "date": "Sat, 26 Dec 2026 14:54:32 GMT"
+    },
+    {
+     "titre": "HMS Victory: U.K. Weighs Salvage of 1744 Wreck With £1.1B Gold - ClashReport",
+     "source": "ClashReport",
+     "date": "Sat, 26 Dec 2026 14:42:00 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 1.51,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 54,
+   "titres_24h": 93,
+   "escalade": 58,
+   "apaisement": 54,
+   "ton": 0.05,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Russia launches deadly strikes on Ukraine as Christmas truce ends - DW.com",
+     "source": "DW.com",
+     "date": "Sat, 26 Dec 2026 17:32:22 GMT"
+    },
+    {
+     "titre": "Russia strikes Ukraine capital, ending 48-hour Christmas ceasefire - USA Today",
+     "source": "USA Today",
+     "date": "Sat, 26 Dec 2026 17:10:24 GMT"
+    },
+    {
+     "titre": "Russia Fails to Capture Lyman—Gerasimov Reportedly Fires an Entire Army’s Commander - UNITED24 Media",
+     "source": "UNITED24 Media",
+     "date": "Sat, 26 Dec 2026 17:08:39 GMT"
+    },
+    {
+     "titre": "Russia strikes Kyiv after Christmas ceasefire ends - Fox News",
+     "source": "Fox News",
+     "date": "Sat, 26 Dec 2026 17:06:27 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "GER40": {
    "nom": "DAX",
-   "niveau": "élevé",
-   "pic_couverture": 1.82,
+   "niveau": "normal",
+   "pic_couverture": 1.74,
    "reference": "7 j",
-   "titres_6h": 21,
-   "titres_24h": 58,
-   "escalade": 11,
-   "apaisement": 5,
-   "ton": 0.18,
+   "titres_6h": 20,
+   "titres_24h": 59,
+   "escalade": 12,
+   "apaisement": 4,
+   "ton": 0.21,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "More people convicted of rape without forensic evidence or eyewitnesses - Howl.link",
+     "source": "Howl.link",
+     "date": "Sat, 26 Dec 2026 17:21:56 GMT"
+    },
     {
      "titre": "President Erdoğan: In 2027, the wind will blow behind those who invest, produce, and export. - Haberler.com",
      "source": "Haberler.com",
      "date": "Sat, 26 Dec 2026 15:15:33 GMT"
     },
     {
+     "titre": "Maldives clarifies Christmas curbs, says tourists can celebrate as usual after US criticism - Firstpost",
+     "source": "Firstpost",
+     "date": "Sat, 26 Dec 2026 15:12:11 GMT"
+    },
+    {
      "titre": "West Asia crisis shapes India's energy landscape in 2026 as fuel imports diversify and domestic exploration gains momentum - India's News.Net",
      "source": "India's News.Net",
      "date": "Sat, 26 Dec 2026 15:03:00 GMT"
-    },
-    {
-     "titre": "The European Union in 2026: Rearmament, protectionism, and the rightward shift in politics - Harici",
-     "source": "Harici",
-     "date": "Sat, 26 Dec 2026 14:55:05 GMT"
-    },
-    {
-     "titre": "Khrenin: No military activity observed near Belarus’s borders - News.by",
-     "source": "News.by",
-     "date": "Sat, 26 Dec 2026 14:40:19 GMT"
     }
    ],
    "source": "Google News"
@@ -81,27 +144,48 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 1.17,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 26,
+   "titres_24h": 99,
+   "escalade": 10,
+   "apaisement": 1,
+   "ton": 0.15,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Top 10 Countries Where Cryptocurrency Is Restricted or Banned in 2026 - The Crypto Times",
+     "source": "The Crypto Times",
+     "date": "Sat, 26 Dec 2026 17:40:39 GMT"
+    },
+    {
+     "titre": "XRP or Solana: Which Has Benefited More From ETF Demand Since Launch? - 24/7 Wall St.",
+     "source": "24/7 Wall St.",
+     "date": "Sat, 26 Dec 2026 16:53:00 GMT"
+    },
+    {
+     "titre": "BlackRock's IBIT Takes 87.8% of Overnight Volume as Bitcoin ETF Liquidity Concentrates After Hours - BigGo Finance",
+     "source": "BigGo Finance",
+     "date": "Sat, 26 Dec 2026 16:35:00 GMT"
+    },
+    {
+     "titre": "XRP, Solana ETFs Pull In $1.22 Billion in 2026 as Bitcoin and Ether Funds Bleed - BigGo Finance",
+     "source": "BigGo Finance",
+     "date": "Sat, 26 Dec 2026 16:35:00 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.33,
+   "pic_couverture": 0.2,
    "reference": "7 j",
-   "titres_6h": 5,
+   "titres_6h": 3,
    "titres_24h": 49,
-   "escalade": 13,
-   "apaisement": 1,
-   "ton": 0.71,
+   "escalade": 12,
+   "apaisement": 2,
+   "ton": 0.59,
    "sens_probable": 0,
    "titres": [
     {
@@ -130,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797700581263,
-    "c6": 16
-   },
    {
     "t": 1797703275184,
     "c6": 16
@@ -1085,13 +1165,13 @@
    {
     "t": 1798304471454,
     "c6": 0
+   },
+   {
+    "t": 1798307177208,
+    "c6": 15
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797700581263,
-    "c6": 9
-   },
    {
     "t": 1797703275184,
     "c6": 8
@@ -2043,13 +2123,13 @@
    {
     "t": 1798304471454,
     "c6": 0
+   },
+   {
+    "t": 1798307177208,
+    "c6": 14
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797700581263,
-    "c6": 0
-   },
    {
     "t": 1797703275184,
     "c6": 0
@@ -3001,14 +3081,14 @@
    {
     "t": 1798304471454,
     "c6": 0
+   },
+   {
+    "t": 1798307177208,
+    "c6": 54
    }
   ],
   "GER40": [
    {
-    "t": 1797700581263,
-    "c6": 13
-   },
-   {
     "t": 1797703275184,
     "c6": 15
    },
@@ -3959,14 +4039,14 @@
    {
     "t": 1798304471454,
     "c6": 21
+   },
+   {
+    "t": 1798307177208,
+    "c6": 20
    }
   ],
   "BTCUSD": [
    {
-    "t": 1797700581263,
-    "c6": 11
-   },
-   {
     "t": 1797703275184,
     "c6": 0
    },
@@ -4917,13 +4997,13 @@
    {
     "t": 1798304471454,
     "c6": 0
+   },
+   {
+    "t": 1798307177208,
+    "c6": 26
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797700581263,
-    "c6": 4
-   },
    {
     "t": 1797703275184,
     "c6": 3
@@ -5875,6 +5955,10 @@
    {
     "t": 1798304471454,
     "c6": 5
+   },
+   {
+    "t": 1798307177208,
+    "c6": 3
    }
   ]
  }
