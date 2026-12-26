@@ -1,16 +1,16 @@
 {
- "le": 1798254373692,
+ "le": 1798257077323,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.56,
+   "pic_couverture": 0.62,
    "reference": "7 j",
-   "titres_6h": 9,
-   "titres_24h": 77,
-   "escalade": 5,
+   "titres_6h": 10,
+   "titres_24h": 79,
+   "escalade": 6,
    "apaisement": 0,
-   "ton": 0.33,
+   "ton": 0.38,
    "sens_probable": 0,
    "titres": [
     {
@@ -24,14 +24,14 @@
      "date": "Sat, 26 Dec 2026 01:57:00 GMT"
     },
     {
+     "titre": "NEITI Audit: 16 Oil Companies Risk Senate Sanctions Over Failure To Appear Before Panel - LEADERSHIP Newspapers",
+     "source": "LEADERSHIP Newspapers",
+     "date": "Sat, 26 Dec 2026 01:35:23 GMT"
+    },
+    {
      "titre": "Iran says 4 oil tankers damaged by mines in Hormuz - NewsBytes",
      "source": "NewsBytes",
      "date": "Sat, 26 Dec 2026 01:13:57 GMT"
-    },
-    {
-     "titre": "Iran claims four oil tankers hit naval mines in Strait of Hormuz in a single day - The Economic Times",
-     "source": "The Economic Times",
-     "date": "Sat, 26 Dec 2026 00:59:12 GMT"
     }
    ],
    "source": "Google News"
@@ -39,15 +39,20 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.15,
+   "pic_couverture": 1.25,
    "reference": "7 j",
-   "titres_6h": 11,
-   "titres_24h": 54,
-   "escalade": 11,
-   "apaisement": 4,
-   "ton": 0.33,
+   "titres_6h": 12,
+   "titres_24h": 51,
+   "escalade": 10,
+   "apaisement": 5,
+   "ton": 0.22,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Pope Leo’s Christmas message: ‘Wake-up call’ needed on AI - Hiru News",
+     "source": "Hiru News",
+     "date": "Sat, 26 Dec 2026 03:42:33 GMT"
+    },
     {
      "titre": "US Warship Spotted Near Cuba: Should Oil Markets Brace For A Geopolitical Shock? - Times Now",
      "source": "Times Now",
@@ -59,14 +64,9 @@
      "date": "Sat, 26 Dec 2026 02:30:00 GMT"
     },
     {
-     "titre": "Reducing industrial electricity tariffs: PM orders PD to negotiate financing on the best possible terms - Business Recorder",
-     "source": "Business Recorder",
-     "date": "Sat, 26 Dec 2026 00:16:28 GMT"
-    },
-    {
-     "titre": "The wrong war’s dirty dividend - Business Recorder",
-     "source": "Business Recorder",
-     "date": "Sat, 26 Dec 2026 00:16:27 GMT"
+     "titre": "Ukraine violates X-mas truce 3,556 times - The Daily Star",
+     "source": "The Daily Star",
+     "date": "Sat, 26 Dec 2026 01:11:48 GMT"
     }
    ],
    "source": "Google News"
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.37,
+   "pic_couverture": 1.28,
    "reference": "7 j",
-   "titres_6h": 47,
-   "titres_24h": 95,
-   "escalade": 52,
-   "apaisement": 44,
-   "ton": 0.1,
+   "titres_6h": 44,
+   "titres_24h": 96,
+   "escalade": 51,
+   "apaisement": 43,
+   "ton": 0.11,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Kyiv attacked by missiles as Christmas ceasefire ends - Al Jazeera",
+     "source": "Al Jazeera",
+     "date": "Sat, 26 Dec 2026 03:32:50 GMT"
+    },
+    {
+     "titre": "Ukraine war briefing: Finland reports new suspected Russian violation of its airspace - The Guardian",
+     "source": "The Guardian",
+     "date": "Sat, 26 Dec 2026 03:22:00 GMT"
+    },
+    {
+     "titre": "Explained: Kyiv Rocked by Blasts After Christmas Ceasefire Ends – What’s Next for Trump’s Ukraine Peace Plan? - Open Magazine",
+     "source": "Open Magazine",
+     "date": "Sat, 26 Dec 2026 03:04:52 GMT"
+    },
     {
      "titre": "Russia Hammers Kyiv Minutes After Cease-Fire Ends - The New York Times",
      "source": "The New York Times",
      "date": "Sat, 26 Dec 2026 02:52:16 GMT"
-    },
-    {
-     "titre": "Dec. 25: Severe flooding, Russia-Ukraine ceasefire ends - NBC News",
-     "source": "NBC News",
-     "date": "Sat, 26 Dec 2026 02:38:33 GMT"
-    },
-    {
-     "titre": "How Big Is Russia’s Shadow Fleet? - The Defense Post",
-     "source": "The Defense Post",
-     "date": "Sat, 26 Dec 2026 02:34:02 GMT"
-    },
-    {
-     "titre": "Increase in brown bear attacks as many Russian hunters fight in Ukraine - The Guardian",
-     "source": "The Guardian",
-     "date": "Sat, 26 Dec 2026 02:30:00 GMT"
     }
    ],
    "source": "Google News"
@@ -109,13 +109,13 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.7,
+   "pic_couverture": 0.61,
    "reference": "7 j",
-   "titres_6h": 8,
+   "titres_6h": 7,
    "titres_24h": 52,
    "escalade": 8,
-   "apaisement": 2,
-   "ton": 0.3,
+   "apaisement": 1,
+   "ton": 0.35,
    "sens_probable": 0,
    "titres": [
     {
@@ -144,13 +144,13 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.45,
+   "pic_couverture": 0.4,
    "reference": "7 j",
-   "titres_6h": 10,
-   "titres_24h": 98,
+   "titres_6h": 9,
+   "titres_24h": 99,
    "escalade": 5,
    "apaisement": 0,
-   "ton": 0.12,
+   "ton": 0.14,
    "sens_probable": 0,
    "titres": [
     {
@@ -182,12 +182,17 @@
    "pic_couverture": 0.33,
    "reference": "7 j",
    "titres_6h": 5,
-   "titres_24h": 55,
-   "escalade": 14,
+   "titres_24h": 56,
+   "escalade": 12,
    "apaisement": 1,
-   "ton": 0.81,
+   "ton": 0.79,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "US-China AI Chip Curbs: Trump Reverses Course on 3-Act Bill He Warned Could Cause a “Large-Scale Trade War” - NiftyTrader",
+     "source": "NiftyTrader",
+     "date": "Sat, 26 Dec 2026 03:24:23 GMT"
+    },
     {
      "titre": "China’s foreign ministry urges US to stop threatening Cuba with force - 联合早报",
      "source": "联合早报",
@@ -202,11 +207,6 @@
      "titre": "Trump To Sign China Chip Curbs Despite His Own Warning Of Potential \"Large-Scale Trade War\" - Foreign Policy Journal",
      "source": "Foreign Policy Journal",
      "date": "Sat, 26 Dec 2026 00:34:00 GMT"
-    },
-    {
-     "titre": "China, Russia and Iran Deepen Their Foothold in Nicaragua Ahead of New U.S. Tariffs, Analysis Warns - Latin Times",
-     "source": "Latin Times",
-     "date": "Fri, 25 Dec 2026 22:24:35 GMT"
     }
    ],
    "source": "Google News"
@@ -214,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797651370730,
-    "c6": 19
-   },
    {
     "t": 1797654072116,
     "c6": 17
@@ -1169,13 +1165,13 @@
    {
     "t": 1798254373692,
     "c6": 9
+   },
+   {
+    "t": 1798257077323,
+    "c6": 10
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797651370730,
-    "c6": 8
-   },
    {
     "t": 1797654072116,
     "c6": 9
@@ -2127,13 +2123,13 @@
    {
     "t": 1798254373692,
     "c6": 11
+   },
+   {
+    "t": 1798257077323,
+    "c6": 12
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797651370730,
-    "c6": 26
-   },
    {
     "t": 1797654072116,
     "c6": 25
@@ -3085,14 +3081,14 @@
    {
     "t": 1798254373692,
     "c6": 47
+   },
+   {
+    "t": 1798257077323,
+    "c6": 44
    }
   ],
   "GER40": [
    {
-    "t": 1797651370730,
-    "c6": 3
-   },
-   {
     "t": 1797654072116,
     "c6": 2
    },
@@ -4043,14 +4039,14 @@
    {
     "t": 1798254373692,
     "c6": 8
+   },
+   {
+    "t": 1798257077323,
+    "c6": 7
    }
   ],
   "BTCUSD": [
    {
-    "t": 1797651370730,
-    "c6": 25
-   },
-   {
     "t": 1797654072116,
     "c6": 20
    },
@@ -5001,13 +4997,13 @@
    {
     "t": 1798254373692,
     "c6": 10
+   },
+   {
+    "t": 1798257077323,
+    "c6": 9
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797651370730,
-    "c6": 8
-   },
    {
     "t": 1797654072116,
     "c6": 9
@@ -5958,6 +5954,10 @@
    },
    {
     "t": 1798254373692,
+    "c6": 5
+   },
+   {
+    "t": 1798257077323,
     "c6": 5
    }
   ]
