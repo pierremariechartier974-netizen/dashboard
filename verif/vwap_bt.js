@@ -21,6 +21,8 @@ for (const [sym, X] of Object.entries(D.symboles)) {
   const sig = []; { let s = 0, s2 = 0, n = 0; for (let i = 1; i < m1.length; i++) { const r = Math.log(m1[i].c / m1[i - 1].c); s += r; s2 += r * r; n++; } var sdr = Math.sqrt(s2 / n - (s / n) ** 2) || 1e-6; }
   const imb = m1.map((b, i) => i ? Math.abs(2 * Phi(Math.log(b.c / m1[i - 1].c) / sdr) - 1) : 0);
   const vp = new Float64Array(m1.length); { let a = 0, w = 0; for (let i = 0; i < m1.length; i++) { a += imb[i] * m1[i].v; w += m1[i].v; if (i >= 50) { a -= imb[i - 50] * m1[i - 50].v; w -= m1[i - 50].v; } vp[i] = w ? a / w : 0; } }
+  /* 27/12 (Quantis : « côté dominant ») : sens du flux sur 50 min = Σ (2Φ(z)−1)·v / Σ v (> 0 acheteurs, < 0 vendeurs) */
+  const dom = new Float64Array(m1.length); { let a = 0, w = 0; for (let i = 1; i < m1.length; i++) { const sg = 2 * Phi(Math.log(m1[i].c / m1[i - 1].c) / sdr) - 1; a += sg * m1[i].v; w += m1[i].v; if (i >= 51) { const j = i - 50, sj = 2 * Phi(Math.log(m1[j].c / m1[j - 1].c) / sdr) - 1; a -= sj * m1[j].v; w -= m1[j].v; } dom[i] = w ? a / w : 0; } }
   const rangVP = i => { const L = []; for (let j = Math.max(0, i - 14400); j < i; j += 60) L.push(vp[j]); if (L.length < 50) return null; let k = 0; for (const x of L) if (x < vp[i]) k++; return k / L.length; };
   /* jours */
   const jours = new Map(); for (let i = 0; i < m1.length; i++) { const d = Math.floor(m1[i].t / 864e5); if (!jours.has(d)) jours.set(d, [i, i]); jours.get(d)[1] = i; }
@@ -74,7 +76,8 @@ for (const [sym, X] of Object.entries(D.symboles)) {
         const fermeture = (m1[finJ].c - e) * dir / R;
         for (const [n, g] of Object.entries(G)) if (g.done == null) g.done = 'acq' in g ? g.acq + (g.tp1 ? 0.5 : 1) * fermeture : fermeture;
         const cout = ((spH[h] ?? spMed) + comm) / R;
-        OUT.push({ sym, t: c.t + 3e5, dir, bande: k, e, sl, R, sigma: c.sg, tp1: T1, tp2: T2, niveaux: niv, vpin: rangVP(c.i), zone, bos4: b4, heure: h,
+        const PJ = profil(i0, c.i), pocJ = Math.abs(PJ.POC - ext) <= 0.25 * c.sg || (dir < 0 ? PJ.POC > e && PJ.POC <= ext + 0.25 * c.sg : PJ.POC < e && PJ.POC >= ext - 0.25 * c.sg); /* 27/12 : POC du jour en cours */
+        OUT.push({ sym, t: c.t + 3e5, dir, bande: k, dom: +dom[c.i].toFixed(3), poc_jour: PJ.POC, poc_jour_conf: pocJ, poc_jour_dist: +(dir * (PJ.POC - e) / R).toFixed(2), e, sl, R, sigma: c.sg, tp1: T1, tp2: T2, niveaux: niv, vpin: rangVP(c.i), zone, bos4: b4, heure: h,
           r: Object.fromEntries(Object.entries(G).map(([n, g]) => [n, +(g.done - cout).toFixed(3)])), fin_i: finJ, cout: +cout.toFixed(3) });
         if (dir < 0) coolH = q + 6; else coolB = q + 6; /* une seule entrée par toucher (30 min) */
       } }

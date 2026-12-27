@@ -1,0 +1,10 @@
+name: Test accès données perpétuel BTC (lecture seule)
+on: workflow_dispatch
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - run: node verif/perp_test.js
