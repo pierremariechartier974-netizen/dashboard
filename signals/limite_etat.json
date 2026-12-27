@@ -1,56 +1,5 @@
 {
- "ouverts": [
-  {
-   "reprise": false,
-   "id": "BTCUSD|1|48939|1798378824234",
-   "symbole": "BTCUSD",
-   "epic": "BTCUSD",
-   "sens": "ACHAT",
-   "dir": 1,
-   "t": 1798378863866,
-   "e": 49464.5,
-   "sl": 48885.6,
-   "stop": 48885.6,
-   "R": 578.9000000000015,
-   "cibles": [
-    50672,
-    51095,
-    52000,
-    60000
-   ],
-   "k": 0,
-   "gestion": "normale",
-   "be": false,
-   "maxFav": 1.430730696147863,
-   "fin": 1798638063866,
-   "jambes": [
-    {
-     "nom": "TP1",
-     "taille": 0.1063,
-     "tp": 50609,
-     "dealId": "00000000-7d4e-c850-04a5-24780055311e",
-     "niveau": 49464.5,
-     "garanti": true
-    },
-    {
-     "nom": "reste",
-     "taille": 0.3192,
-     "tp": 60000,
-     "dealId": "00000000-7d4e-c863-04a5-24780055311e",
-     "niveau": 49483.23,
-     "garanti": true
-    }
-   ],
-   "risque": 244.43,
-   "zone": [
-    48939,
-    49473
-   ],
-   "raisons": [
-    "flux contre"
-   ]
-  }
- ],
+ "ouverts": [],
  "zones": {
   "BTCUSD|-1|49783|1798362925046": {
    "t": 1798363028376,
