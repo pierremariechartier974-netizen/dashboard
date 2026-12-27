@@ -1,16 +1,16 @@
 {
- "le": 1798357282697,
+ "le": 1798359983580,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.45,
+   "pic_couverture": 0.26,
    "reference": "7 j",
-   "titres_6h": 7,
-   "titres_24h": 57,
+   "titres_6h": 4,
+   "titres_24h": 58,
    "escalade": 2,
    "apaisement": 0,
-   "ton": 0.2,
+   "ton": 0.25,
    "sens_probable": 0,
    "titres": [
     {
@@ -24,14 +24,14 @@
      "date": "Sun, 27 Dec 2026 06:48:44 GMT"
     },
     {
-     "titre": "Moment When 2 Oil Tankers Catch Fire in Hormuz Strait - اسلام تايمز",
-     "source": "اسلام تايمز",
-     "date": "Sun, 27 Dec 2026 05:16:40 GMT"
-    },
-    {
      "titre": "Hormuz attacks cause ‘catastrophic’ oil spills - Financial Times",
      "source": "Financial Times",
      "date": "Sun, 27 Dec 2026 05:00:11 GMT"
+    },
+    {
+     "titre": "Iran News Today: Strait of Hormuz Tensions Rise as Oil Tanker Incidents Raise Global Concerns - theopenpress.in",
+     "source": "theopenpress.in",
+     "date": "Sun, 27 Dec 2026 04:17:00 GMT"
     }
    ],
    "source": "Google News"
@@ -42,16 +42,16 @@
    "pic_couverture": 0.58,
    "reference": "7 j",
    "titres_6h": 6,
-   "titres_24h": 58,
-   "escalade": 4,
-   "apaisement": 0,
-   "ton": 0.31,
+   "titres_24h": 57,
+   "escalade": 5,
+   "apaisement": 1,
+   "ton": 0.29,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "\"A big risk to the ecosystem is geopolitical isolation\" - CTech",
-     "source": "CTech",
-     "date": "Sun, 27 Dec 2026 07:14:00 GMT"
+     "titre": "Which wars could break out in 2027? Six global flashpoints that could reshape the world - Latest news from Azerbaijan",
+     "source": "Latest news from Azerbaijan",
+     "date": "Sun, 27 Dec 2026 07:40:02 GMT"
     },
     {
      "titre": "China’s blunt warning to US on Cuba a geopolitical necessity, says Shaun Rein - Open Magazine",
@@ -64,9 +64,9 @@
      "date": "Sun, 27 Dec 2026 06:30:15 GMT"
     },
     {
-     "titre": "Tim Marshall: From the Strait of Hormuz to AI, geography remains central to world affairs - Philenews",
-     "source": "Philenews",
-     "date": "Sun, 27 Dec 2026 06:00:00 GMT"
+     "titre": "Top trader raises alarm on ‘Balkanisation’ of food supply - Financial Times",
+     "source": "Financial Times",
+     "date": "Sun, 27 Dec 2026 05:01:06 GMT"
     }
    ],
    "source": "Google News"
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.48,
+   "pic_couverture": 0.51,
    "reference": "7 j",
-   "titres_6h": 18,
-   "titres_24h": 80,
-   "escalade": 33,
-   "apaisement": 17,
-   "ton": 0.42,
+   "titres_6h": 19,
+   "titres_24h": 81,
+   "escalade": 32,
+   "apaisement": 16,
+   "ton": 0.43,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Ukraine War, Day 1,767: Zelensky Warns of Russia's \"Massive Attack\" Before New Year's Ceasefire - EA WorldView",
-     "source": "EA WorldView",
-     "date": "Sun, 27 Dec 2026 07:27:30 GMT"
+     "titre": "Russia’s War Dead In Ukraine: It’s Not Entirely What You Think It Is - Radio Free Europe/Radio Liberty",
+     "source": "Radio Free Europe/Radio Liberty",
+     "date": "Sun, 27 Dec 2026 08:20:27 GMT"
     },
     {
-     "titre": "1768 Days of russia-Ukraine War – russian Casualties in Ukraine - Defense Express",
-     "source": "Defense Express",
-     "date": "Sun, 27 Dec 2026 07:23:30 GMT"
+     "titre": "Stubb Defends Putin Call, Says Direct Talks Essential to Ending War - Kyiv Post",
+     "source": "Kyiv Post",
+     "date": "Sun, 27 Dec 2026 08:13:15 GMT"
     },
     {
-     "titre": "Latest news on the war in Ukraine. More air strikes from Moscow: four injured in Zaporizhzhia, a power cut in Dnipro, three killed in the bombing of Sloviansk - Il Sole 24 ORE",
-     "source": "Il Sole 24 ORE",
-     "date": "Sun, 27 Dec 2026 07:03:10 GMT"
+     "titre": "Nepalis in Russia's war: Trafficking under scrutiny - The Himalayan Times",
+     "source": "The Himalayan Times",
+     "date": "Sun, 27 Dec 2026 08:07:42 GMT"
     },
     {
-     "titre": "Zelenskyy Warns of ‘Massive’ Russian Attack Before New Year Ceasefire as Ukraine Seeks Patriot Missiles - Benzinga",
-     "source": "Benzinga",
-     "date": "Sun, 27 Dec 2026 06:56:47 GMT"
+     "titre": "[Maeil Business Forum] Ukraine's Black Soil and Russia's Matryoshka of Expanding Conflict - 매일경제",
+     "source": "매일경제",
+     "date": "Sun, 27 Dec 2026 07:52:05 GMT"
     }
    ],
    "source": "Google News"
@@ -109,34 +109,34 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 1.07,
+   "pic_couverture": 1.16,
    "reference": "7 j",
-   "titres_6h": 13,
-   "titres_24h": 64,
+   "titres_6h": 14,
+   "titres_24h": 63,
    "escalade": 11,
    "apaisement": 3,
-   "ton": 0.31,
+   "ton": 0.29,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Thousands of Israelis gather in Tel Aviv for Netanyahu-led protest against Eisenkot government - Anadolu Ajansı",
+     "source": "Anadolu Ajansı",
+     "date": "Sun, 27 Dec 2026 07:53:14 GMT"
+    },
+    {
+     "titre": "[Maeil Business Forum] Ukraine's Black Soil and Russia's Matryoshka of Expanding Conflict - 매일경제",
+     "source": "매일경제",
+     "date": "Sun, 27 Dec 2026 07:52:05 GMT"
+    },
     {
      "titre": "Russia's industrial sector has faced its worst demand crisis since 1994 - UA.NEWS",
      "source": "UA.NEWS",
      "date": "Sun, 27 Dec 2026 07:10:14 GMT"
     },
     {
-     "titre": "Russia attacked Ukraine with 229 attack UAVs — air defense shot down or suppressed 192 - Українські Національні Новини (УНН)",
-     "source": "Українські Національні Новини (УНН)",
-     "date": "Sun, 27 Dec 2026 06:16:04 GMT"
-    },
-    {
-     "titre": "Why Europe's next migration crisis may come from its eastern border - Euronews.com",
-     "source": "Euronews.com",
-     "date": "Sun, 27 Dec 2026 06:00:54 GMT"
-    },
-    {
-     "titre": "From crisis management to energy security: India's oil sector outlook 2027 - Business Standard",
-     "source": "Business Standard",
-     "date": "Sun, 27 Dec 2026 05:55:32 GMT"
+     "titre": "Diary - US Muslims",
+     "source": "US Muslims",
+     "date": "Sun, 27 Dec 2026 06:18:48 GMT"
     }
    ],
    "source": "Google News"
@@ -144,34 +144,34 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.44,
+   "pic_couverture": 0.48,
    "reference": "7 j",
-   "titres_6h": 10,
+   "titres_6h": 11,
    "titres_24h": 96,
-   "escalade": 9,
+   "escalade": 12,
    "apaisement": 0,
-   "ton": 0.32,
+   "ton": 0.43,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Crypto market week 52: winners and losers of the week - CryptoTicker.io",
+     "source": "CryptoTicker.io",
+     "date": "Sun, 27 Dec 2026 08:16:50 GMT"
+    },
+    {
+     "titre": "Paribu links $13.58M crypto hack to advanced AI that reduced months of analysis to minutes - Crypto News",
+     "source": "Crypto News",
+     "date": "Sun, 27 Dec 2026 08:03:43 GMT"
+    },
+    {
+     "titre": "Coinbase Christmas Day hack: Crypto exchange says hackers exploited platform bug to steal corporate funds - CNBC TV18",
+     "source": "CNBC TV18",
+     "date": "Sun, 27 Dec 2026 07:48:42 GMT"
+    },
     {
      "titre": "SEC, CFTC Write 2026 Crypto Rules as CLARITY Act Stalls in Senate - BigGo Finance",
      "source": "BigGo Finance",
      "date": "Sun, 27 Dec 2026 07:05:00 GMT"
-    },
-    {
-     "titre": "Coinbase Christmas Hack: $800M Rumour, $86M Flagged - shattered.io",
-     "source": "shattered.io",
-     "date": "Sun, 27 Dec 2026 06:34:02 GMT"
-    },
-    {
-     "titre": "Inside the year the SEC and CFTC moved without the CLARITY Act - Cryptopolitan",
-     "source": "Cryptopolitan",
-     "date": "Sun, 27 Dec 2026 06:25:56 GMT"
-    },
-    {
-     "titre": "BlackRock’s Bitcoin ETF held 87.8% of overnight trading, below its 91.8% premarket share - The Cryptonomist",
-     "source": "The Cryptonomist",
-     "date": "Sun, 27 Dec 2026 06:20:51 GMT"
     }
    ],
    "source": "Google News"
@@ -179,13 +179,13 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.6,
+   "pic_couverture": 0.53,
    "reference": "7 j",
-   "titres_6h": 9,
-   "titres_24h": 55,
-   "escalade": 15,
-   "apaisement": 5,
-   "ton": 0.4,
+   "titres_6h": 8,
+   "titres_24h": 54,
+   "escalade": 13,
+   "apaisement": 4,
+   "ton": 0.38,
    "sens_probable": 0,
    "titres": [
     {
@@ -214,14 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797752765250,
-    "c6": 12
-   },
-   {
-    "t": 1797753250240,
-    "c6": 11
-   },
    {
     "t": 1797755768831,
     "c6": 15
@@ -1169,17 +1161,13 @@
    {
     "t": 1798357282697,
     "c6": 7
+   },
+   {
+    "t": 1798359983580,
+    "c6": 4
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797752765250,
-    "c6": 9
-   },
-   {
-    "t": 1797753250240,
-    "c6": 9
-   },
    {
     "t": 1797755768831,
     "c6": 9
@@ -2127,17 +2115,13 @@
    {
     "t": 1798357282697,
     "c6": 6
+   },
+   {
+    "t": 1798359983580,
+    "c6": 6
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797752765250,
-    "c6": 23
-   },
-   {
-    "t": 1797753250240,
-    "c6": 23
-   },
    {
     "t": 1797755768831,
     "c6": 27
@@ -3085,17 +3069,13 @@
    {
     "t": 1798357282697,
     "c6": 18
+   },
+   {
+    "t": 1798359983580,
+    "c6": 19
    }
   ],
   "GER40": [
-   {
-    "t": 1797752765250,
-    "c6": 9
-   },
-   {
-    "t": 1797753250240,
-    "c6": 8
-   },
    {
     "t": 1797755768831,
     "c6": 9
@@ -4043,18 +4023,14 @@
    {
     "t": 1798357282697,
     "c6": 13
+   },
+   {
+    "t": 1798359983580,
+    "c6": 14
    }
   ],
   "BTCUSD": [
    {
-    "t": 1797752765250,
-    "c6": 14
-   },
-   {
-    "t": 1797753250240,
-    "c6": 14
-   },
-   {
     "t": 1797755768831,
     "c6": 13
    },
@@ -5001,18 +4977,14 @@
    {
     "t": 1798357282697,
     "c6": 10
+   },
+   {
+    "t": 1798359983580,
+    "c6": 11
    }
   ],
   "AUDUSD": [
    {
-    "t": 1797752765250,
-    "c6": 7
-   },
-   {
-    "t": 1797753250240,
-    "c6": 7
-   },
-   {
     "t": 1797755768831,
     "c6": 7
    },
@@ -5959,6 +5931,10 @@
    {
     "t": 1798357282697,
     "c6": 9
+   },
+   {
+    "t": 1798359983580,
+    "c6": 8
    }
   ]
  }
