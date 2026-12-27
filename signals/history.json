@@ -5520,7 +5520,7 @@
    "m3": true,
    "m5": true
   },
-  "statut": "clos",
+  "statut": "ouvert",
   "etapes": 0,
   "stop_initial": 1.07204,
   "tp1_pris": false,
@@ -5533,9 +5533,7 @@
    }
   ],
   "stop_courant": 1.07204,
-  "issue": "clôturé après 72 h",
-  "r": -0.41,
-  "clos_le": 1798353923696
+  "sans_72h": true
  },
  {
   "cle": "EURUSD|-1|1.06861",
@@ -5636,7 +5634,8 @@
     "tf": "H1"
    }
   ],
-  "stop_courant": 1.07229
+  "stop_courant": 1.07229,
+  "sans_72h": true
  },
  {
   "cle": "GER40|1|26369.9",
