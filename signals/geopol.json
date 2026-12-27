@@ -1,5 +1,5 @@
 {
- "le": 1798331170908,
+ "le": 1798333871250,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
@@ -7,10 +7,10 @@
    "pic_couverture": 0.26,
    "reference": "7 j",
    "titres_6h": 4,
-   "titres_24h": 68,
+   "titres_24h": 71,
    "escalade": 6,
    "apaisement": 0,
-   "ton": 0.38,
+   "ton": 0.43,
    "sens_probable": 0,
    "titres": [
     {
@@ -39,13 +39,13 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.98,
+   "pic_couverture": 0.58,
    "reference": "7 j",
-   "titres_6h": 10,
-   "titres_24h": 59,
-   "escalade": 10,
+   "titres_6h": 6,
+   "titres_24h": 60,
+   "escalade": 8,
    "apaisement": 3,
-   "ton": 0.3,
+   "ton": 0.24,
    "sens_probable": 0,
    "titres": [
     {
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.79,
+   "pic_couverture": 0.65,
    "reference": "7 j",
-   "titres_6h": 29,
+   "titres_6h": 24,
    "titres_24h": 87,
-   "escalade": 57,
-   "apaisement": 40,
-   "ton": 0.25,
+   "escalade": 52,
+   "apaisement": 35,
+   "ton": 0.27,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "How are Southeast Asians being tricked into fighting for Russia? - South China Morning Post",
+     "source": "South China Morning Post",
+     "date": "Sun, 27 Dec 2026 01:00:09 GMT"
+    },
     {
      "titre": "Zelensky Says Russia Used North Korean Missiles to Strike Kyiv - ClashReport",
      "source": "ClashReport",
      "date": "Sun, 27 Dec 2026 00:10:00 GMT"
     },
     {
-     "titre": "Russia-Ukraine strikes resume after Christmas ceasefire expires - 13newsnow.com",
-     "source": "13newsnow.com",
-     "date": "Sat, 26 Dec 2026 23:37:00 GMT"
+     "titre": "Russia bombards Ukraine after Christmas cease-fire ends, killing at least 4 and wounding 25 - New York Post",
+     "source": "New York Post",
+     "date": "Sat, 26 Dec 2026 23:57:00 GMT"
     },
     {
-     "titre": "Russia preparing 'massive' strikes on Ukraine ahead of New Year's ceasefire, Zelensky says - The Kyiv Independent",
-     "source": "The Kyiv Independent",
-     "date": "Sat, 26 Dec 2026 23:28:25 GMT"
-    },
-    {
-     "titre": "How Europe’s security organisation narrowly avoided a breakdown - Al Jazeera",
-     "source": "Al Jazeera",
-     "date": "Sat, 26 Dec 2026 23:15:00 GMT"
+     "titre": "Russian Forces Kill One Person in Kyiv, Ukraine’s Emergency Service Says: 141 outlets compared - NewsCord",
+     "source": "NewsCord",
+     "date": "Sat, 26 Dec 2026 23:37:24 GMT"
     }
    ],
    "source": "Google News"
@@ -109,34 +109,34 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.76,
+   "pic_couverture": 1.17,
    "reference": "7 j",
-   "titres_6h": 9,
-   "titres_24h": 65,
+   "titres_6h": 14,
+   "titres_24h": 66,
    "escalade": 10,
-   "apaisement": 5,
-   "ton": 0.17,
+   "apaisement": 4,
+   "ton": 0.2,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "How Europe’s security organisation narrowly avoided a breakdown - Al Jazeera",
-     "source": "Al Jazeera",
-     "date": "Sat, 26 Dec 2026 23:15:00 GMT"
+     "titre": "BOOKS IN BRIEF - Dawn",
+     "source": "Dawn",
+     "date": "Sun, 27 Dec 2026 00:46:20 GMT"
     },
     {
-     "titre": "China called on the United States to stop threatening Cuba amid Trump's statements about a possible military operation - Українські Національні Новини (УНН)",
-     "source": "Українські Національні Новини (УНН)",
-     "date": "Sat, 26 Dec 2026 22:16:18 GMT"
+     "titre": "A year of conflict 2026 saw intense - The News Pakistan",
+     "source": "The News Pakistan",
+     "date": "Sun, 27 Dec 2026 00:45:00 GMT"
     },
     {
-     "titre": "In the lands of Hitler, Mussolini and Franco, the far right is rising again - El Dorado News-Times",
-     "source": "El Dorado News-Times",
-     "date": "Sat, 26 Dec 2026 22:00:00 GMT"
+     "titre": "Serbia votes for new president amid political uncertainty after deadly munitions plant blast - Firstpost",
+     "source": "Firstpost",
+     "date": "Sun, 27 Dec 2026 00:28:40 GMT"
     },
     {
-     "titre": "Russia faces its worst industrial demand crisis in more than 30 years – Media - RBC-Ukraine",
-     "source": "RBC-Ukraine",
-     "date": "Sat, 26 Dec 2026 21:10:00 GMT"
+     "titre": "4 dead, including 3 children, in Florida apartment stabbing; suspect hospitalised - Firstpost",
+     "source": "Firstpost",
+     "date": "Sun, 27 Dec 2026 00:09:13 GMT"
     }
    ],
    "source": "Google News"
@@ -144,15 +144,25 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.67,
+   "pic_couverture": 0.71,
    "reference": "7 j",
-   "titres_6h": 15,
-   "titres_24h": 95,
-   "escalade": 9,
+   "titres_6h": 16,
+   "titres_24h": 96,
+   "escalade": 11,
    "apaisement": 0,
-   "ton": 0.22,
+   "ton": 0.26,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Crypto exchange Coinbase says hackers stole small amount of corporate cash in cyberattack - The Economic Times",
+     "source": "The Economic Times",
+     "date": "Sun, 27 Dec 2026 01:04:15 GMT"
+    },
+    {
+     "titre": "Cyberattack hits Coinbase as hackers loot money from cryptocurrency exchange. Details here - The Economic Times",
+     "source": "The Economic Times",
+     "date": "Sat, 26 Dec 2026 23:31:05 GMT"
+    },
     {
      "titre": "China Drafts Rules to Extend Crypto Mining Ban Across Rig and Pool Supply Chain - PrimeXBT",
      "source": "PrimeXBT",
@@ -162,16 +172,6 @@
      "titre": "Bitcoin ETF short interest hits record high, raising questions about a bottom - Crypto Briefing",
      "source": "Crypto Briefing",
      "date": "Sat, 26 Dec 2026 22:56:53 GMT"
-    },
-    {
-     "titre": "Bitcoin slid from its October 2025 peak of $126... - Pluang",
-     "source": "Pluang",
-     "date": "Sat, 26 Dec 2026 22:54:33 GMT"
-    },
-    {
-     "titre": "Crypto Market Today, Dec. 26: Crypto Markets Show Signs of Life as Bitcoin Holds Near $50,000 Heading Into 2027 - Nasdaq",
-     "source": "Nasdaq",
-     "date": "Sat, 26 Dec 2026 22:16:00 GMT"
     }
    ],
    "source": "Google News"
@@ -179,13 +179,13 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.59,
+   "pic_couverture": 0.53,
    "reference": "7 j",
-   "titres_6h": 9,
+   "titres_6h": 8,
    "titres_24h": 48,
-   "escalade": 11,
-   "apaisement": 3,
-   "ton": 0.5,
+   "escalade": 13,
+   "apaisement": 2,
+   "ton": 0.65,
    "sens_probable": 0,
    "titres": [
     {
@@ -214,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797729067495,
-    "c6": 7
-   },
    {
     "t": 1797731253880,
     "c6": 3
@@ -1165,13 +1161,13 @@
    {
     "t": 1798331170908,
     "c6": 4
+   },
+   {
+    "t": 1798333871250,
+    "c6": 4
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797729067495,
-    "c6": 8
-   },
    {
     "t": 1797731253880,
     "c6": 7
@@ -2119,13 +2115,13 @@
    {
     "t": 1798331170908,
     "c6": 10
+   },
+   {
+    "t": 1798333871250,
+    "c6": 6
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797729067495,
-    "c6": 0
-   },
    {
     "t": 1797731253880,
     "c6": 31
@@ -3073,13 +3069,13 @@
    {
     "t": 1798331170908,
     "c6": 29
+   },
+   {
+    "t": 1798333871250,
+    "c6": 24
    }
   ],
   "GER40": [
-   {
-    "t": 1797729067495,
-    "c6": 5
-   },
    {
     "t": 1797731253880,
     "c6": 6
@@ -4027,14 +4023,14 @@
    {
     "t": 1798331170908,
     "c6": 9
+   },
+   {
+    "t": 1798333871250,
+    "c6": 14
    }
   ],
   "BTCUSD": [
    {
-    "t": 1797729067495,
-    "c6": 13
-   },
-   {
     "t": 1797731253880,
     "c6": 10
    },
@@ -4981,14 +4977,14 @@
    {
     "t": 1798331170908,
     "c6": 15
+   },
+   {
+    "t": 1798333871250,
+    "c6": 16
    }
   ],
   "AUDUSD": [
    {
-    "t": 1797729067495,
-    "c6": 5
-   },
-   {
     "t": 1797731253880,
     "c6": 7
    },
@@ -5935,6 +5931,10 @@
    {
     "t": 1798331170908,
     "c6": 9
+   },
+   {
+    "t": 1798333871250,
+    "c6": 8
    }
   ]
  }
