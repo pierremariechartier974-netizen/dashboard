@@ -1,27 +1,27 @@
 {
- "le": 1798371077090,
+ "le": 1798373777622,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.85,
+   "pic_couverture": 1.12,
    "reference": "7 j",
-   "titres_6h": 13,
-   "titres_24h": 52,
-   "escalade": 8,
+   "titres_6h": 17,
+   "titres_24h": 51,
+   "escalade": 6,
    "apaisement": 0,
-   "ton": 0.36,
+   "ton": 0.24,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Crude bomb explodes in Khulna, roads blocked with sand and trees in Narail - Prothom Alo English",
+     "source": "Prothom Alo English",
+     "date": "Sun, 27 Dec 2026 11:49:26 GMT"
+    },
     {
      "titre": "Iraq Adopts New Oil Marketing Policy Amid Hormuz Closure - Kurdistan24",
      "source": "Kurdistan24",
      "date": "Sun, 27 Dec 2026 11:06:46 GMT"
-    },
-    {
-     "titre": "Iran War Spreads Ship Attacks Beyond Strait of Hormuz - Demokratis.co.id",
-     "source": "Demokratis.co.id",
-     "date": "Sun, 27 Dec 2026 10:51:28 GMT"
     },
     {
      "titre": "Two tankers suffer explosions in Hormuz; IRGC Navy warns against unauthorized passage - PressTV",
@@ -39,48 +39,69 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 1.38,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
+   "titres_6h": 14,
+   "titres_24h": 57,
+   "escalade": 7,
    "apaisement": 0,
-   "ton": 0.0,
+   "ton": 0.33,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Why Does the SAF Blame Every Neighbors Except Egypt? - horn review",
+     "source": "horn review",
+     "date": "Sun, 27 Dec 2026 11:34:45 GMT"
+    },
+    {
+     "titre": "Osaka Gold Robbery Triggers Clash Between Tokuryu and Yakuza - cwibc.co.id",
+     "source": "cwibc.co.id",
+     "date": "Sun, 27 Dec 2026 11:03:08 GMT"
+    },
+    {
+     "titre": "Gold ornaments worth Taka 1.31cr recovered in APBn operation at airport, 3 detained - The Daily Tribunal",
+     "source": "The Daily Tribunal",
+     "date": "Sun, 27 Dec 2026 11:01:58 GMT"
+    },
+    {
+     "titre": "Robert Garcia Says War on Cuba Would Be Illegal - JournalArta",
+     "source": "JournalArta",
+     "date": "Sun, 27 Dec 2026 10:45:00 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.88,
+   "pic_couverture": 0.86,
    "reference": "7 j",
-   "titres_6h": 33,
+   "titres_6h": 32,
    "titres_24h": 85,
-   "escalade": 36,
+   "escalade": 40,
    "apaisement": 14,
-   "ton": 0.51,
+   "ton": 0.55,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Ukraine News Today: Breaking Updates & Live Coverage - December 27, 2026 from Kyiv Post - Kyiv Post",
+     "titre": "Far-right wave, Ukraine war and extreme weather: How 2027 could be a turning point for Europe - Sky News",
+     "source": "Sky News",
+     "date": "Sun, 27 Dec 2026 12:15:47 GMT"
+    },
+    {
+     "titre": "Finland's Stubb Defends Putin Call: War Won't End Without Direct Talks - Around Prague",
+     "source": "Around Prague",
+     "date": "Sun, 27 Dec 2026 12:11:42 GMT"
+    },
+    {
+     "titre": "The Trump Era Is Coming to an End, and Distrust of Putin Is Growing: An Interview with a Former Vice Marshal on the Prospect of the War Ending in 2027 - 24 Канал",
+     "source": "24 Канал",
+     "date": "Sun, 27 Dec 2026 12:00:00 GMT"
+    },
+    {
+     "titre": "Why Putin’s War Goes Beyond NATO: Ukraine’s Independence and Russia’s Imperial Ambitions Explained - Kyiv Post",
      "source": "Kyiv Post",
-     "date": "Sun, 27 Dec 2026 11:02:16 GMT"
-    },
-    {
-     "titre": "Ukrainian Culture in 2026: 5 Years of Full-Scale War, Global Opera Premieres and New Art - Kyiv Post",
-     "source": "Kyiv Post",
-     "date": "Sun, 27 Dec 2026 10:49:23 GMT"
-    },
-    {
-     "titre": "Ukraine-Russia war: Russia resumes strikes against Ukrainian targets after ceasefire expires - Mid-Day",
-     "source": "Mid-Day",
-     "date": "Sun, 27 Dec 2026 10:45:00 GMT"
-    },
-    {
-     "titre": "Russia Attacks Ukraine’s Zaporizhzhia After Christmas Truce | Ukraine War | Videos - Hindustan Times",
-     "source": "Hindustan Times",
-     "date": "Sun, 27 Dec 2026 10:42:08 GMT"
+     "date": "Sun, 27 Dec 2026 11:39:24 GMT"
     }
    ],
    "source": "Google News"
@@ -88,15 +109,25 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 1.07,
+   "pic_couverture": 0.99,
    "reference": "7 j",
-   "titres_6h": 13,
-   "titres_24h": 58,
+   "titres_6h": 12,
+   "titres_24h": 60,
    "escalade": 13,
-   "apaisement": 6,
-   "ton": 0.27,
+   "apaisement": 7,
+   "ton": 0.2,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Crisis-hit OSCE reaches leadership deal - eNCA",
+     "source": "eNCA",
+     "date": "Sun, 27 Dec 2026 11:37:33 GMT"
+    },
+    {
+     "titre": "Maduro's capture to Strait of Hormuz crisis: 10 events that defined 2026 - Onmanorama",
+     "source": "Onmanorama",
+     "date": "Sun, 27 Dec 2026 11:32:40 GMT"
+    },
     {
      "titre": "Zelensky urges more aid if Russia resumes strikes - Breakingthenews.net",
      "source": "Breakingthenews.net",
@@ -106,16 +137,6 @@
      "titre": "Finland demands answers from Russia over missile incident - RBC-Ukraine",
      "source": "RBC-Ukraine",
      "date": "Sun, 27 Dec 2026 09:54:00 GMT"
-    },
-    {
-     "titre": "‘Only crane’: Hasina ally says she can pull Bangladesh out of crisis ahead of return | #shorts | Videos - Hindustan Times",
-     "source": "Hindustan Times",
-     "date": "Sun, 27 Dec 2026 09:44:55 GMT"
-    },
-    {
-     "titre": "The Loss of Crimea Could Cost Putin His Power: Demchenko Explained What the Kremlin Fears Most - 24 Канал",
-     "source": "24 Канал",
-     "date": "Sun, 27 Dec 2026 09:01:00 GMT"
     }
    ],
    "source": "Google News"
@@ -123,48 +144,69 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 1.15,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
+   "titres_6h": 26,
+   "titres_24h": 83,
+   "escalade": 13,
    "apaisement": 0,
-   "ton": 0.0,
+   "ton": 0.36,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Bitcoin Was A Smoother Ride Than Chip Stocks For Nearly Half Of 2026 — But Chips Made The Money - Stocktwits",
+     "source": "Stocktwits",
+     "date": "Sun, 27 Dec 2026 12:09:15 GMT"
+    },
+    {
+     "titre": "Dragonfly's Qureshi Grades 2026 Crypto Calls: 75% Hit Rate Masked by $150K Bitcoin Miss, Record Hack Losses - BigGo Finance",
+     "source": "BigGo Finance",
+     "date": "Sun, 27 Dec 2026 12:05:00 GMT"
+    },
+    {
+     "titre": "Bitcoin ETF expense sales can create taxable gains for holders who sell no shares - PrimeXBT",
+     "source": "PrimeXBT",
+     "date": "Sun, 27 Dec 2026 12:02:04 GMT"
+    },
+    {
+     "titre": "21Shares Is Closing Its 2x Dogecoin (DOGE) ETF and 5 Other Funds - Cryptonews.net",
+     "source": "Cryptonews.net",
+     "date": "Sun, 27 Dec 2026 11:38:39 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.6,
+   "pic_couverture": 0.67,
    "reference": "7 j",
-   "titres_6h": 9,
-   "titres_24h": 47,
-   "escalade": 9,
+   "titres_6h": 10,
+   "titres_24h": 45,
+   "escalade": 7,
    "apaisement": 2,
-   "ton": 0.41,
+   "ton": 0.29,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "The week in sanctions: Santillan receives record seven-year ban - Inside The Games",
+     "source": "Inside The Games",
+     "date": "Sun, 27 Dec 2026 12:00:48 GMT"
+    },
     {
      "titre": "China completes U.S. trade barrier probes, holds back findings - CNBC",
      "source": "CNBC",
      "date": "Sun, 27 Dec 2026 10:54:10 GMT"
     },
     {
+     "titre": "China Wraps Up Counter-Probe Into U.S. Trade Barriers, Withholds Findings - Seoul Economic Daily",
+     "source": "Seoul Economic Daily",
+     "date": "Sun, 27 Dec 2026 10:34:07 GMT"
+    },
+    {
      "titre": "China-U.S. trade truce extension reflects 'economic incentive' to avoid escalation: expert - 巴士的報",
      "source": "巴士的報",
      "date": "Sun, 27 Dec 2026 10:18:09 GMT"
-    },
-    {
-     "titre": "US, China to extend trade truce for six months despite chip tensions - The Business Standard",
-     "source": "The Business Standard",
-     "date": "Sun, 27 Dec 2026 09:33:53 GMT"
-    },
-    {
-     "titre": "Would China defend Cuba against a US strike? What Beijing has said, and what it hasn't - Nacionale",
-     "source": "Nacionale",
-     "date": "Sun, 27 Dec 2026 09:31:09 GMT"
     }
    ],
    "source": "Google News"
@@ -172,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797766573315,
-    "c6": 22
-   },
    {
     "t": 1797769273205,
     "c6": 23
@@ -1127,13 +1165,13 @@
    {
     "t": 1798371077090,
     "c6": 13
+   },
+   {
+    "t": 1798373777622,
+    "c6": 17
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797766573315,
-    "c6": 14
-   },
    {
     "t": 1797769273205,
     "c6": 14
@@ -2085,13 +2123,13 @@
    {
     "t": 1798371077090,
     "c6": 0
+   },
+   {
+    "t": 1798373777622,
+    "c6": 14
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797766573315,
-    "c6": 41
-   },
    {
     "t": 1797769273205,
     "c6": 46
@@ -3043,13 +3081,13 @@
    {
     "t": 1798371077090,
     "c6": 33
+   },
+   {
+    "t": 1798373777622,
+    "c6": 32
    }
   ],
   "GER40": [
-   {
-    "t": 1797766573315,
-    "c6": 10
-   },
    {
     "t": 1797769273205,
     "c6": 0
@@ -4001,14 +4039,14 @@
    {
     "t": 1798371077090,
     "c6": 13
+   },
+   {
+    "t": 1798373777622,
+    "c6": 12
    }
   ],
   "BTCUSD": [
    {
-    "t": 1797766573315,
-    "c6": 14
-   },
-   {
     "t": 1797769273205,
     "c6": 16
    },
@@ -4959,14 +4997,14 @@
    {
     "t": 1798371077090,
     "c6": 0
+   },
+   {
+    "t": 1798373777622,
+    "c6": 26
    }
   ],
   "AUDUSD": [
    {
-    "t": 1797766573315,
-    "c6": 17
-   },
-   {
     "t": 1797769273205,
     "c6": 17
    },
@@ -5917,6 +5955,10 @@
    {
     "t": 1798371077090,
     "c6": 9
+   },
+   {
+    "t": 1798373777622,
+    "c6": 10
    }
   ]
  }
