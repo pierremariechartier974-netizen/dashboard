@@ -1,0 +1,162 @@
+{
+ "genere": "2026-12-27T18:33:26.124Z",
+ "note": "décalage 0 des derniers backtests, 1 % par trade, frais compris",
+ "strategies": {
+  "Stratégie principale": {
+   "trades": 144,
+   "total_r": 69.2,
+   "esperance": 0.481,
+   "pf": 2.46,
+   "gagnants": 0.569,
+   "is": {
+    "esperance": 0.313,
+    "pf": 1.88
+   },
+   "oos": {
+    "esperance": 0.862,
+    "pf": 4.18
+   },
+   "r2": 0.743,
+   "stress": {
+    "frais_x2": null,
+    "frais_x5": null,
+    "manquants_10": 2.53
+   },
+   "challenge_9_avant_6": {
+    "proba": 0.971,
+    "trades_median": 20,
+    "jours_median": 97
+   }
+  },
+  "Upcomers EUR BTC (principale)": {
+   "trades": 77,
+   "total_r": 49.2,
+   "esperance": 0.638,
+   "pf": 2.97,
+   "gagnants": 0.571,
+   "is": {
+    "esperance": 0.32,
+    "pf": 1.89
+   },
+   "oos": {
+    "esperance": 1.341,
+    "pf": 6.56
+   },
+   "r2": 0.817,
+   "stress": {
+    "frais_x2": null,
+    "frais_x5": null,
+    "manquants_10": 3.06
+   },
+   "challenge_9_avant_6": {
+    "proba": 0.968,
+    "trades_median": 18,
+    "jours_median": 156
+   }
+  },
+  "Upcomers OR DAX (principale)": {
+   "trades": 67,
+   "total_r": 20.1,
+   "esperance": 0.3,
+   "pf": 1.89,
+   "gagnants": 0.567,
+   "is": {
+    "esperance": 0.334,
+    "pf": 1.99
+   },
+   "oos": {
+    "esperance": 0.225,
+    "pf": 1.66
+   },
+   "r2": 0.155,
+   "stress": {
+    "frais_x2": null,
+    "frais_x5": null,
+    "manquants_10": 1.91
+   },
+   "challenge_9_avant_6": {
+    "proba": 0.944,
+    "trades_median": 24,
+    "jours_median": 251
+   }
+  },
+  "ORB 5 min": {
+   "trades": 3018,
+   "total_r": 316,
+   "esperance": 0.105,
+   "pf": 1.17,
+   "gagnants": 0.387,
+   "is": {
+    "esperance": 0.105,
+    "pf": 1.17
+   },
+   "oos": {
+    "esperance": 0.104,
+    "pf": 1.17
+   },
+   "r2": 0.913,
+   "stress": {
+    "frais_x2": 1.13,
+    "frais_x5": 1.03,
+    "manquants_10": 1.17
+   },
+   "challenge_9_avant_6": {
+    "proba": 0.582,
+    "trades_median": 28,
+    "jours_median": 7
+   }
+  },
+  "Sniper": {
+   "trades": 714,
+   "total_r": 92.6,
+   "esperance": 0.13,
+   "pf": 1.18,
+   "gagnants": 0.345,
+   "is": {
+    "esperance": 0.124,
+    "pf": 1.17
+   },
+   "oos": {
+    "esperance": 0.142,
+    "pf": 1.2
+   },
+   "r2": 0.907,
+   "stress": {
+    "frais_x2": 1.06,
+    "frais_x5": 0.76,
+    "manquants_10": 1.18
+   },
+   "challenge_9_avant_6": {
+    "proba": 0.616,
+    "trades_median": 22,
+    "jours_median": 22
+   }
+  },
+  "VWAP (Test indicateur)": {
+   "trades": 490,
+   "total_r": -0.1,
+   "esperance": 0,
+   "pf": 1,
+   "gagnants": 0.582,
+   "is": {
+    "esperance": -0.017,
+    "pf": 0.96
+   },
+   "oos": {
+    "esperance": 0.039,
+    "pf": 1.1
+   },
+   "r2": 0,
+   "stress": {
+    "frais_x2": 0.81,
+    "frais_x5": 0.46,
+    "manquants_10": 1.01
+   },
+   "challenge_9_avant_6": {
+    "proba": 0.429,
+    "trades_median": 42,
+    "jours_median": 62
+   }
+  }
+ }
+}

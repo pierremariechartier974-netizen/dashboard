@@ -40,3 +40,16 @@ jobs:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: node regles_notif.js /tmp/rules_avant.json
+      - name: Mesures de robustesse des stratégies (27/12, envoyées après le bilan)
+        continue-on-error: true
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          ENVOYER: "1"
+        run: |
+          git fetch -q origin backtest-gestion backtest-amd backtest-sniper vwap-bt
+          for b in gestion amd sniper; do mkdir -p /tmp/rb/$b; git show origin/backtest-$b:art.tar | tar -x -C /tmp/rb/$b; done
+          mkdir -p /tmp/rb/vwap; git show origin/vwap-bt:art.tar | tar -x -C /tmp/rb/vwap
+          node verif/robustesse.js
+          git add signals/robustesse.json
+          if ! git diff --cached --quiet; then git commit -q -m "Robustesse : mesures de la semaine"; git pull --rebase -q -X theirs && git push -q; fi
