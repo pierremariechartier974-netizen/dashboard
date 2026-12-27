@@ -1,36 +1,57 @@
 {
- "le": 1798394474524,
+ "le": 1798397171635,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 1.03,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 15,
+   "titres_24h": 49,
+   "escalade": 14,
+   "apaisement": 1,
+   "ton": 0.38,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Iran says 4 'violating' oil tankers explode after hitting mines in Hormuz Strait - The Peninsula Qatar",
+     "source": "The Peninsula Qatar",
+     "date": "Sun, 27 Dec 2026 18:22:30 GMT"
+    },
+    {
+     "titre": "Oil tankers reportedly catch fire in separate incidents near Strait of Hormuz - Tehran Times",
+     "source": "Tehran Times",
+     "date": "Sun, 27 Dec 2026 17:49:03 GMT"
+    },
+    {
+     "titre": "Hormuz Crisis Toll Hits 32 Seafarers as Oil Spills Spread Near Oman - ClashReport",
+     "source": "ClashReport",
+     "date": "Sun, 27 Dec 2026 17:39:00 GMT"
+    },
+    {
+     "titre": "IRGC claims 2 more oil tankers exploded after striking naval mines near Strait of Hormuz - News On AIR",
+     "source": "News On AIR",
+     "date": "Sun, 27 Dec 2026 17:05:09 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "XAUUSD": {
    "nom": "Or",
-   "niveau": "élevé",
-   "pic_couverture": 1.9,
+   "niveau": "normal",
+   "pic_couverture": 1.7,
    "reference": "7 j",
-   "titres_6h": 19,
-   "titres_24h": 60,
+   "titres_6h": 17,
+   "titres_24h": 57,
    "escalade": 14,
    "apaisement": 2,
-   "ton": 0.34,
-   "sens_probable": 1,
+   "ton": 0.36,
+   "sens_probable": 0,
    "titres": [
     {
-     "titre": "Russian figure skating legend Tarasova dies at 79 - France 24",
-     "source": "France 24",
-     "date": "Sun, 27 Dec 2026 17:55:41 GMT"
+     "titre": "Bernie Sanders Calls For AI Regulation And Cooperation With China - Talk 650 KSTE",
+     "source": "Talk 650 KSTE",
+     "date": "Sun, 27 Dec 2026 18:17:00 GMT"
     },
     {
      "titre": "Judicial Commission Formed to Probe Placer Gold Contracts; 800 Mining Leases Cancelled: KP Governor - Daily Independent",
@@ -38,9 +59,9 @@
      "date": "Sun, 27 Dec 2026 16:57:09 GMT"
     },
     {
-     "titre": "War Against Terrorism to Continue Until Elimination of Last Terrorist: KP Governor - Daily Independent",
-     "source": "Daily Independent",
-     "date": "Sun, 27 Dec 2026 16:52:50 GMT"
+     "titre": "Russia Ukraine War: Russian Attacks Kill 10 and Injure 36 Across Ukraine After Christmas Ceasefire Ends - theopenpress.in",
+     "source": "theopenpress.in",
+     "date": "Sun, 27 Dec 2026 16:46:00 GMT"
     },
     {
      "titre": "Research Flags Oil and Gold Sectors for Crash Risk - Demokratis.co.id",
@@ -53,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.31,
+   "pic_couverture": 1.15,
    "reference": "7 j",
-   "titres_6h": 48,
-   "titres_24h": 82,
-   "escalade": 50,
-   "apaisement": 14,
-   "ton": 0.52,
+   "titres_6h": 42,
+   "titres_24h": 83,
+   "escalade": 49,
+   "apaisement": 15,
+   "ton": 0.51,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Ukrainian Units in Syria Hit Russian Bases as Assad Fell, NYT Says - ClashReport",
+     "titre": "'Russians come and go, the sea stays' — Ukraine’s battle for Odesa's Black Sea coast - The Kyiv Independent",
+     "source": "The Kyiv Independent",
+     "date": "Sun, 27 Dec 2026 18:37:58 GMT"
+    },
+    {
+     "titre": "Netanyahu Civil War Warning Issued by 136 Former Israeli Officials - ClashReport",
      "source": "ClashReport",
-     "date": "Sun, 27 Dec 2026 17:12:00 GMT"
+     "date": "Sun, 27 Dec 2026 18:29:00 GMT"
     },
     {
-     "titre": "Austria's chancellor wants his country, outside NATO and neutral since 1955, ready for potential war between Russia and the EU - Euromaidan Press",
-     "source": "Euromaidan Press",
-     "date": "Sun, 27 Dec 2026 17:10:43 GMT"
+     "titre": "Ukraine War weekend update: Trump’s ceasefire of lies - Asia Times",
+     "source": "Asia Times",
+     "date": "Sun, 27 Dec 2026 18:17:03 GMT"
     },
     {
-     "titre": "Russia War Dead: 300,131 Named Deaths vs. Estimated Toll of 720,000 - ClashReport",
-     "source": "ClashReport",
-     "date": "Sun, 27 Dec 2026 17:02:00 GMT"
-    },
-    {
-     "titre": "Russian Drone Entered Poland Carrying Warhead: Officials - Newsweek",
-     "source": "Newsweek",
-     "date": "Sun, 27 Dec 2026 16:58:00 GMT"
+     "titre": "Ukraine Calls Strike Using Homegrown Ballistic Missiles a Milestone - The New York Times",
+     "source": "The New York Times",
+     "date": "Sun, 27 Dec 2026 18:07:13 GMT"
     }
    ],
    "source": "Google News"
@@ -88,43 +109,90 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 1.21,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 15,
+   "titres_24h": 55,
+   "escalade": 13,
+   "apaisement": 4,
+   "ton": 0.3,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Ukraine warns of 'massive' Russian strikes ahead of New Year truce - RFI",
+     "source": "RFI",
+     "date": "Sun, 27 Dec 2026 17:52:56 GMT"
+    },
+    {
+     "titre": "Hormuz Crisis Toll Hits 32 Seafarers as Oil Spills Spread Near Oman - ClashReport",
+     "source": "ClashReport",
+     "date": "Sun, 27 Dec 2026 17:39:00 GMT"
+    },
+    {
+     "titre": "Russia Faces Prolonged Heating and Water Crisis in Arctic Port City of Dudinka After Major Power Failure - Business Upturn",
+     "source": "Business Upturn",
+     "date": "Sun, 27 Dec 2026 17:13:44 GMT"
+    },
+    {
+     "titre": "Ford to close its last plant in Germany due to high production costs and competition from China - News.by",
+     "source": "News.by",
+     "date": "Sun, 27 Dec 2026 16:37:39 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 0.76,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
+   "titres_6h": 17,
+   "titres_24h": 75,
+   "escalade": 11,
    "apaisement": 0,
-   "ton": 0.0,
+   "ton": 0.3,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "BlackRock Bitcoin ETF Short Interest Surges To All-Time High Of 79.4 Million Shares - Crowdfund Insider",
+     "source": "Crowdfund Insider",
+     "date": "Sun, 27 Dec 2026 18:32:47 GMT"
+    },
+    {
+     "titre": "Taylor Monahan says $285 million Drift hack began with a business relationship - Crypto Briefing",
+     "source": "Crypto Briefing",
+     "date": "Sun, 27 Dec 2026 18:29:35 GMT"
+    },
+    {
+     "titre": "Renowned Crypto Analyst Ansem Expects a Rise in 2 Altcoins: He Explained Why - Bitcoin Sistemi",
+     "source": "Bitcoin Sistemi",
+     "date": "Sun, 27 Dec 2026 18:21:13 GMT"
+    },
+    {
+     "titre": "2027 crypto outlook: Tighter AI regulation and modest Ethereum gains - TOKENPOST",
+     "source": "TOKENPOST",
+     "date": "Sun, 27 Dec 2026 18:00:28 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.67,
+   "pic_couverture": 0.61,
    "reference": "7 j",
-   "titres_6h": 10,
-   "titres_24h": 42,
-   "escalade": 9,
-   "apaisement": 2,
-   "ton": 0.33,
+   "titres_6h": 9,
+   "titres_24h": 39,
+   "escalade": 10,
+   "apaisement": 1,
+   "ton": 0.45,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Cuba fights back through diplomacy, reforms as US sanctions reach peak after 60 years - 巴士的報",
+     "source": "巴士的報",
+     "date": "Sun, 27 Dec 2026 18:28:04 GMT"
+    },
     {
      "titre": "China completes US trade probes but keeps findings under wraps, leaving retaliation on the table - Business Upturn",
      "source": "Business Upturn",
@@ -139,11 +207,6 @@
      "titre": "Washington’s Chip War With China Is Turning Into a Fight With Its Own Allies - Scheer Post",
      "source": "Scheer Post",
      "date": "Sun, 27 Dec 2026 15:20:53 GMT"
-    },
-    {
-     "titre": "China finishes two US trade-barrier probes and withholds the findings - astig.ph",
-     "source": "astig.ph",
-     "date": "Sun, 27 Dec 2026 15:07:39 GMT"
     }
    ],
    "source": "Google News"
@@ -1102,6 +1165,10 @@
    {
     "t": 1798394474524,
     "c6": 0
+   },
+   {
+    "t": 1798397171635,
+    "c6": 15
    }
   ],
   "XAUUSD": [
@@ -2056,6 +2123,10 @@
    {
     "t": 1798394474524,
     "c6": 19
+   },
+   {
+    "t": 1798397171635,
+    "c6": 17
    }
   ],
   "EURUSD": [
@@ -3010,6 +3081,10 @@
    {
     "t": 1798394474524,
     "c6": 48
+   },
+   {
+    "t": 1798397171635,
+    "c6": 42
    }
   ],
   "GER40": [
@@ -3964,6 +4039,10 @@
    {
     "t": 1798394474524,
     "c6": 0
+   },
+   {
+    "t": 1798397171635,
+    "c6": 15
    }
   ],
   "BTCUSD": [
@@ -4918,6 +4997,10 @@
    {
     "t": 1798394474524,
     "c6": 0
+   },
+   {
+    "t": 1798397171635,
+    "c6": 17
    }
   ],
   "AUDUSD": [
@@ -5872,6 +5955,10 @@
    {
     "t": 1798394474524,
     "c6": 10
+   },
+   {
+    "t": 1798397171635,
+    "c6": 9
    }
   ]
  }
