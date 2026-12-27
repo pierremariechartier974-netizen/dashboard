@@ -1,223 +1,93 @@
 {
- "le": 1798404976316,
+ "le": 1798407679026,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.89,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 13,
-   "titres_24h": 49,
-   "escalade": 17,
-   "apaisement": 1,
-   "ton": 0.43,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Naval blockade and IRGC controls choke off vital oil route in Hormuz - Modern Ghana",
-     "source": "Modern Ghana",
-     "date": "Sun, 27 Dec 2026 20:20:00 GMT"
-    },
-    {
-     "titre": "Alternative Routes for Middle East Oil and Gas Due to Hormuz Disruption - EnergyNow",
-     "source": "EnergyNow",
-     "date": "Sun, 27 Dec 2026 18:31:43 GMT"
-    },
-    {
-     "titre": "Iran says 4 'violating' oil tankers explode after hitting mines in Hormuz Strait - The Peninsula Qatar",
-     "source": "The Peninsula Qatar",
-     "date": "Sun, 27 Dec 2026 18:22:30 GMT"
-    },
-    {
-     "titre": "Oil tankers reportedly catch fire in separate incidents near Strait of Hormuz - Tehran Times",
-     "source": "Tehran Times",
-     "date": "Sun, 27 Dec 2026 17:49:03 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.22,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 12,
-   "titres_24h": 55,
-   "escalade": 15,
-   "apaisement": 2,
-   "ton": 0.48,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Bernie Sanders Calls For AI Regulation And Cooperation With China - Talk 650 KSTE",
-     "source": "Talk 650 KSTE",
-     "date": "Sun, 27 Dec 2026 18:17:00 GMT"
-    },
-    {
-     "titre": "Judicial Commission Formed to Probe Placer Gold Contracts; 800 Mining Leases Cancelled: KP Governor - Daily Independent",
-     "source": "Daily Independent",
-     "date": "Sun, 27 Dec 2026 16:57:09 GMT"
-    },
-    {
-     "titre": "War Against Terrorism to Continue Until Elimination of Last Terrorist: KP Governor - Daily Independent",
-     "source": "Daily Independent",
-     "date": "Sun, 27 Dec 2026 16:52:50 GMT"
-    },
-    {
-     "titre": "Russia Ukraine War: Russian Attacks Kill 10 and Injure 36 Across Ukraine After Christmas Ceasefire Ends - theopenpress.in",
-     "source": "theopenpress.in",
-     "date": "Sun, 27 Dec 2026 16:46:00 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.02,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 37,
-   "titres_24h": 85,
-   "escalade": 49,
-   "apaisement": 17,
-   "ton": 0.46,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Putin gushes over ‘chemistry’ with Trump — as questions swirl over Russia sabotage - New York Post",
-     "source": "New York Post",
-     "date": "Sun, 27 Dec 2026 20:25:00 GMT"
-    },
-    {
-     "titre": "Russia attacks Volyn Oblast in western Ukraine, killing 1, injuring 1 - The Kyiv Independent",
-     "source": "The Kyiv Independent",
-     "date": "Sun, 27 Dec 2026 20:08:10 GMT"
-    },
-    {
-     "titre": "Russian attacks kill at least 13 across Ukraine - Al Jazeera",
-     "source": "Al Jazeera",
-     "date": "Sun, 27 Dec 2026 20:03:40 GMT"
-    },
-    {
-     "titre": "Russia and Ukraine exchange strikes as ceasefire ends - SBS",
-     "source": "SBS",
-     "date": "Sun, 27 Dec 2026 19:48:08 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.41,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 5,
-   "titres_24h": 55,
-   "escalade": 14,
-   "apaisement": 4,
-   "ton": 0.37,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Ukraine warns of 'massive' Russian strikes ahead of New Year truce - RFI",
-     "source": "RFI",
-     "date": "Sun, 27 Dec 2026 17:52:56 GMT"
-    },
-    {
-     "titre": "Hormuz Crisis Toll Hits 32 Seafarers as Oil Spills Spread Near Oman - ClashReport",
-     "source": "ClashReport",
-     "date": "Sun, 27 Dec 2026 17:39:00 GMT"
-    },
-    {
-     "titre": "Russia Faces Prolonged Heating and Water Crisis in Arctic Port City of Dudinka After Major Power Failure - Business Upturn",
-     "source": "Business Upturn",
-     "date": "Sun, 27 Dec 2026 17:13:44 GMT"
-    },
-    {
-     "titre": "Ford to close its last plant in Germany due to high production costs and competition from China - News.by",
-     "source": "News.by",
-     "date": "Sun, 27 Dec 2026 16:37:39 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.85,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 19,
-   "titres_24h": 74,
-   "escalade": 8,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
    "apaisement": 0,
-   "ton": 0.2,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "$300 Billion in Tax: China Targets the Wealthy and Crypto Investors - WEEX",
-     "source": "WEEX",
-     "date": "Sun, 27 Dec 2026 20:29:58 GMT"
-    },
-    {
-     "titre": "10x Research: Signals of Recovery Emerge in Bitcoin - Bitcoin Sistemi",
-     "source": "Bitcoin Sistemi",
-     "date": "Sun, 27 Dec 2026 20:20:11 GMT"
-    },
-    {
-     "titre": "AI regulation could drive crypto and open-weight model growth in 2027, Hoffman says - TOKENPOST",
-     "source": "TOKENPOST",
-     "date": "Sun, 27 Dec 2026 19:00:24 GMT"
-    },
-    {
-     "titre": "Bitcoin ETFs see $282 million Christmas Eve rebound while Zcash's fund takes the crown - The Block",
-     "source": "The Block",
-     "date": "Sun, 27 Dec 2026 18:59:19 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.87,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 13,
-   "titres_24h": 39,
-   "escalade": 12,
-   "apaisement": 3,
-   "ton": 0.39,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Will China Hit US With New Tariffs After Trade Probe Verdict? - Yahoo Finance",
-     "source": "Yahoo Finance",
-     "date": "Sun, 27 Dec 2026 19:58:24 GMT"
-    },
-    {
-     "titre": "China warns US against military action in Cuba after sanctions - NewsBytes",
-     "source": "NewsBytes",
-     "date": "Sun, 27 Dec 2026 19:48:46 GMT"
-    },
-    {
-     "titre": "China warns US against attacking Cuba — despite balking at backward, struggling island - New York Post",
-     "source": "New York Post",
-     "date": "Sun, 27 Dec 2026 19:35:00 GMT"
-    },
-    {
-     "titre": "China Urges U.S. to Halt Threats Against Cuba Without Specifying Consequences - CubaHeadlines",
-     "source": "CubaHeadlines",
-     "date": "Sun, 27 Dec 2026 19:03:09 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   }
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797800478687,
-    "c6": 17
-   },
    {
     "t": 1797803169988,
     "c6": 18
@@ -1169,13 +1039,13 @@
    {
     "t": 1798404976316,
     "c6": 13
+   },
+   {
+    "t": 1798407679026,
+    "c6": 0
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797800478687,
-    "c6": 0
-   },
    {
     "t": 1797803169988,
     "c6": 17
@@ -2127,13 +1997,13 @@
    {
     "t": 1798404976316,
     "c6": 12
+   },
+   {
+    "t": 1798407679026,
+    "c6": 0
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797800478687,
-    "c6": 42
-   },
    {
     "t": 1797803169988,
     "c6": 38
@@ -3085,13 +2955,13 @@
    {
     "t": 1798404976316,
     "c6": 37
+   },
+   {
+    "t": 1798407679026,
+    "c6": 0
    }
   ],
   "GER40": [
-   {
-    "t": 1797800478687,
-    "c6": 15
-   },
    {
     "t": 1797803169988,
     "c6": 16
@@ -4043,14 +3913,14 @@
    {
     "t": 1798404976316,
     "c6": 5
+   },
+   {
+    "t": 1798407679026,
+    "c6": 0
    }
   ],
   "BTCUSD": [
    {
-    "t": 1797800478687,
-    "c6": 0
-   },
-   {
     "t": 1797803169988,
     "c6": 18
    },
@@ -5001,14 +4871,14 @@
    {
     "t": 1798404976316,
     "c6": 19
+   },
+   {
+    "t": 1798407679026,
+    "c6": 0
    }
   ],
   "AUDUSD": [
    {
-    "t": 1797800478687,
-    "c6": 9
-   },
-   {
     "t": 1797803169988,
     "c6": 8
    },
@@ -5959,6 +5829,10 @@
    {
     "t": 1798404976316,
     "c6": 13
+   },
+   {
+    "t": 1798407679026,
+    "c6": 0
    }
   ]
  }
