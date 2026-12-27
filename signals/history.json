@@ -5520,7 +5520,7 @@
    "m3": true,
    "m5": true
   },
-  "statut": "ouvert",
+  "statut": "clos",
   "etapes": 0,
   "stop_initial": 1.07204,
   "tp1_pris": false,
@@ -5533,7 +5533,10 @@
    }
   ],
   "stop_courant": 1.07204,
-  "sans_72h": true
+  "sans_72h": true,
+  "issue": "stop",
+  "r": -1,
+  "clos_le": 1798412424499
  },
  {
   "cle": "EURUSD|-1|1.06861",
