@@ -1,37 +1,37 @@
 {
- "le": 1798354580471,
+ "le": 1798357282697,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.32,
+   "pic_couverture": 0.45,
    "reference": "7 j",
-   "titres_6h": 5,
-   "titres_24h": 56,
-   "escalade": 3,
+   "titres_6h": 7,
+   "titres_24h": 57,
+   "escalade": 2,
    "apaisement": 0,
-   "ton": 0.33,
+   "ton": 0.2,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Iran says 2 oil tankers catch fire after striking sea mine near Strait of Hormuz - Anadolu Ajansı",
+     "source": "Anadolu Ajansı",
+     "date": "Sun, 27 Dec 2026 07:30:28 GMT"
+    },
     {
      "titre": "Two Oil Tankers Catch Fire East of Strait of Hormuz - WANA News Agency",
      "source": "WANA News Agency",
      "date": "Sun, 27 Dec 2026 06:48:44 GMT"
     },
     {
-     "titre": "Iran News Today: Strait of Hormuz Tensions Rise as Oil Tanker Incidents Raise Global Concerns - theopenpress.in",
-     "source": "theopenpress.in",
-     "date": "Sun, 27 Dec 2026 05:33:58 GMT"
+     "titre": "Moment When 2 Oil Tankers Catch Fire in Hormuz Strait - اسلام تايمز",
+     "source": "اسلام تايمز",
+     "date": "Sun, 27 Dec 2026 05:16:40 GMT"
     },
     {
      "titre": "Hormuz attacks cause ‘catastrophic’ oil spills - Financial Times",
      "source": "Financial Times",
      "date": "Sun, 27 Dec 2026 05:00:11 GMT"
-    },
-    {
-     "titre": "Two more oil tankers ablaze after hitting mines in Hormuz Strait: IRGC Navy - 巴士的報",
-     "source": "巴士的報",
-     "date": "Sun, 27 Dec 2026 02:21:00 GMT"
     }
    ],
    "source": "Google News"
@@ -39,34 +39,34 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.29,
+   "pic_couverture": 0.58,
    "reference": "7 j",
-   "titres_6h": 3,
-   "titres_24h": 56,
-   "escalade": 6,
+   "titres_6h": 6,
+   "titres_24h": 58,
+   "escalade": 4,
    "apaisement": 0,
-   "ton": 0.4,
+   "ton": 0.31,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "\"A big risk to the ecosystem is geopolitical isolation\" - CTech",
+     "source": "CTech",
+     "date": "Sun, 27 Dec 2026 07:14:00 GMT"
+    },
+    {
+     "titre": "China’s blunt warning to US on Cuba a geopolitical necessity, says Shaun Rein - Open Magazine",
+     "source": "Open Magazine",
+     "date": "Sun, 27 Dec 2026 07:11:25 GMT"
+    },
     {
      "titre": "Lahore Police Arrest Woman Nominated in Case Over 25 Tolas of Gold - UrduPoint",
      "source": "UrduPoint",
      "date": "Sun, 27 Dec 2026 06:30:15 GMT"
     },
     {
-     "titre": "Hezbollah's top military commander targeted in air strike - Hiru News",
-     "source": "Hiru News",
-     "date": "Sun, 27 Dec 2026 03:30:01 GMT"
-    },
-    {
-     "titre": "14 International Rowers Born on New Year’s Day - Row360",
-     "source": "Row360",
-     "date": "Sun, 27 Dec 2026 01:10:15 GMT"
-    },
-    {
-     "titre": "Queen’s Jewel upstages Ex-Gambler to clinch Quaid-e-Azam Gold Cup - Dawn",
-     "source": "Dawn",
-     "date": "Sun, 27 Dec 2026 00:44:58 GMT"
+     "titre": "Tim Marshall: From the Strait of Hormuz to AI, geography remains central to world affairs - Philenews",
+     "source": "Philenews",
+     "date": "Sun, 27 Dec 2026 06:00:00 GMT"
     }
    ],
    "source": "Google News"
@@ -74,29 +74,55 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 0.48,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 18,
+   "titres_24h": 80,
+   "escalade": 33,
+   "apaisement": 17,
+   "ton": 0.42,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Ukraine War, Day 1,767: Zelensky Warns of Russia's \"Massive Attack\" Before New Year's Ceasefire - EA WorldView",
+     "source": "EA WorldView",
+     "date": "Sun, 27 Dec 2026 07:27:30 GMT"
+    },
+    {
+     "titre": "1768 Days of russia-Ukraine War – russian Casualties in Ukraine - Defense Express",
+     "source": "Defense Express",
+     "date": "Sun, 27 Dec 2026 07:23:30 GMT"
+    },
+    {
+     "titre": "Latest news on the war in Ukraine. More air strikes from Moscow: four injured in Zaporizhzhia, a power cut in Dnipro, three killed in the bombing of Sloviansk - Il Sole 24 ORE",
+     "source": "Il Sole 24 ORE",
+     "date": "Sun, 27 Dec 2026 07:03:10 GMT"
+    },
+    {
+     "titre": "Zelenskyy Warns of ‘Massive’ Russian Attack Before New Year Ceasefire as Ukraine Seeks Patriot Missiles - Benzinga",
+     "source": "Benzinga",
+     "date": "Sun, 27 Dec 2026 06:56:47 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 1.16,
+   "pic_couverture": 1.07,
    "reference": "7 j",
-   "titres_6h": 14,
+   "titres_6h": 13,
    "titres_24h": 64,
-   "escalade": 13,
-   "apaisement": 5,
-   "ton": 0.27,
+   "escalade": 11,
+   "apaisement": 3,
+   "ton": 0.31,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Russia's industrial sector has faced its worst demand crisis since 1994 - UA.NEWS",
+     "source": "UA.NEWS",
+     "date": "Sun, 27 Dec 2026 07:10:14 GMT"
+    },
     {
      "titre": "Russia attacked Ukraine with 229 attack UAVs — air defense shot down or suppressed 192 - Українські Національні Новини (УНН)",
      "source": "Українські Національні Новини (УНН)",
@@ -106,11 +132,6 @@
      "titre": "Why Europe's next migration crisis may come from its eastern border - Euronews.com",
      "source": "Euronews.com",
      "date": "Sun, 27 Dec 2026 06:00:54 GMT"
-    },
-    {
-     "titre": "Tim Marshall: From the Strait of Hormuz to AI, geography remains central to world affairs - Philenews",
-     "source": "Philenews",
-     "date": "Sun, 27 Dec 2026 06:00:00 GMT"
     },
     {
      "titre": "From crisis management to energy security: India's oil sector outlook 2027 - Business Standard",
@@ -123,15 +144,20 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.53,
+   "pic_couverture": 0.44,
    "reference": "7 j",
-   "titres_6h": 12,
-   "titres_24h": 95,
-   "escalade": 11,
+   "titres_6h": 10,
+   "titres_24h": 96,
+   "escalade": 9,
    "apaisement": 0,
-   "ton": 0.39,
+   "ton": 0.32,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "SEC, CFTC Write 2026 Crypto Rules as CLARITY Act Stalls in Senate - BigGo Finance",
+     "source": "BigGo Finance",
+     "date": "Sun, 27 Dec 2026 07:05:00 GMT"
+    },
     {
      "titre": "Coinbase Christmas Hack: $800M Rumour, $86M Flagged - shattered.io",
      "source": "shattered.io",
@@ -141,11 +167,6 @@
      "titre": "Inside the year the SEC and CFTC moved without the CLARITY Act - Cryptopolitan",
      "source": "Cryptopolitan",
      "date": "Sun, 27 Dec 2026 06:25:56 GMT"
-    },
-    {
-     "titre": "Curve fixes pool flaws after $55,000 exploit; says other funds are safe - The Cryptonomist",
-     "source": "The Cryptonomist",
-     "date": "Sun, 27 Dec 2026 06:23:49 GMT"
     },
     {
      "titre": "BlackRock’s Bitcoin ETF held 87.8% of overnight trading, below its 91.8% premarket share - The Cryptonomist",
@@ -164,28 +185,28 @@
    "titres_24h": 55,
    "escalade": 15,
    "apaisement": 5,
-   "ton": 0.43,
+   "ton": 0.4,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "China’s blunt warning to US on Cuba a geopolitical necessity, says Shaun Rein - Open Magazine",
+     "source": "Open Magazine",
+     "date": "Sun, 27 Dec 2026 07:11:25 GMT"
+    },
+    {
+     "titre": "Cuba Under Siege: US sanctions reach peak after 60 years - CGTN",
+     "source": "CGTN",
+     "date": "Sun, 27 Dec 2026 07:08:58 GMT"
+    },
     {
      "titre": "Trump made a bold statement about NVIDIA chips. His words caused a stir in the industry - iXBT.games",
      "source": "iXBT.games",
      "date": "Sun, 27 Dec 2026 06:31:00 GMT"
     },
     {
-     "titre": "What Has Trump’s Trade War Ever Done For Us? - Asociación Almendrón",
-     "source": "Asociación Almendrón",
-     "date": "Sun, 27 Dec 2026 05:04:42 GMT"
-    },
-    {
-     "titre": "| China 2026 year-end review: What drove the 6.2% rise in T&A exports? - Fibre2Fashion",
-     "source": "Fibre2Fashion",
-     "date": "Sun, 27 Dec 2026 03:58:56 GMT"
-    },
-    {
-     "titre": "President: Cuba will neither surrender nor be caught off guard - chinadailyhk",
-     "source": "chinadailyhk",
-     "date": "Sun, 27 Dec 2026 03:43:04 GMT"
+     "titre": "Cuba's President Vows 'No Surrender' as US Tensions Rise - Tempo.co English",
+     "source": "Tempo.co English",
+     "date": "Sun, 27 Dec 2026 06:02:25 GMT"
     }
    ],
    "source": "Google News"
@@ -193,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797750101243,
-    "c6": 10
-   },
    {
     "t": 1797752765250,
     "c6": 12
@@ -1148,13 +1165,13 @@
    {
     "t": 1798354580471,
     "c6": 5
+   },
+   {
+    "t": 1798357282697,
+    "c6": 7
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797750101243,
-    "c6": 7
-   },
    {
     "t": 1797752765250,
     "c6": 9
@@ -2106,13 +2123,13 @@
    {
     "t": 1798354580471,
     "c6": 3
+   },
+   {
+    "t": 1798357282697,
+    "c6": 6
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797750101243,
-    "c6": 21
-   },
    {
     "t": 1797752765250,
     "c6": 23
@@ -3064,13 +3081,13 @@
    {
     "t": 1798354580471,
     "c6": 0
+   },
+   {
+    "t": 1798357282697,
+    "c6": 18
    }
   ],
   "GER40": [
-   {
-    "t": 1797750101243,
-    "c6": 8
-   },
    {
     "t": 1797752765250,
     "c6": 9
@@ -4022,14 +4039,14 @@
    {
     "t": 1798354580471,
     "c6": 14
+   },
+   {
+    "t": 1798357282697,
+    "c6": 13
    }
   ],
   "BTCUSD": [
    {
-    "t": 1797750101243,
-    "c6": 15
-   },
-   {
     "t": 1797752765250,
     "c6": 14
    },
@@ -4980,14 +4997,14 @@
    {
     "t": 1798354580471,
     "c6": 12
+   },
+   {
+    "t": 1798357282697,
+    "c6": 10
    }
   ],
   "AUDUSD": [
    {
-    "t": 1797750101243,
-    "c6": 12
-   },
-   {
     "t": 1797752765250,
     "c6": 7
    },
@@ -5937,6 +5954,10 @@
    },
    {
     "t": 1798354580471,
+    "c6": 9
+   },
+   {
+    "t": 1798357282697,
     "c6": 9
    }
   ]
