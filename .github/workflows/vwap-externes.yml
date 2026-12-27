@@ -1,0 +1,51 @@
+name: Backtest VWAP + actifs liés et perpétuels (confluences externes, 2 ans M1)
+on: workflow_dispatch
+permissions: { contents: write, actions: read }
+jobs:
+  e:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { nom: XAUUSD, principal: XAUUSD, actifs: "XAUUSD,XAGUSD,EURUSD,USDJPY,NDX" }
+          - { nom: XAUUSD_OKX, principal: XAUUSD, actifs: "XAUUSD,XAGUSD,EURUSD,USDJPY,NDX", okx: "1" }
+          - { nom: GER40, principal: GER40, actifs: "GER40,ESX50,SPX,NDX" }
+          - { nom: EURUSD, principal: EURUSD, actifs: "EURUSD,GBPUSD,USDJPY,XAUUSD" }
+          - { nom: BTCUSD, principal: BTCUSD, actifs: "BTCUSD,ETHUSD,NDX" }
+          - { nom: BTCUSD_OKX, principal: BTCUSD, actifs: "BTCUSD,ETHUSD,NDX", okx: "1" }
+          - { nom: USDJPY, principal: USDJPY, actifs: "USDJPY,EURUSD,NDX,XAUUSD" }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - env:
+          CTRADER_CLIENT_ID: ${{ secrets.CTRADER_CLIENT_ID }}
+          CTRADER_CLIENT_SECRET: ${{ secrets.CTRADER_CLIENT_SECRET }}
+          CTRADER_ACCESS_TOKEN: ${{ secrets.CTRADER_ACCESS_TOKEN }}
+          CTRADER_REFRESH_TOKEN: ${{ secrets.CTRADER_REFRESH_TOKEN }}
+          JOURS: "730"
+          SANS_SPREAD: ""
+          ACTIFS: ${{ matrix.actifs }}
+        run: sleep $(( ${{ strategy.job-index }} * 40 )); node --max-old-space-size=6500 verif/ct_donnees.js "" /tmp/ct.json
+      - if: matrix.okx == '1'
+        run: node --max-old-space-size=6500 verif/okx_volume.js /tmp/ct.json ${{ matrix.principal }}
+      - run: node --max-old-space-size=6500 verif/vwap_bt.js /tmp/ct.json
+      - env: { PRINCIPAL: "${{ matrix.principal }}" }
+        run: node --max-old-space-size=6500 verif/vwap_externes.js /tmp/ct.json /tmp/vwap.json /tmp/vwap_ext.json && gzip -c /tmp/vwap_ext.json > /tmp/x.json.gz
+      - uses: actions/upload-artifact@v4
+        with: { name: "x-${{ matrix.nom }}", path: /tmp/x.json.gz, retention-days: 7 }
+  rassembler:
+    needs: e
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { path: /tmp/art }
+      - run: |
+          git config user.name scanner-sdo && git config user.email scanner-sdo@users.noreply.github.com
+          tar -C /tmp/art -cf /tmp/art.tar .
+          git checkout -q --orphan vwap-externes && git rm -rq --cached . && cp /tmp/art.tar art.tar
+          git add art.tar && git commit -qm "backtest VWAP confluences externes" && git push -qf origin vwap-externes
