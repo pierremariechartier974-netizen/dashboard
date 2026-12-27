@@ -1,18 +1,23 @@
 {
- "le": 1798338374651,
+ "le": 1798341078882,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.13,
+   "pic_couverture": 0.19,
    "reference": "7 j",
-   "titres_6h": 2,
-   "titres_24h": 62,
+   "titres_6h": 3,
+   "titres_24h": 67,
    "escalade": 5,
    "apaisement": 0,
-   "ton": 0.38,
+   "ton": 0.45,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Two more oil tankers ablaze after hitting mines in Hormuz Strait: IRGC Navy - 巴士的報",
+     "source": "巴士的報",
+     "date": "Sun, 27 Dec 2026 02:21:00 GMT"
+    },
     {
      "titre": "The US naval blockade is strangling Iran's economy, and Tehran's budget assumes zero oil revenue - Fortune",
      "source": "Fortune",
@@ -27,11 +32,6 @@
      "titre": "What happens if Iran closes the Strait of Hormuz? - Latest news from Azerbaijan",
      "source": "Latest news from Azerbaijan",
      "date": "Sat, 26 Dec 2026 20:04:27 GMT"
-    },
-    {
-     "titre": "Middle East Oil Export Resilient Despite Hormuz Disruptions- Goldman - LEADERSHIP Newspapers",
-     "source": "LEADERSHIP Newspapers",
-     "date": "Sat, 26 Dec 2026 19:38:43 GMT"
     }
    ],
    "source": "Google News"
@@ -39,13 +39,13 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.58,
+   "pic_couverture": 0.49,
    "reference": "7 j",
-   "titres_6h": 6,
+   "titres_6h": 5,
    "titres_24h": 59,
-   "escalade": 8,
+   "escalade": 3,
    "apaisement": 2,
-   "ton": 0.32,
+   "ton": 0.07,
    "sens_probable": 0,
    "titres": [
     {
@@ -74,15 +74,25 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.59,
+   "pic_couverture": 0.43,
    "reference": "7 j",
-   "titres_6h": 22,
-   "titres_24h": 85,
-   "escalade": 45,
-   "apaisement": 32,
-   "ton": 0.22,
+   "titres_6h": 16,
+   "titres_24h": 83,
+   "escalade": 37,
+   "apaisement": 28,
+   "ton": 0.18,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Ukraine war briefing: Zelenskyy warns Russia planning ‘massive’ attacks before next ceasefire - The Guardian",
+     "source": "The Guardian",
+     "date": "Sun, 27 Dec 2026 02:53:00 GMT"
+    },
+    {
+     "titre": "Russia resumes strikes against Ukrainian targets after ceasefire expires - chinadailyhk",
+     "source": "chinadailyhk",
+     "date": "Sun, 27 Dec 2026 02:50:44 GMT"
+    },
     {
      "titre": "Russian attacks leave parts of Kyiv without water after Christmas ceasefire ends, mayor says - CBS News",
      "source": "CBS News",
@@ -92,16 +102,6 @@
      "titre": "Russia launches fresh strikes on Ukraine after Christmas ceasefire ends - CBS News",
      "source": "CBS News",
      "date": "Sun, 27 Dec 2026 01:58:00 GMT"
-    },
-    {
-     "titre": "How are Southeast Asians being tricked into fighting for Russia? - South China Morning Post",
-     "source": "South China Morning Post",
-     "date": "Sun, 27 Dec 2026 01:00:09 GMT"
-    },
-    {
-     "titre": "Fresh Attacks Reported As Ukraine-Russia Christmas Ceasefire Expires - SRN News",
-     "source": "SRN News",
-     "date": "Sun, 27 Dec 2026 00:53:23 GMT"
     }
    ],
    "source": "Google News"
@@ -109,15 +109,20 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.92,
+   "pic_couverture": 1.0,
    "reference": "7 j",
-   "titres_6h": 11,
-   "titres_24h": 65,
-   "escalade": 6,
-   "apaisement": 3,
+   "titres_6h": 12,
+   "titres_24h": 66,
+   "escalade": 7,
+   "apaisement": 4,
    "ton": 0.12,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Russian drone crashes in Poland near Ukrainian border, prompting security concerns - Firstpost",
+     "source": "Firstpost",
+     "date": "Sun, 27 Dec 2026 02:53:41 GMT"
+    },
     {
      "titre": "Russia is on the brink of its deepest economic crisis since the 1990s; the war is no longer providing a lifeline - Українські Національні Новини (УНН)",
      "source": "Українські Національні Новини (УНН)",
@@ -132,11 +137,6 @@
      "titre": "Strife continued all over the world this year - The Hans India",
      "source": "The Hans India",
      "date": "Sun, 27 Dec 2026 00:34:00 GMT"
-    },
-    {
-     "titre": "Serbia votes for new president amid political uncertainty after deadly munitions plant blast - Firstpost",
-     "source": "Firstpost",
-     "date": "Sun, 27 Dec 2026 00:28:40 GMT"
     }
    ],
    "source": "Google News"
@@ -144,19 +144,24 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.75,
+   "pic_couverture": 0.62,
    "reference": "7 j",
-   "titres_6h": 17,
-   "titres_24h": 95,
+   "titres_6h": 14,
+   "titres_24h": 96,
    "escalade": 12,
-   "apaisement": 1,
-   "ton": 0.25,
+   "apaisement": 0,
+   "ton": 0.3,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Agencies Accelerated U.S. Crypto Rules in 2026 - Briefs Finance",
-     "source": "Briefs Finance",
-     "date": "Sun, 27 Dec 2026 01:38:00 GMT"
+     "titre": "New Jersey Crypto ATM Ban Reaches Sherrill After Residents Report $17.9 Million In Scam Losses - Shore News Network",
+     "source": "Shore News Network",
+     "date": "Sun, 27 Dec 2026 02:11:30 GMT"
+    },
+    {
+     "titre": "WSJ Uncovers Undisclosed Binance Breaches Before $6.3B Heist - Bitcoin News",
+     "source": "Bitcoin News",
+     "date": "Sun, 27 Dec 2026 02:00:00 GMT"
     },
     {
      "titre": "Crypto exchange Coinbase says hackers stole small amount of corporate cash in cyberattack - The Economic Times",
@@ -164,14 +169,9 @@
      "date": "Sun, 27 Dec 2026 01:04:15 GMT"
     },
     {
-     "titre": "From $10K to $1.33 Million: The Wildest Bitcoin Price Predictions of 2026 - Bitcoin News",
-     "source": "Bitcoin News",
-     "date": "Sat, 26 Dec 2026 23:46:12 GMT"
-    },
-    {
-     "titre": "Is China Coming for the Entire Bitcoin Mining Supply Chain? - CryptoRank",
+     "titre": "VOO vs. QQQ: Which ETF Is Better for 2027? - CryptoRank",
      "source": "CryptoRank",
-     "date": "Sat, 26 Dec 2026 23:45:49 GMT"
+     "date": "Sat, 26 Dec 2026 23:50:35 GMT"
     }
    ],
    "source": "Google News"
@@ -179,13 +179,13 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.6,
+   "pic_couverture": 0.46,
    "reference": "7 j",
-   "titres_6h": 9,
-   "titres_24h": 50,
-   "escalade": 13,
+   "titres_6h": 7,
+   "titres_24h": 53,
+   "escalade": 12,
    "apaisement": 3,
-   "ton": 0.53,
+   "ton": 0.5,
    "sens_probable": 0,
    "titres": [
     {
@@ -214,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797733872947,
-    "c6": 2
-   },
    {
     "t": 1797736570785,
     "c6": 0
@@ -1169,13 +1165,13 @@
    {
     "t": 1798338374651,
     "c6": 2
+   },
+   {
+    "t": 1798341078882,
+    "c6": 3
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797733872947,
-    "c6": 8
-   },
    {
     "t": 1797736570785,
     "c6": 5
@@ -2127,13 +2123,13 @@
    {
     "t": 1798338374651,
     "c6": 6
+   },
+   {
+    "t": 1798341078882,
+    "c6": 5
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797733872947,
-    "c6": 0
-   },
    {
     "t": 1797736570785,
     "c6": 21
@@ -3085,13 +3081,13 @@
    {
     "t": 1798338374651,
     "c6": 22
+   },
+   {
+    "t": 1798341078882,
+    "c6": 16
    }
   ],
   "GER40": [
-   {
-    "t": 1797733872947,
-    "c6": 4
-   },
    {
     "t": 1797736570785,
     "c6": 0
@@ -4043,14 +4039,14 @@
    {
     "t": 1798338374651,
     "c6": 11
+   },
+   {
+    "t": 1798341078882,
+    "c6": 12
    }
   ],
   "BTCUSD": [
    {
-    "t": 1797733872947,
-    "c6": 11
-   },
-   {
     "t": 1797736570785,
     "c6": 0
    },
@@ -5001,14 +4997,14 @@
    {
     "t": 1798338374651,
     "c6": 17
+   },
+   {
+    "t": 1798341078882,
+    "c6": 14
    }
   ],
   "AUDUSD": [
    {
-    "t": 1797733872947,
-    "c6": 6
-   },
-   {
     "t": 1797736570785,
     "c6": 5
    },
@@ -5959,6 +5955,10 @@
    {
     "t": 1798338374651,
     "c6": 9
+   },
+   {
+    "t": 1798341078882,
+    "c6": 7
    }
   ]
  }
