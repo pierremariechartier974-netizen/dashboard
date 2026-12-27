@@ -594,5 +594,16 @@
   "fenetre_h": 24,
   "_note": "21/12 (Pierre) : après un trade avec obstacle, si le prix touche l'obstacle puis revient sur l'entrée d'origine (stop pas touché, ≤ 24 h) → reprise sur Alpine au prix d'entrée, stop d'origine, demi-risque, gestion 1R25 (backtest : or +13,6R / 21, +0,65R par trade, positif les deux années ; entrée Fibonacci 0,618 moins bonne : +7,6R)",
   "_22_12": "22/12 (Pierre) : trade d'origine gardé + reprise à 0,5 % (1 % max sur la même idée) ; pas de reprise si contre-tendance, trade d'origine à risque réduit, risque géopolitique élevé ou annonce forte à moins d'1 h. Backtest or 2 ans : origine + reprise 0,5 % = +13,0 / +3,8 / +5,1 %."
- }
+ },
+ "gestion_reprise": [
+  {
+   "cle": "EURUSD|-1|1.06861",
+   "t": 1798094700000
+  },
+  {
+   "cle": "EURUSD|-1|1.06861",
+   "t": 1798112488551
+  }
+ ],
+ "_gestion_reprise": "27/12 (Pierre) : EUR/USD du 24/12 (Alpine) et ordre limite EUR/USD du 24/12 (Upcomers EUR BTC) gardés avec leur stop et TP, gestion reprise par le scan sans limite de 72 h"
 }

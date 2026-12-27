@@ -130,7 +130,7 @@ function trackSuivi(s) {
   const changed = st > avant || (s.tp1_pris && !s.tp1_annonce) || (s.tp2_pris && !s.tp2_annonce); if (s.tp1_pris) s.tp1_annonce = true; if (s.tp2_pris) s.tp2_annonce = true; s.etapes = st; s.stop_courant = sl;
   const mix = x => { const p1 = s.tp1_pris ? s.tp1_part : 0, p2 = s.tp2_pris ? s.tp2_part : 0; return p1 * (s.tp1_r || 0) + p2 * (s.tp2_r || 0) + (1 - p1 - p2) * x; };
   if (ev) { s.statut = 'clos'; s.issue = ev; s.r = +mix(r).toFixed(2); s.clos_le = now; return { msg: ev === 'stop' ? 'Stop touché' : ev, s }; }
-  if (now - s.t > 72 * 36e5) { const last = B[B.length - 1]; s.statut = 'clos'; s.issue = 'clôturé après 72 h'; s.r = +mix(last ? (last.c - s.entree) * dir / R : 0).toFixed(2); s.clos_le = now; return { msg: 'clôturé après 72 h', s }; }
+  if (!s.sans_72h && now - s.t > 72 * 36e5) { const last = B[B.length - 1]; s.statut = 'clos'; s.issue = 'clôturé après 72 h'; s.r = +mix(last ? (last.c - s.entree) * dir / R : 0).toFixed(2); s.clos_le = now; return { msg: 'clôturé après 72 h', s }; }
   if (changed) { s.nouveau_stop = sl; return { msg, s }; }
   return null;
 }
@@ -592,6 +592,10 @@ async function modeTV() {
   if (fs.existsSync(CF)) for (const f of fs.readdirSync(CF)) { try { const r = JSON.parse(fs.readFileSync(path.join(CF, f), 'utf8')); if (!r.statut) r.statut = 'ouvert'; if (!hist.some(h => h.cle === r.cle && h.t === r.t)) hist.push(r); } catch (e) { } }
   /* 23/12 : les trades « ordre limite » envoyés aux comptes principaux arrivaient sans statut → jamais suivis (ni stop suiveur ni TP sur Alpine / Upcomers). Rattrapage des 72 dernières heures. */
   for (const h of hist) if (!h.statut && h.gestion === 'suivi' && h.limite && now - h.t < 72 * 36e5) { h.statut = 'ouvert'; h.etapes = h.etapes || 0; }
+  /* 27/12 (Pierre) : trades dont la fermeture à 72 h n'a pas pu passer (marché fermé) et qu'il veut garder avec leur stop / TP : gestion reprise, sans limite de 72 h */
+  let GR = []; try { GR = JSON.parse(fs.readFileSync(path.join(DIR, 'rules.json'), 'utf8')).gestion_reprise || []; } catch (e) { }
+  for (const g of GR) for (const h of hist) if (h.cle === g.cle && h.t === g.t && !h.sans_72h) {
+    h.sans_72h = true; if (h.issue === 'clôturé après 72 h') { h.statut = 'ouvert'; delete h.issue; delete h.r; delete h.clos_le; } }
   const toBE = [];
   const moves = [];
   for (const s of hist.filter(x => x.statut === 'ouvert')) { const before = s.etapes || 0; const r = track(s); if (s.gestion === 'suivi') { if ((s.etapes || 0) > before && s.statut === 'ouvert') moves.push(s); } else if (before < 1 && (s.etapes || 0) >= 1 && s.statut === 'ouvert') toBE.push(s); if (r) msgs.push(`${CFG[s.symbole].name} ${s.sens} du ${hm(s.t)} : ${r.msg}${s.statut === 'clos' ? ` (${s.r > 0 ? '+' : ''}${fmt(s.r, 2)} R)` : ''}`); }
