@@ -1,5 +1,5 @@
 {
- "le": 1798343775375,
+ "le": 1798346468978,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
@@ -10,9 +10,14 @@
    "titres_24h": 63,
    "escalade": 4,
    "apaisement": 0,
-   "ton": 0.4,
+   "ton": 0.36,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Iran News Today: Strait of Hormuz Tensions Rise as Oil Tanker Incidents Raise Global Concerns - theopenpress.in",
+     "source": "theopenpress.in",
+     "date": "Sun, 27 Dec 2026 04:17:00 GMT"
+    },
     {
      "titre": "Two more oil tankers ablaze after hitting mines in Hormuz Strait: IRGC Navy - 巴士的報",
      "source": "巴士的報",
@@ -27,11 +32,6 @@
      "titre": "Securing Kuwait’s oil exports: Overseas storage or alternatives beyond Hormuz? - Kuwait Times",
      "source": "Kuwait Times",
      "date": "Sat, 26 Dec 2026 22:23:00 GMT"
-    },
-    {
-     "titre": "What happens if Iran closes the Strait of Hormuz? - Latest news from Azerbaijan",
-     "source": "Latest news from Azerbaijan",
-     "date": "Sat, 26 Dec 2026 20:04:27 GMT"
     }
    ],
    "source": "Google News"
@@ -39,13 +39,13 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.49,
+   "pic_couverture": 0.39,
    "reference": "7 j",
-   "titres_6h": 5,
-   "titres_24h": 59,
+   "titres_6h": 4,
+   "titres_24h": 58,
    "escalade": 4,
-   "apaisement": 1,
-   "ton": 0.2,
+   "apaisement": 2,
+   "ton": 0.13,
    "sens_probable": 0,
    "titres": [
     {
@@ -74,15 +74,20 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.37,
+   "pic_couverture": 0.35,
    "reference": "7 j",
-   "titres_6h": 14,
-   "titres_24h": 82,
-   "escalade": 35,
-   "apaisement": 26,
+   "titres_6h": 13,
+   "titres_24h": 81,
+   "escalade": 31,
+   "apaisement": 23,
    "ton": 0.19,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Dnipro Blackout: Russian Attack Cuts Power, Stops Metro and Trams - ClashReport",
+     "source": "ClashReport",
+     "date": "Sun, 27 Dec 2026 04:31:00 GMT"
+    },
     {
      "titre": "Russia Ukraine War Robots Evacuation - Columbia Missourian",
      "source": "Columbia Missourian",
@@ -92,11 +97,6 @@
      "titre": "Ukraine war briefing: Zelenskyy warns Russia planning ‘massive’ attacks before next ceasefire - The Guardian",
      "source": "The Guardian",
      "date": "Sun, 27 Dec 2026 02:53:00 GMT"
-    },
-    {
-     "titre": "Dec. 26: Storms threaten post-holiday travel, Cuba on alert - NBC News",
-     "source": "NBC News",
-     "date": "Sun, 27 Dec 2026 02:38:26 GMT"
     },
     {
      "titre": "Russian attacks leave parts of Kyiv without water after Christmas ceasefire ends, mayor says - CBS News",
@@ -109,54 +109,33 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 1.0,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 12,
-   "titres_24h": 66,
-   "escalade": 9,
-   "apaisement": 5,
-   "ton": 0.17,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "American drones capable of operating underwater will appear in the Black Sea – Romania prepares large-scale production - Українські Національні Новини (УНН)",
-     "source": "Українські Національні Новини (УНН)",
-     "date": "Sun, 27 Dec 2026 03:16:54 GMT"
-    },
-    {
-     "titre": "Russian drone crashes in Poland near Ukrainian border, prompting security concerns - Firstpost",
-     "source": "Firstpost",
-     "date": "Sun, 27 Dec 2026 02:53:41 GMT"
-    },
-    {
-     "titre": "Russia is on the brink of its deepest economic crisis since the 1990s; the war is no longer providing a lifeline - Українські Національні Новини (УНН)",
-     "source": "Українські Національні Новини (УНН)",
-     "date": "Sun, 27 Dec 2026 02:15:02 GMT"
-    },
-    {
-     "titre": "IDF kills Hezbollah chief of staff in Beirut strikes; worst breach since June ceasefire - Firstpost",
-     "source": "Firstpost",
-     "date": "Sun, 27 Dec 2026 01:54:06 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.53,
+   "pic_couverture": 0.35,
    "reference": "7 j",
-   "titres_6h": 12,
-   "titres_24h": 92,
-   "escalade": 10,
+   "titres_6h": 8,
+   "titres_24h": 96,
+   "escalade": 11,
    "apaisement": 0,
-   "ton": 0.31,
+   "ton": 0.44,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Digital Assets News – Crypto, Stablecoins & Tokenisation - FF News",
-     "source": "FF News",
-     "date": "Sun, 27 Dec 2026 02:48:39 GMT"
+     "titre": "Coinbase confirms Christmas hack after $800M rumours–All we know so far - The Financial Express",
+     "source": "The Financial Express",
+     "date": "Sun, 27 Dec 2026 03:59:58 GMT"
     },
     {
      "titre": "New Jersey Crypto ATM Ban Reaches Sherrill After Residents Report $17.9 Million In Scam Losses - Shore News Network",
@@ -164,14 +143,14 @@
      "date": "Sun, 27 Dec 2026 02:11:30 GMT"
     },
     {
-     "titre": "WSJ Uncovers Undisclosed Binance Breaches Before $6.3B Heist - Bitcoin News",
-     "source": "Bitcoin News",
-     "date": "Sun, 27 Dec 2026 02:00:00 GMT"
-    },
-    {
      "titre": "Crypto exchange Coinbase says hackers stole small amount of corporate cash in cyberattack - The Economic Times",
      "source": "The Economic Times",
      "date": "Sun, 27 Dec 2026 01:04:15 GMT"
+    },
+    {
+     "titre": "Cyberattack hits Coinbase as hackers loot money from cryptocurrency exchange. Details here - The Economic Times",
+     "source": "The Economic Times",
+     "date": "Sat, 26 Dec 2026 23:31:05 GMT"
     }
    ],
    "source": "Google News"
@@ -179,34 +158,34 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.4,
+   "pic_couverture": 0.6,
    "reference": "7 j",
-   "titres_6h": 6,
-   "titres_24h": 52,
-   "escalade": 13,
-   "apaisement": 3,
-   "ton": 0.5,
+   "titres_6h": 9,
+   "titres_24h": 54,
+   "escalade": 14,
+   "apaisement": 5,
+   "ton": 0.39,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "President: Cuba will neither surrender nor be caught off guard - chinadailyhk",
+     "source": "chinadailyhk",
+     "date": "Sun, 27 Dec 2026 03:43:04 GMT"
+    },
+    {
+     "titre": "US Chip Bill Leaves China Two Options: Retaliate and Build Its Own - 巴士的報",
+     "source": "巴士的報",
+     "date": "Sun, 27 Dec 2026 02:07:49 GMT"
+    },
+    {
+     "titre": "U.S. says China trade truce extended to July. Don’t call it chip peace. - Digg",
+     "source": "Digg",
+     "date": "Sun, 27 Dec 2026 01:58:13 GMT"
+    },
     {
      "titre": "Brussels takes China’s dairy tariffs to global trade watchdog - EU Perspectives",
      "source": "EU Perspectives",
      "date": "Sun, 27 Dec 2026 01:40:17 GMT"
-    },
-    {
-     "titre": "China vows to retaliate against US chip export controls - Bangkok Post",
-     "source": "Bangkok Post",
-     "date": "Sat, 26 Dec 2026 23:29:00 GMT"
-    },
-    {
-     "titre": "Editorial | Chinese car ban is US protectionism by another name - South China Morning Post",
-     "source": "South China Morning Post",
-     "date": "Sat, 26 Dec 2026 23:15:07 GMT"
-    },
-    {
-     "titre": "\"Korea, strangled by the U.S. and China, is struggling alone...Need for Korea-Japan Economic Solidarity\" - 뉴스웍스",
-     "source": "뉴스웍스",
-     "date": "Sat, 26 Dec 2026 23:07:06 GMT"
     }
    ],
    "source": "Google News"
@@ -214,10 +193,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797739273265,
-    "c6": 4
-   },
    {
     "t": 1797741964166,
     "c6": 6
@@ -1169,13 +1144,13 @@
    {
     "t": 1798343775375,
     "c6": 3
+   },
+   {
+    "t": 1798346468978,
+    "c6": 3
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797739273265,
-    "c6": 4
-   },
    {
     "t": 1797741964166,
     "c6": 6
@@ -2127,13 +2102,13 @@
    {
     "t": 1798343775375,
     "c6": 5
+   },
+   {
+    "t": 1798346468978,
+    "c6": 4
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797739273265,
-    "c6": 19
-   },
    {
     "t": 1797741964166,
     "c6": 19
@@ -3085,13 +3060,13 @@
    {
     "t": 1798343775375,
     "c6": 14
+   },
+   {
+    "t": 1798346468978,
+    "c6": 13
    }
   ],
   "GER40": [
-   {
-    "t": 1797739273265,
-    "c6": 4
-   },
    {
     "t": 1797741964166,
     "c6": 6
@@ -4043,14 +4018,14 @@
    {
     "t": 1798343775375,
     "c6": 12
+   },
+   {
+    "t": 1798346468978,
+    "c6": 0
    }
   ],
   "BTCUSD": [
    {
-    "t": 1797739273265,
-    "c6": 13
-   },
-   {
     "t": 1797741964166,
     "c6": 17
    },
@@ -5001,14 +4976,14 @@
    {
     "t": 1798343775375,
     "c6": 12
+   },
+   {
+    "t": 1798346468978,
+    "c6": 8
    }
   ],
   "AUDUSD": [
    {
-    "t": 1797739273265,
-    "c6": 6
-   },
-   {
     "t": 1797741964166,
     "c6": 11
    },
@@ -5959,6 +5934,10 @@
    {
     "t": 1798343775375,
     "c6": 6
+   },
+   {
+    "t": 1798346468978,
+    "c6": 9
    }
   ]
  }
