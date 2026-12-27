@@ -1,9 +1,9 @@
 {
- "le": 1798359625340,
+ "le": 1798359925339,
  "fenetre": "kill zone de Londres",
  "setups": true,
  "actifs": {
-  "BTCUSD": "CHoCH M5 trop ancien (plus de 30 min) ; supply Asie touchée, CHoCH M5 pas encore validé"
+  "BTCUSD": "CHoCH M5 trop ancien (plus de 30 min) ; supply H1 touchée, CHoCH M5 pas encore validé"
  },
  "sources": {
   "BTCUSD": "Capital.com",
@@ -13,7 +13,7 @@
  "bougies": {
   "BTCUSD": {
    "source": "Alpine (recalées sur Capital.com)",
-   "ecart": -14
+   "ecart": -13
   },
   "EURUSD": {
    "source": "Alpine (recalées sur Capital.com)",
