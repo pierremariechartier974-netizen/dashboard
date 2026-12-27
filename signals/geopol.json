@@ -1,16 +1,16 @@
 {
- "le": 1798333871250,
+ "le": 1798336617311,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.26,
+   "pic_couverture": 0.19,
    "reference": "7 j",
-   "titres_6h": 4,
-   "titres_24h": 71,
-   "escalade": 6,
+   "titres_6h": 3,
+   "titres_24h": 65,
+   "escalade": 5,
    "apaisement": 0,
-   "ton": 0.43,
+   "ton": 0.38,
    "sens_probable": 0,
    "titres": [
     {
@@ -39,34 +39,34 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.58,
+   "pic_couverture": 0.68,
    "reference": "7 j",
-   "titres_6h": 6,
-   "titres_24h": 60,
+   "titres_6h": 7,
+   "titres_24h": 59,
    "escalade": 8,
-   "apaisement": 3,
-   "ton": 0.24,
+   "apaisement": 2,
+   "ton": 0.32,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "14 International Rowers Born on New Year’s Day - Row360",
+     "source": "Row360",
+     "date": "Sun, 27 Dec 2026 01:10:15 GMT"
+    },
     {
      "titre": "Türkiye Reportedly Moves Khalil al-Hayya to Secure Istanbul Site - ClashReport",
      "source": "ClashReport",
      "date": "Sat, 26 Dec 2026 23:49:07 GMT"
     },
     {
+     "titre": "Mass of warplanes assembles amid US invasion fears - Gold Coast Bulletin",
+     "source": "Gold Coast Bulletin",
+     "date": "Sat, 26 Dec 2026 23:01:14 GMT"
+    },
+    {
      "titre": "The Street Profits face fresh opposition after their WWE return - Wrestling World",
      "source": "Wrestling World",
      "date": "Sat, 26 Dec 2026 23:00:04 GMT"
-    },
-    {
-     "titre": "WEEKLY RECAP: Holiday season begins amid global tensions - Breakingthenews.net",
-     "source": "Breakingthenews.net",
-     "date": "Sat, 26 Dec 2026 22:00:00 GMT"
-    },
-    {
-     "titre": "‘White gold of the desert’: Why camel milk could be going global - ԱՐՑԱԽ ԼՐԱՏՎԱԿԱՆ",
-     "source": "ԱՐՑԱԽ ԼՐԱՏՎԱԿԱՆ",
-     "date": "Sat, 26 Dec 2026 20:43:05 GMT"
     }
    ],
    "source": "Google News"
@@ -74,19 +74,24 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.65,
+   "pic_couverture": 0.59,
    "reference": "7 j",
-   "titres_6h": 24,
-   "titres_24h": 87,
-   "escalade": 52,
-   "apaisement": 35,
-   "ton": 0.27,
+   "titres_6h": 22,
+   "titres_24h": 84,
+   "escalade": 49,
+   "apaisement": 34,
+   "ton": 0.24,
    "sens_probable": 0,
    "titres": [
     {
      "titre": "How are Southeast Asians being tricked into fighting for Russia? - South China Morning Post",
      "source": "South China Morning Post",
      "date": "Sun, 27 Dec 2026 01:00:09 GMT"
+    },
+    {
+     "titre": "Fresh Attacks Reported As Ukraine-Russia Christmas Ceasefire Expires - SRN News",
+     "source": "SRN News",
+     "date": "Sun, 27 Dec 2026 00:53:23 GMT"
     },
     {
      "titre": "Zelensky Says Russia Used North Korean Missiles to Strike Kyiv - ClashReport",
@@ -97,11 +102,6 @@
      "titre": "Russia bombards Ukraine after Christmas cease-fire ends, killing at least 4 and wounding 25 - New York Post",
      "source": "New York Post",
      "date": "Sat, 26 Dec 2026 23:57:00 GMT"
-    },
-    {
-     "titre": "Russian Forces Kill One Person in Kyiv, Ukraine’s Emergency Service Says: 141 outlets compared - NewsCord",
-     "source": "NewsCord",
-     "date": "Sat, 26 Dec 2026 23:37:24 GMT"
     }
    ],
    "source": "Google News"
@@ -109,13 +109,13 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 1.17,
+   "pic_couverture": 0.84,
    "reference": "7 j",
-   "titres_6h": 14,
-   "titres_24h": 66,
-   "escalade": 10,
+   "titres_6h": 10,
+   "titres_24h": 65,
+   "escalade": 7,
    "apaisement": 4,
-   "ton": 0.2,
+   "ton": 0.12,
    "sens_probable": 0,
    "titres": [
     {
@@ -129,14 +129,14 @@
      "date": "Sun, 27 Dec 2026 00:45:00 GMT"
     },
     {
+     "titre": "Strife continued all over the world this year - The Hans India",
+     "source": "The Hans India",
+     "date": "Sun, 27 Dec 2026 00:34:00 GMT"
+    },
+    {
      "titre": "Serbia votes for new president amid political uncertainty after deadly munitions plant blast - Firstpost",
      "source": "Firstpost",
      "date": "Sun, 27 Dec 2026 00:28:40 GMT"
-    },
-    {
-     "titre": "4 dead, including 3 children, in Florida apartment stabbing; suspect hospitalised - Firstpost",
-     "source": "Firstpost",
-     "date": "Sun, 27 Dec 2026 00:09:13 GMT"
     }
    ],
    "source": "Google News"
@@ -144,19 +144,24 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.71,
+   "pic_couverture": 0.66,
    "reference": "7 j",
-   "titres_6h": 16,
+   "titres_6h": 15,
    "titres_24h": 96,
    "escalade": 11,
    "apaisement": 0,
-   "ton": 0.26,
+   "ton": 0.28,
    "sens_probable": 0,
    "titres": [
     {
      "titre": "Crypto exchange Coinbase says hackers stole small amount of corporate cash in cyberattack - The Economic Times",
      "source": "The Economic Times",
      "date": "Sun, 27 Dec 2026 01:04:15 GMT"
+    },
+    {
+     "titre": "VOO vs. QQQ: Which ETF Is Better for 2027? - CryptoRank",
+     "source": "CryptoRank",
+     "date": "Sat, 26 Dec 2026 23:50:35 GMT"
     },
     {
      "titre": "Cyberattack hits Coinbase as hackers loot money from cryptocurrency exchange. Details here - The Economic Times",
@@ -167,11 +172,6 @@
      "titre": "China Drafts Rules to Extend Crypto Mining Ban Across Rig and Pool Supply Chain - PrimeXBT",
      "source": "PrimeXBT",
      "date": "Sat, 26 Dec 2026 23:01:51 GMT"
-    },
-    {
-     "titre": "Bitcoin ETF short interest hits record high, raising questions about a bottom - Crypto Briefing",
-     "source": "Crypto Briefing",
-     "date": "Sat, 26 Dec 2026 22:56:53 GMT"
     }
    ],
    "source": "Google News"
@@ -179,13 +179,13 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.53,
+   "pic_couverture": 0.66,
    "reference": "7 j",
-   "titres_6h": 8,
-   "titres_24h": 48,
+   "titres_6h": 10,
+   "titres_24h": 49,
    "escalade": 13,
-   "apaisement": 2,
-   "ton": 0.65,
+   "apaisement": 3,
+   "ton": 0.53,
    "sens_probable": 0,
    "titres": [
     {
@@ -214,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797731253880,
-    "c6": 3
-   },
    {
     "t": 1797733872947,
     "c6": 2
@@ -1165,13 +1161,13 @@
    {
     "t": 1798333871250,
     "c6": 4
+   },
+   {
+    "t": 1798336617311,
+    "c6": 3
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797731253880,
-    "c6": 7
-   },
    {
     "t": 1797733872947,
     "c6": 8
@@ -2119,13 +2115,13 @@
    {
     "t": 1798333871250,
     "c6": 6
+   },
+   {
+    "t": 1798336617311,
+    "c6": 7
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797731253880,
-    "c6": 31
-   },
    {
     "t": 1797733872947,
     "c6": 0
@@ -3073,13 +3069,13 @@
    {
     "t": 1798333871250,
     "c6": 24
+   },
+   {
+    "t": 1798336617311,
+    "c6": 22
    }
   ],
   "GER40": [
-   {
-    "t": 1797731253880,
-    "c6": 6
-   },
    {
     "t": 1797733872947,
     "c6": 4
@@ -4027,14 +4023,14 @@
    {
     "t": 1798333871250,
     "c6": 14
+   },
+   {
+    "t": 1798336617311,
+    "c6": 10
    }
   ],
   "BTCUSD": [
    {
-    "t": 1797731253880,
-    "c6": 10
-   },
-   {
     "t": 1797733872947,
     "c6": 11
    },
@@ -4981,14 +4977,14 @@
    {
     "t": 1798333871250,
     "c6": 16
+   },
+   {
+    "t": 1798336617311,
+    "c6": 15
    }
   ],
   "AUDUSD": [
    {
-    "t": 1797731253880,
-    "c6": 7
-   },
-   {
     "t": 1797733872947,
     "c6": 6
    },
@@ -5935,6 +5931,10 @@
    {
     "t": 1798333871250,
     "c6": 8
+   },
+   {
+    "t": 1798336617311,
+    "c6": 10
    }
   ]
  }
