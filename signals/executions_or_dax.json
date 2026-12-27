@@ -210,7 +210,8 @@
    "prime": 0,
    "nuits": 0,
    "frais_nuit": 0
-  }
+  },
+  "ferme": true
  },
  {
   "cle": "GER40|1|26369.9",
@@ -240,6 +241,8 @@
   "notes": [
    "stop élargi de 26352.7 à 25927.2 (distance minimale imposée par Capital.com), taille réduite pour rester à 1 %",
    "position TP1 non ouverte (POST /api/v1/positions : 400 error.invalid.stoploss.maxvalue: 25926.8), tout suit les cibles"
-  ]
+  ],
+  "stop_actuel": 26352.7,
+  "be": 1798379441562
  }
 ]
