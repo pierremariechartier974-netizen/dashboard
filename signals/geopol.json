@@ -1,43 +1,113 @@
 {
- "le": 1798381879903,
+ "le": 1798384579552,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 1.48,
+   "pic_couverture": 1.49,
    "reference": "7 j",
    "titres_6h": 22,
-   "titres_24h": 49,
-   "escalade": 14,
+   "titres_24h": 47,
+   "escalade": 15,
    "apaisement": 0,
-   "ton": 0.5,
+   "ton": 0.45,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Caribbean countries enforce US oil blockade of Cuba - Tomorrow's Affairs",
-     "source": "Tomorrow's Affairs",
-     "date": "Sun, 27 Dec 2026 13:50:16 GMT"
+     "titre": "Iran Says Four ‘Violating’ Oil Tankers Explode After Hitting Mines In Hormuz Strait - Ommcom News",
+     "source": "Ommcom News",
+     "date": "Sun, 27 Dec 2026 15:14:17 GMT"
     },
     {
-     "titre": "How did Iran maintain its oil exports in the face of the US blockade? - Vietnam.vn",
-     "source": "Vietnam.vn",
-     "date": "Sun, 27 Dec 2026 13:41:58 GMT"
+     "titre": "Sailors killed and oil spills mount as Iran war engulfs Hormuz - Al Jazeera",
+     "source": "Al Jazeera",
+     "date": "Sun, 27 Dec 2026 15:10:46 GMT"
     },
     {
-     "titre": "US military buildup near Cuba raises fears of an attack - DW.com",
-     "source": "DW.com",
-     "date": "Sun, 27 Dec 2026 13:04:13 GMT"
+     "titre": "Iran raises defence spending to nearly 13 percent of public budget - Middle East Online",
+     "source": "Middle East Online",
+     "date": "Sun, 27 Dec 2026 14:54:06 GMT"
     },
     {
-     "titre": "Two Oil Tankers Catch Fire East of Strait of Hormuz - WANA News Agency",
-     "source": "WANA News Agency",
-     "date": "Sun, 27 Dec 2026 12:42:31 GMT"
+     "titre": "Four oil tankers struck by naval mines near Strait of Hormuz: Iran - Türkiye Today",
+     "source": "Türkiye Today",
+     "date": "Sun, 27 Dec 2026 14:35:21 GMT"
     }
    ],
    "source": "Google News"
   },
   "XAUUSD": {
    "nom": "Or",
+   "niveau": "normal",
+   "pic_couverture": 1.39,
+   "reference": "7 j",
+   "titres_6h": 14,
+   "titres_24h": 60,
+   "escalade": 12,
+   "apaisement": 2,
+   "ton": 0.36,
+   "sens_probable": 0,
+   "titres": [
+    {
+     "titre": "Ethiopia calls for immediate ceasefire in Eastern Sudan - War in Sudan - World - Ahram Online",
+     "source": "Ahram Online",
+     "date": "Sun, 27 Dec 2026 15:09:38 GMT"
+    },
+    {
+     "titre": "Next Week on U&Yesterday: From Historic Railways to Automotive Gold Rushes - TV Mix",
+     "source": "TV Mix",
+     "date": "Sun, 27 Dec 2026 14:12:07 GMT"
+    },
+    {
+     "titre": "The Good, the Bad, and the Ugly - The Spectator Australia",
+     "source": "The Spectator Australia",
+     "date": "Sun, 27 Dec 2026 14:02:11 GMT"
+    },
+    {
+     "titre": "From ‘anti-China’ to ‘anti-war’: A Bollywood film caught in India-China geopolitical complexity - The Star",
+     "source": "The Star",
+     "date": "Sun, 27 Dec 2026 13:44:00 GMT"
+    }
+   ],
+   "source": "Google News"
+  },
+  "EURUSD": {
+   "nom": "EUR/USD",
+   "niveau": "normal",
+   "pic_couverture": 1.22,
+   "reference": "7 j",
+   "titres_6h": 45,
+   "titres_24h": 87,
+   "escalade": 49,
+   "apaisement": 15,
+   "ton": 0.51,
+   "sens_probable": 0,
+   "titres": [
+    {
+     "titre": "Kremlin’s war against Ukraine spills across Nato borders - Financial Times",
+     "source": "Financial Times",
+     "date": "Sun, 27 Dec 2026 15:08:39 GMT"
+    },
+    {
+     "titre": "Russia Ukraine War - WV News",
+     "source": "WV News",
+     "date": "Sun, 27 Dec 2026 14:38:39 GMT"
+    },
+    {
+     "titre": "Too soon to blame Russia for blast: Serbia's presidential frontrunner - Reuters",
+     "source": "Reuters",
+     "date": "Sun, 27 Dec 2026 14:37:39 GMT"
+    },
+    {
+     "titre": "Zelensky says Ukraine has launched ballistic missile attack on Russia - The Independent",
+     "source": "The Independent",
+     "date": "Sun, 27 Dec 2026 14:35:00 GMT"
+    }
+   ],
+   "source": "Google News"
+  },
+  "GER40": {
+   "nom": "DAX",
    "niveau": "normal",
    "pic_couverture": 0.0,
    "reference": "7 j",
@@ -50,86 +120,16 @@
    "titres": [],
    "source": "Google News"
   },
-  "EURUSD": {
-   "nom": "EUR/USD",
-   "niveau": "normal",
-   "pic_couverture": 1.14,
-   "reference": "7 j",
-   "titres_6h": 42,
-   "titres_24h": 87,
-   "escalade": 48,
-   "apaisement": 15,
-   "ton": 0.53,
-   "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Zelensky reveals war time first with ballistic missile breakthrough - Newsweek",
-     "source": "Newsweek",
-     "date": "Sun, 27 Dec 2026 14:26:00 GMT"
-    },
-    {
-     "titre": "Putin says Russia ready to restore ties with Europe, expresses trust in Trump - Türkiye Today",
-     "source": "Türkiye Today",
-     "date": "Sun, 27 Dec 2026 14:07:20 GMT"
-    },
-    {
-     "titre": "Flamingo, Neptune, Sapsan, FP-7: Ukraine Confirms Unprecedented Combined Missile Strike on Russia - UNITED24 Media",
-     "source": "UNITED24 Media",
-     "date": "Sun, 27 Dec 2026 13:44:58 GMT"
-    },
-    {
-     "titre": "Burnham vows to step up drive to unlock frozen Russian assets for Ukraine - www.dukagjini.com",
-     "source": "www.dukagjini.com",
-     "date": "Sun, 27 Dec 2026 13:22:18 GMT"
-    }
-   ],
-   "source": "Google News"
-  },
-  "GER40": {
-   "nom": "DAX",
-   "niveau": "normal",
-   "pic_couverture": 1.55,
-   "reference": "7 j",
-   "titres_6h": 19,
-   "titres_24h": 57,
-   "escalade": 15,
-   "apaisement": 6,
-   "ton": 0.27,
-   "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Zelensky reveals war time first with ballistic missile breakthrough - Newsweek",
-     "source": "Newsweek",
-     "date": "Sun, 27 Dec 2026 14:26:00 GMT"
-    },
-    {
-     "titre": "Zelensky Slams Kyiv's Bus Shortages as Russian Strikes Leave 3 Regions Without Utilities - Kyiv Post",
-     "source": "Kyiv Post",
-     "date": "Sun, 27 Dec 2026 14:19:22 GMT"
-    },
-    {
-     "titre": "Yemen War Pushes Families and Businesses Deeper Into Debt - Limapagi",
-     "source": "Limapagi",
-     "date": "Sun, 27 Dec 2026 13:16:25 GMT"
-    },
-    {
-     "titre": "Gaza hospitals face power crisis as generators fail, ministry appeals for supplies - Business Upturn",
-     "source": "Business Upturn",
-     "date": "Sun, 27 Dec 2026 13:12:21 GMT"
-    }
-   ],
-   "source": "Google News"
-  },
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.79,
+   "pic_couverture": 0.75,
    "reference": "7 j",
-   "titres_6h": 18,
-   "titres_24h": 84,
+   "titres_6h": 17,
+   "titres_24h": 83,
    "escalade": 11,
    "apaisement": 0,
-   "ton": 0.29,
+   "ton": 0.3,
    "sens_probable": 0,
    "titres": [
     {
@@ -143,14 +143,14 @@
      "date": "Sun, 27 Dec 2026 13:01:00 GMT"
     },
     {
-     "titre": "Bitcoin Was A Smoother Ride Than Chip Stocks For Nearly Half Of 2026 — But Chips Made The Money - Stocktwits",
-     "source": "Stocktwits",
-     "date": "Sun, 27 Dec 2026 12:09:15 GMT"
-    },
-    {
      "titre": "Gold vs Bitcoin: Which asset performs better during economic uncertainty? - www.equiti.com",
      "source": "www.equiti.com",
      "date": "Sun, 27 Dec 2026 12:08:57 GMT"
+    },
+    {
+     "titre": "Bitcoin Was A Smoother Ride Than Chip Stocks For Nearly Half Of 2026 — But Chips Made The Money - Stocktwits",
+     "source": "Stocktwits",
+     "date": "Sun, 27 Dec 2026 12:06:00 GMT"
     }
    ],
    "source": "Google News"
@@ -161,12 +161,17 @@
    "pic_couverture": 0.67,
    "reference": "7 j",
    "titres_6h": 10,
-   "titres_24h": 43,
+   "titres_24h": 44,
    "escalade": 7,
    "apaisement": 2,
-   "ton": 0.29,
+   "ton": 0.28,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "China Completes Two US Trade Barrier Investigations - Limapagi",
+     "source": "Limapagi",
+     "date": "Sun, 27 Dec 2026 14:56:13 GMT"
+    },
     {
      "titre": "China completes US trade probes as American farmers face uncertainty over 2027 exports - AgroLatam",
      "source": "AgroLatam",
@@ -181,11 +186,6 @@
      "titre": "Why does China back Cuba? Solar parks, rice aid and a fight with Washington over sanctions - Nacionale",
      "source": "Nacionale",
      "date": "Sun, 27 Dec 2026 12:34:42 GMT"
-    },
-    {
-     "titre": "The week in sanctions: Santillan receives record seven-year ban - Inside The Games",
-     "source": "Inside The Games",
-     "date": "Sun, 27 Dec 2026 12:00:48 GMT"
     }
    ],
    "source": "Google News"
@@ -193,10 +193,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797778875347,
-    "c6": 26
-   },
    {
     "t": 1797781574869,
     "c6": 19
@@ -1144,13 +1140,13 @@
    {
     "t": 1798381879903,
     "c6": 22
+   },
+   {
+    "t": 1798384579552,
+    "c6": 22
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797778875347,
-    "c6": 15
-   },
    {
     "t": 1797781574869,
     "c6": 0
@@ -2098,13 +2094,13 @@
    {
     "t": 1798381879903,
     "c6": 0
+   },
+   {
+    "t": 1798384579552,
+    "c6": 14
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797778875347,
-    "c6": 0
-   },
    {
     "t": 1797781574869,
     "c6": 40
@@ -3052,13 +3048,13 @@
    {
     "t": 1798381879903,
     "c6": 42
+   },
+   {
+    "t": 1798384579552,
+    "c6": 45
    }
   ],
   "GER40": [
-   {
-    "t": 1797778875347,
-    "c6": 9
-   },
    {
     "t": 1797781574869,
     "c6": 0
@@ -4006,14 +4002,14 @@
    {
     "t": 1798381879903,
     "c6": 19
+   },
+   {
+    "t": 1798384579552,
+    "c6": 0
    }
   ],
   "BTCUSD": [
    {
-    "t": 1797778875347,
-    "c6": 18
-   },
-   {
     "t": 1797781574869,
     "c6": 20
    },
@@ -4960,14 +4956,14 @@
    {
     "t": 1798381879903,
     "c6": 18
+   },
+   {
+    "t": 1798384579552,
+    "c6": 17
    }
   ],
   "AUDUSD": [
    {
-    "t": 1797778875347,
-    "c6": 0
-   },
-   {
     "t": 1797781574869,
     "c6": 17
    },
@@ -5913,6 +5909,10 @@
    },
    {
     "t": 1798381879903,
+    "c6": 10
+   },
+   {
+    "t": 1798384579552,
     "c6": 10
    }
   ]
