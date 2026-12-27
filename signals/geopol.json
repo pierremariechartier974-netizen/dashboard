@@ -1,22 +1,27 @@
 {
- "le": 1798365680033,
+ "le": 1798368394579,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.58,
+   "pic_couverture": 0.78,
    "reference": "7 j",
-   "titres_6h": 9,
-   "titres_24h": 52,
-   "escalade": 4,
+   "titres_6h": 12,
+   "titres_24h": 47,
+   "escalade": 6,
    "apaisement": 0,
-   "ton": 0.29,
+   "ton": 0.35,
    "sens_probable": 0,
    "titres": [
     {
+     "titre": "Hormuz Ship Attacks Hit Record as Iraq Group Claims Kuwait Strike - bsinews.id",
+     "source": "bsinews.id",
+     "date": "Sun, 27 Dec 2026 10:13:41 GMT"
+    },
+    {
      "titre": "Two Oil Tankers Explode Near Strait of Hormuz - WANA News Agency",
      "source": "WANA News Agency",
-     "date": "Sun, 27 Dec 2026 09:58:56 GMT"
+     "date": "Sun, 27 Dec 2026 09:58:50 GMT"
     },
     {
      "titre": "Hormuz mines: Iran claims more tankers hit, with no independent confirmation - Oil & Gas Middle East",
@@ -24,14 +29,9 @@
      "date": "Sun, 27 Dec 2026 09:15:00 GMT"
     },
     {
-     "titre": "Iran says two oil tankers catch fire after striking sea mine near Strait of Hormuz - The Express Tribune",
-     "source": "The Express Tribune",
-     "date": "Sun, 27 Dec 2026 09:00:00 GMT"
-    },
-    {
-     "titre": "EXPLAINED | Trump Is Threatening to Attack Cuba. So Why Have American Exports to Cuba Doubled? - Open Magazine",
-     "source": "Open Magazine",
-     "date": "Sun, 27 Dec 2026 07:38:41 GMT"
+     "titre": "Cuba president Miguel Diaz-Canel rules out surrender amid US tanker buildup and oil blockade - The News International",
+     "source": "The News International",
+     "date": "Sun, 27 Dec 2026 09:01:00 GMT"
     }
    ],
    "source": "Google News"
@@ -39,15 +39,25 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.07,
+   "pic_couverture": 1.27,
    "reference": "7 j",
-   "titres_6h": 11,
-   "titres_24h": 59,
+   "titres_6h": 13,
+   "titres_24h": 58,
    "escalade": 7,
    "apaisement": 0,
-   "ton": 0.41,
+   "ton": 0.37,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Milei claims Trump could help Argentina take Falkland Islands - Jefferson City News Tribune",
+     "source": "Jefferson City News Tribune",
+     "date": "Sun, 27 Dec 2026 10:00:00 GMT"
+    },
+    {
+     "titre": "Drone that crashed in southeastern Poland was likely Russian, Polish minister says - Audacy",
+     "source": "Audacy",
+     "date": "Sun, 27 Dec 2026 09:50:00 GMT"
+    },
     {
      "titre": "From ‘anti-China’ to ‘anti-war’: A Bollywood film caught in India-China geopolitical complexity - The Straits Times",
      "source": "The Straits Times",
@@ -57,16 +67,6 @@
      "titre": "Trump’s 50% Canada auto tariff deadline nears without a written order - JournalArta",
      "source": "JournalArta",
      "date": "Sun, 27 Dec 2026 08:58:01 GMT"
-    },
-    {
-     "titre": "Russia’s War Dead In Ukraine: It’s Not Entirely What You Think It Is - Radio Free Europe/Radio Liberty",
-     "source": "Radio Free Europe/Radio Liberty",
-     "date": "Sun, 27 Dec 2026 08:20:27 GMT"
-    },
-    {
-     "titre": "Sunken treasure of HMS Victory could be recovered after nearly 300 years - Ammon News",
-     "source": "Ammon News",
-     "date": "Sun, 27 Dec 2026 08:05:51 GMT"
     }
    ],
    "source": "Google News"
@@ -74,27 +74,48 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 0.75,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 28,
+   "titres_24h": 84,
+   "escalade": 38,
+   "apaisement": 16,
+   "ton": 0.52,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Russia is stockpiling missiles for a new massive strike on Ukraine: Zelenskyy reveals the enemy's plans - www.unian.info",
+     "source": "www.unian.info",
+     "date": "Sun, 27 Dec 2026 10:36:00 GMT"
+    },
+    {
+     "titre": "Belarus Puts Security Forces on High Alert and Deploys Troops Near Ukraine - UNITED24 Media",
+     "source": "UNITED24 Media",
+     "date": "Sun, 27 Dec 2026 10:29:18 GMT"
+    },
+    {
+     "titre": "Zelenskyy says 4 killed, 12 injured in Russian strikes on Ukraine - Anadolu Ajansı",
+     "source": "Anadolu Ajansı",
+     "date": "Sun, 27 Dec 2026 10:22:33 GMT"
+    },
+    {
+     "titre": "Missile War Monitor: Russia cuts power to 50,000 Zaporizhzhia homes in a raid two-thirds flown by jet drones - IntelliNews",
+     "source": "IntelliNews",
+     "date": "Sun, 27 Dec 2026 10:13:52 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 1.24,
+   "pic_couverture": 1.15,
    "reference": "7 j",
-   "titres_6h": 15,
-   "titres_24h": 64,
-   "escalade": 14,
-   "apaisement": 4,
-   "ton": 0.32,
+   "titres_6h": 14,
+   "titres_24h": 62,
+   "escalade": 13,
+   "apaisement": 5,
+   "ton": 0.28,
    "sens_probable": 0,
    "titres": [
     {
@@ -123,15 +144,20 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.66,
+   "pic_couverture": 0.75,
    "reference": "7 j",
-   "titres_6h": 15,
-   "titres_24h": 93,
+   "titres_6h": 17,
+   "titres_24h": 84,
    "escalade": 12,
    "apaisement": 0,
-   "ton": 0.36,
+   "ton": 0.4,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Bitcoin 2026 Sees Major Drop and Shifts in ETF Activity - NewzTodays",
+     "source": "NewzTodays",
+     "date": "Sun, 27 Dec 2026 09:45:54 GMT"
+    },
     {
      "titre": "Coinbase Christmas Day hack: Crypto exchange says hackers exploited platform bug to steal corporate funds - CNBC TV18 - LinkedIn",
      "source": "LinkedIn",
@@ -146,11 +172,6 @@
      "titre": "Bitcoin Briefly Tops $50,000 in Thin Holiday Trading, Then Slips - Altcoin Buzz",
      "source": "Altcoin Buzz",
      "date": "Sun, 27 Dec 2026 09:23:13 GMT"
-    },
-    {
-     "titre": "Crypto market week 52: winners and losers of the week - CryptoTicker.io",
-     "source": "CryptoTicker.io",
-     "date": "Sun, 27 Dec 2026 08:16:50 GMT"
     }
    ],
    "source": "Google News"
@@ -158,15 +179,25 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.6,
+   "pic_couverture": 0.67,
    "reference": "7 j",
-   "titres_6h": 9,
-   "titres_24h": 54,
-   "escalade": 10,
+   "titres_6h": 10,
+   "titres_24h": 52,
+   "escalade": 9,
    "apaisement": 2,
-   "ton": 0.38,
+   "ton": 0.35,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "China completes US trade barrier probes, holds back findings - The Mighty 790 KFGO",
+     "source": "The Mighty 790 KFGO",
+     "date": "Sun, 27 Dec 2026 10:26:46 GMT"
+    },
+    {
+     "titre": "China-U.S. trade truce extension reflects 'economic incentive' to avoid escalation: expert - 巴士的報",
+     "source": "巴士的報",
+     "date": "Sun, 27 Dec 2026 10:18:09 GMT"
+    },
     {
      "titre": "Would China defend Cuba against a US strike? What Beijing has said, and what it hasn't - Nacionale",
      "source": "Nacionale",
@@ -176,16 +207,6 @@
      "titre": "China's AI Use Soars 10,000-Fold in Three Years - 매일경제",
      "source": "매일경제",
      "date": "Sun, 27 Dec 2026 08:12:27 GMT"
-    },
-    {
-     "titre": "Five major challenges for the global economy in 2027 - vijesti.me",
-     "source": "vijesti.me",
-     "date": "Sun, 27 Dec 2026 07:49:52 GMT"
-    },
-    {
-     "titre": "China’s blunt warning to US on Cuba a geopolitical necessity, says Shaun Rein - Open Magazine",
-     "source": "Open Magazine",
-     "date": "Sun, 27 Dec 2026 07:11:25 GMT"
     }
    ],
    "source": "Google News"
@@ -193,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797761172886,
-    "c6": 23
-   },
    {
     "t": 1797763868484,
     "c6": 25
@@ -1148,13 +1165,13 @@
    {
     "t": 1798365680033,
     "c6": 9
+   },
+   {
+    "t": 1798368394579,
+    "c6": 12
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797761172886,
-    "c6": 13
-   },
    {
     "t": 1797763868484,
     "c6": 13
@@ -2106,13 +2123,13 @@
    {
     "t": 1798365680033,
     "c6": 11
+   },
+   {
+    "t": 1798368394579,
+    "c6": 13
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797761172886,
-    "c6": 32
-   },
    {
     "t": 1797763868484,
     "c6": 37
@@ -3064,13 +3081,13 @@
    {
     "t": 1798365680033,
     "c6": 0
+   },
+   {
+    "t": 1798368394579,
+    "c6": 28
    }
   ],
   "GER40": [
-   {
-    "t": 1797761172886,
-    "c6": 0
-   },
    {
     "t": 1797763868484,
     "c6": 9
@@ -4022,14 +4039,14 @@
    {
     "t": 1798365680033,
     "c6": 15
+   },
+   {
+    "t": 1798368394579,
+    "c6": 14
    }
   ],
   "BTCUSD": [
    {
-    "t": 1797761172886,
-    "c6": 15
-   },
-   {
     "t": 1797763868484,
     "c6": 13
    },
@@ -4980,14 +4997,14 @@
    {
     "t": 1798365680033,
     "c6": 15
+   },
+   {
+    "t": 1798368394579,
+    "c6": 17
    }
   ],
   "AUDUSD": [
    {
-    "t": 1797761172886,
-    "c6": 9
-   },
-   {
     "t": 1797763868484,
     "c6": 14
    },
@@ -5938,6 +5955,10 @@
    {
     "t": 1798365680033,
     "c6": 9
+   },
+   {
+    "t": 1798368394579,
+    "c6": 10
    }
   ]
  }
