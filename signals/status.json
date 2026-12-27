@@ -1,9 +1,9 @@
 {
- "le": 1798390224355,
+ "le": 1798390523719,
  "fenetre": "session de New York",
  "setups": true,
  "actifs": {
-  "BTCUSD": "aucune demand touchée ; setup vente écarté par les règles apprises : pas de : Zone dans l'OTE Fibonacci 61,8–78,6 %"
+  "BTCUSD": "aucune demand touchée ; CHoCH M5 trop ancien (plus de 30 min)"
  },
  "sources": {
   "BTCUSD": "Capital.com",
@@ -12,7 +12,7 @@
  "bougies": {
   "BTCUSD": {
    "source": "Alpine (recalées sur Capital.com)",
-   "ecart": -7
+   "ecart": -8
   },
   "EURUSD": {
    "source": "Alpine (recalées sur Capital.com)",
