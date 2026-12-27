@@ -2,53 +2,6 @@
  "ouverts": [
   {
    "reprise": false,
-   "id": "XAUUSD|1|3619.14|1798134624578",
-   "symbole": "XAUUSD",
-   "epic": "GOLD",
-   "sens": "ACHAT",
-   "dir": 1,
-   "t": 1798134660632,
-   "e": 3628.76,
-   "sl": 3554.0389999999998,
-   "stop": 3554.0389999999998,
-   "R": 74.72100000000046,
-   "cibles": [
-    3822.36
-   ],
-   "k": 0,
-   "gestion": "normale",
-   "be": false,
-   "maxFav": 0.15216605773477096,
-   "fin": 1798393860632,
-   "jambes": [
-    {
-     "nom": "TP1",
-     "taille": 0.82,
-     "tp": 3778.23,
-     "dealId": "00000000-7ce7-39db-04a5-24780055311e",
-     "niveau": 3628.76,
-     "garanti": true
-    },
-    {
-     "nom": "reste",
-     "taille": 2.46,
-     "tp": 3822.36,
-     "dealId": "00000000-7ce7-3a08-04a5-24780055311e",
-     "niveau": 3628.78,
-     "garanti": true
-    }
-   ],
-   "risque": 245.34,
-   "zone": [
-    3619.14,
-    3630.08
-   ],
-   "raisons": [
-    "contre EMA200 H1"
-   ]
-  },
-  {
-   "reprise": false,
    "id": "BTCUSD|1|48939|1798378824234",
    "symbole": "BTCUSD",
    "epic": "BTCUSD",
