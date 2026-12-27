@@ -12,7 +12,7 @@ const pause = ms => new Promise(r => setTimeout(r, ms));
   try {
     const LISTE = (process.env.ACTIFS || '').split(',').filter(Boolean);
     /* actifs hors liste Alpine du bot (backtest uniquement) : noms possibles côté cTrader */
-    const EXTRA = { NAS100: ['NAS100', 'US100', 'USTEC', 'NDX100', 'USTECH'], US30: ['US30', 'DJ30', 'WS30', 'DOW30'], GBPUSD: ['GBPUSD'], USDJPY: ['USDJPY'], XAGUSD: ['XAGUSD', 'SILVER'], ETHUSD: ['ETHUSD', 'ETH/USD'], SPX500: ['US500', 'SPX500', 'SP500'], AUDUSD: ['AUDUSD'], NDX: ['NDXUSD', 'NAS100', 'USTEC'], SPX: ['SPXUSD', 'US500', 'SPX500'], ESX50: ['ESXEUR', 'EU50', 'STOXX50'] }; /* 27/12 : noms Alpine des indices de confluence */
+    const EXTRA = { NAS100: ['NAS100', 'US100', 'USTEC', 'NDX100', 'USTECH'], US30: ['US30', 'DJ30', 'WS30', 'DOW30'], GBPUSD: ['GBPUSD'], USDJPY: ['USDJPY'], XAGUSD: ['XAGUSD', 'SILVER'], ETHUSD: ['ETHUSD', 'ETH/USD'], SPX500: ['US500', 'SPX500', 'SP500'], AUDUSD: ['AUDUSD'], NDX: ['NDXUSD', 'NAS100', 'USTEC'], SPX: ['SPXUSD', 'US500', 'SPX500'], ESX50: ['ESXEUR', 'EU50', 'STOXX50'], SAP: ['SAPG', 'SAPGn', 'SAP'], SIEMENS: ['SIEGn', 'SIEG'], ALLIANZ: ['ALVG', 'ALVGn'], NVIDIA: ['NVDA'], APPLE: ['AAPL'], MICROSOFT: ['MSFT'], STRATEGY: ['MSTR'], COINBASE: ['COIN'], NEWMONT: ['NEM'], BARRICK: ['GOLD'] }; /* 27/12 : noms Alpine des indices de confluence */
     for (const k of (LISTE.length ? LISTE : A.actifs)) {
       const noms = (A.symboles && A.symboles[k]) || CONF.symboles[k] || EXTRA[k] || [k], s = await CT.findSymbol(c, compte, noms);
       if (!s) { console.error(k, 'introuvable'); continue; }

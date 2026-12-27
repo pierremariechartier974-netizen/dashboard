@@ -1,0 +1,49 @@
+name: Backtest VWAP + grosses actions des indices (Upcomers) comme confluence
+on: workflow_dispatch
+permissions: { contents: write, actions: read }
+jobs:
+  e:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { nom: GER40, principal: GER40, alpine: "GER40,NDX", actions: "SAP,SIEMENS,ALLIANZ,NVIDIA" }
+          - { nom: XAUUSD, principal: XAUUSD, alpine: "XAUUSD", actions: "NEWMONT,BARRICK,NVIDIA" }
+          - { nom: BTCUSD, principal: BTCUSD, alpine: "BTCUSD,NDX", actions: "STRATEGY,COINBASE,NVIDIA" }
+          - { nom: NDX, principal: NDX, alpine: "NDX", actions: "NVIDIA,APPLE,MICROSOFT" }
+    env:
+      CTRADER_CLIENT_ID: ${{ secrets.CTRADER_CLIENT_ID }}
+      CTRADER_CLIENT_SECRET: ${{ secrets.CTRADER_CLIENT_SECRET }}
+      CTRADER_ACCESS_TOKEN: ${{ secrets.CTRADER_ACCESS_TOKEN }}
+      CTRADER_REFRESH_TOKEN: ${{ secrets.CTRADER_REFRESH_TOKEN }}
+      JOURS: "730"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - env: { ACTIFS: "${{ matrix.alpine }}" }
+        run: sleep $(( ${{ strategy.job-index }} * 45 )); node --max-old-space-size=6500 verif/ct_donnees.js "" /tmp/ct.json
+      - run: node --max-old-space-size=6500 verif/vwap_bt.js /tmp/ct.json
+      - env: { ACTIFS: "${{ matrix.actions }}", SANS_SPREAD: "1" }
+        run: node --max-old-space-size=6500 verif/ct_donnees.js 50002093 /tmp/ct2.json
+      - run: |
+          node --max-old-space-size=6500 -e "const fs=require('fs'),a=JSON.parse(fs.readFileSync('/tmp/ct.json')),b=JSON.parse(fs.readFileSync('/tmp/ct2.json'));for(const [k,v] of Object.entries(b.symboles)){a.symboles[k]=v;console.log(k,v.m1.length,'bougies')}fs.writeFileSync('/tmp/ct.json',JSON.stringify(a))"
+      - env: { PRINCIPAL: "${{ matrix.principal }}" }
+        run: node --max-old-space-size=6500 verif/vwap_externes.js /tmp/ct.json /tmp/vwap.json /tmp/vwap_ext.json && gzip -c /tmp/vwap_ext.json > /tmp/x.json.gz
+      - uses: actions/upload-artifact@v4
+        with: { name: "a-${{ matrix.nom }}", path: /tmp/x.json.gz, retention-days: 7 }
+  rassembler:
+    needs: e
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { path: /tmp/art }
+      - run: |
+          git config user.name scanner-sdo && git config user.email scanner-sdo@users.noreply.github.com
+          tar -C /tmp/art -cf /tmp/art.tar .
+          git checkout -q --orphan vwap-actions && git rm -rq --cached . && cp /tmp/art.tar art.tar
+          git add art.tar && git commit -qm "backtest VWAP actions" && git push -qf origin vwap-actions
