@@ -1,37 +1,37 @@
 {
- "le": 1798384579552,
+ "le": 1798387268708,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 1.49,
+   "pic_couverture": 1.63,
    "reference": "7 j",
-   "titres_6h": 22,
-   "titres_24h": 47,
-   "escalade": 15,
-   "apaisement": 0,
-   "ton": 0.45,
+   "titres_6h": 24,
+   "titres_24h": 51,
+   "escalade": 16,
+   "apaisement": 1,
+   "ton": 0.41,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "How Greek shipowners sold 127 tankers for $3.7B and reshaped EU sanctions policy - Bankingnews",
+     "source": "Bankingnews",
+     "date": "Sun, 27 Dec 2026 15:47:01 GMT"
+    },
+    {
+     "titre": "Sailors killed and oil spills mount as Iran war engulfs Hormuz - Al Jazeera",
+     "source": "Al Jazeera",
+     "date": "Sun, 27 Dec 2026 15:25:10 GMT"
+    },
     {
      "titre": "Iran Says Four ‘Violating’ Oil Tankers Explode After Hitting Mines In Hormuz Strait - Ommcom News",
      "source": "Ommcom News",
      "date": "Sun, 27 Dec 2026 15:14:17 GMT"
     },
     {
-     "titre": "Sailors killed and oil spills mount as Iran war engulfs Hormuz - Al Jazeera",
-     "source": "Al Jazeera",
-     "date": "Sun, 27 Dec 2026 15:10:46 GMT"
-    },
-    {
      "titre": "Iran raises defence spending to nearly 13 percent of public budget - Middle East Online",
      "source": "Middle East Online",
      "date": "Sun, 27 Dec 2026 14:54:06 GMT"
-    },
-    {
-     "titre": "Four oil tankers struck by naval mines near Strait of Hormuz: Iran - Türkiye Today",
-     "source": "Türkiye Today",
-     "date": "Sun, 27 Dec 2026 14:35:21 GMT"
     }
    ],
    "source": "Google News"
@@ -39,69 +39,48 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.39,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 14,
-   "titres_24h": 60,
-   "escalade": 12,
-   "apaisement": 2,
-   "ton": 0.36,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Ethiopia calls for immediate ceasefire in Eastern Sudan - War in Sudan - World - Ahram Online",
-     "source": "Ahram Online",
-     "date": "Sun, 27 Dec 2026 15:09:38 GMT"
-    },
-    {
-     "titre": "Next Week on U&Yesterday: From Historic Railways to Automotive Gold Rushes - TV Mix",
-     "source": "TV Mix",
-     "date": "Sun, 27 Dec 2026 14:12:07 GMT"
-    },
-    {
-     "titre": "The Good, the Bad, and the Ugly - The Spectator Australia",
-     "source": "The Spectator Australia",
-     "date": "Sun, 27 Dec 2026 14:02:11 GMT"
-    },
-    {
-     "titre": "From ‘anti-China’ to ‘anti-war’: A Bollywood film caught in India-China geopolitical complexity - The Star",
-     "source": "The Star",
-     "date": "Sun, 27 Dec 2026 13:44:00 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.22,
+   "pic_couverture": 1.23,
    "reference": "7 j",
    "titres_6h": 45,
-   "titres_24h": 87,
-   "escalade": 49,
-   "apaisement": 15,
+   "titres_24h": 86,
+   "escalade": 45,
+   "apaisement": 12,
    "ton": 0.51,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Kremlin’s war against Ukraine spills across Nato borders - Financial Times",
-     "source": "Financial Times",
-     "date": "Sun, 27 Dec 2026 15:08:39 GMT"
+     "titre": "Ukraine: The Colors of War - The Media Line",
+     "source": "The Media Line",
+     "date": "Sun, 27 Dec 2026 15:48:10 GMT"
     },
     {
-     "titre": "Russia Ukraine War - WV News",
-     "source": "WV News",
-     "date": "Sun, 27 Dec 2026 14:38:39 GMT"
+     "titre": "Russian Foreign Ministry makes new demand to Trump administration regarding Ukraine - ukranews",
+     "source": "ukranews",
+     "date": "Sun, 27 Dec 2026 15:43:32 GMT"
     },
     {
-     "titre": "Too soon to blame Russia for blast: Serbia's presidential frontrunner - Reuters",
-     "source": "Reuters",
-     "date": "Sun, 27 Dec 2026 14:37:39 GMT"
+     "titre": "Russian Missile Shot Down Over Finland, Then Transport Plane Violates Airspace - 조선일보",
+     "source": "조선일보",
+     "date": "Sun, 27 Dec 2026 15:43:14 GMT"
     },
     {
-     "titre": "Zelensky says Ukraine has launched ballistic missile attack on Russia - The Independent",
-     "source": "The Independent",
-     "date": "Sun, 27 Dec 2026 14:35:00 GMT"
+     "titre": "Russia resumes strikes on Ukraine after Christmas ceasefire - Modern Ghana",
+     "source": "Modern Ghana",
+     "date": "Sun, 27 Dec 2026 15:40:00 GMT"
     }
    ],
    "source": "Google News"
@@ -123,15 +102,20 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.75,
+   "pic_couverture": 0.53,
    "reference": "7 j",
-   "titres_6h": 17,
+   "titres_6h": 12,
    "titres_24h": 83,
-   "escalade": 11,
+   "escalade": 10,
    "apaisement": 0,
-   "ton": 0.3,
+   "ton": 0.29,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "North Korean hackers breached Binance staff in $400M FaceStealer campaign: report - Crypto News",
+     "source": "Crypto News",
+     "date": "Sun, 27 Dec 2026 13:45:39 GMT"
+    },
     {
      "titre": "Why Grayscale’s Bitcoin ETFs showed premiums above 2% on Christmas Eve - CryptoSlate",
      "source": "CryptoSlate",
@@ -146,11 +130,6 @@
      "titre": "Gold vs Bitcoin: Which asset performs better during economic uncertainty? - www.equiti.com",
      "source": "www.equiti.com",
      "date": "Sun, 27 Dec 2026 12:08:57 GMT"
-    },
-    {
-     "titre": "Bitcoin Was A Smoother Ride Than Chip Stocks For Nearly Half Of 2026 — But Chips Made The Money - Stocktwits",
-     "source": "Stocktwits",
-     "date": "Sun, 27 Dec 2026 12:06:00 GMT"
     }
    ],
    "source": "Google News"
@@ -158,34 +137,34 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.67,
+   "pic_couverture": 0.61,
    "reference": "7 j",
-   "titres_6h": 10,
-   "titres_24h": 44,
-   "escalade": 7,
+   "titres_6h": 9,
+   "titres_24h": 42,
+   "escalade": 8,
    "apaisement": 2,
-   "ton": 0.28,
+   "ton": 0.35,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "China Completes Two US Trade Barrier Investigations - Limapagi",
-     "source": "Limapagi",
-     "date": "Sun, 27 Dec 2026 14:56:13 GMT"
+     "titre": "China completes US trade probes but keeps findings under wraps, leaving retaliation on the table - Business Upturn",
+     "source": "Business Upturn",
+     "date": "Sun, 27 Dec 2026 15:53:17 GMT"
     },
     {
-     "titre": "China completes US trade probes as American farmers face uncertainty over 2027 exports - AgroLatam",
-     "source": "AgroLatam",
-     "date": "Sun, 27 Dec 2026 12:48:58 GMT"
+     "titre": "EU Challenges China’s 11.7% Dairy Duties At WTO - Retail News Asia",
+     "source": "Retail News Asia",
+     "date": "Sun, 27 Dec 2026 15:33:55 GMT"
     },
     {
-     "titre": "Why China is holding back findings from US trade investigations - Latest news from Azerbaijan",
-     "source": "Latest news from Azerbaijan",
-     "date": "Sun, 27 Dec 2026 12:45:53 GMT"
+     "titre": "Washington’s Chip War With China Is Turning Into a Fight With Its Own Allies - Scheer Post",
+     "source": "Scheer Post",
+     "date": "Sun, 27 Dec 2026 15:20:53 GMT"
     },
     {
-     "titre": "Why does China back Cuba? Solar parks, rice aid and a fight with Washington over sanctions - Nacionale",
-     "source": "Nacionale",
-     "date": "Sun, 27 Dec 2026 12:34:42 GMT"
+     "titre": "China finishes two US trade-barrier probes and withholds the findings - astig.ph",
+     "source": "astig.ph",
+     "date": "Sun, 27 Dec 2026 15:07:39 GMT"
     }
    ],
    "source": "Google News"
@@ -193,10 +172,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797781574869,
-    "c6": 19
-   },
    {
     "t": 1797784269922,
     "c6": 20
@@ -1144,13 +1119,13 @@
    {
     "t": 1798384579552,
     "c6": 22
+   },
+   {
+    "t": 1798387268708,
+    "c6": 24
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797781574869,
-    "c6": 0
-   },
    {
     "t": 1797784269922,
     "c6": 15
@@ -2098,13 +2073,13 @@
    {
     "t": 1798384579552,
     "c6": 14
+   },
+   {
+    "t": 1798387268708,
+    "c6": 0
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797781574869,
-    "c6": 40
-   },
    {
     "t": 1797784269922,
     "c6": 47
@@ -3052,13 +3027,13 @@
    {
     "t": 1798384579552,
     "c6": 45
+   },
+   {
+    "t": 1798387268708,
+    "c6": 45
    }
   ],
   "GER40": [
-   {
-    "t": 1797781574869,
-    "c6": 0
-   },
    {
     "t": 1797784269922,
     "c6": 15
@@ -4006,14 +3981,14 @@
    {
     "t": 1798384579552,
     "c6": 0
+   },
+   {
+    "t": 1798387268708,
+    "c6": 0
    }
   ],
   "BTCUSD": [
    {
-    "t": 1797781574869,
-    "c6": 20
-   },
-   {
     "t": 1797784269922,
     "c6": 22
    },
@@ -4960,14 +4935,14 @@
    {
     "t": 1798384579552,
     "c6": 17
+   },
+   {
+    "t": 1798387268708,
+    "c6": 12
    }
   ],
   "AUDUSD": [
    {
-    "t": 1797781574869,
-    "c6": 17
-   },
-   {
     "t": 1797784269922,
     "c6": 0
    },
@@ -5914,6 +5889,10 @@
    {
     "t": 1798384579552,
     "c6": 10
+   },
+   {
+    "t": 1798387268708,
+    "c6": 9
    }
   ]
  }
