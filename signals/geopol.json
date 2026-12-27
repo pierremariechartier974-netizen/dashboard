@@ -1,18 +1,23 @@
 {
- "le": 1798389097070,
+ "le": 1798391770363,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 1.57,
+   "pic_couverture": 1.37,
    "reference": "7 j",
-   "titres_6h": 23,
-   "titres_24h": 51,
-   "escalade": 18,
-   "apaisement": 0,
-   "ton": 0.5,
+   "titres_6h": 20,
+   "titres_24h": 52,
+   "escalade": 15,
+   "apaisement": 1,
+   "ton": 0.38,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "IRGC claims 2 more oil tankers exploded after striking naval mines near Strait of Hormuz - News On AIR",
+     "source": "News On AIR",
+     "date": "Sun, 27 Dec 2026 17:05:09 GMT"
+    },
     {
      "titre": "Sailors Killed as Oil Spills Rise in Hormuz - Oz Arab Media",
      "source": "Oz Arab Media",
@@ -22,11 +27,6 @@
      "titre": "How Greek shipowners sold 127 tankers for $3.7B and reshaped EU sanctions policy - Bankingnews",
      "source": "Bankingnews",
      "date": "Sun, 27 Dec 2026 15:47:01 GMT"
-    },
-    {
-     "titre": "Nicholls eyeing swift return with Minella Yoga after Kempton strike - Kilburn Times",
-     "source": "Kilburn Times",
-     "date": "Sun, 27 Dec 2026 15:31:55 GMT"
     },
     {
      "titre": "Sailors killed and oil spills mount as Iran war engulfs Hormuz - Al Jazeera",
@@ -39,34 +39,34 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.69,
+   "pic_couverture": 1.78,
    "reference": "7 j",
-   "titres_6h": 17,
-   "titres_24h": 60,
-   "escalade": 15,
+   "titres_6h": 18,
+   "titres_24h": 61,
+   "escalade": 16,
    "apaisement": 2,
-   "ton": 0.42,
+   "ton": 0.41,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "3 Defense Stocks Retail Investors Are Researching As Geopolitical Risk Returns - Simply Wall St",
-     "source": "Simply Wall St",
-     "date": "Sun, 27 Dec 2026 16:10:55 GMT"
+     "titre": "Judicial Commission Formed to Probe Placer Gold Contracts; 800 Mining Leases Cancelled: KP Governor - www.dailyindependent.com.pk",
+     "source": "www.dailyindependent.com.pk",
+     "date": "Sun, 27 Dec 2026 16:57:09 GMT"
     },
     {
-     "titre": "How Greek shipowners sold 127 tankers for $3.7B and reshaped EU sanctions policy - Bankingnews",
-     "source": "Bankingnews",
-     "date": "Sun, 27 Dec 2026 15:47:01 GMT"
+     "titre": "War Against Terrorism to Continue Until Elimination of Last Terrorist: KP Governor - Daily Independent",
+     "source": "Daily Independent",
+     "date": "Sun, 27 Dec 2026 16:52:50 GMT"
     },
     {
-     "titre": "It transported troops, medical supplies and more thorough the Cuban Missile Crisis. Now it lies at the bottom of the Atlantic Ocean visited by sharks - BBC Wildlife Magazine",
-     "source": "BBC Wildlife Magazine",
-     "date": "Sun, 27 Dec 2026 15:41:22 GMT"
+     "titre": "Iran Rejects Transfer of Enriched Uranium Stockpile Abroad - bsinews.id",
+     "source": "bsinews.id",
+     "date": "Sun, 27 Dec 2026 16:36:56 GMT"
     },
     {
-     "titre": "Ethiopia calls for immediate ceasefire in Eastern Sudan - War in Sudan - World - Ahram Online",
-     "source": "Ahram Online",
-     "date": "Sun, 27 Dec 2026 15:09:22 GMT"
+     "titre": "Iran Nuclear Chief Vows to Continue Atomic Activities - bsinews.id",
+     "source": "bsinews.id",
+     "date": "Sun, 27 Dec 2026 16:36:12 GMT"
     }
    ],
    "source": "Google News"
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.23,
+   "pic_couverture": 1.29,
    "reference": "7 j",
-   "titres_6h": 45,
-   "titres_24h": 84,
-   "escalade": 45,
-   "apaisement": 13,
-   "ton": 0.5,
+   "titres_6h": 47,
+   "titres_24h": 81,
+   "escalade": 49,
+   "apaisement": 15,
+   "ton": 0.52,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Russia Renews Nationwide Attacks After Christmas Ceasefire, Killing Civilians, Including Pregnant Woman - UNITED24 Media",
-     "source": "UNITED24 Media",
-     "date": "Sun, 27 Dec 2026 16:17:57 GMT"
+     "titre": "APTOPIX Russia Ukraine War - Goshen News",
+     "source": "Goshen News",
+     "date": "Sun, 27 Dec 2026 17:14:00 GMT"
     },
     {
-     "titre": "Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions - News-Press NOW",
-     "source": "News-Press NOW",
-     "date": "Sun, 27 Dec 2026 16:00:44 GMT"
+     "titre": "Austria's chancellor wants his country, outside NATO and neutral since 1955, ready for potential war between Russia and the EU - Euromaidan Press",
+     "source": "Euromaidan Press",
+     "date": "Sun, 27 Dec 2026 17:10:43 GMT"
     },
     {
-     "titre": "Ukraine: The Colors of War - The Media Line",
-     "source": "The Media Line",
-     "date": "Sun, 27 Dec 2026 15:48:10 GMT"
+     "titre": "Russia War Dead: 300,131 Named Deaths vs. Estimated Toll of 720,000 - ClashReport",
+     "source": "ClashReport",
+     "date": "Sun, 27 Dec 2026 17:02:00 GMT"
     },
     {
-     "titre": "Russia resumes strikes on Ukraine after Christmas ceasefire - Modern Ghana",
-     "source": "Modern Ghana",
-     "date": "Sun, 27 Dec 2026 15:40:00 GMT"
+     "titre": "Russian Drone Entered Poland Carrying Warhead: Officials - Newsweek",
+     "source": "Newsweek",
+     "date": "Sun, 27 Dec 2026 16:58:00 GMT"
     }
    ],
    "source": "Google News"
@@ -109,15 +109,36 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 1.29,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 16,
+   "titres_24h": 59,
+   "escalade": 14,
+   "apaisement": 4,
+   "ton": 0.29,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Russia Faces Prolonged Heating and Water Crisis in Arctic Port City of Dudinka After Major Power Failure - Business Upturn",
+     "source": "Business Upturn",
+     "date": "Sun, 27 Dec 2026 17:13:44 GMT"
+    },
+    {
+     "titre": "How Greek shipowners sold 127 tankers for $3.7B and reshaped EU sanctions policy - Bankingnews",
+     "source": "Bankingnews",
+     "date": "Sun, 27 Dec 2026 15:47:01 GMT"
+    },
+    {
+     "titre": "Russia Faces a Shoplifting Crisis as Food Tops the List of Stolen Goods - UNITED24 Media",
+     "source": "UNITED24 Media",
+     "date": "Sun, 27 Dec 2026 14:31:34 GMT"
+    },
+    {
+     "titre": "Zelensky reveals war time first with ballistic missile breakthrough - Newsweek",
+     "source": "Newsweek",
+     "date": "Sun, 27 Dec 2026 14:26:00 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "BTCUSD": {
@@ -126,31 +147,31 @@
    "pic_couverture": 0.71,
    "reference": "7 j",
    "titres_6h": 16,
-   "titres_24h": 82,
-   "escalade": 10,
+   "titres_24h": 80,
+   "escalade": 11,
    "apaisement": 0,
-   "ton": 0.27,
+   "ton": 0.26,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Open-weight AI and crypto could converge as regulation tightens in 2027 - www.tokenpost.com",
+     "source": "www.tokenpost.com",
+     "date": "Sun, 27 Dec 2026 17:00:22 GMT"
+    },
     {
      "titre": "Narrative of the Year 2026: The Crypto Ideas That Grabbed Investors and Markets - Bitcoin News",
      "source": "Bitcoin News",
      "date": "Sun, 27 Dec 2026 16:13:52 GMT"
     },
     {
+     "titre": "Crypto Billionaires Ranked: CZ, Ripple's Brad Garlinghouse and Chris Larsen, XRP ETF Inflows - YouTube - Howl.link",
+     "source": "Howl.link",
+     "date": "Sun, 27 Dec 2026 16:11:33 GMT"
+    },
+    {
      "titre": "Bitcoin Rises 7.74% in a Week, Market Enters New Week with Extreme Fear: Here's the Key Data - Bitcoin Sistemi",
      "source": "Bitcoin Sistemi",
      "date": "Sun, 27 Dec 2026 15:46:18 GMT"
-    },
-    {
-     "titre": "Bitcoin ETFs Struggle to Attract Investors Amid Market Selloff - Coinfomania",
-     "source": "Coinfomania",
-     "date": "Sun, 27 Dec 2026 15:45:16 GMT"
-    },
-    {
-     "titre": "Crypto ETFs: Bitcoin and Ethereum shed $9.27B while XRP and Solana hold firm - Cointribune",
-     "source": "Cointribune",
-     "date": "Sun, 27 Dec 2026 15:05:00 GMT"
     }
    ],
    "source": "Google News"
@@ -158,13 +179,13 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.81,
+   "pic_couverture": 0.74,
    "reference": "7 j",
-   "titres_6h": 12,
+   "titres_6h": 11,
    "titres_24h": 42,
-   "escalade": 10,
+   "escalade": 9,
    "apaisement": 2,
-   "ton": 0.38,
+   "ton": 0.33,
    "sens_probable": 0,
    "titres": [
     {
@@ -1144,6 +1165,10 @@
    {
     "t": 1798389097070,
     "c6": 23
+   },
+   {
+    "t": 1798391770363,
+    "c6": 20
    }
   ],
   "XAUUSD": [
@@ -2098,6 +2123,10 @@
    {
     "t": 1798389097070,
     "c6": 17
+   },
+   {
+    "t": 1798391770363,
+    "c6": 18
    }
   ],
   "EURUSD": [
@@ -3052,6 +3081,10 @@
    {
     "t": 1798389097070,
     "c6": 45
+   },
+   {
+    "t": 1798391770363,
+    "c6": 47
    }
   ],
   "GER40": [
@@ -4006,6 +4039,10 @@
    {
     "t": 1798389097070,
     "c6": 0
+   },
+   {
+    "t": 1798391770363,
+    "c6": 16
    }
   ],
   "BTCUSD": [
@@ -4959,6 +4996,10 @@
    },
    {
     "t": 1798389097070,
+    "c6": 16
+   },
+   {
+    "t": 1798391770363,
     "c6": 16
    }
   ],
@@ -5914,6 +5955,10 @@
    {
     "t": 1798389097070,
     "c6": 12
+   },
+   {
+    "t": 1798391770363,
+    "c6": 11
    }
   ]
  }
