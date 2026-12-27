@@ -1,56 +1,40 @@
 {
- "le": 1798391770363,
+ "le": 1798394474524,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 1.37,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 20,
-   "titres_24h": 52,
-   "escalade": 15,
-   "apaisement": 1,
-   "ton": 0.38,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "IRGC claims 2 more oil tankers exploded after striking naval mines near Strait of Hormuz - News On AIR",
-     "source": "News On AIR",
-     "date": "Sun, 27 Dec 2026 17:05:09 GMT"
-    },
-    {
-     "titre": "Sailors Killed as Oil Spills Rise in Hormuz - Oz Arab Media",
-     "source": "Oz Arab Media",
-     "date": "Sun, 27 Dec 2026 16:30:20 GMT"
-    },
-    {
-     "titre": "How Greek shipowners sold 127 tankers for $3.7B and reshaped EU sanctions policy - Bankingnews",
-     "source": "Bankingnews",
-     "date": "Sun, 27 Dec 2026 15:47:01 GMT"
-    },
-    {
-     "titre": "Sailors killed and oil spills mount as Iran war engulfs Hormuz - Al Jazeera",
-     "source": "Al Jazeera",
-     "date": "Sun, 27 Dec 2026 15:25:10 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "XAUUSD": {
    "nom": "Or",
-   "niveau": "normal",
-   "pic_couverture": 1.78,
+   "niveau": "élevé",
+   "pic_couverture": 1.9,
    "reference": "7 j",
-   "titres_6h": 18,
-   "titres_24h": 61,
-   "escalade": 16,
+   "titres_6h": 19,
+   "titres_24h": 60,
+   "escalade": 14,
    "apaisement": 2,
-   "ton": 0.41,
-   "sens_probable": 0,
+   "ton": 0.34,
+   "sens_probable": 1,
    "titres": [
     {
-     "titre": "Judicial Commission Formed to Probe Placer Gold Contracts; 800 Mining Leases Cancelled: KP Governor - www.dailyindependent.com.pk",
-     "source": "www.dailyindependent.com.pk",
+     "titre": "Russian figure skating legend Tarasova dies at 79 - France 24",
+     "source": "France 24",
+     "date": "Sun, 27 Dec 2026 17:55:41 GMT"
+    },
+    {
+     "titre": "Judicial Commission Formed to Probe Placer Gold Contracts; 800 Mining Leases Cancelled: KP Governor - Daily Independent",
+     "source": "Daily Independent",
      "date": "Sun, 27 Dec 2026 16:57:09 GMT"
     },
     {
@@ -59,14 +43,9 @@
      "date": "Sun, 27 Dec 2026 16:52:50 GMT"
     },
     {
-     "titre": "Iran Rejects Transfer of Enriched Uranium Stockpile Abroad - bsinews.id",
-     "source": "bsinews.id",
-     "date": "Sun, 27 Dec 2026 16:36:56 GMT"
-    },
-    {
-     "titre": "Iran Nuclear Chief Vows to Continue Atomic Activities - bsinews.id",
-     "source": "bsinews.id",
-     "date": "Sun, 27 Dec 2026 16:36:12 GMT"
+     "titre": "Research Flags Oil and Gold Sectors for Crash Risk - Demokratis.co.id",
+     "source": "Demokratis.co.id",
+     "date": "Sun, 27 Dec 2026 16:37:12 GMT"
     }
    ],
    "source": "Google News"
@@ -74,19 +53,19 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.29,
+   "pic_couverture": 1.31,
    "reference": "7 j",
-   "titres_6h": 47,
-   "titres_24h": 81,
-   "escalade": 49,
-   "apaisement": 15,
+   "titres_6h": 48,
+   "titres_24h": 82,
+   "escalade": 50,
+   "apaisement": 14,
    "ton": 0.52,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "APTOPIX Russia Ukraine War - Goshen News",
-     "source": "Goshen News",
-     "date": "Sun, 27 Dec 2026 17:14:00 GMT"
+     "titre": "Ukrainian Units in Syria Hit Russian Bases as Assad Fell, NYT Says - ClashReport",
+     "source": "ClashReport",
+     "date": "Sun, 27 Dec 2026 17:12:00 GMT"
     },
     {
      "titre": "Austria's chancellor wants his country, outside NATO and neutral since 1955, ready for potential war between Russia and the EU - Euromaidan Press",
@@ -109,79 +88,37 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 1.29,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 16,
-   "titres_24h": 59,
-   "escalade": 14,
-   "apaisement": 4,
-   "ton": 0.29,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Russia Faces Prolonged Heating and Water Crisis in Arctic Port City of Dudinka After Major Power Failure - Business Upturn",
-     "source": "Business Upturn",
-     "date": "Sun, 27 Dec 2026 17:13:44 GMT"
-    },
-    {
-     "titre": "How Greek shipowners sold 127 tankers for $3.7B and reshaped EU sanctions policy - Bankingnews",
-     "source": "Bankingnews",
-     "date": "Sun, 27 Dec 2026 15:47:01 GMT"
-    },
-    {
-     "titre": "Russia Faces a Shoplifting Crisis as Food Tops the List of Stolen Goods - UNITED24 Media",
-     "source": "UNITED24 Media",
-     "date": "Sun, 27 Dec 2026 14:31:34 GMT"
-    },
-    {
-     "titre": "Zelensky reveals war time first with ballistic missile breakthrough - Newsweek",
-     "source": "Newsweek",
-     "date": "Sun, 27 Dec 2026 14:26:00 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.71,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 16,
-   "titres_24h": 80,
-   "escalade": 11,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
    "apaisement": 0,
-   "ton": 0.26,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Open-weight AI and crypto could converge as regulation tightens in 2027 - www.tokenpost.com",
-     "source": "www.tokenpost.com",
-     "date": "Sun, 27 Dec 2026 17:00:22 GMT"
-    },
-    {
-     "titre": "Narrative of the Year 2026: The Crypto Ideas That Grabbed Investors and Markets - Bitcoin News",
-     "source": "Bitcoin News",
-     "date": "Sun, 27 Dec 2026 16:13:52 GMT"
-    },
-    {
-     "titre": "Crypto Billionaires Ranked: CZ, Ripple's Brad Garlinghouse and Chris Larsen, XRP ETF Inflows - YouTube - Howl.link",
-     "source": "Howl.link",
-     "date": "Sun, 27 Dec 2026 16:11:33 GMT"
-    },
-    {
-     "titre": "Bitcoin Rises 7.74% in a Week, Market Enters New Week with Extreme Fear: Here's the Key Data - Bitcoin Sistemi",
-     "source": "Bitcoin Sistemi",
-     "date": "Sun, 27 Dec 2026 15:46:18 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.74,
+   "pic_couverture": 0.67,
    "reference": "7 j",
-   "titres_6h": 11,
+   "titres_6h": 10,
    "titres_24h": 42,
    "escalade": 9,
    "apaisement": 2,
@@ -214,14 +151,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797786978266,
-    "c6": 19
-   },
-   {
-    "t": 1797789671330,
-    "c6": 19
-   },
    {
     "t": 1797792392447,
     "c6": 19
@@ -1169,17 +1098,13 @@
    {
     "t": 1798391770363,
     "c6": 20
+   },
+   {
+    "t": 1798394474524,
+    "c6": 0
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797786978266,
-    "c6": 15
-   },
-   {
-    "t": 1797789671330,
-    "c6": 17
-   },
    {
     "t": 1797792392447,
     "c6": 18
@@ -2127,17 +2052,13 @@
    {
     "t": 1798391770363,
     "c6": 18
+   },
+   {
+    "t": 1798394474524,
+    "c6": 19
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797786978266,
-    "c6": 45
-   },
-   {
-    "t": 1797789671330,
-    "c6": 0
-   },
    {
     "t": 1797792392447,
     "c6": 44
@@ -3085,17 +3006,13 @@
    {
     "t": 1798391770363,
     "c6": 47
+   },
+   {
+    "t": 1798394474524,
+    "c6": 48
    }
   ],
   "GER40": [
-   {
-    "t": 1797786978266,
-    "c6": 12
-   },
-   {
-    "t": 1797789671330,
-    "c6": 11
-   },
    {
     "t": 1797792392447,
     "c6": 12
@@ -4043,18 +3960,14 @@
    {
     "t": 1798391770363,
     "c6": 16
+   },
+   {
+    "t": 1798394474524,
+    "c6": 0
    }
   ],
   "BTCUSD": [
    {
-    "t": 1797786978266,
-    "c6": 23
-   },
-   {
-    "t": 1797789671330,
-    "c6": 21
-   },
-   {
     "t": 1797792392447,
     "c6": 19
    },
@@ -5001,18 +4914,14 @@
    {
     "t": 1798391770363,
     "c6": 16
+   },
+   {
+    "t": 1798394474524,
+    "c6": 0
    }
   ],
   "AUDUSD": [
    {
-    "t": 1797786978266,
-    "c6": 10
-   },
-   {
-    "t": 1797789671330,
-    "c6": 10
-   },
-   {
     "t": 1797792392447,
     "c6": 7
    },
@@ -5959,6 +5868,10 @@
    {
     "t": 1798391770363,
     "c6": 11
+   },
+   {
+    "t": 1798394474524,
+    "c6": 10
    }
   ]
  }
