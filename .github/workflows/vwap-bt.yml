@@ -7,7 +7,7 @@ jobs:
     timeout-minutes: 330
     strategy:
       fail-fast: false
-      matrix: { actif: [XAUUSD, GER40, EURUSD, BTCUSD, USDJPY] }
+      matrix: { actif: [XAUUSD, GER40, EURUSD, BTCUSD, USDJPY, BTCUSD_OKX] }
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -18,8 +18,10 @@ jobs:
           CTRADER_ACCESS_TOKEN: ${{ secrets.CTRADER_ACCESS_TOKEN }}
           CTRADER_REFRESH_TOKEN: ${{ secrets.CTRADER_REFRESH_TOKEN }}
           JOURS: "730"
-          ACTIFS: ${{ matrix.actif }}
+          ACTIFS: ${{ matrix.actif == 'BTCUSD_OKX' && 'BTCUSD' || matrix.actif }}
         run: sleep $(( ${{ strategy.job-index }} * 30 )); node verif/ct_donnees.js "" /tmp/ct.json
+      - if: matrix.actif == 'BTCUSD_OKX'
+        run: node --max-old-space-size=6500 verif/okx_volume.js /tmp/ct.json
       - run: node --max-old-space-size=6500 verif/vwap_bt.js /tmp/ct.json && gzip -c /tmp/vwap.json > /tmp/v.json.gz
       - uses: actions/upload-artifact@v4
         with: { name: "v-${{ matrix.actif }}", path: /tmp/v.json.gz, retention-days: 7 }
