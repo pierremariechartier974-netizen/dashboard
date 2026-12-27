@@ -1,5 +1,5 @@
 {
- "le": 1798397171635,
+ "le": 1798399874177,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
@@ -7,10 +7,10 @@
    "pic_couverture": 1.03,
    "reference": "7 j",
    "titres_6h": 15,
-   "titres_24h": 49,
+   "titres_24h": 48,
    "escalade": 14,
    "apaisement": 1,
-   "ton": 0.38,
+   "ton": 0.37,
    "sens_probable": 0,
    "titres": [
     {
@@ -39,13 +39,13 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.7,
+   "pic_couverture": 1.72,
    "reference": "7 j",
    "titres_6h": 17,
-   "titres_24h": 57,
-   "escalade": 14,
+   "titres_24h": 55,
+   "escalade": 15,
    "apaisement": 2,
-   "ton": 0.36,
+   "ton": 0.46,
    "sens_probable": 0,
    "titres": [
     {
@@ -59,14 +59,14 @@
      "date": "Sun, 27 Dec 2026 16:57:09 GMT"
     },
     {
+     "titre": "War Against Terrorism to Continue Until Elimination of Last Terrorist: KP Governor - Daily Independent",
+     "source": "Daily Independent",
+     "date": "Sun, 27 Dec 2026 16:52:50 GMT"
+    },
+    {
      "titre": "Russia Ukraine War: Russian Attacks Kill 10 and Injure 36 Across Ukraine After Christmas Ceasefire Ends - theopenpress.in",
      "source": "theopenpress.in",
      "date": "Sun, 27 Dec 2026 16:46:00 GMT"
-    },
-    {
-     "titre": "Research Flags Oil and Gold Sectors for Crash Risk - Demokratis.co.id",
-     "source": "Demokratis.co.id",
-     "date": "Sun, 27 Dec 2026 16:37:12 GMT"
     }
    ],
    "source": "Google News"
@@ -74,48 +74,27 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.15,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 42,
-   "titres_24h": 83,
-   "escalade": 49,
-   "apaisement": 15,
-   "ton": 0.51,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "'Russians come and go, the sea stays' — Ukraine’s battle for Odesa's Black Sea coast - The Kyiv Independent",
-     "source": "The Kyiv Independent",
-     "date": "Sun, 27 Dec 2026 18:37:58 GMT"
-    },
-    {
-     "titre": "Netanyahu Civil War Warning Issued by 136 Former Israeli Officials - ClashReport",
-     "source": "ClashReport",
-     "date": "Sun, 27 Dec 2026 18:29:00 GMT"
-    },
-    {
-     "titre": "Ukraine War weekend update: Trump’s ceasefire of lies - Asia Times",
-     "source": "Asia Times",
-     "date": "Sun, 27 Dec 2026 18:17:03 GMT"
-    },
-    {
-     "titre": "Ukraine Calls Strike Using Homegrown Ballistic Missiles a Milestone - The New York Times",
-     "source": "The New York Times",
-     "date": "Sun, 27 Dec 2026 18:07:13 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 1.21,
+   "pic_couverture": 0.81,
    "reference": "7 j",
-   "titres_6h": 15,
+   "titres_6h": 10,
    "titres_24h": 55,
-   "escalade": 13,
-   "apaisement": 4,
-   "ton": 0.3,
+   "escalade": 14,
+   "apaisement": 5,
+   "ton": 0.31,
    "sens_probable": 0,
    "titres": [
     {
@@ -147,12 +126,22 @@
    "pic_couverture": 0.76,
    "reference": "7 j",
    "titres_6h": 17,
-   "titres_24h": 75,
-   "escalade": 11,
+   "titres_24h": 76,
+   "escalade": 10,
    "apaisement": 0,
-   "ton": 0.3,
+   "ton": 0.26,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "AI regulation could drive crypto and open-weight model growth in 2027, Hoffman says - TOKENPOST",
+     "source": "TOKENPOST",
+     "date": "Sun, 27 Dec 2026 19:00:24 GMT"
+    },
+    {
+     "titre": "Bitcoin ETFs see $282 million Christmas Eve rebound while Zcash's fund takes the crown - The Block",
+     "source": "The Block",
+     "date": "Sun, 27 Dec 2026 18:59:19 GMT"
+    },
     {
      "titre": "BlackRock Bitcoin ETF Short Interest Surges To All-Time High Of 79.4 Million Shares - Crowdfund Insider",
      "source": "Crowdfund Insider",
@@ -162,16 +151,6 @@
      "titre": "Taylor Monahan says $285 million Drift hack began with a business relationship - Crypto Briefing",
      "source": "Crypto Briefing",
      "date": "Sun, 27 Dec 2026 18:29:35 GMT"
-    },
-    {
-     "titre": "Renowned Crypto Analyst Ansem Expects a Rise in 2 Altcoins: He Explained Why - Bitcoin Sistemi",
-     "source": "Bitcoin Sistemi",
-     "date": "Sun, 27 Dec 2026 18:21:13 GMT"
-    },
-    {
-     "titre": "2027 crypto outlook: Tighter AI regulation and modest Ethereum gains - TOKENPOST",
-     "source": "TOKENPOST",
-     "date": "Sun, 27 Dec 2026 18:00:28 GMT"
     }
    ],
    "source": "Google News"
@@ -179,15 +158,20 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.61,
+   "pic_couverture": 0.6,
    "reference": "7 j",
    "titres_6h": 9,
-   "titres_24h": 39,
-   "escalade": 10,
+   "titres_24h": 40,
+   "escalade": 9,
    "apaisement": 1,
-   "ton": 0.45,
+   "ton": 0.42,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "China Urges U.S. to Halt Threats Against Cuba Without Specifying Consequences - CubaHeadlines",
+     "source": "CubaHeadlines",
+     "date": "Sun, 27 Dec 2026 19:03:09 GMT"
+    },
     {
      "titre": "Cuba fights back through diplomacy, reforms as US sanctions reach peak after 60 years - 巴士的報",
      "source": "巴士的報",
@@ -202,11 +186,6 @@
      "titre": "EU Challenges China’s 11.7% Dairy Duties At WTO - Retail News Asia",
      "source": "Retail News Asia",
      "date": "Sun, 27 Dec 2026 15:33:55 GMT"
-    },
-    {
-     "titre": "Washington’s Chip War With China Is Turning Into a Fight With Its Own Allies - Scheer Post",
-     "source": "Scheer Post",
-     "date": "Sun, 27 Dec 2026 15:20:53 GMT"
     }
    ],
    "source": "Google News"
@@ -214,14 +193,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797792392447,
-    "c6": 19
-   },
-   {
-    "t": 1797795072545,
-    "c6": 18
-   },
    {
     "t": 1797797769201,
     "c6": 21
@@ -1169,17 +1140,13 @@
    {
     "t": 1798397171635,
     "c6": 15
+   },
+   {
+    "t": 1798399874177,
+    "c6": 15
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797792392447,
-    "c6": 18
-   },
-   {
-    "t": 1797795072545,
-    "c6": 17
-   },
    {
     "t": 1797797769201,
     "c6": 18
@@ -2127,17 +2094,13 @@
    {
     "t": 1798397171635,
     "c6": 17
+   },
+   {
+    "t": 1798399874177,
+    "c6": 17
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797792392447,
-    "c6": 44
-   },
-   {
-    "t": 1797795072545,
-    "c6": 40
-   },
    {
     "t": 1797797769201,
     "c6": 40
@@ -3085,17 +3048,13 @@
    {
     "t": 1798397171635,
     "c6": 42
+   },
+   {
+    "t": 1798399874177,
+    "c6": 0
    }
   ],
   "GER40": [
-   {
-    "t": 1797792392447,
-    "c6": 12
-   },
-   {
-    "t": 1797795072545,
-    "c6": 14
-   },
    {
     "t": 1797797769201,
     "c6": 15
@@ -4043,17 +4002,13 @@
    {
     "t": 1798397171635,
     "c6": 15
+   },
+   {
+    "t": 1798399874177,
+    "c6": 10
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797792392447,
-    "c6": 19
-   },
-   {
-    "t": 1797795072545,
-    "c6": 17
-   },
    {
     "t": 1797797769201,
     "c6": 0
@@ -5000,19 +4955,15 @@
    },
    {
     "t": 1798397171635,
+    "c6": 17
+   },
+   {
+    "t": 1798399874177,
     "c6": 17
    }
   ],
   "AUDUSD": [
    {
-    "t": 1797792392447,
-    "c6": 7
-   },
-   {
-    "t": 1797795072545,
-    "c6": 0
-   },
-   {
     "t": 1797797769201,
     "c6": 10
    },
@@ -5958,6 +5909,10 @@
    },
    {
     "t": 1798397171635,
+    "c6": 9
+   },
+   {
+    "t": 1798399874177,
     "c6": 9
    }
   ]
