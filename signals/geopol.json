@@ -1,18 +1,28 @@
 {
- "le": 1798376488030,
+ "le": 1798379172568,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 1.32,
+   "pic_couverture": 1.27,
    "reference": "7 j",
-   "titres_6h": 20,
-   "titres_24h": 46,
-   "escalade": 10,
+   "titres_6h": 19,
+   "titres_24h": 45,
+   "escalade": 12,
    "apaisement": 0,
-   "ton": 0.36,
+   "ton": 0.44,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "How did Iran maintain its oil exports in the face of the US blockade? - Vietnam.vn",
+     "source": "Vietnam.vn",
+     "date": "Sun, 27 Dec 2026 13:41:58 GMT"
+    },
+    {
+     "titre": "US military buildup near Cuba raises fears of an attack - DW.com",
+     "source": "DW.com",
+     "date": "Sun, 27 Dec 2026 13:04:13 GMT"
+    },
     {
      "titre": "Two Oil Tankers Catch Fire East of Strait of Hormuz - WANA News Agency",
      "source": "WANA News Agency",
@@ -22,16 +32,6 @@
      "titre": "Why does China back Cuba? Solar parks, rice aid and a fight with Washington over sanctions - Nacionale",
      "source": "Nacionale",
      "date": "Sun, 27 Dec 2026 12:34:42 GMT"
-    },
-    {
-     "titre": "Iran says 4 'violating' oil tankers explode after hitting mines in Hormuz Strait - The Peninsula Qatar",
-     "source": "The Peninsula Qatar",
-     "date": "Sun, 27 Dec 2026 12:33:45 GMT"
-    },
-    {
-     "titre": "Iran says 4 oil tankers hit naval mines near Strait of Hormuz - Anadolu Ajansı",
-     "source": "Anadolu Ajansı",
-     "date": "Sun, 27 Dec 2026 12:26:21 GMT"
     }
    ],
    "source": "Google News"
@@ -39,101 +39,160 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 1.39,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 14,
+   "titres_24h": 62,
+   "escalade": 13,
+   "apaisement": 2,
+   "ton": 0.39,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Is Trump’s Next Move on Cuba Really About a Future World War? - The Times of Israel",
+     "source": "The Times of Israel",
+     "date": "Sun, 27 Dec 2026 12:45:00 GMT"
+    },
+    {
+     "titre": "China completes US trade barrier probes, holds back findings - Business Recorder",
+     "source": "Business Recorder",
+     "date": "Sun, 27 Dec 2026 12:32:34 GMT"
+    },
+    {
+     "titre": "War Machine makes triumphant return in festive stakes races - Royal Gazette | Bermuda",
+     "source": "Royal Gazette | Bermuda",
+     "date": "Sun, 27 Dec 2026 12:00:00 GMT"
+    },
+    {
+     "titre": "Chief Prosecutor warns convicts will face arrest at Benapole border - The Daily Tribunal",
+     "source": "The Daily Tribunal",
+     "date": "Sun, 27 Dec 2026 12:00:00 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 1.06,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 39,
+   "titres_24h": 85,
+   "escalade": 45,
+   "apaisement": 16,
+   "ton": 0.51,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Burnham vows to step up drive to unlock frozen Russian assets for Ukraine - www.dukagjini.com",
+     "source": "www.dukagjini.com",
+     "date": "Sun, 27 Dec 2026 13:22:18 GMT"
+    },
+    {
+     "titre": "Putin’s Longtime Enemy Is Helping Thousands of Russian Soldiers Desert His Army - UNITED24 Media",
+     "source": "UNITED24 Media",
+     "date": "Sun, 27 Dec 2026 13:06:55 GMT"
+    },
+    {
+     "titre": "Sapsan Missile Used in Ukraine’s Strike on Bryansk Elektrodetal Plant - ClashReport",
+     "source": "ClashReport",
+     "date": "Sun, 27 Dec 2026 13:05:00 GMT"
+    },
+    {
+     "titre": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv - The Guardian",
+     "source": "The Guardian",
+     "date": "Sun, 27 Dec 2026 12:53:00 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 1.06,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 13,
-   "titres_24h": 59,
-   "escalade": 13,
-   "apaisement": 7,
-   "ton": 0.21,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Bank of Israel Governor Amir Yaron to step down two years before end of term - www.calcalistech.com",
-     "source": "www.calcalistech.com",
-     "date": "Sun, 27 Dec 2026 12:55:00 GMT"
-    },
-    {
-     "titre": "Far right could reshape Europe's political order | Los Angeles Times - newspaper - Magzter",
-     "source": "Magzter",
-     "date": "Sun, 27 Dec 2026 12:31:37 GMT"
-    },
-    {
-     "titre": "Crisis-hit OSCE reaches leadership deal - eNCA",
-     "source": "eNCA",
-     "date": "Sun, 27 Dec 2026 11:37:33 GMT"
-    },
-    {
-     "titre": "Maduro's capture to Strait of Hormuz crisis: 10 events that defined 2026 - Onmanorama",
-     "source": "Onmanorama",
-     "date": "Sun, 27 Dec 2026 11:32:40 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 0.8,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
+   "titres_6h": 18,
+   "titres_24h": 80,
+   "escalade": 11,
    "apaisement": 0,
-   "ton": 0.0,
+   "ton": 0.32,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Bitcoin Is Down Nearly 19% in a Month. Why Are Ethereum and Dogecoin Holding Up Better Than BTC? - 24/7 Wall St.",
+     "source": "24/7 Wall St.",
+     "date": "Sun, 27 Dec 2026 13:01:00 GMT"
+    },
+    {
+     "titre": "Bitcoin Was A Smoother Ride Than Chip Stocks For Nearly Half Of 2026 — But Chips Made The Money - Stocktwits",
+     "source": "Stocktwits",
+     "date": "Sun, 27 Dec 2026 12:09:15 GMT"
+    },
+    {
+     "titre": "Dragonfly's Qureshi Grades 2026 Crypto Calls: 75% Hit Rate Masked by $150K Bitcoin Miss, Record Hack Losses - BigGo Finance",
+     "source": "BigGo Finance",
+     "date": "Sun, 27 Dec 2026 12:05:00 GMT"
+    },
+    {
+     "titre": "Bitcoin ETF expense sales can create taxable gains for holders who sell no shares - PrimeXBT",
+     "source": "PrimeXBT",
+     "date": "Sun, 27 Dec 2026 12:02:04 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 0.74,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 11,
+   "titres_24h": 44,
+   "escalade": 7,
+   "apaisement": 2,
+   "ton": 0.29,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "China completes US trade probes as American farmers face uncertainty over 2027 exports - AgroLatam",
+     "source": "AgroLatam",
+     "date": "Sun, 27 Dec 2026 12:48:58 GMT"
+    },
+    {
+     "titre": "Why China is holding back findings from US trade investigations - Latest news from Azerbaijan",
+     "source": "Latest news from Azerbaijan",
+     "date": "Sun, 27 Dec 2026 12:45:53 GMT"
+    },
+    {
+     "titre": "Why does China back Cuba? Solar parks, rice aid and a fight with Washington over sanctions - Nacionale",
+     "source": "Nacionale",
+     "date": "Sun, 27 Dec 2026 12:34:42 GMT"
+    },
+    {
+     "titre": "The week in sanctions: Santillan receives record seven-year ban - Inside The Games",
+     "source": "Inside The Games",
+     "date": "Sun, 27 Dec 2026 12:00:48 GMT"
+    }
+   ],
    "source": "Google News"
   }
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797771973365,
-    "c6": 27
-   },
    {
     "t": 1797774676330,
     "c6": 33
@@ -1085,13 +1144,13 @@
    {
     "t": 1798376488030,
     "c6": 20
+   },
+   {
+    "t": 1798379172568,
+    "c6": 19
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797771973365,
-    "c6": 13
-   },
    {
     "t": 1797774676330,
     "c6": 11
@@ -2043,13 +2102,13 @@
    {
     "t": 1798376488030,
     "c6": 0
+   },
+   {
+    "t": 1798379172568,
+    "c6": 14
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797771973365,
-    "c6": 47
-   },
    {
     "t": 1797774676330,
     "c6": 45
@@ -3001,13 +3060,13 @@
    {
     "t": 1798376488030,
     "c6": 0
+   },
+   {
+    "t": 1798379172568,
+    "c6": 39
    }
   ],
   "GER40": [
-   {
-    "t": 1797771973365,
-    "c6": 8
-   },
    {
     "t": 1797774676330,
     "c6": 11
@@ -3959,14 +4018,14 @@
    {
     "t": 1798376488030,
     "c6": 13
+   },
+   {
+    "t": 1798379172568,
+    "c6": 0
    }
   ],
   "BTCUSD": [
    {
-    "t": 1797771973365,
-    "c6": 14
-   },
-   {
     "t": 1797774676330,
     "c6": 11
    },
@@ -4917,14 +4976,14 @@
    {
     "t": 1798376488030,
     "c6": 0
+   },
+   {
+    "t": 1798379172568,
+    "c6": 18
    }
   ],
   "AUDUSD": [
    {
-    "t": 1797771973365,
-    "c6": 17
-   },
-   {
     "t": 1797774676330,
     "c6": 15
    },
@@ -5875,6 +5934,10 @@
    {
     "t": 1798376488030,
     "c6": 0
+   },
+   {
+    "t": 1798379172568,
+    "c6": 11
    }
   ]
  }
