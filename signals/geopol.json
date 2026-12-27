@@ -1,13 +1,13 @@
 {
- "le": 1798336617311,
+ "le": 1798338374651,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.19,
+   "pic_couverture": 0.13,
    "reference": "7 j",
-   "titres_6h": 3,
-   "titres_24h": 65,
+   "titres_6h": 2,
+   "titres_24h": 62,
    "escalade": 5,
    "apaisement": 0,
    "ton": 0.38,
@@ -39,9 +39,9 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.68,
+   "pic_couverture": 0.58,
    "reference": "7 j",
-   "titres_6h": 7,
+   "titres_6h": 6,
    "titres_24h": 59,
    "escalade": 8,
    "apaisement": 2,
@@ -54,6 +54,11 @@
      "date": "Sun, 27 Dec 2026 01:10:15 GMT"
     },
     {
+     "titre": "Queen’s Jewel upstages Ex-Gambler to clinch Quaid-e-Azam Gold Cup - Dawn",
+     "source": "Dawn",
+     "date": "Sun, 27 Dec 2026 00:44:58 GMT"
+    },
+    {
      "titre": "Türkiye Reportedly Moves Khalil al-Hayya to Secure Istanbul Site - ClashReport",
      "source": "ClashReport",
      "date": "Sat, 26 Dec 2026 23:49:07 GMT"
@@ -62,11 +67,6 @@
      "titre": "Mass of warplanes assembles amid US invasion fears - Gold Coast Bulletin",
      "source": "Gold Coast Bulletin",
      "date": "Sat, 26 Dec 2026 23:01:14 GMT"
-    },
-    {
-     "titre": "The Street Profits face fresh opposition after their WWE return - Wrestling World",
-     "source": "Wrestling World",
-     "date": "Sat, 26 Dec 2026 23:00:04 GMT"
     }
    ],
    "source": "Google News"
@@ -77,12 +77,22 @@
    "pic_couverture": 0.59,
    "reference": "7 j",
    "titres_6h": 22,
-   "titres_24h": 84,
-   "escalade": 49,
-   "apaisement": 34,
-   "ton": 0.24,
+   "titres_24h": 85,
+   "escalade": 45,
+   "apaisement": 32,
+   "ton": 0.22,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Russian attacks leave parts of Kyiv without water after Christmas ceasefire ends, mayor says - CBS News",
+     "source": "CBS News",
+     "date": "Sun, 27 Dec 2026 02:05:49 GMT"
+    },
+    {
+     "titre": "Russia launches fresh strikes on Ukraine after Christmas ceasefire ends - CBS News",
+     "source": "CBS News",
+     "date": "Sun, 27 Dec 2026 01:58:00 GMT"
+    },
     {
      "titre": "How are Southeast Asians being tricked into fighting for Russia? - South China Morning Post",
      "source": "South China Morning Post",
@@ -92,16 +102,6 @@
      "titre": "Fresh Attacks Reported As Ukraine-Russia Christmas Ceasefire Expires - SRN News",
      "source": "SRN News",
      "date": "Sun, 27 Dec 2026 00:53:23 GMT"
-    },
-    {
-     "titre": "Zelensky Says Russia Used North Korean Missiles to Strike Kyiv - ClashReport",
-     "source": "ClashReport",
-     "date": "Sun, 27 Dec 2026 00:10:00 GMT"
-    },
-    {
-     "titre": "Russia bombards Ukraine after Christmas cease-fire ends, killing at least 4 and wounding 25 - New York Post",
-     "source": "New York Post",
-     "date": "Sat, 26 Dec 2026 23:57:00 GMT"
     }
    ],
    "source": "Google News"
@@ -109,24 +109,24 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.84,
+   "pic_couverture": 0.92,
    "reference": "7 j",
-   "titres_6h": 10,
+   "titres_6h": 11,
    "titres_24h": 65,
-   "escalade": 7,
-   "apaisement": 4,
+   "escalade": 6,
+   "apaisement": 3,
    "ton": 0.12,
    "sens_probable": 0,
    "titres": [
     {
+     "titre": "Russia is on the brink of its deepest economic crisis since the 1990s; the war is no longer providing a lifeline - Українські Національні Новини (УНН)",
+     "source": "Українські Національні Новини (УНН)",
+     "date": "Sun, 27 Dec 2026 02:15:02 GMT"
+    },
+    {
      "titre": "BOOKS IN BRIEF - Dawn",
      "source": "Dawn",
      "date": "Sun, 27 Dec 2026 00:46:20 GMT"
-    },
-    {
-     "titre": "A year of conflict 2026 saw intense - The News Pakistan",
-     "source": "The News Pakistan",
-     "date": "Sun, 27 Dec 2026 00:45:00 GMT"
     },
     {
      "titre": "Strife continued all over the world this year - The Hans India",
@@ -144,34 +144,34 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.66,
+   "pic_couverture": 0.75,
    "reference": "7 j",
-   "titres_6h": 15,
-   "titres_24h": 96,
-   "escalade": 11,
-   "apaisement": 0,
-   "ton": 0.28,
+   "titres_6h": 17,
+   "titres_24h": 95,
+   "escalade": 12,
+   "apaisement": 1,
+   "ton": 0.25,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Agencies Accelerated U.S. Crypto Rules in 2026 - Briefs Finance",
+     "source": "Briefs Finance",
+     "date": "Sun, 27 Dec 2026 01:38:00 GMT"
+    },
     {
      "titre": "Crypto exchange Coinbase says hackers stole small amount of corporate cash in cyberattack - The Economic Times",
      "source": "The Economic Times",
      "date": "Sun, 27 Dec 2026 01:04:15 GMT"
     },
     {
-     "titre": "VOO vs. QQQ: Which ETF Is Better for 2027? - CryptoRank",
+     "titre": "From $10K to $1.33 Million: The Wildest Bitcoin Price Predictions of 2026 - Bitcoin News",
+     "source": "Bitcoin News",
+     "date": "Sat, 26 Dec 2026 23:46:12 GMT"
+    },
+    {
+     "titre": "Is China Coming for the Entire Bitcoin Mining Supply Chain? - CryptoRank",
      "source": "CryptoRank",
-     "date": "Sat, 26 Dec 2026 23:50:35 GMT"
-    },
-    {
-     "titre": "Cyberattack hits Coinbase as hackers loot money from cryptocurrency exchange. Details here - The Economic Times",
-     "source": "The Economic Times",
-     "date": "Sat, 26 Dec 2026 23:31:05 GMT"
-    },
-    {
-     "titre": "China Drafts Rules to Extend Crypto Mining Ban Across Rig and Pool Supply Chain - PrimeXBT",
-     "source": "PrimeXBT",
-     "date": "Sat, 26 Dec 2026 23:01:51 GMT"
+     "date": "Sat, 26 Dec 2026 23:45:49 GMT"
     }
    ],
    "source": "Google News"
@@ -179,10 +179,10 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.66,
+   "pic_couverture": 0.6,
    "reference": "7 j",
-   "titres_6h": 10,
-   "titres_24h": 49,
+   "titres_6h": 9,
+   "titres_24h": 50,
    "escalade": 13,
    "apaisement": 3,
    "ton": 0.53,
@@ -1165,6 +1165,10 @@
    {
     "t": 1798336617311,
     "c6": 3
+   },
+   {
+    "t": 1798338374651,
+    "c6": 2
    }
   ],
   "XAUUSD": [
@@ -2119,6 +2123,10 @@
    {
     "t": 1798336617311,
     "c6": 7
+   },
+   {
+    "t": 1798338374651,
+    "c6": 6
    }
   ],
   "EURUSD": [
@@ -3072,6 +3080,10 @@
    },
    {
     "t": 1798336617311,
+    "c6": 22
+   },
+   {
+    "t": 1798338374651,
     "c6": 22
    }
   ],
@@ -4027,6 +4039,10 @@
    {
     "t": 1798336617311,
     "c6": 10
+   },
+   {
+    "t": 1798338374651,
+    "c6": 11
    }
   ],
   "BTCUSD": [
@@ -4981,6 +4997,10 @@
    {
     "t": 1798336617311,
     "c6": 15
+   },
+   {
+    "t": 1798338374651,
+    "c6": 17
    }
   ],
   "AUDUSD": [
@@ -5935,6 +5955,10 @@
    {
     "t": 1798336617311,
     "c6": 10
+   },
+   {
+    "t": 1798338374651,
+    "c6": 9
    }
   ]
  }
