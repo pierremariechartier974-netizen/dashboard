@@ -1,5 +1,5 @@
 {
- "le": 1798384824119,
+ "le": 1798385124397,
  "fenetre": "session de New York",
  "setups": true,
  "actifs": {
@@ -7,8 +7,7 @@
  },
  "sources": {
   "BTCUSD": "Capital.com",
-  "EURUSD": "Capital.com",
-  "GER40": "Capital.com"
+  "EURUSD": "Capital.com"
  },
  "bougies": {
   "BTCUSD": {
@@ -18,10 +17,6 @@
   "EURUSD": {
    "source": "Alpine (recalées sur Capital.com)",
    "ecart": 0.00001
-  },
-  "GER40": {
-   "source": "Capital.com",
-   "ecart": null
   }
  },
  "stats": {
