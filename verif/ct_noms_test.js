@@ -1,5 +1,10 @@
-/* 27/12 : cherche sur Alpine (lecture seule) les symboles d'indices utiles comme confluence : dollar index, VIX, Euro Stoxx, argent, ETH, US500, NAS100 */
-const CT = require('../ctrader.js'), CONF = require('../execution.json'), A = CONF.comptes_ctrader[0];
-(async () => { const c = await CT.session(A.compte, false); try { const L = (await c.send(CT.PT.SYMBOLS, { ctidTraderAccountId: +A.compte })).symbol || [];
-  const re = /USDX|DXY|DOLLAR|VIX|STOXX|EU50|EUSTX|ESX|SX5|XAG|SILVER|ETH|US500|SPX|NAS|USTEC|US100|NDX|PAXG|BUND|UST|TNOTE|YIELD/i;
-  console.log('[noms]', L.filter(s => re.test(s.symbolName || s.name || '')).map(s => s.symbolName || s.name).join(', ')); } finally { try { c.close(); } catch (e) { } } })();
+/* 27/12 : liste (lecture seule) les symboles de chaque compte cTrader, et repère les indices utiles comme confluence (dollar index, VIX, taux, pétrole…) */
+const CT = require('../ctrader.js'), CONF = require('../execution.json');
+(async () => { const vus = {};
+  for (const A of CONF.comptes_ctrader) { const c = await CT.session(A.compte, false); try { const L = ((await c.send(CT.PT.SYMBOLS, { ctidTraderAccountId: +A.compte })).symbol || []).filter(s => s.enabled !== false).map(s => s.symbolName);
+      vus[A.nom || A.compte] = L; console.log(`[noms] ${A.nom || A.compte} : ${L.length} symboles`);
+      const re = /USDX|DXY|DOLLAR|VIX|VOL|STOXX|EU50|ESX|SX5|BUND|UST|NOTE|BOND|YIELD|TNX|OIL|WTI|BRENT|NGAS|GAS|COPPER|XCU|XPT|XPD|ETH|SOL|XRP|PAXG/i;
+      console.log(`[noms] ${A.nom || A.compte} indices/confluences : ${L.filter(n => re.test(n)).join(', ')}`); } finally { try { c.close(); } catch (e) { } } }
+  const K = Object.keys(vus); if (K.length > 1) { const base = new Set(vus[K[0]]); for (const k of K.slice(1)) { const plus = vus[k].filter(n => !base.has(n)), moins = vus[K[0]].filter(n => !new Set(vus[k]).has(n));
+      console.log(`[noms] ${k} a en plus de ${K[0]} (${plus.length}) : ${plus.join(', ')}`); console.log(`[noms] ${k} n'a pas (${moins.length}) : ${moins.slice(0, 80).join(', ')}`); } }
+})();
