@@ -1,18 +1,18 @@
 {
- "le": 1798441824956,
+ "le": 1798442124926,
  "fenetre": "session asiatique",
  "setups": true,
  "actifs": {
   "XAUUSD": "aucune demand touchée ; aucune supply touchée",
-  "EURUSD": "CHoCH M5 trop ancien (plus de 30 min) ; supply H4 touchée, CHoCH M5 pas encore validé",
-  "GER40": "marché fermé ou données en retard",
-  "BTCUSD": "demand Asie touchée, CHoCH M5 pas encore validé ; aucune supply touchée",
+  "EURUSD": "demand H4 touchée, CHoCH M5 pas encore validé ; stop trop large (entrée tardive)",
+  "GER40": "CHoCH M5 trop ancien (plus de 30 min) ; supply H1 touchée, CHoCH M5 pas encore validé",
+  "BTCUSD": "demand Asie touchée, CHoCH M5 pas encore validé ; stop trop large (entrée tardive)",
   "USOIL": "CHoCH M5 trop ancien (plus de 30 min) ; supply H4 touchée, CHoCH M5 pas encore validé"
  },
  "sources": {
   "BTCUSD": "Capital.com",
   "EURUSD": "Capital.com",
-  "GER40": "Yahoo",
+  "GER40": "Capital.com",
   "USOIL": "Capital.com",
   "XAUUSD": "Capital.com"
  },
@@ -25,7 +25,10 @@
    "source": "Alpine (recalées sur Capital.com)",
    "ecart": 0.00001
   },
-  "GER40": null,
+  "GER40": {
+   "source": "Alpine (recalées sur Capital.com)",
+   "ecart": -12.9
+  },
   "USOIL": {
    "source": "Capital.com",
    "ecart": null
@@ -36,7 +39,7 @@
   }
  },
  "stats": {
-  "signaux": 45,
+  "signaux": 46,
   "clos": 43,
   "gagnants": 17,
   "r_total": -0.16
