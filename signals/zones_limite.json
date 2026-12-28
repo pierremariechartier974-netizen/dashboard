@@ -866,5 +866,81 @@
   "annonces": [],
   "fin_veille": 1798444800000,
   "eurusd": 1.0686
+ },
+ {
+  "cle": "EURUSD|1|1.06686",
+  "t": 1798447824565,
+  "symbole": "EURUSD",
+  "sens": "ACHAT",
+  "zone": [
+   1.06686,
+   1.06791
+  ],
+  "stop": 1.06674,
+  "epic": "EURUSD",
+  "etoiles": 4,
+  "variables": {
+   "vpin_eleve": 0,
+   "flux_aligne": 0,
+   "flux_contre": 0,
+   "zone_h4": 1,
+   "zone_h1_h4": 1,
+   "zone_fraiche": 0,
+   "zone_fvg": 1,
+   "zone_fib": 1,
+   "htf_aligne": 1,
+   "htf_contre": 0,
+   "ema50_h1_aligne": 0,
+   "ema200_h1_aligne": 0,
+   "inter_aligne": 0,
+   "inter_contre": 0,
+   "biais_macro_aligne": 0,
+   "gamma_confluence": 0,
+   "achat": 1,
+   "zone_flip": 0
+  },
+  "obstacles": [
+   {
+    "p": 1.06861,
+    "n": "supply H4",
+    "zone": 1,
+    "majeur": true
+   },
+   {
+    "p": 1.07231,
+    "n": "supply H1",
+    "zone": 1,
+    "majeur": false
+   },
+   {
+    "p": 1.07349,
+    "n": "supply H1",
+    "zone": 1,
+    "majeur": true
+   },
+   {
+    "p": 1.07016,
+    "n": "PDH"
+   },
+   {
+    "p": 1.06888,
+    "n": "PDL"
+   },
+   {
+    "p": 1.07196,
+    "n": "PWH"
+   },
+   {
+    "p": 1.07111,
+    "n": "AH"
+   },
+   {
+    "p": 1.07185,
+    "n": "EQH"
+   }
+  ],
+  "annonces": [],
+  "fin_veille": 1798455600000,
+  "eurusd": 1.06826
  }
 ]
