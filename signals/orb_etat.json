@@ -1,5 +1,24 @@
 {
- "ouverts": [],
+ "ouverts": [
+  {
+   "id": "GER40|1798445100000|1",
+   "symbole": "GER40",
+   "epic": "DE40",
+   "sens": "ACHAT",
+   "dir": 1,
+   "t": 1798445171642,
+   "e": 26392.4,
+   "sl": 26328.5,
+   "R": 63.900000000001455,
+   "tp": 26520.5,
+   "tp_r": 2,
+   "dealId": "00000000-7d70-6469-04a5-e15f0055311e",
+   "taille": 1.807,
+   "risque": 124.91,
+   "fin": 1798467300000,
+   "conf": "Londres : cassure du range de 9 h (26403.5 / 26343.5) avec déplacement (FVG M1)"
+  }
+ ],
  "S": {
   "BTCUSD": {
    "jour": 1797811200000,
@@ -33,9 +52,9 @@
   },
   "GER40|Londres": {
    "jour": 1798416000000,
-   "fait": false,
-   "dir": 0,
-   "ict": null
+   "fait": true,
+   "dir": 1,
+   "ict": 1798445100000
   },
   "GER40|New York": {
    "jour": 1798416000000,
