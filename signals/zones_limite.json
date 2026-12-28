@@ -1340,5 +1340,51 @@
   "annonces": [],
   "fin_veille": 1798495200000,
   "eurusd": 1.06758
+ },
+ {
+  "cle": "EURUSD|-1|1.06737",
+  "t": 1798472124492,
+  "symbole": "EURUSD",
+  "sens": "VENTE",
+  "zone": [
+   1.06737,
+   1.06877
+  ],
+  "stop": 1.06888,
+  "epic": "EURUSD",
+  "etoiles": 5,
+  "variables": {
+   "vpin_eleve": 0,
+   "flux_aligne": 0,
+   "flux_contre": 0,
+   "zone_h4": 0,
+   "zone_h1_h4": 0,
+   "zone_fraiche": 1,
+   "zone_fvg": 1,
+   "zone_fib": 1,
+   "htf_aligne": 1,
+   "htf_contre": 0,
+   "ema50_h1_aligne": 1,
+   "ema200_h1_aligne": 1,
+   "inter_aligne": 0,
+   "inter_contre": 0,
+   "biais_macro_aligne": 1,
+   "gamma_confluence": 0,
+   "achat": 0,
+   "zone_flip": 0
+  },
+  "obstacles": [
+   {
+    "p": 1.06637,
+    "n": "PWL"
+   },
+   {
+    "p": 1.06637,
+    "n": "EQL"
+   }
+  ],
+  "annonces": [],
+  "fin_veille": 1798495200000,
+  "eurusd": 1.06712
  }
 ]
