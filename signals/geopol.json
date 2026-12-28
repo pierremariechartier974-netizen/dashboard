@@ -1,65 +1,107 @@
 {
- "le": 1798479692167,
+ "le": 1798482394560,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
-   "niveau": "normal",
-   "pic_couverture": 0.0,
+   "niveau": "élevé",
+   "pic_couverture": 2.3,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
-   "sens_probable": 0,
-   "titres": [],
+   "titres_6h": 32,
+   "titres_24h": 86,
+   "escalade": 44,
+   "apaisement": 4,
+   "ton": 0.56,
+   "sens_probable": 1,
+   "titres": [
+    {
+     "titre": "U.S. attacks on Havana’s military facilities bring into focus Cuba’s oil situation - World Oil",
+     "source": "World Oil",
+     "date": "Mon, 28 Dec 2026 18:06:58 GMT"
+    },
+    {
+     "titre": "How Trump has increased pressure on Cuba since ousting Maduro in Venezuela - Reuters",
+     "source": "Reuters",
+     "date": "Mon, 28 Dec 2026 17:59:03 GMT"
+    },
+    {
+     "titre": "Brent oil holds near $91, set for biggest gain since 2021 - Daily Voice Of Asia",
+     "source": "Daily Voice Of Asia",
+     "date": "Mon, 28 Dec 2026 17:18:36 GMT"
+    },
+    {
+     "titre": "US-Cuba conflict reaches a boiling point. Here's how we got here - USA Today",
+     "source": "USA Today",
+     "date": "Mon, 28 Dec 2026 17:08:00 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 1.7,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 18,
+   "titres_24h": 53,
+   "escalade": 29,
+   "apaisement": 1,
+   "ton": 0.65,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Dollar gains and stocks falter as US strike on Cuba rattles investor sentiment - The National",
+     "source": "The National",
+     "date": "Mon, 28 Dec 2026 18:11:06 GMT"
+    },
+    {
+     "titre": "Putin confirms Russian missile crossed into Finland last week in ‘unintentional’ incident - Moneycontrol.com",
+     "source": "Moneycontrol.com",
+     "date": "Mon, 28 Dec 2026 17:45:31 GMT"
+    },
+    {
+     "titre": "Gold price declines in line with equities after US strike on Cuba - Mining.com",
+     "source": "Mining.com",
+     "date": "Mon, 28 Dec 2026 17:18:13 GMT"
+    },
+    {
+     "titre": "WTI Oil retreats below $80 as global surplus fears overshadow geopolitical tensions - www.tmgm.com",
+     "source": "www.tmgm.com",
+     "date": "Mon, 28 Dec 2026 17:02:40 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.27,
+   "pic_couverture": 1.24,
    "reference": "7 j",
-   "titres_6h": 46,
-   "titres_24h": 83,
-   "escalade": 48,
-   "apaisement": 23,
-   "ton": 0.34,
+   "titres_6h": 45,
+   "titres_24h": 78,
+   "escalade": 45,
+   "apaisement": 19,
+   "ton": 0.37,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Russia’s National Guard Brings Rifles and Drone Simulators to Children’s New Year Events - UNITED24 Media",
-     "source": "UNITED24 Media",
-     "date": "Mon, 28 Dec 2026 17:12:27 GMT"
+     "titre": "Yle: NATO to send AWACS plane that sees 400 kilometers over Northern Europe after Finland downed Russian missile - Euromaidan Press",
+     "source": "Euromaidan Press",
+     "date": "Mon, 28 Dec 2026 18:21:33 GMT"
     },
     {
-     "titre": "Slovak PM Fico meets Putin in Kremlin, calls for more ceasefires in Ukraine - Reuters",
-     "source": "Reuters",
-     "date": "Mon, 28 Dec 2026 17:11:21 GMT"
+     "titre": "Ukraine to Bring Home 700 POWs on Dec. 30, Completing Abu Dhabi Swap Deal - Kyiv Post",
+     "source": "Kyiv Post",
+     "date": "Mon, 28 Dec 2026 18:08:04 GMT"
     },
     {
-     "titre": "Russia ready to talk to Europe about Ukraine war, Putin tells Fico - A News",
-     "source": "A News",
-     "date": "Mon, 28 Dec 2026 17:10:46 GMT"
+     "titre": "Ukraine Warns Russia Is Preparing New Massive Strike With About 70 Missiles - ClashReport",
+     "source": "ClashReport",
+     "date": "Mon, 28 Dec 2026 18:06:00 GMT"
     },
     {
-     "titre": "Ukraine voices solidarity with Cuban people, urges diplomatic solution amid US strikes - Anadolu Ajansı",
-     "source": "Anadolu Ajansı",
-     "date": "Mon, 28 Dec 2026 17:08:29 GMT"
+     "titre": "Russia Ukraine War - timesdaily.com",
+     "source": "timesdaily.com",
+     "date": "Mon, 28 Dec 2026 17:24:00 GMT"
     }
    ],
    "source": "Google News"
@@ -71,30 +113,30 @@
    "reference": "7 j",
    "titres_6h": 18,
    "titres_24h": 58,
-   "escalade": 20,
+   "escalade": 19,
    "apaisement": 4,
-   "ton": 0.37,
+   "ton": 0.33,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "UK could overtake Germany 'as Europe’s biggest economy' - EasternEye",
-     "source": "EasternEye",
-     "date": "Mon, 28 Dec 2026 17:17:29 GMT"
+     "titre": "Robert Fico proposed to Vladimir Putin more frequent ceasefires and prisoner exchanges between Russia and Ukraine - Informat.ro",
+     "source": "Informat.ro",
+     "date": "Mon, 28 Dec 2026 18:13:22 GMT"
     },
     {
-     "titre": "Who Are Cuba’s Allies? Would Russia and China Defend Cuba Against the US? - PopTV Culture",
-     "source": "PopTV Culture",
-     "date": "Mon, 28 Dec 2026 16:35:09 GMT"
+     "titre": "Fico: I'm Interested in Normalised Relations with Russia - TASR",
+     "source": "TASR",
+     "date": "Mon, 28 Dec 2026 17:46:54 GMT"
     },
     {
-     "titre": "European countries voice concern over US strikes on Cuba, urge de-escalation - Anadolu Ajansı",
-     "source": "Anadolu Ajansı",
-     "date": "Mon, 28 Dec 2026 15:10:53 GMT"
+     "titre": "Fico proposes more frequent ceasefires in Ukraine to Putin - vijesti.me",
+     "source": "vijesti.me",
+     "date": "Mon, 28 Dec 2026 17:34:01 GMT"
     },
     {
-     "titre": "OPINION: The Iran War Energy Crisis is Just Getting Started: Bousso - EnergyNow",
-     "source": "EnergyNow",
-     "date": "Mon, 28 Dec 2026 15:10:06 GMT"
+     "titre": "Slovak PM Fico Meets Putin in Kremlin, Calls for More Ceasefires in Ukraine - U.S. News & World Report",
+     "source": "U.S. News & World Report",
+     "date": "Mon, 28 Dec 2026 17:24:34 GMT"
     }
    ],
    "source": "Google News"
@@ -102,34 +144,34 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.38,
+   "pic_couverture": 1.52,
    "reference": "7 j",
-   "titres_6h": 29,
-   "titres_24h": 97,
+   "titres_6h": 32,
+   "titres_24h": 98,
    "escalade": 18,
    "apaisement": 3,
-   "ton": 0.24,
+   "ton": 0.22,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Azerbaijan moves to ban crypto payments under new law - Crypto News",
+     "source": "Crypto News",
+     "date": "Mon, 28 Dec 2026 18:18:54 GMT"
+    },
+    {
+     "titre": "Azerbaijan’s Parliament Passes Bill Barring Crypto Payments - TOKENPOST",
+     "source": "TOKENPOST",
+     "date": "Mon, 28 Dec 2026 17:46:19 GMT"
+    },
+    {
+     "titre": "Global X Bitcoin Covered Call ETF Sets $0.0565 Weekly Dividend - TOKENPOST",
+     "source": "TOKENPOST",
+     "date": "Mon, 28 Dec 2026 16:21:41 GMT"
+    },
     {
      "titre": "$7.9 Trillion Fidelity Absorbs 2,607 Bitcoin (BTC) as Price Pulls Back - TradingView",
      "source": "TradingView",
      "date": "Mon, 28 Dec 2026 16:17:17 GMT"
-    },
-    {
-     "titre": "XRP's Wild 2026: Early Rally, US Commodity Status, Then a Slide Below $1 - Bitcoin News",
-     "source": "Bitcoin News",
-     "date": "Mon, 28 Dec 2026 16:00:00 GMT"
-    },
-    {
-     "titre": "Bitcoin Falls After Coinbase Hack, Pushing Crypto Toward Historic Loss - Barron's",
-     "source": "Barron's",
-     "date": "Mon, 28 Dec 2026 15:44:00 GMT"
-    },
-    {
-     "titre": "Coinbase's $86M Christmas Hack Tops Last Quarter's Operating Income - Altcoin Buzz",
-     "source": "Altcoin Buzz",
-     "date": "Mon, 28 Dec 2026 15:39:32 GMT"
     }
    ],
    "source": "Google News"
@@ -137,19 +179,24 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 1.53,
+   "pic_couverture": 1.59,
    "reference": "7 j",
-   "titres_6h": 22,
+   "titres_6h": 23,
    "titres_24h": 62,
-   "escalade": 28,
-   "apaisement": 4,
-   "ton": 0.53,
+   "escalade": 27,
+   "apaisement": 5,
+   "ton": 0.51,
    "sens_probable": 0,
    "titres": [
     {
+     "titre": "Australia quietly hits China with 45pc steel tariff - AFR",
+     "source": "AFR",
+     "date": "Mon, 28 Dec 2026 18:00:00 GMT"
+    },
+    {
      "titre": "Opinion | Trump’s tariff report card: It’s ugly - The Washington Post",
      "source": "The Washington Post",
-     "date": "Mon, 28 Dec 2026 17:09:39 GMT"
+     "date": "Mon, 28 Dec 2026 17:43:43 GMT"
     },
     {
      "titre": "Australia Seeks Intervention Ahead of Trump’s Lamb Import Decision - Western Ag Network",
@@ -160,11 +207,6 @@
      "titre": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war” - Adafruit",
      "source": "Adafruit",
      "date": "Mon, 28 Dec 2026 16:29:28 GMT"
-    },
-    {
-     "titre": "China and Brazil Reject U.S. Military Threats Against Cuba as Trump Weighs His Next Move - Latin Times",
-     "source": "Latin Times",
-     "date": "Mon, 28 Dec 2026 15:30:55 GMT"
     }
    ],
    "source": "Google News"
@@ -172,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797875368951,
-    "c6": 21
-   },
    {
     "t": 1797877890904,
     "c6": 18
@@ -1123,13 +1161,13 @@
    {
     "t": 1798479692167,
     "c6": 0
+   },
+   {
+    "t": 1798482394560,
+    "c6": 32
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797875368951,
-    "c6": 14
-   },
    {
     "t": 1797877890904,
     "c6": 13
@@ -2077,13 +2115,13 @@
    {
     "t": 1798479692167,
     "c6": 0
+   },
+   {
+    "t": 1798482394560,
+    "c6": 18
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797875368951,
-    "c6": 54
-   },
    {
     "t": 1797877890904,
     "c6": 49
@@ -3031,13 +3069,13 @@
    {
     "t": 1798479692167,
     "c6": 46
+   },
+   {
+    "t": 1798482394560,
+    "c6": 45
    }
   ],
   "GER40": [
-   {
-    "t": 1797875368951,
-    "c6": 18
-   },
    {
     "t": 1797877890904,
     "c6": 20
@@ -3985,13 +4023,13 @@
    {
     "t": 1798479692167,
     "c6": 18
+   },
+   {
+    "t": 1798482394560,
+    "c6": 18
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797875368951,
-    "c6": 39
-   },
    {
     "t": 1797877890904,
     "c6": 0
@@ -4939,13 +4977,13 @@
    {
     "t": 1798479692167,
     "c6": 29
+   },
+   {
+    "t": 1798482394560,
+    "c6": 32
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797875368951,
-    "c6": 18
-   },
    {
     "t": 1797877890904,
     "c6": 0
@@ -5893,6 +5931,10 @@
    {
     "t": 1798479692167,
     "c6": 22
+   },
+   {
+    "t": 1798482394560,
+    "c6": 23
    }
   ]
  }
