@@ -24,13 +24,23 @@ jobs:
       - env: { ACTIFS: XAGUSD, SANS_SPREAD: "1" }
         run: node verif/ct_donnees.js "" /tmp/ag.json
       - run: python verif/iv_fetch.py /tmp/iv.json || echo '{}' > /tmp/iv.json
-      - env: { DEC: "${{ matrix.dec }}", ENTREES: confirme, AVEC_ASIE: "1", ETOILES_MIN: "3", AVEC_OBSTACLE: "1" }
+      - env:
+          DEC: ${{ matrix.dec }}
+          ENTREES: confirme
+          AVEC_ASIE: "1"
+          ETOILES_MIN: "3"
+          AVEC_OBSTACLE: "1"
         run: node --max-old-space-size=6500 verif/backtest_reel.js /tmp/ct.json /tmp/iv.json && mkdir -p /tmp/g/r-XAUUSD-${{ matrix.dec }} && gzip -c /tmp/reel.json > /tmp/g/r-XAUUSD-${{ matrix.dec }}/r.json.gz
       - uses: actions/upload-artifact@v4
-        with: { name: "r-XAUUSD-${{ matrix.dec }}", path: /tmp/g/r-XAUUSD-${{ matrix.dec }}/r.json.gz, retention-days: 7 }
+        with: { name: "r-XAUUSD-${{ matrix.dec }}", path: "/tmp/g/r-XAUUSD-${{ matrix.dec }}/r.json.gz", retention-days: 7 }
       - uses: actions/upload-artifact@v4
         if: matrix.dec == 0
-        with: { name: donnees, path: "/tmp/ct.json\n/tmp/ag.json", retention-days: 2 }
+        with:
+          name: donnees
+          retention-days: 2
+          path: |
+            /tmp/ct.json
+            /tmp/ag.json
   analyse:
     needs: e
     runs-on: ubuntu-latest
