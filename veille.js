@@ -127,7 +127,7 @@ async function m1alpine(cp) {
 }
 /* 28/12 (Pierre) : divergence or / argent (SMT) sur les 3 dernières heures — l'or dépasse son extrême des 3 h précédentes côté du trade, l'argent non.
    Backtest 2 ans (or, gestion actuelle) : trades avec SMT +28R PF 4,3 contre +8R sans. Bougies M1 Alpine (lecture seule). Retourne true / false / null (données manquantes). */
-async function smtArgent(dir) { try {
+async function smtArgent(dir) { if (!process.env.CTRADER_CLIENT_ID) return null; try {
     if (!CTV) CTV = require('./ctrader.js'); const compte = JSON.parse(fs.readFileSync(path.join(__dirname, 'execution.json'), 'utf8')).comptes_ctrader[0].compte;
     if (!CTSV) CTSV = await CTV.session(compte, false);
     const now = Date.now(), k = Math.floor(now / 6e4) * 6e4, lire = async noms => { const sy = await CTV.findSymbol(CTSV, compte, noms); if (!sy) return null; return (await CTV.trendbars(CTSV, compte, sy.symbolId, 1, now - 400 * 6e4, now)).filter(b => b.t < k).sort((a, b) => a.t - b.t).slice(-360); };
