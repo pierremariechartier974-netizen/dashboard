@@ -6371,7 +6371,7 @@
   "t": 1798464813157,
   "type": "ZONE",
   "statut": "ouvert",
-  "etapes": 0,
+  "etapes": 1,
   "source": "ordre limite (bord de zone)",
   "limite": true,
   "symbole": "XAUUSD",
@@ -6517,6 +6517,7 @@
     "tf": "H1"
    }
   ],
-  "stop_courant": 3567.2
+  "stop_courant": 3583.71,
+  "kz_be_t": 1798466425311
  }
 ]
