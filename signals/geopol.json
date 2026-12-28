@@ -1,53 +1,63 @@
 {
- "le": 1798491988550,
+ "le": 1798494696645,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 1.21,
+   "pic_couverture": 1.13,
    "reference": "7 j",
-   "titres_6h": 17,
-   "titres_24h": 88,
-   "escalade": 34,
-   "apaisement": 4,
+   "titres_6h": 16,
+   "titres_24h": 87,
+   "escalade": 32,
+   "apaisement": 3,
    "ton": 0.54,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "'Daily life is very, very hard': Inside the humanitarian conditions in Cuba - ABC News - Breaking News, Latest News and Videos",
+     "source": "ABC News - Breaking News, Latest News and Videos",
+     "date": "Mon, 28 Dec 2026 21:37:57 GMT"
+    },
     {
      "titre": "Carbajal and Schiff Denounce Attack on Cuba - Santa Barbara Independent",
      "source": "Santa Barbara Independent",
      "date": "Mon, 28 Dec 2026 20:28:45 GMT"
     },
     {
-     "titre": "U.S. military attack on Cuba: Maps, targets and the weapons used - USA Today",
-     "source": "USA Today",
-     "date": "Mon, 28 Dec 2026 20:06:00 GMT"
+     "titre": "Why has the US struck Cuba and what do we know so far? - BBC",
+     "source": "BBC",
+     "date": "Mon, 28 Dec 2026 20:28:25 GMT"
     },
     {
-     "titre": "Two More Oil Tankers Explode Near Strait of Hormuz - Caspian Post",
-     "source": "Caspian Post",
-     "date": "Mon, 28 Dec 2026 20:04:20 GMT"
-    },
-    {
-     "titre": "What to Know About the U.S. Military Strikes on Cuba - The New York Times",
-     "source": "The New York Times",
-     "date": "Mon, 28 Dec 2026 19:11:02 GMT"
+     "titre": "Oil Futures Fall as Market Shrugs Off U.S. Strike on Cuba - WSJ",
+     "source": "WSJ",
+     "date": "Mon, 28 Dec 2026 20:21:00 GMT"
     }
    ],
    "source": "Google News"
   },
   "XAUUSD": {
    "nom": "Or",
-   "niveau": "élevé",
-   "pic_couverture": 1.88,
+   "niveau": "normal",
+   "pic_couverture": 1.77,
    "reference": "7 j",
-   "titres_6h": 20,
-   "titres_24h": 56,
+   "titres_6h": 19,
+   "titres_24h": 55,
    "escalade": 24,
    "apaisement": 0,
    "ton": 0.67,
-   "sens_probable": 1,
+   "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Sherritt shares nearly double after US strikes Cuba - Mining.com",
+     "source": "Mining.com",
+     "date": "Mon, 28 Dec 2026 21:33:45 GMT"
+    },
+    {
+     "titre": "Ethiopia–Sudan Relations in the Shadow of War - horn review",
+     "source": "horn review",
+     "date": "Mon, 28 Dec 2026 20:52:46 GMT"
+    },
     {
      "titre": "House Democrats To Advance War Powers Resolution To Halt Military Hostilities - Sahi",
      "source": "Sahi",
@@ -57,16 +67,6 @@
      "titre": "Five Books to Understand Geopolitical Hotspots and International Crises - Modern Diplomacy",
      "source": "Modern Diplomacy",
      "date": "Mon, 28 Dec 2026 19:47:50 GMT"
-    },
-    {
-     "titre": "Will strikes on Cuba pressure the new Congress to reassert its power over war? - NPR",
-     "source": "NPR",
-     "date": "Mon, 28 Dec 2026 19:30:58 GMT"
-    },
-    {
-     "titre": "SMX: Rising Production Costs Are Turning Plastic Recycling Into a Business Necessity - TradingView",
-     "source": "TradingView",
-     "date": "Mon, 28 Dec 2026 18:15:00 GMT"
     }
    ],
    "source": "Google News"
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.08,
+   "pic_couverture": 0.91,
    "reference": "7 j",
-   "titres_6h": 39,
-   "titres_24h": 81,
-   "escalade": 52,
-   "apaisement": 16,
-   "ton": 0.51,
+   "titres_6h": 33,
+   "titres_24h": 82,
+   "escalade": 50,
+   "apaisement": 18,
+   "ton": 0.44,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Frustrated Putin goes scorched earth on Ukraine — inflicts mindboggling $220B in damages - New York Post",
+     "source": "New York Post",
+     "date": "Mon, 28 Dec 2026 21:32:00 GMT"
+    },
+    {
+     "titre": "Nearly half of Russia's small businesses could close within months - TechRadar",
+     "source": "TechRadar",
+     "date": "Mon, 28 Dec 2026 20:35:00 GMT"
+    },
     {
      "titre": "3 killed after Russian drone strikes entrance to shelter in Shostka, officials say - The Kyiv Independent",
      "source": "The Kyiv Independent",
      "date": "Mon, 28 Dec 2026 20:12:58 GMT"
     },
     {
-     "titre": "Putin sends Europe regrets after missile breaches NATO airspace - Washington Examiner",
-     "source": "Washington Examiner",
-     "date": "Mon, 28 Dec 2026 20:06:43 GMT"
-    },
-    {
-     "titre": "Ukraine’s Defense Ministry analyzes how Russia exploited Christmas ceasefire - Ukrinform",
-     "source": "Ukrinform",
-     "date": "Mon, 28 Dec 2026 19:33:00 GMT"
-    },
-    {
-     "titre": "Russia Is Threatening to Bomb Poland over New Radar Systems - The National Interest",
-     "source": "The National Interest",
-     "date": "Mon, 28 Dec 2026 19:32:50 GMT"
+     "titre": "Lavrov says russia will not agree to permanent ceasefire with Ukraine: what is reason? - Ukranews",
+     "source": "Ukranews",
+     "date": "Mon, 28 Dec 2026 20:00:01 GMT"
     }
    ],
    "source": "Google News"
@@ -109,15 +109,20 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 1.29,
+   "pic_couverture": 1.12,
    "reference": "7 j",
-   "titres_6h": 16,
-   "titres_24h": 60,
+   "titres_6h": 14,
+   "titres_24h": 58,
    "escalade": 20,
    "apaisement": 4,
    "ton": 0.38,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Airlines body urges Centre to act on SpiceJet crisis, warns against another carrier collapse - Goa Chronicle",
+     "source": "Goa Chronicle",
+     "date": "Mon, 28 Dec 2026 21:18:38 GMT"
+    },
     {
      "titre": "Slovak prime minister meets Putin at Kremlin, calls for more ceasefires in Ukraine - Nacionale",
      "source": "Nacionale",
@@ -132,11 +137,6 @@
      "titre": "World reacts to US military attack on Cuba - Al Jazeera",
      "source": "Al Jazeera",
      "date": "Mon, 28 Dec 2026 19:25:07 GMT"
-    },
-    {
-     "titre": "Putin will 'weaponise' cost of living crisis & make UK food prices soar - The Irish Sun",
-     "source": "The Irish Sun",
-     "date": "Mon, 28 Dec 2026 18:44:37 GMT"
     }
    ],
    "source": "Google News"
@@ -144,34 +144,34 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.28,
+   "pic_couverture": 1.27,
    "reference": "7 j",
    "titres_6h": 27,
-   "titres_24h": 98,
-   "escalade": 20,
-   "apaisement": 3,
-   "ton": 0.27,
+   "titres_24h": 99,
+   "escalade": 18,
+   "apaisement": 6,
+   "ton": 0.19,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Form 4 iShares Bitcoin Trust ETF For: 28 December By Investing.com - Investing.com Nigeria",
-     "source": "Investing.com Nigeria",
-     "date": "Mon, 28 Dec 2026 21:03:40 GMT"
+     "titre": "Pentagon to drop CXMT from China military list, but 2027 federal ban remains - Cryptopolitan",
+     "source": "Cryptopolitan",
+     "date": "Mon, 28 Dec 2026 21:46:12 GMT"
     },
     {
-     "titre": "BlackRock Accounts for 84% of Bitcoin ETF Outflows Since November - The Crypto Times",
-     "source": "The Crypto Times",
-     "date": "Mon, 28 Dec 2026 20:34:18 GMT"
+     "titre": "SEC Moves to Ease Broker-Dealer Entry Into Digital Assets, Setting Up Competition With Exchanges - bloomingbit",
+     "source": "bloomingbit",
+     "date": "Mon, 28 Dec 2026 21:41:28 GMT"
     },
     {
-     "titre": "Country of the Year 2026: The Regions That Had the Biggest Impact on Crypto - Bitcoin News",
-     "source": "Bitcoin News",
-     "date": "Mon, 28 Dec 2026 20:17:44 GMT"
+     "titre": "$7.9 Trillion Fidelity Absorbs 2,607 Bitcoin (BTC) as Price Pulls Back - Cryptonews.net",
+     "source": "Cryptonews.net",
+     "date": "Mon, 28 Dec 2026 21:23:49 GMT"
     },
     {
-     "titre": "Bitcoin Analyst Daniel Batten Calls for End to Mandatory KYC Checks - TOKENPOST",
-     "source": "TOKENPOST",
-     "date": "Mon, 28 Dec 2026 20:12:09 GMT"
+     "titre": "SEC proposal could bring crypto and tokenized assets to brokerage accounts - PrimeXBT",
+     "source": "PrimeXBT",
+     "date": "Mon, 28 Dec 2026 21:02:44 GMT"
     }
    ],
    "source": "Google News"
@@ -179,12 +179,12 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.96,
+   "pic_couverture": 0.62,
    "reference": "7 j",
-   "titres_6h": 14,
+   "titres_6h": 9,
    "titres_24h": 60,
-   "escalade": 31,
-   "apaisement": 7,
+   "escalade": 29,
+   "apaisement": 6,
    "ton": 0.62,
    "sens_probable": 0,
    "titres": [
@@ -214,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797888731803,
-    "c6": 15
-   },
    {
     "t": 1797891371800,
     "c6": 12
@@ -1165,13 +1161,13 @@
    {
     "t": 1798491988550,
     "c6": 17
+   },
+   {
+    "t": 1798494696645,
+    "c6": 16
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797888731803,
-    "c6": 8
-   },
    {
     "t": 1797891371800,
     "c6": 8
@@ -2119,13 +2115,13 @@
    {
     "t": 1798491988550,
     "c6": 20
+   },
+   {
+    "t": 1798494696645,
+    "c6": 19
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797888731803,
-    "c6": 36
-   },
    {
     "t": 1797891371800,
     "c6": 37
@@ -3073,13 +3069,13 @@
    {
     "t": 1798491988550,
     "c6": 39
+   },
+   {
+    "t": 1798494696645,
+    "c6": 33
    }
   ],
   "GER40": [
-   {
-    "t": 1797888731803,
-    "c6": 14
-   },
    {
     "t": 1797891371800,
     "c6": 16
@@ -4027,13 +4023,13 @@
    {
     "t": 1798491988550,
     "c6": 16
+   },
+   {
+    "t": 1798494696645,
+    "c6": 14
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797888731803,
-    "c6": 29
-   },
    {
     "t": 1797891371800,
     "c6": 32
@@ -4981,13 +4977,13 @@
    {
     "t": 1798491988550,
     "c6": 27
+   },
+   {
+    "t": 1798494696645,
+    "c6": 27
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797888731803,
-    "c6": 22
-   },
    {
     "t": 1797891371800,
     "c6": 20
@@ -5935,6 +5931,10 @@
    {
     "t": 1798491988550,
     "c6": 14
+   },
+   {
+    "t": 1798494696645,
+    "c6": 9
    }
   ]
  }
