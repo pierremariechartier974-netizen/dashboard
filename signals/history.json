@@ -6334,7 +6334,7 @@
    "m3": false,
    "m5": false
   },
-  "statut": "ouvert",
+  "statut": "clos",
   "etapes": 1,
   "stop_initial": 48510,
   "tp1_pris": false,
@@ -6357,6 +6357,9 @@
    }
   ],
   "stop_courant": 48154,
-  "nouveau_stop": 48154
+  "nouveau_stop": 48154,
+  "issue": "break-even",
+  "r": 0,
+  "clos_le": 1798447525408
  }
 ]
