@@ -1,107 +1,86 @@
 {
- "le": 1798460781607,
+ "le": 1798463488426,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "élevé",
-   "pic_couverture": 2.56,
+   "pic_couverture": 2.41,
    "reference": "7 j",
-   "titres_6h": 35,
-   "titres_24h": 66,
-   "escalade": 30,
+   "titres_6h": 33,
+   "titres_24h": 64,
+   "escalade": 28,
    "apaisement": 2,
-   "ton": 0.61,
+   "ton": 0.59,
    "sens_probable": 1,
    "titres": [
+    {
+     "titre": "How Trump has increased pressure on Cuba since ousting Maduro in Venezuela - The Mighty 790 KFGO",
+     "source": "The Mighty 790 KFGO",
+     "date": "Mon, 28 Dec 2026 12:26:05 GMT"
+    },
     {
      "titre": "Trump Orders Strikes on Cuba Amid Oil Blockade - NewzTodays",
      "source": "NewzTodays",
      "date": "Mon, 28 Dec 2026 12:17:06 GMT"
     },
     {
-     "titre": "Cuban president condemns ‘cowardly’ US strike ordered by Trump - Kilburn Times",
-     "source": "Kilburn Times",
-     "date": "Mon, 28 Dec 2026 12:11:52 GMT"
-    },
-    {
-     "titre": "How Trump has increased pressure on Cuba since ousting Maduro in Venezuela - The Straits Times",
-     "source": "The Straits Times",
-     "date": "Mon, 28 Dec 2026 12:05:00 GMT"
-    },
-    {
      "titre": "Oil Rises After U.S. Strike on Cuba - WSJ",
      "source": "WSJ",
      "date": "Mon, 28 Dec 2026 12:00:00 GMT"
+    },
+    {
+     "titre": "Fires break out on three more oil tankers in Strait of Hormuz - Apa.az",
+     "source": "Apa.az",
+     "date": "Mon, 28 Dec 2026 11:46:00 GMT"
     }
    ],
    "source": "Google News"
   },
   "XAUUSD": {
    "nom": "Or",
-   "niveau": "élevé",
-   "pic_couverture": 2.87,
+   "niveau": "normal",
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 29,
-   "titres_24h": 58,
-   "escalade": 22,
-   "apaisement": 1,
-   "ton": 0.46,
-   "sens_probable": 1,
-   "titres": [
-    {
-     "titre": "Dollar gains and stocks falter as US strike on Cuba rattles investor sentiment - The National",
-     "source": "The National",
-     "date": "Mon, 28 Dec 2026 12:11:15 GMT"
-    },
-    {
-     "titre": "Russia Condemns US Strike on Cuba and Warns of Escalation - bsinews.id",
-     "source": "bsinews.id",
-     "date": "Mon, 28 Dec 2026 12:09:11 GMT"
-    },
-    {
-     "titre": "Finland's Stubb says briefed Zelensky on downed Russian cruise missile - Business Recorder",
-     "source": "Business Recorder",
-     "date": "Mon, 28 Dec 2026 12:08:17 GMT"
-    },
-    {
-     "titre": "The Geography of Power: From Cuba to Taiwan, Who Is Next? - Modern Ghana",
-     "source": "Modern Ghana",
-     "date": "Mon, 28 Dec 2026 12:07:00 GMT"
-    }
-   ],
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
+   "sens_probable": 0,
+   "titres": [],
    "source": "Google News"
   },
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.23,
+   "pic_couverture": 1.12,
    "reference": "7 j",
-   "titres_6h": 45,
-   "titres_24h": 88,
-   "escalade": 34,
-   "apaisement": 24,
-   "ton": 0.16,
+   "titres_6h": 41,
+   "titres_24h": 89,
+   "escalade": 38,
+   "apaisement": 22,
+   "ton": 0.25,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Russian strikes on Ukraine kill 4 and bring new blackouts ahead of planned ceasefire - WHEC.com",
-     "source": "WHEC.com",
-     "date": "Mon, 28 Dec 2026 12:25:10 GMT"
+     "titre": "The Missing Middle: Why NATO Struggles to Deter Russia’s Hybrid War - International Centre for Defence and Security",
+     "source": "International Centre for Defence and Security",
+     "date": "Mon, 28 Dec 2026 12:39:24 GMT"
     },
     {
-     "titre": "Zelensky Warns of Major Russian Attack Ahead of New Year Ceasefire - Oj - Odessa Journal",
-     "source": "Odessa Journal",
-     "date": "Mon, 28 Dec 2026 12:10:31 GMT"
+     "titre": "Russian strikes on Ukraine kill 4 and bring new blackouts ahead of planned ceasefire - Ottumwa Courier",
+     "source": "Ottumwa Courier",
+     "date": "Mon, 28 Dec 2026 12:21:48 GMT"
     },
     {
-     "titre": "SSU Foils Over 400 Russian Terrorist Attacks and Sabotage Plots - Oj - Odessa Journal",
-     "source": "Odessa Journal",
-     "date": "Mon, 28 Dec 2026 12:05:36 GMT"
+     "titre": "Zelenskyy: Intelligence says Russia may strike with 70 missiles, air defence needed - Українська правда",
+     "source": "Українська правда",
+     "date": "Mon, 28 Dec 2026 12:12:00 GMT"
     },
     {
-     "titre": "One Every 10 Minutes—Ukraine’s “Magyar’s Birds” Reports Hitting 50,000 Russian Troops in 2026 - UNITED24 Media",
-     "source": "UNITED24 Media",
-     "date": "Mon, 28 Dec 2026 12:04:17 GMT"
+     "titre": "Russia denounces US strike on Cuba as 'unprovoked act of aggression' - Reuters",
+     "source": "Reuters",
+     "date": "Mon, 28 Dec 2026 12:10:49 GMT"
     }
    ],
    "source": "Google News"
@@ -109,34 +88,34 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "élevé",
-   "pic_couverture": 2.16,
+   "pic_couverture": 2.56,
    "reference": "7 j",
-   "titres_6h": 26,
-   "titres_24h": 55,
-   "escalade": 12,
+   "titres_6h": 31,
+   "titres_24h": 56,
+   "escalade": 15,
    "apaisement": 1,
-   "ton": 0.33,
+   "ton": 0.37,
    "sens_probable": -1,
    "titres": [
+    {
+     "titre": "SpiceJet crisis: FIA seeks urgent govt intervention, warns failure of another airline could seriously impa - The Economic Times",
+     "source": "The Economic Times",
+     "date": "Mon, 28 Dec 2026 13:00:00 GMT"
+    },
+    {
+     "titre": "U.S. launches military strike on Cuba - NBC News",
+     "source": "NBC News",
+     "date": "Mon, 28 Dec 2026 12:34:00 GMT"
+    },
+    {
+     "titre": "Yevhen Mahda: Cuba Cannot Count on Russian Military Support - Oj - Odessa Journal",
+     "source": "Odessa Journal",
+     "date": "Mon, 28 Dec 2026 12:17:20 GMT"
+    },
     {
      "titre": "Why Has the US Struck Cuba, and Could the Escalation Trigger a Wider Crisis? - Modern Diplomacy",
      "source": "Modern Diplomacy",
      "date": "Mon, 28 Dec 2026 12:04:16 GMT"
-    },
-    {
-     "titre": "Why has the US struck Cuba and what do we know so far? - BBC",
-     "source": "BBC",
-     "date": "Mon, 28 Dec 2026 11:41:32 GMT"
-    },
-    {
-     "titre": "Russia unlikely to come to Cuba’s aid; no repeat of Cuban missile crisis expected – analyst - Ukrinform",
-     "source": "Ukrinform",
-     "date": "Mon, 28 Dec 2026 11:41:00 GMT"
-    },
-    {
-     "titre": "China, Russia Warn Washington as US Strikes on Cuba Raise Fears of Wider Crisis - Khaama Press",
-     "source": "Khaama Press",
-     "date": "Mon, 28 Dec 2026 11:35:04 GMT"
     }
    ],
    "source": "Google News"
@@ -144,34 +123,34 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.48,
+   "pic_couverture": 1.75,
    "reference": "7 j",
-   "titres_6h": 32,
-   "titres_24h": 94,
-   "escalade": 13,
-   "apaisement": 1,
-   "ton": 0.25,
+   "titres_6h": 38,
+   "titres_24h": 97,
+   "escalade": 17,
+   "apaisement": 3,
+   "ton": 0.26,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Trump’s Cuba Strike Weighs on BTC as ETF Flows Stay Soft - DailyCoin",
-     "source": "DailyCoin",
-     "date": "Mon, 28 Dec 2026 12:01:00 GMT"
+     "titre": "Bitcoin ETF Trading Resumes After a $7.6M Christmas Week - Altcoin Buzz",
+     "source": "Altcoin Buzz",
+     "date": "Mon, 28 Dec 2026 13:08:33 GMT"
     },
     {
-     "titre": "XRP Price Falls Below $0.77, Worse Than Bitcoin. Record ETF Exits Explain Why - The Crypto Times",
-     "source": "The Crypto Times",
-     "date": "Mon, 28 Dec 2026 11:32:42 GMT"
-    },
-    {
-     "titre": "South Korea Plans to Introduce Quantum Security Requirement for Cryptocurrency Listings - Bitcoin Sistemi",
-     "source": "Bitcoin Sistemi",
-     "date": "Mon, 28 Dec 2026 11:29:41 GMT"
+     "titre": "Wall Street's Most Accurate Analysts Weigh In On 3 Health Care Stocks With Over 3% Dividend Yields - Longbridge",
+     "source": "Longbridge",
+     "date": "Mon, 28 Dec 2026 13:05:00 GMT"
     },
     {
      "titre": "XRP's Wild 2026: Early Rally, US Commodity Status, Then a Slide Below $1 - Bitcoin News",
      "source": "Bitcoin News",
-     "date": "Mon, 28 Dec 2026 11:25:55 GMT"
+     "date": "Mon, 28 Dec 2026 12:59:28 GMT"
+    },
+    {
+     "titre": "Bitcoin price today slips near $48,000 amid Trump’s Cuba strike and US-China tensions - why is crypto mark - The Economic Times",
+     "source": "The Economic Times",
+     "date": "Mon, 28 Dec 2026 12:50:24 GMT"
     }
    ],
    "source": "Google News"
@@ -179,34 +158,34 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 1.16,
+   "pic_couverture": 1.37,
    "reference": "7 j",
-   "titres_6h": 17,
-   "titres_24h": 57,
-   "escalade": 18,
-   "apaisement": 2,
-   "ton": 0.42,
+   "titres_6h": 20,
+   "titres_24h": 59,
+   "escalade": 21,
+   "apaisement": 1,
+   "ton": 0.49,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "China Slams US for Violating Cuba’s Sovereignty With Airstrikes - Bloomberg.com",
-     "source": "Bloomberg.com",
-     "date": "Mon, 28 Dec 2026 11:53:00 GMT"
+     "titre": "Trump Rejects Signing AI Chip Export Restrictions Amid China Tensions - cwibc.co.id",
+     "source": "cwibc.co.id",
+     "date": "Mon, 28 Dec 2026 13:09:11 GMT"
     },
     {
-     "titre": "SocGen games out three scenarios for Chip War 2.0 - TradingView",
-     "source": "TradingView",
-     "date": "Mon, 28 Dec 2026 11:35:26 GMT"
+     "titre": "World governments react to Trump's Cuba strikes with skepticism, urge no further escalation - Fox News",
+     "source": "Fox News",
+     "date": "Mon, 28 Dec 2026 12:44:11 GMT"
     },
     {
      "titre": "Opinion | Trump’s tariff report card: It’s ugly - The Washington Post",
      "source": "The Washington Post",
-     "date": "Mon, 28 Dec 2026 11:11:03 GMT"
+     "date": "Mon, 28 Dec 2026 12:39:39 GMT"
     },
     {
-     "titre": "The Real Story Behind the Nvidia Chip Scandal - Washington Monthly",
-     "source": "Washington Monthly",
-     "date": "Mon, 28 Dec 2026 10:00:00 GMT"
+     "titre": "2026: The year tariffs huffed and puffed, and the door blew open to China - Automotive News",
+     "source": "Automotive News",
+     "date": "Mon, 28 Dec 2026 12:36:00 GMT"
     }
    ],
    "source": "Google News"
@@ -214,10 +193,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797858083074,
-    "c6": 0
-   },
    {
     "t": 1797860787737,
     "c6": 18
@@ -1165,13 +1140,13 @@
    {
     "t": 1798460781607,
     "c6": 35
+   },
+   {
+    "t": 1798463488426,
+    "c6": 33
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797858083074,
-    "c6": 17
-   },
    {
     "t": 1797860787737,
     "c6": 17
@@ -2119,13 +2094,13 @@
    {
     "t": 1798460781607,
     "c6": 29
+   },
+   {
+    "t": 1798463488426,
+    "c6": 0
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797858083074,
-    "c6": 0
-   },
    {
     "t": 1797860787737,
     "c6": 62
@@ -3073,13 +3048,13 @@
    {
     "t": 1798460781607,
     "c6": 45
+   },
+   {
+    "t": 1798463488426,
+    "c6": 41
    }
   ],
   "GER40": [
-   {
-    "t": 1797858083074,
-    "c6": 0
-   },
    {
     "t": 1797860787737,
     "c6": 20
@@ -4027,14 +4002,14 @@
    {
     "t": 1798460781607,
     "c6": 26
+   },
+   {
+    "t": 1798463488426,
+    "c6": 31
    }
   ],
   "BTCUSD": [
    {
-    "t": 1797858083074,
-    "c6": 0
-   },
-   {
     "t": 1797860787737,
     "c6": 42
    },
@@ -4981,14 +4956,14 @@
    {
     "t": 1798460781607,
     "c6": 32
+   },
+   {
+    "t": 1798463488426,
+    "c6": 38
    }
   ],
   "AUDUSD": [
    {
-    "t": 1797858083074,
-    "c6": 35
-   },
-   {
     "t": 1797860787737,
     "c6": 31
    },
@@ -5935,6 +5910,10 @@
    {
     "t": 1798460781607,
     "c6": 17
+   },
+   {
+    "t": 1798463488426,
+    "c6": 20
    }
   ]
  }
