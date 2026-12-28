@@ -264,7 +264,14 @@
     "min": 0.5
    }
   },
-  "_filtres": "28/12 (Pierre) : 3 filtres validés après backtest 2 ans (meilleurs les deux années) : POC du jour à ≥ 1R devant l'entrée (tous actifs ; or +15,3→+16R, USD/JPY +14,4→+16,2R, DAX +7,9→+9,5R) ; or écarté si l'argent n'est pas lui aussi tendu du même côté de son VWAP (+15,3→+20,2R, 83 % des trades) ; USD/JPY et BTC seulement si le flux 50 min est encore dans le sens de l'excès (< −0,1 ; USD/JPY +14→+22R, BTC +6→+11R, échantillon réduit 40-48 trades). Nasdaq (bougies Capital.com) non testé avec le filtre POC"
+  "_filtres": "28/12 (Pierre) : 3 filtres validés après backtest 2 ans (meilleurs les deux années) : POC du jour à ≥ 1R devant l'entrée (tous actifs ; or +15,3→+16R, USD/JPY +14,4→+16,2R, DAX +7,9→+9,5R) ; or écarté si l'argent n'est pas lui aussi tendu du même côté de son VWAP (+15,3→+20,2R, 83 % des trades) ; USD/JPY et BTC seulement si le flux 50 min est encore dans le sens de l'excès (< −0,1 ; USD/JPY +14→+22R, BTC +6→+11R, échantillon réduit 40-48 trades). Nasdaq (bougies Capital.com) non testé avec le filtre POC",
+  "gestion_par_actif": {
+   "EURUSD": {
+    "tp1": "2R",
+    "tp2": "vwap"
+   }
+  },
+  "_gestion_par_actif": "28/12 (Pierre) : EUR/USD en gestion 50 % à 2R + break-even, reste au VWAP (backtest 2 ans avec filtres : +47,5R contre +33,7R, meilleur les deux années ; si le VWAP est plus près que 2R, tout est pris à 2R)"
  },
  "alpha_inverse": {
   "actif": true,

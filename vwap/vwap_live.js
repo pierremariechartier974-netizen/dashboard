@@ -122,7 +122,7 @@ async function entrer(sym, dir, c, ext, niv, rang, now) {
   const perdu = -Math.min(0, JOURNAL.filter(x => jourR(x.clos) === jourR(now)).reduce((a, x) => a + (x.usd || 0), 0)), ouvert = ETAT.ouverts.filter(o => !o.be).reduce((a, o) => a + o.risque, 0);
   if ((perdu + ouvert + risque) / acc.solde * 100 > (C.perte_max_jour_pct || 2.5)) { await tg(`⏸️ ${sym} ${sens} : signal valide mais limite du jour atteinte.`); return; }
   if (ETAT.ouverts.some(o => o.symbole === sym)) { console.log('[vwap] déjà une position sur', sym); return; }
-  const G = C.gestion || { tp1: 'bande', tp2: 'bande' }, bande = k => c.vw - dir * k * c.sg + off;
+  const G = (C.gestion_par_actif || {})[sym] || C.gestion || { tp1: 'bande', tp2: 'bande' }, /* 28/12 (Pierre) : EUR/USD = 50 % à 2R + break-even, reste au VWAP */ bande = k => c.vw - dir * k * c.sg + off;
   const cible = (x, R) => x === 'bande' ? null : x === 'vwap' ? c.vw + off : /^(\d)R$/.test(x) ? px + dir * +x[0] * R : null;
   let stop = sl, jambes = [], T, R, t1, t2;
   for (let essai = 0; essai < 3; essai++) {
