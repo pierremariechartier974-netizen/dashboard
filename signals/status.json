@@ -1,10 +1,10 @@
 {
- "le": 1798479625786,
+ "le": 1798479925596,
  "fenetre": "session de New York",
  "setups": true,
  "actifs": {
   "XAUUSD": "demand H4 touchée, CHoCH M5 pas encore validé ; aucune supply touchée",
-  "EURUSD": "aucune demand touchée ; zone flip H4 touchée mais hors retracement Fibonacci",
+  "EURUSD": "aucune demand touchée ; CHoCH M5 trop ancien (plus de 30 min)",
   "GER40": "CHoCH M5 trop ancien (plus de 30 min) ; aucune supply touchée",
   "BTCUSD": "CHoCH M5 trop ancien (plus de 30 min) ; CHoCH M5 trop ancien (plus de 30 min)",
   "USOIL": "aucune demand touchée ; CHoCH M5 trop ancien (plus de 30 min)"
@@ -19,7 +19,7 @@
  "bougies": {
   "BTCUSD": {
    "source": "Alpine (recalées sur Capital.com)",
-   "ecart": -30
+   "ecart": -31
   },
   "EURUSD": {
    "source": "Alpine (recalées sur Capital.com)",
