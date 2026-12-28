@@ -1,18 +1,28 @@
 {
- "le": 1798449984658,
+ "le": 1798452703438,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
-   "niveau": "normal",
-   "pic_couverture": 1.79,
+   "niveau": "élevé",
+   "pic_couverture": 1.81,
    "reference": "7 j",
    "titres_6h": 25,
-   "titres_24h": 82,
-   "escalade": 17,
+   "titres_24h": 67,
+   "escalade": 21,
    "apaisement": 3,
-   "ton": 0.47,
-   "sens_probable": 0,
+   "ton": 0.53,
+   "sens_probable": 1,
    "titres": [
+    {
+     "titre": "NBC 6. . NBC6's Julia Bagg spoke to people who explain what the strike means to them. Live updates here: https://www.nbcmiami.com/news/national-international/live-updates-us-launches-strike-against-cuba/3904700/ - Facebook",
+     "source": "Facebook",
+     "date": "Mon, 28 Dec 2026 10:05:22 GMT"
+    },
+    {
+     "titre": "Unknown Projectile Hits Oil Tanker in Strait of Hormuz - WANA News Agency",
+     "source": "WANA News Agency",
+     "date": "Mon, 28 Dec 2026 09:34:06 GMT"
+    },
     {
      "titre": "Oil Rises After Trump Says U.S. Struck Cuba - WSJ",
      "source": "WSJ",
@@ -22,16 +32,6 @@
      "titre": "From Maduro's Capture To Oil Blockade: How Trump's Year-Long Squeeze Led To Cuba Strike - News18",
      "source": "News18",
      "date": "Mon, 28 Dec 2026 09:03:42 GMT"
-    },
-    {
-     "titre": "Iraq Shifts the Risks of Hormuz Oil Shipments to Buyers - Crude Oil Prices Today | OilPrice.com",
-     "source": "Crude Oil Prices Today | OilPrice.com",
-     "date": "Mon, 28 Dec 2026 08:50:25 GMT"
-    },
-    {
-     "titre": "Oil tanker targeted while departing the Strait of Hormuz; British authorities issue warnings to passing vessels - صوت الإمارات",
-     "source": "صوت الإمارات",
-     "date": "Mon, 28 Dec 2026 08:27:36 GMT"
     }
    ],
    "source": "Google News"
@@ -39,19 +39,19 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "élevé",
-   "pic_couverture": 2.7,
+   "pic_couverture": 2.58,
    "reference": "7 j",
-   "titres_6h": 27,
-   "titres_24h": 57,
+   "titres_6h": 26,
+   "titres_24h": 60,
    "escalade": 15,
-   "apaisement": 2,
-   "ton": 0.32,
+   "apaisement": 1,
+   "ton": 0.33,
    "sens_probable": 1,
    "titres": [
     {
      "titre": "Nasdaq 100 Futures Drop Nearly 1.5% After US Launches Military Strike on Cuba - TradingKey",
      "source": "TradingKey",
-     "date": "Mon, 28 Dec 2026 09:21:38 GMT"
+     "date": "Mon, 28 Dec 2026 09:33:45 GMT"
     },
     {
      "titre": "Dems Blast Trump For Attack On Cuba: ‘Illegal, Dangerous Escalation’ - HuffPost",
@@ -74,69 +74,69 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.95,
+   "pic_couverture": 1.09,
    "reference": "7 j",
-   "titres_6h": 35,
-   "titres_24h": 88,
+   "titres_6h": 40,
+   "titres_24h": 92,
    "escalade": 32,
-   "apaisement": 23,
-   "ton": 0.16,
+   "apaisement": 26,
+   "ton": 0.1,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Putin hosts Slovakian prime minister Fico, a rare visit to Moscow by an EU leader - Newsday",
+     "source": "Newsday",
+     "date": "Mon, 28 Dec 2026 10:08:11 GMT"
+    },
+    {
+     "titre": "Moscow rules out permanent ceasefire 'regardless of the talks,' Lavrov says - The Kyiv Independent",
+     "source": "The Kyiv Independent",
+     "date": "Mon, 28 Dec 2026 10:02:46 GMT"
+    },
+    {
+     "titre": "Russian strikes on Ukraine kill 4 and bring new blackouts in the capital, Kyiv - Audacy",
+     "source": "Audacy",
+     "date": "Mon, 28 Dec 2026 09:56:00 GMT"
+    },
     {
      "titre": "Russia’s War Against Ukraine Prompts Push for Dual Citizenship Restrictions in Latvia - UNITED24 Media",
      "source": "UNITED24 Media",
      "date": "Mon, 28 Dec 2026 09:18:36 GMT"
-    },
-    {
-     "titre": "Ukraine strikes Russian missile plant ahead of second holiday ceasefire - The Independent",
-     "source": "The Independent",
-     "date": "Mon, 28 Dec 2026 08:53:00 GMT"
-    },
-    {
-     "titre": "Ukraine Neutralizes Nearly 6,500 Russian Attack Drones in One Week, Including 872 Jet-Powered Shaheds - UNITED24 Media",
-     "source": "UNITED24 Media",
-     "date": "Mon, 28 Dec 2026 08:49:37 GMT"
-    },
-    {
-     "titre": "Ukraine’s SBU Took Out a Russian Ka-52 Deep Inside Russia—and Kept It Quiet for Months - UNITED24 Media",
-     "source": "UNITED24 Media",
-     "date": "Mon, 28 Dec 2026 08:41:18 GMT"
     }
    ],
    "source": "Google News"
   },
   "GER40": {
    "nom": "DAX",
-   "niveau": "normal",
-   "pic_couverture": 1.48,
+   "niveau": "élevé",
+   "pic_couverture": 1.89,
    "reference": "7 j",
-   "titres_6h": 18,
-   "titres_24h": 60,
-   "escalade": 11,
+   "titres_6h": 23,
+   "titres_24h": 62,
+   "escalade": 12,
    "apaisement": 1,
-   "ton": 0.34,
-   "sens_probable": 0,
+   "ton": 0.33,
+   "sens_probable": -1,
    "titres": [
+    {
+     "titre": "US launches airstrikes on Cuba: Targets, fallout, and global reaction revealed - RBC-Ukraine",
+     "source": "RBC-Ukraine",
+     "date": "Mon, 28 Dec 2026 09:50:44 GMT"
+    },
+    {
+     "titre": "Trump says US has launched strikes on Cuba in a major escalation - WHIO TV",
+     "source": "WHIO TV",
+     "date": "Mon, 28 Dec 2026 09:28:46 GMT"
+    },
     {
      "titre": "US launches military strike on Cuba - Roya News English",
      "source": "Roya News English",
-     "date": "Mon, 28 Dec 2026 09:12:29 GMT"
+     "date": "Mon, 28 Dec 2026 09:13:17 GMT"
     },
     {
      "titre": "A vision for Europe’s energy system: lower bills, fewer crises, better connections - Luxembourg Times",
      "source": "Luxembourg Times",
      "date": "Mon, 28 Dec 2026 09:03:22 GMT"
-    },
-    {
-     "titre": "Heatwaves dominate Luxembourg’s Word of the Year 2026 selection - Luxembourg Times",
-     "source": "Luxembourg Times",
-     "date": "Mon, 28 Dec 2026 09:03:21 GMT"
-    },
-    {
-     "titre": "Why has the US struck Cuba and what do we know so far? - BBC",
-     "source": "BBC",
-     "date": "Mon, 28 Dec 2026 08:56:46 GMT"
     }
    ],
    "source": "Google News"
@@ -144,34 +144,34 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.82,
+   "pic_couverture": 0.87,
    "reference": "7 j",
-   "titres_6h": 18,
-   "titres_24h": 95,
+   "titres_6h": 19,
+   "titres_24h": 79,
    "escalade": 11,
-   "apaisement": 0,
-   "ton": 0.34,
+   "apaisement": 1,
+   "ton": 0.31,
    "sens_probable": 0,
    "titres": [
     {
+     "titre": "GOPAX partially resumes crypto deposits and withdrawals after 52-day halt - TradingView",
+     "source": "TradingView",
+     "date": "Mon, 28 Dec 2026 10:02:14 GMT"
+    },
+    {
+     "titre": "South Korea unveils post-quantum cryptography plans for financial and crypto sectors - The Block",
+     "source": "The Block",
+     "date": "Mon, 28 Dec 2026 09:51:23 GMT"
+    },
+    {
      "titre": "Bitcoin Under Pressure as Trump Raises Prospect of War With Cuba - Coinpaper",
      "source": "Coinpaper",
-     "date": "Mon, 28 Dec 2026 09:25:36 GMT"
+     "date": "Mon, 28 Dec 2026 09:25:10 GMT"
     },
     {
-     "titre": "Bitcoin heads for worst quarter since 2022 as Q4 losses hit 42% | The Moon Show - Howl.Link",
-     "source": "Howl.Link",
-     "date": "Mon, 28 Dec 2026 09:16:19 GMT"
-    },
-    {
-     "titre": "DeBank hack or bug? Hi flaw drained 1,511 L2 balances - CryptoTicker.io",
-     "source": "CryptoTicker.io",
-     "date": "Mon, 28 Dec 2026 09:14:44 GMT"
-    },
-    {
-     "titre": "Bitcoin Slides Below $48K After US Military Strikes Cuba - Bitcoin News",
-     "source": "Bitcoin News",
-     "date": "Mon, 28 Dec 2026 09:07:57 GMT"
+     "titre": "Bitcoin to USDT: How Holders Stop the Bleeding - The Cryptonomist",
+     "source": "The Cryptonomist",
+     "date": "Mon, 28 Dec 2026 09:23:44 GMT"
     }
    ],
    "source": "Google News"
@@ -179,15 +179,25 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 1.21,
+   "pic_couverture": 1.15,
    "reference": "7 j",
-   "titres_6h": 18,
+   "titres_6h": 17,
    "titres_24h": 50,
    "escalade": 13,
    "apaisement": 3,
-   "ton": 0.31,
+   "ton": 0.3,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "The Real Story Behind the Nvidia Chip Scandal - Washington Monthly",
+     "source": "Washington Monthly",
+     "date": "Mon, 28 Dec 2026 10:00:00 GMT"
+    },
+    {
+     "titre": "China to Cut Import Tariffs on 936 Goods, Benefiting Fuel Cells, Medical Products and Critical Minerals - BigGo Finance",
+     "source": "BigGo Finance",
+     "date": "Mon, 28 Dec 2026 09:06:00 GMT"
+    },
     {
      "titre": "60 Minutes: BYD’s $10,000 EV vs 125%+ US Tariffs - shattered.io",
      "source": "shattered.io",
@@ -197,16 +207,6 @@
      "titre": "Nio Firefly passes 110,000 deliveries with China as its plan B - AutoNext.co",
      "source": "AutoNext.co",
      "date": "Mon, 28 Dec 2026 08:06:22 GMT"
-    },
-    {
-     "titre": "US export control bill: China’s Foreign Ministry affirms determination to defend China’s legitimate right - www.tmgm.com",
-     "source": "www.tmgm.com",
-     "date": "Mon, 28 Dec 2026 08:01:00 GMT"
-    },
-    {
-     "titre": "Fears of Middle East escalation - Nine.com.au",
-     "source": "Nine.com.au",
-     "date": "Mon, 28 Dec 2026 07:58:56 GMT"
     }
    ],
    "source": "Google News"
@@ -214,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797847283393,
-    "c6": 28
-   },
    {
     "t": 1797849977371,
     "c6": 26
@@ -1165,13 +1161,13 @@
    {
     "t": 1798449984658,
     "c6": 25
+   },
+   {
+    "t": 1798452703438,
+    "c6": 25
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797847283393,
-    "c6": 0
-   },
    {
     "t": 1797849977371,
     "c6": 22
@@ -2119,13 +2115,13 @@
    {
     "t": 1798449984658,
     "c6": 27
+   },
+   {
+    "t": 1798452703438,
+    "c6": 26
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797847283393,
-    "c6": 38
-   },
    {
     "t": 1797849977371,
     "c6": 39
@@ -3073,13 +3069,13 @@
    {
     "t": 1798449984658,
     "c6": 35
+   },
+   {
+    "t": 1798452703438,
+    "c6": 40
    }
   ],
   "GER40": [
-   {
-    "t": 1797847283393,
-    "c6": 0
-   },
    {
     "t": 1797849977371,
     "c6": 23
@@ -4027,14 +4023,14 @@
    {
     "t": 1798449984658,
     "c6": 18
+   },
+   {
+    "t": 1798452703438,
+    "c6": 23
    }
   ],
   "BTCUSD": [
    {
-    "t": 1797847283393,
-    "c6": 0
-   },
-   {
     "t": 1797849977371,
     "c6": 42
    },
@@ -4981,14 +4977,14 @@
    {
     "t": 1798449984658,
     "c6": 18
+   },
+   {
+    "t": 1798452703438,
+    "c6": 19
    }
   ],
   "AUDUSD": [
    {
-    "t": 1797847283393,
-    "c6": 20
-   },
-   {
     "t": 1797849977371,
     "c6": 29
    },
@@ -5935,6 +5931,10 @@
    {
     "t": 1798449984658,
     "c6": 18
+   },
+   {
+    "t": 1798452703438,
+    "c6": 17
    }
   ]
  }
