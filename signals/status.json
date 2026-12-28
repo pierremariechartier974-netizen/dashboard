@@ -1,9 +1,9 @@
 {
- "le": 1798468524274,
+ "le": 1798468824430,
  "fenetre": "session de New York",
  "setups": true,
  "actifs": {
-  "XAUUSD": "demand H4 touchée, CHoCH M5 pas encore validé ; aucune supply touchée",
+  "XAUUSD": "dans la zone ACHAT 3 568,80 – 3 603,31 : veille M1 lancée",
   "EURUSD": "demand H4 touchée, CHoCH M5 pas encore validé ; aucune supply touchée",
   "GER40": "aucune demand touchée ; supply H1 touchée, CHoCH M5 pas encore validé",
   "BTCUSD": "CHoCH M5 trop ancien (plus de 30 min) ; supply H4 touchée, CHoCH M5 pas encore validé",
@@ -35,12 +35,12 @@
   },
   "XAUUSD": {
    "source": "Alpine (recalées sur Capital.com)",
-   "ecart": 0.16
+   "ecart": 0.15
   }
  },
  "stats": {
-  "signaux": 47,
-  "clos": 45,
+  "signaux": 48,
+  "clos": 46,
   "gagnants": 17,
   "r_total": -0.16
  }

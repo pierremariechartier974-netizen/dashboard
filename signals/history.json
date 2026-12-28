@@ -6370,7 +6370,7 @@
   "cle": "XAUUSD|1|3568.78",
   "t": 1798464813157,
   "type": "ZONE",
-  "statut": "ouvert",
+  "statut": "clos",
   "etapes": 1,
   "source": "ordre limite (bord de zone)",
   "limite": true,
@@ -6518,6 +6518,163 @@
    }
   ],
   "stop_courant": 3583.71,
-  "kz_be_t": 1798466425311
+  "kz_be_t": 1798466425311,
+  "issue": "break-even",
+  "r": 0,
+  "clos_le": 1798468824430,
+  "kz_libere": 1798468824430
+ },
+ {
+  "cle": "XAUUSD|1|3568.78",
+  "t": 1798468670197,
+  "type": "ZONE",
+  "statut": "ouvert",
+  "etapes": 0,
+  "source": "ordre limite (bord de zone)",
+  "limite": true,
+  "symbole": "XAUUSD",
+  "sens": "ACHAT",
+  "entree": 3583.95,
+  "stop": 3567.2,
+  "zone": [
+   3568.78,
+   3584.58
+  ],
+  "epic": "GOLD",
+  "eurusd": 1.06803,
+  "etoiles": 4,
+  "variables": {
+   "vpin_eleve": 0,
+   "flux_aligne": 0,
+   "flux_contre": 0,
+   "zone_h4": 0,
+   "zone_h1_h4": 1,
+   "zone_fraiche": 1,
+   "zone_fvg": 1,
+   "zone_fib": 0,
+   "htf_aligne": 1,
+   "htf_contre": 0,
+   "ema50_h1_aligne": 0,
+   "ema200_h1_aligne": 0,
+   "inter_aligne": 1,
+   "inter_contre": 0,
+   "biais_macro_aligne": 0,
+   "gamma_confluence": 0,
+   "achat": 1,
+   "zone_flip": 0
+  },
+  "obstacles": [
+   {
+    "p": 3648.43,
+    "n": "supply H1",
+    "zone": 1,
+    "majeur": true
+   },
+   {
+    "p": 3702.91,
+    "n": "supply H1",
+    "zone": 1,
+    "majeur": true
+   },
+   {
+    "p": 3727.2,
+    "n": "supply H1",
+    "zone": 1,
+    "majeur": true
+   },
+   {
+    "p": 3641.18,
+    "n": "PDH"
+   },
+   {
+    "p": 3622.44,
+    "n": "PDL"
+   },
+   {
+    "p": 3690.34,
+    "n": "PWH"
+   },
+   {
+    "p": 3643.12,
+    "n": "AH"
+   },
+   {
+    "p": 3585.22,
+    "n": "AL"
+   },
+   {
+    "p": 3663.6,
+    "n": "EQH"
+   },
+   {
+    "p": 3674.89,
+    "n": "mur gamma R2"
+   },
+   {
+    "p": 3782.98,
+    "n": "mur gamma R3"
+   }
+  ],
+  "tp1": 3617.45,
+  "tp2": 3674.89,
+  "tp3": 3674.89,
+  "gestion": "suivi",
+  "be_r": 1.5,
+  "tp1_r": 2,
+  "tp1_part": 0.25,
+  "cibles": [
+   {
+    "p": 3622.44,
+    "n": "cible",
+    "rr": 2.3
+   },
+   {
+    "p": 3641.18,
+    "n": "cible",
+    "rr": 3.42
+   },
+   {
+    "p": 3643.12,
+    "n": "cible",
+    "rr": 3.53
+   },
+   {
+    "p": 3648.43,
+    "n": "cible",
+    "rr": 3.85
+   },
+   {
+    "p": 3663.6,
+    "n": "cible",
+    "rr": 4.76
+   },
+   {
+    "p": 3674.89,
+    "n": "cible",
+    "rr": 5.43
+   }
+  ],
+  "risque_facteur": 0.125,
+  "stop_initial": 3567.2,
+  "tp1_pris": false,
+  "tp2_pris": false,
+  "zones_opp": [
+   {
+    "lo": 3648.45,
+    "hi": 3657.8,
+    "tf": "H1"
+   },
+   {
+    "lo": 3702.93,
+    "hi": 3719.32,
+    "tf": "H1"
+   },
+   {
+    "lo": 3727.22,
+    "hi": 3741.08,
+    "tf": "H1"
+   }
+  ],
+  "stop_courant": 3567.2
  }
 ]
