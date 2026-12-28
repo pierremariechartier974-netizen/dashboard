@@ -22,7 +22,7 @@
    "k": 0,
    "gestion": "contre",
    "be": false,
-   "maxFav": 0.47420198128784197,
+   "maxFav": 0.5012383048981909,
    "fin": 1798723565582,
    "jambes": [
     {
@@ -74,7 +74,7 @@
    "k": 0,
    "gestion": "normale",
    "be": false,
-   "maxFav": 0.5934328358209149,
+   "maxFav": 0.8155223880597421,
    "fin": 1798727870197,
    "jambes": [
     {
@@ -126,7 +126,7 @@
    "k": 0,
    "gestion": "normale",
    "be": false,
-   "maxFav": 0.3914522543241921,
+   "maxFav": 0.5457333141680094,
    "fin": 1798728110889,
    "jambes": [
     {
@@ -154,6 +154,52 @@
    "raisons": [
     "contre EMA200 H1"
    ]
+  },
+  {
+   "reprise": false,
+   "id": "EURUSD|-1|1.06737|1798472124492",
+   "symbole": "EURUSD",
+   "epic": "EURUSD",
+   "sens": "VENTE",
+   "dir": -1,
+   "t": 1798473456216,
+   "e": 1.06745,
+   "sl": 1.06891,
+   "stop": 1.06891,
+   "R": 0.0014600000000000168,
+   "cibles": [
+    1.06307,
+    1.06015
+   ],
+   "k": 0,
+   "gestion": "normale",
+   "be": false,
+   "maxFav": 0,
+   "fin": 1798732656216,
+   "jambes": [
+    {
+     "nom": "TP1",
+     "taille": 81400,
+     "tp": 1.06453,
+     "dealId": "00000000-7d56-871d-04a5-24780055311e",
+     "niveau": 1.06745,
+     "garanti": true
+    },
+    {
+     "nom": "reste",
+     "taille": 244400,
+     "tp": 1.06015,
+     "dealId": "00000000-7d56-8739-04a5-24780055311e",
+     "niveau": 1.06742,
+     "garanti": true
+    }
+   ],
+   "risque": 475.73,
+   "zone": [
+    1.06737,
+    1.06877
+   ],
+   "raisons": []
   }
  ],
  "zones": {
@@ -219,6 +265,10 @@
   },
   "XAUUSD|1|3568.80|1798468824430": {
    "t": 1798468910889,
+   "issue": "trade"
+  },
+  "EURUSD|-1|1.06737|1798472124492": {
+   "t": 1798473456216,
    "issue": "trade"
   }
  },
