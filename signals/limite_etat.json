@@ -23,7 +23,7 @@
    "k": 0,
    "gestion": "normale",
    "be": false,
-   "maxFav": 0,
+   "maxFav": 1.27007299270086,
    "fin": 1798720582013,
    "jambes": [
     {
@@ -50,6 +50,57 @@
    ],
    "raisons": [
     "contre EMA200 H1"
+   ]
+  },
+  {
+   "reprise": false,
+   "id": "BTCUSD|1|47865|1798464323915",
+   "symbole": "BTCUSD",
+   "epic": "BTCUSD",
+   "sens": "ACHAT",
+   "dir": 1,
+   "t": 1798464365582,
+   "e": 48508.6,
+   "sl": 47781.8,
+   "stop": 47781.8,
+   "R": 726.7999999999956,
+   "cibles": [
+    50000,
+    50379,
+    50639,
+    52000,
+    60000
+   ],
+   "k": 0,
+   "gestion": "contre",
+   "be": false,
+   "maxFav": 0,
+   "fin": 1798723565582,
+   "jambes": [
+    {
+     "nom": "TP1",
+     "taille": 0.1624,
+     "tp": 49235,
+     "dealId": "00000000-7d55-3d60-04a5-24780055311e",
+     "niveau": 48508.6,
+     "garanti": true
+    },
+    {
+     "nom": "reste",
+     "taille": 0.1625,
+     "tp": 50000,
+     "dealId": "00000000-7d55-3d8f-04a5-24780055311e",
+     "niveau": 48529.87,
+     "garanti": true
+    }
+   ],
+   "risque": 236.07,
+   "zone": [
+    47865,
+    48697
+   ],
+   "raisons": [
+    "contre H4"
    ]
   }
  ],
@@ -104,6 +155,10 @@
   },
   "EURUSD|1|1.06686|1798461325113": {
    "t": 1798461382013,
+   "issue": "trade"
+  },
+  "BTCUSD|1|47865|1798464323915": {
+   "t": 1798464365582,
    "issue": "trade"
   }
  },
