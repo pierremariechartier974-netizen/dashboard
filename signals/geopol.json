@@ -1,142 +1,100 @@
 {
- "le": 1798476992373,
+ "le": 1798479692167,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
-   "niveau": "élevé",
-   "pic_couverture": 2.32,
+   "niveau": "normal",
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 32,
-   "titres_24h": 79,
-   "escalade": 42,
-   "apaisement": 5,
-   "ton": 0.57,
-   "sens_probable": 1,
-   "titres": [
-    {
-     "titre": "U.S. Confrontation With Cuba - Council on Foreign Relations",
-     "source": "Council on Foreign Relations",
-     "date": "Mon, 28 Dec 2026 16:33:22 GMT"
-    },
-    {
-     "titre": "Oil Futures Fall as Market Shrugs Off U.S. Strike on Cuba - WSJ",
-     "source": "WSJ",
-     "date": "Mon, 28 Dec 2026 16:18:00 GMT"
-    },
-    {
-     "titre": "US strikes Cuba: Maps show where F-35 jet fighters attacked Havana - USA Today",
-     "source": "USA Today",
-     "date": "Mon, 28 Dec 2026 16:17:00 GMT"
-    },
-    {
-     "titre": "How Trump has increased pressure on Cuba since ousting Maduro in Venezuela - Reuters",
-     "source": "Reuters",
-     "date": "Mon, 28 Dec 2026 16:12:27 GMT"
-    }
-   ],
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
+   "sens_probable": 0,
+   "titres": [],
    "source": "Google News"
   },
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.62,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 17,
-   "titres_24h": 54,
-   "escalade": 22,
-   "apaisement": 1,
-   "ton": 0.51,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Amazon’s Nuclear Bet: What It Means for Uranium Stocks - U.S. Gold Bureau",
-     "source": "U.S. Gold Bureau",
-     "date": "Mon, 28 Dec 2026 16:10:38 GMT"
-    },
-    {
-     "titre": "Donald Trump bombed Cuba, Bitcoin and gold both fell - TheStreet",
-     "source": "TheStreet",
-     "date": "Mon, 28 Dec 2026 15:56:30 GMT"
-    },
-    {
-     "titre": "The ‘Made in Europe’ principle does not bring geopolitical influence - Tomorrow's Affairs",
-     "source": "Tomorrow's Affairs",
-     "date": "Mon, 28 Dec 2026 15:31:51 GMT"
-    },
-    {
-     "titre": "US Bombs Cuba for the First Time Since the Bay of Pigs | Geopolitics Weekly - Geopolitical Monitor",
-     "source": "Geopolitical Monitor",
-     "date": "Mon, 28 Dec 2026 15:10:23 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.38,
+   "pic_couverture": 1.27,
    "reference": "7 j",
-   "titres_6h": 50,
-   "titres_24h": 86,
-   "escalade": 52,
+   "titres_6h": 46,
+   "titres_24h": 83,
+   "escalade": 48,
    "apaisement": 23,
-   "ton": 0.38,
+   "ton": 0.34,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Republican Support for Cuba Attacks vs. Iran War Before US Strikes - Newsweek",
-     "source": "Newsweek",
-     "date": "Mon, 28 Dec 2026 16:53:00 GMT"
-    },
-    {
-     "titre": "Putin Hosts Slovakia’s Fico as Pro-Russian EU Leader Calls for Renewed Ties With Moscow - UNITED24 Media",
+     "titre": "Russia’s National Guard Brings Rifles and Drone Simulators to Children’s New Year Events - UNITED24 Media",
      "source": "UNITED24 Media",
-     "date": "Mon, 28 Dec 2026 16:35:45 GMT"
+     "date": "Mon, 28 Dec 2026 17:12:27 GMT"
     },
     {
-     "titre": "Slovak PM Fico criticizes EU sanctions during Kremlin meeting with Putin - EUalive",
-     "source": "EUalive",
-     "date": "Mon, 28 Dec 2026 16:33:06 GMT"
+     "titre": "Slovak PM Fico meets Putin in Kremlin, calls for more ceasefires in Ukraine - Reuters",
+     "source": "Reuters",
+     "date": "Mon, 28 Dec 2026 17:11:21 GMT"
     },
     {
-     "titre": "US strikes on Cuba could be gift to Russia and China, political scientist says. Ukraine's interest, he argues, is for this war to end fast - Euromaidan Press",
-     "source": "Euromaidan Press",
-     "date": "Mon, 28 Dec 2026 16:17:39 GMT"
+     "titre": "Russia ready to talk to Europe about Ukraine war, Putin tells Fico - A News",
+     "source": "A News",
+     "date": "Mon, 28 Dec 2026 17:10:46 GMT"
+    },
+    {
+     "titre": "Ukraine voices solidarity with Cuban people, urges diplomatic solution amid US strikes - Anadolu Ajansı",
+     "source": "Anadolu Ajansı",
+     "date": "Mon, 28 Dec 2026 17:08:29 GMT"
     }
    ],
    "source": "Google News"
   },
   "GER40": {
    "nom": "DAX",
-   "niveau": "élevé",
-   "pic_couverture": 1.89,
+   "niveau": "normal",
+   "pic_couverture": 1.47,
    "reference": "7 j",
-   "titres_6h": 23,
-   "titres_24h": 57,
-   "escalade": 21,
+   "titres_6h": 18,
+   "titres_24h": 58,
+   "escalade": 20,
    "apaisement": 4,
-   "ton": 0.42,
-   "sens_probable": -1,
+   "ton": 0.37,
+   "sens_probable": 0,
    "titres": [
+    {
+     "titre": "UK could overtake Germany 'as Europe’s biggest economy' - EasternEye",
+     "source": "EasternEye",
+     "date": "Mon, 28 Dec 2026 17:17:29 GMT"
+    },
+    {
+     "titre": "Who Are Cuba’s Allies? Would Russia and China Defend Cuba Against the US? - PopTV Culture",
+     "source": "PopTV Culture",
+     "date": "Mon, 28 Dec 2026 16:35:09 GMT"
+    },
     {
      "titre": "European countries voice concern over US strikes on Cuba, urge de-escalation - Anadolu Ajansı",
      "source": "Anadolu Ajansı",
      "date": "Mon, 28 Dec 2026 15:10:53 GMT"
     },
     {
-     "titre": "Zelensky: Russia planning new massive missile strike - Today.Az",
-     "source": "Today.Az",
-     "date": "Mon, 28 Dec 2026 15:02:00 GMT"
-    },
-    {
-     "titre": "War around the world in 2026: Conflict deepens humanitarian crises - upi",
-     "source": "upi",
-     "date": "Mon, 28 Dec 2026 14:42:52 GMT"
-    },
-    {
-     "titre": "Furnaces Cold for First Time Since the 1940s: Russian Strikes Could Leave Ukraine With Zero Steel in 2027 - Kyiv Post",
-     "source": "Kyiv Post",
-     "date": "Mon, 28 Dec 2026 14:41:38 GMT"
+     "titre": "OPINION: The Iran War Energy Crisis is Just Getting Started: Bousso - EnergyNow",
+     "source": "EnergyNow",
+     "date": "Mon, 28 Dec 2026 15:10:06 GMT"
     }
    ],
    "source": "Google News"
@@ -144,34 +102,34 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.61,
+   "pic_couverture": 1.38,
    "reference": "7 j",
-   "titres_6h": 34,
-   "titres_24h": 98,
+   "titres_6h": 29,
+   "titres_24h": 97,
    "escalade": 18,
    "apaisement": 3,
-   "ton": 0.23,
+   "ton": 0.24,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Coinbase's $86M Christmas Hack Tops Last Quarter's Operating Income - Altcoin Buzz",
-     "source": "Altcoin Buzz",
-     "date": "Mon, 28 Dec 2026 15:39:32 GMT"
+     "titre": "$7.9 Trillion Fidelity Absorbs 2,607 Bitcoin (BTC) as Price Pulls Back - TradingView",
+     "source": "TradingView",
+     "date": "Mon, 28 Dec 2026 16:17:17 GMT"
+    },
+    {
+     "titre": "XRP's Wild 2026: Early Rally, US Commodity Status, Then a Slide Below $1 - Bitcoin News",
+     "source": "Bitcoin News",
+     "date": "Mon, 28 Dec 2026 16:00:00 GMT"
     },
     {
      "titre": "Bitcoin Falls After Coinbase Hack, Pushing Crypto Toward Historic Loss - Barron's",
      "source": "Barron's",
-     "date": "Mon, 28 Dec 2026 15:20:00 GMT"
+     "date": "Mon, 28 Dec 2026 15:44:00 GMT"
     },
     {
-     "titre": "EU crypto sanctions: Kyrgyzstan providers banned from January 7 - CryptoTicker.io",
-     "source": "CryptoTicker.io",
-     "date": "Mon, 28 Dec 2026 15:15:16 GMT"
-    },
-    {
-     "titre": "Bitcoin ETFs Draw $282M on Christmas Eve, Erase Weekly Outflows - CoinMarketCap",
-     "source": "CoinMarketCap",
-     "date": "Mon, 28 Dec 2026 15:15:00 GMT"
+     "titre": "Coinbase's $86M Christmas Hack Tops Last Quarter's Operating Income - Altcoin Buzz",
+     "source": "Altcoin Buzz",
+     "date": "Mon, 28 Dec 2026 15:39:32 GMT"
     }
    ],
    "source": "Google News"
@@ -183,30 +141,30 @@
    "reference": "7 j",
    "titres_6h": 22,
    "titres_24h": 62,
-   "escalade": 27,
-   "apaisement": 5,
-   "ton": 0.5,
+   "escalade": 28,
+   "apaisement": 4,
+   "ton": 0.53,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Opinion | Trump’s tariff report card: It’s ugly - The Washington Post",
+     "source": "The Washington Post",
+     "date": "Mon, 28 Dec 2026 17:09:39 GMT"
+    },
     {
      "titre": "Australia Seeks Intervention Ahead of Trump’s Lamb Import Decision - Western Ag Network",
      "source": "Western Ag Network",
      "date": "Mon, 28 Dec 2026 16:49:16 GMT"
     },
     {
-     "titre": "Opinion | Trump’s tariff report card: It’s ugly - The Washington Post",
-     "source": "The Washington Post",
-     "date": "Mon, 28 Dec 2026 15:39:39 GMT"
+     "titre": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war” - Adafruit",
+     "source": "Adafruit",
+     "date": "Mon, 28 Dec 2026 16:29:28 GMT"
     },
     {
      "titre": "China and Brazil Reject U.S. Military Threats Against Cuba as Trump Weighs His Next Move - Latin Times",
      "source": "Latin Times",
      "date": "Mon, 28 Dec 2026 15:30:55 GMT"
-    },
-    {
-     "titre": "China 2027 Tariff Adjustments and What They Mean for Importers - China Briefing",
-     "source": "China Briefing",
-     "date": "Mon, 28 Dec 2026 15:08:32 GMT"
     }
    ],
    "source": "Google News"
@@ -214,10 +172,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797873984317,
-    "c6": 19
-   },
    {
     "t": 1797875368951,
     "c6": 21
@@ -1165,13 +1119,13 @@
    {
     "t": 1798476992373,
     "c6": 32
+   },
+   {
+    "t": 1798479692167,
+    "c6": 0
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797873984317,
-    "c6": 14
-   },
    {
     "t": 1797875368951,
     "c6": 14
@@ -2119,13 +2073,13 @@
    {
     "t": 1798476992373,
     "c6": 17
+   },
+   {
+    "t": 1798479692167,
+    "c6": 0
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797873984317,
-    "c6": 56
-   },
    {
     "t": 1797875368951,
     "c6": 54
@@ -3073,13 +3027,13 @@
    {
     "t": 1798476992373,
     "c6": 50
+   },
+   {
+    "t": 1798479692167,
+    "c6": 46
    }
   ],
   "GER40": [
-   {
-    "t": 1797873984317,
-    "c6": 21
-   },
    {
     "t": 1797875368951,
     "c6": 18
@@ -4027,13 +3981,13 @@
    {
     "t": 1798476992373,
     "c6": 23
+   },
+   {
+    "t": 1798479692167,
+    "c6": 18
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797873984317,
-    "c6": 38
-   },
    {
     "t": 1797875368951,
     "c6": 39
@@ -4981,13 +4935,13 @@
    {
     "t": 1798476992373,
     "c6": 34
+   },
+   {
+    "t": 1798479692167,
+    "c6": 29
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797873984317,
-    "c6": 16
-   },
    {
     "t": 1797875368951,
     "c6": 18
@@ -5934,6 +5888,10 @@
    },
    {
     "t": 1798476992373,
+    "c6": 22
+   },
+   {
+    "t": 1798479692167,
     "c6": 22
    }
   ]
