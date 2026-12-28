@@ -780,5 +780,91 @@
   "annonces": [],
   "fin_veille": 1798444800000,
   "eurusd": 1.0686
+ },
+ {
+  "cle": "BTCUSD|-1|48237",
+  "t": 1798431923638,
+  "symbole": "BTCUSD",
+  "sens": "VENTE",
+  "zone": [
+   48237,
+   49328
+  ],
+  "stop": 49367,
+  "epic": "BTCUSD",
+  "etoiles": 4,
+  "variables": {
+   "vpin_eleve": 1,
+   "flux_aligne": 0,
+   "flux_contre": 0,
+   "zone_h4": 1,
+   "zone_h1_h4": 1,
+   "zone_fraiche": 1,
+   "zone_fvg": 0,
+   "zone_fib": 1,
+   "htf_aligne": 1,
+   "htf_contre": 0,
+   "ema50_h1_aligne": 1,
+   "ema200_h1_aligne": 0,
+   "inter_aligne": 0,
+   "inter_contre": 0,
+   "biais_macro_aligne": 0,
+   "gamma_confluence": 0,
+   "achat": 0,
+   "zone_flip": 1
+  },
+  "obstacles": [
+   {
+    "p": 47480,
+    "n": "demand H1",
+    "zone": 1,
+    "majeur": false
+   },
+   {
+    "p": 47150,
+    "n": "demand H1",
+    "zone": 1,
+    "majeur": false
+   },
+   {
+    "p": 44415,
+    "n": "PWL"
+   },
+   {
+    "p": 48229,
+    "n": "AL"
+   },
+   {
+    "p": 46083,
+    "n": "EQL"
+   },
+   {
+    "p": 48128,
+    "n": "mur gamma S1"
+   },
+   {
+    "p": 46000,
+    "n": "mur gamma S2"
+   },
+   {
+    "p": 45000,
+    "n": "mur gamma S3"
+   },
+   {
+    "p": 48009,
+    "n": "demand M15",
+    "zone": 1,
+    "majeur": false
+   },
+   {
+    "p": 47749,
+    "n": "demand M15",
+    "zone": 1,
+    "majeur": false
+   }
+  ],
+  "annonces": [],
+  "fin_veille": 1798444800000,
+  "eurusd": 1.0686
  }
 ]
