@@ -30,39 +30,9 @@
   "M15|3596.96|3602.38": 1798461376079
  },
  "derniere_entree": 1798461376079,
- "derniere_bougie": 1798480260000,
+ "derniere_bougie": 1798484280000,
  "annonce_demarrage": 1797270835903,
  "diag": [
-  {
-   "t": 1797616320000,
-   "sens": "VENTE",
-   "e": 3655.07,
-   "raison": "zone déjà jouée"
-  },
-  {
-   "t": 1797616500000,
-   "sens": "VENTE",
-   "e": 3653.71,
-   "raison": "zone déjà jouée"
-  },
-  {
-   "t": 1797616560000,
-   "sens": "ACHAT",
-   "e": 3654.27,
-   "raison": "aucune zone sur le plus haut / bas des 10 min"
-  },
-  {
-   "t": 1797616620000,
-   "sens": "VENTE",
-   "e": 3653.16,
-   "raison": "zone déjà jouée"
-  },
-  {
-   "t": 1797616680000,
-   "sens": "ACHAT",
-   "e": 3655.16,
-   "raison": "aucune zone sur le plus haut / bas des 10 min"
-  },
   {
    "t": 1797832860000,
    "sens": "VENTE",
@@ -10490,6 +10460,30 @@
    "sens": "ACHAT",
    "e": 3589.56,
    "raison": "aucune zone sur le plus haut / bas des 10 min"
+  },
+  {
+   "t": 1798480320000,
+   "sens": "VENTE",
+   "e": 3588.73,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (1 unité(s) de temps)"
+  },
+  {
+   "t": 1798480380000,
+   "sens": "ACHAT",
+   "e": 3590.1,
+   "raison": "aucune zone sur le plus haut / bas des 10 min"
+  },
+  {
+   "t": 1798480440000,
+   "sens": "ACHAT",
+   "e": 3590.76,
+   "raison": "aucune zone sur le plus haut / bas des 10 min"
+  },
+  {
+   "t": 1798480680000,
+   "sens": "VENTE",
+   "e": 3588.68,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (1 unité(s) de temps)"
   }
  ],
  "alertes": [
