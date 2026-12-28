@@ -1,0 +1,26 @@
+name: Test confluence argent sur la stratégie principale (or, 2 ans)
+on: workflow_dispatch
+permissions: { contents: read }
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - env:
+          CTRADER_CLIENT_ID: ${{ secrets.CTRADER_CLIENT_ID }}
+          CTRADER_CLIENT_SECRET: ${{ secrets.CTRADER_CLIENT_SECRET }}
+          CTRADER_ACCESS_TOKEN: ${{ secrets.CTRADER_ACCESS_TOKEN }}
+          CTRADER_REFRESH_TOKEN: ${{ secrets.CTRADER_REFRESH_TOKEN }}
+          JOURS: "740"
+          SANS_SPREAD: "1"
+          ACTIFS: "XAUUSD,XAGUSD"
+        run: node --max-old-space-size=6500 verif/ct_donnees.js "" /tmp/ct.json
+      - run: |
+          mkdir -p /tmp/g && git show origin/backtest-gestion:art.tar | tar -x -C /tmp/g
+          node --max-old-space-size=6500 verif/argent_principale.js /tmp/ct.json /tmp/g
+      - uses: actions/upload-artifact@v4
+        with: { name: argent, path: /tmp/argent.json, retention-days: 7 }
