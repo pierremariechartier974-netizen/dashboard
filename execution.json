@@ -63,7 +63,7 @@
    "actif": true,
    "depart": 5000,
    "risque_pct": 1,
-   "max_risque_trade_pct": 1,
+   "max_risque_trade_pct": 1.5,
    "perte_max_jour_pct": 3,
    "perte_max_pct": 6,
    "perte_max_type": "suiveuse",
@@ -93,7 +93,8 @@
    "limite": [
     "XAUUSD"
    ],
-   "_limite": "21/12 : ordres limites au bord de la zone acceptés sur ce compte (= limite_bord.vers_principal.alpine)"
+   "_limite": "21/12 : ordres limites au bord de la zone acceptés sur ce compte (= limite_bord.vers_principal.alpine)",
+   "_max_risque_28_12": "1,5 % autorisé seulement pour la SMT argent sur l'or (les autres trades restent à risque_pct × facteur ≤ 1)"
   },
   {
    "nom": "Upcomers EUR BTC",
@@ -137,7 +138,7 @@
    "actif": true,
    "depart": 50000,
    "risque_pct": 1,
-   "max_risque_trade_pct": 1,
+   "max_risque_trade_pct": 1.5,
    "perte_max_jour_pct": 3,
    "fermer_avant_annonce_min": 10,
    "inverse_autorise": true,
@@ -162,7 +163,8 @@
    "limite_risque_pct": {
     "GER40": 0.5
    },
-   "_limite_risque": "23/12 (Pierre) : ordres limites DAX à 0,5 % sur OR DAX (à 0,25 % : 2 lots, prise partielle TP1 impossible avec le minimum de 1 lot GECEUR)"
+   "_limite_risque": "23/12 (Pierre) : ordres limites DAX à 0,5 % sur OR DAX (à 0,25 % : 2 lots, prise partielle TP1 impossible avec le minimum de 1 lot GECEUR)",
+   "_max_risque_28_12": "1,5 % autorisé seulement pour la SMT argent sur l'or (les autres trades restent à risque_pct × facteur ≤ 1)"
   }
  ],
  "intraday_olinvest": {
@@ -456,5 +458,10 @@
   "12-24",
   "12-31"
  ],
- "_jours_sans_trade_reel": "26/12 (Pierre) : aucun nouveau trade sur Alpine et Upcomers les 24 et 31 décembre (date de La Réunion) ; les démos continuent pour mesurer ; positions ouvertes gérées normalement"
+ "_jours_sans_trade_reel": "26/12 (Pierre) : aucun nouveau trade sur Alpine et Upcomers les 24 et 31 décembre (date de La Réunion) ; les démos continuent pour mesurer ; positions ouvertes gérées normalement",
+ "smt_argent": {
+  "actif": true,
+  "risque_facteur": 1.5,
+  "_note": "28/12 (Pierre) : or confirmé avec divergence SMT argent (3 h) → étoile en plus et 1,5 % de risque au lieu de 1 % (seulement si le risque n'est pas déjà réduit). Backtest 2 ans : +28R PF 4,3 sur ces trades, 6-7 trades réels."
+ }
 }

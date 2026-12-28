@@ -313,6 +313,10 @@ check('Briefing de New York 30 min avant la kill zone US (Wall Street)', /kzUS\(
 check('ORB aussi sur « Test sniper » (profil sniper, état et journal séparés), « Test ORB » inchangé', JSON.parse(lire('execution.json')).orb.profils.sniper.capital_compte_id === JSON.parse(lire('execution.json')).sniper.capital_compte_id && /orb\$\{SUF\}_etat\.json/.test(lire('orb/orb_live.js')) && /ORB_PROFIL: sniper/.test(lire('.github/workflows/orb-sniper.yml')) && !/ORB_PROFIL/.test(lire('.github/workflows/orb-5min.yml')), 'profil ORB sniper');
 check('Pas de nouveau trade sur les comptes réels les 24 et 31 décembre (démos inchangées)', JSON.stringify(JSON.parse(lire('execution.json')).jours_sans_trade_reel) === '["12-24","12-31"]' && /jours_sans_trade_reel/.test(lire('ctrader_comptes.js')), 'jours sans trade');
 check('Gestion reprise sans 72 h pour les trades listés (EUR/USD du 24/12 sur Alpine / EUR BTC)', /!s\.sans_72h && now - s\.t > 72/.test(lire('scan.js')) && (JSON.parse(lire('signals/rules.json')).gestion_reprise || []).length === 2, 'gestion reprise');
+{ const EJ = JSON.parse(lire('execution.json')), V = lire('veille.js'), SM = EJ.smt_argent || {};
+  check('SMT argent sur l\'or (28/12) : étoile en plus et 1,5 % seulement si le risque n\'est pas déjà réduit ; plafond 1,5 % sur les comptes avec l\'or, 1 % ailleurs',
+    SM.actif === true && SM.risque_facteur === 1.5 && /if \(SMT && RF\.facteur >= 1\) RF\.facteur = CS\.risque_facteur/.test(V) && V.indexOf('smtArgent(dir)') < V.indexOf('const LJ = limiteJour(RF.facteur)') && /smt_argent: SMT/.test(V)
+    && EJ.comptes_ctrader.every(c => c.max_risque_trade_pct === (c.actifs.includes('XAUUSD') ? 1.5 : 1) && c.risque_pct === 1), 'incohérent'); }
 console.log(`Contrôle complet : ${ok.length} points OK, ${ko.length} problème(s)`);
 if (ko.length) { console.log('PROBLÈMES :\n- ' + ko.join('\n- ')); process.exitCode = 1; }
 else console.log('Tout est cohérent.');

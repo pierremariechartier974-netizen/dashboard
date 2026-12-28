@@ -125,6 +125,15 @@ async function m1alpine(cp) {
     return ALC.map(b => ({ t: b.t, o: b.o + e, h: b.h + e, l: b.l + e, c: b.c + e })).concat(cp.filter(b => b.t > last));
   } catch (e) { alpErr++; console.error('[alpine]', e.message); try { CTSV && CTSV.close(); } catch (e2) { } CTSV = null; return null; }
 }
+/* 28/12 (Pierre) : divergence or / argent (SMT) sur les 3 dernières heures — l'or dépasse son extrême des 3 h précédentes côté du trade, l'argent non.
+   Backtest 2 ans (or, gestion actuelle) : trades avec SMT +28R PF 4,3 contre +8R sans. Bougies M1 Alpine (lecture seule). Retourne true / false / null (données manquantes). */
+async function smtArgent(dir) { try {
+    if (!CTV) CTV = require('./ctrader.js'); const compte = JSON.parse(fs.readFileSync(path.join(__dirname, 'execution.json'), 'utf8')).comptes_ctrader[0].compte;
+    if (!CTSV) CTSV = await CTV.session(compte, false);
+    const now = Date.now(), k = Math.floor(now / 6e4) * 6e4, lire = async noms => { const sy = await CTV.findSymbol(CTSV, compte, noms); if (!sy) return null; return (await CTV.trendbars(CTSV, compte, sy.symbolId, 1, now - 400 * 6e4, now)).filter(b => b.t < k).sort((a, b) => a.t - b.t).slice(-360); };
+    const AU = await lire(['XAUUSD', 'GOLD']), AG = await lire(['XAGUSD', 'SILVER']); if (!AU || !AG || AU.length < 300 || AG.length < 300 || k - AG[AG.length - 1].t > 10 * 6e4) return null;
+    const dep = B => { const r = B.slice(-180), a = B.slice(-360, -180); return dir > 0 ? Math.min(...r.map(b => b.l)) < Math.min(...a.map(b => b.l)) : Math.max(...r.map(b => b.h)) > Math.max(...a.map(b => b.h)); };
+    return dep(AU) && !dep(AG); } catch (e) { console.error('[smt argent]', e.message); try { CTSV && CTSV.close(); } catch (e2) { } CTSV = null; return null; } }
 async function m1() {
   const cp = await m1capital();
   if (cp && cp.length) {
@@ -377,6 +386,10 @@ function ideal0() { return null; }
           if (zO.length === 1) { RF.facteur = Math.min(RF.facteur, 0.5); RF.raisons.push('2e entrée sur une zone déjà en position'); }
           const RO = H0.filter(x => x.statut === 'ouvert' && !(x.etapes >= 1)).reduce((a, x) => a + (x.risque_facteur || 1), 0), MAXO = (() => { try { return JSON.parse(fs.readFileSync(path.join('signals', 'rules.json'), 'utf8')).risque_ouvert_max_pct || 3; } catch (err) { return 3; } })();
           if (RO + RF.facteur > MAXO + 1e-9) { await tg(`⛔ ${nm} ${S.sens} confirmé, mais PAS DE SIGNAL : ${String(+RO.toFixed(2)).replace('.', ',')} % de risque déjà ouvert sur des trades pas encore au break-even (plafond ${MAXO} %).` + planManuel(e, sl, dir)); return; } }
+        /* 28/12 (Pierre) : SMT argent sur l'or → étoile en plus et risque relevé (1,5 % au lieu de 1 %), seulement si le risque n'est pas déjà réduit */
+        let SMT = null; { const CS = (JSON.parse(fs.readFileSync('execution.json', 'utf8')).smt_argent) || {};
+          if (S.symbole === 'XAUUSD' && CS.actif) { SMT = await smtArgent(dir); console.log('[veille] SMT argent :', SMT);
+            if (SMT && RF.facteur >= 1) RF.facteur = CS.risque_facteur || 1.5; } }
         const LJ = limiteJour(RF.facteur);
         if (LJ.bloque) { await tg(`⛔ ${nm} ${S.sens} confirmé en M1, mais PAS DE SIGNAL : limite de perte du jour.\nBilan du jour ${LJ.perte.toFixed(1).replace('.', ',')} %, risque encore ouvert ${String(LJ.ouvert).replace('.', ',')} % : ce trade pourrait faire dépasser −2,5 %. Plus de trade aujourd'hui, compteur remis à zéro à minuit.`); return; }
         const lotBase = lots && S.usd ? lots * (5000 / 100) / S.usd * RF.facteur : null; /* spread non déduit (pris en compte seulement au break-even) (pas de prime de stop garanti) */
@@ -396,13 +409,14 @@ function ideal0() { return null; }
           ...(lots && S.usd ? [RF.facteur < 1 ? `Taille pour ${String(RF.facteur).replace(".", ",")} % de risque (réduite : ${RF.raisons.join(', ')}) :` : 'Taille pour 1 % de risque :', ...COMPTES.filter(c => !c.seul || c.seul === S.symbole).map(c => { const l = lots * (c.cap / 100) / S.usd * RF.facteur; return `• ${c.nom} : ${l.toFixed(l < 1 ? 3 : 2)} lot`; }),
             ...(AUTO ? [`• Démo Capital.com : taille calculée sur son solde réel et passée par le bot (voir message 🤖)`] : [])] : lots ? [`Taille ≈ ${lots.toFixed(lots < 1 ? 3 : 2)} lot pour 1 % de risque${S.compte ? ' (' + S.compte + ')' : ''}`] : ['Taille : 1 % de risque sur cet écart de stop']), '',
           `Confirmation : CHoCH M1 ${dir < 0 ? 'sous' : 'au-dessus de'} ${fmt(c1.lvl)} après ${dir < 0 ? 'le plus haut' : 'le plus bas'} ${fmt(c1.extreme)} · M3 ${c3 ? 'oui' : 'pas encore'} · M5 ${c5 ? 'oui' : 'pas encore'}.`,
+          ...(SMT ? [`⭐ Étoile en plus : divergence SMT avec l'argent (l'or a pris la liquidité des 3 h précédentes, pas l'argent)${RF.facteur > 1 ? ` · risque relevé à ${String(RF.facteur).replace('.', ',')} %` : ' · risque non relevé (déjà réduit)'}`] : []),
           ...(noteLiq ? ['⚠️ ' + noteLiq] : []),
           ...(LJ.perte < 0 || LJ.ouvert ? [`Jour : ${LJ.perte.toFixed(1).replace('.', ',')} % clôturé, ${LJ.ouvert} % encore en risque (limite −2,5 %)`] : []),
           ...(FR && DEC && (DEC.cR >= 0.1 || FR.anormal) ? [`💸 Frais : ${txtFrais()} → taille ajustée${DEC.note ? ' · ' + DEC.note : ''}`] : []),
           ...(S.confirmations || []).map(c => '• ' + c),
           SOURCE === 'OANDA' || SOURCE === 'Swissquote' || SOURCE === 'Capital.com' ? `Prix ${SOURCE} en temps réel : vérifie l\'écart avec ta plateforme avant d\'entrer.` : 'Prix Yahoo en différé : vérifie sur ta plateforme avant d\'entrer.'].join('\n'));
         /* enregistre le signal confirmé : le scanner le suit (TP, break-even, stop) et l'apprentissage l'utilise */
-        const rec = { ...S, gestion: SUIVI ? 'suivi' : 'partiels', be_r: BE_R, tp1_r: SUIVI && TP1_PART ? TP1_R : undefined, tp1_part: SUIVI && TP1_PART ? TP1_PART : undefined, tp2_r: SUIVI && OLV && !CONTRE && !IVH ? OLV.tp2_r : undefined, tp2_part: SUIVI && OLV && !CONTRE && !IVH ? OLV.tp2_part : undefined, cibles: SUIVI ? CIB : undefined, risque_facteur: RF.facteur, stop_fib: FIBSTOP || undefined, frais: FR && DEC ? { spread: FR.spread, prime: +FR.prime.toPrecision(4), r: +DEC.cR.toFixed(3) } : undefined, contre_trade: CONTRE ? (CONTRE.sens || 'tendance H4') : undefined, obstacle_test: OBST_TEST ? { n: OBST_TEST.n, p: OBST_TEST.p, rr: +rr(OBST_TEST.p).toFixed(2) } : undefined, iv_haute: IVH && SUIVI && !CONTRE ? { iv: IVH.iv, mediane: IVH.med } : undefined, t: B[c1.i].t + 6e4, t_potentiel: S.t, entree: pr(e), stop: pr(sl), tp1: pr(tp1), tp2: SUIVI ? CIB[0].p : pr(tp2), tp3: SUIVI ? CIB[CIB.length - 1].p : pr(tp3 || tp2), lots: lots ? +lots.toFixed(lots < 1 ? 3 : 2) : S.lots, confirme: { m1: true, m3: !!c3, m5: !!c5 }, statut: 'ouvert', etapes: 0 };
+        const rec = { ...S, gestion: SUIVI ? 'suivi' : 'partiels', be_r: BE_R, tp1_r: SUIVI && TP1_PART ? TP1_R : undefined, tp1_part: SUIVI && TP1_PART ? TP1_PART : undefined, tp2_r: SUIVI && OLV && !CONTRE && !IVH ? OLV.tp2_r : undefined, tp2_part: SUIVI && OLV && !CONTRE && !IVH ? OLV.tp2_part : undefined, cibles: SUIVI ? CIB : undefined, risque_facteur: RF.facteur, stop_fib: FIBSTOP || undefined, frais: FR && DEC ? { spread: FR.spread, prime: +FR.prime.toPrecision(4), r: +DEC.cR.toFixed(3) } : undefined, contre_trade: CONTRE ? (CONTRE.sens || 'tendance H4') : undefined, obstacle_test: OBST_TEST ? { n: OBST_TEST.n, p: OBST_TEST.p, rr: +rr(OBST_TEST.p).toFixed(2) } : undefined, iv_haute: IVH && SUIVI && !CONTRE ? { iv: IVH.iv, mediane: IVH.med } : undefined, t: B[c1.i].t + 6e4, t_potentiel: S.t, entree: pr(e), stop: pr(sl), tp1: pr(tp1), tp2: SUIVI ? CIB[0].p : pr(tp2), tp3: SUIVI ? CIB[CIB.length - 1].p : pr(tp3 || tp2), lots: lots ? +lots.toFixed(lots < 1 ? 3 : 2) : S.lots, confirme: { m1: true, m3: !!c3, m5: !!c5 }, statut: 'ouvert', etapes: 0, smt_argent: SMT || undefined, etoiles: SMT ? (S.etoiles || 0) + 1 : S.etoiles };
         delete rec.annonces;
         try { fs.mkdirSync(path.join('signals', 'confirmes'), { recursive: true }); fs.writeFileSync(path.join('signals', 'confirmes', String(S.cle).replace(/[^A-Za-z0-9._-]+/g, '_') + '_' + rec.t + '.json'), JSON.stringify(rec, null, 1)); } catch (err) { console.error(err.message); }
         try {
