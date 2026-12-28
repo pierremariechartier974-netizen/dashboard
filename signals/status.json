@@ -1,5 +1,5 @@
 {
- "le": 1798442425025,
+ "le": 1798442724562,
  "fenetre": "session asiatique",
  "setups": true,
  "actifs": {
@@ -7,7 +7,7 @@
   "EURUSD": "demand H4 touchée, CHoCH M5 pas encore validé ; supply H4 touchée, CHoCH M5 pas encore validé",
   "GER40": "CHoCH M5 trop ancien (plus de 30 min) ; supply H1 touchée, CHoCH M5 pas encore validé",
   "BTCUSD": "demand Asie touchée, CHoCH M5 pas encore validé ; stop trop large (entrée tardive)",
-  "USOIL": "CHoCH M5 trop ancien (plus de 30 min) ; zone flip H4 touchée mais hors retracement Fibonacci"
+  "USOIL": "demand H1 touchée, CHoCH M5 pas encore validé ; zone flip H4 touchée mais hors retracement Fibonacci"
  },
  "sources": {
   "BTCUSD": "Capital.com",
@@ -35,7 +35,7 @@
   },
   "XAUUSD": {
    "source": "Alpine (recalées sur Capital.com)",
-   "ecart": 0.18
+   "ecart": 0.19
   }
  },
  "stats": {
