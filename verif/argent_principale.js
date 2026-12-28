@@ -8,6 +8,7 @@
    Lecture seule. Usage : node verif/argent_principale.js /tmp/ct.json /tmp/gestion (dossier des r-XAUUSD-<décalage>/r.json.gz) */
 const fs = require('fs'), path = require('path'), zlib = require('zlib'), SDO = require('../sdo.js');
 const D = JSON.parse(fs.readFileSync(process.argv[2], 'utf8')), DIR = process.argv[3];
+if (process.argv[4]) Object.assign(D.symboles, JSON.parse(fs.readFileSync(process.argv[4], 'utf8')).symboles); /* argent dans un fichier à part (backtest élargi) */
 const m = k => D.symboles[k].m1.map(x => ({ t: x[0], o: x[1], h: x[2], l: x[3], c: x[4], v: x[5] || 1 }));
 const AU = m('XAUUSD'), AG = m('XAGUSD');
 const agr = (B, ms) => { const o = []; for (const b of B) { const k = Math.floor(b.t / ms) * ms, Z = o[o.length - 1]; if (Z && Z.t === k) { Z.h = Math.max(Z.h, b.h); Z.l = Math.min(Z.l, b.l); Z.c = b.c; Z.v += b.v; } else o.push({ t: k, o: b.o, h: b.h, l: b.l, c: b.c, v: b.v }); } return o; };
@@ -26,12 +27,17 @@ function traits(t, dir) {
   f.elan = dir * (AG[ia].c - AG[Math.max(0, ia - 30)].c) > 0; return f; }
 const RES = [];
 for (const d of fs.readdirSync(DIR).filter(x => /^r-XAUUSD-\d$/.test(x))) {
-  const T = JSON.parse(zlib.gunzipSync(fs.readFileSync(path.join(DIR, d, 'r.json.gz')))).trades.filter(x => !x.obst && x.G['1R25_zr_alp']);
-  for (const x of T) RES.push({ dec: +d.slice(-1), t: x.t, dir: x.dir, r: +(x.G['1R25_zr_alp'].r * (x.risque || 1)).toFixed(3), f: traits(x.t, x.dir) }); }
+  const T = JSON.parse(zlib.gunzipSync(fs.readFileSync(path.join(DIR, d, 'r.json.gz')))).trades.filter(x => (process.env.ELARGI || !x.obst) && x.G['1R25_zr_alp']);
+  for (const x of T) RES.push({ dec: +d.slice(-1), t: x.t, dir: x.dir, et: x.et, obst: !!x.obst, r: +(x.G['1R25_zr_alp'].r * (x.risque || 1)).toFixed(3), f: traits(x.t, x.dir) }); }
 fs.writeFileSync('/tmp/argent.json', JSON.stringify(RES));
 const t0 = Math.min(...RES.map(x => x.t)), mid = t0 + 365 * 864e5;
 const st = L => { const R = L.map(x => x.r), g = R.filter(r => r > 0).reduce((a, b) => a + b, 0), p = -R.filter(r => r < 0).reduce((a, b) => a + b, 0); return `${String(R.length).padStart(3)} trades ${(R.reduce((a, b) => a + b, 0) >= 0 ? '+' : '') + R.reduce((a, b) => a + b, 0).toFixed(1)}R PF ${p ? (g / p).toFixed(2) : '∞'}`; };
 const ligne = (n, L) => console.log(`[argent] ${n.padEnd(34)} ${st(L)} | an1 ${st(L.filter(x => x.t < mid))} | an2 ${st(L.filter(x => x.t >= mid))}`);
 const OK = RES.filter(x => x.f); console.log(`[argent] ${RES.length} trades or (3 décalages), ${OK.length} avec données argent`);
+if (process.env.ELARGI) { /* 28/12 : la SMT argent peut-elle ajouter des trades refusés aujourd'hui (3 étoiles, obstacle avant 2R) ? */
+  const G = { 'actuels (≥4★, sans obstacle)': x => x.et >= 4 && !x.obst, '3★ sans obstacle (refusés)': x => x.et === 3 && !x.obst, '≥4★ avec obstacle avant 2R (refusés)': x => x.et >= 4 && x.obst, '3★ avec obstacle (refusés)': x => x.et === 3 && x.obst };
+  for (const [n, f] of Object.entries(G)) { const L = OK.filter(f); ligne(n, L); ligne('   + SMT argent oui', L.filter(x => x.f.smt)); ligne('   + SMT argent non', L.filter(x => !x.f.smt)); }
+  const ACT = OK.filter(G['actuels (≥4★, sans obstacle)']), AJ = OK.filter(x => !(x.et >= 4 && !x.obst) && x.f.smt);
+  ligne('PROPOSITION actuels + refusés avec SMT', [...ACT, ...AJ]); process.exit(0); }
 ligne('BASE (stratégie actuelle)', OK);
 for (const k of ['zone', 'smt', 'les_deux', 'tendance', 'vwap', 'elan']) { ligne(`argent ${k} = oui`, OK.filter(x => x.f[k] === true)); ligne(`argent ${k} = non`, OK.filter(x => x.f[k] === false)); }
