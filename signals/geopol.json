@@ -1,5 +1,5 @@
 {
- "le": 1798421780710,
+ "le": 1798424490447,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
@@ -7,12 +7,17 @@
    "pic_couverture": 0.27,
    "reference": "7 j",
    "titres_6h": 4,
-   "titres_24h": 48,
-   "escalade": 12,
-   "apaisement": 2,
-   "ton": 0.42,
+   "titres_24h": 55,
+   "escalade": 13,
+   "apaisement": 1,
+   "ton": 0.4,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Brent Crude Falls Below $90 Despite Strait of Hormuz Tensions; Iran Says \"No Negotiations,\" Supply Glut Fears Weigh - BigGo Finance",
+     "source": "BigGo Finance",
+     "date": "Mon, 28 Dec 2026 01:35:00 GMT"
+    },
     {
      "titre": "Once upon an energy crisis, from which ordinary Indians were shielded - The Indian Express",
      "source": "The Indian Express",
@@ -27,46 +32,41 @@
      "titre": "Oil Edges Lower With Hormuz Flows and Tanker Attacks in Focus - Bloomberg.com",
      "source": "Bloomberg.com",
      "date": "Sun, 27 Dec 2026 23:59:14 GMT"
-    },
-    {
-     "titre": "Naval blockade and IRGC controls choke off vital oil route in Hormuz - Modern Ghana",
-     "source": "Modern Ghana",
-     "date": "Sun, 27 Dec 2026 20:20:00 GMT"
     }
    ],
    "source": "Google News"
   },
   "XAUUSD": {
    "nom": "Or",
-   "niveau": "normal",
-   "pic_couverture": 1.6,
+   "niveau": "élevé",
+   "pic_couverture": 1.99,
    "reference": "7 j",
-   "titres_6h": 16,
-   "titres_24h": 47,
-   "escalade": 11,
+   "titres_6h": 20,
+   "titres_24h": 50,
+   "escalade": 9,
    "apaisement": 2,
-   "ton": 0.3,
-   "sens_probable": 0,
+   "ton": 0.23,
+   "sens_probable": 1,
    "titres": [
+    {
+     "titre": "Gold slips as Fed rate-hike bets dampen appeal - The Economic Times",
+     "source": "The Economic Times",
+     "date": "Mon, 28 Dec 2026 02:11:51 GMT"
+    },
+    {
+     "titre": "Boy Revisits Site of Historic UK Gold Coin Discovery - cwibc.co.id",
+     "source": "cwibc.co.id",
+     "date": "Mon, 28 Dec 2026 02:11:08 GMT"
+    },
+    {
+     "titre": "Mideast Seeks Way Out of Turmoil as Conflicts Reshape Geopolitics in 2026 - Cambodianess",
+     "source": "Cambodianess",
+     "date": "Mon, 28 Dec 2026 01:56:59 GMT"
+    },
     {
      "titre": "Global Oil Prices Under Pressure Post-Holiday as WTI Crude Falls Below $80 Mark Again - TradingKey",
      "source": "TradingKey",
-     "date": "Mon, 28 Dec 2026 01:31:43 GMT"
-    },
-    {
-     "titre": "Tong's Portfolio — From war to AI: How the shocks of 2026 will shape 2027 - KLSE Screener",
-     "source": "KLSE Screener",
-     "date": "Mon, 28 Dec 2026 01:00:02 GMT"
-    },
-    {
-     "titre": "Gold slips as Fed rate-hike bets dampen appeal - KLSE Screener",
-     "source": "KLSE Screener",
-     "date": "Mon, 28 Dec 2026 00:40:34 GMT"
-    },
-    {
-     "titre": "Gold Falls 0.5% to $3,619.62/Ounce Amid Stronger Dollar and Rate Hike Expectations - Sahi",
-     "source": "Sahi",
-     "date": "Mon, 28 Dec 2026 00:29:24 GMT"
+     "date": "Mon, 28 Dec 2026 01:31:02 GMT"
     }
    ],
    "source": "Google News"
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.71,
+   "pic_couverture": 0.6,
    "reference": "7 j",
-   "titres_6h": 26,
+   "titres_6h": 22,
    "titres_24h": 87,
-   "escalade": 48,
-   "apaisement": 20,
+   "escalade": 45,
+   "apaisement": 19,
    "ton": 0.43,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Ukraine war briefing: Zelenskyy hails strike on Russia using only Ukrainian-made missiles - The Guardian",
+     "source": "The Guardian",
+     "date": "Mon, 28 Dec 2026 02:15:00 GMT"
+    },
+    {
+     "titre": "Christmas ceasefire between Ukraine, Russia ends; lawmakers warn Trump not to take action against Cuba - WUSA9",
+     "source": "WUSA9",
+     "date": "Mon, 28 Dec 2026 01:51:00 GMT"
+    },
     {
      "titre": "Steve Heise (@americareformed) - Substack",
      "source": "Substack",
      "date": "Mon, 28 Dec 2026 01:21:58 GMT"
     },
     {
-     "titre": "Kyiv mayor says city was struck by Russia minutes after Christmas ceasefire ended - AOL.com",
-     "source": "AOL.com",
-     "date": "Mon, 28 Dec 2026 01:02:00 GMT"
-    },
-    {
      "titre": "Ukraine-Russia Christmas ceasefire ends - kcentv.com",
      "source": "kcentv.com",
      "date": "Mon, 28 Dec 2026 00:02:59 GMT"
-    },
-    {
-     "titre": "Ukrainian missiles reportedly strike Russian aerospace plant in Smolensk - The Kyiv Independent",
-     "source": "The Kyiv Independent",
-     "date": "Mon, 28 Dec 2026 00:00:23 GMT"
     }
    ],
    "source": "Google News"
@@ -112,16 +112,16 @@
    "pic_couverture": 0.74,
    "reference": "7 j",
    "titres_6h": 9,
-   "titres_24h": 54,
-   "escalade": 10,
+   "titres_24h": 53,
+   "escalade": 9,
    "apaisement": 3,
-   "ton": 0.39,
+   "ton": 0.35,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Inside BYD: The Chinese EV company making cars you can't buy in America | 60 Minutes - CBS News",
-     "source": "CBS News",
-     "date": "Mon, 28 Dec 2026 00:30:00 GMT"
+     "titre": "The AI Bubble Needs a Monopoly - Michael Hudson",
+     "source": "Michael Hudson",
+     "date": "Mon, 28 Dec 2026 01:39:26 GMT"
     },
     {
      "titre": "Russian attacks kill 12 in Ukraine as drone crashes, incursions reported in neighbouring countries - CBC",
@@ -144,15 +144,25 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.54,
+   "pic_couverture": 0.58,
    "reference": "7 j",
-   "titres_6h": 12,
-   "titres_24h": 75,
-   "escalade": 8,
+   "titres_6h": 13,
+   "titres_24h": 77,
+   "escalade": 9,
    "apaisement": 0,
-   "ton": 0.24,
+   "ton": 0.26,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Israeli officer indicted for Iran strike Polymarket bets also wagered on Yemen strike 23 minutes before public warning - The Block",
+     "source": "The Block",
+     "date": "Mon, 28 Dec 2026 02:09:09 GMT"
+    },
+    {
+     "titre": "Democrats Flag Five Loopholes in CLARITY Act as Trump’s $1.4 Billion Crypto Income Fuels Senate Standoff - BigGo Finance",
+     "source": "BigGo Finance",
+     "date": "Sun, 27 Dec 2026 23:55:24 GMT"
+    },
     {
      "titre": "Crypto Markets Today: One in three entries on the EU’s crypto register is German - TechBullion",
      "source": "TechBullion",
@@ -162,16 +172,6 @@
      "titre": "Coinbase Confirms Hack Amid Reports of $80 Million Theft - PYMNTS.com",
      "source": "PYMNTS.com",
      "date": "Sun, 27 Dec 2026 23:24:39 GMT"
-    },
-    {
-     "titre": "Bitcoin Ends Year in the $49,800s, Heavy Resistance Just Shy of $50,000 — ETF Inflows Pause - BigGo Finance",
-     "source": "BigGo Finance",
-     "date": "Sun, 27 Dec 2026 23:05:00 GMT"
-    },
-    {
-     "titre": "What Would Bitcoin Have to Reach to Make 1 Million Satoshis Worth $10,000? - 24/7 Wall St.",
-     "source": "24/7 Wall St.",
-     "date": "Sun, 27 Dec 2026 21:57:00 GMT"
     }
    ],
    "source": "Google News"
@@ -179,34 +179,34 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.67,
+   "pic_couverture": 0.81,
    "reference": "7 j",
-   "titres_6h": 10,
-   "titres_24h": 41,
-   "escalade": 10,
-   "apaisement": 2,
+   "titres_6h": 12,
+   "titres_24h": 40,
+   "escalade": 12,
+   "apaisement": 3,
    "ton": 0.35,
    "sens_probable": 0,
    "titres": [
     {
+     "titre": "US and China secure trade truce extension, staving off damaging tariff war - Shipping Telegraph",
+     "source": "Shipping Telegraph",
+     "date": "Mon, 28 Dec 2026 02:01:04 GMT"
+    },
+    {
+     "titre": "Quick Overview: 301 Tariffs Unlikely to Affect Asia-Pacific Growth Projections - Thailand Business News",
+     "source": "Thailand Business News",
+     "date": "Mon, 28 Dec 2026 01:35:27 GMT"
+    },
+    {
+     "titre": "Burnham urged to oppose Li Qiang visit amid sanctions dispute - Periskopi",
+     "source": "Periskopi",
+     "date": "Mon, 28 Dec 2026 01:34:36 GMT"
+    },
+    {
      "titre": "BYD’s EV surge meets U.S. tariffs and a bill to ban Chinese vehicles - dukagjini.com",
      "source": "dukagjini.com",
      "date": "Mon, 28 Dec 2026 00:48:32 GMT"
-    },
-    {
-     "titre": "Trump refuses to sign US Congress’s effort to restrict chip sales to China - Al Jazeera",
-     "source": "Al Jazeera",
-     "date": "Mon, 28 Dec 2026 00:11:15 GMT"
-    },
-    {
-     "titre": "Trump declines to sign ‘unnecessary’ chip bill, citing tariffs and existing authority - One America News Network",
-     "source": "One America News Network",
-     "date": "Sun, 27 Dec 2026 23:48:29 GMT"
-    },
-    {
-     "titre": "Citing pressure of damaging ties with China, Trump refuses to sign AI chip export control bill - Lokmat Times",
-     "source": "Lokmat Times",
-     "date": "Sun, 27 Dec 2026 23:22:48 GMT"
     }
    ],
    "source": "Google News"
@@ -214,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797819375763,
-    "c6": 16
-   },
    {
     "t": 1797822092877,
     "c6": 18
@@ -1165,13 +1161,13 @@
    {
     "t": 1798421780710,
     "c6": 4
+   },
+   {
+    "t": 1798424490447,
+    "c6": 4
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797819375763,
-    "c6": 6
-   },
    {
     "t": 1797822092877,
     "c6": 0
@@ -2119,13 +2115,13 @@
    {
     "t": 1798421780710,
     "c6": 16
+   },
+   {
+    "t": 1798424490447,
+    "c6": 20
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797819375763,
-    "c6": 19
-   },
    {
     "t": 1797822092877,
     "c6": 19
@@ -3073,13 +3069,13 @@
    {
     "t": 1798421780710,
     "c6": 26
+   },
+   {
+    "t": 1798424490447,
+    "c6": 22
    }
   ],
   "GER40": [
-   {
-    "t": 1797819375763,
-    "c6": 7
-   },
    {
     "t": 1797822092877,
     "c6": 8
@@ -4027,14 +4023,14 @@
    {
     "t": 1798421780710,
     "c6": 9
+   },
+   {
+    "t": 1798424490447,
+    "c6": 9
    }
   ],
   "BTCUSD": [
    {
-    "t": 1797819375763,
-    "c6": 18
-   },
-   {
     "t": 1797822092877,
     "c6": 15
    },
@@ -4981,14 +4977,14 @@
    {
     "t": 1798421780710,
     "c6": 12
+   },
+   {
+    "t": 1798424490447,
+    "c6": 13
    }
   ],
   "AUDUSD": [
    {
-    "t": 1797819375763,
-    "c6": 11
-   },
-   {
     "t": 1797822092877,
     "c6": 11
    },
@@ -5935,6 +5931,10 @@
    {
     "t": 1798421780710,
     "c6": 10
+   },
+   {
+    "t": 1798424490447,
+    "c6": 12
    }
   ]
  }
