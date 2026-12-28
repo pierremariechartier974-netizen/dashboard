@@ -23,7 +23,7 @@
    "k": 1,
    "gestion": "normale",
    "be": true,
-   "maxFav": 2.3255813953489013,
+   "maxFav": 2.589147286821772,
    "fin": 1798707071242,
    "jambes": [
     {
@@ -52,6 +52,55 @@
    ],
    "raisons": [
     "contre EMA200 H1"
+   ]
+  },
+  {
+   "reprise": false,
+   "id": "EURUSD|-1|1.06860|1798453525113",
+   "symbole": "EURUSD",
+   "epic": "EURUSD",
+   "sens": "VENTE",
+   "dir": -1,
+   "t": 1798453587583,
+   "e": 1.06899,
+   "sl": 1.072285,
+   "stop": 1.072285,
+   "R": 0.003294999999999826,
+   "cibles": [
+    1.0591050000000006,
+    1.052515000000001
+   ],
+   "k": 0,
+   "gestion": "contre",
+   "be": false,
+   "maxFav": 0,
+   "fin": 1798712787583,
+   "jambes": [
+    {
+     "nom": "TP1",
+     "taille": 35700,
+     "tp": 1.0657,
+     "dealId": "00000000-7d54-6b35-04a5-24780055311e",
+     "niveau": 1.06899,
+     "garanti": true
+    },
+    {
+     "nom": "reste",
+     "taille": 35700,
+     "tp": 1.05911,
+     "dealId": "00000000-7d54-6b49-04a5-24780055311e",
+     "niveau": 1.06899,
+     "garanti": true
+    }
+   ],
+   "risque": 235.54,
+   "zone": [
+    1.0686,
+    1.07195
+   ],
+   "raisons": [
+    "contre H4",
+    "trade inverse ouvert"
    ]
   }
  ],
@@ -98,6 +147,10 @@
   },
   "EURUSD|1|1.06686|1798447824565": {
    "t": 1798447871242,
+   "issue": "trade"
+  },
+  "EURUSD|-1|1.06860|1798453525113": {
+   "t": 1798453587583,
    "issue": "trade"
   }
  },
