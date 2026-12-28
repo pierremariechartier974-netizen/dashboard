@@ -1,18 +1,28 @@
 {
- "le": 1798427182196,
+ "le": 1798429876865,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.34,
+   "pic_couverture": 0.41,
    "reference": "7 j",
-   "titres_6h": 5,
-   "titres_24h": 58,
-   "escalade": 16,
-   "apaisement": 3,
-   "ton": 0.42,
+   "titres_6h": 6,
+   "titres_24h": 73,
+   "escalade": 18,
+   "apaisement": 7,
+   "ton": 0.28,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Prime Minister calls on Germany to review sanctions against Russia, restore oil and gas purchases - Laodong.vn",
+     "source": "Laodong.vn",
+     "date": "Mon, 28 Dec 2026 03:24:03 GMT"
+    },
+    {
+     "titre": "Oil Edges Lower With Hormuz Flows and Tanker Attacks in Focus - Bloomberg.com",
+     "source": "Bloomberg.com",
+     "date": "Mon, 28 Dec 2026 03:09:00 GMT"
+    },
     {
      "titre": "Oil falls as US push for direct talks with Iran reduces West Asia tensions - Business Standard",
      "source": "Business Standard",
@@ -22,16 +32,6 @@
      "titre": "Brent Crude Falls Below $90 Despite Strait of Hormuz Tensions; Iran Says \"No Negotiations,\" Supply Glut Fears Weigh - BigGo Finance",
      "source": "BigGo Finance",
      "date": "Mon, 28 Dec 2026 01:35:00 GMT"
-    },
-    {
-     "titre": "Once upon an energy crisis, from which ordinary Indians were shielded - The Indian Express",
-     "source": "The Indian Express",
-     "date": "Mon, 28 Dec 2026 00:45:57 GMT"
-    },
-    {
-     "titre": "Why won't oil prices skyrocket in 2026 despite the Hormuz tensions, and what will 2027 be like? - Vietnam.vn",
-     "source": "Vietnam.vn",
-     "date": "Mon, 28 Dec 2026 00:06:46 GMT"
     }
    ],
    "source": "Google News"
@@ -39,34 +39,34 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "élevé",
-   "pic_couverture": 2.17,
+   "pic_couverture": 1.88,
    "reference": "7 j",
-   "titres_6h": 22,
-   "titres_24h": 53,
-   "escalade": 11,
+   "titres_6h": 19,
+   "titres_24h": 51,
+   "escalade": 9,
    "apaisement": 2,
-   "ton": 0.26,
+   "ton": 0.23,
    "sens_probable": 1,
    "titres": [
     {
-     "titre": "An Egregious Crime: Russia’s Trump-Enabled War of Aggression Against Ukraine - Modern Diplomacy",
-     "source": "Modern Diplomacy",
-     "date": "Mon, 28 Dec 2026 03:00:57 GMT"
+     "titre": "Oil falls as US push for direct talks with Iran reduces Middle East tensions - Business Recorder",
+     "source": "Business Recorder",
+     "date": "Mon, 28 Dec 2026 03:35:29 GMT"
     },
     {
-     "titre": "Gold slips as Fed rate-hike bets dampen appeal - The Economic Times",
-     "source": "The Economic Times",
-     "date": "Mon, 28 Dec 2026 02:11:51 GMT"
+     "titre": "Where to Invest 10 Lakh: How Top Bets Fared In Rough 2026 - Bloomberg.com",
+     "source": "Bloomberg.com",
+     "date": "Mon, 28 Dec 2026 03:30:00 GMT"
     },
     {
-     "titre": "Mideast Seeks Way Out of Turmoil as Conflicts Reshape Geopolitics in 2026 - Cambodianess",
-     "source": "Cambodianess",
-     "date": "Mon, 28 Dec 2026 01:56:59 GMT"
+     "titre": "Baltimore Orioles all-decade team: 1970-1979 - roundtable.io",
+     "source": "roundtable.io",
+     "date": "Mon, 28 Dec 2026 03:25:39 GMT"
     },
     {
-     "titre": "Global Oil Prices Under Pressure Post-Holiday as WTI Crude Falls Below $80 Mark Again - TradingKey",
-     "source": "TradingKey",
-     "date": "Mon, 28 Dec 2026 01:31:02 GMT"
+     "titre": "Market response to geopolitical risks could be 'more pronounced' in early 2027: Analyst - CNBC",
+     "source": "CNBC",
+     "date": "Mon, 28 Dec 2026 03:14:58 GMT"
     }
    ],
    "source": "Google News"
@@ -74,85 +74,48 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.6,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 22,
-   "titres_24h": 88,
-   "escalade": 44,
-   "apaisement": 18,
-   "ton": 0.45,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "An Egregious Crime: Russia’s Trump-Enabled War of Aggression Against Ukraine - Modern Diplomacy",
-     "source": "Modern Diplomacy",
-     "date": "Mon, 28 Dec 2026 03:00:57 GMT"
-    },
-    {
-     "titre": "Kremlin says Russia preparing for New Year ceasefire in Ukraine - Yahoo",
-     "source": "Yahoo",
-     "date": "Mon, 28 Dec 2026 02:18:00 GMT"
-    },
-    {
-     "titre": "Ukraine war briefing: Zelenskyy hails strike on Russia using only Ukrainian-made missiles - The Guardian",
-     "source": "The Guardian",
-     "date": "Mon, 28 Dec 2026 02:15:00 GMT"
-    },
-    {
-     "titre": "Christmas ceasefire between Ukraine, Russia ends; lawmakers warn Trump not to take action against Cuba - WUSA9",
-     "source": "WUSA9",
-     "date": "Mon, 28 Dec 2026 01:51:00 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.65,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 8,
-   "titres_24h": 54,
-   "escalade": 9,
-   "apaisement": 3,
-   "ton": 0.35,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Forced eviction of 91-year-old tenant in Cologne exposes Germany’s housing crisis - World Socialist Web Site",
-     "source": "World Socialist Web Site",
-     "date": "Mon, 28 Dec 2026 03:01:12 GMT"
-    },
-    {
-     "titre": "The AI Bubble Needs a Monopoly - Michael Hudson",
-     "source": "Michael Hudson",
-     "date": "Mon, 28 Dec 2026 01:39:26 GMT"
-    },
-    {
-     "titre": "Daytime power issue solved, what about the nights? - Dawn",
-     "source": "Dawn",
-     "date": "Sun, 27 Dec 2026 23:42:30 GMT"
-    },
-    {
-     "titre": "Russian attacks kill 12 in Ukraine as drone crashes, incursions reported in neighbouring countries - CBC",
-     "source": "CBC",
-     "date": "Sun, 27 Dec 2026 23:13:57 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.58,
+   "pic_couverture": 0.4,
    "reference": "7 j",
-   "titres_6h": 13,
-   "titres_24h": 76,
+   "titres_6h": 9,
+   "titres_24h": 78,
    "escalade": 8,
    "apaisement": 0,
    "ton": 0.24,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Trump Reportedly Warns China Chip Legislation Ban Risks World War III as Crypto Bettors Wager on Bill's Fate - Benzinga",
+     "source": "Benzinga",
+     "date": "Mon, 28 Dec 2026 03:43:37 GMT"
+    },
     {
      "titre": "El Salvador plans to end $1 million crypto-for-citizenship program - WEEX",
      "source": "WEEX",
@@ -167,11 +130,6 @@
      "titre": "JPMorgan reports $540 million in Bitcoin ETF holdings; pay less attention to Wall Street words and more to actions, Wendy O urges - Traders Union",
      "source": "Traders Union",
      "date": "Mon, 28 Dec 2026 02:05:45 GMT"
-    },
-    {
-     "titre": "Crypto Markets Today: One in three entries on the EU’s crypto register is German - TechBullion",
-     "source": "TechBullion",
-     "date": "Sun, 27 Dec 2026 23:30:00 GMT"
     }
    ],
    "source": "Google News"
@@ -179,45 +137,20 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.8,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 12,
-   "titres_24h": 42,
-   "escalade": 13,
-   "apaisement": 3,
-   "ton": 0.4,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Trump declines to sign ‘unnecessary’ chip bill, citing tariffs and existing authority - One America News Network",
-     "source": "One America News Network",
-     "date": "Mon, 28 Dec 2026 02:03:45 GMT"
-    },
-    {
-     "titre": "US and China secure trade truce extension, staving off damaging tariff war - Shipping Telegraph",
-     "source": "Shipping Telegraph",
-     "date": "Mon, 28 Dec 2026 02:01:04 GMT"
-    },
-    {
-     "titre": "Quick Overview: 301 Tariffs Unlikely to Affect Asia-Pacific Growth Projections - Thailand Business News",
-     "source": "Thailand Business News",
-     "date": "Mon, 28 Dec 2026 01:35:27 GMT"
-    },
-    {
-     "titre": "Burnham urged to oppose Li Qiang visit amid sanctions dispute - Periskopi",
-     "source": "Periskopi",
-     "date": "Mon, 28 Dec 2026 01:34:36 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   }
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797824775881,
-    "c6": 18
-   },
    {
     "t": 1797827481230,
     "c6": 20
@@ -1165,13 +1098,13 @@
    {
     "t": 1798427182196,
     "c6": 5
+   },
+   {
+    "t": 1798429876865,
+    "c6": 6
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797824775881,
-    "c6": 9
-   },
    {
     "t": 1797827481230,
     "c6": 10
@@ -2119,13 +2052,13 @@
    {
     "t": 1798427182196,
     "c6": 22
+   },
+   {
+    "t": 1798429876865,
+    "c6": 19
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797824775881,
-    "c6": 20
-   },
    {
     "t": 1797827481230,
     "c6": 23
@@ -3073,13 +3006,13 @@
    {
     "t": 1798427182196,
     "c6": 22
+   },
+   {
+    "t": 1798429876865,
+    "c6": 0
    }
   ],
   "GER40": [
-   {
-    "t": 1797824775881,
-    "c6": 6
-   },
    {
     "t": 1797827481230,
     "c6": 7
@@ -4027,14 +3960,14 @@
    {
     "t": 1798427182196,
     "c6": 8
+   },
+   {
+    "t": 1798429876865,
+    "c6": 0
    }
   ],
   "BTCUSD": [
    {
-    "t": 1797824775881,
-    "c6": 16
-   },
-   {
     "t": 1797827481230,
     "c6": 12
    },
@@ -4981,14 +4914,14 @@
    {
     "t": 1798427182196,
     "c6": 13
+   },
+   {
+    "t": 1798429876865,
+    "c6": 9
    }
   ],
   "AUDUSD": [
    {
-    "t": 1797824775881,
-    "c6": 12
-   },
-   {
     "t": 1797827481230,
     "c6": 13
    },
@@ -5935,6 +5868,10 @@
    {
     "t": 1798427182196,
     "c6": 12
+   },
+   {
+    "t": 1798429876865,
+    "c6": 0
    }
   ]
  }
