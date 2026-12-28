@@ -1,37 +1,37 @@
 {
- "le": 1798494696645,
+ "le": 1798497376673,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 1.13,
+   "pic_couverture": 1.19,
    "reference": "7 j",
-   "titres_6h": 16,
-   "titres_24h": 87,
-   "escalade": 32,
-   "apaisement": 3,
-   "ton": 0.54,
+   "titres_6h": 17,
+   "titres_24h": 89,
+   "escalade": 29,
+   "apaisement": 4,
+   "ton": 0.49,
    "sens_probable": 0,
    "titres": [
     {
+     "titre": "Crude Oil Prices Rise on Hormuz Risk in Gulf, 28 Dec 2026 - CMB News",
+     "source": "CMB News",
+     "date": "Mon, 28 Dec 2026 22:04:30 GMT"
+    },
+    {
+     "titre": "Cuba’s economic collapse: Inside the steepest plunge since 1993 - Fox Business",
+     "source": "Fox Business",
+     "date": "Mon, 28 Dec 2026 21:58:00 GMT"
+    },
+    {
      "titre": "'Daily life is very, very hard': Inside the humanitarian conditions in Cuba - ABC News - Breaking News, Latest News and Videos",
      "source": "ABC News - Breaking News, Latest News and Videos",
-     "date": "Mon, 28 Dec 2026 21:37:57 GMT"
+     "date": "Mon, 28 Dec 2026 21:43:09 GMT"
     },
     {
-     "titre": "Carbajal and Schiff Denounce Attack on Cuba - Santa Barbara Independent",
-     "source": "Santa Barbara Independent",
-     "date": "Mon, 28 Dec 2026 20:28:45 GMT"
-    },
-    {
-     "titre": "Why has the US struck Cuba and what do we know so far? - BBC",
-     "source": "BBC",
-     "date": "Mon, 28 Dec 2026 20:28:25 GMT"
-    },
-    {
-     "titre": "Oil Futures Fall as Market Shrugs Off U.S. Strike on Cuba - WSJ",
-     "source": "WSJ",
-     "date": "Mon, 28 Dec 2026 20:21:00 GMT"
+     "titre": "U.S. military attack on Cuba: Maps, targets and the weapons used - USA Today",
+     "source": "USA Today",
+     "date": "Mon, 28 Dec 2026 21:24:00 GMT"
     }
    ],
    "source": "Google News"
@@ -39,19 +39,19 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.77,
+   "pic_couverture": 1.67,
    "reference": "7 j",
-   "titres_6h": 19,
+   "titres_6h": 18,
    "titres_24h": 55,
    "escalade": 24,
-   "apaisement": 0,
-   "ton": 0.67,
+   "apaisement": 1,
+   "ton": 0.64,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Sherritt shares nearly double after US strikes Cuba - Mining.com",
-     "source": "Mining.com",
-     "date": "Mon, 28 Dec 2026 21:33:45 GMT"
+     "titre": "Gold Price Falls Below $3,600 After the US Strike on Cuba as the Dollar Gains - FinanceFeeds",
+     "source": "FinanceFeeds",
+     "date": "Mon, 28 Dec 2026 22:27:51 GMT"
     },
     {
      "titre": "Ethiopia–Sudan Relations in the Shadow of War - horn review",
@@ -59,14 +59,14 @@
      "date": "Mon, 28 Dec 2026 20:52:46 GMT"
     },
     {
-     "titre": "House Democrats To Advance War Powers Resolution To Halt Military Hostilities - Sahi",
-     "source": "Sahi",
-     "date": "Mon, 28 Dec 2026 19:50:50 GMT"
+     "titre": "Can Tesla maintain stability as new geopolitical actions raise uncertainty for global operations? - Traders Union",
+     "source": "Traders Union",
+     "date": "Mon, 28 Dec 2026 20:26:37 GMT"
     },
     {
-     "titre": "Five Books to Understand Geopolitical Hotspots and International Crises - Modern Diplomacy",
-     "source": "Modern Diplomacy",
-     "date": "Mon, 28 Dec 2026 19:47:50 GMT"
+     "titre": "Geopolitical expert warns Russia Is even more dangerous as U.S. strikes Cuba | FOX 10 Talks - FOX 10 Phoenix",
+     "source": "FOX 10 Phoenix",
+     "date": "Mon, 28 Dec 2026 20:25:17 GMT"
     }
    ],
    "source": "Google News"
@@ -74,15 +74,20 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.91,
+   "pic_couverture": 0.88,
    "reference": "7 j",
-   "titres_6h": 33,
-   "titres_24h": 82,
-   "escalade": 50,
+   "titres_6h": 32,
+   "titres_24h": 85,
+   "escalade": 51,
    "apaisement": 18,
-   "ton": 0.44,
+   "ton": 0.46,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Zelenskyy says Russia preparing new massive strike on Ukraine - A News",
+     "source": "A News",
+     "date": "Mon, 28 Dec 2026 22:24:13 GMT"
+    },
     {
      "titre": "Frustrated Putin goes scorched earth on Ukraine — inflicts mindboggling $220B in damages - New York Post",
      "source": "New York Post",
@@ -94,14 +99,9 @@
      "date": "Mon, 28 Dec 2026 20:35:00 GMT"
     },
     {
-     "titre": "3 killed after Russian drone strikes entrance to shelter in Shostka, officials say - The Kyiv Independent",
-     "source": "The Kyiv Independent",
-     "date": "Mon, 28 Dec 2026 20:12:58 GMT"
-    },
-    {
-     "titre": "Lavrov says russia will not agree to permanent ceasefire with Ukraine: what is reason? - Ukranews",
-     "source": "Ukranews",
-     "date": "Mon, 28 Dec 2026 20:00:01 GMT"
+     "titre": "Foreign Minister Lavrov says Russia won’t agree to a permanent ceasefire | Business World Philippines - newspaper - Magzter",
+     "source": "Magzter",
+     "date": "Mon, 28 Dec 2026 20:19:44 GMT"
     }
    ],
    "source": "Google News"
@@ -112,31 +112,31 @@
    "pic_couverture": 1.12,
    "reference": "7 j",
    "titres_6h": 14,
-   "titres_24h": 58,
+   "titres_24h": 56,
    "escalade": 20,
-   "apaisement": 4,
+   "apaisement": 5,
    "ton": 0.38,
    "sens_probable": 0,
    "titres": [
     {
+     "titre": "European nations raise alarm over US strikes on Cuba, call for de-escalation - Anadolu Ajansı",
+     "source": "Anadolu Ajansı",
+     "date": "Mon, 28 Dec 2026 22:35:48 GMT"
+    },
+    {
+     "titre": "Slovak PM says EU and Russia ‘need’ each other - Free Malaysia Today",
+     "source": "Free Malaysia Today",
+     "date": "Mon, 28 Dec 2026 22:29:15 GMT"
+    },
+    {
+     "titre": "Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana - Reuters",
+     "source": "Reuters",
+     "date": "Mon, 28 Dec 2026 21:29:40 GMT"
+    },
+    {
      "titre": "Airlines body urges Centre to act on SpiceJet crisis, warns against another carrier collapse - Goa Chronicle",
      "source": "Goa Chronicle",
      "date": "Mon, 28 Dec 2026 21:18:38 GMT"
-    },
-    {
-     "titre": "Slovak prime minister meets Putin at Kremlin, calls for more ceasefires in Ukraine - Nacionale",
-     "source": "Nacionale",
-     "date": "Mon, 28 Dec 2026 20:42:19 GMT"
-    },
-    {
-     "titre": "Trump calls Cuba 'direct threat' to US after ordering overnight attacks on Havana - Reuters",
-     "source": "Reuters",
-     "date": "Mon, 28 Dec 2026 19:32:19 GMT"
-    },
-    {
-     "titre": "World reacts to US military attack on Cuba - Al Jazeera",
-     "source": "Al Jazeera",
-     "date": "Mon, 28 Dec 2026 19:25:07 GMT"
     }
    ],
    "source": "Google News"
@@ -144,15 +144,20 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.27,
+   "pic_couverture": 1.32,
    "reference": "7 j",
-   "titres_6h": 27,
+   "titres_6h": 28,
    "titres_24h": 99,
-   "escalade": 18,
-   "apaisement": 6,
-   "ton": 0.19,
+   "escalade": 20,
+   "apaisement": 5,
+   "ton": 0.25,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "BTC NTA 24-12-2026 $1.88568 - BusinessDesk",
+     "source": "BusinessDesk",
+     "date": "Mon, 28 Dec 2026 22:03:50 GMT"
+    },
     {
      "titre": "Pentagon to drop CXMT from China military list, but 2027 federal ban remains - Cryptopolitan",
      "source": "Cryptopolitan",
@@ -164,14 +169,9 @@
      "date": "Mon, 28 Dec 2026 21:41:28 GMT"
     },
     {
-     "titre": "$7.9 Trillion Fidelity Absorbs 2,607 Bitcoin (BTC) as Price Pulls Back - Cryptonews.net",
-     "source": "Cryptonews.net",
-     "date": "Mon, 28 Dec 2026 21:23:49 GMT"
-    },
-    {
-     "titre": "SEC proposal could bring crypto and tokenized assets to brokerage accounts - PrimeXBT",
-     "source": "PrimeXBT",
-     "date": "Mon, 28 Dec 2026 21:02:44 GMT"
+     "titre": "North Korea’s Hackers Used American AI to Steal Faces, Files and Crypto - WSJ",
+     "source": "WSJ",
+     "date": "Mon, 28 Dec 2026 21:31:25 GMT"
     }
    ],
    "source": "Google News"
@@ -179,13 +179,13 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.62,
+   "pic_couverture": 0.69,
    "reference": "7 j",
-   "titres_6h": 9,
-   "titres_24h": 60,
-   "escalade": 29,
+   "titres_6h": 10,
+   "titres_24h": 61,
+   "escalade": 26,
    "apaisement": 6,
-   "ton": 0.62,
+   "ton": 0.61,
    "sens_probable": 0,
    "titres": [
     {
@@ -199,14 +199,14 @@
      "date": "Mon, 28 Dec 2026 19:34:44 GMT"
     },
     {
+     "titre": "The S&P 500 gained 1.78% in a holiday week shaped by trade and chips - qz.com",
+     "source": "qz.com",
+     "date": "Mon, 28 Dec 2026 19:33:01 GMT"
+    },
+    {
      "titre": "Countries condemn US attack on Cuba, warn of escalation - Roya News English",
      "source": "Roya News English",
      "date": "Mon, 28 Dec 2026 19:10:04 GMT"
-    },
-    {
-     "titre": "Opinion | Trump’s tariff report card: It’s ugly - The Washington Post",
-     "source": "The Washington Post",
-     "date": "Mon, 28 Dec 2026 19:00:00 GMT"
     }
    ],
    "source": "Google News"
@@ -214,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797891371800,
-    "c6": 12
-   },
    {
     "t": 1797894068101,
     "c6": 10
@@ -1165,13 +1161,13 @@
    {
     "t": 1798494696645,
     "c6": 16
+   },
+   {
+    "t": 1798497376673,
+    "c6": 17
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797891371800,
-    "c6": 8
-   },
    {
     "t": 1797894068101,
     "c6": 0
@@ -2119,13 +2115,13 @@
    {
     "t": 1798494696645,
     "c6": 19
+   },
+   {
+    "t": 1798497376673,
+    "c6": 18
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797891371800,
-    "c6": 37
-   },
    {
     "t": 1797894068101,
     "c6": 33
@@ -3073,13 +3069,13 @@
    {
     "t": 1798494696645,
     "c6": 33
+   },
+   {
+    "t": 1798497376673,
+    "c6": 32
    }
   ],
   "GER40": [
-   {
-    "t": 1797891371800,
-    "c6": 16
-   },
    {
     "t": 1797894068101,
     "c6": 14
@@ -4027,13 +4023,13 @@
    {
     "t": 1798494696645,
     "c6": 14
+   },
+   {
+    "t": 1798497376673,
+    "c6": 14
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797891371800,
-    "c6": 32
-   },
    {
     "t": 1797894068101,
     "c6": 32
@@ -4981,13 +4977,13 @@
    {
     "t": 1798494696645,
     "c6": 27
+   },
+   {
+    "t": 1798497376673,
+    "c6": 28
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797891371800,
-    "c6": 20
-   },
    {
     "t": 1797894068101,
     "c6": 0
@@ -5935,6 +5931,10 @@
    {
     "t": 1798494696645,
     "c6": 9
+   },
+   {
+    "t": 1798497376673,
+    "c6": 10
    }
   ]
  }
