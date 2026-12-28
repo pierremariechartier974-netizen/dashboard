@@ -1,16 +1,16 @@
 {
- "le": 1798482394560,
+ "le": 1798483986792,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "élevé",
-   "pic_couverture": 2.3,
+   "pic_couverture": 2.16,
    "reference": "7 j",
-   "titres_6h": 32,
-   "titres_24h": 86,
-   "escalade": 44,
+   "titres_6h": 30,
+   "titres_24h": 83,
+   "escalade": 40,
    "apaisement": 4,
-   "ton": 0.56,
+   "ton": 0.54,
    "sens_probable": 1,
    "titres": [
     {
@@ -38,16 +38,21 @@
   },
   "XAUUSD": {
    "nom": "Or",
-   "niveau": "normal",
-   "pic_couverture": 1.7,
+   "niveau": "élevé",
+   "pic_couverture": 1.89,
    "reference": "7 j",
-   "titres_6h": 18,
+   "titres_6h": 20,
    "titres_24h": 53,
-   "escalade": 29,
+   "escalade": 30,
    "apaisement": 1,
-   "ton": 0.65,
-   "sens_probable": 0,
+   "ton": 0.67,
+   "sens_probable": 1,
    "titres": [
+    {
+     "titre": "SMX: Rising Production Costs Are Turning Plastic Recycling Into a Business Necessity - TradingView",
+     "source": "TradingView",
+     "date": "Mon, 28 Dec 2026 18:15:00 GMT"
+    },
     {
      "titre": "Dollar gains and stocks falter as US strike on Cuba rattles investor sentiment - The National",
      "source": "The National",
@@ -62,11 +67,6 @@
      "titre": "Gold price declines in line with equities after US strike on Cuba - Mining.com",
      "source": "Mining.com",
      "date": "Mon, 28 Dec 2026 17:18:13 GMT"
-    },
-    {
-     "titre": "WTI Oil retreats below $80 as global surplus fears overshadow geopolitical tensions - www.tmgm.com",
-     "source": "www.tmgm.com",
-     "date": "Mon, 28 Dec 2026 17:02:40 GMT"
     }
    ],
    "source": "Google News"
@@ -77,12 +77,17 @@
    "pic_couverture": 1.24,
    "reference": "7 j",
    "titres_6h": 45,
-   "titres_24h": 78,
-   "escalade": 45,
-   "apaisement": 19,
-   "ton": 0.37,
+   "titres_24h": 77,
+   "escalade": 48,
+   "apaisement": 17,
+   "ton": 0.46,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Russian strikes kill 8 in Ukraine as Putin confirms missile entered Finland - Al Jazeera",
+     "source": "Al Jazeera",
+     "date": "Mon, 28 Dec 2026 18:26:55 GMT"
+    },
     {
      "titre": "Yle: NATO to send AWACS plane that sees 400 kilometers over Northern Europe after Finland downed Russian missile - Euromaidan Press",
      "source": "Euromaidan Press",
@@ -97,11 +102,6 @@
      "titre": "Ukraine Warns Russia Is Preparing New Massive Strike With About 70 Missiles - ClashReport",
      "source": "ClashReport",
      "date": "Mon, 28 Dec 2026 18:06:00 GMT"
-    },
-    {
-     "titre": "Russia Ukraine War - timesdaily.com",
-     "source": "timesdaily.com",
-     "date": "Mon, 28 Dec 2026 17:24:00 GMT"
     }
    ],
    "source": "Google News"
@@ -113,9 +113,9 @@
    "reference": "7 j",
    "titres_6h": 18,
    "titres_24h": 58,
-   "escalade": 19,
+   "escalade": 20,
    "apaisement": 4,
-   "ton": 0.33,
+   "ton": 0.36,
    "sens_probable": 0,
    "titres": [
     {
@@ -129,14 +129,14 @@
      "date": "Mon, 28 Dec 2026 17:46:54 GMT"
     },
     {
-     "titre": "Fico proposes more frequent ceasefires in Ukraine to Putin - vijesti.me",
-     "source": "vijesti.me",
-     "date": "Mon, 28 Dec 2026 17:34:01 GMT"
-    },
-    {
      "titre": "Slovak PM Fico Meets Putin in Kremlin, Calls for More Ceasefires in Ukraine - U.S. News & World Report",
      "source": "U.S. News & World Report",
      "date": "Mon, 28 Dec 2026 17:24:34 GMT"
+    },
+    {
+     "titre": "UK could overtake Germany 'as Europe’s biggest economy' - EasternEye",
+     "source": "EasternEye",
+     "date": "Mon, 28 Dec 2026 17:17:29 GMT"
     }
    ],
    "source": "Google News"
@@ -144,9 +144,9 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.52,
+   "pic_couverture": 1.47,
    "reference": "7 j",
-   "titres_6h": 32,
+   "titres_6h": 31,
    "titres_24h": 98,
    "escalade": 18,
    "apaisement": 3,
@@ -154,24 +154,24 @@
    "sens_probable": 0,
    "titres": [
     {
+     "titre": "Vietnam grants SCEX its first crypto exchange license as regulated market takes shape - The Block",
+     "source": "The Block",
+     "date": "Mon, 28 Dec 2026 18:45:16 GMT"
+    },
+    {
      "titre": "Azerbaijan moves to ban crypto payments under new law - Crypto News",
      "source": "Crypto News",
      "date": "Mon, 28 Dec 2026 18:18:54 GMT"
     },
     {
+     "titre": "Coinbase Executive Deciphers Hidden Digital Traces in Early Bitcoin Documents! What Did He Find About Satoshi Nakamoto? - Bitcoin Sistemi",
+     "source": "Bitcoin Sistemi",
+     "date": "Mon, 28 Dec 2026 18:13:11 GMT"
+    },
+    {
      "titre": "Azerbaijan’s Parliament Passes Bill Barring Crypto Payments - TOKENPOST",
      "source": "TOKENPOST",
      "date": "Mon, 28 Dec 2026 17:46:19 GMT"
-    },
-    {
-     "titre": "Global X Bitcoin Covered Call ETF Sets $0.0565 Weekly Dividend - TOKENPOST",
-     "source": "TOKENPOST",
-     "date": "Mon, 28 Dec 2026 16:21:41 GMT"
-    },
-    {
-     "titre": "$7.9 Trillion Fidelity Absorbs 2,607 Bitcoin (BTC) as Price Pulls Back - TradingView",
-     "source": "TradingView",
-     "date": "Mon, 28 Dec 2026 16:17:17 GMT"
     }
    ],
    "source": "Google News"
@@ -179,34 +179,34 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 1.59,
+   "pic_couverture": 1.31,
    "reference": "7 j",
-   "titres_6h": 23,
+   "titres_6h": 19,
    "titres_24h": 62,
-   "escalade": 27,
-   "apaisement": 5,
-   "ton": 0.51,
+   "escalade": 28,
+   "apaisement": 6,
+   "ton": 0.52,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Opinion | Trump’s tariff report card: It’s ugly - The Washington Post",
+     "source": "The Washington Post",
+     "date": "Mon, 28 Dec 2026 18:39:39 GMT"
+    },
+    {
+     "titre": "US, China again agree to extend tariff, port fee truce to July 2027 - Journal of Commerce",
+     "source": "Journal of Commerce",
+     "date": "Mon, 28 Dec 2026 18:23:00 GMT"
+    },
     {
      "titre": "Australia quietly hits China with 45pc steel tariff - AFR",
      "source": "AFR",
      "date": "Mon, 28 Dec 2026 18:00:00 GMT"
     },
     {
-     "titre": "Opinion | Trump’s tariff report card: It’s ugly - The Washington Post",
-     "source": "The Washington Post",
-     "date": "Mon, 28 Dec 2026 17:43:43 GMT"
-    },
-    {
      "titre": "Australia Seeks Intervention Ahead of Trump’s Lamb Import Decision - Western Ag Network",
      "source": "Western Ag Network",
      "date": "Mon, 28 Dec 2026 16:49:16 GMT"
-    },
-    {
-     "titre": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war” - Adafruit",
-     "source": "Adafruit",
-     "date": "Mon, 28 Dec 2026 16:29:28 GMT"
     }
    ],
    "source": "Google News"
@@ -214,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797877890904,
-    "c6": 18
-   },
    {
     "t": 1797880593505,
     "c6": 21
@@ -1165,13 +1161,13 @@
    {
     "t": 1798482394560,
     "c6": 32
+   },
+   {
+    "t": 1798483986792,
+    "c6": 30
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797877890904,
-    "c6": 13
-   },
    {
     "t": 1797880593505,
     "c6": 13
@@ -2119,13 +2115,13 @@
    {
     "t": 1798482394560,
     "c6": 18
+   },
+   {
+    "t": 1798483986792,
+    "c6": 20
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797877890904,
-    "c6": 49
-   },
    {
     "t": 1797880593505,
     "c6": 52
@@ -3073,13 +3069,13 @@
    {
     "t": 1798482394560,
     "c6": 45
+   },
+   {
+    "t": 1798483986792,
+    "c6": 45
    }
   ],
   "GER40": [
-   {
-    "t": 1797877890904,
-    "c6": 20
-   },
    {
     "t": 1797880593505,
     "c6": 17
@@ -4027,13 +4023,13 @@
    {
     "t": 1798482394560,
     "c6": 18
+   },
+   {
+    "t": 1798483986792,
+    "c6": 18
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797877890904,
-    "c6": 0
-   },
    {
     "t": 1797880593505,
     "c6": 40
@@ -4981,13 +4977,13 @@
    {
     "t": 1798482394560,
     "c6": 32
+   },
+   {
+    "t": 1798483986792,
+    "c6": 31
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797877890904,
-    "c6": 0
-   },
    {
     "t": 1797880593505,
     "c6": 17
@@ -5935,6 +5931,10 @@
    {
     "t": 1798482394560,
     "c6": 23
+   },
+   {
+    "t": 1798483986792,
+    "c6": 19
    }
   ]
  }
