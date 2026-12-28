@@ -36,7 +36,13 @@ for (const [sym, X] of Object.entries(D.symboles)) {
   let hIdx = 0, sd = null, b4 = 0;
   for (let jd = 1; jd < J.length; jd++) {
     const [d, [i0, i1]] = J[jd], [dp, [p0, p1]] = J[jd - 1]; if (d - dp > 4 || i1 - i0 < 300) continue;
-    const V = profil(p0, p1); let sv = 0, spv = 0, sp2 = 0, actif = null, coolH = 0, coolB = 0;
+    const V = profil(p0, p1);
+    /* 28/12 (Quantis : POC/VAH/VAL 1-2-3 et haut/bas de semaine) : profils des 2e et 3e jours précédents + plus haut / plus bas de la semaine précédente (lundi 0 h UTC) */
+    const V2X = {}; for (const [n, o] of [[2, 2], [3, 3]]) { if (jd - o < 0) continue; const [, [a0, a1]] = J[jd - o], P = profil(a0, a1); for (const k of ['POC', 'VAH', 'VAL']) V2X[k + n] = P[k]; }
+    { const lun = Math.floor((d - 4) / 7) * 7 + 4; /* jour 0 (1/1/1970) = jeudi → lundi = jour ≡ 4 mod 7 */ let hi = -Infinity, lo = Infinity;
+      for (const [dd, [a0, a1]] of J) { if (dd < lun - 7 || dd >= lun) continue; for (let i = a0; i <= a1; i++) { hi = Math.max(hi, m1[i].h); lo = Math.min(lo, m1[i].l); } }
+      if (hi > lo) { V2X.SEM_HAUT = hi; V2X.SEM_BAS = lo; } }
+    let sv = 0, spv = 0, sp2 = 0, actif = null, coolH = 0, coolB = 0;
     const B5 = []; /* bougies M5 du jour avec VWAP / σ à leur clôture */
     for (let i = i0; i <= i1; i++) { const b = m1[i], tp = (b.h + b.l + b.c) / 3; sv += b.v; spv += b.v * tp; sp2 += b.v * tp * tp;
       const vw = spv / sv, sg = Math.sqrt(Math.max(0, sp2 / sv - vw * vw)), k5 = Math.floor(b.t / 3e5) * 3e5, Z = B5[B5.length - 1];
@@ -53,6 +59,7 @@ for (const [sym, X] of Object.entries(D.symboles)) {
         const bons = [tp1, tp2, c.vw].filter(x => dir * (x - e) > 0); if (!bons.length) continue;
         const T1 = bons[0], T2 = bons.length > 1 ? bons[1] : bons[0];
         const niv = Object.entries(V).filter(([n, x]) => Math.abs(x - ext) <= 0.25 * c.sg || (dir < 0 ? x > e && x <= ext + 0.25 * c.sg : x < e && x >= ext - 0.25 * c.sg)).map(([n]) => n);
+        const niv2 = Object.entries(V2X).filter(([n, x]) => Math.abs(x - ext) <= 0.25 * c.sg || (dir < 0 ? x > e && x <= ext + 0.25 * c.sg : x < e && x >= ext - 0.25 * c.sg)).map(([n]) => n);
         /* contexte SDO / structure à l'heure */
         while (hIdx < h1all.length && h1all[hIdx].t + 36e5 <= c.t) hIdx++;
         let zone = null; try { if (hIdx > 300) { const h1 = h1all.slice(Math.max(0, hIdx - 800), hIdx); if (!sd || sd.h !== hIdx) { sd = SDO.analyze(h1, e); sd.h = hIdx; b4 = ENGINE.lastBOS(SDO.resample(h1, 4), 2); }
@@ -77,7 +84,7 @@ for (const [sym, X] of Object.entries(D.symboles)) {
         for (const [n, g] of Object.entries(G)) if (g.done == null) g.done = 'acq' in g ? g.acq + (g.tp1 ? 0.5 : 1) * fermeture : fermeture;
         const cout = ((spH[h] ?? spMed) + comm) / R;
         const PJ = profil(i0, c.i), pocJ = Math.abs(PJ.POC - ext) <= 0.25 * c.sg || (dir < 0 ? PJ.POC > e && PJ.POC <= ext + 0.25 * c.sg : PJ.POC < e && PJ.POC >= ext - 0.25 * c.sg); /* 27/12 : POC du jour en cours */
-        OUT.push({ sym, t: c.t + 3e5, dir, bande: k, dom: +dom[c.i].toFixed(3), poc_jour: PJ.POC, poc_jour_conf: pocJ, poc_jour_dist: +(dir * (PJ.POC - e) / R).toFixed(2), e, sl, R, sigma: c.sg, tp1: T1, tp2: T2, niveaux: niv, vpin: rangVP(c.i), zone, bos4: b4, heure: h,
+        OUT.push({ sym, t: c.t + 3e5, dir, bande: k, dom: +dom[c.i].toFixed(3), poc_jour: PJ.POC, poc_jour_conf: pocJ, poc_jour_dist: +(dir * (PJ.POC - e) / R).toFixed(2), e, sl, R, sigma: c.sg, tp1: T1, tp2: T2, niveaux: niv, niv2, vpin: rangVP(c.i), zone, bos4: b4, heure: h,
           r: Object.fromEntries(Object.entries(G).map(([n, g]) => [n, +(g.done - cout).toFixed(3)])), fin_i: finJ, cout: +cout.toFixed(3) });
         if (dir < 0) coolH = q + 6; else coolB = q + 6; /* une seule entrée par toucher (30 min) */
       } }
