@@ -1,11 +1,11 @@
 {
- "le": 1798477525034,
+ "le": 1798477825174,
  "fenetre": "session de New York",
  "setups": true,
  "actifs": {
   "XAUUSD": "demand H4 touchée, CHoCH M5 pas encore validé ; aucune supply touchée",
-  "EURUSD": "aucune demand touchée ; supply H1 touchée, CHoCH M5 pas encore validé",
-  "GER40": "CHoCH M5 trop ancien (plus de 30 min) ; aucune supply touchée",
+  "EURUSD": "aucune demand touchée ; supply H4 touchée, CHoCH M5 pas encore validé",
+  "GER40": "aucune supply touchée ; setup achat écarté par les règles apprises : pas de : Zone dans l'OTE Fibonacci 61,8–78,6 %",
   "BTCUSD": "obstacle majeur avant 2R ; CHoCH M5 trop ancien (plus de 30 min)",
   "USOIL": "aucune demand touchée ; CHoCH M5 trop ancien (plus de 30 min)"
  },
@@ -27,7 +27,7 @@
   },
   "GER40": {
    "source": "Alpine (recalées sur Capital.com)",
-   "ecart": -6.4
+   "ecart": -6.3
   },
   "USOIL": {
    "source": "Capital.com",
