@@ -6676,5 +6676,154 @@
    }
   ],
   "stop_courant": 3567.2
+ },
+ {
+  "cle": "XAUUSD|1|3568.80",
+  "t": 1798468910889,
+  "type": "ZONE",
+  "statut": "ouvert",
+  "etapes": 0,
+  "source": "ordre limite (bord de zone)",
+  "limite": true,
+  "symbole": "XAUUSD",
+  "sens": "ACHAT",
+  "entree": 3586.22,
+  "stop": 3565.35,
+  "zone": [
+   3568.8,
+   3603.31
+  ],
+  "epic": "GOLD",
+  "eurusd": 1.06758,
+  "etoiles": 4,
+  "variables": {
+   "vpin_eleve": 0,
+   "flux_aligne": 0,
+   "flux_contre": 0,
+   "zone_h4": 1,
+   "zone_h1_h4": 1,
+   "zone_fraiche": 0,
+   "zone_fvg": 1,
+   "zone_fib": 1,
+   "htf_aligne": 1,
+   "htf_contre": 0,
+   "ema50_h1_aligne": 0,
+   "ema200_h1_aligne": 0,
+   "inter_aligne": 0,
+   "inter_contre": 0,
+   "biais_macro_aligne": 0,
+   "gamma_confluence": 0,
+   "achat": 1,
+   "zone_flip": 0
+  },
+  "obstacles": [
+   {
+    "p": 3648.45,
+    "n": "supply H1",
+    "zone": 1,
+    "majeur": true
+   },
+   {
+    "p": 3702.93,
+    "n": "supply H1",
+    "zone": 1,
+    "majeur": true
+   },
+   {
+    "p": 3727.22,
+    "n": "supply H1",
+    "zone": 1,
+    "majeur": true
+   },
+   {
+    "p": 3641.2,
+    "n": "PDH"
+   },
+   {
+    "p": 3622.46,
+    "n": "PDL"
+   },
+   {
+    "p": 3690.36,
+    "n": "PWH"
+   },
+   {
+    "p": 3643.14,
+    "n": "AH"
+   },
+   {
+    "p": 3663.62,
+    "n": "EQH"
+   },
+   {
+    "p": 3672.81,
+    "n": "mur gamma R2"
+   },
+   {
+    "p": 3780.84,
+    "n": "mur gamma R3"
+   }
+  ],
+  "tp1": 3627.96,
+  "tp2": 3690.36,
+  "tp3": 3690.36,
+  "gestion": "suivi",
+  "be_r": 1.5,
+  "tp1_r": 2,
+  "tp1_part": 0.25,
+  "cibles": [
+   {
+    "p": 3641.2,
+    "n": "cible",
+    "rr": 2.63
+   },
+   {
+    "p": 3643.14,
+    "n": "cible",
+    "rr": 2.73
+   },
+   {
+    "p": 3648.45,
+    "n": "cible",
+    "rr": 2.98
+   },
+   {
+    "p": 3663.62,
+    "n": "cible",
+    "rr": 3.71
+   },
+   {
+    "p": 3672.81,
+    "n": "cible",
+    "rr": 4.15
+   },
+   {
+    "p": 3690.36,
+    "n": "cible",
+    "rr": 4.99
+   }
+  ],
+  "risque_facteur": 0.125,
+  "stop_initial": 3565.35,
+  "tp1_pris": false,
+  "tp2_pris": false,
+  "zones_opp": [
+   {
+    "lo": 3648.45,
+    "hi": 3657.8,
+    "tf": "H1"
+   },
+   {
+    "lo": 3702.93,
+    "hi": 3719.32,
+    "tf": "H1"
+   },
+   {
+    "lo": 3727.22,
+    "hi": 3741.08,
+    "tf": "H1"
+   }
+  ],
+  "stop_courant": 3565.35
  }
 ]
