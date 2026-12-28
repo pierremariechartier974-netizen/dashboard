@@ -8,6 +8,7 @@
    - flux toxique élevé : VPIN (classification des volumes M1) au moins au 80ᵉ centile des 10 derniers jours ;
    - entrée au marché, stop au-delà de la mèche + 0,2 écart-type ; une seule entrée par côté et par 30 min ; pas après 20 h UTC ;
    - gestion (configurable dans execution.json, indicateur_vwap.gestion) : 50 % au TP1 + break-even, 50 % au TP2 ; tout fermé à 21 h UTC (8 h maxi).
+   28/12 (Pierre) : + POC du jour à ≥ 1R devant l'entrée ; or seulement si l'argent est lui aussi tendu du même côté ; USD/JPY et BTC seulement si le flux 50 min est encore dans le sens de l'excès (execution.json, indicateur_vwap.filtres).
    Risque 1 % ; limite du jour −2,5 %. Tourne en boucle (~5 h 40) puis le workflow se relance. */
 const fs = require('fs'), path = require('path'), { execSync } = require('child_process');
 const C = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'execution.json'), 'utf8')).indicateur_vwap;
@@ -17,7 +18,7 @@ const ETAT_F = path.join('signals', 'vwap_etat.json'), JOURNAL_F = path.join('si
 const lire = (f, d) => { try { return JSON.parse(fs.readFileSync(f, 'utf8')); } catch (e) { return d; } };
 const ETAT = lire(ETAT_F, { ouverts: [], cool: {} }), JOURNAL = lire(JOURNAL_F, []);
 const DUREE = +(process.env.DUREE_MIN || 340) * 6e4, DEBUT = Date.now(), sleep = ms => new Promise(r => setTimeout(r, ms));
-const EPIC = { XAUUSD: 'GOLD', GER40: 'DE40', EURUSD: 'EURUSD', BTCUSD: 'BTCUSD', USDJPY: 'USDJPY', NAS100: 'US100' }, DEC = { XAUUSD: 2, GER40: 1, EURUSD: 5, BTCUSD: 0, USDJPY: 3, NAS100: 1 };
+const EPIC = { XAUUSD: 'GOLD', GER40: 'DE40', EURUSD: 'EURUSD', BTCUSD: 'BTCUSD', USDJPY: 'USDJPY', NAS100: 'US100', XAGUSD: 'SILVER' }, DEC = { XAUUSD: 2, GER40: 1, EURUSD: 5, BTCUSD: 0, USDJPY: 3, NAS100: 1, XAGUSD: 3 };
 const fmt = (x, s) => (+x).toFixed(DEC[s] ?? 2), heureR = t => new Date(t).toLocaleTimeString('fr-FR', { timeZone: 'Indian/Reunion', hour: '2-digit', minute: '2-digit' });
 const jourR = t => Math.floor((t + 4 * 36e5) / 864e5);
 async function tg(text) {
@@ -48,7 +49,7 @@ function profil(B) { let hi = -Infinity, lo = Infinity; for (const b of B) { hi 
 const DATA = {};
 /* 16/12 (idée de Pierre) : bougies M1 lues sur cTrader (compte Alpine, LECTURE SEULE, aucun ordre) — mêmes prix et mêmes volumes que le backtest ;
    repli sur Capital.com si cTrader ne répond pas. Les niveaux sont ensuite décalés de l'écart de prix Alpine → Capital.com au moment de l'ordre. */
-let CT = null, CTS = null, CTSYM = {}; const CT_NOMS = { XAUUSD: ['XAUUSD', 'GOLD'], GER40: ['DAXEUR', 'GER40', 'DE40'], EURUSD: ['EURUSD'], BTCUSD: ['BTCUSD'], USDJPY: ['USDJPY'] };
+let CT = null, CTS = null, CTSYM = {}; const CT_NOMS = { XAUUSD: ['XAUUSD', 'GOLD'], GER40: ['DAXEUR', 'GER40', 'DE40'], EURUSD: ['EURUSD'], BTCUSD: ['BTCUSD'], USDJPY: ['USDJPY'], XAGUSD: ['XAGUSD', 'SILVER'] };
 const CT_COMPTE = (() => { try { return JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'execution.json'), 'utf8')).comptes_ctrader[0].compte; } catch (e) { return null; } })();
 async function m1ct(sym, de, a) {
   if (!process.env.CTRADER_CLIENT_ID || !CT_COMPTE) return null;
@@ -77,10 +78,17 @@ function analyser(sym, now) {
     if (Z && Z.t === k5) { Z.h = Math.max(Z.h, b.h); Z.l = Math.min(Z.l, b.l); Z.c = b.c; Z.vw = vw; Z.sg = sg; Z.n++; Z.i = iA + k; } else B5.push({ t: k5, o: b.o, h: b.h, l: b.l, c: b.c, vw, sg, n: 1, i: iA + k }); }
   const c = B5[B5.length - 1], p = B5[B5.length - 2]; if (!c || !p || c.t + 3e5 > now + 1000 || now - (c.t + 3e5) > 2.5 * 6e4) return null; /* dernière M5 close il y a moins de 2,5 min */
   const L = []; for (let j = Math.max(0, c.i - 14400); j < c.i; j += 60) L.push(vp[j]); const rang = L.length >= 50 ? L.filter(x => x < vp[c.i]).length / L.length : null;
-  return { c, p, NIV, rang, debutJour: auj[0].t };
+  /* 28/12 (filtres validés par Pierre) : sens du flux sur 50 min (−1 vendeurs … +1 acheteurs) et POC du jour en cours, mêmes calculs que verif/vwap_bt.js */
+  let a = 0, w = 0; for (let i = Math.max(1, c.i - 49); i <= c.i; i++) { a += (2 * Phi(Math.log(B[i].c / B[i - 1].c) / sdr) - 1) * B[i].v; w += B[i].v; } const dom = w ? a / w : 0;
+  const pocJour = profil(B.slice(iA, c.i + 1))['POC de la veille'];
+  return { c, p, NIV, rang, dom, pocJour, debutJour: auj[0].t };
 }
+/* 28/12 : écart de l'argent à son VWAP du jour (en écarts-types) à la minute t — bougies Alpine, lecture seule */
+async function zArgent(t, now) { try { const D = await charger('XAGUSD', now), j0 = Math.floor(t / 864e5) * 864e5; let sv = 0, spv = 0, sp2 = 0, z = null, der = null;
+    for (const b of D.B) { if (b.t < j0) continue; if (b.t > t) break; const tp = (b.h + b.l + b.c) / 3; sv += b.v; spv += b.v * tp; sp2 += b.v * tp * tp; const vw = spv / sv, sg = Math.sqrt(Math.max(0, sp2 / sv - vw * vw)); z = sg > 0 ? (b.c - vw) / sg : 0; der = b.t; }
+    return der != null && t - der <= 10 * 6e4 ? z : null; } catch (e) { console.error('[vwap] argent', e.message); return null; } }
 async function examiner(sym, now) {
-  const A = analyser(sym, now); if (!A) return; const { c, p, NIV, rang } = A, h = new Date(c.t).getUTCHours();
+  const A = analyser(sym, now); if (!A) return; const { c, p, NIV, rang, dom, pocJour } = A, h = new Date(c.t).getUTCHours();
   if (!(c.sg > 0) || c.t - A.debutJour < 90 * 6e4 || h >= 20) return;
   for (const dir of [-1, 1]) {
     const cle = `${sym}|${dir}|${c.t}`, coolK = `${sym}|${dir}`; if (ETAT.cool[coolK] && c.t < ETAT.cool[coolK]) continue; if (ETAT.vus && ETAT.vus[cle]) continue;
@@ -92,6 +100,15 @@ async function examiner(sym, now) {
     if (!niv.length) { console.log(`[vwap] ${nm} 3e bande sans niveau de la veille : écarté`); continue; }
     const vmin = (C.vpin_min_par_actif || {})[sym] ?? 0.8; /* 19/12 : USD/JPY à 0,7 (backtest 2 ans : +16,9R sur 99 trades, positif les deux années) */
     if (!(rang >= vmin)) { console.log(`[vwap] ${nm} 3e bande + ${niv[0]} mais VPIN au ${Math.round((rang || 0) * 100)}e centile : écarté`); continue; }
+    /* 28/12 (Pierre, backtest 2 ans, meilleur les deux années) — 1) POC du jour à au moins 1R devant l'entrée */
+    const F = C.filtres || {}, R0 = Math.abs(c.c - (ext - dir * 0.2 * c.sg)), dPoc = dir * (pocJour - c.c) / R0;
+    if (F.poc_jour_min_r != null && !(dPoc >= F.poc_jour_min_r)) { console.log(`[vwap] ${nm} : POC du jour à ${dPoc.toFixed(2)}R seulement (< ${F.poc_jour_min_r}R) : écarté`); continue; }
+    /* 2) USD/JPY et BTC : flux encore dans le sens de l'excès (épuisement) */
+    const FE = F.flux_exces || {}; if ((FE.actifs || []).includes(sym) && !(dir * dom < -(FE.seuil ?? 0.1))) { console.log(`[vwap] ${nm} : flux ${dom.toFixed(2)} pas assez dans le sens de l'excès : écarté`); continue; }
+    /* 3) or : l'argent doit lui aussi être tendu du même côté de son VWAP (sinon divergence → écarté) */
+    const FA = F.argent_or || {}; if (sym === 'XAUUSD' && FA.actif) { const zA = await zArgent(c.t + 3e5 - 6e4, now);
+      if (zA == null) console.log(`[vwap] ${nm} : données de l'argent indisponibles, filtre non appliqué`);
+      else if (-dir * zA < (FA.min ?? 0.5)) { console.log(`[vwap] ${nm} : l'argent ne suit pas (écart ${zA.toFixed(2)} σ à son VWAP) : écarté`); continue; } }
     await entrer(sym, dir, c, ext, niv, rang, now);
   }
 }
