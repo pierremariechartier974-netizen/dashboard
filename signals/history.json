@@ -5543,7 +5543,7 @@
   "t": 1798112488551,
   "type": "ZONE",
   "statut": "ouvert",
-  "etapes": 0,
+  "etapes": 1,
   "source": "ordre limite (bord de zone)",
   "limite": true,
   "symbole": "EURUSD",
@@ -5637,8 +5637,9 @@
     "tf": "H1"
    }
   ],
-  "stop_courant": 1.07229,
-  "sans_72h": true
+  "stop_courant": 1.06899,
+  "sans_72h": true,
+  "kz_be_t": 1798443924744
  },
  {
   "cle": "GER40|1|26369.9",
