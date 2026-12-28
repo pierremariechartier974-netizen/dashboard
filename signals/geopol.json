@@ -1,5 +1,5 @@
 {
- "le": 1798419203682,
+ "le": 1798421780710,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
@@ -7,10 +7,10 @@
    "pic_couverture": 0.27,
    "reference": "7 j",
    "titres_6h": 4,
-   "titres_24h": 47,
+   "titres_24h": 48,
    "escalade": 12,
-   "apaisement": 1,
-   "ton": 0.5,
+   "apaisement": 2,
+   "ton": 0.42,
    "sens_probable": 0,
    "titres": [
     {
@@ -24,9 +24,9 @@
      "date": "Mon, 28 Dec 2026 00:06:46 GMT"
     },
     {
-     "titre": "Live - Trump warns Iran over nuclear program, US offer of direct talks still unanswered - Iran International",
-     "source": "Iran International",
-     "date": "Sun, 27 Dec 2026 20:28:28 GMT"
+     "titre": "Oil Edges Lower With Hormuz Flows and Tanker Attacks in Focus - Bloomberg.com",
+     "source": "Bloomberg.com",
+     "date": "Sun, 27 Dec 2026 23:59:14 GMT"
     },
     {
      "titre": "Naval blockade and IRGC controls choke off vital oil route in Hormuz - Modern Ghana",
@@ -39,34 +39,34 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.71,
+   "pic_couverture": 1.6,
    "reference": "7 j",
-   "titres_6h": 17,
-   "titres_24h": 50,
-   "escalade": 10,
+   "titres_6h": 16,
+   "titres_24h": 47,
+   "escalade": 11,
    "apaisement": 2,
-   "ton": 0.27,
+   "ton": 0.3,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Global Oil Prices Under Pressure Post-Holiday as WTI Crude Falls Below $80 Mark Again - TradingKey",
+     "source": "TradingKey",
+     "date": "Mon, 28 Dec 2026 01:31:43 GMT"
+    },
+    {
+     "titre": "Tong's Portfolio — From war to AI: How the shocks of 2026 will shape 2027 - KLSE Screener",
+     "source": "KLSE Screener",
+     "date": "Mon, 28 Dec 2026 01:00:02 GMT"
+    },
     {
      "titre": "Gold slips as Fed rate-hike bets dampen appeal - KLSE Screener",
      "source": "KLSE Screener",
      "date": "Mon, 28 Dec 2026 00:40:34 GMT"
     },
     {
-     "titre": "Seoul's bargain with Washington: Gains, costs and uncertainties - The Korea Times",
-     "source": "The Korea Times",
-     "date": "Mon, 28 Dec 2026 00:40:03 GMT"
-    },
-    {
      "titre": "Gold Falls 0.5% to $3,619.62/Ounce Amid Stronger Dollar and Rate Hike Expectations - Sahi",
      "source": "Sahi",
      "date": "Mon, 28 Dec 2026 00:29:24 GMT"
-    },
-    {
-     "titre": "Gold futures projected to trade within tight range this week - The Star",
-     "source": "The Star",
-     "date": "Mon, 28 Dec 2026 00:21:02 GMT"
     }
    ],
    "source": "Google News"
@@ -74,19 +74,24 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.68,
+   "pic_couverture": 0.71,
    "reference": "7 j",
-   "titres_6h": 25,
-   "titres_24h": 86,
-   "escalade": 45,
-   "apaisement": 19,
-   "ton": 0.42,
+   "titres_6h": 26,
+   "titres_24h": 87,
+   "escalade": 48,
+   "apaisement": 20,
+   "ton": 0.43,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Rubicon drone center: how Russia’s elite unmanned unit is organized - Around Prague",
-     "source": "Around Prague",
-     "date": "Mon, 28 Dec 2026 00:30:56 GMT"
+     "titre": "Steve Heise (@americareformed) - Substack",
+     "source": "Substack",
+     "date": "Mon, 28 Dec 2026 01:21:58 GMT"
+    },
+    {
+     "titre": "Kyiv mayor says city was struck by Russia minutes after Christmas ceasefire ended - AOL.com",
+     "source": "AOL.com",
+     "date": "Mon, 28 Dec 2026 01:02:00 GMT"
     },
     {
      "titre": "Ukraine-Russia Christmas ceasefire ends - kcentv.com",
@@ -97,11 +102,6 @@
      "titre": "Ukrainian missiles reportedly strike Russian aerospace plant in Smolensk - The Kyiv Independent",
      "source": "The Kyiv Independent",
      "date": "Mon, 28 Dec 2026 00:00:23 GMT"
-    },
-    {
-     "titre": "Russian airstrikes resume in Ukraine after Christmas ceasefire expires - cbs19.tv",
-     "source": "cbs19.tv",
-     "date": "Sun, 27 Dec 2026 23:58:32 GMT"
     }
    ],
    "source": "Google News"
@@ -109,19 +109,24 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.82,
+   "pic_couverture": 0.74,
    "reference": "7 j",
-   "titres_6h": 10,
-   "titres_24h": 53,
-   "escalade": 14,
+   "titres_6h": 9,
+   "titres_24h": 54,
+   "escalade": 10,
    "apaisement": 3,
-   "ton": 0.44,
+   "ton": 0.39,
    "sens_probable": 0,
    "titres": [
     {
      "titre": "Inside BYD: The Chinese EV company making cars you can't buy in America | 60 Minutes - CBS News",
      "source": "CBS News",
      "date": "Mon, 28 Dec 2026 00:30:00 GMT"
+    },
+    {
+     "titre": "Russian attacks kill 12 in Ukraine as drone crashes, incursions reported in neighbouring countries - CBC",
+     "source": "CBC",
+     "date": "Sun, 27 Dec 2026 23:13:57 GMT"
     },
     {
      "titre": "WAR IN INSTALLMENTS ⟩ How NATO Could De-escalate Its Way Into a War With Russia - The Baltic Sentinel",
@@ -132,11 +137,6 @@
      "titre": "Swiss rescue OSCE from leadership crisis - Aju Press",
      "source": "Aju Press",
      "date": "Sun, 27 Dec 2026 22:27:10 GMT"
-    },
-    {
-     "titre": "PERSPECTIVE: Iran War Risks Fracturing Saudi-Russia Oil Pact: Bousso - EnergyNow",
-     "source": "EnergyNow",
-     "date": "Sun, 27 Dec 2026 22:03:59 GMT"
     }
    ],
    "source": "Google News"
@@ -144,13 +144,13 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.67,
+   "pic_couverture": 0.54,
    "reference": "7 j",
-   "titres_6h": 15,
+   "titres_6h": 12,
    "titres_24h": 75,
    "escalade": 8,
    "apaisement": 0,
-   "ton": 0.21,
+   "ton": 0.24,
    "sens_probable": 0,
    "titres": [
     {
@@ -164,14 +164,14 @@
      "date": "Sun, 27 Dec 2026 23:24:39 GMT"
     },
     {
+     "titre": "Bitcoin Ends Year in the $49,800s, Heavy Resistance Just Shy of $50,000 — ETF Inflows Pause - BigGo Finance",
+     "source": "BigGo Finance",
+     "date": "Sun, 27 Dec 2026 23:05:00 GMT"
+    },
+    {
      "titre": "What Would Bitcoin Have to Reach to Make 1 Million Satoshis Worth $10,000? - 24/7 Wall St.",
      "source": "24/7 Wall St.",
      "date": "Sun, 27 Dec 2026 21:57:00 GMT"
-    },
-    {
-     "titre": "U.S. Spot Bitcoin ETFs Post $7.4 Million Weekly Inflow, First Christmas-Week Gain Since Launch - bloomingbit",
-     "source": "bloomingbit",
-     "date": "Sun, 27 Dec 2026 21:50:52 GMT"
     }
    ],
    "source": "Google News"
@@ -179,18 +179,18 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.81,
+   "pic_couverture": 0.67,
    "reference": "7 j",
-   "titres_6h": 12,
-   "titres_24h": 40,
-   "escalade": 9,
+   "titres_6h": 10,
+   "titres_24h": 41,
+   "escalade": 10,
    "apaisement": 2,
-   "ton": 0.33,
+   "ton": 0.35,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "BYD’s EV surge meets U.S. tariffs and a bill to ban Chinese vehicles - www.dukagjini.com",
-     "source": "www.dukagjini.com",
+     "titre": "BYD’s EV surge meets U.S. tariffs and a bill to ban Chinese vehicles - dukagjini.com",
+     "source": "dukagjini.com",
      "date": "Mon, 28 Dec 2026 00:48:32 GMT"
     },
     {
@@ -204,9 +204,9 @@
      "date": "Sun, 27 Dec 2026 23:48:29 GMT"
     },
     {
-     "titre": "Trump says he will not sign bill that puts tight limits on AI chip exports - BBC",
-     "source": "BBC",
-     "date": "Sun, 27 Dec 2026 22:57:46 GMT"
+     "titre": "Citing pressure of damaging ties with China, Trump refuses to sign AI chip export control bill - Lokmat Times",
+     "source": "Lokmat Times",
+     "date": "Sun, 27 Dec 2026 23:22:48 GMT"
     }
    ],
    "source": "Google News"
@@ -214,14 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797815778164,
-    "c6": 11
-   },
-   {
-    "t": 1797816655942,
-    "c6": 14
-   },
    {
     "t": 1797819375763,
     "c6": 16
@@ -1169,17 +1161,13 @@
    {
     "t": 1798419203682,
     "c6": 4
+   },
+   {
+    "t": 1798421780710,
+    "c6": 4
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797815778164,
-    "c6": 5
-   },
-   {
-    "t": 1797816655942,
-    "c6": 6
-   },
    {
     "t": 1797819375763,
     "c6": 6
@@ -2127,17 +2115,13 @@
    {
     "t": 1798419203682,
     "c6": 17
+   },
+   {
+    "t": 1798421780710,
+    "c6": 16
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797815778164,
-    "c6": 20
-   },
-   {
-    "t": 1797816655942,
-    "c6": 21
-   },
    {
     "t": 1797819375763,
     "c6": 19
@@ -3085,17 +3069,13 @@
    {
     "t": 1798419203682,
     "c6": 25
+   },
+   {
+    "t": 1798421780710,
+    "c6": 26
    }
   ],
   "GER40": [
-   {
-    "t": 1797815778164,
-    "c6": 10
-   },
-   {
-    "t": 1797816655942,
-    "c6": 8
-   },
    {
     "t": 1797819375763,
     "c6": 7
@@ -4043,18 +4023,14 @@
    {
     "t": 1798419203682,
     "c6": 10
+   },
+   {
+    "t": 1798421780710,
+    "c6": 9
    }
   ],
   "BTCUSD": [
    {
-    "t": 1797815778164,
-    "c6": 20
-   },
-   {
-    "t": 1797816655942,
-    "c6": 19
-   },
-   {
     "t": 1797819375763,
     "c6": 18
    },
@@ -5001,18 +4977,14 @@
    {
     "t": 1798419203682,
     "c6": 15
+   },
+   {
+    "t": 1798421780710,
+    "c6": 12
    }
   ],
   "AUDUSD": [
    {
-    "t": 1797815778164,
-    "c6": 11
-   },
-   {
-    "t": 1797816655942,
-    "c6": 13
-   },
-   {
     "t": 1797819375763,
     "c6": 11
    },
@@ -5959,6 +5931,10 @@
    {
     "t": 1798419203682,
     "c6": 12
+   },
+   {
+    "t": 1798421780710,
+    "c6": 10
    }
   ]
  }
