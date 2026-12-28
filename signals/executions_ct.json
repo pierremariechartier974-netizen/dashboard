@@ -492,5 +492,31 @@
   "solde": 5084.95,
   "stop_actuel": 48154,
   "ferme": true
+ },
+ {
+  "compte": 50002094,
+  "nom": "Upcomers OR DAX",
+  "gestion_compte": "1R25",
+  "cle": "XAUUSD|1|3568.78",
+  "signal_t": 1798464813157,
+  "t": 1798464824159,
+  "symbole": "XAUUSD",
+  "sens": "ACHAT",
+  "symbole_ct": "XAUUSD",
+  "symbolId": 41,
+  "entree": 3583.71,
+  "stop": 3567.2,
+  "label": "SDO-1798464813157",
+  "legs": [
+   {
+    "positionId": 859613,
+    "volume": 300,
+    "role": "reste",
+    "prix": 3585.05
+   }
+  ],
+  "risque_usd": 63.26,
+  "risque_pct": 0.13,
+  "solde": 50605.77
  }
 ]
