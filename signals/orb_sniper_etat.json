@@ -28,9 +28,9 @@
   },
   "BTCUSD|Londres": {
    "jour": 1798416000000,
-   "fait": false,
-   "dir": 0,
-   "ict": null
+   "fait": true,
+   "dir": 1,
+   "ict": 1798445460000
   },
   "BTCUSD|New York": {
    "jour": 1798416000000,
@@ -53,8 +53,8 @@
   "XAUUSD|Londres": {
    "jour": 1798416000000,
    "fait": false,
-   "dir": 0,
-   "ict": null
+   "dir": 1,
+   "ict": 1798445400000
   },
   "XAUUSD|New York": {
    "jour": 1798416000000,
@@ -68,6 +68,10 @@
   {
    "t": 1798070954579,
    "m": "⚠️ BTCUSD : stop minimum Capital trop large (292 contre 74 prévu), trade écarté."
+  },
+  {
+   "t": 1798445535129,
+   "m": "⚠️ BTCUSD : stop minimum Capital trop large (300 contre 98 prévu), trade écarté."
   }
  ]
 }
