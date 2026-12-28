@@ -1,12 +1,12 @@
 {
- "le": 1798440025281,
+ "le": 1798440324981,
  "fenetre": "session asiatique",
  "setups": true,
  "actifs": {
   "XAUUSD": "aucune demand touchée ; aucune supply touchée",
   "EURUSD": "stop trop large (entrée tardive) ; supply H4 touchée, CHoCH M5 pas encore validé",
   "GER40": "aucune demand touchée ; supply H1 touchée, CHoCH M5 pas encore validé",
-  "BTCUSD": "CHoCH M5 trop ancien (plus de 30 min) ; aucune supply touchée",
+  "BTCUSD": "aucune demand touchée ; aucune supply touchée",
   "USOIL": "CHoCH M5 trop ancien (plus de 30 min) ; supply H4 touchée, CHoCH M5 pas encore validé"
  },
  "sources": {
@@ -19,7 +19,7 @@
  "bougies": {
   "BTCUSD": {
    "source": "Alpine (recalées sur Capital.com)",
-   "ecart": -22
+   "ecart": -21
   },
   "EURUSD": {
    "source": "Alpine (recalées sur Capital.com)",
