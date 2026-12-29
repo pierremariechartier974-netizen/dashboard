@@ -787,5 +787,37 @@
   "risque_usd": 506.52,
   "risque_pct": 1,
   "solde": 50651.96
+ },
+ {
+  "compte": 50002093,
+  "nom": "Upcomers EUR BTC",
+  "gestion_compte": "1R25",
+  "cle": "EURUSD|-1|1.06686",
+  "signal_t": 1798553174885,
+  "t": 1798553181622,
+  "symbole": "EURUSD",
+  "sens": "VENTE",
+  "symbole_ct": "EURUSD",
+  "symbolId": 1,
+  "entree": 1.0675,
+  "stop": 1.06826,
+  "label": "SDO-1798553174885",
+  "legs": [
+   {
+    "positionId": 865343,
+    "volume": 12100000,
+    "role": "reste",
+    "prix": 1.0675
+   },
+   {
+    "positionId": 865344,
+    "volume": 4000000,
+    "role": "tp1",
+    "prix": 1.06748
+   }
+  ],
+  "risque_usd": 122.83,
+  "risque_pct": 0.25,
+  "solde": 49132.3
  }
 ]
