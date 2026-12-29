@@ -104,7 +104,8 @@
    ],
    "raisons": [
     "contre EMA200 H1"
-   ]
+   ],
+   "kz_tp1": true
   },
   {
    "reprise": false,
@@ -138,7 +139,9 @@
      "tp": 3628.08,
      "dealId": "00000000-7d55-df79-04a5-24780055311e",
      "niveau": 3586.22,
-     "garanti": true
+     "garanti": true,
+     "ferme": 1798529413503,
+     "sortie": 3619.04
     },
     {
      "nom": "reste",
@@ -156,7 +159,8 @@
    ],
    "raisons": [
     "contre EMA200 H1"
-   ]
+   ],
+   "kz_tp1": true
   },
   {
    "reprise": false,
@@ -168,7 +172,7 @@
    "t": 1798473456216,
    "e": 1.06745,
    "sl": 1.06891,
-   "stop": 1.06891,
+   "stop": 1.067373,
    "R": 0.0014600000000000168,
    "cibles": [
     1.06307,
@@ -176,7 +180,7 @@
    ],
    "k": 0,
    "gestion": "normale",
-   "be": false,
+   "be": true,
    "maxFav": 0.66438356164377,
    "fin": 1798732656216,
    "jambes": [
@@ -202,7 +206,8 @@
     1.06737,
     1.06877
    ],
-   "raisons": []
+   "raisons": [],
+   "kz_be": 1798529413503
   }
  ],
  "zones": {
