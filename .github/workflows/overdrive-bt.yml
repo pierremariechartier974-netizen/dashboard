@@ -1,0 +1,25 @@
+name: Backtest Overdrive (sortie de la zone de bruit, idée Quantis / Zarattini 2024)
+on: workflow_dispatch
+permissions: { contents: read }
+jobs:
+  o:
+    runs-on: ubuntu-latest
+    timeout-minutes: 200
+    strategy:
+      fail-fast: false
+      matrix: { actif: [XAUUSD, GER40, EURUSD, USDJPY, BTCUSD, NDX, ETHUSD] }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - env:
+          CTRADER_CLIENT_ID: ${{ secrets.CTRADER_CLIENT_ID }}
+          CTRADER_CLIENT_SECRET: ${{ secrets.CTRADER_CLIENT_SECRET }}
+          CTRADER_ACCESS_TOKEN: ${{ secrets.CTRADER_ACCESS_TOKEN }}
+          CTRADER_REFRESH_TOKEN: ${{ secrets.CTRADER_REFRESH_TOKEN }}
+          JOURS: "745"
+          ACTIFS: ${{ matrix.actif }}
+        run: sleep $(( ${{ strategy.job-index }} * 40 )); node --max-old-space-size=6500 verif/ct_donnees.js "" /tmp/ct.json
+      - run: node --max-old-space-size=6500 verif/overdrive_bt.js /tmp/ct.json && gzip -c /tmp/overdrive.json > /tmp/o.json.gz
+      - uses: actions/upload-artifact@v4
+        with: { name: "o-${{ matrix.actif }}", path: /tmp/o.json.gz, retention-days: 7 }
