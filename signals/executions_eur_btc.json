@@ -219,7 +219,8 @@
    "prime": 0,
    "nuits": 0,
    "frais_nuit": 0
-  }
+  },
+  "ferme": true
  },
  {
   "cle": "EURUSD|-1|1.06737",
@@ -246,7 +247,16 @@
   "risque": 225.93,
   "devise": "USD",
   "solde": 49574.67,
-  "notes": []
+  "notes": [],
+  "stop_actuel": 1.06767,
+  "be": 1798532156819,
+  "be_couts": {
+   "lvl": 1.0672,
+   "spread": 0.0000700000000000145,
+   "prime": 0,
+   "nuits": 0,
+   "frais_nuit": 0
+  }
  },
  {
   "cle": "BTCUSD|1|48262",

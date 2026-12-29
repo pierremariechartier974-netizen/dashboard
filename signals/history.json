@@ -7056,14 +7056,18 @@
    "m3": true,
    "m5": true
   },
-  "statut": "ouvert",
+  "statut": "clos",
   "etapes": 1,
   "stop_initial": 1.06885,
   "tp1_pris": false,
   "tp2_pris": false,
   "zones_opp": [],
   "stop_courant": 1.06717,
-  "kz_be_t": 1798529424608
+  "kz_be_t": 1798529424608,
+  "issue": "break-even",
+  "r": 0,
+  "clos_le": 1798532125010,
+  "kz_libere": 1798532125010
  },
  {
   "cle": "BTCUSD|1|48262",
