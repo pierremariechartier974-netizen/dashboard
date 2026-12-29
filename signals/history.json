@@ -7725,5 +7725,106 @@
    }
   ],
   "stop_courant": 26364.9
+ },
+ {
+  "cle": "EURUSD|-1|1.06686",
+  "t": 1798553174885,
+  "type": "ZONE",
+  "statut": "ouvert",
+  "etapes": 0,
+  "source": "ordre limite (bord de zone)",
+  "limite": true,
+  "symbole": "EURUSD",
+  "sens": "VENTE",
+  "entree": 1.0675,
+  "stop": 1.06826,
+  "zone": [
+   1.06686,
+   1.06791
+  ],
+  "epic": "EURUSD",
+  "eurusd": 1.06678,
+  "etoiles": 4,
+  "variables": {
+   "vpin_eleve": 0,
+   "flux_aligne": 0,
+   "flux_contre": 0,
+   "zone_h4": 1,
+   "zone_h1_h4": 1,
+   "zone_fraiche": 0,
+   "zone_fvg": 0,
+   "zone_fib": 1,
+   "htf_aligne": 1,
+   "htf_contre": 0,
+   "ema50_h1_aligne": 1,
+   "ema200_h1_aligne": 1,
+   "inter_aligne": 0,
+   "inter_contre": 1,
+   "biais_macro_aligne": 1,
+   "gamma_confluence": 0,
+   "achat": 0,
+   "zone_flip": 1
+  },
+  "obstacles": [
+   {
+    "p": 1.06702,
+    "n": "demand H1",
+    "zone": 1,
+    "majeur": false
+   },
+   {
+    "p": 1.06662,
+    "n": "PDL"
+   },
+   {
+    "p": 1.06637,
+    "n": "PWL"
+   },
+   {
+    "p": 1.0662,
+    "n": "AL"
+   },
+   {
+    "p": 1.06618,
+    "n": "EQL"
+   },
+   {
+    "p": 1.06691,
+    "n": "demand M15",
+    "zone": 1,
+    "majeur": false
+   }
+  ],
+  "tp1": 1.06598,
+  "tp2": 1.0637,
+  "tp3": 1.0637,
+  "gestion": "suivi",
+  "be_r": 1.5,
+  "tp1_r": 2,
+  "tp1_part": 0.25,
+  "cibles": [
+   {
+    "p": 1.06522,
+    "n": "cible",
+    "rr": 3
+   },
+   {
+    "p": 1.0637,
+    "n": "cible",
+    "rr": 5
+   }
+  ],
+  "risque_facteur": 0.25,
+  "stop_initial": 1.06826,
+  "tp1_pris": false,
+  "tp2_pris": false,
+  "zones_opp": [
+   {
+    "lo": 1.0662,
+    "hi": 1.06702,
+    "tf": "H1"
+   }
+  ],
+  "stop_courant": 1.06826
  }
 ]
