@@ -6656,7 +6656,7 @@
   ],
   "risque_facteur": 0.125,
   "stop_initial": 3567.2,
-  "tp1_pris": false,
+  "tp1_pris": true,
   "tp2_pris": false,
   "zones_opp": [
    {
@@ -6676,7 +6676,8 @@
    }
   ],
   "stop_courant": 3583.95,
-  "nouveau_stop": 3583.95
+  "nouveau_stop": 3583.95,
+  "tp1_annonce": true
  },
  {
   "cle": "XAUUSD|1|3568.80",
