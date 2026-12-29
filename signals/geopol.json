@@ -1,37 +1,37 @@
 {
- "le": 1798559788035,
+ "le": 1798562489664,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
-   "niveau": "élevé",
-   "pic_couverture": 1.88,
+   "niveau": "normal",
+   "pic_couverture": 1.73,
    "reference": "7 j",
-   "titres_6h": 28,
-   "titres_24h": 97,
-   "escalade": 38,
-   "apaisement": 3,
-   "ton": 0.57,
-   "sens_probable": 1,
+   "titres_6h": 26,
+   "titres_24h": 99,
+   "escalade": 36,
+   "apaisement": 4,
+   "ton": 0.52,
+   "sens_probable": 0,
    "titres": [
     {
-     "titre": "Oil prices steady, though Hormuz tanker attacks revive supply concerns - Virginia Business",
-     "source": "Virginia Business",
-     "date": "Tue, 29 Dec 2026 15:01:52 GMT"
+     "titre": "Hormuz Tensions Keep Brent Above $90 Into Year-End - Crude Oil Prices Today | OilPrice.com",
+     "source": "Crude Oil Prices Today | OilPrice.com",
+     "date": "Tue, 29 Dec 2026 16:15:00 GMT"
     },
     {
-     "titre": "Three Oil Tankers Hit Sea Mines Near Hormuz, Iran Claims - Caspian Post",
-     "source": "Caspian Post",
-     "date": "Tue, 29 Dec 2026 14:44:46 GMT"
+     "titre": "Strait Of Hormuz Mine Claims Rattle Oil: What's Going On With Chevron, Carnival? - Benzinga",
+     "source": "Benzinga",
+     "date": "Tue, 29 Dec 2026 16:02:12 GMT"
     },
     {
-     "titre": "The Latest: UN to hold emergency meeting over US attack on Cuba - MyNorthwest.com",
-     "source": "MyNorthwest.com",
-     "date": "Tue, 29 Dec 2026 14:33:01 GMT"
+     "titre": "Rubio and Ratcliffe's Cuba Pressure Campaign Exposed: US Demanded Ports and Oil Assets in Secret Talks - International Business Times UK",
+     "source": "International Business Times UK",
+     "date": "Tue, 29 Dec 2026 15:22:07 GMT"
     },
     {
-     "titre": "Iraq announces SOMO port-delivery crude oil policy amid Hormuz closure - AL Circle",
-     "source": "AL Circle",
-     "date": "Tue, 29 Dec 2026 14:00:00 GMT"
+     "titre": "Iraq Tests Hormuz Workaround With Second Oil Cargo Through Syria - Bloomberg.com",
+     "source": "Bloomberg.com",
+     "date": "Tue, 29 Dec 2026 15:18:56 GMT"
     }
    ],
    "source": "Google News"
@@ -39,15 +39,20 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.04,
+   "pic_couverture": 0.86,
    "reference": "7 j",
-   "titres_6h": 12,
-   "titres_24h": 63,
-   "escalade": 12,
+   "titres_6h": 10,
+   "titres_24h": 60,
+   "escalade": 9,
    "apaisement": 0,
-   "ton": 0.33,
+   "ton": 0.27,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "2026 in Review and the Diamond Outlook for 2027 – According to ChatGPT - Rapaport",
+     "source": "Rapaport",
+     "date": "Tue, 29 Dec 2026 15:59:28 GMT"
+    },
     {
      "titre": "Global Geopolitical Uncertainty at the End of 2026: Challenges and Prospects for 2027 - Modern Ghana",
      "source": "Modern Ghana",
@@ -62,11 +67,6 @@
      "titre": "Marketbrief: DAX Slides as Oil Holds Near $100 and Hormuz Risks Drive Risk-Off - Forex.com",
      "source": "Forex.com",
      "date": "Tue, 29 Dec 2026 12:35:28 GMT"
-    },
-    {
-     "titre": "Oil, Gold and Stocks After U.S. Strikes on Iran, Venezuela and Cuba - ClashReport",
-     "source": "ClashReport",
-     "date": "Tue, 29 Dec 2026 12:21:00 GMT"
     }
    ],
    "source": "Google News"
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.55,
+   "pic_couverture": 1.39,
    "reference": "7 j",
-   "titres_6h": 55,
-   "titres_24h": 89,
-   "escalade": 54,
-   "apaisement": 10,
-   "ton": 0.54,
+   "titres_6h": 49,
+   "titres_24h": 87,
+   "escalade": 55,
+   "apaisement": 9,
+   "ton": 0.6,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "APTOPIX Russia Ukraine War - chronicleonline.com",
-     "source": "chronicleonline.com",
-     "date": "Tue, 29 Dec 2026 15:50:00 GMT"
+     "titre": "Trump Announces Largest POW Exchange Of Russian-Ukraine War - AOL.com",
+     "source": "AOL.com",
+     "date": "Tue, 29 Dec 2026 16:16:15 GMT"
     },
     {
-     "titre": "Opinion | Pressuring Putin is the only path to peace in Ukraine - The Washington Post",
-     "source": "The Washington Post",
-     "date": "Tue, 29 Dec 2026 15:48:20 GMT"
+     "titre": "APTOPIX Russia Ukraine War - timesdaily.com",
+     "source": "timesdaily.com",
+     "date": "Tue, 29 Dec 2026 16:15:28 GMT"
     },
     {
-     "titre": "In Russia, U.S. strikes on Cuba quickly become talking point for the Ukraine war - The Washington Post",
-     "source": "The Washington Post",
-     "date": "Tue, 29 Dec 2026 15:46:32 GMT"
+     "titre": "Slovakia’s Fico says Ukraine war will go on as long as “business keeps winning” - Yahoo",
+     "source": "Yahoo",
+     "date": "Tue, 29 Dec 2026 16:06:20 GMT"
     },
     {
-     "titre": "Trump says Russia, Ukraine to exchange 1,400 prisoners of war ahead of New Year - Anadolu Ajansı",
-     "source": "Anadolu Ajansı",
-     "date": "Tue, 29 Dec 2026 15:40:02 GMT"
+     "titre": "Ukraine-Russia war claims 11 more lives - TodayPress.tv",
+     "source": "TodayPress.tv",
+     "date": "Tue, 29 Dec 2026 16:05:22 GMT"
     }
    ],
    "source": "Google News"
@@ -109,13 +109,13 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.81,
+   "pic_couverture": 0.98,
    "reference": "7 j",
-   "titres_6h": 10,
-   "titres_24h": 57,
-   "escalade": 9,
+   "titres_6h": 12,
+   "titres_24h": 56,
+   "escalade": 7,
    "apaisement": 2,
-   "ton": 0.29,
+   "ton": 0.23,
    "sens_probable": 0,
    "titres": [
     {
@@ -134,9 +134,9 @@
      "date": "Tue, 29 Dec 2026 13:40:00 GMT"
     },
     {
-     "titre": "The calendar changes, but the crises continue - The Siasat Daily",
-     "source": "The Siasat Daily",
-     "date": "Tue, 29 Dec 2026 12:58:16 GMT"
+     "titre": "THE COST TO CANADA: Trudeau’s Poor Judgement and “No Business Case” for LNG, Cost Canada Dearly - EnergyNow",
+     "source": "EnergyNow",
+     "date": "Tue, 29 Dec 2026 13:22:44 GMT"
     }
    ],
    "source": "Google News"
@@ -144,34 +144,34 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "élevé",
-   "pic_couverture": 2.51,
+   "pic_couverture": 2.18,
    "reference": "7 j",
-   "titres_6h": 52,
-   "titres_24h": 97,
-   "escalade": 13,
-   "apaisement": 2,
-   "ton": 0.15,
-   "sens_probable": 0,
+   "titres_6h": 45,
+   "titres_24h": 99,
+   "escalade": 15,
+   "apaisement": 1,
+   "ton": 0.2,
+   "sens_probable": -1,
    "titres": [
     {
-     "titre": "India Says It Has No Plan for a Full Crypto Exchange Rulebook - The Defiant",
-     "source": "The Defiant",
-     "date": "Tue, 29 Dec 2026 15:41:43 GMT"
+     "titre": "India's Lawmakers Say the Country Isn't Ready to Fully Regulate Crypto - Startup Fortune",
+     "source": "Startup Fortune",
+     "date": "Tue, 29 Dec 2026 16:16:30 GMT"
     },
     {
-     "titre": "Crypto Predictions for 2027: Seven Rules Investors Can’t Afford to Ignore - Coinpedia",
-     "source": "Coinpedia",
-     "date": "Tue, 29 Dec 2026 15:25:15 GMT"
+     "titre": "Why India is holding back on comprehensive crypto regulation - Latest news from Azerbaijan",
+     "source": "Latest news from Azerbaijan",
+     "date": "Tue, 29 Dec 2026 15:57:05 GMT"
     },
     {
-     "titre": "Coinbase Shares Trail Bitcoin ETF After 57% Drop - The Defiant",
-     "source": "The Defiant",
-     "date": "Tue, 29 Dec 2026 15:23:39 GMT"
+     "titre": "Bitcoin ETF inflows are picking up momentum, with $281 million on Dec. 24 and $148 million on Dec. 28, Michael van de Poppe says - Traders Union",
+     "source": "Traders Union",
+     "date": "Tue, 29 Dec 2026 15:56:26 GMT"
     },
     {
-     "titre": "Binance to support potential year-end distributions for 13 ETF-linked bStocks - Crypto Briefing",
-     "source": "Crypto Briefing",
-     "date": "Tue, 29 Dec 2026 15:22:51 GMT"
+     "titre": "BlackRock’s IBIT Dominated the Bitcoin ETF Boom. Now It’s Leading the $7.4B 2026 Exodus - Benzinga",
+     "source": "Benzinga",
+     "date": "Tue, 29 Dec 2026 15:51:28 GMT"
     }
    ],
    "source": "Google News"
@@ -182,31 +182,31 @@
    "pic_couverture": 0.91,
    "reference": "7 j",
    "titres_6h": 13,
-   "titres_24h": 58,
+   "titres_24h": 60,
    "escalade": 26,
    "apaisement": 1,
    "ton": 0.81,
    "sens_probable": 0,
    "titres": [
     {
+     "titre": "Beijing to cut import tariffs on 966 key items - The Manila Times",
+     "source": "The Manila Times",
+     "date": "Tue, 29 Dec 2026 16:01:00 GMT"
+    },
+    {
+     "titre": "Chip Curbs “Will Trigger a Trade War,” per Brad Gerstner. Nvidia Loses Twice if He’s Right - TIKR.com",
+     "source": "TIKR.com",
+     "date": "Tue, 29 Dec 2026 15:00:00 GMT"
+    },
+    {
      "titre": "U.S. Should Avoid Escalation in the South China Sea and Keep Coast Guard Focused at Home - SSBCrack",
      "source": "SSBCrack",
      "date": "Tue, 29 Dec 2026 14:45:15 GMT"
     },
     {
-     "titre": "China to retain lower import tariffs on flaxseed, sunflower seed and oilseed meals in 2027 - УкрАгроКонсалт",
-     "source": "УкрАгроКонсалт",
-     "date": "Tue, 29 Dec 2026 14:07:46 GMT"
-    },
-    {
-     "titre": "Trump snubs AI chip curbs, calls Taiwan part of China: What’s behind it? - Al Jazeera",
-     "source": "Al Jazeera",
-     "date": "Tue, 29 Dec 2026 13:51:47 GMT"
-    },
-    {
-     "titre": "Pape: Trump's Cuba Attack Opens 'Escalation Trap,' Risks China Confrontation - Yahoo",
-     "source": "Yahoo",
-     "date": "Tue, 29 Dec 2026 12:35:36 GMT"
+     "titre": "Australian PM Anthony Albanese criticizes United States' \"military escalation in Cuba,\" says \"we don't want to see another war\" - Soap Central",
+     "source": "Soap Central",
+     "date": "Tue, 29 Dec 2026 14:26:39 GMT"
     }
    ],
    "source": "Google News"
@@ -214,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797956482189,
-    "c6": 13
-   },
    {
     "t": 1797959185438,
     "c6": 17
@@ -1165,13 +1161,13 @@
    {
     "t": 1798559788035,
     "c6": 28
+   },
+   {
+    "t": 1798562489664,
+    "c6": 26
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797956482189,
-    "c6": 0
-   },
    {
     "t": 1797959185438,
     "c6": 8
@@ -2119,13 +2115,13 @@
    {
     "t": 1798559788035,
     "c6": 12
+   },
+   {
+    "t": 1798562489664,
+    "c6": 10
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797956482189,
-    "c6": 55
-   },
    {
     "t": 1797959185438,
     "c6": 51
@@ -3073,13 +3069,13 @@
    {
     "t": 1798559788035,
     "c6": 55
+   },
+   {
+    "t": 1798562489664,
+    "c6": 49
    }
   ],
   "GER40": [
-   {
-    "t": 1797956482189,
-    "c6": 20
-   },
    {
     "t": 1797959185438,
     "c6": 15
@@ -4027,13 +4023,13 @@
    {
     "t": 1798559788035,
     "c6": 10
+   },
+   {
+    "t": 1798562489664,
+    "c6": 12
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797956482189,
-    "c6": 42
-   },
    {
     "t": 1797959185438,
     "c6": 40
@@ -4981,13 +4977,13 @@
    {
     "t": 1798559788035,
     "c6": 52
+   },
+   {
+    "t": 1798562489664,
+    "c6": 45
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797956482189,
-    "c6": 16
-   },
    {
     "t": 1797959185438,
     "c6": 13
@@ -5934,6 +5930,10 @@
    },
    {
     "t": 1798559788035,
+    "c6": 13
+   },
+   {
+    "t": 1798562489664,
     "c6": 13
    }
   ]
