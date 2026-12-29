@@ -32,7 +32,7 @@
      "dealId": "00000000-7d8e-866a-04a5-00050055311e",
      "niveau": 3589.38,
      "garanti": true,
-     "stop": 3589.79
+     "stop": 3590.17
     },
     {
      "nom": "mur",
@@ -42,12 +42,12 @@
      "dealId": "00000000-7d8e-8684-04a5-00050055311e",
      "niveau": 3590.2,
      "garanti": true,
-     "stop": 3589.79
+     "stop": 3590.17
     }
    ],
-   "be": false,
+   "be": 3590.17,
    "tp5": false,
-   "maxFav": 1.0920000000000072,
+   "maxFav": 1.1460000000000037,
    "zone": {
     "type": "demand",
     "tf": "M30",
@@ -99,7 +99,7 @@
   "M30|3583.38|3590.69": 1798540930874
  },
  "derniere_entree": 1798540930874,
- "derniere_bougie": 1798541580000,
+ "derniere_bougie": 1798541760000,
  "annonce_demarrage": 1797270835903,
  "diag": [
   {
