@@ -755,5 +755,37 @@
   "stop_compte": 1.06757,
   "stop_actuel": 1.06757,
   "ferme": true
+ },
+ {
+  "compte": 50002094,
+  "nom": "Upcomers OR DAX",
+  "gestion_compte": "1R25",
+  "cle": "GER40|1|26369.4",
+  "signal_t": 1798543800000,
+  "t": 1798543832806,
+  "symbole": "GER40",
+  "sens": "ACHAT",
+  "symbole_ct": "GECEUR",
+  "symbolId": 616,
+  "entree": 26465,
+  "stop": 26364.9,
+  "label": "SDO-1798543800000",
+  "legs": [
+   {
+    "positionId": 864668,
+    "volume": 300,
+    "role": "reste",
+    "prix": 26464.33
+   },
+   {
+    "positionId": 864669,
+    "volume": 100,
+    "role": "tp1",
+    "prix": 26464.93
+   }
+  ],
+  "risque_usd": 506.52,
+  "risque_pct": 1,
+  "solde": 50651.96
  }
 ]

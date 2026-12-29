@@ -1,0 +1,160 @@
+{
+ "cle": "GER40|1|26369.4",
+ "t": 1798543800000,
+ "symbole": "GER40",
+ "sens": "ACHAT",
+ "entree": 26465,
+ "stop": 26364.9,
+ "tp1": 26565.1,
+ "tp2": 26765.3,
+ "tp3": 26965.5,
+ "cible3": "liquidité",
+ "lots": 0.047,
+ "zone": [
+  26369.4,
+  26439.4
+ ],
+ "fib": {
+  "tf": "H4",
+  "f618": 26394.3,
+  "f764": 26359.8,
+  "f786": 26354.6,
+  "f886": 26331
+ },
+ "fvg": null,
+ "decalage": 0,
+ "confirmations": [
+  "Zone flip H1 26 369,4 – 26 439,4 (4/5)",
+  "Fibonacci",
+  "tendance alignée",
+  "biais macro"
+ ],
+ "indicateurs": [
+  "S&P 500 -0,04 % sur 1 h, corrélation 0,46 : neutre",
+  "Nasdaq 100 -0,07 % sur 1 h, corrélation 0,41 : neutre",
+  "DXY +0,01 % sur 1 h, corrélation 0,02 : lien faible en ce moment"
+ ],
+ "v": 10,
+ "variables": {
+  "vpin_eleve": 0,
+  "flux_aligne": 0,
+  "flux_contre": 0,
+  "zone_h4": 0,
+  "zone_h1_h4": 0,
+  "zone_fraiche": 0,
+  "zone_fvg": 0,
+  "zone_fib": 1,
+  "htf_aligne": 1,
+  "htf_contre": 0,
+  "ema50_h1_aligne": 1,
+  "ema200_h1_aligne": 1,
+  "inter_aligne": 0,
+  "inter_contre": 0,
+  "biais_macro_aligne": 1,
+  "gamma_confluence": 0,
+  "achat": 1,
+  "zone_flip": 1
+ },
+ "etoiles": 4,
+ "fenetre": "kill zone de Londres",
+ "compte": "Alpine 5 000 $",
+ "usd": 50,
+ "fin_veille": 1798581600000,
+ "type": "ZONE",
+ "source": "Capital.com",
+ "epic": "DE40",
+ "liq": [
+  {
+   "name": "PDH",
+   "p": 26500.5
+  },
+  {
+   "name": "PDL",
+   "p": 26304.1
+  },
+  {
+   "name": "PWH",
+   "p": 26415.7
+  },
+  {
+   "name": "PWL",
+   "p": 25446.7
+  },
+  {
+   "name": "AH",
+   "p": 26520.2
+  },
+  {
+   "name": "AL",
+   "p": 26446.7
+  },
+  {
+   "name": "EQL",
+   "p": 26304.1
+  }
+ ],
+ "atr": 44.588677097433276,
+ "obstacles": [
+  {
+   "p": 26494.7,
+   "n": "supply H1",
+   "zone": 1,
+   "majeur": false
+  },
+  {
+   "p": 26500.5,
+   "n": "PDH"
+  },
+  {
+   "p": 26520.2,
+   "n": "AH"
+  },
+  {
+   "p": 26446.7,
+   "n": "AL"
+  },
+  {
+   "p": 26446.7,
+   "n": "supply M15",
+   "zone": 1,
+   "majeur": false
+  },
+  {
+   "p": 26464.4,
+   "n": "supply M15",
+   "zone": 1,
+   "majeur": false
+  }
+ ],
+ "eurusd": 1.06803,
+ "gestion": "suivi",
+ "be_r": 1.5,
+ "tp1_r": 2,
+ "tp1_part": 0.25,
+ "cibles": [
+  {
+   "p": 26765.3,
+   "n": "extension 3R",
+   "rr": 3
+  },
+  {
+   "p": 26965.5,
+   "n": "extension 5R",
+   "rr": 5
+  }
+ ],
+ "risque_facteur": 1,
+ "frais": {
+  "spread": 1.7999999999992724,
+  "prime": 5.664,
+  "r": 0.057
+ },
+ "t_potentiel": 1798540525504,
+ "confirme": {
+  "m1": true,
+  "m3": false,
+  "m5": false
+ },
+ "statut": "ouvert",
+ "etapes": 0
+}
