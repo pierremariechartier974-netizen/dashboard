@@ -1840,5 +1840,73 @@
   "annonces": [],
   "fin_veille": 1798581600000,
   "eurusd": 1.06803
+ },
+ {
+  "cle": "GER40|1|26369.4",
+  "t": 1798540525504,
+  "symbole": "GER40",
+  "sens": "ACHAT",
+  "zone": [
+   26369.4,
+   26439.4
+  ],
+  "stop": 26364.9,
+  "epic": "DE40",
+  "etoiles": 4,
+  "variables": {
+   "vpin_eleve": 0,
+   "flux_aligne": 0,
+   "flux_contre": 0,
+   "zone_h4": 0,
+   "zone_h1_h4": 0,
+   "zone_fraiche": 0,
+   "zone_fvg": 0,
+   "zone_fib": 1,
+   "htf_aligne": 1,
+   "htf_contre": 0,
+   "ema50_h1_aligne": 1,
+   "ema200_h1_aligne": 1,
+   "inter_aligne": 0,
+   "inter_contre": 0,
+   "biais_macro_aligne": 1,
+   "gamma_confluence": 0,
+   "achat": 1,
+   "zone_flip": 1
+  },
+  "obstacles": [
+   {
+    "p": 26494.7,
+    "n": "supply H1",
+    "zone": 1,
+    "majeur": false
+   },
+   {
+    "p": 26500.5,
+    "n": "PDH"
+   },
+   {
+    "p": 26520.2,
+    "n": "AH"
+   },
+   {
+    "p": 26446.7,
+    "n": "AL"
+   },
+   {
+    "p": 26446.7,
+    "n": "supply M15",
+    "zone": 1,
+    "majeur": false
+   },
+   {
+    "p": 26464.4,
+    "n": "supply M15",
+    "zone": 1,
+    "majeur": false
+   }
+  ],
+  "annonces": [],
+  "fin_veille": 1798581600000,
+  "eurusd": 1.06803
  }
 ]
