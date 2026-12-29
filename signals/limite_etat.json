@@ -49,6 +49,54 @@
    "raisons": [
     "contre H4"
    ]
+  },
+  {
+   "reprise": false,
+   "id": "BTCUSD|-1|48237|1798557624315",
+   "symbole": "BTCUSD",
+   "epic": "BTCUSD",
+   "sens": "VENTE",
+   "dir": -1,
+   "t": 1798558689075,
+   "e": 48231.2,
+   "sl": 49437.1,
+   "stop": 49437.1,
+   "R": 1205.9000000000015,
+   "cibles": [
+    45000,
+    44415
+   ],
+   "k": 0,
+   "gestion": "contre",
+   "be": false,
+   "maxFav": 0,
+   "fin": 1798817889075,
+   "jambes": [
+    {
+     "nom": "TP1",
+     "taille": 0.0972,
+     "tp": 47029,
+     "dealId": "00000000-7dac-0003-04a5-24780055311e",
+     "niveau": 48231.2,
+     "garanti": true
+    },
+    {
+     "nom": "reste",
+     "taille": 0.0973,
+     "tp": 45000,
+     "dealId": "00000000-7dac-0019-04a5-24780055311e",
+     "niveau": 48234.95,
+     "garanti": true
+    }
+   ],
+   "risque": 234.25,
+   "zone": [
+    48237,
+    49328
+   ],
+   "raisons": [
+    "trade inverse ouvert"
+   ]
   }
  ],
  "zones": {
@@ -146,6 +194,10 @@
   },
   "BTCUSD|1|47863|1798554625820": {
    "t": 1798554720359,
+   "issue": "trade"
+  },
+  "BTCUSD|-1|48237|1798557624315": {
+   "t": 1798558689075,
    "issue": "trade"
   }
  },
