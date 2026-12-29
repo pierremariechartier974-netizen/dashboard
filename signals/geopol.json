@@ -1,18 +1,28 @@
 {
- "le": 1798580190659,
+ "le": 1798582872954,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 1.09,
+   "pic_couverture": 1.21,
    "reference": "7 j",
-   "titres_6h": 17,
-   "titres_24h": 99,
-   "escalade": 21,
+   "titres_6h": 19,
+   "titres_24h": 98,
+   "escalade": 20,
    "apaisement": 2,
    "ton": 0.42,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "The ways energy was weaponized in 2026 - Marketplace.org",
+     "source": "Marketplace.org",
+     "date": "Tue, 29 Dec 2026 22:00:34 GMT"
+    },
+    {
+     "titre": "Oil Prices Reverse Gains As US Dollar Strengthens, Brent Under $90 - Forbes Middle East",
+     "source": "Forbes Middle East",
+     "date": "Tue, 29 Dec 2026 20:49:58 GMT"
+    },
     {
      "titre": "Houthis Saudi Airstrike Kills at Least 35 in Red Sea Port City - Crude Oil Prices Today | OilPrice.com",
      "source": "Crude Oil Prices Today | OilPrice.com",
@@ -22,16 +32,6 @@
      "titre": "The Latest: UN to hold emergency meeting over US attack on Cuba - MyNorthwest.com",
      "source": "MyNorthwest.com",
      "date": "Tue, 29 Dec 2026 20:32:45 GMT"
-    },
-    {
-     "titre": "Cubans in Lansing react to U.S. attack on Cuba with fear, anger and hopes for change - Lansing City Pulse",
-     "source": "Lansing City Pulse",
-     "date": "Tue, 29 Dec 2026 20:28:55 GMT"
-    },
-    {
-     "titre": "IRGC claims 2 more oil tankers exploded after striking naval mines near Strait of Hormuz - News On AIR",
-     "source": "News On AIR",
-     "date": "Tue, 29 Dec 2026 20:21:03 GMT"
     }
    ],
    "source": "Google News"
@@ -39,69 +39,48 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.51,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 6,
-   "titres_24h": 58,
-   "escalade": 6,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
    "apaisement": 0,
-   "ton": 0.29,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Dubai's Safe-Haven Reputation: Can It Ever Fully Recover? - International Relations Review",
-     "source": "International Relations Review",
-     "date": "Tue, 29 Dec 2026 20:57:37 GMT"
-    },
-    {
-     "titre": "Gold, Cuba and the Hidden Cost of U.S. Sanctions - U.S. Gold Bureau",
-     "source": "U.S. Gold Bureau",
-     "date": "Tue, 29 Dec 2026 20:36:01 GMT"
-    },
-    {
-     "titre": "Gold From Chad Helps Fuel Regional Conflict - Africa Defense Forum",
-     "source": "Africa Defense Forum",
-     "date": "Tue, 29 Dec 2026 18:13:02 GMT"
-    },
-    {
-     "titre": "Gold prices have fallen 17% this year. Here's why. - ABC News - Breaking News, Latest News and Videos",
-     "source": "ABC News - Breaking News, Latest News and Videos",
-     "date": "Tue, 29 Dec 2026 17:26:36 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.47,
+   "pic_couverture": 1.3,
    "reference": "7 j",
-   "titres_6h": 52,
-   "titres_24h": 92,
-   "escalade": 54,
-   "apaisement": 18,
-   "ton": 0.43,
+   "titres_6h": 46,
+   "titres_24h": 91,
+   "escalade": 51,
+   "apaisement": 19,
+   "ton": 0.39,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Ukraine Braces for Massive Russian Attack Ahead of New Year Truce - Kyiv Post",
-     "source": "Kyiv Post",
-     "date": "Tue, 29 Dec 2026 21:23:13 GMT"
+     "titre": "Will 2027 Be Our Era’s 1936? - The National Interest",
+     "source": "The National Interest",
+     "date": "Tue, 29 Dec 2026 21:58:43 GMT"
     },
     {
-     "titre": "Trump touts US-brokered Russia-Ukraine prisoner swap ahead of 48-hour ceasefire - ABC News - Breaking News, Latest News and Videos",
-     "source": "ABC News - Breaking News, Latest News and Videos",
-     "date": "Tue, 29 Dec 2026 21:22:30 GMT"
+     "titre": "Trump announces Ukraine-Russia prisoner swap to end year - Washington Times",
+     "source": "Washington Times",
+     "date": "Tue, 29 Dec 2026 21:46:22 GMT"
     },
     {
-     "titre": "What is price of Russia’s turn to China? | Daily Sabah - Daily Sabah",
-     "source": "Daily Sabah",
-     "date": "Tue, 29 Dec 2026 21:05:00 GMT"
+     "titre": "The Filipino Seafarers Caught in Russia’s War on Ukraine - International Policy Digest",
+     "source": "International Policy Digest",
+     "date": "Tue, 29 Dec 2026 21:37:09 GMT"
     },
     {
-     "titre": "Poland’s accusations against Russia over airspace violation - The Nightly",
-     "source": "The Nightly",
-     "date": "Tue, 29 Dec 2026 20:36:18 GMT"
+     "titre": "Trump touts US-brokered Russia-Ukraine prisoner swap ahead of 48-hour ceasefire - AOL.com",
+     "source": "AOL.com",
+     "date": "Tue, 29 Dec 2026 21:27:30 GMT"
     }
    ],
    "source": "Google News"
@@ -109,15 +88,20 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.83,
+   "pic_couverture": 0.74,
    "reference": "7 j",
-   "titres_6h": 10,
+   "titres_6h": 9,
    "titres_24h": 53,
    "escalade": 12,
    "apaisement": 2,
    "ton": 0.43,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Black Days of Green Continent; Countdown to End of European Dream! - ABNA English",
+     "source": "ABNA English",
+     "date": "Tue, 29 Dec 2026 19:48:00 GMT"
+    },
     {
      "titre": "Putin began 2026 with an advancing army, a rapport with Trump, and 80% approval. He’s ending it with a slowing offensive, a fuel crisis, and threats of war with NATO. - Meduza",
      "source": "Meduza",
@@ -132,11 +116,6 @@
      "titre": "Cuban Missile Crisis: How close America came to nuclear war with Russia - Military Times",
      "source": "Military Times",
      "date": "Tue, 29 Dec 2026 18:27:38 GMT"
-    },
-    {
-     "titre": "Ukraine Warns US Strikes on Cuba Could Divert Global Attention From Russia’s War - Kyiv Post",
-     "source": "Kyiv Post",
-     "date": "Tue, 29 Dec 2026 17:34:08 GMT"
     }
    ],
    "source": "Google News"
@@ -158,11 +137,11 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.55,
+   "pic_couverture": 0.48,
    "reference": "7 j",
-   "titres_6h": 8,
-   "titres_24h": 61,
-   "escalade": 21,
+   "titres_6h": 7,
+   "titres_24h": 59,
+   "escalade": 18,
    "apaisement": 2,
    "ton": 0.76,
    "sens_probable": 0,
@@ -193,10 +172,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797977757811,
-    "c6": 0
-   },
    {
     "t": 1797980455747,
     "c6": 16
@@ -1144,13 +1119,13 @@
    {
     "t": 1798580190659,
     "c6": 17
+   },
+   {
+    "t": 1798582872954,
+    "c6": 19
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797977757811,
-    "c6": 5
-   },
    {
     "t": 1797980455747,
     "c6": 4
@@ -2098,13 +2073,13 @@
    {
     "t": 1798580190659,
     "c6": 6
+   },
+   {
+    "t": 1798582872954,
+    "c6": 0
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797977757811,
-    "c6": 41
-   },
    {
     "t": 1797980455747,
     "c6": 41
@@ -3052,13 +3027,13 @@
    {
     "t": 1798580190659,
     "c6": 52
+   },
+   {
+    "t": 1798582872954,
+    "c6": 46
    }
   ],
   "GER40": [
-   {
-    "t": 1797977757811,
-    "c6": 8
-   },
    {
     "t": 1797980455747,
     "c6": 7
@@ -4006,13 +3981,13 @@
    {
     "t": 1798580190659,
     "c6": 10
+   },
+   {
+    "t": 1798582872954,
+    "c6": 9
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797977757811,
-    "c6": 0
-   },
    {
     "t": 1797980455747,
     "c6": 30
@@ -4960,13 +4935,13 @@
    {
     "t": 1798580190659,
     "c6": 0
+   },
+   {
+    "t": 1798582872954,
+    "c6": 0
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797977757811,
-    "c6": 9
-   },
    {
     "t": 1797980455747,
     "c6": 11
@@ -5914,6 +5889,10 @@
    {
     "t": 1798580190659,
     "c6": 8
+   },
+   {
+    "t": 1798582872954,
+    "c6": 7
    }
   ]
  }
