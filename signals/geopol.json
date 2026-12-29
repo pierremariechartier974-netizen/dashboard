@@ -1,37 +1,37 @@
 {
- "le": 1798521407672,
+ "le": 1798524093538,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 1.7,
+   "pic_couverture": 1.36,
    "reference": "7 j",
-   "titres_6h": 25,
-   "titres_24h": 96,
-   "escalade": 26,
+   "titres_6h": 20,
+   "titres_24h": 95,
+   "escalade": 24,
    "apaisement": 2,
-   "ton": 0.59,
+   "ton": 0.58,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Asian Stocks Rise Amid Hopes U.S. Attack on Cuba Won’t Escalate - WSJ",
+     "source": "WSJ",
+     "date": "Tue, 29 Dec 2026 05:30:00 GMT"
+    },
+    {
+     "titre": "Saliidda Brent oo ka gudubtay $91 iyadoo weerarrada maraakiibta Hormuz ay sii wadaan walaaca sahayda - Garowe Online",
+     "source": "Garowe Online",
+     "date": "Tue, 29 Dec 2026 05:21:38 GMT"
+    },
     {
      "titre": "Three Oil Tankers Explode in Strait of Hormuz After Hitting Naval Mines - WANA News Agency",
      "source": "WANA News Agency",
      "date": "Tue, 29 Dec 2026 05:04:21 GMT"
     },
     {
-     "titre": "Oil Price Forecast: Crude Rebounds as Hormuz Attacks Fuel Supply Fears - FXEmpire",
-     "source": "FXEmpire",
-     "date": "Tue, 29 Dec 2026 04:40:27 GMT"
-    },
-    {
-     "titre": "Trump claims oil exports as justification to attack Cuba - The Standard (HK)",
-     "source": "The Standard (HK)",
-     "date": "Tue, 29 Dec 2026 04:11:54 GMT"
-    },
-    {
-     "titre": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks - CNBC",
-     "source": "CNBC",
-     "date": "Tue, 29 Dec 2026 03:59:00 GMT"
+     "titre": "Crude Oil Prices Rise Over 1% As Hormuz Shipping Attacks, US-Iran Tensions Fuel Supply Disruption Concerns - Free Press Journal",
+     "source": "Free Press Journal",
+     "date": "Tue, 29 Dec 2026 05:00:51 GMT"
     }
    ],
    "source": "Google News"
@@ -39,79 +39,37 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.71,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 8,
-   "titres_24h": 58,
-   "escalade": 16,
-   "apaisement": 1,
-   "ton": 0.6,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "NAS100 Outlook: AI Policy and Geopolitical Tensions Weigh on Wall Street - VT Markets",
-     "source": "VT Markets",
-     "date": "Tue, 29 Dec 2026 04:17:45 GMT"
-    },
-    {
-     "titre": "Gold Stuck in Consolidation Around $3,600 as Expert Says Federal Reserve Has Limited Room to Hike Further, 2027 Bull Run Is Charging Up - BigGo Finance",
-     "source": "BigGo Finance",
-     "date": "Tue, 29 Dec 2026 03:25:00 GMT"
-    },
-    {
-     "titre": "Iran says it will continue nuclear activities 'stronger than before' - Hiru News",
-     "source": "Hiru News",
-     "date": "Tue, 29 Dec 2026 02:38:00 GMT"
-    },
-    {
-     "titre": "Which wars could break out in 2027, and where are the greatest risks of escalation? - Latest news from Azerbaijan",
-     "source": "Latest news from Azerbaijan",
-     "date": "Tue, 29 Dec 2026 02:23:57 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.49,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 18,
-   "titres_24h": 90,
-   "escalade": 32,
-   "apaisement": 10,
-   "ton": 0.54,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Zelensky: What I will do when the war ends - The Telegraph",
-     "source": "The Telegraph",
-     "date": "Tue, 29 Dec 2026 05:00:00 GMT"
-    },
-    {
-     "titre": "Russia, Ukraine to swap POWs this week: Moscow lawmaker - Bangkok Post",
-     "source": "Bangkok Post",
-     "date": "Tue, 29 Dec 2026 04:45:00 GMT"
-    },
-    {
-     "titre": "Ukraine-Russia war latest: Putin says Russian missile shot down in Finland ‘malfunctioned’ - Newswav",
-     "source": "Newswav",
-     "date": "Tue, 29 Dec 2026 04:30:35 GMT"
-    },
-    {
-     "titre": "War in Ukraine: Nearly five years after Russia launched its offensive, Putin's army struggles to recruit - Le Monde.fr",
-     "source": "Le Monde.fr",
-     "date": "Tue, 29 Dec 2026 04:23:39 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.63,
+   "pic_couverture": 0.86,
    "reference": "7 j",
-   "titres_6h": 8,
+   "titres_6h": 11,
    "titres_24h": 50,
    "escalade": 9,
    "apaisement": 1,
@@ -119,24 +77,24 @@
    "sens_probable": 0,
    "titres": [
     {
+     "titre": "Slovak PM Fico meets Putin in Kremlin, calls for more ceasefires in Ukraine - Howl.Link",
+     "source": "Howl.Link",
+     "date": "Tue, 29 Dec 2026 05:44:56 GMT"
+    },
+    {
+     "titre": "Russian Deputy Prime Minister: EU 'acting suicidally on energy', Moscow ready to activate Plan B. - Vietnam.vn",
+     "source": "Vietnam.vn",
+     "date": "Tue, 29 Dec 2026 05:39:42 GMT"
+    },
+    {
+     "titre": "Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana - Reuters",
+     "source": "Reuters",
+     "date": "Tue, 29 Dec 2026 04:18:52 GMT"
+    },
+    {
      "titre": "Kenya’s diplomatic silence leaves citizens captured in Russia’s war stranded in Ukraine - The Eastleigh Voice",
      "source": "The Eastleigh Voice",
      "date": "Tue, 29 Dec 2026 03:31:39 GMT"
-    },
-    {
-     "titre": "Putin will 'weaponise' cost of living crisis & make UK food prices soar - The Irish Sun",
-     "source": "The Irish Sun",
-     "date": "Tue, 29 Dec 2026 02:36:12 GMT"
-    },
-    {
-     "titre": "How are intensified Russian attacks deepening Ukraine’s winter humanitarian crisis? - Latest news from Azerbaijan",
-     "source": "Latest news from Azerbaijan",
-     "date": "Tue, 29 Dec 2026 02:28:59 GMT"
-    },
-    {
-     "titre": "EU to Halt All Russian LNG Imports on New Year's Day, Deepening Reliance on US and Pressuring Global Gas Prices - BigGo Finance",
-     "source": "BigGo Finance",
-     "date": "Tue, 29 Dec 2026 01:25:00 GMT"
     }
    ],
    "source": "Google News"
@@ -144,80 +102,34 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.75,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 16,
-   "titres_24h": 98,
-   "escalade": 13,
-   "apaisement": 4,
-   "ton": 0.23,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Putin signs law imposing up to five years in prison for illegal crypto mining - The Block",
-     "source": "The Block",
-     "date": "Tue, 29 Dec 2026 04:36:52 GMT"
-    },
-    {
-     "titre": "SEC defends ending decades-old rule backed by Citadel Securities - The Business Times",
-     "source": "The Business Times",
-     "date": "Tue, 29 Dec 2026 04:03:00 GMT"
-    },
-    {
-     "titre": "Unlicensed Crypto Platforms Face Fines as Vietnam Reportedly Grants First Licence - Regulation Asia",
-     "source": "Regulation Asia",
-     "date": "Tue, 29 Dec 2026 04:00:49 GMT"
-    },
-    {
-     "titre": "Iran War Stress-Tested Crypto: Dubai Exchanges Bounce Back - The Tech Buzz",
-     "source": "The Tech Buzz",
-     "date": "Tue, 29 Dec 2026 03:58:57 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.68,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 10,
-   "titres_24h": 55,
-   "escalade": 17,
-   "apaisement": 4,
-   "ton": 0.62,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Australia rejects US strikes on Cuba, urges diplomacy - Howl.Link",
-     "source": "Howl.Link",
-     "date": "Tue, 29 Dec 2026 04:01:29 GMT"
-    },
-    {
-     "titre": "Australia condemns US military escalation in Cuba, Albanese calls for dialogue and diplomacy - ANI News",
-     "source": "ANI News",
-     "date": "Tue, 29 Dec 2026 03:34:00 GMT"
-    },
-    {
-     "titre": "US markets today: USA Rare Earth, MP Materials and other rare earth stocks jump after escalation in US-China trade war - Livemint",
-     "source": "Livemint",
-     "date": "Tue, 29 Dec 2026 02:31:59 GMT"
-    },
-    {
-     "titre": "China sets lower-than-standard import tariffs for 936 products in 2027 - www.razonysaber.com",
-     "source": "www.razonysaber.com",
-     "date": "Tue, 29 Dec 2026 02:04:48 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   }
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797917788931,
-    "c6": 12
-   },
    {
     "t": 1797920495362,
     "c6": 15
@@ -1165,13 +1077,13 @@
    {
     "t": 1798521407672,
     "c6": 25
+   },
+   {
+    "t": 1798524093538,
+    "c6": 20
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797917788931,
-    "c6": 6
-   },
    {
     "t": 1797920495362,
     "c6": 6
@@ -2119,13 +2031,13 @@
    {
     "t": 1798521407672,
     "c6": 8
+   },
+   {
+    "t": 1798524093538,
+    "c6": 0
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797917788931,
-    "c6": 22
-   },
    {
     "t": 1797920495362,
     "c6": 17
@@ -3073,13 +2985,13 @@
    {
     "t": 1798521407672,
     "c6": 18
+   },
+   {
+    "t": 1798524093538,
+    "c6": 0
    }
   ],
   "GER40": [
-   {
-    "t": 1797917788931,
-    "c6": 11
-   },
    {
     "t": 1797920495362,
     "c6": 7
@@ -4027,13 +3939,13 @@
    {
     "t": 1798521407672,
     "c6": 8
+   },
+   {
+    "t": 1798524093538,
+    "c6": 11
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797917788931,
-    "c6": 12
-   },
    {
     "t": 1797920495362,
     "c6": 11
@@ -4981,13 +4893,13 @@
    {
     "t": 1798521407672,
     "c6": 16
+   },
+   {
+    "t": 1798524093538,
+    "c6": 0
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797917788931,
-    "c6": 7
-   },
    {
     "t": 1797920495362,
     "c6": 7
@@ -5935,6 +5847,10 @@
    {
     "t": 1798521407672,
     "c6": 10
+   },
+   {
+    "t": 1798524093538,
+    "c6": 0
    }
   ]
  }
