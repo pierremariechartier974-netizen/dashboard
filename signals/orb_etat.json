@@ -35,6 +35,24 @@
    "risque": 122.71,
    "fin": 1798577100000,
    "conf": "New York : cassure du range de 15 h 30 (48614 / 48325) avec déplacement (FVG M1)"
+  },
+  {
+   "id": "GER40|1798555620000|1",
+   "symbole": "GER40",
+   "epic": "DE40",
+   "sens": "ACHAT",
+   "dir": 1,
+   "t": 1798555692916,
+   "e": 26495.6,
+   "sl": 26447.600000000002,
+   "R": 47.99999999999636,
+   "tp": 26591.899999999998,
+   "tp_r": 2,
+   "dealId": "00000000-7db9-bc4f-04a5-e15f0055311e",
+   "taille": 2.364,
+   "risque": 122.83,
+   "fin": 1798577100000,
+   "conf": "New York : cassure du range de 15 h 30 (26494.1 / 26456.9) avec déplacement (FVG M1)"
   }
  ],
  "S": {
@@ -76,9 +94,9 @@
   },
   "GER40|New York": {
    "jour": 1798502400000,
-   "fait": false,
-   "dir": 0,
-   "ict": null
+   "fait": true,
+   "dir": 1,
+   "ict": 1798555560000
   },
   "XAUUSD|Londres": {
    "jour": 1798502400000,
