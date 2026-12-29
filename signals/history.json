@@ -7083,7 +7083,7 @@
   "cle": "BTCUSD|1|48262",
   "t": 1798531212183,
   "type": "ZONE",
-  "statut": "ouvert",
+  "statut": "clos",
   "etapes": 0,
   "source": "ordre limite (bord de zone)",
   "limite": true,
@@ -7227,7 +7227,10 @@
     "tf": "H1"
    }
   ],
-  "stop_courant": 48132
+  "stop_courant": 48132,
+  "issue": "stop",
+  "r": -1,
+  "clos_le": 1798543525240
  },
  {
   "cle": "EURUSD|-1|1.06727",
