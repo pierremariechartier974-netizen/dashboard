@@ -1815,5 +1815,60 @@
   "clos": 1798557711381,
   "r": -1,
   "usd": -238.26
+ },
+ {
+  "reprise": false,
+  "id": "BTCUSD|-1|48237|1798557624315",
+  "symbole": "BTCUSD",
+  "epic": "BTCUSD",
+  "sens": "VENTE",
+  "dir": -1,
+  "t": 1798558689075,
+  "e": 48231.2,
+  "sl": 49437.1,
+  "stop": 49437.1,
+  "R": 1205.9000000000015,
+  "cibles": [
+   45000,
+   44415
+  ],
+  "k": 0,
+  "gestion": "contre",
+  "be": true,
+  "maxFav": 0.07832324405008456,
+  "fin": 1798817889075,
+  "jambes": [
+   {
+    "nom": "TP1",
+    "taille": 0.0972,
+    "tp": 47029,
+    "dealId": "00000000-7dac-0003-04a5-24780055311e",
+    "niveau": 48231.2,
+    "garanti": true,
+    "ferme": 1798558725262,
+    "sortie": 49437.1
+   },
+   {
+    "nom": "reste",
+    "taille": 0.0973,
+    "tp": 45000,
+    "dealId": "00000000-7dac-0019-04a5-24780055311e",
+    "niveau": 48234.95,
+    "garanti": true,
+    "ferme": 1798558725262,
+    "sortie": 49437.1
+   }
+  ],
+  "risque": 234.25,
+  "zone": [
+   48237,
+   49328
+  ],
+  "raisons": [
+   "trade inverse ouvert"
+  ],
+  "clos": 1798558725262,
+  "r": -1,
+  "usd": -234.25
  }
 ]
