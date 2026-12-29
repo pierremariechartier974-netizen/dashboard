@@ -20,7 +20,9 @@
      "tp": 3594.24,
      "dealId": "00000000-7d8e-865a-04a5-00050055311e",
      "niveau": 3589.32,
-     "garanti": true
+     "garanti": true,
+     "ferme": 1798541569137,
+     "prix_sortie": 3594.32
     },
     {
      "nom": "5R",
@@ -29,7 +31,8 @@
      "tp": 3602.44,
      "dealId": "00000000-7d8e-866a-04a5-00050055311e",
      "niveau": 3589.38,
-     "garanti": true
+     "garanti": true,
+     "stop": 3589.79
     },
     {
      "nom": "mur",
@@ -38,12 +41,13 @@
      "tp": 3612.13,
      "dealId": "00000000-7d8e-8684-04a5-00050055311e",
      "niveau": 3590.2,
-     "garanti": true
+     "garanti": true,
+     "stop": 3589.79
     }
    ],
    "be": false,
    "tp5": false,
-   "maxFav": 0,
+   "maxFav": 1,
    "zone": {
     "type": "demand",
     "tf": "M30",
@@ -59,7 +63,8 @@
    "risque": 451.85,
    "taille": 90.37,
    "spread": 0.5,
-   "R": 5
+   "R": 5,
+   "be_partiel": true
   }
  ],
  "zones_prises": {
@@ -94,7 +99,7 @@
   "M30|3583.38|3590.69": 1798540930874
  },
  "derniere_entree": 1798540930874,
- "derniere_bougie": 1798540860000,
+ "derniere_bougie": 1798541460000,
  "annonce_demarrage": 1797270835903,
  "diag": [
   {
@@ -11369,6 +11374,30 @@
    "t": 1798540560000,
    "sens": "VENTE",
    "e": 3587.02,
+   "raison": "zone déjà jouée"
+  },
+  {
+   "t": 1798540920000,
+   "sens": "ACHAT",
+   "e": 3590.46,
+   "raison": "zone déjà jouée"
+  },
+  {
+   "t": 1798541100000,
+   "sens": "ACHAT",
+   "e": 3592.75,
+   "raison": "zone déjà jouée"
+  },
+  {
+   "t": 1798541280000,
+   "sens": "ACHAT",
+   "e": 3593.33,
+   "raison": "zone déjà jouée"
+  },
+  {
+   "t": 1798541340000,
+   "sens": "ACHAT",
+   "e": 3593.84,
    "raison": "zone déjà jouée"
   }
  ],
