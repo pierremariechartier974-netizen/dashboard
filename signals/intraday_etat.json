@@ -47,7 +47,7 @@
    ],
    "be": 3556.72,
    "tp5": false,
-   "maxFav": 1.3981481481481817,
+   "maxFav": 3.051851851851855,
    "zone": {
     "type": "supply",
     "tf": "M30",
@@ -64,7 +64,8 @@
    "risque": 452.33,
    "taille": 83.76,
    "spread": 0.5,
-   "R": 5.4
+   "R": 5.4,
+   "lock2": 3546.77
   }
  ],
  "zones_prises": {
@@ -100,7 +101,7 @@
   "M30|3558.30|3567.01": 1798564625181
  },
  "derniere_entree": 1798564625181,
- "derniere_bougie": 1798565940000,
+ "derniere_bougie": 1798570680000,
  "annonce_demarrage": 1797270835903,
  "diag": [
   {
@@ -12599,6 +12600,54 @@
    "t": 1798565880000,
    "sens": "VENTE",
    "e": 3553.53,
+   "raison": "aucune zone sur le plus haut / bas des 10 min"
+  },
+  {
+   "t": 1798566000000,
+   "sens": "VENTE",
+   "e": 3548.68,
+   "raison": "aucune zone sur le plus haut / bas des 10 min"
+  },
+  {
+   "t": 1798566120000,
+   "sens": "ACHAT",
+   "e": 3551.07,
+   "raison": "aucune zone sur le plus haut / bas des 10 min"
+  },
+  {
+   "t": 1798566240000,
+   "sens": "VENTE",
+   "e": 3549.89,
+   "raison": "aucune zone sur le plus haut / bas des 10 min"
+  },
+  {
+   "t": 1798566360000,
+   "sens": "ACHAT",
+   "e": 3551.3,
+   "raison": "aucune zone sur le plus haut / bas des 10 min"
+  },
+  {
+   "t": 1798566480000,
+   "sens": "VENTE",
+   "e": 3549.63,
+   "raison": "confluence 2/3 unités de temps"
+  },
+  {
+   "t": 1798566600000,
+   "sens": "VENTE",
+   "e": 3548.41,
+   "raison": "confluence 2/3 unités de temps"
+  },
+  {
+   "t": 1798566720000,
+   "sens": "ACHAT",
+   "e": 3550,
+   "raison": "aucune zone sur le plus haut / bas des 10 min"
+  },
+  {
+   "t": 1798567080000,
+   "sens": "VENTE",
+   "e": 3549.52,
    "raison": "aucune zone sur le plus haut / bas des 10 min"
   }
  ],
