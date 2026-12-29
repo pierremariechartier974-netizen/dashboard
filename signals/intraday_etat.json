@@ -47,7 +47,7 @@
    ],
    "be": false,
    "tp5": false,
-   "maxFav": 1,
+   "maxFav": 1.0920000000000072,
    "zone": {
     "type": "demand",
     "tf": "M30",
@@ -99,7 +99,7 @@
   "M30|3583.38|3590.69": 1798540930874
  },
  "derniere_entree": 1798540930874,
- "derniere_bougie": 1798541460000,
+ "derniere_bougie": 1798541580000,
  "annonce_demarrage": 1797270835903,
  "diag": [
   {
@@ -11399,6 +11399,12 @@
    "sens": "ACHAT",
    "e": 3593.84,
    "raison": "zone déjà jouée"
+  },
+  {
+   "t": 1798541580000,
+   "sens": "VENTE",
+   "e": 3592.68,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (1 unité(s) de temps)"
   }
  ],
  "alertes": [
