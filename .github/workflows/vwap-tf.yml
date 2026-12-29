@@ -23,6 +23,7 @@ jobs:
       - run: |
           for tf in 1 3 5 15; do TF=$tf SORTIE=/tmp/v-$tf.json node --max-old-space-size=6500 verif/vwap_bt.js /tmp/ct.json; done
           node verif/vwap_tf_analyse.js ${{ matrix.actif }} /tmp/v-1.json /tmp/v-3.json /tmp/v-5.json /tmp/v-15.json
+          node verif/vwap_tf_union.js ${{ matrix.actif }}
           tar -czf /tmp/tf.tgz /tmp/v-*.json
       - uses: actions/upload-artifact@v4
         with: { name: "tf-${{ matrix.actif }}", path: /tmp/tf.tgz, retention-days: 7 }
