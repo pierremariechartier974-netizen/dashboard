@@ -547,7 +547,7 @@
   "risque_usd": 63.26,
   "risque_pct": 0.13,
   "solde": 50607.29,
-  "max_fav": 2.148059701492538,
+  "max_fav": 2.2262686567164156,
   "olv_p1": true,
   "stop_compte": 3583.95,
   "stop_actuel": 3583.95
@@ -577,7 +577,7 @@
   "risque_usd": 63.26,
   "risque_pct": 0.13,
   "solde": 50607.29,
-  "max_fav": 1.6152371825587069,
+  "max_fav": 1.6780067081935872,
   "olv_p1": true,
   "stop_compte": 3586.22,
   "stop_actuel": 3586.22
@@ -612,7 +612,8 @@
   ],
   "risque_usd": 122.76,
   "risque_pct": 0.25,
-  "solde": 49103.73
+  "solde": 49103.73,
+  "stop_actuel": 1.06745
  },
  {
   "compte": 49822512,
@@ -644,7 +645,8 @@
   ],
   "risque_usd": 25.42,
   "risque_pct": 0.5,
-  "solde": 5084.71
+  "solde": 5084.71,
+  "stop_actuel": 1.06717
  },
  {
   "compte": 50002093,
@@ -676,6 +678,7 @@
   ],
   "risque_usd": 245.52,
   "risque_pct": 0.5,
-  "solde": 49103.73
+  "solde": 49103.73,
+  "stop_actuel": 1.06717
  }
 ]
