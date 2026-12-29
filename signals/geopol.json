@@ -1,22 +1,27 @@
 {
- "le": 1798505491877,
+ "le": 1798508194286,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 1.25,
+   "pic_couverture": 1.1,
    "reference": "7 j",
-   "titres_6h": 18,
-   "titres_24h": 89,
-   "escalade": 24,
-   "apaisement": 4,
-   "ton": 0.47,
+   "titres_6h": 16,
+   "titres_24h": 92,
+   "escalade": 22,
+   "apaisement": 2,
+   "ton": 0.49,
    "sens_probable": 0,
    "titres": [
     {
      "titre": "Hormuz shipping attacks lift oil supply fears as ringgit faces stronger dollar - The Vibes",
      "source": "The Vibes",
      "date": "Tue, 29 Dec 2026 00:32:00 GMT"
+    },
+    {
+     "titre": "Strike on Cuban shipyard a continuation of U.S. foreign policy, UVic professor says - Times Colonist",
+     "source": "Times Colonist",
+     "date": "Tue, 29 Dec 2026 00:00:00 GMT"
     },
     {
      "titre": "What to Know About the U.S. Military Strikes on Cuba - The New York Times",
@@ -27,11 +32,6 @@
      "titre": "US-Cuba conflict reaches a boiling point. Here's how we got here - USA Today",
      "source": "USA Today",
      "date": "Mon, 28 Dec 2026 23:30:00 GMT"
-    },
-    {
-     "titre": "Crude Oil Prices Rise as Iraq Shifts Hormuz Risk, 28 Dec 2026 - CMB News",
-     "source": "CMB News",
-     "date": "Mon, 28 Dec 2026 23:22:24 GMT"
     }
    ],
    "source": "Google News"
@@ -39,10 +39,10 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.1,
+   "pic_couverture": 1.18,
    "reference": "7 j",
-   "titres_6h": 12,
-   "titres_24h": 54,
+   "titres_6h": 13,
+   "titres_24h": 56,
    "escalade": 21,
    "apaisement": 1,
    "ton": 0.65,
@@ -54,19 +54,19 @@
      "date": "Tue, 29 Dec 2026 00:42:16 GMT"
     },
     {
+     "titre": "Building the capacity to compete: China: Beyond zero tariffs - Business Recorder",
+     "source": "Business Recorder",
+     "date": "Tue, 29 Dec 2026 00:12:12 GMT"
+    },
+    {
+     "titre": "Why Does Bitcoin Sell Off When War Breaks Out? An On-Chain Analysis of Four Military Conflicts Fo... - CryptoQuant",
+     "source": "CryptoQuant",
+     "date": "Mon, 28 Dec 2026 23:44:54 GMT"
+    },
+    {
      "titre": "Gold, Silver Retreat as Dollar Strengthens and Rate Bets Rise - News and Statistics - IndexBox",
      "source": "IndexBox",
      "date": "Mon, 28 Dec 2026 22:45:45 GMT"
-    },
-    {
-     "titre": "Gold Price Falls Below $3,600 After the US Strike on Cuba as the Dollar Gains - FinanceFeeds",
-     "source": "FinanceFeeds",
-     "date": "Mon, 28 Dec 2026 22:27:51 GMT"
-    },
-    {
-     "titre": "Ethiopia–Sudan Relations in the Shadow of War - horn review",
-     "source": "horn review",
-     "date": "Mon, 28 Dec 2026 20:52:46 GMT"
     }
    ],
    "source": "Google News"
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.49,
+   "pic_couverture": 0.44,
    "reference": "7 j",
-   "titres_6h": 18,
-   "titres_24h": 83,
-   "escalade": 41,
-   "apaisement": 17,
-   "ton": 0.39,
+   "titres_6h": 16,
+   "titres_24h": 87,
+   "escalade": 42,
+   "apaisement": 16,
+   "ton": 0.42,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "European Union urges de-escalation on Cuba - Reuters",
-     "source": "Reuters",
-     "date": "Tue, 29 Dec 2026 00:11:06 GMT"
+     "titre": "[Yoon Yeo-cheol's Diplomatic Notes] The Protracted Ukraine War and the International Order - 매일경제",
+     "source": "매일경제",
+     "date": "Tue, 29 Dec 2026 01:15:18 GMT"
     },
     {
-     "titre": "Stop the War Statement on Cuba - Counterfire",
-     "source": "Counterfire",
-     "date": "Mon, 28 Dec 2026 23:30:24 GMT"
+     "titre": "Putin Apologizes to Finland Over Russian Missile Airspace Breach - ClashReport",
+     "source": "ClashReport",
+     "date": "Tue, 29 Dec 2026 01:12:00 GMT"
     },
     {
-     "titre": "Zelenskyy says Russia preparing new massive strike on Ukraine - A News",
-     "source": "A News",
-     "date": "Mon, 28 Dec 2026 22:24:13 GMT"
+     "titre": "Mexico and France joined Havana's Cold War-era allies Russia and China in condemning the U.S. attack on Cuba on Monday, but Colombia gave strong support and some other powers were cautious about publicly antagonizing Washington.\n\nRead more:\nhttps://www.gmanetwork.com/news/topstories/world/1013955/us-attack-on-cuba-divides-washington-s-allies/story/ - Facebook",
+     "source": "Facebook",
+     "date": "Tue, 29 Dec 2026 01:10:02 GMT"
     },
     {
-     "titre": "Frustrated Putin goes scorched earth on Ukraine — inflicts mindboggling $220B in damages - New York Post",
-     "source": "New York Post",
-     "date": "Mon, 28 Dec 2026 21:32:00 GMT"
+     "titre": "Ukraine war briefing: Putin admits Russian missile entered Finland in ‘unintentional incident’ - The Guardian",
+     "source": "The Guardian",
+     "date": "Tue, 29 Dec 2026 01:04:00 GMT"
     }
    ],
    "source": "Google News"
@@ -109,34 +109,34 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.63,
+   "pic_couverture": 0.79,
    "reference": "7 j",
-   "titres_6h": 8,
-   "titres_24h": 54,
-   "escalade": 13,
+   "titres_6h": 10,
+   "titres_24h": 53,
+   "escalade": 15,
    "apaisement": 5,
-   "ton": 0.3,
+   "ton": 0.37,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "EU to Halt All Russian LNG Imports on New Year's Day, Deepening Reliance on US and Pressuring Global Gas Prices - finance.biggo.com",
+     "source": "finance.biggo.com",
+     "date": "Tue, 29 Dec 2026 01:25:00 GMT"
+    },
+    {
+     "titre": "‘ANY RETALIATION WILL BE MET WITH OVERWHELMING FORCE’\n\nThe US Department of War posted photos of the alleged drones and weapons of Cuba following the precision strikes on a naval shipyard in Havana on Monday.\n\n“Tonight, led by SOUTHCOM, US F-35s conducted precision strikes on a naval shipyard in Havana, Cuba – destroying air and sea attack drones that threaten the United States. We will not tolerate these weapons within reach of our homeland. Any retaliation will be met with overwhelming force,” their X post read.\n\nCuba responded by severing remaining diplomatic ties with the US, ordering American diplomats out of Havana and accusing Washington of violating international law. (X/US Department of War)\n\nRELATED: https://tinyurl.com/w53kykuw - Facebook",
+     "source": "Facebook",
+     "date": "Tue, 29 Dec 2026 01:16:10 GMT"
+    },
+    {
+     "titre": "Mexico and France joined Havana's Cold War-era allies Russia and China in condemning the U.S. attack on Cuba on Monday, but Colombia gave strong support and some other powers were cautious about publicly antagonizing Washington.\n\nRead more:\nhttps://www.gmanetwork.com/news/topstories/world/1013955/us-attack-on-cuba-divides-washington-s-allies/story/ - Facebook",
+     "source": "Facebook",
+     "date": "Tue, 29 Dec 2026 01:10:02 GMT"
+    },
     {
      "titre": "US-Cuba Crisis: European Union Urges De-Escalation on Cuba as Global Leaders and US Lawmakers 'Clash' Over Havana Port Strikes - The Sunday Guardian",
      "source": "The Sunday Guardian",
      "date": "Tue, 29 Dec 2026 00:26:13 GMT"
-    },
-    {
-     "titre": "Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana - Reuters",
-     "source": "Reuters",
-     "date": "Tue, 29 Dec 2026 00:09:57 GMT"
-    },
-    {
-     "titre": "Cuban Crisis Escalates as Russia and China Seek UN Intervention Amid US Threats - وردنا",
-     "source": "وردنا",
-     "date": "Mon, 28 Dec 2026 22:31:52 GMT"
-    },
-    {
-     "titre": "Slovak PM says EU and Russia ‘need’ each other - Free Malaysia Today",
-     "source": "Free Malaysia Today",
-     "date": "Mon, 28 Dec 2026 22:29:15 GMT"
     }
    ],
    "source": "Google News"
@@ -144,34 +144,34 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.18,
+   "pic_couverture": 1.08,
    "reference": "7 j",
-   "titres_6h": 25,
-   "titres_24h": 99,
+   "titres_6h": 23,
+   "titres_24h": 98,
    "escalade": 18,
    "apaisement": 4,
-   "ton": 0.24,
+   "ton": 0.25,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Glassnode Weekly: Bitcoin Rebounds to Around $50,000 as On-Chain Activity Hits Near Seven-Year Low - 深潮TechFlow",
+     "source": "深潮TechFlow",
+     "date": "Tue, 29 Dec 2026 01:20:05 GMT"
+    },
+    {
+     "titre": "Coinbase Shares Slide After Christmas Day Hack as Record 2026 Crypto Theft Tops $10 Billion — What Was Taken? - www.mcgoo.com.au",
+     "source": "www.mcgoo.com.au",
+     "date": "Tue, 29 Dec 2026 01:08:53 GMT"
+    },
+    {
+     "titre": "Gold Flows Rise as Bitcoin ETF Funds Pull Back - Briefs Finance",
+     "source": "Briefs Finance",
+     "date": "Tue, 29 Dec 2026 01:07:00 GMT"
+    },
     {
      "titre": "Brazil Central Bank Adds Crypto Topics to Auditor Exam Syllabus - TOKENPOST",
      "source": "TOKENPOST",
      "date": "Tue, 29 Dec 2026 00:19:00 GMT"
-    },
-    {
-     "titre": "Country of the Year 2026: The Regions That Had the Biggest Impact on Crypto - Bitcoin News",
-     "source": "Bitcoin News",
-     "date": "Tue, 29 Dec 2026 00:00:00 GMT"
-    },
-    {
-     "titre": "North Korea’s Hackers Used American AI to Steal Faces, Files and Crypto - WSJ",
-     "source": "WSJ",
-     "date": "Mon, 28 Dec 2026 23:47:53 GMT"
-    },
-    {
-     "titre": "Grayscale Zcash ETF Draws $20.5 Million in Christmas Week, Surpassing Bitcoin and Ether ETF Inflows - bloomingbit",
-     "source": "bloomingbit",
-     "date": "Mon, 28 Dec 2026 23:38:57 GMT"
     }
    ],
    "source": "Google News"
@@ -179,19 +179,24 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 1.09,
+   "pic_couverture": 0.82,
    "reference": "7 j",
-   "titres_6h": 16,
-   "titres_24h": 72,
-   "escalade": 25,
-   "apaisement": 8,
-   "ton": 0.52,
+   "titres_6h": 12,
+   "titres_24h": 59,
+   "escalade": 24,
+   "apaisement": 6,
+   "ton": 0.62,
    "sens_probable": 0,
    "titres": [
     {
+     "titre": "Zero tariffs boost African exports - China Daily Global Edition",
+     "source": "China Daily Global Edition",
+     "date": "Tue, 29 Dec 2026 01:23:44 GMT"
+    },
+    {
      "titre": "Australia sets 28–45% tariffs on Chinese steel - grafa.com",
      "source": "grafa.com",
-     "date": "Tue, 29 Dec 2026 00:23:58 GMT"
+     "date": "Tue, 29 Dec 2026 00:25:45 GMT"
     },
     {
      "titre": "Building the capacity to compete: China: Beyond zero tariffs - Business Recorder",
@@ -202,11 +207,6 @@
      "titre": "Australia does not support US strikes on Cuba, PM Albanese says - The Straits Times",
      "source": "The Straits Times",
      "date": "Tue, 29 Dec 2026 00:08:00 GMT"
-    },
-    {
-     "titre": "Albanese calls for de-escalation as DFAT issues Cuba travel ban - AFR",
-     "source": "AFR",
-     "date": "Tue, 29 Dec 2026 00:00:00 GMT"
     }
    ],
    "source": "Google News"
@@ -214,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797901594674,
-    "c6": 6
-   },
    {
     "t": 1797904274943,
     "c6": 11
@@ -1165,13 +1161,13 @@
    {
     "t": 1798505491877,
     "c6": 18
+   },
+   {
+    "t": 1798508194286,
+    "c6": 16
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797901594674,
-    "c6": 5
-   },
    {
     "t": 1797904274943,
     "c6": 6
@@ -2119,13 +2115,13 @@
    {
     "t": 1798505491877,
     "c6": 12
+   },
+   {
+    "t": 1798508194286,
+    "c6": 13
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797901594674,
-    "c6": 22
-   },
    {
     "t": 1797904274943,
     "c6": 19
@@ -3073,13 +3069,13 @@
    {
     "t": 1798505491877,
     "c6": 18
+   },
+   {
+    "t": 1798508194286,
+    "c6": 16
    }
   ],
   "GER40": [
-   {
-    "t": 1797901594674,
-    "c6": 16
-   },
    {
     "t": 1797904274943,
     "c6": 15
@@ -4027,13 +4023,13 @@
    {
     "t": 1798505491877,
     "c6": 8
+   },
+   {
+    "t": 1798508194286,
+    "c6": 10
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797901594674,
-    "c6": 29
-   },
    {
     "t": 1797904274943,
     "c6": 27
@@ -4981,13 +4977,13 @@
    {
     "t": 1798505491877,
     "c6": 25
+   },
+   {
+    "t": 1798508194286,
+    "c6": 23
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797901594674,
-    "c6": 23
-   },
    {
     "t": 1797904274943,
     "c6": 21
@@ -5935,6 +5931,10 @@
    {
     "t": 1798505491877,
     "c6": 16
+   },
+   {
+    "t": 1798508194286,
+    "c6": 12
    }
   ]
  }
