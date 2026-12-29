@@ -1,0 +1,155 @@
+{
+ "cle": "XAUUSD|1|3568.73",
+ "t": 1798540317606,
+ "type": "ZONE",
+ "statut": "non pris (obstacle avant 2R)",
+ "etapes": 0,
+ "source": "ordre limite (bord de zone)",
+ "limite": true,
+ "symbole": "XAUUSD",
+ "sens": "ACHAT",
+ "entree": 3596.55,
+ "stop": 3565.28,
+ "zone": [
+  3568.73,
+  3603.24
+ ],
+ "epic": "GOLD",
+ "eurusd": 1.06803,
+ "etoiles": 4,
+ "variables": {
+  "vpin_eleve": 0,
+  "flux_aligne": 0,
+  "flux_contre": 0,
+  "zone_h4": 1,
+  "zone_h1_h4": 1,
+  "zone_fraiche": 0,
+  "zone_fvg": 1,
+  "zone_fib": 1,
+  "htf_aligne": 1,
+  "htf_contre": 0,
+  "ema50_h1_aligne": 0,
+  "ema200_h1_aligne": 0,
+  "inter_aligne": 0,
+  "inter_contre": 1,
+  "biais_macro_aligne": 0,
+  "gamma_confluence": 1,
+  "achat": 1,
+  "zone_flip": 0
+ },
+ "obstacles": [
+  {
+   "p": 3648.38,
+   "n": "supply H1",
+   "zone": 1,
+   "majeur": true
+  },
+  {
+   "p": 3702.86,
+   "n": "supply H1",
+   "zone": 1,
+   "majeur": true
+  },
+  {
+   "p": 3727.15,
+   "n": "supply H1",
+   "zone": 1,
+   "majeur": true
+  },
+  {
+   "p": 3643.07,
+   "n": "PDH"
+  },
+  {
+   "p": 3690.29,
+   "n": "PWH"
+  },
+  {
+   "p": 3621.43,
+   "n": "AH"
+  },
+  {
+   "p": 3663.55,
+   "n": "EQH"
+  },
+  {
+   "p": 3671.1,
+   "n": "mur gamma R1"
+  },
+  {
+   "p": 3725.9,
+   "n": "mur gamma R2"
+  },
+  {
+   "p": 3835.48,
+   "n": "mur gamma R3"
+  },
+  {
+   "p": 3613.85,
+   "n": "mur gamma S1"
+  },
+  {
+   "p": 3602.95,
+   "n": "supply M15",
+   "zone": 1,
+   "majeur": false
+  },
+  {
+   "p": 3616.52,
+   "n": "supply M15",
+   "zone": 1,
+   "majeur": false
+  },
+  {
+   "p": 3634.85,
+   "n": "supply M15",
+   "zone": 1,
+   "majeur": false
+  }
+ ],
+ "tp1": 3659.09,
+ "tp2": 3727.15,
+ "tp3": 3727.15,
+ "gestion": "suivi",
+ "be_r": 1.5,
+ "tp1_r": 2,
+ "tp1_part": 0.25,
+ "cibles": [
+  {
+   "p": 3663.55,
+   "n": "cible",
+   "rr": 2.14
+  },
+  {
+   "p": 3671.1,
+   "n": "cible",
+   "rr": 2.38
+  },
+  {
+   "p": 3690.29,
+   "n": "cible",
+   "rr": 3
+  },
+  {
+   "p": 3702.86,
+   "n": "cible",
+   "rr": 3.4
+  },
+  {
+   "p": 3725.9,
+   "n": "cible",
+   "rr": 4.14
+  },
+  {
+   "p": 3727.15,
+   "n": "cible",
+   "rr": 4.18
+  }
+ ],
+ "risque_facteur": 0.125,
+ "obstacle_test": {
+  "p": 3648.38,
+  "n": "supply H1"
+ },
+ "reprise_limite": true
+}
