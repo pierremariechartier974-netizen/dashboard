@@ -1,18 +1,23 @@
 {
- "le": 1798569386891,
+ "le": 1798572086088,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 1.18,
+   "pic_couverture": 1.11,
    "reference": "7 j",
-   "titres_6h": 18,
-   "titres_24h": 100,
-   "escalade": 36,
-   "apaisement": 3,
-   "ton": 0.57,
+   "titres_6h": 17,
+   "titres_24h": 99,
+   "escalade": 31,
+   "apaisement": 2,
+   "ton": 0.55,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Fire breaks out on another oil tanker east of Strait of Hormuz - Apa.az",
+     "source": "Apa.az",
+     "date": "Tue, 29 Dec 2026 18:54:00 GMT"
+    },
     {
      "titre": "Brent Steady at $90 Amid Strait of Hormuz Tensions - Briefs Finance",
      "source": "Briefs Finance",
@@ -27,11 +32,6 @@
      "titre": "Years of U.S. Sanctions Didn’t Stop This Man From Helping Iran - WSJ",
      "source": "WSJ",
      "date": "Tue, 29 Dec 2026 17:31:00 GMT"
-    },
-    {
-     "titre": "Three oil tankers hit mines, Qatari LNG carrier damaged, and Iran seizes two fuel-smuggling vessels - Tehran Times",
-     "source": "Tehran Times",
-     "date": "Tue, 29 Dec 2026 17:18:07 GMT"
     }
    ],
    "source": "Google News"
@@ -39,34 +39,34 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.51,
+   "pic_couverture": 0.77,
    "reference": "7 j",
-   "titres_6h": 6,
-   "titres_24h": 59,
+   "titres_6h": 9,
+   "titres_24h": 60,
    "escalade": 10,
    "apaisement": 0,
-   "ton": 0.36,
+   "ton": 0.38,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Gold prices have fallen 17% this year. Here's why. - ABC News - Breaking News, Latest News and Videos",
-     "source": "ABC News - Breaking News, Latest News and Videos",
-     "date": "Tue, 29 Dec 2026 17:26:15 GMT"
+     "titre": "Gold From Chad Helps Fuel Regional Conflict - Africa Defense Forum",
+     "source": "Africa Defense Forum",
+     "date": "Tue, 29 Dec 2026 18:13:02 GMT"
     },
     {
-     "titre": "Wall Street Weighs Cuba Strikes and Canada Auto Tariffs - Limapagi",
-     "source": "Limapagi",
-     "date": "Tue, 29 Dec 2026 16:59:15 GMT"
+     "titre": "Gold prices have fallen 17% this year. Here's why. - ABC News - Breaking News, Latest News and Videos",
+     "source": "ABC News - Breaking News, Latest News and Videos",
+     "date": "Tue, 29 Dec 2026 17:26:36 GMT"
+    },
+    {
+     "titre": "Indian exports weathered global turbulence in 2026, now poised for FTA-driven growth - machinetools.economictimes.indiatimes.com",
+     "source": "machinetools.economictimes.indiatimes.com",
+     "date": "Tue, 29 Dec 2026 16:53:04 GMT"
     },
     {
      "titre": "2027 Reversal of Fortune Potentially in Store for Gold & GDMN - ETF Database",
      "source": "ETF Database",
      "date": "Tue, 29 Dec 2026 16:07:23 GMT"
-    },
-    {
-     "titre": "2026 in Review and the Diamond Outlook for 2027 – According to ChatGPT - Rapaport",
-     "source": "Rapaport",
-     "date": "Tue, 29 Dec 2026 15:59:28 GMT"
     }
    ],
    "source": "Google News"
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.7,
+   "pic_couverture": 1.79,
    "reference": "7 j",
-   "titres_6h": 60,
-   "titres_24h": 87,
-   "escalade": 54,
-   "apaisement": 13,
-   "ton": 0.49,
+   "titres_6h": 63,
+   "titres_24h": 88,
+   "escalade": 51,
+   "apaisement": 15,
+   "ton": 0.44,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "No Taxes If You Find Soldiers as Russia Turns Local Businesses Into War Recruiters - UNITED24 Media",
-     "source": "UNITED24 Media",
-     "date": "Tue, 29 Dec 2026 18:25:46 GMT"
-    },
-    {
-     "titre": "Russia and Ukraine to hold prisoner swap as New Year truce approaches - ABC News & Headlines – Australian Broadcasting Corporation",
-     "source": "ABC News & Headlines – Australian Broadcasting Corporation",
-     "date": "Tue, 29 Dec 2026 18:24:11 GMT"
-    },
-    {
-     "titre": "Ukraine, Russia to exchange 1,400 POWs on last December days, Trump says - The Kyiv Independent",
-     "source": "The Kyiv Independent",
-     "date": "Tue, 29 Dec 2026 18:22:00 GMT"
-    },
-    {
-     "titre": "‘Putin Will Lose This War’: Zelensky Reveals What Could Tip the Balance - Kyiv Post",
+     "titre": "Russia Strikes Near Sumy Region Bus Stop Ahead of New Year Truce - Kyiv Post",
      "source": "Kyiv Post",
-     "date": "Tue, 29 Dec 2026 18:20:49 GMT"
+     "date": "Tue, 29 Dec 2026 19:16:08 GMT"
+    },
+    {
+     "titre": "Russia, Ukraine to release 1,400 prisoners of war in exchange - upi",
+     "source": "upi",
+     "date": "Tue, 29 Dec 2026 19:12:57 GMT"
+    },
+    {
+     "titre": "In Russia, U.S. strikes on Cuba quickly become talking point for the Ukraine war - The Washington Post",
+     "source": "The Washington Post",
+     "date": "Tue, 29 Dec 2026 19:04:44 GMT"
+    },
+    {
+     "titre": "Zelensky Hails Ukraine’s Best Battlefield Results in Two Years, 15 Drone Deals in 2026 - Kyiv Post",
+     "source": "Kyiv Post",
+     "date": "Tue, 29 Dec 2026 19:04:08 GMT"
     }
    ],
    "source": "Google News"
@@ -109,13 +109,13 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.9,
+   "pic_couverture": 0.74,
    "reference": "7 j",
-   "titres_6h": 11,
+   "titres_6h": 9,
    "titres_24h": 54,
-   "escalade": 12,
+   "escalade": 11,
    "apaisement": 3,
-   "ton": 0.38,
+   "ton": 0.36,
    "sens_probable": 0,
    "titres": [
     {
@@ -144,34 +144,34 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "élevé",
-   "pic_couverture": 2.17,
+   "pic_couverture": 2.09,
    "reference": "7 j",
-   "titres_6h": 45,
+   "titres_6h": 43,
    "titres_24h": 97,
    "escalade": 18,
-   "apaisement": 2,
-   "ton": 0.22,
+   "apaisement": 3,
+   "ton": 0.2,
    "sens_probable": -1,
    "titres": [
+    {
+     "titre": "Judge halts CFTC approval of single-stock perpetual futures, says agency 'acted unlawfully' - The Block",
+     "source": "The Block",
+     "date": "Tue, 29 Dec 2026 18:54:26 GMT"
+    },
     {
      "titre": "SEC Crypto Proposal Cites Study by Fake Authors - CASRAI",
      "source": "CASRAI",
      "date": "Tue, 29 Dec 2026 18:23:43 GMT"
     },
     {
+     "titre": "How Do iShares Bitcoin Trust (NASDAQ:IBIT), United States Oil Fund (NYSEARCA:USO), iShares Russell 2000 ETF (NYSEARCA:IWM), VanEck Semiconductor ETF (NASDAQ:SMH) and Vanguard S&P 500 ETF (NYSEARCA:VOO) Rank on Near-Term Risk to - kalkine.ca",
+     "source": "kalkine.ca",
+     "date": "Tue, 29 Dec 2026 18:20:00 GMT"
+    },
+    {
      "titre": "Glassnode: Bitcoin Tests $51K Ceiling as ETF Inflows Return - Bitbo",
      "source": "Bitbo",
      "date": "Tue, 29 Dec 2026 18:10:00 GMT"
-    },
-    {
-     "titre": "Bitcoin Can Put Forgettable 2026 Behind It - ETF Database",
-     "source": "ETF Database",
-     "date": "Tue, 29 Dec 2026 18:06:03 GMT"
-    },
-    {
-     "titre": "Mercado Bitcoin Reopens Crypto Withdrawals After Hack - Cryptonews.net",
-     "source": "Cryptonews.net",
-     "date": "Tue, 29 Dec 2026 18:04:08 GMT"
     }
    ],
    "source": "Google News"
@@ -182,31 +182,31 @@
    "pic_couverture": 0.76,
    "reference": "7 j",
    "titres_6h": 11,
-   "titres_24h": 59,
-   "escalade": 24,
+   "titres_24h": 58,
+   "escalade": 23,
    "apaisement": 1,
-   "ton": 0.79,
+   "ton": 0.81,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "US sanctions failed to stop Singapore businessman from aiding Iran’s oil trade - WSJ - Iran International",
+     "source": "Iran International",
+     "date": "Tue, 29 Dec 2026 19:10:35 GMT"
+    },
+    {
+     "titre": "China urges U.S. to halt military operations against Cuba, warns against escalation - ABS-CBN",
+     "source": "ABS-CBN",
+     "date": "Tue, 29 Dec 2026 18:38:05 GMT"
+    },
     {
      "titre": "Flax Prices Supported as China Extends Lower Import Tariffs into 2027 - CMB News",
      "source": "CMB News",
      "date": "Tue, 29 Dec 2026 18:05:02 GMT"
     },
     {
-     "titre": "China Shifts Car Manufacturing to Spain to Evade European Tariffs - صحيفة مال",
-     "source": "صحيفة مال",
-     "date": "Tue, 29 Dec 2026 16:46:39 GMT"
-    },
-    {
      "titre": "Beijing to cut import tariffs on 966 key items - The Manila Times",
      "source": "The Manila Times",
      "date": "Tue, 29 Dec 2026 16:01:00 GMT"
-    },
-    {
-     "titre": "Chip Curbs “Will Trigger a Trade War,” per Brad Gerstner. Nvidia Loses Twice if He’s Right - TIKR.com",
-     "source": "TIKR.com",
-     "date": "Tue, 29 Dec 2026 15:00:00 GMT"
     }
    ],
    "source": "Google News"
@@ -214,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797967282085,
-    "c6": 18
-   },
    {
     "t": 1797970002612,
     "c6": 15
@@ -1165,13 +1161,13 @@
    {
     "t": 1798569386891,
     "c6": 18
+   },
+   {
+    "t": 1798572086088,
+    "c6": 17
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797967282085,
-    "c6": 8
-   },
    {
     "t": 1797970002612,
     "c6": 9
@@ -2119,13 +2115,13 @@
    {
     "t": 1798569386891,
     "c6": 6
+   },
+   {
+    "t": 1798572086088,
+    "c6": 9
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797967282085,
-    "c6": 52
-   },
    {
     "t": 1797970002612,
     "c6": 45
@@ -3073,13 +3069,13 @@
    {
     "t": 1798569386891,
     "c6": 60
+   },
+   {
+    "t": 1798572086088,
+    "c6": 63
    }
   ],
   "GER40": [
-   {
-    "t": 1797967282085,
-    "c6": 17
-   },
    {
     "t": 1797970002612,
     "c6": 15
@@ -4027,13 +4023,13 @@
    {
     "t": 1798569386891,
     "c6": 11
+   },
+   {
+    "t": 1798572086088,
+    "c6": 9
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797967282085,
-    "c6": 38
-   },
    {
     "t": 1797970002612,
     "c6": 36
@@ -4981,13 +4977,13 @@
    {
     "t": 1798569386891,
     "c6": 45
+   },
+   {
+    "t": 1798572086088,
+    "c6": 43
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797967282085,
-    "c6": 6
-   },
    {
     "t": 1797970002612,
     "c6": 8
@@ -5934,6 +5930,10 @@
    },
    {
     "t": 1798569386891,
+    "c6": 11
+   },
+   {
+    "t": 1798572086088,
     "c6": 11
    }
   ]
