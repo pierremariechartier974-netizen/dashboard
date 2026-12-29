@@ -107,6 +107,57 @@
     "contre H4",
     "flux contre"
    ]
+  },
+  {
+   "reprise": false,
+   "id": "XAUUSD|1|3568.73|1798540226212",
+   "symbole": "XAUUSD",
+   "epic": "GOLD",
+   "sens": "ACHAT",
+   "dir": 1,
+   "t": 1798540317606,
+   "e": 3596.55,
+   "sl": 3565.279,
+   "stop": 3565.279,
+   "R": 31.271000000000186,
+   "cibles": [
+    3663.55,
+    3690.29,
+    3702.86,
+    3725.9,
+    3835.48
+   ],
+   "k": 0,
+   "gestion": "normale",
+   "be": false,
+   "maxFav": 0,
+   "fin": 1798799517606,
+   "jambes": [
+    {
+     "nom": "TP1",
+     "taille": 1.9,
+     "tp": 3659.06,
+     "dealId": "00000000-7da9-77d1-04a5-24780055311e",
+     "niveau": 3596.55,
+     "garanti": true
+    },
+    {
+     "nom": "reste",
+     "taille": 5.72,
+     "tp": 3835.48,
+     "dealId": "00000000-7da9-77ee-04a5-24780055311e",
+     "niveau": 3596.32,
+     "garanti": true
+    }
+   ],
+   "risque": 238.26,
+   "zone": [
+    3568.73,
+    3603.24
+   ],
+   "raisons": [
+    "contre EMA200 H1"
+   ]
   }
  ],
  "zones": {
@@ -193,6 +244,10 @@
   "USOIL|-1|80.67|1798537824923": {
    "t": 1798537924299,
    "issue": "actif non suivi par le module"
+  },
+  "XAUUSD|1|3568.73|1798540226212": {
+   "t": 1798540317606,
+   "issue": "trade"
   }
  },
  "annonce_demarrage": 1797342617099,
