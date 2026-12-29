@@ -53,52 +53,6 @@
   },
   {
    "reprise": false,
-   "id": "EURUSD|-1|1.06686|1798553126300",
-   "symbole": "EURUSD",
-   "epic": "EURUSD",
-   "sens": "VENTE",
-   "dir": -1,
-   "t": 1798553174885,
-   "e": 1.0675,
-   "sl": 1.0682575,
-   "stop": 1.0682575,
-   "R": 0.0007575000000001886,
-   "cibles": [
-    1.0652274999999993,
-    1.063712499999999
-   ],
-   "k": 0,
-   "gestion": "normale",
-   "be": false,
-   "maxFav": 0.13201320132008462,
-   "fin": 1798812374885,
-   "jambes": [
-    {
-     "nom": "TP1",
-     "taille": 156000,
-     "tp": 1.06598,
-     "dealId": "00000000-7daa-e6cd-04a5-24780055311e",
-     "niveau": 1.0675,
-     "garanti": true
-    },
-    {
-     "nom": "reste",
-     "taille": 468100,
-     "tp": 1.06371,
-     "dealId": "00000000-7daa-e6ef-04a5-24780055311e",
-     "niveau": 1.06762,
-     "garanti": true
-    }
-   ],
-   "risque": 472.83,
-   "zone": [
-    1.06686,
-    1.06791
-   ],
-   "raisons": []
-  },
-  {
-   "reprise": false,
    "id": "BTCUSD|1|47863|1798554625820",
    "symbole": "BTCUSD",
    "epic": "BTCUSD",
@@ -118,7 +72,7 @@
    "k": 0,
    "gestion": "contre",
    "be": false,
-   "maxFav": 0,
+   "maxFav": 0.10603588907014726,
    "fin": 1798813920359,
    "jambes": [
     {
