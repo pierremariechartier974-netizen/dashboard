@@ -1,0 +1,98 @@
+{
+ "cle": "BTCUSD|-1|48237",
+ "t": 1798558689075,
+ "type": "ZONE",
+ "statut": "ouvert",
+ "etapes": 0,
+ "source": "ordre limite (bord de zone)",
+ "limite": true,
+ "symbole": "BTCUSD",
+ "sens": "VENTE",
+ "entree": 48231,
+ "stop": 49437,
+ "zone": [
+  48237,
+  49328
+ ],
+ "epic": "BTCUSD",
+ "eurusd": 1.06769,
+ "etoiles": 5,
+ "variables": {
+  "vpin_eleve": 0,
+  "flux_aligne": 0,
+  "flux_contre": 0,
+  "zone_h4": 1,
+  "zone_h1_h4": 1,
+  "zone_fraiche": 0,
+  "zone_fvg": 0,
+  "zone_fib": 1,
+  "htf_aligne": 1,
+  "htf_contre": 0,
+  "ema50_h1_aligne": 1,
+  "ema200_h1_aligne": 1,
+  "inter_aligne": 1,
+  "inter_contre": 0,
+  "biais_macro_aligne": 0,
+  "gamma_confluence": 0,
+  "achat": 0,
+  "zone_flip": 1
+ },
+ "obstacles": [
+  {
+   "p": 47480,
+   "n": "demand H1",
+   "zone": 1,
+   "majeur": false
+  },
+  {
+   "p": 47150,
+   "n": "demand H1",
+   "zone": 1,
+   "majeur": false
+  },
+  {
+   "p": 47629,
+   "n": "PDL"
+  },
+  {
+   "p": 44415,
+   "n": "PWL"
+  },
+  {
+   "p": 46083,
+   "n": "EQL"
+  },
+  {
+   "p": 48000,
+   "n": "mur gamma S1"
+  },
+  {
+   "p": 46000,
+   "n": "mur gamma S2"
+  },
+  {
+   "p": 45000,
+   "n": "mur gamma S3"
+  }
+ ],
+ "tp1": 45819,
+ "tp2": 44415,
+ "tp3": 44415,
+ "gestion": "suivi",
+ "be_r": 1.5,
+ "tp1_r": 2,
+ "tp1_part": 0.25,
+ "cibles": [
+  {
+   "p": 45000,
+   "n": "cible",
+   "rr": 2.68
+  },
+  {
+   "p": 44415,
+   "n": "cible",
+   "rr": 3.16
+  }
+ ],
+ "risque_facteur": 0.125
+}
