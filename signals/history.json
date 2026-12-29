@@ -7064,5 +7064,155 @@
   "zones_opp": [],
   "stop_courant": 1.06717,
   "kz_be_t": 1798529424608
+ },
+ {
+  "cle": "BTCUSD|1|48262",
+  "t": 1798531212183,
+  "type": "ZONE",
+  "statut": "ouvert",
+  "etapes": 0,
+  "source": "ordre limite (bord de zone)",
+  "limite": true,
+  "symbole": "BTCUSD",
+  "sens": "ACHAT",
+  "entree": 48478,
+  "stop": 48132,
+  "zone": [
+   48262,
+   48612
+  ],
+  "epic": "BTCUSD",
+  "eurusd": 1.06678,
+  "etoiles": 4,
+  "variables": {
+   "vpin_eleve": 0,
+   "flux_aligne": 0,
+   "flux_contre": 1,
+   "zone_h4": 0,
+   "zone_h1_h4": 1,
+   "zone_fraiche": 1,
+   "zone_fvg": 0,
+   "zone_fib": 1,
+   "htf_aligne": 0,
+   "htf_contre": 1,
+   "ema50_h1_aligne": 0,
+   "ema200_h1_aligne": 1,
+   "inter_aligne": 0,
+   "inter_contre": 0,
+   "biais_macro_aligne": 0,
+   "gamma_confluence": 1,
+   "achat": 1,
+   "zone_flip": 0
+  },
+  "obstacles": [
+   {
+    "p": 49787,
+    "n": "supply H4",
+    "zone": 1,
+    "majeur": true
+   },
+   {
+    "p": 50645,
+    "n": "supply H1",
+    "zone": 1,
+    "majeur": true
+   },
+   {
+    "p": 49390,
+    "n": "PDH"
+   },
+   {
+    "p": 50632,
+    "n": "PWH"
+   },
+   {
+    "p": 49253,
+    "n": "AH"
+   },
+   {
+    "p": 48641,
+    "n": "AL"
+   },
+   {
+    "p": 49000,
+    "n": "mur gamma R1"
+   },
+   {
+    "p": 50000,
+    "n": "mur gamma R2"
+   },
+   {
+    "p": 52000,
+    "n": "mur gamma R3"
+   },
+   {
+    "p": 48792,
+    "n": "supply M15",
+    "zone": 1,
+    "majeur": false
+   },
+   {
+    "p": 49059,
+    "n": "supply M15",
+    "zone": 1,
+    "majeur": false
+   }
+  ],
+  "tp1": 49170,
+  "tp2": 50645,
+  "tp3": 50645,
+  "gestion": "suivi",
+  "be_r": 1.5,
+  "tp1_r": 2,
+  "tp1_part": 0.25,
+  "cibles": [
+   {
+    "p": 49253,
+    "n": "cible",
+    "rr": 2.24
+   },
+   {
+    "p": 49390,
+    "n": "cible",
+    "rr": 2.64
+   },
+   {
+    "p": 49787,
+    "n": "cible",
+    "rr": 3.78
+   },
+   {
+    "p": 50000,
+    "n": "cible",
+    "rr": 4.4
+   },
+   {
+    "p": 50632,
+    "n": "cible",
+    "rr": 6.23
+   },
+   {
+    "p": 50645,
+    "n": "cible",
+    "rr": 6.26
+   }
+  ],
+  "risque_facteur": 0.125,
+  "stop_initial": 48132,
+  "tp1_pris": false,
+  "tp2_pris": false,
+  "zones_opp": [
+   {
+    "lo": 49787,
+    "hi": 50373,
+    "tf": "H4"
+   },
+   {
+    "lo": 50645,
+    "hi": 50998,
+    "tf": "H1"
+   }
+  ],
+  "stop_courant": 48132
  }
 ]
