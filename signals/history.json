@@ -7227,7 +7227,7 @@
   "cle": "EURUSD|-1|1.06727",
   "t": 1798532218124,
   "type": "ZONE",
-  "statut": "ouvert",
+  "statut": "clos",
   "etapes": 1,
   "source": "ordre limite (bord de zone)",
   "limite": true,
@@ -7302,13 +7302,16 @@
   "tp2_pris": false,
   "zones_opp": [],
   "stop_courant": 1.06772,
-  "nouveau_stop": 1.06772
+  "nouveau_stop": 1.06772,
+  "issue": "break-even",
+  "r": 0,
+  "clos_le": 1798539626211
  },
  {
   "cle": "EURUSD|-1|1.06727",
   "t": 1798532484989,
   "type": "ZONE",
-  "statut": "ouvert",
+  "statut": "clos",
   "etapes": 1,
   "source": "ordre limite (bord de zone)",
   "limite": true,
@@ -7383,6 +7386,9 @@
   "tp2_pris": false,
   "zones_opp": [],
   "stop_courant": 1.06757,
-  "nouveau_stop": 1.06757
+  "nouveau_stop": 1.06757,
+  "issue": "break-even",
+  "r": 0,
+  "clos_le": 1798539626211
  }
 ]

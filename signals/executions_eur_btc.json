@@ -320,7 +320,8 @@
    "prime": 0,
    "nuits": 0,
    "frais_nuit": 0
-  }
+  },
+  "ferme": true
  },
  {
   "cle": "EURUSD|-1|1.06727",
@@ -349,6 +350,15 @@
   "solde": 49434.16,
   "notes": [
    "stop élargi de 1.06825 à 1.06832 (distance minimale imposée par Capital.com), taille réduite pour rester à 1 %"
-  ]
+  ],
+  "stop_actuel": 1.0683,
+  "be": 1798539653762,
+  "be_couts": {
+   "lvl": 1.06769,
+   "spread": 0.0000700000000000145,
+   "prime": 0,
+   "nuits": 0,
+   "frais_nuit": 0
+  }
  }
 ]
