@@ -1,18 +1,23 @@
 {
- "le": 1798565197053,
+ "le": 1798566745973,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 1.39,
+   "pic_couverture": 1.32,
    "reference": "7 j",
-   "titres_6h": 21,
+   "titres_6h": 20,
    "titres_24h": 99,
-   "escalade": 37,
-   "apaisement": 2,
-   "ton": 0.57,
+   "escalade": 36,
+   "apaisement": 3,
+   "ton": 0.54,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Three oil tankers hit mines, Qatari LNG carrier damaged, and Iran seizes two fuel-smuggling vessels - Tehran Times",
+     "source": "Tehran Times",
+     "date": "Tue, 29 Dec 2026 17:18:07 GMT"
+    },
     {
      "titre": "The year in crude flows: trends for Hormuz, China and Yanbu - Lloyd's List",
      "source": "Lloyd's List",
@@ -27,11 +32,6 @@
      "titre": "Hormuz Tensions Keep Brent Above $90 Into Year-End - Crude Oil Prices Today | OilPrice.com",
      "source": "Crude Oil Prices Today | OilPrice.com",
      "date": "Tue, 29 Dec 2026 16:15:00 GMT"
-    },
-    {
-     "titre": "Strait Of Hormuz Mine Claims Rattle Oil: What's Going On With Chevron, Carnival? - Benzinga",
-     "source": "Benzinga",
-     "date": "Tue, 29 Dec 2026 16:02:12 GMT"
     }
    ],
    "source": "Google News"
@@ -39,19 +39,19 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.86,
+   "pic_couverture": 0.77,
    "reference": "7 j",
-   "titres_6h": 10,
-   "titres_24h": 62,
+   "titres_6h": 9,
+   "titres_24h": 63,
    "escalade": 11,
    "apaisement": 0,
-   "ton": 0.31,
+   "ton": 0.29,
    "sens_probable": 0,
    "titres": [
     {
      "titre": "Gold prices have fallen 17% this year. Here's why. - ABC News - Breaking News, Latest News and Videos",
      "source": "ABC News - Breaking News, Latest News and Videos",
-     "date": "Tue, 29 Dec 2026 17:21:08 GMT"
+     "date": "Tue, 29 Dec 2026 17:26:15 GMT"
     },
     {
      "titre": "2027 Reversal of Fortune Potentially in Store for Gold & GDMN - ETF Database",
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.47,
+   "pic_couverture": 1.59,
    "reference": "7 j",
-   "titres_6h": 52,
+   "titres_6h": 56,
    "titres_24h": 88,
    "escalade": 53,
-   "apaisement": 11,
+   "apaisement": 10,
    "ton": 0.54,
    "sens_probable": 0,
    "titres": [
     {
+     "titre": "Burundi Appeals to Ukraine to Protect Citizens Tricked Into Fighting for Russia - UNITED24 Media",
+     "source": "UNITED24 Media",
+     "date": "Tue, 29 Dec 2026 17:36:21 GMT"
+    },
+    {
+     "titre": "The Guardian view on Russia: an insecure Putin will rely more on provocation | Editorial - The Guardian",
+     "source": "The Guardian",
+     "date": "Tue, 29 Dec 2026 17:35:00 GMT"
+    },
+    {
+     "titre": "Ukraine Warns US Strikes on Cuba Could Divert Global Attention From Russia’s War - Kyiv Post",
+     "source": "Kyiv Post",
+     "date": "Tue, 29 Dec 2026 17:34:08 GMT"
+    },
+    {
      "titre": "Opinion | Pressuring Putin is the only path to peace in Ukraine - The Washington Post",
      "source": "The Washington Post",
      "date": "Tue, 29 Dec 2026 17:18:20 GMT"
-    },
-    {
-     "titre": "In Russia, U.S. strikes on Cuba quickly become talking point for the Ukraine war - The Washington Post",
-     "source": "The Washington Post",
-     "date": "Tue, 29 Dec 2026 17:16:32 GMT"
-    },
-    {
-     "titre": "Putin has no intention of ending war in next 2 years, Ukraine's drone forces commander says - The Kyiv Independent",
-     "source": "The Kyiv Independent",
-     "date": "Tue, 29 Dec 2026 17:12:52 GMT"
-    },
-    {
-     "titre": "Ukrainian POWs Begin Receiving Food and Warm Clothing Under Humanitarian Deal With Russia - UNITED24 Media",
-     "source": "UNITED24 Media",
-     "date": "Tue, 29 Dec 2026 17:12:07 GMT"
     }
    ],
    "source": "Google News"
@@ -109,15 +109,20 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.82,
+   "pic_couverture": 0.9,
    "reference": "7 j",
-   "titres_6h": 10,
+   "titres_6h": 11,
    "titres_24h": 59,
-   "escalade": 10,
+   "escalade": 11,
    "apaisement": 3,
-   "ton": 0.28,
+   "ton": 0.3,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Ukraine Warns US Strikes on Cuba Could Divert Global Attention From Russia’s War - Kyiv Post",
+     "source": "Kyiv Post",
+     "date": "Tue, 29 Dec 2026 17:34:08 GMT"
+    },
     {
      "titre": "Russia Offers to Broker Cuba-US Peace at UN While Calling the Strike Illegal - The Eastern Herald",
      "source": "The Eastern Herald",
@@ -132,11 +137,6 @@
      "titre": "Russia's Nuclear Battlecruiser Returns As US-Cuba Crisis Reignites Cold War Tensions - The Times of India",
      "source": "The Times of India",
      "date": "Tue, 29 Dec 2026 17:01:00 GMT"
-    },
-    {
-     "titre": "Ukraine Refrains From Faulting U.S. Strikes on Havana, Reminds Cuba of Its Support for Russia - Latin Times",
-     "source": "Latin Times",
-     "date": "Tue, 29 Dec 2026 15:52:06 GMT"
     }
    ],
    "source": "Google News"
@@ -144,34 +144,34 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "élevé",
-   "pic_couverture": 1.93,
+   "pic_couverture": 2.09,
    "reference": "7 j",
-   "titres_6h": 40,
+   "titres_6h": 43,
    "titres_24h": 98,
-   "escalade": 15,
+   "escalade": 16,
    "apaisement": 1,
-   "ton": 0.2,
-   "sens_probable": 0,
+   "ton": 0.21,
+   "sens_probable": -1,
    "titres": [
+    {
+     "titre": "Beijing expands its cryptocurrency ban - Root-Nation.com",
+     "source": "Root-Nation.com",
+     "date": "Tue, 29 Dec 2026 17:45:07 GMT"
+    },
+    {
+     "titre": "Binance Announces Additional 10% APR for ETF Subscriptions - Cryptonews.net",
+     "source": "Cryptonews.net",
+     "date": "Tue, 29 Dec 2026 17:44:13 GMT"
+    },
+    {
+     "titre": "Parliamentary Panel Seeks Crypto Investor Protections but Advises Against Full Regulation for Now - The Policy Edge",
+     "source": "The Policy Edge",
+     "date": "Tue, 29 Dec 2026 17:35:45 GMT"
+    },
     {
      "titre": "The SEC's Proposed Crypto Regulations Cite a \"Study\" by Two Nonexistent Authors With Fraudulent Academic Credentials - Futurism",
      "source": "Futurism",
      "date": "Tue, 29 Dec 2026 17:21:35 GMT"
-    },
-    {
-     "titre": "Cannabis and Crypto Funds Dominate 2026’s Worst Performing Stock ETFs - AdvisorHub",
-     "source": "AdvisorHub",
-     "date": "Tue, 29 Dec 2026 17:19:24 GMT"
-    },
-    {
-     "titre": "U.S. Spot Bitcoin ETFs Draw $449 Million Over 3 Sessions as Inflows Concentrate in BlackRock, Fidelity - bloomingbit",
-     "source": "bloomingbit",
-     "date": "Tue, 29 Dec 2026 16:46:05 GMT"
-    },
-    {
-     "titre": "Coinbase Hack and BTIG Price Target Cut Land as Crypto Theft Hits Record $10 Billion - Benzinga",
-     "source": "Benzinga",
-     "date": "Tue, 29 Dec 2026 16:44:34 GMT"
     }
    ],
    "source": "Google News"
@@ -179,34 +179,34 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.76,
+   "pic_couverture": 0.69,
    "reference": "7 j",
-   "titres_6h": 11,
+   "titres_6h": 10,
    "titres_24h": 60,
-   "escalade": 25,
+   "escalade": 23,
    "apaisement": 1,
-   "ton": 0.8,
+   "ton": 0.79,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "China Shifts Car Manufacturing to Spain to Evade European Tariffs - صحيفة مال",
+     "source": "صحيفة مال",
+     "date": "Tue, 29 Dec 2026 16:46:39 GMT"
+    },
     {
      "titre": "Beijing to cut import tariffs on 966 key items - The Manila Times",
      "source": "The Manila Times",
      "date": "Tue, 29 Dec 2026 16:01:00 GMT"
     },
     {
+     "titre": "Chip Curbs “Will Trigger a Trade War,” per Brad Gerstner. Nvidia Loses Twice if He’s Right - TIKR.com",
+     "source": "TIKR.com",
+     "date": "Tue, 29 Dec 2026 15:00:00 GMT"
+    },
+    {
      "titre": "U.S. Should Avoid Escalation in the South China Sea and Keep Coast Guard Focused at Home - SSBCrack",
      "source": "SSBCrack",
      "date": "Tue, 29 Dec 2026 14:45:15 GMT"
-    },
-    {
-     "titre": "Australian PM Anthony Albanese criticizes United States' \"military escalation in Cuba,\" says \"we don't want to see another war\" - Soap Central",
-     "source": "Soap Central",
-     "date": "Tue, 29 Dec 2026 14:26:39 GMT"
-    },
-    {
-     "titre": "China to retain lower import tariffs on flaxseed, sunflower seed and oilseed meals in 2027 - УкрАгроКонсалт",
-     "source": "УкрАгроКонсалт",
-     "date": "Tue, 29 Dec 2026 14:07:46 GMT"
     }
    ],
    "source": "Google News"
@@ -214,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797961887786,
-    "c6": 17
-   },
    {
     "t": 1797964580710,
     "c6": 16
@@ -1165,13 +1161,13 @@
    {
     "t": 1798565197053,
     "c6": 21
+   },
+   {
+    "t": 1798566745973,
+    "c6": 20
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797961887786,
-    "c6": 8
-   },
    {
     "t": 1797964580710,
     "c6": 6
@@ -2119,13 +2115,13 @@
    {
     "t": 1798565197053,
     "c6": 10
+   },
+   {
+    "t": 1798566745973,
+    "c6": 9
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797961887786,
-    "c6": 50
-   },
    {
     "t": 1797964580710,
     "c6": 50
@@ -3073,13 +3069,13 @@
    {
     "t": 1798565197053,
     "c6": 52
+   },
+   {
+    "t": 1798566745973,
+    "c6": 56
    }
   ],
   "GER40": [
-   {
-    "t": 1797961887786,
-    "c6": 17
-   },
    {
     "t": 1797964580710,
     "c6": 16
@@ -4027,13 +4023,13 @@
    {
     "t": 1798565197053,
     "c6": 10
+   },
+   {
+    "t": 1798566745973,
+    "c6": 11
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797961887786,
-    "c6": 43
-   },
    {
     "t": 1797964580710,
     "c6": 0
@@ -4981,13 +4977,13 @@
    {
     "t": 1798565197053,
     "c6": 40
+   },
+   {
+    "t": 1798566745973,
+    "c6": 43
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797961887786,
-    "c6": 15
-   },
    {
     "t": 1797964580710,
     "c6": 11
@@ -5935,6 +5931,10 @@
    {
     "t": 1798565197053,
     "c6": 11
+   },
+   {
+    "t": 1798566745973,
+    "c6": 10
    }
   ]
  }
