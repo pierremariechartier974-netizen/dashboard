@@ -1,18 +1,39 @@
 {
- "le": 1798529513222,
+ "le": 1798532199174,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
-   "niveau": "normal",
-   "pic_couverture": 0.0,
+   "niveau": "élevé",
+   "pic_couverture": 2.1,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
-   "sens_probable": 0,
-   "titres": [],
+   "titres_6h": 31,
+   "titres_24h": 95,
+   "escalade": 27,
+   "apaisement": 4,
+   "ton": 0.5,
+   "sens_probable": 1,
+   "titres": [
+    {
+     "titre": "A military menace or a ‘garage experiment’? Experts question US claims about Cuban drones - ABC News - Breaking News, Latest News and Videos",
+     "source": "ABC News - Breaking News, Latest News and Videos",
+     "date": "Tue, 29 Dec 2026 07:43:55 GMT"
+    },
+    {
+     "titre": "Nakilat LNG carrier Bu Samra hit by multiple unidentified objects in Strait of Hormuz - Oil & Gas Middle East",
+     "source": "Oil & Gas Middle East",
+     "date": "Tue, 29 Dec 2026 07:41:18 GMT"
+    },
+    {
+     "titre": "Iran Claims Three Oil Tankers Struck Mines In Strait Of Hormuz - Mena FN",
+     "source": "Mena FN",
+     "date": "Tue, 29 Dec 2026 07:36:40 GMT"
+    },
+    {
+     "titre": "Oil prices rise as Hormuz tanker attacks revive supply concerns - Reuters",
+     "source": "Reuters",
+     "date": "Tue, 29 Dec 2026 07:27:30 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "XAUUSD": {
@@ -21,21 +42,21 @@
    "pic_couverture": 1.23,
    "reference": "7 j",
    "titres_6h": 14,
-   "titres_24h": 59,
-   "escalade": 13,
+   "titres_24h": 58,
+   "escalade": 11,
    "apaisement": 0,
-   "ton": 0.54,
+   "ton": 0.5,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Dec. 28 Business Update - The Alabama News Wire",
+     "source": "The Alabama News Wire",
+     "date": "Tue, 29 Dec 2026 07:58:00 GMT"
+    },
     {
      "titre": "Egypt's record of Gold Mining Strikes and Its Backing of Sudan's Accusations against Ethiopia - horn review",
      "source": "horn review",
      "date": "Tue, 29 Dec 2026 07:09:41 GMT"
-    },
-    {
-     "titre": "‘Powerful’ World War Two film is ‘as good as Schindler’s List’ on Netflix now - Wales Online",
-     "source": "Wales Online",
-     "date": "Tue, 29 Dec 2026 07:00:00 GMT"
     },
     {
      "titre": "Gold vs silver price prediction 2027: Which precious metal to buy for higher returns? Rate forecast by experts - Livemint",
@@ -56,31 +77,31 @@
    "pic_couverture": 0.49,
    "reference": "7 j",
    "titres_6h": 18,
-   "titres_24h": 92,
-   "escalade": 30,
-   "apaisement": 6,
-   "ton": 0.62,
+   "titres_24h": 93,
+   "escalade": 23,
+   "apaisement": 4,
+   "ton": 0.56,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Russia Forcibly Displaces Around 33 Ukrainian Civilians From Occupied Kinburn Spit - UNITED24 Media",
+     "source": "UNITED24 Media",
+     "date": "Tue, 29 Dec 2026 08:06:58 GMT"
+    },
+    {
+     "titre": "What Russia lost elsewhere, it wants from Europe - EUobserver",
+     "source": "EUobserver",
+     "date": "Tue, 29 Dec 2026 08:00:39 GMT"
+    },
+    {
+     "titre": "Daily Update: Russia Loses 1,614 Troops, 11 Artillery Systems and 446 Drones in One Day - UNITED24 Media",
+     "source": "UNITED24 Media",
+     "date": "Tue, 29 Dec 2026 07:33:05 GMT"
+    },
     {
      "titre": "1770 Days of russia-Ukraine War – russian Casualties in Ukraine - Defense Express",
      "source": "Defense Express",
      "date": "Tue, 29 Dec 2026 07:24:47 GMT"
-    },
-    {
-     "titre": "General Staff: Russia has lost 1,711,000 troops in Ukraine since Feb. 24, 2022 - The Kyiv Independent",
-     "source": "The Kyiv Independent",
-     "date": "Tue, 29 Dec 2026 07:22:56 GMT"
-    },
-    {
-     "titre": "We asked military experts what to expect from Russia's war in Ukraine in 2027 — here is their outlook - The Kyiv Independent",
-     "source": "The Kyiv Independent",
-     "date": "Tue, 29 Dec 2026 07:18:16 GMT"
-    },
-    {
-     "titre": "Burundi Complains to Russia Over Recruitment for Ukraine War - Bloomberg.com",
-     "source": "Bloomberg.com",
-     "date": "Tue, 29 Dec 2026 07:12:00 GMT"
     }
    ],
    "source": "Google News"
@@ -88,115 +109,48 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.55,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 7,
-   "titres_24h": 51,
-   "escalade": 9,
-   "apaisement": 1,
-   "ton": 0.44,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Energy importers spent an additional $680B in 2026, with the US and Russia emerging as the biggest beneficiaries. - Ukraine Business News",
-     "source": "Ukraine Business News",
-     "date": "Tue, 29 Dec 2026 06:45:53 GMT"
-    },
-    {
-     "titre": "Slovak PM Fico meets Putin in Kremlin, calls for more ceasefires in Ukraine - Howl.Link",
-     "source": "Howl.Link",
-     "date": "Tue, 29 Dec 2026 05:44:56 GMT"
-    },
-    {
-     "titre": "Russian Deputy Prime Minister: EU 'acting suicidally on energy', Moscow ready to activate Plan B. - Vietnam.vn",
-     "source": "Vietnam.vn",
-     "date": "Tue, 29 Dec 2026 05:39:42 GMT"
-    },
-    {
-     "titre": "Putin will 'weaponise' cost of living crisis & make UK food prices soar - The Irish Sun",
-     "source": "The Irish Sun",
-     "date": "Tue, 29 Dec 2026 05:01:02 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.02,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 22,
-   "titres_24h": 98,
-   "escalade": 9,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
    "apaisement": 0,
-   "ton": 0.2,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "North Korea stole a record $6.95 billion in crypto in 2026; this one hack accounted for over 90% - Moneycontrol.com",
-     "source": "Moneycontrol.com",
-     "date": "Tue, 29 Dec 2026 07:14:06 GMT"
-    },
-    {
-     "titre": "Bitcoin ETF inflows reach nearly $450 million in three days - Traders Union",
-     "source": "Traders Union",
-     "date": "Tue, 29 Dec 2026 07:08:07 GMT"
-    },
-    {
-     "titre": "Bitcoin Lost Nearly Half Its Value This Year — Why Are Most ETF Investors Still Holding On? - TradingView",
-     "source": "TradingView",
-     "date": "Tue, 29 Dec 2026 06:41:00 GMT"
-    },
-    {
-     "titre": "U.S. spot Bitcoin ETFs drew $147.8 million on M... - Pluang",
-     "source": "Pluang",
-     "date": "Tue, 29 Dec 2026 06:37:47 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.75,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 11,
-   "titres_24h": 58,
-   "escalade": 18,
-   "apaisement": 2,
-   "ton": 0.73,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "China to Cut Tariffs on 936 Goods in Major 2027 Trade Shift - Mena FN",
-     "source": "Mena FN",
-     "date": "Tue, 29 Dec 2026 06:36:59 GMT"
-    },
-    {
-     "titre": "China to Adjust Tariffs on Certain Goods, Aluminum From Jan 1, 2027 - Shanghai Metals Market",
-     "source": "Shanghai Metals Market",
-     "date": "Tue, 29 Dec 2026 06:34:00 GMT"
-    },
-    {
-     "titre": "China Sets Interim Import Tariffs for 936 Goods in 2027 - TOKENPOST",
-     "source": "TOKENPOST",
-     "date": "Tue, 29 Dec 2026 05:48:52 GMT"
-    },
-    {
-     "titre": "India Exports 2026: Navigating Tariffs, West Asia Crisis & Growth - Mathrubhumi English",
-     "source": "Mathrubhumi English",
-     "date": "Tue, 29 Dec 2026 05:43:05 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   }
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797925285403,
-    "c6": 14
-   },
    {
     "t": 1797928000718,
     "c6": 19
@@ -1144,13 +1098,13 @@
    {
     "t": 1798529513222,
     "c6": 0
+   },
+   {
+    "t": 1798532199174,
+    "c6": 31
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797925285403,
-    "c6": 4
-   },
    {
     "t": 1797928000718,
     "c6": 6
@@ -2098,13 +2052,13 @@
    {
     "t": 1798529513222,
     "c6": 14
+   },
+   {
+    "t": 1798532199174,
+    "c6": 14
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797925285403,
-    "c6": 20
-   },
    {
     "t": 1797928000718,
     "c6": 27
@@ -3052,13 +3006,13 @@
    {
     "t": 1798529513222,
     "c6": 18
+   },
+   {
+    "t": 1798532199174,
+    "c6": 18
    }
   ],
   "GER40": [
-   {
-    "t": 1797925285403,
-    "c6": 8
-   },
    {
     "t": 1797928000718,
     "c6": 8
@@ -4006,13 +3960,13 @@
    {
     "t": 1798529513222,
     "c6": 7
+   },
+   {
+    "t": 1798532199174,
+    "c6": 0
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797925285403,
-    "c6": 21
-   },
    {
     "t": 1797928000718,
     "c6": 24
@@ -4960,13 +4914,13 @@
    {
     "t": 1798529513222,
     "c6": 22
+   },
+   {
+    "t": 1798532199174,
+    "c6": 0
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797925285403,
-    "c6": 6
-   },
    {
     "t": 1797928000718,
     "c6": 11
@@ -5914,6 +5868,10 @@
    {
     "t": 1798529513222,
     "c6": 11
+   },
+   {
+    "t": 1798532199174,
+    "c6": 0
    }
   ]
  }
