@@ -1,18 +1,23 @@
 {
- "le": 1798537592230,
+ "le": 1798538215068,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "élevé",
-   "pic_couverture": 2.37,
+   "pic_couverture": 2.3,
    "reference": "7 j",
-   "titres_6h": 35,
-   "titres_24h": 94,
-   "escalade": 37,
-   "apaisement": 4,
-   "ton": 0.58,
+   "titres_6h": 34,
+   "titres_24h": 95,
+   "escalade": 36,
+   "apaisement": 5,
+   "ton": 0.55,
    "sens_probable": 1,
    "titres": [
+    {
+     "titre": "Iraq expands oil exports through Syria to bypass Strait of Hormuz - Traders Union",
+     "source": "Traders Union",
+     "date": "Tue, 29 Dec 2026 09:07:18 GMT"
+    },
     {
      "titre": "Araghchi: Iran Ready To Help Resolve Iraq Disputes, Calls US 'Rogue' Over Cuba Strike - Kurdistan24",
      "source": "Kurdistan24",
@@ -27,11 +32,6 @@
      "titre": "You can’t blockade the sun - Canary Media",
      "source": "Canary Media",
      "date": "Tue, 29 Dec 2026 08:30:00 GMT"
-    },
-    {
-     "titre": "Trump claims oil exports as justification to attack Cuba - Hamro Patro",
-     "source": "Hamro Patro",
-     "date": "Tue, 29 Dec 2026 08:24:04 GMT"
     }
    ],
    "source": "Google News"
@@ -39,13 +39,13 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.49,
+   "pic_couverture": 1.14,
    "reference": "7 j",
-   "titres_6h": 17,
-   "titres_24h": 58,
+   "titres_6h": 13,
+   "titres_24h": 62,
    "escalade": 12,
    "apaisement": 0,
-   "ton": 0.44,
+   "ton": 0.52,
    "sens_probable": 0,
    "titres": [
     {
@@ -54,19 +54,19 @@
      "date": "Tue, 29 Dec 2026 09:18:48 GMT"
     },
     {
-     "titre": "Dubai Gold Prices Plunge 32% Since Iran War Began; What's Driving the Fall? | Firstpost Live | 4K - Firstpost",
-     "source": "Firstpost",
-     "date": "Tue, 29 Dec 2026 08:23:32 GMT"
-    },
-    {
-     "titre": "Gold price declines in line with equities after US strike on Cuba - Mining.com",
-     "source": "Mining.com",
-     "date": "Tue, 29 Dec 2026 08:03:45 GMT"
+     "titre": "Govt set to announce 22% cut in industrial power tariffs on Dec 29, unveil industrial policy on Dec 30 - Investify",
+     "source": "Investify",
+     "date": "Tue, 29 Dec 2026 08:18:42 GMT"
     },
     {
      "titre": "Dec. 28 Business Update - The Alabama News Wire",
      "source": "The Alabama News Wire",
      "date": "Tue, 29 Dec 2026 07:58:00 GMT"
+    },
+    {
+     "titre": "NAS100 Outlook: AI Policy and Geopolitical Tensions Weigh on Wall Street - VT Markets",
+     "source": "VT Markets",
+     "date": "Tue, 29 Dec 2026 07:41:58 GMT"
     }
    ],
    "source": "Google News"
@@ -74,19 +74,24 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.79,
+   "pic_couverture": 0.84,
    "reference": "7 j",
-   "titres_6h": 29,
-   "titres_24h": 92,
-   "escalade": 28,
-   "apaisement": 7,
-   "ton": 0.55,
+   "titres_6h": 31,
+   "titres_24h": 93,
+   "escalade": 31,
+   "apaisement": 6,
+   "ton": 0.64,
    "sens_probable": 0,
    "titres": [
     {
      "titre": "Chinese Carmakers Skirt EU Tariffs By Making Electric Vehicles in Spain | The Wall Street Journal - newspaper - Magzter",
      "source": "Magzter",
      "date": "Tue, 29 Dec 2026 09:45:12 GMT"
+    },
+    {
+     "titre": "Drones Over the Desert: Has the Russia–Ukraine War Deepened Mali's Crisis? - Modern Ghana",
+     "source": "Modern Ghana",
+     "date": "Tue, 29 Dec 2026 09:42:00 GMT"
     },
     {
      "titre": "Drones Fuel Russia’s War of Terror on Ukraine’s Cities, Schools, Shopping Malls and Power Grid in 2026 - Kyiv Post",
@@ -97,11 +102,6 @@
      "titre": "Two Jet-Powered Russian Geran Drones Flew Fast and Low—One Ukrainian Soldier Downed Both - UNITED24 Media",
      "source": "UNITED24 Media",
      "date": "Tue, 29 Dec 2026 09:33:23 GMT"
-    },
-    {
-     "titre": "Russia and Ukraine set to swap 700 POWs as Kyiv braces for a major missile strike - AP News",
-     "source": "AP News",
-     "date": "Tue, 29 Dec 2026 09:28:00 GMT"
     }
    ],
    "source": "Google News"
@@ -109,15 +109,20 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.71,
+   "pic_couverture": 0.86,
    "reference": "7 j",
-   "titres_6h": 9,
-   "titres_24h": 52,
-   "escalade": 13,
+   "titres_6h": 11,
+   "titres_24h": 51,
+   "escalade": 14,
    "apaisement": 2,
-   "ton": 0.58,
+   "ton": 0.57,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Drones Over the Desert: Has the Russia–Ukraine War Deepened Mali's Crisis? - Modern Ghana",
+     "source": "Modern Ghana",
+     "date": "Tue, 29 Dec 2026 09:42:00 GMT"
+    },
     {
      "titre": "Will a ceasefire fail to end the war? Notable forecast for 2027 – EXCLUSIVE - TodayPress.tv",
      "source": "TodayPress.tv",
@@ -132,11 +137,6 @@
      "titre": "Ukraine: Nine regions hit by partial power outages amid strikes - Breakingthenews.net",
      "source": "Breakingthenews.net",
      "date": "Tue, 29 Dec 2026 09:00:00 GMT"
-    },
-    {
-     "titre": "Russian strikes leave nine Ukrainian regions without power as winter energy crisis deepens - Business Upturn",
-     "source": "Business Upturn",
-     "date": "Tue, 29 Dec 2026 08:53:16 GMT"
     }
    ],
    "source": "Google News"
@@ -144,9 +144,9 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.44,
+   "pic_couverture": 1.54,
    "reference": "7 j",
-   "titres_6h": 31,
+   "titres_6h": 33,
    "titres_24h": 98,
    "escalade": 10,
    "apaisement": 0,
@@ -154,9 +154,9 @@
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Bitcoin slips below $49,000 as weak spot demand, ETF outflows weigh - Investing.com Australia",
-     "source": "Investing.com Australia",
-     "date": "Tue, 29 Dec 2026 09:31:36 GMT"
+     "titre": "North Korea stole $6.9 billion in crypto, Seoul says - Dawan Africa",
+     "source": "Dawan Africa",
+     "date": "Tue, 29 Dec 2026 09:48:02 GMT"
     },
     {
      "titre": "Bitcoin ETF Inflows Hit $449 Million in Three Days, but BTC Price Stalls - Coinpaper",
@@ -179,34 +179,34 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.81,
+   "pic_couverture": 1.15,
    "reference": "7 j",
-   "titres_6h": 12,
-   "titres_24h": 60,
-   "escalade": 24,
+   "titres_6h": 17,
+   "titres_24h": 64,
+   "escalade": 29,
    "apaisement": 1,
    "ton": 0.85,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Australia Rejects Trump’s Military Action Against Cuba, Calls For Diplomacy - Arise News",
+     "source": "Arise News",
+     "date": "Tue, 29 Dec 2026 09:55:42 GMT"
+    },
     {
      "titre": "China opposes US attacks on Cuba | GMA News\n\nWATCH: Foreign Minister Wang Yi said on Tuesday, Dec. 29, that China opposed the United States' attacks against Cuba and condemned its violations of international law.\n\nThe statement came after U.S. warplanes bombed military facilities in Havana, Cuba, earlier today to destroy the country's drones and other weapons, as they appeared to be a \"direct threat\" to the U.S., per President Donald Trump.\n\nCourtesy: Reuters\n\nVisit gmanetwork.com/news for more updates. - Facebook",
      "source": "Facebook",
      "date": "Tue, 29 Dec 2026 09:26:40 GMT"
     },
     {
+     "titre": "Australia opposes US strikes on Cuba - www.mojkraj.hr",
+     "source": "www.mojkraj.hr",
+     "date": "Tue, 29 Dec 2026 09:10:07 GMT"
+    },
+    {
      "titre": "China to adjust import tariff rates, tariff lines from 2027 - 巴士的報",
      "source": "巴士的報",
      "date": "Tue, 29 Dec 2026 08:48:10 GMT"
-    },
-    {
-     "titre": "China urges U.S. to halt military operations against Cuba, warns against escalation - ABS-CBN",
-     "source": "ABS-CBN",
-     "date": "Tue, 29 Dec 2026 08:35:51 GMT"
-    },
-    {
-     "titre": "China to Cut Import Tariffs on 936 Product Categories from January 1, 2027; Indian Pharma, Chemical and Clean Energy Exporters May Gain Opportunities - Juris Hour",
-     "source": "Juris Hour",
-     "date": "Tue, 29 Dec 2026 08:21:58 GMT"
     }
    ],
    "source": "Google News"
@@ -214,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797933393904,
-    "c6": 18
-   },
    {
     "t": 1797936094398,
     "c6": 16
@@ -1165,13 +1161,13 @@
    {
     "t": 1798537592230,
     "c6": 35
+   },
+   {
+    "t": 1798538215068,
+    "c6": 34
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797933393904,
-    "c6": 7
-   },
    {
     "t": 1797936094398,
     "c6": 6
@@ -2119,13 +2115,13 @@
    {
     "t": 1798537592230,
     "c6": 17
+   },
+   {
+    "t": 1798538215068,
+    "c6": 13
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797933393904,
-    "c6": 38
-   },
    {
     "t": 1797936094398,
     "c6": 43
@@ -3073,13 +3069,13 @@
    {
     "t": 1798537592230,
     "c6": 29
+   },
+   {
+    "t": 1798538215068,
+    "c6": 31
    }
   ],
   "GER40": [
-   {
-    "t": 1797933393904,
-    "c6": 12
-   },
    {
     "t": 1797936094398,
     "c6": 16
@@ -4027,13 +4023,13 @@
    {
     "t": 1798537592230,
     "c6": 9
+   },
+   {
+    "t": 1798538215068,
+    "c6": 11
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797933393904,
-    "c6": 31
-   },
    {
     "t": 1797936094398,
     "c6": 33
@@ -4981,13 +4977,13 @@
    {
     "t": 1798537592230,
     "c6": 31
+   },
+   {
+    "t": 1798538215068,
+    "c6": 33
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797933393904,
-    "c6": 14
-   },
    {
     "t": 1797936094398,
     "c6": 14
@@ -5935,6 +5931,10 @@
    {
     "t": 1798537592230,
     "c6": 12
+   },
+   {
+    "t": 1798538215068,
+    "c6": 17
    }
   ]
  }
