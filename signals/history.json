@@ -6528,7 +6528,7 @@
   "cle": "XAUUSD|1|3568.78",
   "t": 1798468670197,
   "type": "ZONE",
-  "statut": "ouvert",
+  "statut": "clos",
   "etapes": 2,
   "source": "ordre limite (bord de zone)",
   "limite": true,
@@ -6677,7 +6677,10 @@
   ],
   "stop_courant": 3600.7,
   "nouveau_stop": 3600.7,
-  "tp1_annonce": true
+  "tp1_annonce": true,
+  "issue": "stop suiveur après la cible 1",
+  "r": 1.25,
+  "clos_le": 1798540226212
  },
  {
   "cle": "XAUUSD|1|3568.80",
