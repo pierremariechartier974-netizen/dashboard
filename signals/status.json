@@ -1,11 +1,11 @@
 {
- "le": 1798530925191,
- "fenetre": "session asiatique",
+ "le": 1798531224990,
+ "fenetre": "kill zone de Londres",
  "setups": true,
  "actifs": {
   "XAUUSD": "aucune demand touchée ; obstacle majeur avant 2R",
   "EURUSD": "demand Asie touchée, CHoCH M5 pas encore validé ; aucune supply touchée",
-  "GER40": "aucune demand touchée ; supply H1 touchée, CHoCH M5 pas encore validé",
+  "GER40": "aucune demand touchée ; CHoCH effacé",
   "BTCUSD": "demand H4 touchée, CHoCH M5 pas encore validé ; CHoCH M5 trop ancien (plus de 30 min)",
   "USOIL": "aucune demand touchée ; CHoCH M5 trop ancien (plus de 30 min)"
  },
@@ -35,7 +35,7 @@
   },
   "XAUUSD": {
    "source": "Alpine (recalées sur Capital.com)",
-   "ecart": 0.11
+   "ecart": 0.1
   }
  },
  "stats": {
