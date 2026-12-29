@@ -319,6 +319,11 @@ function ideal0() { return null; }
           const fvg5 = c1.pb || c1.conf || B5.some((b, i) => i >= 2 && (dir > 0 ? B5[i - 2].h < b.l : B5[i - 2].l > b.h)); /* rejet M15 + pullback : pas d'exigence de FVG M5 (étude 12 mois) */
           if (!fvg5) { if (!attFvg) { attFvg = true; console.error('[veille] CHoCH M1 sans FVG M5 : attente'); } continue; }
         }
+        /* 29/12 (Pierre, backtest 2 ans EUR/USD : +30R → +63R, positif les deux années) : stop minimum en pips (risque en $ inchangé, lot réduit) ;
+           l'obstacle avant 2R est ensuite vérifié avec ce nouveau stop */
+        { const B = ((JSON.parse(fs.readFileSync('execution.json', 'utf8')).stop_bornes_pips || {})[S.symbole] || {}).principal;
+          if (B) { const pip = S.symbole.endsWith('JPY') ? 0.01 : 0.0001, d0 = Math.abs(e - sl) / pip, d1 = Math.min(B[1] ?? Infinity, Math.max(B[0] ?? 0, d0));
+            if (Math.abs(d1 - d0) > 0.05) { console.error(`[veille] stop ${d0.toFixed(1)} pips ramené à ${d1.toFixed(1)} pips (règle du 29/12)`); noteLiq = (noteLiq ? noteLiq + ' · ' : '') + `stop ${d0 < d1 ? 'élargi' : 'réduit'} à ${d1.toFixed(0)} pips (au lieu de ${d0.toFixed(1)}), même risque en $`; sl = e - dir * d1 * pip; } } }
         e = +e.toFixed(d); sl = +sl.toFixed(d);
         const COMPTES = [{ nom: 'Alpine 5 000 $', cap: 5000 }];
         let AUTO = false; try { const C = JSON.parse(fs.readFileSync('execution.json', 'utf8')); AUTO = !!C.actif && (C.actifs_autorises || []).includes(S.symbole); } catch (err) { }

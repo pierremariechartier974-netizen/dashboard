@@ -52,7 +52,7 @@ async function examiner(Z, now) {
   if (now > (Z.fin_veille || Z.t + 6 * 36e5)) return fini('fin de la fenêtre sans contact');
   if (!(C.actifs || []).includes(sym)) return fini('actif non suivi par le module');
   const mk = await CAP.marche(Z.epic), px = dir > 0 ? mk.offer : mk.bid, mid = (mk.bid + mk.offer) / 2;
-  const sl = dir > 0 ? lo - 0.1 * w : hi + 0.1 * w;
+  let sl = dir > 0 ? lo - 0.1 * w : hi + 0.1 * w;
   if (dir > 0 ? mid <= sl : mid >= sl) return fini('zone traversée (au-delà du stop) avant l\'entrée');
   const contact = dir > 0 ? mid <= hi : mid >= lo; if (!contact) return null; /* pas encore touchée : on attend */
   /* filtres au moment du contact (comme le backtest : un contact refusé ne se rattrape pas) */
@@ -72,6 +72,9 @@ async function examiner(Z, now) {
   if ((perdu + ouvert + risque) / acc.solde * 100 > (C.perte_max_jour_pct || 2.5)) return fini(`limite du jour (${(perdu / acc.solde * 100).toFixed(1)} % perdus, ${ouvert.toFixed(0)} $ en risque)`);
   if (ETAT.ouverts.length >= (C.max_ouverts || 6)) return null; /* on attend qu'une place se libère */
   /* cibles : obstacles au-delà de 2R (zones opposées, liquidité, murs gamma) ; sinon extensions 3R et 5R */
+  /* 29/12 (Pierre, backtest 2 ans EUR/USD : +61R → +76R, positif les deux années) : stop ramené entre 10 et 20 pips depuis le prix d'entrée (risque en $ inchangé) */
+  { const B = ((CONF_ALL.stop_bornes_pips || {})[sym] || {}).limite; if (B) { const pip = sym.endsWith('JPY') ? 0.01 : 0.0001, d0 = Math.abs(px - sl) / pip, d1 = Math.min(B[1] ?? Infinity, Math.max(B[0] ?? 0, d0));
+    if (Math.abs(d1 - d0) > 0.05) { console.log(`[limite] ${sym} : stop ${d0.toFixed(1)} pips ramené à ${d1.toFixed(1)} pips (règle du 29/12)`); sl = px - dir * d1 * pip; } } }
   let R = Math.abs(px - sl);
   const cibles = () => { const L = (Z.obstacles || []).map(o => o.p).filter(p => (p - px) * dir >= 2 * R).sort((a, b) => dir * (a - b)).filter((p, i, a) => i === 0 || Math.abs(p - a[i - 1]) > 0.25 * R); return L.length ? L.slice(0, 6) : [3, 5].map(k => px + dir * k * R); };
   const T0 = await CAP.taille(Z.epic, risque, 1, 1), fx = T0.devise === 'EUR' && acc.devise === 'USD' ? (Z.eurusd || 1.08) : 1;
