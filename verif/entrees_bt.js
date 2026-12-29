@@ -116,7 +116,10 @@ for (const [sym, X] of Object.entries(D.symboles)) {
         let e = tr.contact ? (m1[k - 1] ? (dir > 0 ? Math.min(tr.ext, m1[k - 1].c) : Math.max(tr.ext, m1[k - 1].c)) : tr.ext) : m1[k].c, ke = k;
         if (pct != null) { const lim = tr.ext + (e - tr.ext) * pct; ke = -1; for (let q = k + 1; q < Math.min(m1.length, k + 61); q++) { if (dir > 0 ? m1[q].c < slX : m1[q].c > slX) break; if (dir > 0 ? m1[q].l <= lim : m1[q].h >= lim) { ke = q; break; } } if (ke < 0) continue; e = lim; }
         /* 29/12 (Pierre) : STOPS_PIPS="10,15" → en plus du stop du bot, variantes à stop fixe en pips (EUR/USD : 1 pip = 0,0001), même risque en $ */
-        const VAR = [['', slX], ...String(process.env.STOPS_PIPS || '').split(',').filter(Boolean).map(x => [` · stop ${x} pips`, e - dir * +x * (sym.endsWith('JPY') ? 0.01 : 0.0001)])];
+        const VAR = [['', slX], ...String(process.env.STOPS_PIPS || '').split(',').filter(Boolean).map(x => [` · stop ${x} pips`, e - dir * +x * (sym.endsWith('JPY') ? 0.01 : 0.0001)]),
+          /* 29/12 (bis) : STOPS_BORNES="10-20" → stop du bot ramené entre 10 et 20 pips (élargi s'il est plus court, plafonné s'il est plus long) */
+          ...String(process.env.STOPS_BORNES || '').split(',').filter(Boolean).map(x => { const [mn, mx] = x.split('-').map(Number), pip = sym.endsWith('JPY') ? 0.01 : 0.0001, d0 = Math.abs(e - slX) / pip;
+            return [` · stop borné ${mn}-${mx} pips`, e - dir * Math.min(mx, Math.max(mn, d0)) * pip]; })];
         const sl0b = sl0; for (const [vn, slV] of VAR) { const sl0 = slV;
         const R = Math.abs(e - sl0); if (!(R > 0) || (dir > 0 ? e <= sl0 : e >= sl0)) continue;
         const C = (c.cibles || []).filter(x => (x.p - e) * dir >= 2 * R); if (!C.length) continue; /* cible ≥ 2R exigée, comme le bot */

@@ -18,7 +18,7 @@ jobs:
           JOURS: "730"
           ACTIFS: EURUSD
         run: sleep $(( ${{ matrix.dec }} * 40 )); node verif/ct_donnees.js "" /tmp/ct.json
-      - env: { NOUVELLES: "1", DEC: "${{ matrix.dec }}", STOPS_PIPS: "8,10,12,15" }
+      - env: { NOUVELLES: "1", DEC: "${{ matrix.dec }}", STOPS_PIPS: "", STOPS_BORNES: "10-20,10-99,8-20" }
         run: node --max-old-space-size=6500 verif/entrees_bt.js /tmp/ct.json
       - run: |
           git config user.name scanner-sdo && git config user.email scanner-sdo@users.noreply.github.com
