@@ -1,37 +1,37 @@
 {
- "le": 1798551687449,
+ "le": 1798554394812,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "élevé",
-   "pic_couverture": 2.16,
+   "pic_couverture": 1.82,
    "reference": "7 j",
-   "titres_6h": 32,
-   "titres_24h": 96,
-   "escalade": 42,
-   "apaisement": 4,
-   "ton": 0.59,
+   "titres_6h": 27,
+   "titres_24h": 97,
+   "escalade": 39,
+   "apaisement": 2,
+   "ton": 0.6,
    "sens_probable": 1,
    "titres": [
+    {
+     "titre": "Iraq announces SOMO port-delivery crude oil policy amid Hormuz closure - AL Circle",
+     "source": "AL Circle",
+     "date": "Tue, 29 Dec 2026 14:00:00 GMT"
+    },
     {
      "titre": "Gabon intervenes to avert strike at TotalEnergies EP Gabon - IntelliNews",
      "source": "IntelliNews",
      "date": "Tue, 29 Dec 2026 13:06:45 GMT"
     },
     {
+     "titre": "Iraq ships second crude cargo through Syria to reduce reliance on Hormuz - PrimeXBT",
+     "source": "PrimeXBT",
+     "date": "Tue, 29 Dec 2026 13:02:28 GMT"
+    },
+    {
      "titre": "Iraq exports oil via Syria twice, bypassing Strait of Hormuz — OilPrice - UA.NEWS",
      "source": "UA.NEWS",
      "date": "Tue, 29 Dec 2026 12:41:28 GMT"
-    },
-    {
-     "titre": "Oil Steadies With US-Iran Deadlock and Attacks on Ships in Focus - Bloomberg.com",
-     "source": "Bloomberg.com",
-     "date": "Tue, 29 Dec 2026 12:35:32 GMT"
-    },
-    {
-     "titre": "Iraq Trucks Crude to Syria as Hormuz Attacks Mount - Crude Oil Prices Today | OilPrice.com",
-     "source": "Crude Oil Prices Today | OilPrice.com",
-     "date": "Tue, 29 Dec 2026 12:30:00 GMT"
     }
    ],
    "source": "Google News"
@@ -39,13 +39,13 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.05,
+   "pic_couverture": 0.78,
    "reference": "7 j",
-   "titres_6h": 12,
-   "titres_24h": 62,
-   "escalade": 15,
+   "titres_6h": 9,
+   "titres_24h": 63,
+   "escalade": 13,
    "apaisement": 0,
-   "ton": 0.43,
+   "ton": 0.37,
    "sens_probable": 0,
    "titres": [
     {
@@ -59,14 +59,14 @@
      "date": "Tue, 29 Dec 2026 11:28:21 GMT"
     },
     {
+     "titre": "Pakistan weightlifters await sanctions relief - The Express Tribune",
+     "source": "The Express Tribune",
+     "date": "Tue, 29 Dec 2026 11:15:00 GMT"
+    },
+    {
      "titre": "These events shaped the global economy in 2026 - NewsBytes",
      "source": "NewsBytes",
      "date": "Tue, 29 Dec 2026 10:41:30 GMT"
-    },
-    {
-     "titre": "Oil Tanker Hit by Missile in Gulf of Aden Reaches Somaliland Coast; Two Pakistanis Still Missing - UrduPoint",
-     "source": "UrduPoint",
-     "date": "Tue, 29 Dec 2026 10:21:22 GMT"
     }
    ],
    "source": "Google News"
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.56,
+   "pic_couverture": 1.6,
    "reference": "7 j",
-   "titres_6h": 56,
-   "titres_24h": 92,
+   "titres_6h": 57,
+   "titres_24h": 91,
    "escalade": 47,
    "apaisement": 7,
-   "ton": 0.56,
+   "ton": 0.52,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Russia and Ukraine to Complete U.S.-Brokered Prisoner Swap This Week - The Moscow Times",
-     "source": "The Moscow Times",
-     "date": "Tue, 29 Dec 2026 13:36:15 GMT"
+     "titre": "Russia-Ukraine war: 700 POWs set for exchange as Zelenskyy warns of major missile strike - Firstpost",
+     "source": "Firstpost",
+     "date": "Tue, 29 Dec 2026 14:19:23 GMT"
     },
     {
-     "titre": "Russian attacks kill three in Ukraine’s Zaporizhzhia before prisoner swap - Al Jazeera",
-     "source": "Al Jazeera",
-     "date": "Tue, 29 Dec 2026 13:16:31 GMT"
-    },
-    {
-     "titre": "Estonia Delivers First Batch of Over 60 Locomotives to Keep Ukraine’s Trains Running - UNITED24 Media",
-     "source": "UNITED24 Media",
-     "date": "Tue, 29 Dec 2026 13:06:09 GMT"
-    },
-    {
-     "titre": "In Russia, U.S. strikes on Cuba quickly become talking point for the Ukraine war - The Washington Post",
+     "titre": "Opinion | Pressuring Putin is the only path to peace in Ukraine - The Washington Post",
      "source": "The Washington Post",
-     "date": "Tue, 29 Dec 2026 13:04:38 GMT"
+     "date": "Tue, 29 Dec 2026 14:18:20 GMT"
+    },
+    {
+     "titre": "Russia Has Stripped Over 80% of Its Troops From NATO’s Northern Border, Norway Says - UNITED24 Media",
+     "source": "UNITED24 Media",
+     "date": "Tue, 29 Dec 2026 14:11:52 GMT"
+    },
+    {
+     "titre": "Trump’s Imperial Overstretch Could Be the Last Straw for NATO - Foreign Policy",
+     "source": "Foreign Policy",
+     "date": "Tue, 29 Dec 2026 14:04:37 GMT"
     }
    ],
    "source": "Google News"
@@ -109,15 +109,20 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.8,
+   "pic_couverture": 0.89,
    "reference": "7 j",
-   "titres_6h": 10,
-   "titres_24h": 52,
+   "titres_6h": 11,
+   "titres_24h": 49,
    "escalade": 10,
    "apaisement": 1,
-   "ton": 0.5,
+   "ton": 0.45,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Malta funds heart surgery equipment in Syria and crisis centres in Ukraine - Times of Malta",
+     "source": "Times of Malta",
+     "date": "Tue, 29 Dec 2026 13:40:00 GMT"
+    },
     {
      "titre": "The calendar changes, but the crises continue - The Siasat Daily",
      "source": "The Siasat Daily",
@@ -132,46 +137,41 @@
      "titre": "10 \"black scenarios\" markets underestimate: France default, bond crash, Europe energy crunch - Bankingnews",
      "source": "Bankingnews",
      "date": "Tue, 29 Dec 2026 11:38:31 GMT"
-    },
-    {
-     "titre": "The New Cuban Crisis: Great Powers Recognize Only the Right of the Strong ᐉ News from Fakti.bg - Opinions - Fakti.bg",
-     "source": "Fakti.bg",
-     "date": "Tue, 29 Dec 2026 11:01:00 GMT"
     }
    ],
    "source": "Google News"
   },
   "BTCUSD": {
    "nom": "BTC",
-   "niveau": "normal",
-   "pic_couverture": 1.67,
+   "niveau": "élevé",
+   "pic_couverture": 1.87,
    "reference": "7 j",
-   "titres_6h": 35,
+   "titres_6h": 39,
    "titres_24h": 99,
    "escalade": 15,
    "apaisement": 1,
-   "ton": 0.24,
-   "sens_probable": 0,
+   "ton": 0.22,
+   "sens_probable": -1,
    "titres": [
+    {
+     "titre": "$449.4 Million Inflows into Bitcoin ETFs in Three Trading Days, Ethereum Changes Direction - Cryptonews.net",
+     "source": "Cryptonews.net",
+     "date": "Tue, 29 Dec 2026 14:18:46 GMT"
+    },
+    {
+     "titre": "How a one-cent move in BlackRock’s Bitcoin ETF could cost JPMorgan investors $300 - CryptoSlate",
+     "source": "CryptoSlate",
+     "date": "Tue, 29 Dec 2026 14:00:03 GMT"
+    },
+    {
+     "titre": "Bitcoin ETFs Attract $449 Million in Three Sessions but Face First Annual Outflows as BlackRock’s Fund Assets Halve - FinanceFeeds",
+     "source": "FinanceFeeds",
+     "date": "Tue, 29 Dec 2026 13:50:16 GMT"
+    },
     {
      "titre": "Teucrium Commodity Trust to liquidate 7RCC Spot Bitcoin and Carbon Credit ETF - Investing.com India",
      "source": "Investing.com India",
-     "date": "Tue, 29 Dec 2026 13:29:28 GMT"
-    },
-    {
-     "titre": "Suspected $4M hack hits Brasil Bitcoin weeks after Mercado Bitcoin’s $49M loss - Cryptopolitan",
-     "source": "Cryptopolitan",
-     "date": "Tue, 29 Dec 2026 13:28:01 GMT"
-    },
-    {
-     "titre": "Before the bell: Cuba strike fails to derail Bitcoin ETF inflows - TheStreet",
-     "source": "TheStreet",
-     "date": "Tue, 29 Dec 2026 13:27:40 GMT"
-    },
-    {
-     "titre": "China plans to ban Bitcoin mining hardware production, sales, and storage — world's three largest Bitcoin miner suppliers may have to shift more output overseas - Tom's Hardware",
-     "source": "Tom's Hardware",
-     "date": "Tue, 29 Dec 2026 13:21:23 GMT"
+     "date": "Tue, 29 Dec 2026 13:30:19 GMT"
     }
    ],
    "source": "Google News"
@@ -179,34 +179,34 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 1.03,
+   "pic_couverture": 1.04,
    "reference": "7 j",
    "titres_6h": 15,
-   "titres_24h": 61,
-   "escalade": 27,
+   "titres_24h": 60,
+   "escalade": 26,
    "apaisement": 1,
-   "ton": 0.87,
+   "ton": 0.83,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Pape: Trump's Cuba Attack Opens 'Escalation Trap,' Risks China Confrontation - Newsmax",
-     "source": "Newsmax",
-     "date": "Tue, 29 Dec 2026 12:48:55 GMT"
+     "titre": "Trump snubs AI chip curbs, calls Taiwan part of China: What’s behind it? - Al Jazeera",
+     "source": "Al Jazeera",
+     "date": "Tue, 29 Dec 2026 13:51:47 GMT"
+    },
+    {
+     "titre": "Pape: Trump's Cuba Attack Opens 'Escalation Trap,' Risks China Confrontation - Yahoo",
+     "source": "Yahoo",
+     "date": "Tue, 29 Dec 2026 12:35:36 GMT"
+    },
+    {
+     "titre": "Chip Curbs “Will Trigger a Trade War,” per Brad Gerstner. Nvidia Loses Twice if He’s Right - TIKR.com",
+     "source": "TIKR.com",
+     "date": "Tue, 29 Dec 2026 12:07:59 GMT"
     },
     {
      "titre": "Why Does China Get a Pass on Ukraine? - https://unpublished.ca/",
      "source": "https://unpublished.ca/",
      "date": "Tue, 29 Dec 2026 11:47:34 GMT"
-    },
-    {
-     "titre": "CNA938 Rewind - The Ask: Could China's lower import tariffs affect Singapore's trade competitiveness? #SGToday - CNA",
-     "source": "CNA",
-     "date": "Tue, 29 Dec 2026 11:01:10 GMT"
-    },
-    {
-     "titre": "Does Australia support the US strikes on Cuba? No, Albanese says, and Australia wasn't told beforehand - Nacionale",
-     "source": "Nacionale",
-     "date": "Tue, 29 Dec 2026 10:33:29 GMT"
     }
    ],
    "source": "Google News"
@@ -214,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797949584999,
-    "c6": 24
-   },
    {
     "t": 1797951286215,
     "c6": 25
@@ -1165,13 +1161,13 @@
    {
     "t": 1798551687449,
     "c6": 32
+   },
+   {
+    "t": 1798554394812,
+    "c6": 27
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797949584999,
-    "c6": 3
-   },
    {
     "t": 1797951286215,
     "c6": 4
@@ -2119,13 +2115,13 @@
    {
     "t": 1798551687449,
     "c6": 12
+   },
+   {
+    "t": 1798554394812,
+    "c6": 9
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797949584999,
-    "c6": 56
-   },
    {
     "t": 1797951286215,
     "c6": 56
@@ -3073,13 +3069,13 @@
    {
     "t": 1798551687449,
     "c6": 56
+   },
+   {
+    "t": 1798554394812,
+    "c6": 57
    }
   ],
   "GER40": [
-   {
-    "t": 1797949584999,
-    "c6": 15
-   },
    {
     "t": 1797951286215,
     "c6": 19
@@ -4027,13 +4023,13 @@
    {
     "t": 1798551687449,
     "c6": 10
+   },
+   {
+    "t": 1798554394812,
+    "c6": 11
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797949584999,
-    "c6": 38
-   },
    {
     "t": 1797951286215,
     "c6": 41
@@ -4981,13 +4977,13 @@
    {
     "t": 1798551687449,
     "c6": 35
+   },
+   {
+    "t": 1798554394812,
+    "c6": 39
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797949584999,
-    "c6": 18
-   },
    {
     "t": 1797951286215,
     "c6": 17
@@ -5934,6 +5930,10 @@
    },
    {
     "t": 1798551687449,
+    "c6": 15
+   },
+   {
+    "t": 1798554394812,
     "c6": 15
    }
   ]
