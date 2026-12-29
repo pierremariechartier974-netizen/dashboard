@@ -61,10 +61,10 @@ async function m1ct(sym, de, a) {
   } catch (e) { console.error('[vwap] cTrader', sym, e.message); try { CTS && CTS.close(); } catch (e2) { } CTS = null; return null; } }
 async function charger(sym, now) { /* 10 jours de M1 au démarrage, puis ajout des dernières minutes */
   const D = DATA[sym] = DATA[sym] || { B: [] }, epic = EPIC[sym];
-  const de = D.B.length ? D.B[D.B.length - 1].t - 5 * 6e4 : now - 10 * 864e5; let n = await m1ct(sym, de, now);
-  if (n && n.length) D.source = 'cTrader Alpine'; else { if (D.source === 'cTrader Alpine') { D.B = []; } n = await m1(epic, D.B.length ? de : now - 10 * 864e5, now); D.source = 'Capital.com'; }
+  const de = D.B.length ? D.B[D.B.length - 1].t - 5 * 6e4 : now - (sym === 'XAUUSD' ? 15 : 10) * 864e5; let n = await m1ct(sym, de, now);
+  if (n && n.length) D.source = 'cTrader Alpine'; else { if (D.source === 'cTrader Alpine') { D.B = []; } n = await m1(epic, D.B.length ? de : now - (sym === 'XAUUSD' ? 15 : 10) * 864e5, now); D.source = 'Capital.com'; }
   const vu = new Map(D.B.map((b, i) => [b.t, i])); for (const b of n) { if (vu.has(b.t)) D.B[vu.get(b.t)] = b; else D.B.push(b); }
-  D.B = D.B.filter(b => b.t > now - 11 * 864e5).sort((x, y) => x.t - y.t); return D; }
+  D.B = D.B.filter(b => b.t > now - (sym === 'XAUUSD' ? 16 : 11) * 864e5).sort((x, y) => x.t - y.t); return D; }
 function analyser(sym, now) {
   const B = DATA[sym].B; if (B.length < 3000) return null;
   /* VPIN (même calcul que le backtest) */
@@ -73,7 +73,15 @@ function analyser(sym, now) {
   /* jour courant (UTC) et veille */
   const j0 = Math.floor(now / 864e5) * 864e5, iA = B.findIndex(b => b.t >= j0), auj = iA < 0 ? [] : B.slice(iA).filter(b => b.t <= now - 6e4); const avant = B.filter(b => b.t < j0); if (!avant.length || auj.length < 100) return null;
   const jv = Math.floor(avant[avant.length - 1].t / 864e5) * 864e5, veille = avant.filter(b => b.t >= jv); if (veille.length < 300 || (j0 - jv) / 864e5 > 4) return null;
-  const NIV = profil(veille); let sv = 0, spv = 0, sp2 = 0; const B5 = [];
+  const NIV = profil(veille);
+  /* 29/12 (Pierre, idée Quantis, backtest 2 ans : or +16R → +32R, positif les deux années ; pas sur les autres actifs) : sur l'or, aussi les POC/VAH/VAL
+     des 2e et 3e jours précédents et le plus haut / plus bas de la semaine précédente (lundi 0 h UTC) */
+  if ((C.niveaux_etendus || []).includes(sym)) { let fin = jv;
+    for (const n of [2, 3]) { const pre = B.filter(b => b.t < fin); if (!pre.length) break; const jd = Math.floor(pre[pre.length - 1].t / 864e5) * 864e5, J = pre.filter(b => b.t >= jd); if (J.length < 300) break;
+      const P = profil(J); NIV[`POC J-${n}`] = P['POC de la veille']; NIV[`VAH J-${n}`] = P['VAH de la veille']; NIV[`VAL J-${n}`] = P['VAL de la veille']; fin = jd; }
+    const dj = Math.floor(now / 864e5), lun = (Math.floor((dj - 4) / 7) * 7 + 4) * 864e5, S = B.filter(b => b.t >= lun - 7 * 864e5 && b.t < lun);
+    if (S.length > 1000) { NIV['plus haut de la semaine passée'] = Math.max(...S.map(b => b.h)); NIV['plus bas de la semaine passée'] = Math.min(...S.map(b => b.l)); } }
+  let sv = 0, spv = 0, sp2 = 0; const B5 = [];
   for (let k = 0; k < auj.length; k++) { const b = auj[k], tp = (b.h + b.l + b.c) / 3; sv += b.v; spv += b.v * tp; sp2 += b.v * tp * tp; const vw = spv / sv, sg = Math.sqrt(Math.max(0, sp2 / sv - vw * vw)), k5 = Math.floor(b.t / 3e5) * 3e5, Z = B5[B5.length - 1];
     if (Z && Z.t === k5) { Z.h = Math.max(Z.h, b.h); Z.l = Math.min(Z.l, b.l); Z.c = b.c; Z.vw = vw; Z.sg = sg; Z.n++; Z.i = iA + k; } else B5.push({ t: k5, o: b.o, h: b.h, l: b.l, c: b.c, vw, sg, n: 1, i: iA + k }); }
   const c = B5[B5.length - 1], p = B5[B5.length - 2]; if (!c || !p || c.t + 3e5 > now + 1000 || now - (c.t + 3e5) > 2.5 * 6e4) return null; /* dernière M5 close il y a moins de 2,5 min */

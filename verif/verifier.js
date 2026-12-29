@@ -318,6 +318,7 @@ check('Gestion reprise sans 72 h pour les trades listés (EUR/USD du 24/12 sur A
     SM.actif === true && SM.risque_facteur === 1.5 && /if \(SMT && RF\.facteur >= 1\) RF\.facteur = CS\.risque_facteur/.test(V) && V.indexOf('smtArgent(dir)') < V.indexOf('const LJ = limiteJour(RF.facteur)') && /smt_argent: SMT/.test(V)
     && EJ.comptes_ctrader.every(c => c.max_risque_trade_pct === (c.actifs.includes('XAUUSD') ? 1.5 : 1) && c.risque_pct === 1), 'incohérent'); }
 check('Indicateur VWAP : EUR/USD en gestion 50 % à 2R + BE, reste au VWAP (28/12), autres actifs inchangés', (() => { const V = JSON.parse(lire('execution.json')).indicateur_vwap; return JSON.stringify(V.gestion_par_actif) === '{"EURUSD":{"tp1":"2R","tp2":"vwap"}}' && JSON.stringify(V.gestion) === '{"tp1":"bande","tp2":"bande"}' && /\(C\.gestion_par_actif \|\| \{\}\)\[sym\]/.test(lire('vwap/vwap_live.js')); })(), 'incohérent');
+check('Indicateur VWAP : niveaux des jours 2-3 et de la semaine passée sur l\'or seulement (29/12), historique 15 jours pour l\'or', (() => { const V = JSON.parse(lire('execution.json')).indicateur_vwap, L = lire('vwap/vwap_live.js'); return JSON.stringify(V.niveaux_etendus) === '["XAUUSD"]' && /\(C\.niveaux_etendus \|\| \[\]\)\.includes\(sym\)/.test(L) && /sym === 'XAUUSD' \? 15 : 10/.test(L); })(), 'incohérent');
 console.log(`Contrôle complet : ${ok.length} points OK, ${ko.length} problème(s)`);
 if (ko.length) { console.log('PROBLÈMES :\n- ' + ko.join('\n- ')); process.exitCode = 1; }
 else console.log('Tout est cohérent.');

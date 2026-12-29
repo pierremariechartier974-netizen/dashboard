@@ -271,7 +271,11 @@
     "tp2": "vwap"
    }
   },
-  "_gestion_par_actif": "28/12 (Pierre) : EUR/USD en gestion 50 % à 2R + break-even, reste au VWAP (backtest 2 ans avec filtres : +47,5R contre +33,7R, meilleur les deux années ; si le VWAP est plus près que 2R, tout est pris à 2R)"
+  "_gestion_par_actif": "28/12 (Pierre) : EUR/USD en gestion 50 % à 2R + break-even, reste au VWAP (backtest 2 ans avec filtres : +47,5R contre +33,7R, meilleur les deux années ; si le VWAP est plus près que 2R, tout est pris à 2R)",
+  "niveaux_etendus": [
+   "XAUUSD"
+  ],
+  "_niveaux_etendus": "29/12 (Pierre) : or seulement — niveaux des 2e et 3e jours (POC/VAH/VAL) et haut/bas de la semaine précédente en plus de la veille (backtest 2 ans +16R → +32R ; négatif sur DAX, USD/JPY, BTC an 2, EUR/USD avec sa nouvelle gestion)"
  },
  "alpha_inverse": {
   "actif": true,
