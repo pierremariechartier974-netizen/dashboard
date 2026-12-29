@@ -1,37 +1,37 @@
 {
- "le": 1798513296348,
+ "le": 1798516070266,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 1.37,
+   "pic_couverture": 1.57,
    "reference": "7 j",
-   "titres_6h": 20,
+   "titres_6h": 23,
    "titres_24h": 96,
    "escalade": 23,
-   "apaisement": 2,
-   "ton": 0.55,
+   "apaisement": 1,
+   "ton": 0.63,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Crude Oil Edges Higher but Gains Capped as Strait of Hormuz Risk Vies With Rising US Inventories - BigGo Finance",
-     "source": "BigGo Finance",
-     "date": "Tue, 29 Dec 2026 02:55:00 GMT"
+     "titre": "Why Did The US Attack Cuba? The Motives Behind Washington’s Military Action - Outlook India",
+     "source": "Outlook India",
+     "date": "Tue, 29 Dec 2026 03:25:51 GMT"
+    },
+    {
+     "titre": "Trump alleges Cuban regime funds Black Lives Matter in Minnesota - Star Tribune",
+     "source": "Star Tribune",
+     "date": "Tue, 29 Dec 2026 03:03:43 GMT"
+    },
+    {
+     "titre": "Why has the US struck Cuba and what do we know so far? - BBC",
+     "source": "BBC",
+     "date": "Tue, 29 Dec 2026 02:58:07 GMT"
     },
     {
      "titre": "Markets likely to open flat as Hormuz tanker attacks lift crude above $91 - BusinessLine",
      "source": "BusinessLine",
      "date": "Tue, 29 Dec 2026 02:34:14 GMT"
-    },
-    {
-     "titre": "The New York Times. . The Trump administration’s attack Monday on a Cuban naval base followed an oil blockade and sanctions that have caused a humanitarian crisis. Jack Nicas, our Mexico City bureau chief, explains what the strike could mean for Cuba now. - Facebook",
-     "source": "Facebook",
-     "date": "Tue, 29 Dec 2026 02:32:03 GMT"
-    },
-    {
-     "titre": "53 Iranian oil tankers stranded off coast as US blockade squeezes Tehran: report - Gulf News",
-     "source": "Gulf News",
-     "date": "Tue, 29 Dec 2026 02:29:38 GMT"
     }
    ],
    "source": "Google News"
@@ -39,34 +39,34 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.63,
+   "pic_couverture": 0.9,
    "reference": "7 j",
-   "titres_6h": 7,
+   "titres_6h": 10,
    "titres_24h": 57,
    "escalade": 22,
    "apaisement": 1,
-   "ton": 0.68,
+   "ton": 0.66,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Gold Stuck in Consolidation Around $3,600 as Expert Says Federal Reserve Has Limited Room to Hike Further, 2027 Bull Run Is Charging Up - finance.biggo.com",
+     "source": "finance.biggo.com",
+     "date": "Tue, 29 Dec 2026 03:25:00 GMT"
+    },
     {
      "titre": "Iran says it will continue nuclear activities 'stronger than before' - Hiru News",
      "source": "Hiru News",
      "date": "Tue, 29 Dec 2026 02:38:00 GMT"
     },
     {
+     "titre": "Gold Edges Higher as Market Awaits FOMC Minutes; On Track for 16%+ Annual Loss - BigGo Finance",
+     "source": "BigGo Finance",
+     "date": "Tue, 29 Dec 2026 01:35:00 GMT"
+    },
+    {
      "titre": "Asian Markets Today: Nikkei, Kospi Rise Despite Wall Street Weakness As US Strike On Cuba Fuels Geopolitical Tensions - NDTV Profit",
      "source": "NDTV Profit",
      "date": "Tue, 29 Dec 2026 00:42:16 GMT"
-    },
-    {
-     "titre": "Building the capacity to compete: China: Beyond zero tariffs - Business Recorder",
-     "source": "Business Recorder",
-     "date": "Tue, 29 Dec 2026 00:12:12 GMT"
-    },
-    {
-     "titre": "Why Does Bitcoin Sell Off When War Breaks Out? An On-Chain Analysis of Four Military Conflicts Fo... - CryptoQuant",
-     "source": "CryptoQuant",
-     "date": "Mon, 28 Dec 2026 23:44:54 GMT"
     }
    ],
    "source": "Google News"
@@ -74,57 +74,125 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 0.3,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 11,
+   "titres_24h": 88,
+   "escalade": 31,
+   "apaisement": 11,
+   "ton": 0.43,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Russian drone attack kills 4 civilians in Kharkiv Oblast - The Kyiv Independent",
+     "source": "The Kyiv Independent",
+     "date": "Tue, 29 Dec 2026 02:52:42 GMT"
+    },
+    {
+     "titre": "China and Russia Force Emergency UN Meeting Over US Strikes on Cuba - ClashReport",
+     "source": "ClashReport",
+     "date": "Tue, 29 Dec 2026 01:40:00 GMT"
+    },
+    {
+     "titre": "[Yoon Yeo-cheol's Diplomatic Notes] The Protracted Ukraine War and the International Order - 매일경제",
+     "source": "매일경제",
+     "date": "Tue, 29 Dec 2026 01:15:18 GMT"
+    },
+    {
+     "titre": "Putin Apologizes to Finland Over Russian Missile Airspace Breach - ClashReport",
+     "source": "ClashReport",
+     "date": "Tue, 29 Dec 2026 01:12:00 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 0.71,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 9,
+   "titres_24h": 52,
+   "escalade": 10,
+   "apaisement": 2,
+   "ton": 0.38,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Putin will 'weaponise' cost of living crisis & make UK food prices soar - The Irish Sun",
+     "source": "The Irish Sun",
+     "date": "Tue, 29 Dec 2026 02:36:12 GMT"
+    },
+    {
+     "titre": "How are intensified Russian attacks deepening Ukraine’s winter humanitarian crisis? - Latest news from Azerbaijan",
+     "source": "Latest news from Azerbaijan",
+     "date": "Tue, 29 Dec 2026 02:28:59 GMT"
+    },
+    {
+     "titre": "EU to Halt All Russian LNG Imports on New Year's Day, Deepening Reliance on US and Pressuring Global Gas Prices - BigGo Finance",
+     "source": "BigGo Finance",
+     "date": "Tue, 29 Dec 2026 01:25:00 GMT"
+    },
+    {
+     "titre": "‘ANY RETALIATION WILL BE MET WITH OVERWHELMING FORCE’\n\nThe US Department of War posted photos of the alleged drones and weapons of Cuba following the precision strikes on a naval shipyard in Havana on Monday.\n\n“Tonight, led by SOUTHCOM, US F-35s conducted precision strikes on a naval shipyard in Havana, Cuba – destroying air and sea attack drones that threaten the United States. We will not tolerate these weapons within reach of our homeland. Any retaliation will be met with overwhelming force,” their X post read.\n\nCuba responded by severing remaining diplomatic ties with the US, ordering American diplomats out of Havana and accusing Washington of violating international law. (X/US Department of War)\n\nRELATED: https://tinyurl.com/w53kykuw - Facebook",
+     "source": "Facebook",
+     "date": "Tue, 29 Dec 2026 01:16:10 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 0.84,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 18,
+   "titres_24h": 99,
+   "escalade": 13,
+   "apaisement": 4,
+   "ton": 0.21,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "SEC rejects claim that scrapping trade-through rule was a favor to crypto - Crypto Briefing",
+     "source": "Crypto Briefing",
+     "date": "Tue, 29 Dec 2026 03:25:21 GMT"
+    },
+    {
+     "titre": "IBIT ETF Price Forecast — IBIT ($27.49) $31.10 Upside Target on $281.7M Christmas Eve Bitcoin ETF Inflow - TradingNEWS",
+     "source": "TradingNEWS",
+     "date": "Tue, 29 Dec 2026 02:34:10 GMT"
+    },
+    {
+     "titre": "SCEX becomes frist licensed crypto-asset trading platform in Vietnam - Vietnam Economic Times",
+     "source": "Vietnam Economic Times",
+     "date": "Tue, 29 Dec 2026 01:30:00 GMT"
+    },
+    {
+     "titre": "Glassnode Weekly: Bitcoin Rebounds to Around $50,000 as On-Chain Activity Hits Near Seven-Year Low - 深潮TechFlow",
+     "source": "深潮TechFlow",
+     "date": "Tue, 29 Dec 2026 01:20:05 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.89,
+   "pic_couverture": 0.96,
    "reference": "7 j",
-   "titres_6h": 13,
-   "titres_24h": 56,
-   "escalade": 23,
-   "apaisement": 6,
-   "ton": 0.63,
+   "titres_6h": 14,
+   "titres_24h": 55,
+   "escalade": 19,
+   "apaisement": 5,
+   "ton": 0.64,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Australia condemns US military escalation in Cuba, Albanese calls for dialogue and diplomacy - ANI News",
+     "source": "ANI News",
+     "date": "Tue, 29 Dec 2026 03:34:00 GMT"
+    },
     {
      "titre": "US markets today: USA Rare Earth, MP Materials and other rare earth stocks jump after escalation in US-China trade war - Livemint",
      "source": "Livemint",
@@ -139,11 +207,6 @@
      "titre": "Would China defend Cuba after the US strike? Beijing condemns it but pledges no military help - Nacionale",
      "source": "Nacionale",
      "date": "Tue, 29 Dec 2026 01:56:11 GMT"
-    },
-    {
-     "titre": "China rings in 2027 with lower import tariffs on hundreds of goods - Malay Mail",
-     "source": "Malay Mail",
-     "date": "Tue, 29 Dec 2026 01:36:50 GMT"
     }
    ],
    "source": "Google News"
@@ -151,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797909687307,
-    "c6": 10
-   },
    {
     "t": 1797912388449,
     "c6": 9
@@ -1102,13 +1161,13 @@
    {
     "t": 1798513296348,
     "c6": 20
+   },
+   {
+    "t": 1798516070266,
+    "c6": 23
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797909687307,
-    "c6": 5
-   },
    {
     "t": 1797912388449,
     "c6": 7
@@ -2056,13 +2115,13 @@
    {
     "t": 1798513296348,
     "c6": 7
+   },
+   {
+    "t": 1798516070266,
+    "c6": 10
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797909687307,
-    "c6": 19
-   },
    {
     "t": 1797912388449,
     "c6": 18
@@ -3010,13 +3069,13 @@
    {
     "t": 1798513296348,
     "c6": 0
+   },
+   {
+    "t": 1798516070266,
+    "c6": 11
    }
   ],
   "GER40": [
-   {
-    "t": 1797909687307,
-    "c6": 10
-   },
    {
     "t": 1797912388449,
     "c6": 9
@@ -3964,13 +4023,13 @@
    {
     "t": 1798513296348,
     "c6": 0
+   },
+   {
+    "t": 1798516070266,
+    "c6": 9
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797909687307,
-    "c6": 17
-   },
    {
     "t": 1797912388449,
     "c6": 12
@@ -4918,13 +4977,13 @@
    {
     "t": 1798513296348,
     "c6": 0
+   },
+   {
+    "t": 1798516070266,
+    "c6": 18
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797909687307,
-    "c6": 9
-   },
    {
     "t": 1797912388449,
     "c6": 10
@@ -5872,6 +5931,10 @@
    {
     "t": 1798513296348,
     "c6": 13
+   },
+   {
+    "t": 1798516070266,
+    "c6": 14
    }
   ]
  }
