@@ -1,18 +1,28 @@
 {
- "le": 1798540895938,
+ "le": 1798543597667,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "élevé",
-   "pic_couverture": 2.5,
+   "pic_couverture": 2.56,
    "reference": "7 j",
-   "titres_6h": 37,
-   "titres_24h": 94,
-   "escalade": 38,
-   "apaisement": 5,
-   "ton": 0.56,
+   "titres_6h": 38,
+   "titres_24h": 95,
+   "escalade": 40,
+   "apaisement": 4,
+   "ton": 0.59,
    "sens_probable": 1,
    "titres": [
+    {
+     "titre": "Airlines suspend flights to Cuba following US military strikes - Reuters",
+     "source": "Reuters",
+     "date": "Tue, 29 Dec 2026 11:10:39 GMT"
+    },
+    {
+     "titre": "Tanker Giants Rake In $27 Billion as Hormuz Crisis Sends Rates Soaring - Crude Oil Prices Today | OilPrice.com",
+     "source": "Crude Oil Prices Today | OilPrice.com",
+     "date": "Tue, 29 Dec 2026 11:00:00 GMT"
+    },
     {
      "titre": "Three oil tankers hit mines and explode in the Strait of Hormuz - TodayPress.tv",
      "source": "TodayPress.tv",
@@ -22,16 +32,6 @@
      "titre": "Mashrafe, his father remanded for six days over crude bomb attack on police - Dhaka Tribune",
      "source": "Dhaka Tribune",
      "date": "Tue, 29 Dec 2026 10:15:43 GMT"
-    },
-    {
-     "titre": "Brent and WTI Crude Oil higher on Hormuz problems, Gold and Silver continuing lower [Video] - FXStreet",
-     "source": "FXStreet",
-     "date": "Tue, 29 Dec 2026 10:02:46 GMT"
-    },
-    {
-     "titre": "'Barrels Beat Bullets': Crude Oil Prices May Crash 30% To $63 In 2027, PL Capital Says - NDTV Profit",
-     "source": "NDTV Profit",
-     "date": "Tue, 29 Dec 2026 09:40:02 GMT"
     }
    ],
    "source": "Google News"
@@ -39,19 +39,24 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.4,
+   "pic_couverture": 1.31,
    "reference": "7 j",
-   "titres_6h": 16,
+   "titres_6h": 15,
    "titres_24h": 60,
-   "escalade": 14,
+   "escalade": 13,
    "apaisement": 0,
-   "ton": 0.5,
+   "ton": 0.43,
    "sens_probable": 0,
    "titres": [
     {
      "titre": "US Strikes Cuba: A Geopolitical Analysis - Ratopati",
      "source": "Ratopati",
      "date": "Tue, 29 Dec 2026 09:18:48 GMT"
+    },
+    {
+     "titre": "Cuba strikes, tankers ablaze, yet oil slips: Strong dollar trumps war fears - Dailyhunt",
+     "source": "Dailyhunt",
+     "date": "Tue, 29 Dec 2026 09:07:51 GMT"
     },
     {
      "titre": "Dubai Gold Prices Plunge 32% Since Iran War Began; What's Driving the Fall? | Firstpost Live | 4K - Firstpost",
@@ -62,11 +67,6 @@
      "titre": "Gold price declines in line with equities after US strike on Cuba - Mining.com",
      "source": "Mining.com",
      "date": "Tue, 29 Dec 2026 08:03:45 GMT"
-    },
-    {
-     "titre": "Dec. 28 Business Update - The Alabama News Wire",
-     "source": "The Alabama News Wire",
-     "date": "Tue, 29 Dec 2026 07:58:00 GMT"
     }
    ],
    "source": "Google News"
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.93,
+   "pic_couverture": 1.24,
    "reference": "7 j",
-   "titres_6h": 34,
+   "titres_6h": 45,
    "titres_24h": 93,
-   "escalade": 35,
-   "apaisement": 7,
+   "escalade": 45,
+   "apaisement": 8,
    "ton": 0.6,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Russia-Ukraine Prisoner Exchange: 700 Each Set for Release Dec. 30 - ClashReport",
-     "source": "ClashReport",
-     "date": "Tue, 29 Dec 2026 10:35:00 GMT"
-    },
-    {
-     "titre": "Lithuania Detains Five Suspects in Alleged Scheme Supplying Russia’s Defense Industry - UNITED24 Media",
+     "titre": "Romania Commits Additional €56 Million to US Weapons for Ukraine Under NATO’s PURL Initiative - UNITED24 Media",
      "source": "UNITED24 Media",
-     "date": "Tue, 29 Dec 2026 10:31:15 GMT"
+     "date": "Tue, 29 Dec 2026 11:21:27 GMT"
     },
     {
-     "titre": "Russia’s war against Ukraine could freeze by summer 2027 if Kyiv gains the upper hand — expert - The New Voice of Ukraine",
-     "source": "The New Voice of Ukraine",
-     "date": "Tue, 29 Dec 2026 10:06:00 GMT"
+     "titre": "Opinion | Pressuring Putin is the only path to peace in Ukraine - The Washington Post",
+     "source": "The Washington Post",
+     "date": "Tue, 29 Dec 2026 11:18:20 GMT"
     },
     {
-     "titre": "Drones Over the Desert: Has the Russia–Ukraine War Deepened Mali's Crisis? - Modern Ghana",
-     "source": "Modern Ghana",
-     "date": "Tue, 29 Dec 2026 09:42:00 GMT"
+     "titre": "Russian attacks kill at least 8, injure 25 across Ukraine over past day as strikes hit Sumy Oblast's energy infrastructure - The Kyiv Independent",
+     "source": "The Kyiv Independent",
+     "date": "Tue, 29 Dec 2026 11:12:51 GMT"
+    },
+    {
+     "titre": "Latest news on the war in Ukraine. Agreement reached between the government and Parliament on reforms to join the EU – Photo - Il Sole 24 ORE",
+     "source": "Il Sole 24 ORE",
+     "date": "Tue, 29 Dec 2026 11:09:26 GMT"
     }
    ],
    "source": "Google News"
@@ -109,34 +109,34 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.71,
+   "pic_couverture": 0.79,
    "reference": "7 j",
-   "titres_6h": 9,
-   "titres_24h": 52,
-   "escalade": 13,
+   "titres_6h": 10,
+   "titres_24h": 54,
+   "escalade": 12,
    "apaisement": 3,
-   "ton": 0.5,
+   "ton": 0.43,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Water, wind-up radios, baked beans: How Europe is pushing its citizens to prep for crises - CNN",
+     "source": "CNN",
+     "date": "Tue, 29 Dec 2026 10:58:10 GMT"
+    },
     {
      "titre": "Denmark sees second-highest electricity prices on record in 2026 - The Local Denmark",
      "source": "The Local Denmark",
      "date": "Tue, 29 Dec 2026 10:14:31 GMT"
     },
     {
+     "titre": "Putin will 'weaponise' cost of living crisis & make UK food prices soar - The Irish Sun",
+     "source": "The Irish Sun",
+     "date": "Tue, 29 Dec 2026 09:55:02 GMT"
+    },
+    {
      "titre": "Drones Over the Desert: Has the Russia–Ukraine War Deepened Mali's Crisis? - Modern Ghana",
      "source": "Modern Ghana",
      "date": "Tue, 29 Dec 2026 09:42:00 GMT"
-    },
-    {
-     "titre": "Will a ceasefire fail to end the war? Notable forecast for 2027 – EXCLUSIVE - TodayPress.tv",
-     "source": "TodayPress.tv",
-     "date": "Tue, 29 Dec 2026 09:36:52 GMT"
-    },
-    {
-     "titre": "Russian strike kills three in Ukraine's Zaporizhzhia as attacks intensify ahead of New Year - Business Upturn",
-     "source": "Business Upturn",
-     "date": "Tue, 29 Dec 2026 09:08:13 GMT"
     }
    ],
    "source": "Google News"
@@ -144,34 +144,34 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.36,
+   "pic_couverture": 1.55,
    "reference": "7 j",
-   "titres_6h": 29,
-   "titres_24h": 98,
-   "escalade": 10,
+   "titres_6h": 33,
+   "titres_24h": 99,
+   "escalade": 12,
    "apaisement": 0,
-   "ton": 0.19,
+   "ton": 0.22,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Govt has no plans for comprehensive crypto regulatory framework, says Finance Ministry - The Economic Times",
-     "source": "The Economic Times",
-     "date": "Tue, 29 Dec 2026 10:03:40 GMT"
+     "titre": "Crypto Regulation in 2026: The US Wrote Rules but Missed the Law - Disruption Banking",
+     "source": "Disruption Banking",
+     "date": "Tue, 29 Dec 2026 11:11:09 GMT"
     },
     {
-     "titre": "Bitcoin ETF Inflows Hit $449 Million in Three Days, but BTC Price Stalls - Coinpaper",
-     "source": "Coinpaper",
-     "date": "Tue, 29 Dec 2026 09:15:41 GMT"
+     "titre": "Crypto payment ban: Azerbaijan joins Russia in restricting digital asset payments - AMBCrypto",
+     "source": "AMBCrypto",
+     "date": "Tue, 29 Dec 2026 11:00:29 GMT"
     },
     {
-     "titre": "Australian ETF Movers for Tuesday | IShares Bitcoin ETF Was the Top Gainer - Moomoo",
-     "source": "Moomoo",
-     "date": "Tue, 29 Dec 2026 09:13:07 GMT"
+     "titre": "Bitcoin capital outflows hit ‘record’ pace as realized cap falls 6.6% - TradingView",
+     "source": "TradingView",
+     "date": "Tue, 29 Dec 2026 11:00:20 GMT"
     },
     {
-     "titre": "SEC Rounds Out Crypto Custody Rule Push With Broker-Dealer Proposal - Legal 500",
-     "source": "Legal 500",
-     "date": "Tue, 29 Dec 2026 09:05:47 GMT"
+     "titre": "Grayscale Bitcoin Mini Trust: Crypto Winter Is For Accumulating (Rating Upgrade) - Seeking Alpha",
+     "source": "Seeking Alpha",
+     "date": "Tue, 29 Dec 2026 10:53:15 GMT"
     }
    ],
    "source": "Google News"
@@ -179,15 +179,20 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 1.29,
+   "pic_couverture": 1.23,
    "reference": "7 j",
-   "titres_6h": 19,
-   "titres_24h": 63,
+   "titres_6h": 18,
+   "titres_24h": 64,
    "escalade": 31,
    "apaisement": 1,
-   "ton": 0.88,
+   "ton": 0.94,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "CNA938 Rewind - The Ask: Could China's lower import tariffs affect Singapore's trade competitiveness? #SGToday - CNA",
+     "source": "CNA",
+     "date": "Tue, 29 Dec 2026 11:01:10 GMT"
+    },
     {
      "titre": "Does Australia support the US strikes on Cuba? No, Albanese says, and Australia wasn't told beforehand - Nacionale",
      "source": "Nacionale",
@@ -202,11 +207,6 @@
      "titre": "Australia Rejects Trump’s Military Action Against Cuba, Calls For Diplomacy - Arise News",
      "source": "Arise News",
      "date": "Tue, 29 Dec 2026 09:56:15 GMT"
-    },
-    {
-     "titre": "Australian Prime Minister Opposes Military Escalation in Cuba - Malaysia-China Insight",
-     "source": "Malaysia-China Insight",
-     "date": "Tue, 29 Dec 2026 09:52:58 GMT"
     }
    ],
    "source": "Google News"
@@ -214,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797938789870,
-    "c6": 15
-   },
    {
     "t": 1797941487683,
     "c6": 21
@@ -1165,13 +1161,13 @@
    {
     "t": 1798540895938,
     "c6": 37
+   },
+   {
+    "t": 1798543597667,
+    "c6": 38
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797938789870,
-    "c6": 6
-   },
    {
     "t": 1797941487683,
     "c6": 6
@@ -2119,13 +2115,13 @@
    {
     "t": 1798540895938,
     "c6": 16
+   },
+   {
+    "t": 1798543597667,
+    "c6": 15
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797938789870,
-    "c6": 50
-   },
    {
     "t": 1797941487683,
     "c6": 54
@@ -3073,13 +3069,13 @@
    {
     "t": 1798540895938,
     "c6": 34
+   },
+   {
+    "t": 1798543597667,
+    "c6": 45
    }
   ],
   "GER40": [
-   {
-    "t": 1797938789870,
-    "c6": 23
-   },
    {
     "t": 1797941487683,
     "c6": 22
@@ -4027,13 +4023,13 @@
    {
     "t": 1798540895938,
     "c6": 9
+   },
+   {
+    "t": 1798543597667,
+    "c6": 10
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797938789870,
-    "c6": 32
-   },
    {
     "t": 1797941487683,
     "c6": 34
@@ -4981,13 +4977,13 @@
    {
     "t": 1798540895938,
     "c6": 29
+   },
+   {
+    "t": 1798543597667,
+    "c6": 33
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797938789870,
-    "c6": 16
-   },
    {
     "t": 1797941487683,
     "c6": 14
@@ -5935,6 +5931,10 @@
    {
     "t": 1798540895938,
     "c6": 19
+   },
+   {
+    "t": 1798543597667,
+    "c6": 18
    }
   ]
  }
