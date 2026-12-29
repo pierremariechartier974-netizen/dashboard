@@ -7730,7 +7730,7 @@
   "cle": "EURUSD|-1|1.06686",
   "t": 1798553174885,
   "type": "ZONE",
-  "statut": "ouvert",
+  "statut": "clos",
   "etapes": 0,
   "source": "ordre limite (bord de zone)",
   "limite": true,
@@ -7825,6 +7825,9 @@
     "tf": "H1"
    }
   ],
-  "stop_courant": 1.06826
+  "stop_courant": 1.06826,
+  "issue": "stop",
+  "r": -1,
+  "clos_le": 1798554925164
  }
 ]
