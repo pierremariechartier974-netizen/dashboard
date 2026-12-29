@@ -1,0 +1,28 @@
+name: Indicateur VWAP sur plusieurs unités de temps (M1, M3, M5, M15)
+on: workflow_dispatch
+permissions: { contents: read }
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix: { actif: [XAUUSD, GER40, EURUSD, BTCUSD, USDJPY] }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - env:
+          CTRADER_CLIENT_ID: ${{ secrets.CTRADER_CLIENT_ID }}
+          CTRADER_CLIENT_SECRET: ${{ secrets.CTRADER_CLIENT_SECRET }}
+          CTRADER_ACCESS_TOKEN: ${{ secrets.CTRADER_ACCESS_TOKEN }}
+          CTRADER_REFRESH_TOKEN: ${{ secrets.CTRADER_REFRESH_TOKEN }}
+          JOURS: "730"
+          ACTIFS: ${{ matrix.actif }}
+        run: sleep $(( ${{ strategy.job-index }} * 40 )); node --max-old-space-size=6500 verif/ct_donnees.js "" /tmp/ct.json
+      - run: |
+          for tf in 1 3 5 15; do TF=$tf SORTIE=/tmp/v-$tf.json node --max-old-space-size=6500 verif/vwap_bt.js /tmp/ct.json; done
+          node verif/vwap_tf_analyse.js ${{ matrix.actif }} /tmp/v-1.json /tmp/v-3.json /tmp/v-5.json /tmp/v-15.json
+          tar -czf /tmp/tf.tgz /tmp/v-*.json
+      - uses: actions/upload-artifact@v4
+        with: { name: "tf-${{ matrix.actif }}", path: /tmp/tf.tgz, retention-days: 7 }

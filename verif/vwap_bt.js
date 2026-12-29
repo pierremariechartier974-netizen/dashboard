@@ -11,6 +11,7 @@
 const fs = require('fs'), SDO = require('../sdo.js'), ENGINE = require('../engine.js');
 const D = JSON.parse(fs.readFileSync(process.argv[2], 'utf8')), OUT = [];
 const agr = (B, ms) => { const o = []; for (const b of B) { const k = Math.floor(b.t / ms) * ms, Z = o[o.length - 1]; if (Z && Z.t === k) { Z.h = Math.max(Z.h, b.h); Z.l = Math.min(Z.l, b.l); Z.c = b.c; Z.v += b.v; } else o.push({ t: k, o: b.o, h: b.h, l: b.l, c: b.c, v: b.v }); } return o; };
+const TFMS = (+process.env.TF || 5) * 6e4; /* 30/12 (Pierre) : unité de temps des bougies de signal, en minutes (5 par défaut) */
 const Phi = x => { const t = 1 / (1 + 0.2316419 * Math.abs(x)), d = 0.3989423 * Math.exp(-x * x / 2), p = d * t * (0.3193815 + t * (-0.3565638 + t * (1.781478 + t * (-1.821256 + t * 1.330274)))); return x > 0 ? 1 - p : p; };
 for (const [sym, X] of Object.entries(D.symboles)) {
   const m1 = X.m1.map(x => ({ t: x[0], o: x[1], h: x[2], l: x[3], c: x[4], v: x[5] || 1 })); if (m1.length < 5e4) continue;
@@ -45,7 +46,7 @@ for (const [sym, X] of Object.entries(D.symboles)) {
     let sv = 0, spv = 0, sp2 = 0, actif = null, coolH = 0, coolB = 0;
     const B5 = []; /* bougies M5 du jour avec VWAP / σ à leur clôture */
     for (let i = i0; i <= i1; i++) { const b = m1[i], tp = (b.h + b.l + b.c) / 3; sv += b.v; spv += b.v * tp; sp2 += b.v * tp * tp;
-      const vw = spv / sv, sg = Math.sqrt(Math.max(0, sp2 / sv - vw * vw)), k5 = Math.floor(b.t / 3e5) * 3e5, Z = B5[B5.length - 1];
+      const vw = spv / sv, sg = Math.sqrt(Math.max(0, sp2 / sv - vw * vw)), k5 = Math.floor(b.t / TFMS) * TFMS, Z = B5[B5.length - 1];
       if (Z && Z.t === k5) { Z.h = Math.max(Z.h, b.h); Z.l = Math.min(Z.l, b.l); Z.c = b.c; Z.i = i; Z.vw = vw; Z.sg = sg; } else B5.push({ t: k5, o: b.o, h: b.h, l: b.l, c: b.c, i, vw, sg }); }
     for (let q = 6; q < B5.length - 1; q++) { const c = B5[q], p = B5[q - 1]; if (!(c.sg > 0) || c.t - B5[0].t < 90 * 6e4) continue; /* 1 h 30 de VWAP mini */
       const h = new Date(c.t).getUTCHours(); if (h >= 20) break;
@@ -84,11 +85,11 @@ for (const [sym, X] of Object.entries(D.symboles)) {
         for (const [n, g] of Object.entries(G)) if (g.done == null) g.done = 'acq' in g ? g.acq + (g.tp1 ? 0.5 : 1) * fermeture : fermeture;
         const cout = ((spH[h] ?? spMed) + comm) / R;
         const PJ = profil(i0, c.i), pocJ = Math.abs(PJ.POC - ext) <= 0.25 * c.sg || (dir < 0 ? PJ.POC > e && PJ.POC <= ext + 0.25 * c.sg : PJ.POC < e && PJ.POC >= ext - 0.25 * c.sg); /* 27/12 : POC du jour en cours */
-        OUT.push({ sym, t: c.t + 3e5, dir, bande: k, dom: +dom[c.i].toFixed(3), poc_jour: PJ.POC, poc_jour_conf: pocJ, poc_jour_dist: +(dir * (PJ.POC - e) / R).toFixed(2), e, sl, R, sigma: c.sg, tp1: T1, tp2: T2, niveaux: niv, niv2, vpin: rangVP(c.i), zone, bos4: b4, heure: h,
+        OUT.push({ sym, tf: TFMS / 6e4, t: c.t + TFMS, dir, bande: k, dom: +dom[c.i].toFixed(3), poc_jour: PJ.POC, poc_jour_conf: pocJ, poc_jour_dist: +(dir * (PJ.POC - e) / R).toFixed(2), e, sl, R, sigma: c.sg, tp1: T1, tp2: T2, niveaux: niv, niv2, vpin: rangVP(c.i), zone, bos4: b4, heure: h,
           r: Object.fromEntries(Object.entries(G).map(([n, g]) => [n, +(g.done - cout).toFixed(3)])), fin_i: finJ, cout: +cout.toFixed(3) });
         if (dir < 0) coolH = q + 6; else coolB = q + 6; /* une seule entrée par toucher (30 min) */
       } }
   }
   console.error(`${sym} : ${OUT.filter(o => o.sym === sym).length} signaux`);
 }
-fs.writeFileSync('/tmp/vwap.json', JSON.stringify(OUT));
+fs.writeFileSync(process.env.SORTIE || '/tmp/vwap.json', JSON.stringify(OUT));
