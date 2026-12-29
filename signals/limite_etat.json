@@ -2,59 +2,6 @@
  "ouverts": [
   {
    "reprise": false,
-   "id": "BTCUSD|1|48262|1798530324862",
-   "symbole": "BTCUSD",
-   "epic": "BTCUSD",
-   "sens": "ACHAT",
-   "dir": 1,
-   "t": 1798531212183,
-   "e": 48477.71,
-   "sl": 48132.4,
-   "stop": 48132.4,
-   "R": 345.3099999999977,
-   "cibles": [
-    49253,
-    49390,
-    49787,
-    50000,
-    50632,
-    52000
-   ],
-   "k": 0,
-   "gestion": "contre",
-   "be": false,
-   "maxFav": 0.8605021574816872,
-   "fin": 1798790412183,
-   "jambes": [
-    {
-     "nom": "TP1",
-     "taille": 0.3514,
-     "tp": 48822,
-     "dealId": "00000000-7da8-7556-04a5-24780055311e",
-     "niveau": 48477.71,
-     "garanti": true
-    },
-    {
-     "nom": "reste",
-     "taille": 0.3514,
-     "tp": 49253,
-     "dealId": "00000000-7da8-7574-04a5-24780055311e",
-     "niveau": 48485.25,
-     "garanti": true
-    }
-   ],
-   "risque": 242.32,
-   "zone": [
-    48262,
-    48612
-   ],
-   "raisons": [
-    "contre H4",
-    "flux contre"
-   ]
-  },
-  {
-   "reprise": false,
    "id": "XAUUSD|1|3568.73|1798540226212",
    "symbole": "XAUUSD",
    "epic": "GOLD",
