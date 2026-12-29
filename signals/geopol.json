@@ -1,5 +1,5 @@
 {
- "le": 1798557085055,
+ "le": 1798559788035,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
@@ -7,10 +7,10 @@
    "pic_couverture": 1.88,
    "reference": "7 j",
    "titres_6h": 28,
-   "titres_24h": 98,
+   "titres_24h": 97,
    "escalade": 38,
-   "apaisement": 2,
-   "ton": 0.58,
+   "apaisement": 3,
+   "ton": 0.57,
    "sens_probable": 1,
    "titres": [
     {
@@ -39,15 +39,20 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.78,
+   "pic_couverture": 1.04,
    "reference": "7 j",
-   "titres_6h": 9,
-   "titres_24h": 64,
-   "escalade": 11,
+   "titres_6h": 12,
+   "titres_24h": 63,
+   "escalade": 12,
    "apaisement": 0,
-   "ton": 0.31,
+   "ton": 0.33,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Global Geopolitical Uncertainty at the End of 2026: Challenges and Prospects for 2027 - Modern Ghana",
+     "source": "Modern Ghana",
+     "date": "Tue, 29 Dec 2026 15:35:00 GMT"
+    },
     {
      "titre": "Gold often behaved like a stock rather than a safe-haven asset in 2026. What can we expect next? - Oninvest",
      "source": "Oninvest",
@@ -62,11 +67,6 @@
      "titre": "Oil, Gold and Stocks After U.S. Strikes on Iran, Venezuela and Cuba - ClashReport",
      "source": "ClashReport",
      "date": "Tue, 29 Dec 2026 12:21:00 GMT"
-    },
-    {
-     "titre": "Gold prices surge in global and local markets - Aaj English TV",
-     "source": "Aaj English TV",
-     "date": "Tue, 29 Dec 2026 11:28:21 GMT"
     }
    ],
    "source": "Google News"
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.57,
+   "pic_couverture": 1.55,
    "reference": "7 j",
-   "titres_6h": 56,
-   "titres_24h": 88,
-   "escalade": 51,
-   "apaisement": 8,
+   "titres_6h": 55,
+   "titres_24h": 89,
+   "escalade": 54,
+   "apaisement": 10,
    "ton": 0.54,
    "sens_probable": 0,
    "titres": [
     {
+     "titre": "APTOPIX Russia Ukraine War - chronicleonline.com",
+     "source": "chronicleonline.com",
+     "date": "Tue, 29 Dec 2026 15:50:00 GMT"
+    },
+    {
      "titre": "Opinion | Pressuring Putin is the only path to peace in Ukraine - The Washington Post",
      "source": "The Washington Post",
-     "date": "Tue, 29 Dec 2026 14:59:51 GMT"
+     "date": "Tue, 29 Dec 2026 15:48:20 GMT"
     },
     {
-     "titre": "Trump confirms exchange of 1,400 prisoners in Russia-Ukraine war - Bangladesh Sangbad Sangstha (BSS)",
-     "source": "Bangladesh Sangbad Sangstha (BSS)",
-     "date": "Tue, 29 Dec 2026 14:58:24 GMT"
+     "titre": "In Russia, U.S. strikes on Cuba quickly become talking point for the Ukraine war - The Washington Post",
+     "source": "The Washington Post",
+     "date": "Tue, 29 Dec 2026 15:46:32 GMT"
     },
     {
-     "titre": "Prosecutors drop criminal probe into Hengelo arms maker Destinus over Ukraine war role - NL Times",
-     "source": "NL Times",
-     "date": "Tue, 29 Dec 2026 14:50:42 GMT"
-    },
-    {
-     "titre": "Belarus to facilitate final Russia-Ukraine POW exchange - The Jerusalem Post",
-     "source": "The Jerusalem Post",
-     "date": "Tue, 29 Dec 2026 14:49:35 GMT"
+     "titre": "Trump says Russia, Ukraine to exchange 1,400 prisoners of war ahead of New Year - Anadolu Ajansı",
+     "source": "Anadolu Ajansı",
+     "date": "Tue, 29 Dec 2026 15:40:02 GMT"
     }
    ],
    "source": "Google News"
@@ -109,34 +109,34 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.89,
+   "pic_couverture": 0.81,
    "reference": "7 j",
-   "titres_6h": 11,
+   "titres_6h": 10,
    "titres_24h": 57,
-   "escalade": 8,
+   "escalade": 9,
    "apaisement": 2,
    "ton": 0.29,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Ukraine Refrains From Faulting U.S. Strikes on Havana, Reminds Cuba of Its Support for Russia - Latin Times",
+     "source": "Latin Times",
+     "date": "Tue, 29 Dec 2026 15:52:06 GMT"
+    },
+    {
+     "titre": "YEAR-ENDER - Türkiye's economy balances growth, inflation fight and external shocks in 2026 - Anadolu Ajansı",
+     "source": "Anadolu Ajansı",
+     "date": "Tue, 29 Dec 2026 13:53:34 GMT"
+    },
     {
      "titre": "Malta funds heart surgery equipment in Syria and crisis centres in Ukraine - Times of Malta",
      "source": "Times of Malta",
      "date": "Tue, 29 Dec 2026 13:40:00 GMT"
     },
     {
-     "titre": "THE COST TO CANADA: Trudeau’s Poor Judgement and “No Business Case” for LNG, Cost Canada Dearly - EnergyNow",
-     "source": "EnergyNow",
-     "date": "Tue, 29 Dec 2026 13:22:44 GMT"
-    },
-    {
      "titre": "The calendar changes, but the crises continue - The Siasat Daily",
      "source": "The Siasat Daily",
      "date": "Tue, 29 Dec 2026 12:58:16 GMT"
-    },
-    {
-     "titre": "Fuel market under stress: How is Azerbaijan defending itself against global energy crisis? - Analysis - Report.az",
-     "source": "Report.az",
-     "date": "Tue, 29 Dec 2026 12:22:06 GMT"
     }
    ],
    "source": "Google News"
@@ -144,34 +144,34 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "élevé",
-   "pic_couverture": 1.97,
+   "pic_couverture": 2.51,
    "reference": "7 j",
-   "titres_6h": 41,
-   "titres_24h": 100,
-   "escalade": 19,
-   "apaisement": 1,
-   "ton": 0.26,
-   "sens_probable": -1,
+   "titres_6h": 52,
+   "titres_24h": 97,
+   "escalade": 13,
+   "apaisement": 2,
+   "ton": 0.15,
+   "sens_probable": 0,
    "titres": [
+    {
+     "titre": "India Says It Has No Plan for a Full Crypto Exchange Rulebook - The Defiant",
+     "source": "The Defiant",
+     "date": "Tue, 29 Dec 2026 15:41:43 GMT"
+    },
+    {
+     "titre": "Crypto Predictions for 2027: Seven Rules Investors Can’t Afford to Ignore - Coinpedia",
+     "source": "Coinpedia",
+     "date": "Tue, 29 Dec 2026 15:25:15 GMT"
+    },
     {
      "titre": "Coinbase Shares Trail Bitcoin ETF After 57% Drop - The Defiant",
      "source": "The Defiant",
-     "date": "Tue, 29 Dec 2026 15:08:27 GMT"
+     "date": "Tue, 29 Dec 2026 15:23:39 GMT"
     },
     {
-     "titre": "South Korea opens blockchain to banks as crypto firms face money laundering fines - Cryptopolitan",
-     "source": "Cryptopolitan",
-     "date": "Tue, 29 Dec 2026 15:03:09 GMT"
-    },
-    {
-     "titre": "India not ready to regulate cryptocurrencies, lawmakers’ panel says - The Mighty 790 KFGO",
-     "source": "The Mighty 790 KFGO",
-     "date": "Tue, 29 Dec 2026 15:02:10 GMT"
-    },
-    {
-     "titre": "Move Long-Term Crypto Off the Exchange – but Test Your Recovery Phrase First - Money Crashers",
-     "source": "Money Crashers",
-     "date": "Tue, 29 Dec 2026 15:00:00 GMT"
+     "titre": "Binance to support potential year-end distributions for 13 ETF-linked bStocks - Crypto Briefing",
+     "source": "Crypto Briefing",
+     "date": "Tue, 29 Dec 2026 15:22:51 GMT"
     }
    ],
    "source": "Google News"
@@ -179,10 +179,10 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 1.04,
+   "pic_couverture": 0.91,
    "reference": "7 j",
-   "titres_6h": 15,
-   "titres_24h": 61,
+   "titres_6h": 13,
+   "titres_24h": 58,
    "escalade": 26,
    "apaisement": 1,
    "ton": 0.81,
@@ -194,19 +194,19 @@
      "date": "Tue, 29 Dec 2026 14:45:15 GMT"
     },
     {
+     "titre": "China to retain lower import tariffs on flaxseed, sunflower seed and oilseed meals in 2027 - УкрАгроКонсалт",
+     "source": "УкрАгроКонсалт",
+     "date": "Tue, 29 Dec 2026 14:07:46 GMT"
+    },
+    {
      "titre": "Trump snubs AI chip curbs, calls Taiwan part of China: What’s behind it? - Al Jazeera",
      "source": "Al Jazeera",
      "date": "Tue, 29 Dec 2026 13:51:47 GMT"
     },
     {
-     "titre": "Pape: Trump's Cuba Attack Opens 'Escalation Trap,' Risks China Confrontation - Newsmax",
-     "source": "Newsmax",
-     "date": "Tue, 29 Dec 2026 12:48:55 GMT"
-    },
-    {
-     "titre": "China leaves steel scrap export tariffs unchanged for 2027 - SteelOrbis",
-     "source": "SteelOrbis",
-     "date": "Tue, 29 Dec 2026 12:18:39 GMT"
+     "titre": "Pape: Trump's Cuba Attack Opens 'Escalation Trap,' Risks China Confrontation - Yahoo",
+     "source": "Yahoo",
+     "date": "Tue, 29 Dec 2026 12:35:36 GMT"
     }
    ],
    "source": "Google News"
@@ -214,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797953780398,
-    "c6": 24
-   },
    {
     "t": 1797956482189,
     "c6": 13
@@ -1165,13 +1161,13 @@
    {
     "t": 1798557085055,
     "c6": 28
+   },
+   {
+    "t": 1798559788035,
+    "c6": 28
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797953780398,
-    "c6": 5
-   },
    {
     "t": 1797956482189,
     "c6": 0
@@ -2119,13 +2115,13 @@
    {
     "t": 1798557085055,
     "c6": 9
+   },
+   {
+    "t": 1798559788035,
+    "c6": 12
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797953780398,
-    "c6": 52
-   },
    {
     "t": 1797956482189,
     "c6": 55
@@ -3073,13 +3069,13 @@
    {
     "t": 1798557085055,
     "c6": 56
+   },
+   {
+    "t": 1798559788035,
+    "c6": 55
    }
   ],
   "GER40": [
-   {
-    "t": 1797953780398,
-    "c6": 23
-   },
    {
     "t": 1797956482189,
     "c6": 20
@@ -4027,13 +4023,13 @@
    {
     "t": 1798557085055,
     "c6": 11
+   },
+   {
+    "t": 1798559788035,
+    "c6": 10
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797953780398,
-    "c6": 44
-   },
    {
     "t": 1797956482189,
     "c6": 42
@@ -4981,13 +4977,13 @@
    {
     "t": 1798557085055,
     "c6": 41
+   },
+   {
+    "t": 1798559788035,
+    "c6": 52
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797953780398,
-    "c6": 19
-   },
    {
     "t": 1797956482189,
     "c6": 16
@@ -5935,6 +5931,10 @@
    {
     "t": 1798557085055,
     "c6": 15
+   },
+   {
+    "t": 1798559788035,
+    "c6": 13
    }
   ]
  }
