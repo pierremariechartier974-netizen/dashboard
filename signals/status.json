@@ -1,5 +1,5 @@
 {
- "le": 1798506625485,
+ "le": 1798506924464,
  "fenetre": "session asiatique",
  "setups": true,
  "actifs": {
@@ -7,7 +7,7 @@
   "EURUSD": "CHoCH M5 trop ancien (plus de 30 min) ; supply H1 touchée, CHoCH M5 pas encore validé",
   "GER40": "aucune demand touchée ; aucune supply touchée",
   "BTCUSD": "aucune demand touchée ; supply H4 touchée, CHoCH M5 pas encore validé",
-  "USOIL": "obstacle majeur avant 2R ; aucune supply touchée"
+  "USOIL": "stop trop large (entrée tardive) ; aucune supply touchée"
  },
  "sources": {
   "BTCUSD": "Capital.com",
@@ -27,7 +27,7 @@
   },
   "GER40": {
    "source": "Alpine (recalées sur Capital.com)",
-   "ecart": 3.1
+   "ecart": -1.5
   },
   "USOIL": {
    "source": "Capital.com",
