@@ -115,13 +115,15 @@ for (const [sym, X] of Object.entries(D.symboles)) {
         if (stopM === 'affiné') { slX = tr.ext - dir * Math.max(rngM1 * 0.5, Math.abs(m1[k].c - sl0) * 0.05); if (dir > 0 ? slX < sl0 : slX > sl0) slX = sl0; }
         let e = tr.contact ? (m1[k - 1] ? (dir > 0 ? Math.min(tr.ext, m1[k - 1].c) : Math.max(tr.ext, m1[k - 1].c)) : tr.ext) : m1[k].c, ke = k;
         if (pct != null) { const lim = tr.ext + (e - tr.ext) * pct; ke = -1; for (let q = k + 1; q < Math.min(m1.length, k + 61); q++) { if (dir > 0 ? m1[q].c < slX : m1[q].c > slX) break; if (dir > 0 ? m1[q].l <= lim : m1[q].h >= lim) { ke = q; break; } } if (ke < 0) continue; e = lim; }
-        const sl0b = sl0; { const sl0 = slX;
+        /* 29/12 (Pierre) : STOPS_PIPS="10,15" → en plus du stop du bot, variantes à stop fixe en pips (EUR/USD : 1 pip = 0,0001), même risque en $ */
+        const VAR = [['', slX], ...String(process.env.STOPS_PIPS || '').split(',').filter(Boolean).map(x => [` · stop ${x} pips`, e - dir * +x * (sym.endsWith('JPY') ? 0.01 : 0.0001)])];
+        const sl0b = sl0; for (const [vn, slV] of VAR) { const sl0 = slV;
         const R = Math.abs(e - sl0); if (!(R > 0) || (dir > 0 ? e <= sl0 : e >= sl0)) continue;
         const C = (c.cibles || []).filter(x => (x.p - e) * dir >= 2 * R); if (!C.length) continue; /* cible ≥ 2R exigée, comme le bot */
         const fut = agr(m1.slice(ke + 1, ke + 1 + 72 * 60), 3e5);
         const sx = ENGINE.sorties(fut, { ...c, e, sl: sl0, risk: R, cibles: C }, 864); if (!sx) continue;
         const r = (sx.excursion_max >= 2 ? 0.5 + 0.75 * sx.suivi_be15 : sx.suivi_be15) - ((spH[new Date(m1[ke].t).getUTCHours()] ?? spMed) + comm) / R;
-        T.push({ sym, t: m1[ke].t, id: t, nom, mode, r, R, Rzone: Math.abs(e - sl0b), delai: (m1[ke].t - tDeb) / 6e4 });
+        T.push({ sym, t: m1[ke].t, id: t, nom, mode: mode + vn, r, R, Rzone: Math.abs(e - sl0b), delai: (m1[ke].t - tDeb) / 6e4 });
       } }
     }
   }
