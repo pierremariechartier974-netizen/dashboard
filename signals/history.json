@@ -7838,7 +7838,7 @@
   "cle": "BTCUSD|-1|48237",
   "t": 1798558689075,
   "type": "ZONE",
-  "statut": "ouvert",
+  "statut": "clos",
   "etapes": 0,
   "source": "ordre limite (bord de zone)",
   "limite": true,
@@ -7946,7 +7946,10 @@
     "tf": "H1"
    }
   ],
-  "stop_courant": 49437
+  "stop_courant": 49437,
+  "issue": "stop",
+  "r": -1,
+  "clos_le": 1798668925073
  },
  {
   "cle": "XAUUSD|-1|3571.72",
