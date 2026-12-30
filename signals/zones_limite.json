@@ -1,675 +1,5 @@
 [
  {
-  "cle": "BTCUSD|1|49782",
-  "t": 1798399825032,
-  "symbole": "BTCUSD",
-  "sens": "ACHAT",
-  "zone": [
-   49782,
-   50240
-  ],
-  "stop": 49750,
-  "epic": "BTCUSD",
-  "etoiles": 4,
-  "variables": {
-   "vpin_eleve": 0,
-   "flux_aligne": 0,
-   "flux_contre": 1,
-   "zone_h4": 0,
-   "zone_h1_h4": 0,
-   "zone_fraiche": 1,
-   "zone_fvg": 0,
-   "zone_fib": 1,
-   "htf_aligne": 1,
-   "htf_contre": 0,
-   "ema50_h1_aligne": 1,
-   "ema200_h1_aligne": 1,
-   "inter_aligne": 0,
-   "inter_contre": 0,
-   "biais_macro_aligne": 0,
-   "gamma_confluence": 1,
-   "achat": 1,
-   "zone_flip": 1
-  },
-  "obstacles": [
-   {
-    "p": 50664,
-    "n": "supply H1",
-    "zone": 1,
-    "majeur": true
-   },
-   {
-    "p": 51088,
-    "n": "supply H1",
-    "zone": 1,
-    "majeur": true
-   },
-   {
-    "p": 51000,
-    "n": "mur gamma R1"
-   },
-   {
-    "p": 52000,
-    "n": "mur gamma R2"
-   },
-   {
-    "p": 60000,
-    "n": "mur gamma R3"
-   },
-   {
-    "p": 50402,
-    "n": "supply M15",
-    "zone": 1,
-    "majeur": false
-   }
-  ],
-  "annonces": [],
-  "fin_veille": 1798408800000,
-  "eurusd": 1.06746
- },
- {
-  "cle": "BTCUSD|1|48931",
-  "t": 1798406724482,
-  "symbole": "BTCUSD",
-  "sens": "ACHAT",
-  "zone": [
-   48931,
-   49465
-  ],
-  "stop": 48898,
-  "epic": "BTCUSD",
-  "etoiles": 4,
-  "variables": {
-   "vpin_eleve": 0,
-   "flux_aligne": 0,
-   "flux_contre": 1,
-   "zone_h4": 1,
-   "zone_h1_h4": 1,
-   "zone_fraiche": 0,
-   "zone_fvg": 1,
-   "zone_fib": 1,
-   "htf_aligne": 1,
-   "htf_contre": 0,
-   "ema50_h1_aligne": 1,
-   "ema200_h1_aligne": 1,
-   "inter_aligne": 0,
-   "inter_contre": 0,
-   "biais_macro_aligne": 0,
-   "gamma_confluence": 0,
-   "achat": 1,
-   "zone_flip": 0
-  },
-  "obstacles": [
-   {
-    "p": 49781,
-    "n": "supply H1",
-    "zone": 1,
-    "majeur": true
-   },
-   {
-    "p": 50663,
-    "n": "supply H1",
-    "zone": 1,
-    "majeur": true
-   },
-   {
-    "p": 51087,
-    "n": "supply H1",
-    "zone": 1,
-    "majeur": true
-   },
-   {
-    "p": 50095,
-    "n": "PDH"
-   },
-   {
-    "p": 49640,
-    "n": "AH"
-   },
-   {
-    "p": 50000,
-    "n": "mur gamma R1"
-   },
-   {
-    "p": 52000,
-    "n": "mur gamma R2"
-   },
-   {
-    "p": 60000,
-    "n": "mur gamma R3"
-   },
-   {
-    "p": 49946,
-    "n": "supply M15",
-    "zone": 1,
-    "majeur": false
-   },
-   {
-    "p": 50401,
-    "n": "supply M15",
-    "zone": 1,
-    "majeur": false
-   }
-  ],
-  "annonces": [],
-  "fin_veille": 1798408800000,
-  "eurusd": 1.06963
- },
- {
-  "cle": "GER40|1|26252.2",
-  "t": 1798417823281,
-  "symbole": "GER40",
-  "sens": "ACHAT",
-  "zone": [
-   26252.2,
-   26352.6
-  ],
-  "stop": 26248.5,
-  "epic": "DE40",
-  "etoiles": 4,
-  "variables": {
-   "vpin_eleve": 0,
-   "flux_aligne": 0,
-   "flux_contre": 0,
-   "zone_h4": 1,
-   "zone_h1_h4": 0,
-   "zone_fraiche": 0,
-   "zone_fvg": 0,
-   "zone_fib": 0,
-   "htf_aligne": 1,
-   "htf_contre": 0,
-   "ema50_h1_aligne": 1,
-   "ema200_h1_aligne": 1,
-   "inter_aligne": 0,
-   "inter_contre": 0,
-   "biais_macro_aligne": 1,
-   "gamma_confluence": 0,
-   "achat": 1,
-   "zone_flip": 0
-  },
-  "obstacles": [
-   {
-    "p": 26369.9,
-    "n": "supply H1",
-    "zone": 1,
-    "majeur": false
-   },
-   {
-    "p": 26454.5,
-    "n": "supply H1",
-    "zone": 1,
-    "majeur": true
-   },
-   {
-    "p": 26837.2,
-    "n": "supply H4",
-    "zone": 1,
-    "majeur": true
-   },
-   {
-    "p": 26461.2,
-    "n": "PDH"
-   },
-   {
-    "p": 26418.8,
-    "n": "PDL"
-   },
-   {
-    "p": 26488.8,
-    "n": "PWH"
-   },
-   {
-    "p": 26424.2,
-    "n": "AH"
-   },
-   {
-    "p": 26332.8,
-    "n": "supply M15",
-    "zone": 1,
-    "majeur": false
-   },
-   {
-    "p": 26357.6,
-    "n": "supply M15",
-    "zone": 1,
-    "majeur": false
-   },
-   {
-    "p": 26369.9,
-    "n": "supply M15",
-    "zone": 1,
-    "majeur": false
-   }
-  ],
-  "annonces": [],
-  "fin_veille": 1798444800000,
-  "eurusd": 1.07021
- },
- {
-  "cle": "BTCUSD|1|48943",
-  "t": 1798418123131,
-  "symbole": "BTCUSD",
-  "sens": "ACHAT",
-  "zone": [
-   48943,
-   49477
-  ],
-  "stop": 48905,
-  "epic": "BTCUSD",
-  "etoiles": 4,
-  "variables": {
-   "vpin_eleve": 0,
-   "flux_aligne": 0,
-   "flux_contre": 1,
-   "zone_h4": 1,
-   "zone_h1_h4": 0,
-   "zone_fraiche": 0,
-   "zone_fvg": 1,
-   "zone_fib": 1,
-   "htf_aligne": 1,
-   "htf_contre": 0,
-   "ema50_h1_aligne": 0,
-   "ema200_h1_aligne": 1,
-   "inter_aligne": 0,
-   "inter_contre": 0,
-   "biais_macro_aligne": 0,
-   "gamma_confluence": 0,
-   "achat": 1,
-   "zone_flip": 0
-  },
-  "obstacles": [
-   {
-    "p": 49112,
-    "n": "supply H1",
-    "zone": 1,
-    "majeur": false
-   },
-   {
-    "p": 49870,
-    "n": "supply H1",
-    "zone": 1,
-    "majeur": true
-   },
-   {
-    "p": 50675,
-    "n": "supply H1",
-    "zone": 1,
-    "majeur": true
-   },
-   {
-    "p": 50403,
-    "n": "PDH"
-   },
-   {
-    "p": 50662,
-    "n": "PWH"
-   },
-   {
-    "p": 49264,
-    "n": "AH"
-   },
-   {
-    "p": 50000,
-    "n": "mur gamma R1"
-   },
-   {
-    "p": 52000,
-    "n": "mur gamma R2"
-   },
-   {
-    "p": 60000,
-    "n": "mur gamma R3"
-   },
-   {
-    "p": 49206,
-    "n": "supply M15",
-    "zone": 1,
-    "majeur": false
-   },
-   {
-    "p": 49602,
-    "n": "supply M15",
-    "zone": 1,
-    "majeur": false
-   },
-   {
-    "p": 49958,
-    "n": "supply M15",
-    "zone": 1,
-    "majeur": false
-   }
-  ],
-  "annonces": [],
-  "fin_veille": 1798444800000,
-  "eurusd": 1.07021
- },
- {
-  "cle": "XAUUSD|1|3568.84",
-  "t": 1798425324111,
-  "symbole": "XAUUSD",
-  "sens": "ACHAT",
-  "zone": [
-   3568.84,
-   3603.35
-  ],
-  "stop": 3567.42,
-  "epic": "GOLD",
-  "etoiles": 4,
-  "variables": {
-   "vpin_eleve": 0,
-   "flux_aligne": 0,
-   "flux_contre": 0,
-   "zone_h4": 1,
-   "zone_h1_h4": 1,
-   "zone_fraiche": 1,
-   "zone_fvg": 1,
-   "zone_fib": 1,
-   "htf_aligne": 1,
-   "htf_contre": 0,
-   "ema50_h1_aligne": 0,
-   "ema200_h1_aligne": 0,
-   "inter_aligne": 0,
-   "inter_contre": 1,
-   "biais_macro_aligne": 0,
-   "gamma_confluence": 1,
-   "achat": 1,
-   "zone_flip": 0
-  },
-  "obstacles": [
-   {
-    "p": 3653.72,
-    "n": "supply H4",
-    "zone": 1,
-    "majeur": true
-   },
-   {
-    "p": 3702.97,
-    "n": "supply H1",
-    "zone": 1,
-    "majeur": true
-   },
-   {
-    "p": 3727.26,
-    "n": "supply H1",
-    "zone": 1,
-    "majeur": true
-   },
-   {
-    "p": 3641.24,
-    "n": "PDH"
-   },
-   {
-    "p": 3622.5,
-    "n": "PDL"
-   },
-   {
-    "p": 3690.4,
-    "n": "PWH"
-   },
-   {
-    "p": 3643.18,
-    "n": "AH"
-   },
-   {
-    "p": 3606.31,
-    "n": "AL"
-   },
-   {
-    "p": 3663.66,
-    "n": "EQH"
-   },
-   {
-    "p": 3689.33,
-    "n": "mur gamma R1"
-   },
-   {
-    "p": 3797.84,
-    "n": "mur gamma R2"
-   },
-   {
-    "p": 4340.38,
-    "n": "mur gamma R3"
-   }
-  ],
-  "annonces": [],
-  "fin_veille": 1798444800000,
-  "eurusd": 1.06906
- },
- {
-  "cle": "USOIL|-1|80.23",
-  "t": 1798428623950,
-  "symbole": "USOIL",
-  "sens": "VENTE",
-  "zone": [
-   80.23,
-   81.16
-  ],
-  "stop": 81.21,
-  "epic": "OIL_CRUDE",
-  "etoiles": 4,
-  "variables": {
-   "vpin_eleve": 0,
-   "flux_aligne": 0,
-   "flux_contre": 0,
-   "zone_h4": 1,
-   "zone_h1_h4": 1,
-   "zone_fraiche": 0,
-   "zone_fvg": 0,
-   "zone_fib": 1,
-   "htf_aligne": 1,
-   "htf_contre": 0,
-   "ema50_h1_aligne": 1,
-   "ema200_h1_aligne": 1,
-   "inter_aligne": 0,
-   "inter_contre": 0,
-   "biais_macro_aligne": 0,
-   "gamma_confluence": 0,
-   "achat": 0,
-   "zone_flip": 1
-  },
-  "obstacles": [
-   {
-    "p": 79.66,
-    "n": "demand H1",
-    "zone": 1,
-    "majeur": false
-   },
-   {
-    "p": 78.53,
-    "n": "demand H1",
-    "zone": 1,
-    "majeur": false
-   },
-   {
-    "p": 77.84,
-    "n": "demand H1",
-    "zone": 1,
-    "majeur": false
-   },
-   {
-    "p": 79.85,
-    "n": "PDL"
-   },
-   {
-    "p": 79.85,
-    "n": "PWL"
-   },
-   {
-    "p": 79.59,
-    "n": "AL"
-   }
-  ],
-  "annonces": [],
-  "fin_veille": 1798444800000,
-  "eurusd": 1.06906
- },
- {
-  "cle": "EURUSD|1|1.06686",
-  "t": 1798430724216,
-  "symbole": "EURUSD",
-  "sens": "ACHAT",
-  "zone": [
-   1.06686,
-   1.06791
-  ],
-  "stop": 1.06677,
-  "epic": "EURUSD",
-  "etoiles": 4,
-  "variables": {
-   "vpin_eleve": 0,
-   "flux_aligne": 0,
-   "flux_contre": 0,
-   "zone_h4": 1,
-   "zone_h1_h4": 1,
-   "zone_fraiche": 0,
-   "zone_fvg": 1,
-   "zone_fib": 1,
-   "htf_aligne": 1,
-   "htf_contre": 0,
-   "ema50_h1_aligne": 0,
-   "ema200_h1_aligne": 0,
-   "inter_aligne": 0,
-   "inter_contre": 0,
-   "biais_macro_aligne": 0,
-   "gamma_confluence": 0,
-   "achat": 1,
-   "zone_flip": 0
-  },
-  "obstacles": [
-   {
-    "p": 1.06861,
-    "n": "supply H4",
-    "zone": 1,
-    "majeur": true
-   },
-   {
-    "p": 1.07231,
-    "n": "supply H1",
-    "zone": 1,
-    "majeur": false
-   },
-   {
-    "p": 1.07349,
-    "n": "supply H1",
-    "zone": 1,
-    "majeur": true
-   },
-   {
-    "p": 1.07016,
-    "n": "PDH"
-   },
-   {
-    "p": 1.06888,
-    "n": "PDL"
-   },
-   {
-    "p": 1.07196,
-    "n": "PWH"
-   },
-   {
-    "p": 1.07111,
-    "n": "AH"
-   },
-   {
-    "p": 1.06787,
-    "n": "AL"
-   },
-   {
-    "p": 1.07185,
-    "n": "EQH"
-   }
-  ],
-  "annonces": [],
-  "fin_veille": 1798444800000,
-  "eurusd": 1.0686
- },
- {
-  "cle": "BTCUSD|-1|48237",
-  "t": 1798431923638,
-  "symbole": "BTCUSD",
-  "sens": "VENTE",
-  "zone": [
-   48237,
-   49328
-  ],
-  "stop": 49367,
-  "epic": "BTCUSD",
-  "etoiles": 4,
-  "variables": {
-   "vpin_eleve": 1,
-   "flux_aligne": 0,
-   "flux_contre": 0,
-   "zone_h4": 1,
-   "zone_h1_h4": 1,
-   "zone_fraiche": 1,
-   "zone_fvg": 0,
-   "zone_fib": 1,
-   "htf_aligne": 1,
-   "htf_contre": 0,
-   "ema50_h1_aligne": 1,
-   "ema200_h1_aligne": 0,
-   "inter_aligne": 0,
-   "inter_contre": 0,
-   "biais_macro_aligne": 0,
-   "gamma_confluence": 0,
-   "achat": 0,
-   "zone_flip": 1
-  },
-  "obstacles": [
-   {
-    "p": 47480,
-    "n": "demand H1",
-    "zone": 1,
-    "majeur": false
-   },
-   {
-    "p": 47150,
-    "n": "demand H1",
-    "zone": 1,
-    "majeur": false
-   },
-   {
-    "p": 44415,
-    "n": "PWL"
-   },
-   {
-    "p": 48229,
-    "n": "AL"
-   },
-   {
-    "p": 46083,
-    "n": "EQL"
-   },
-   {
-    "p": 48128,
-    "n": "mur gamma S1"
-   },
-   {
-    "p": 46000,
-    "n": "mur gamma S2"
-   },
-   {
-    "p": 45000,
-    "n": "mur gamma S3"
-   },
-   {
-    "p": 48009,
-    "n": "demand M15",
-    "zone": 1,
-    "majeur": false
-   },
-   {
-    "p": 47749,
-    "n": "demand M15",
-    "zone": 1,
-    "majeur": false
-   }
-  ],
-  "annonces": [],
-  "fin_veille": 1798444800000,
-  "eurusd": 1.0686
- },
- {
   "cle": "EURUSD|1|1.06686",
   "t": 1798447824565,
   "symbole": "EURUSD",
@@ -2044,5 +1374,131 @@
   "annonces": [],
   "fin_veille": 1798581600000,
   "eurusd": 1.06769
+ },
+ {
+  "cle": "XAUUSD|-1|3571.72",
+  "t": 1798611924918,
+  "symbole": "XAUUSD",
+  "sens": "VENTE",
+  "zone": [
+   3571.72,
+   3588.48
+  ],
+  "stop": 3589.64,
+  "epic": "GOLD",
+  "etoiles": 4,
+  "variables": {
+   "vpin_eleve": 0,
+   "flux_aligne": 0,
+   "flux_contre": 0,
+   "zone_h4": 0,
+   "zone_h1_h4": 0,
+   "zone_fraiche": 1,
+   "zone_fvg": 0,
+   "zone_fib": 1,
+   "htf_aligne": 1,
+   "htf_contre": 0,
+   "ema50_h1_aligne": 1,
+   "ema200_h1_aligne": 1,
+   "inter_aligne": 0,
+   "inter_contre": 0,
+   "biais_macro_aligne": 1,
+   "gamma_confluence": 0,
+   "achat": 0,
+   "zone_flip": 1
+  },
+  "obstacles": [
+   {
+    "p": 3547.9,
+    "n": "demand H1",
+    "zone": 1,
+    "majeur": false
+   },
+   {
+    "p": 3472,
+    "n": "demand H1",
+    "zone": 1,
+    "majeur": true
+   },
+   {
+    "p": 3537.62,
+    "n": "PDL"
+   },
+   {
+    "p": 3568.02,
+    "n": "PWL"
+   },
+   {
+    "p": 3570.64,
+    "n": "AH"
+   },
+   {
+    "p": 3530.88,
+    "n": "AL"
+   },
+   {
+    "p": 3530.55,
+    "n": "mur gamma S1"
+   },
+   {
+    "p": 3414.16,
+    "n": "mur gamma S2"
+   },
+   {
+    "p": 3304.03,
+    "n": "mur gamma S3"
+   },
+   {
+    "p": 3550.63,
+    "n": "demand M15",
+    "zone": 1,
+    "majeur": false
+   }
+  ],
+  "annonces": [],
+  "fin_veille": 1798628400000,
+  "eurusd": 1.06304
+ },
+ {
+  "cle": "GER40|1|26459.9",
+  "t": 1798611924918,
+  "symbole": "GER40",
+  "sens": "ACHAT",
+  "zone": [
+   26459.9,
+   26549.4
+  ],
+  "stop": 26456.6,
+  "epic": "DE40",
+  "etoiles": 5,
+  "variables": {
+   "vpin_eleve": 0,
+   "flux_aligne": 0,
+   "flux_contre": 0,
+   "zone_h4": 1,
+   "zone_h1_h4": 1,
+   "zone_fraiche": 1,
+   "zone_fvg": 1,
+   "zone_fib": 1,
+   "htf_aligne": 1,
+   "htf_contre": 0,
+   "ema50_h1_aligne": 1,
+   "ema200_h1_aligne": 1,
+   "inter_aligne": 0,
+   "inter_contre": 0,
+   "biais_macro_aligne": 1,
+   "gamma_confluence": 0,
+   "achat": 1,
+   "zone_flip": 0
+  },
+  "obstacles": [
+   {
+    "p": 26557.1,
+    "n": "AH"
+   }
+  ],
+  "annonces": [],
+  "fin_veille": 1798628400000,
+  "eurusd": 1.06304
  }
 ]
