@@ -1,4 +1,23 @@
 {
- "ouverts": [],
+ "ouverts": [
+  {
+   "id": "BTCUSD|1798669740000|1",
+   "symbole": "BTCUSD",
+   "epic": "BTCUSD",
+   "sens": "ACHAT",
+   "dir": 1,
+   "t": 1798669811270,
+   "e": 49574.6,
+   "sl": 49248.09513760563,
+   "R": 326.5048623943658,
+   "off": -7.5200000000040745,
+   "dealId": "00000000-7e05-1f11-04a5-46610055311e",
+   "garanti": true,
+   "taille": 0.4073,
+   "risque": 123.16,
+   "fin": 1798674780000,
+   "fort": true
+  }
+ ],
  "annonce_demarrage": 1798604566348
 }
