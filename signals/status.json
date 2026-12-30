@@ -1,5 +1,5 @@
 {
- "le": 1798592424329,
+ "le": 1798592724883,
  "fenetre": "session asiatique",
  "setups": true,
  "actifs": {
@@ -7,7 +7,7 @@
   "EURUSD": "aucune demand touchée ; aucune supply touchée",
   "GER40": "aucune demand touchée ; aucune supply touchée",
   "BTCUSD": "aucune demand touchée ; aucune supply touchée",
-  "USOIL": "aucune demand touchée ; aucune supply touchée"
+  "USOIL": "aucune demand touchée ; zone flip H1 touchée mais hors retracement Fibonacci"
  },
  "sources": {
   "BTCUSD": "Capital.com",
@@ -23,11 +23,11 @@
   },
   "EURUSD": {
    "source": "Alpine (recalées sur Capital.com)",
-   "ecart": 0
+   "ecart": 0.00001
   },
   "GER40": {
    "source": "Alpine (recalées sur Capital.com)",
-   "ecart": -2.7
+   "ecart": -2.5
   },
   "USOIL": {
    "source": "Capital.com",
