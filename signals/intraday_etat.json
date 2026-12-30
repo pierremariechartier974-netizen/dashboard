@@ -20,7 +20,9 @@
      "tp": 3530.33,
      "dealId": "00000000-7de2-f2ad-04a5-00050055311e",
      "niveau": 3535.36,
-     "garanti": true
+     "garanti": true,
+     "ferme": 1798633672180,
+     "prix_sortie": 3529.59
     },
     {
      "nom": "5R",
@@ -29,12 +31,13 @@
      "tp": 3515.33,
      "dealId": "00000000-7de2-f2c8-04a5-00050055311e",
      "niveau": 3535.31,
-     "garanti": true
+     "garanti": true,
+     "stop": 3534.51
     }
    ],
-   "be": false,
+   "be": 3534.51,
    "tp5": false,
-   "maxFav": 0,
+   "maxFav": 1.1539999999999964,
    "zone": {
     "type": "supply",
     "tf": "M30",
@@ -91,7 +94,7 @@
   "M30|3539.22|3546.01": 1798632790957
  },
  "derniere_entree": 1798632790957,
- "derniere_bougie": 1798632720000,
+ "derniere_bougie": 1798633560000,
  "annonce_demarrage": 1797270835903,
  "diag": [
   {
@@ -13712,6 +13715,30 @@
    "t": 1798632600000,
    "sens": "ACHAT",
    "e": 3539.13,
+   "raison": "aucune zone sur le plus haut / bas des 10 min"
+  },
+  {
+   "t": 1798632780000,
+   "sens": "VENTE",
+   "e": 3536.37,
+   "raison": "zone déjà jouée"
+  },
+  {
+   "t": 1798632900000,
+   "sens": "VENTE",
+   "e": 3534.16,
+   "raison": "zone déjà jouée"
+  },
+  {
+   "t": 1798633080000,
+   "sens": "VENTE",
+   "e": 3534.04,
+   "raison": "zone déjà jouée"
+  },
+  {
+   "t": 1798633380000,
+   "sens": "VENTE",
+   "e": 3533.48,
    "raison": "aucune zone sur le plus haut / bas des 10 min"
   }
  ],
