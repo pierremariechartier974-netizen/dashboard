@@ -65,7 +65,7 @@ async function charger(sym, now) { /* 10 jours de M1 au démarrage, puis ajout d
   if (n && n.length) D.source = 'cTrader Alpine'; else { if (D.source === 'cTrader Alpine') { D.B = []; } n = await m1(epic, D.B.length ? de : now - (sym === 'XAUUSD' ? 15 : 10) * 864e5, now); D.source = 'Capital.com'; }
   const vu = new Map(D.B.map((b, i) => [b.t, i])); for (const b of n) { if (vu.has(b.t)) D.B[vu.get(b.t)] = b; else D.B.push(b); }
   D.B = D.B.filter(b => b.t > now - (sym === 'XAUUSD' ? 16 : 11) * 864e5).sort((x, y) => x.t - y.t); return D; }
-function analyser(sym, now) {
+function analyser(sym, now, tf = 5) { const TFMS = tf * 6e4; /* 30/12 : unité de temps des bougies de signal (M5 par défaut, M1 en plus pour certains actifs) */
   const B = DATA[sym].B; if (B.length < 3000) return null;
   /* VPIN (même calcul que le backtest) */
   let s = 0, s2 = 0, n = 0; for (let i = 1; i < B.length; i++) { const r = Math.log(B[i].c / B[i - 1].c); s += r; s2 += r * r; n++; } const sdr = Math.sqrt(s2 / n - (s / n) ** 2) || 1e-6;
@@ -82,9 +82,9 @@ function analyser(sym, now) {
     const dj = Math.floor(now / 864e5), lun = (Math.floor((dj - 4) / 7) * 7 + 4) * 864e5, S = B.filter(b => b.t >= lun - 7 * 864e5 && b.t < lun);
     if (S.length > 1000) { NIV['plus haut de la semaine passée'] = Math.max(...S.map(b => b.h)); NIV['plus bas de la semaine passée'] = Math.min(...S.map(b => b.l)); } }
   let sv = 0, spv = 0, sp2 = 0; const B5 = [];
-  for (let k = 0; k < auj.length; k++) { const b = auj[k], tp = (b.h + b.l + b.c) / 3; sv += b.v; spv += b.v * tp; sp2 += b.v * tp * tp; const vw = spv / sv, sg = Math.sqrt(Math.max(0, sp2 / sv - vw * vw)), k5 = Math.floor(b.t / 3e5) * 3e5, Z = B5[B5.length - 1];
+  for (let k = 0; k < auj.length; k++) { const b = auj[k], tp = (b.h + b.l + b.c) / 3; sv += b.v; spv += b.v * tp; sp2 += b.v * tp * tp; const vw = spv / sv, sg = Math.sqrt(Math.max(0, sp2 / sv - vw * vw)), k5 = Math.floor(b.t / TFMS) * TFMS, Z = B5[B5.length - 1];
     if (Z && Z.t === k5) { Z.h = Math.max(Z.h, b.h); Z.l = Math.min(Z.l, b.l); Z.c = b.c; Z.vw = vw; Z.sg = sg; Z.n++; Z.i = iA + k; } else B5.push({ t: k5, o: b.o, h: b.h, l: b.l, c: b.c, vw, sg, n: 1, i: iA + k }); }
-  const c = B5[B5.length - 1], p = B5[B5.length - 2]; if (!c || !p || c.t + 3e5 > now + 1000 || now - (c.t + 3e5) > 2.5 * 6e4) return null; /* dernière M5 close il y a moins de 2,5 min */
+  const c = B5[B5.length - 1], p = B5[B5.length - 2]; if (!c || !p || c.t + TFMS > now + 1000 || now - (c.t + TFMS) > 2.5 * 6e4) return null; /* dernière bougie close il y a moins de 2,5 min */
   const L = []; for (let j = Math.max(0, c.i - 14400); j < c.i; j += 60) L.push(vp[j]); const rang = L.length >= 50 ? L.filter(x => x < vp[c.i]).length / L.length : null;
   /* 28/12 (filtres validés par Pierre) : sens du flux sur 50 min (−1 vendeurs … +1 acheteurs) et POC du jour en cours, mêmes calculs que verif/vwap_bt.js */
   let a = 0, w = 0; for (let i = Math.max(1, c.i - 49); i <= c.i; i++) { a += (2 * Phi(Math.log(B[i].c / B[i - 1].c) / sdr) - 1) * B[i].v; w += B[i].v; } const dom = w ? a / w : 0;
@@ -95,11 +95,11 @@ function analyser(sym, now) {
 async function zArgent(t, now) { try { const D = await charger('XAGUSD', now), j0 = Math.floor(t / 864e5) * 864e5; let sv = 0, spv = 0, sp2 = 0, z = null, der = null;
     for (const b of D.B) { if (b.t < j0) continue; if (b.t > t) break; const tp = (b.h + b.l + b.c) / 3; sv += b.v; spv += b.v * tp; sp2 += b.v * tp * tp; const vw = spv / sv, sg = Math.sqrt(Math.max(0, sp2 / sv - vw * vw)); z = sg > 0 ? (b.c - vw) / sg : 0; der = b.t; }
     return der != null && t - der <= 10 * 6e4 ? z : null; } catch (e) { console.error('[vwap] argent', e.message); return null; } }
-async function examiner(sym, now) {
-  const A = analyser(sym, now); if (!A) return; const { c, p, NIV, rang, dom, pocJour } = A, h = new Date(c.t).getUTCHours();
+async function examiner(sym, now, tf = 5) {
+  const A = analyser(sym, now, tf); if (!A) return; const { c, p, NIV, rang, dom, pocJour } = A, h = new Date(c.t).getUTCHours();
   if (!(c.sg > 0) || c.t - A.debutJour < 90 * 6e4 || h >= 20) return;
   for (const dir of [-1, 1]) {
-    const cle = `${sym}|${dir}|${c.t}`, coolK = `${sym}|${dir}`; if (ETAT.cool[coolK] && c.t < ETAT.cool[coolK]) continue; if (ETAT.vus && ETAT.vus[cle]) continue;
+    const cle = `${sym}|${dir}|${c.t}${tf !== 5 ? '|M' + tf : ''}`, coolK = `${sym}|${dir}`; if (ETAT.cool[coolK] && c.t < ETAT.cool[coolK]) continue; if (ETAT.vus && ETAT.vus[cle]) continue;
     const touche = dir < 0 ? c.h >= p.vw + 3 * p.sg : c.l <= p.vw - 3 * p.sg, revient = dir < 0 ? c.c < c.vw + 3 * c.sg : c.c > c.vw - 3 * c.sg;
     if (!(touche && revient)) continue;
     ETAT.vus = ETAT.vus || {}; ETAT.vus[cle] = now; ETAT.cool[coolK] = c.t + 30 * 6e4;
@@ -114,10 +114,10 @@ async function examiner(sym, now) {
     /* 2) USD/JPY et BTC : flux encore dans le sens de l'excès (épuisement) */
     const FE = F.flux_exces || {}; if ((FE.actifs || []).includes(sym) && !(dir * dom < -(FE.seuil ?? 0.1))) { console.log(`[vwap] ${nm} : flux ${dom.toFixed(2)} pas assez dans le sens de l'excès : écarté`); continue; }
     /* 3) or : l'argent doit lui aussi être tendu du même côté de son VWAP (sinon divergence → écarté) */
-    const FA = F.argent_or || {}; if (sym === 'XAUUSD' && FA.actif) { const zA = await zArgent(c.t + 3e5 - 6e4, now);
+    const FA = F.argent_or || {}; if (sym === 'XAUUSD' && FA.actif) { const zA = await zArgent(c.t + tf * 6e4 - 6e4, now);
       if (zA == null) console.log(`[vwap] ${nm} : données de l'argent indisponibles, filtre non appliqué`);
       else if (-dir * zA < (FA.min ?? 0.5)) { console.log(`[vwap] ${nm} : l'argent ne suit pas (écart ${zA.toFixed(2)} σ à son VWAP) : écarté`); continue; } }
-    await entrer(sym, dir, c, ext, niv, rang, now);
+    c.tf = tf; await entrer(sym, dir, c, ext, niv, rang, now);
   }
 }
 async function entrer(sym, dir, c, ext, niv, rang, now) {
@@ -149,7 +149,7 @@ async function entrer(sym, dir, c, ext, niv, rang, now) {
   if (!jambes.length) return;
   const e = jambes[0].niveau, tr = { id: `${sym}|${c.t}|${dir}`, symbole: sym, epic, sens, dir, t: now, e, sl: stop, stop, R: Math.abs(e - stop), t1, t2, be: false, maxFav: 0, fin: Math.min(now + 8 * 36e5, Math.floor(now / 864e5) * 864e5 + 21 * 36e5), jambes, risque: +risque.toFixed(2), niveaux: niv, vpin: rang };
   ETAT.ouverts.push(tr);
-  await tg(`${dir > 0 ? '🔵 ACHAT' : '🔴 VENTE'} ${sym} à ${fmt(e, sym)} (${heureR(now)}) — 3ᵉ bande du VWAP sur ${niv.join(' + ')} · flux toxique au ${Math.round(rang * 100)}ᵉ centile\n⛔ Stop ${fmt(stop, sym)} · risque ${risque.toFixed(0)} $ (1 %)\n🎯 TP1 ${fmt(t1, sym)} (${(Math.abs(t1 - e) / tr.R).toFixed(1)}R, 50 % puis break-even) · TP2 ${fmt(t2, sym)} (${(Math.abs(t2 - e) / tr.R).toFixed(1)}R) · VWAP ${fmt(c.vw + off, sym)}\nBougies : ${DATA[sym].source} · Fermeture au plus tard à ${heureR(tr.fin)}.`);
+  await tg(`${dir > 0 ? '🔵 ACHAT' : '🔴 VENTE'} ${sym} à ${fmt(e, sym)} (${heureR(now)}) — 3ᵉ bande du VWAP (M${c.tf || 5}) sur ${niv.join(' + ')} · flux toxique au ${Math.round(rang * 100)}ᵉ centile\n⛔ Stop ${fmt(stop, sym)} · risque ${risque.toFixed(0)} $ (1 %)\n🎯 TP1 ${fmt(t1, sym)} (${(Math.abs(t1 - e) / tr.R).toFixed(1)}R, 50 % puis break-even) · TP2 ${fmt(t2, sym)} (${(Math.abs(t2 - e) / tr.R).toFixed(1)}R) · VWAP ${fmt(c.vw + off, sym)}\nBougies : ${DATA[sym].source} · Fermeture au plus tard à ${heureR(tr.fin)}.`);
   sauver(`entrée ${sym} ${sens}`);
 }
 const kzAvant30 = t => { const E = require('../engine.js'), a = E.killzones(t), b = E.killzones(t + 30 * 6e4); return b.londres && !a.londres ? 'Londres' : b.us && !a.us ? 'New York' : null; }; /* 16/12 : 30 min avant une kill zone */
@@ -184,7 +184,7 @@ async function gerer(now) {
   const acc = await CAP.compte(); console.log(`[vwap] compte ${acc.id} · solde ${acc.solde} · démo ${CAP.estDemo()}`);
   if (String(acc.id) !== String(C.capital_compte_id) || !CAP.estDemo()) { await tg(`⛔ Démarrage refusé : compte actif ${acc.id}, attendu « Test indicateur » ${C.capital_compte_id}.`); return; }
   if (!ETAT.annonce_demarrage) { ETAT.annonce_demarrage = Date.now(); await tg(`Module démarré sur « Test indicateur » (solde ${acc.solde.toFixed(0)} $).\n${C.actifs.join(', ')} · 3ᵉ bande du VWAP + niveau de la veille + flux toxique ≥ 80ᵉ centile · risque ${C.risque_pct} % · 50 % au TP1 + break-even, 50 % au TP2.`); sauver('démarrage'); }
-  let dernierM5 = 0;
+  let dernierM5 = 0, dernierM1 = 0;
   while (Date.now() - DEBUT < DUREE) {
     const now = Date.now();
     try {
@@ -193,6 +193,9 @@ async function gerer(now) {
       if (m5 !== dernierM5 && now - m5 >= 20e3) { dernierM5 = m5;
         for (const sym of C.actifs) { try { await charger(sym, now); await examiner(sym, now); } catch (e) { console.error('[vwap]', sym, e.message); } }
         for (const [k, v] of Object.entries(ETAT.vus || {})) if (now - v > 2 * 864e5) delete ETAT.vus[k]; }
+      /* 30/12 (Pierre, backtest 2 ans M1 + M5, doublons < 30 min écartés : EUR/USD +33,5R → +40R, BTC +12R → +22,5R, positifs les deux années) : bougies M1 en plus */
+      const m1t = Math.floor(now / 6e4) * 6e4; if (m1t !== dernierM1 && now - m1t >= 15e3 && m1t % 3e5 !== 0) { dernierM1 = m1t;
+        for (const sym of (C.actifs_m1 || []).filter(x => C.actifs.includes(x))) { try { await charger(sym, now); await examiner(sym, now, 1); } catch (e) { console.error('[vwap] M1', sym, e.message); } } }
     } catch (e) { console.error('[vwap]', e.message); }
     await sleep(ETAT.ouverts.length ? 15000 : 10000);
   }

@@ -275,7 +275,12 @@
   "niveaux_etendus": [
    "XAUUSD"
   ],
-  "_niveaux_etendus": "29/12 (Pierre) : or seulement — niveaux des 2e et 3e jours (POC/VAH/VAL) et haut/bas de la semaine précédente en plus de la veille (backtest 2 ans +16R → +32R ; négatif sur DAX, USD/JPY, BTC an 2, EUR/USD avec sa nouvelle gestion)"
+  "_niveaux_etendus": "29/12 (Pierre) : or seulement — niveaux des 2e et 3e jours (POC/VAH/VAL) et haut/bas de la semaine précédente en plus de la veille (backtest 2 ans +16R → +32R ; négatif sur DAX, USD/JPY, BTC an 2, EUR/USD avec sa nouvelle gestion)",
+  "actifs_m1": [
+   "EURUSD",
+   "BTCUSD"
+  ],
+  "_actifs_m1": "30/12 (Pierre) : signaux aussi sur bougies M1 pour EUR/USD et BTC (mêmes filtres, un seul signal par sens toutes les 30 min). Backtest 2 ans : EUR/USD +33,5R → +40R, BTC +12R → +22,5R, positifs les deux années ; moins bon sur or, DAX, USD/JPY"
  },
  "alpha_inverse": {
   "actif": true,
