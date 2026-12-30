@@ -1,0 +1,21 @@
+name: Horaires et jours fériés d'un symbole cTrader (lecture seule)
+on:
+  workflow_dispatch:
+    inputs:
+      compte: { default: "50002094" }
+      syms: { default: "XAUUSD,GECEUR" }
+jobs:
+  h:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - env:
+          CTRADER_CLIENT_ID: ${{ secrets.CTRADER_CLIENT_ID }}
+          CTRADER_CLIENT_SECRET: ${{ secrets.CTRADER_CLIENT_SECRET }}
+          CTRADER_ACCESS_TOKEN: ${{ secrets.CTRADER_ACCESS_TOKEN }}
+          CTRADER_REFRESH_TOKEN: ${{ secrets.CTRADER_REFRESH_TOKEN }}
+          COMPTE: ${{ inputs.compte }}
+          SYMS: ${{ inputs.syms }}
+        run: node verif/horaires_ct.js
