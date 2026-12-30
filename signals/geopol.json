@@ -1,16 +1,16 @@
 {
- "le": 1798626383834,
+ "le": 1798629083630,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 1.07,
+   "pic_couverture": 0.89,
    "reference": "7 j",
-   "titres_6h": 17,
-   "titres_24h": 82,
-   "escalade": 15,
+   "titres_6h": 14,
+   "titres_24h": 78,
+   "escalade": 13,
    "apaisement": 0,
-   "ton": 0.62,
+   "ton": 0.54,
    "sens_probable": 0,
    "titres": [
     {
@@ -24,14 +24,14 @@
      "date": "Wed, 30 Dec 2026 09:30:00 GMT"
     },
     {
+     "titre": "Five oil tankers hit mines and caught fire in the Strait of Hormuz - TodayPress.tv",
+     "source": "TodayPress.tv",
+     "date": "Wed, 30 Dec 2026 09:12:55 GMT"
+    },
+    {
      "titre": "Singapore and Hong Kong Defy US Unilateral Sanctions Against Iran - WANA News Agency",
      "source": "WANA News Agency",
      "date": "Wed, 30 Dec 2026 09:09:38 GMT"
-    },
-    {
-     "titre": "Fire Aboard an Oil Tanker in the Strait of Hormuz; Another Vessel Targeted in Iraqi Waters - خبرگزاری صدای افغان(آوا)",
-     "source": "خبرگزاری صدای افغان(آوا)",
-     "date": "Wed, 30 Dec 2026 08:59:36 GMT"
     }
    ],
    "source": "Google News"
@@ -42,31 +42,31 @@
    "pic_couverture": 0.85,
    "reference": "7 j",
    "titres_6h": 10,
-   "titres_24h": 51,
-   "escalade": 11,
+   "titres_24h": 50,
+   "escalade": 10,
    "apaisement": 1,
-   "ton": 0.53,
+   "ton": 0.45,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "The Strategic Failures of Trump and Biden’s Crisis Management - National Review",
+     "source": "National Review",
+     "date": "Wed, 30 Dec 2026 11:00:00 GMT"
+    },
     {
      "titre": "From Maduro's Capture to the Iran War: 9 Geopolitical Events That Reshaped the World in 2026 - The Sentinel - of this Land, for its People",
      "source": "The Sentinel - of this Land, for its People",
      "date": "Wed, 30 Dec 2026 10:13:04 GMT"
     },
     {
+     "titre": "Group wants to tell the story behind veterans markers - Treasure Coast News",
+     "source": "Treasure Coast News",
+     "date": "Wed, 30 Dec 2026 10:01:00 GMT"
+    },
+    {
      "titre": "Singapore electricity, gas tariffs to rise in 2027 - Borneo Bulletin",
      "source": "Borneo Bulletin",
      "date": "Wed, 30 Dec 2026 08:00:12 GMT"
-    },
-    {
-     "titre": "India Flexes 'Pinaka Power': DRDO Successfully Tests Advanced Long-Range Rocket | Firstpost Live |4K - Firstpost",
-     "source": "Firstpost",
-     "date": "Wed, 30 Dec 2026 07:58:32 GMT"
-    },
-    {
-     "titre": "Gold hovers near more than one-month low ahead of Fed minutes - Ammon News",
-     "source": "Ammon News",
-     "date": "Wed, 30 Dec 2026 06:44:52 GMT"
     }
    ],
    "source": "Google News"
@@ -74,69 +74,48 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.12,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 41,
-   "titres_24h": 90,
-   "escalade": 46,
-   "apaisement": 26,
-   "ton": 0.36,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Russian strikes trap miners in Zelenskyy’s hometown hours before holiday ceasefire - NBC News",
-     "source": "NBC News",
-     "date": "Wed, 30 Dec 2026 10:19:31 GMT"
-    },
-    {
-     "titre": "Russia Ukraine War - GazetteXtra",
-     "source": "GazetteXtra",
-     "date": "Wed, 30 Dec 2026 10:11:47 GMT"
-    },
-    {
-     "titre": "In Photos: Russia-Ukraine War And Its Toll On People - Outlook India",
-     "source": "Outlook India",
-     "date": "Wed, 30 Dec 2026 10:04:55 GMT"
-    },
-    {
-     "titre": "How Europeans Lived Through the Bombing, Blackouts, and Occupation Ukrainians Face Today - UNITED24 Media",
-     "source": "UNITED24 Media",
-     "date": "Wed, 30 Dec 2026 10:00:00 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.99,
+   "pic_couverture": 1.16,
    "reference": "7 j",
-   "titres_6h": 12,
-   "titres_24h": 51,
-   "escalade": 6,
+   "titres_6h": 14,
+   "titres_24h": 53,
+   "escalade": 9,
    "apaisement": 0,
-   "ton": 0.3,
+   "ton": 0.43,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Kremlin welcomes Kim Jong Un's renewed military backing for Russia's war in Ukraine - Business Upturn",
+     "source": "Business Upturn",
+     "date": "Wed, 30 Dec 2026 11:04:08 GMT"
+    },
+    {
+     "titre": "An unrefined crisis: If Ukraine can replicate its November strike campaign, Russia's oil industry will have a very bad 2027 - theins.press",
+     "source": "theins.press",
+     "date": "Wed, 30 Dec 2026 11:00:05 GMT"
+    },
+    {
+     "titre": "The Strategic Failures of Trump and Biden’s Crisis Management - National Review",
+     "source": "National Review",
+     "date": "Wed, 30 Dec 2026 11:00:00 GMT"
+    },
     {
      "titre": "Global energy market crisis deepens: Maintaining stable fuel prices in Azerbaijan will also become challenging - ANALYSIS - Apa.az",
      "source": "Apa.az",
      "date": "Wed, 30 Dec 2026 10:01:00 GMT"
-    },
-    {
-     "titre": "Ukraine faces fresh energy assault as Zelenskiy reports 55 missiles, 350 drones - Business Upturn",
-     "source": "Business Upturn",
-     "date": "Wed, 30 Dec 2026 09:51:13 GMT"
-    },
-    {
-     "titre": "Kursk reports 3 dead, 11 injured in separate Ukrainian attacks as civilian toll mounts - Business Upturn",
-     "source": "Business Upturn",
-     "date": "Wed, 30 Dec 2026 09:36:33 GMT"
-    },
-    {
-     "titre": "From Taiwan to Ukraine: China’s foreign policy agenda for 2027 - Latest news from Azerbaijan",
-     "source": "Latest news from Azerbaijan",
-     "date": "Wed, 30 Dec 2026 09:16:37 GMT"
     }
    ],
    "source": "Google News"
@@ -144,34 +123,34 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.1,
+   "pic_couverture": 1.19,
    "reference": "7 j",
-   "titres_6h": 24,
+   "titres_6h": 26,
    "titres_24h": 97,
-   "escalade": 12,
+   "escalade": 14,
    "apaisement": 1,
-   "ton": 0.22,
+   "ton": 0.27,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "The Year in Crypto ETFs 2026: Wall Street Built More Doors as Investors Headed for the Exits - Decrypt",
+     "source": "Decrypt",
+     "date": "Wed, 30 Dec 2026 11:01:03 GMT"
+    },
+    {
+     "titre": "Bitcoin buyers on Coinbase, Binance in focus as $50K breakout stays play - TradingView",
+     "source": "TradingView",
+     "date": "Wed, 30 Dec 2026 10:25:56 GMT"
+    },
+    {
+     "titre": "Coinbase halts Bittensor TAO trading after suspected $39 million hack - Crypto Briefing",
+     "source": "Crypto Briefing",
+     "date": "Wed, 30 Dec 2026 10:25:46 GMT"
+    },
     {
      "titre": "Crypto hack losses hit a record $9.04 billion in 2026, DefiLlama data shows - PrimeXBT",
      "source": "PrimeXBT",
      "date": "Wed, 30 Dec 2026 10:02:27 GMT"
-    },
-    {
-     "titre": "21shares Adds Ethereum, Solana and Dogecoin ETFs to Its List of U.S. Fund Closures - unchainedcrypto.com",
-     "source": "unchainedcrypto.com",
-     "date": "Wed, 30 Dec 2026 10:00:00 GMT"
-    },
-    {
-     "titre": "Global Crypto Hack Losses Hit Record $9.05 Billion in 2026, With Binance Accounting for 70% - bloomingbit",
-     "source": "bloomingbit",
-     "date": "Wed, 30 Dec 2026 09:42:39 GMT"
-    },
-    {
-     "titre": "Coinbase says Christmas Day hack didn't affect customer funds - BleepingComputer",
-     "source": "BleepingComputer",
-     "date": "Wed, 30 Dec 2026 09:16:32 GMT"
     }
    ],
    "source": "Google News"
@@ -179,15 +158,25 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.56,
+   "pic_couverture": 0.64,
    "reference": "7 j",
-   "titres_6h": 8,
-   "titres_24h": 51,
-   "escalade": 12,
+   "titres_6h": 9,
+   "titres_24h": 49,
+   "escalade": 14,
    "apaisement": 1,
-   "ton": 0.55,
+   "ton": 0.59,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Lam Stock Is Down $16 Since The China Chip Vote. New Tariffs Could Hurt It More - Trefis",
+     "source": "Trefis",
+     "date": "Wed, 30 Dec 2026 10:55:52 GMT"
+    },
+    {
+     "titre": "Mexico’s footwear imports fall amid tariffs on Chinese goods - World Footwear",
+     "source": "World Footwear",
+     "date": "Wed, 30 Dec 2026 10:37:19 GMT"
+    },
     {
      "titre": "Chinese exporters face choice as India tariffs phone cases: relocate or lose out? - South China Morning Post",
      "source": "South China Morning Post",
@@ -197,16 +186,6 @@
      "titre": "China urges U.S. to heed int'l call to prevent escalation of Cuba situation - Xinhua",
      "source": "Xinhua",
      "date": "Wed, 30 Dec 2026 09:16:17 GMT"
-    },
-    {
-     "titre": "China's 2027 Trade Rules: Which Indian Stocks Stand To Gain And Lose? Dixon, Tata Motors, Waaree In Focus - NDTV Profit",
-     "source": "NDTV Profit",
-     "date": "Wed, 30 Dec 2026 09:00:22 GMT"
-    },
-    {
-     "titre": "China warns US against ‘rule of the jungle’ after Cuba strikes, backs Havana at UN Security Council - Business Upturn",
-     "source": "Business Upturn",
-     "date": "Wed, 30 Dec 2026 07:26:02 GMT"
     }
    ],
    "source": "Google News"
@@ -214,10 +193,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1798022781019,
-    "c6": 23
-   },
    {
     "t": 1798025481032,
     "c6": 19
@@ -1169,13 +1144,13 @@
    {
     "t": 1798626383834,
     "c6": 17
+   },
+   {
+    "t": 1798629083630,
+    "c6": 14
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1798022781019,
-    "c6": 10
-   },
    {
     "t": 1798025481032,
     "c6": 0
@@ -2127,13 +2102,13 @@
    {
     "t": 1798626383834,
     "c6": 10
+   },
+   {
+    "t": 1798629083630,
+    "c6": 10
    }
   ],
   "EURUSD": [
-   {
-    "t": 1798022781019,
-    "c6": 53
-   },
    {
     "t": 1798025481032,
     "c6": 0
@@ -3085,13 +3060,13 @@
    {
     "t": 1798626383834,
     "c6": 41
+   },
+   {
+    "t": 1798629083630,
+    "c6": 0
    }
   ],
   "GER40": [
-   {
-    "t": 1798022781019,
-    "c6": 20
-   },
    {
     "t": 1798025481032,
     "c6": 22
@@ -4043,13 +4018,13 @@
    {
     "t": 1798626383834,
     "c6": 12
+   },
+   {
+    "t": 1798629083630,
+    "c6": 14
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1798022781019,
-    "c6": 26
-   },
    {
     "t": 1798025481032,
     "c6": 27
@@ -5001,13 +4976,13 @@
    {
     "t": 1798626383834,
     "c6": 24
+   },
+   {
+    "t": 1798629083630,
+    "c6": 26
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1798022781019,
-    "c6": 27
-   },
    {
     "t": 1798025481032,
     "c6": 0
@@ -5959,6 +5934,10 @@
    {
     "t": 1798626383834,
     "c6": 8
+   },
+   {
+    "t": 1798629083630,
+    "c6": 9
    }
   ]
  }
