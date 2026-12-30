@@ -17,6 +17,24 @@
    "risque": 124.14,
    "fin": 1798663500000,
    "conf": "New York : cassure du range de 15 h 30 (49069 / 48828) avec déplacement (FVG M1)"
+  },
+  {
+   "id": "XAUUSD|1798641480000|1",
+   "symbole": "XAUUSD",
+   "epic": "GOLD",
+   "sens": "ACHAT",
+   "dir": 1,
+   "t": 1798641552764,
+   "e": 3547.58,
+   "sl": 3539.7599999999998,
+   "R": 7.820000000000164,
+   "tp": 3563.6100000000006,
+   "tp_r": 2,
+   "dealId": "00000000-7dc3-0380-04a5-e15f0055311e",
+   "taille": 15.61,
+   "risque": 124.17,
+   "fin": 1798663500000,
+   "conf": "New York : cassure du range de 15 h 30 (3545.81 / 3540.10) avec déplacement (FVG M1)"
   }
  ],
  "S": {
@@ -59,8 +77,8 @@
   "GER40|New York": {
    "jour": 1798588800000,
    "fait": false,
-   "dir": 0,
-   "ict": null
+   "dir": 1,
+   "ict": 1798641420000
   },
   "XAUUSD|Londres": {
    "jour": 1798588800000,
@@ -70,9 +88,9 @@
   },
   "XAUUSD|New York": {
    "jour": 1798588800000,
-   "fait": false,
-   "dir": 0,
-   "ict": null
+   "fait": true,
+   "dir": 1,
+   "ict": 1798641420000
   }
  },
  "annonce_demarrage": 1797789321906,
