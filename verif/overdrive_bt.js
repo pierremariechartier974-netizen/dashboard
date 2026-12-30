@@ -24,7 +24,8 @@ for (const [sym, X] of Object.entries(D.symboles)) {
     if (HIST.length >= 14) {
       const sig = k => { let s = 0; for (const H of HIST) s += H[k]; return s / HIST.length; };
       let sv = 0, spv = 0; const VW = new Float64Array(I.length); I.forEach((i, j) => { const b = m1[i], tp = (b.h + b.l + b.c) / 3; sv += b.v; spv += b.v * tp; VW[j] = spv / sv; });
-      for (const [nom, pas, mode, tp1] of [['papier30', 30, 'suiveur'], ['papier5', 5, 'suiveur'], ['fixe', 30, 'fixe'], ['tp1_37', 30, 'suiveur', { r: 1.67, part: 0.37 }], ['tp1_37_be', 30, 'suiveur', { r: 1.67, part: 0.37, be: true }]]) { /* 30/12 : variantes Quantis — 37 % pris à +1,67R (puis break-even ou non), reste en stop suiveur */
+      for (const [nom, pas, mode, tp1] of [['papier30', 30, 'suiveur'], ['papier5', 5, 'suiveur'], ['fixe', 30, 'fixe'], ['tp1_37', 30, 'suiveur', [{ r: 1.67, part: 0.37 }]], ['p50_2R', 30, 'suiveur', [{ r: 2, part: 0.5 }]], ['p25_3R', 30, 'suiveur', [{ r: 3, part: 0.25 }]],
+        ['p30_5R', 30, 'suiveur', [{ r: 5, part: 0.3 }]], ['p25_2R_4R', 30, 'suiveur', [{ r: 2, part: 0.25 }, { r: 4, part: 0.25 }]], ['p33_1_2_3R', 30, 'suiveur', [{ r: 1, part: 0.33 }, { r: 2, part: 0.33 }, { r: 3, part: 0.33 }]]]) { /* 30/12 : TP partiels (part = fraction de la position initiale), reste en stop suiveur */ /* 30/12 : variantes Quantis — 37 % pris à +1,67R (puis break-even ou non), reste en stop suiveur */
         let pos = null;
         const fermer = (j, px, raison) => { const b = m1[I[j]], h = new Date(b.t).getUTCHours(), cout = ((spH[h] ?? spMed) + comm);
           const brut = pos.realise + pos.reste * pos.dir * (px - pos.e) / pos.R;
@@ -37,7 +38,7 @@ for (const [sym, X] of Object.entries(D.symboles)) {
               if (!pos.tp1 && (pos.dir > 0 ? b.h >= pos.e + pos.R : b.l <= pos.e - pos.R)) { pos.tp1 = true; pos.realise += 0.5; pos.reste = 0.5; pos.stop = pos.e; }
               if (pos.dir > 0 ? b.h >= pos.e + 2 * pos.R : b.l <= pos.e - 2 * pos.R) { fermer(j, pos.e + pos.dir * 2 * pos.R, 'tp2'); continue; }
             } else { if (pos.dir > 0 ? b.l <= pos.stop : b.h >= pos.stop) { fermer(j, pos.stop, 'stop'); continue; }
-              if (tp1 && !pos.tp1 && (pos.dir > 0 ? b.h >= pos.e + tp1.r * pos.R : b.l <= pos.e - tp1.r * pos.R)) { pos.tp1 = true; pos.realise += tp1.part * tp1.r; pos.reste = 1 - tp1.part; if (tp1.be && pos.dir * (pos.e - pos.stop) > 0) pos.stop = pos.e; } }
+              for (const [n, T] of (tp1 || []).entries()) if (!(pos.faits || []).includes(n) && (pos.dir > 0 ? b.h >= pos.e + T.r * pos.R : b.l <= pos.e - T.r * pos.R)) { pos.faits = [...(pos.faits || []), n]; pos.realise += T.part * T.r; pos.reste -= T.part; } }
           }
           if (hh >= hSortie - 1 / 60 - 1e-9 || j === I.length - 1) { if (pos) fermer(j, b.c, 'fin de séance'); break; }
           const ctrl = (Math.floor((b.t - t0) / 6e4) + 1) % pas === 0; if (!ctrl) continue;
@@ -57,6 +58,6 @@ for (const [sym, X] of Object.entries(D.symboles)) {
 fs.writeFileSync('/tmp/overdrive.json', JSON.stringify(OUT));
 const t0 = Math.min(...OUT.map(x => x.t)), mid = t0 + 365 * 864e5;
 const st = L => { const R = L.map(x => x.r); if (!R.length) return '   0'; const g = R.filter(r => r > 0).reduce((a, b) => a + b, 0), p = -R.filter(r => r < 0).reduce((a, b) => a + b, 0), s = R.reduce((a, b) => a + b, 0); return `${String(R.length).padStart(4)} ${(s >= 0 ? '+' : '') + s.toFixed(1)}R PF ${p ? (g / p).toFixed(2) : '∞'}`; };
-for (const sym of [...new Set(OUT.map(x => x.sym))]) for (const nom of ['papier30', 'tp1_37', 'tp1_37_be']) for (const f of [false, true]) {
+for (const sym of [...new Set(OUT.map(x => x.sym))]) for (const nom of ['papier30', 'tp1_37', 'p50_2R', 'p25_3R', 'p30_5R', 'p25_2R_4R', 'p33_1_2_3R']) for (const f of [false, true]) {
   const L = OUT.filter(x => x.sym === sym && x.nom === nom && (!f || x.fort));
   console.log(`[overdrive] ${sym.padEnd(7)} ${(nom + (f ? ' fort' : '')).padEnd(14)} ${st(L)} | an1 ${st(L.filter(x => x.t < mid))} | an2 ${st(L.filter(x => x.t >= mid))} | frais moy ${(L.reduce((a, b) => a + b.cout, 0) / (L.length || 1)).toFixed(2)}R`); }
