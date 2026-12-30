@@ -1,37 +1,37 @@
 {
- "le": 1798638987103,
+ "le": 1798641690355,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.83,
+   "pic_couverture": 0.89,
    "reference": "7 j",
-   "titres_6h": 13,
+   "titres_6h": 14,
    "titres_24h": 79,
    "escalade": 13,
    "apaisement": 0,
-   "ton": 0.42,
+   "ton": 0.38,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "UAE Expands Oil Flow Amidst Hormuz Crisis - Investing News Network",
+     "source": "Investing News Network",
+     "date": "Wed, 30 Dec 2026 14:33:47 GMT"
+    },
+    {
+     "titre": "Iran claims five more oil tankers hit naval mines in Strait of Hormuz - Dunya News",
+     "source": "Dunya News",
+     "date": "Wed, 30 Dec 2026 14:30:01 GMT"
+    },
+    {
+     "titre": "Pipelines bypassing Strait of Hormuz provide critical outlets for Middle East crude oil - U.S. Energy Information Administration (EIA) (.gov)",
+     "source": "U.S. Energy Information Administration (EIA) (.gov)",
+     "date": "Wed, 30 Dec 2026 14:03:04 GMT"
+    },
     {
      "titre": "Opinion | The oil shock that didn’t shock the economy - The Washington Post",
      "source": "The Washington Post",
      "date": "Wed, 30 Dec 2026 13:47:38 GMT"
-    },
-    {
-     "titre": "Why A Hormuz Shock Could Trigger A Future Global Oil Supply Shortage - Enverus",
-     "source": "Enverus",
-     "date": "Wed, 30 Dec 2026 12:32:06 GMT"
-    },
-    {
-     "titre": "How Oil Gave Back Its Hormuz Spike as Brent Slipped - Kalkine Media",
-     "source": "Kalkine Media",
-     "date": "Wed, 30 Dec 2026 12:09:00 GMT"
-    },
-    {
-     "titre": "Police seek 10-day remand for ex-army officer in crude bomb attack case - Dhaka Tribune",
-     "source": "Dhaka Tribune",
-     "date": "Wed, 30 Dec 2026 12:08:31 GMT"
     }
    ],
    "source": "Google News"
@@ -42,12 +42,17 @@
    "pic_couverture": 0.77,
    "reference": "7 j",
    "titres_6h": 9,
-   "titres_24h": 52,
-   "escalade": 11,
+   "titres_24h": 51,
+   "escalade": 13,
    "apaisement": 1,
-   "ton": 0.48,
+   "ton": 0.52,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "India's banks are strong, but RBI warns against complacency as gold loan stress builds - The New Indian Express",
+     "source": "The New Indian Express",
+     "date": "Wed, 30 Dec 2026 14:14:06 GMT"
+    },
     {
      "titre": "Sherritt chief hopes US will lift sanctions on Cuba mine soon, shares soar - Mining.com",
      "source": "Mining.com",
@@ -62,11 +67,6 @@
      "titre": "Markets in 2026: Bombs, bonds and bots - The State",
      "source": "The State",
      "date": "Wed, 30 Dec 2026 12:37:11 GMT"
-    },
-    {
-     "titre": "Electricity consumers’ association urges President to cut tariffs by one-third - Hiru News",
-     "source": "Hiru News",
-     "date": "Wed, 30 Dec 2026 12:34:36 GMT"
     }
    ],
    "source": "Google News"
@@ -74,69 +74,69 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.27,
+   "pic_couverture": 1.58,
    "reference": "7 j",
-   "titres_6h": 46,
+   "titres_6h": 57,
    "titres_24h": 80,
-   "escalade": 49,
-   "apaisement": 32,
+   "escalade": 52,
+   "apaisement": 34,
    "ton": 0.26,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Inside the Kh-69, Russia’s Cruise Missile Originally Developed for Its Su-57 Fighter - UNITED24 Media",
-     "source": "UNITED24 Media",
-     "date": "Wed, 30 Dec 2026 13:42:03 GMT"
+     "titre": "Trump and Putin Discuss Ukraine War in Phone Call as POW Exchange Continues - The Moscow Times",
+     "source": "The Moscow Times",
+     "date": "Wed, 30 Dec 2026 14:37:38 GMT"
     },
     {
-     "titre": "Russia and Ukraine begin prisoner swap despite barrages and before brief ceasefire begins - KTVN",
-     "source": "KTVN",
-     "date": "Wed, 30 Dec 2026 13:39:15 GMT"
+     "titre": "Russia, Ukraine exchange 700 prisoners amid fresh attacks ahead of New Year ceasefire - Firstpost",
+     "source": "Firstpost",
+     "date": "Wed, 30 Dec 2026 14:23:00 GMT"
     },
     {
-     "titre": "Russia, Ukraine exchange 700 prisoners of war in first phase of 2-day swap, Moscow says - Anadolu Ajansı",
+     "titre": "Trump says Putin wants to end Russia-Ukraine war, announces major prisoner swap - Anadolu Ajansı",
      "source": "Anadolu Ajansı",
-     "date": "Wed, 30 Dec 2026 13:39:10 GMT"
+     "date": "Wed, 30 Dec 2026 14:21:59 GMT"
     },
     {
-     "titre": "Russian strikes cut power and water across Ukraine hours before truce - PRESS Insider",
-     "source": "PRESS Insider",
-     "date": "Wed, 30 Dec 2026 13:35:00 GMT"
+     "titre": "Russia-Ukraine ceasefire and prisoner swap set - FOX 9 Minneapolis-St. Paul",
+     "source": "FOX 9 Minneapolis-St. Paul",
+     "date": "Wed, 30 Dec 2026 14:21:15 GMT"
     }
    ],
    "source": "Google News"
   },
   "GER40": {
    "nom": "DAX",
-   "niveau": "normal",
-   "pic_couverture": 1.51,
+   "niveau": "élevé",
+   "pic_couverture": 1.86,
    "reference": "7 j",
-   "titres_6h": 18,
-   "titres_24h": 54,
-   "escalade": 10,
+   "titres_6h": 22,
+   "titres_24h": 53,
+   "escalade": 12,
    "apaisement": 1,
-   "ton": 0.32,
-   "sens_probable": 0,
+   "ton": 0.37,
+   "sens_probable": -1,
    "titres": [
     {
-     "titre": "IANS Year Ender: UN pulled back from precipitous leadership chaos, but underlying UNSC faultlines persist - MorungExpress",
-     "source": "MorungExpress",
-     "date": "Wed, 30 Dec 2026 13:50:55 GMT"
+     "titre": "Russian strike reportedly halts gas flows temporarily, disruption raises fresh energy concerns - Business Upturn",
+     "source": "Business Upturn",
+     "date": "Wed, 30 Dec 2026 14:09:50 GMT"
     },
     {
-     "titre": "Europe's Gas Crunch in Seven Numbers: War, Russia's Exit and the Race for LNG Before 2027 - kalkine.com",
-     "source": "kalkine.com",
-     "date": "Wed, 30 Dec 2026 13:30:00 GMT"
+     "titre": "Russian strikes hit Ukraine's power grid, leaving hundreds of thousands without electricity - Business Upturn",
+     "source": "Business Upturn",
+     "date": "Wed, 30 Dec 2026 14:04:29 GMT"
     },
     {
-     "titre": "Russia hits Ukrainian military and energy sites ahead of POW swap and brief ceasefire - WGN-TV",
-     "source": "WGN-TV",
-     "date": "Wed, 30 Dec 2026 12:42:20 GMT"
+     "titre": "Fico tells Putin the EU and Russia need each other as Slovakia challenges Brussels over energy and sanctions - Latin Times",
+     "source": "Latin Times",
+     "date": "Wed, 30 Dec 2026 13:57:26 GMT"
     },
     {
-     "titre": "Oil Crisis Drives Record Fuel Prices Across US in 2026 - Peradaban.id",
-     "source": "Peradaban.id",
-     "date": "Wed, 30 Dec 2026 12:36:03 GMT"
+     "titre": "IANS Year Ender: UN pulled back from precipitous leadership chaos, but underlying UNSC faultlines persist - Social News XYZ",
+     "source": "Social News XYZ",
+     "date": "Wed, 30 Dec 2026 13:40:13 GMT"
     }
    ],
    "source": "Google News"
@@ -144,34 +144,34 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.62,
+   "pic_couverture": 1.67,
    "reference": "7 j",
-   "titres_6h": 35,
-   "titres_24h": 98,
+   "titres_6h": 36,
+   "titres_24h": 97,
    "escalade": 17,
    "apaisement": 1,
-   "ton": 0.31,
+   "ton": 0.3,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Minnesota’s Crypto ATM Removal Deadline Is Dec. 31 - The Defiant",
+     "source": "The Defiant",
+     "date": "Wed, 30 Dec 2026 14:28:43 GMT"
+    },
+    {
+     "titre": "Bitcoin ETFs Lose $12.7 Million as Institutional Demand Falters Before 2027 - CryptoRank",
+     "source": "CryptoRank",
+     "date": "Wed, 30 Dec 2026 14:19:06 GMT"
+    },
+    {
+     "titre": "Crypto Hack Losses Hit Record $9.05B in 2026: DefiLlama - FinanceFeeds",
+     "source": "FinanceFeeds",
+     "date": "Wed, 30 Dec 2026 14:11:00 GMT"
+    },
     {
      "titre": "U.S. Spot Bitcoin ETFs Lose $7 Billion This Year, Headed for First Annual Net Outflow Since 2024 Launch - bloomingbit",
      "source": "bloomingbit",
      "date": "Wed, 30 Dec 2026 13:53:06 GMT"
-    },
-    {
-     "titre": "Zero Fees Couldn't Save 21Shares' Ethereum, Solana, Dogecoin ETFs - Benzinga",
-     "source": "Benzinga",
-     "date": "Wed, 30 Dec 2026 13:15:32 GMT"
-    },
-    {
-     "titre": "Bittensor co-founder pledges to repay hack victims in coming weeks - Crypto Briefing",
-     "source": "Crypto Briefing",
-     "date": "Wed, 30 Dec 2026 13:14:31 GMT"
-    },
-    {
-     "titre": "Bitcoin Survives 'Going to Zero' Fears as Strategist Calls the Bottom - Bitcoin News",
-     "source": "Bitcoin News",
-     "date": "Wed, 30 Dec 2026 13:13:05 GMT"
     }
    ],
    "source": "Google News"
@@ -179,13 +179,13 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.87,
+   "pic_couverture": 0.88,
    "reference": "7 j",
    "titres_6h": 12,
-   "titres_24h": 54,
-   "escalade": 16,
+   "titres_24h": 57,
+   "escalade": 17,
    "apaisement": 2,
-   "ton": 0.58,
+   "ton": 0.62,
    "sens_probable": 0,
    "titres": [
     {
@@ -194,9 +194,9 @@
      "date": "Wed, 30 Dec 2026 13:35:40 GMT"
     },
     {
-     "titre": "Is China’s return to US coal a demand rebound, or just a chip in trade bargaining? - South China Morning Post",
-     "source": "South China Morning Post",
-     "date": "Wed, 30 Dec 2026 13:30:12 GMT"
+     "titre": "China expected to start with measured retaliation over US chip curbs - The Edge Malaysia",
+     "source": "The Edge Malaysia",
+     "date": "Wed, 30 Dec 2026 12:24:30 GMT"
     },
     {
      "titre": "No panic over US chip ban as it may spur China’s breakthrough: state media - South China Morning Post",
@@ -214,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1798036295165,
-    "c6": 0
-   },
    {
     "t": 1798038984184,
     "c6": 35
@@ -1169,13 +1165,13 @@
    {
     "t": 1798638987103,
     "c6": 13
+   },
+   {
+    "t": 1798641690355,
+    "c6": 14
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1798036295165,
-    "c6": 20
-   },
    {
     "t": 1798038984184,
     "c6": 17
@@ -2127,13 +2123,13 @@
    {
     "t": 1798638987103,
     "c6": 9
+   },
+   {
+    "t": 1798641690355,
+    "c6": 9
    }
   ],
   "EURUSD": [
-   {
-    "t": 1798036295165,
-    "c6": 63
-   },
    {
     "t": 1798038984184,
     "c6": 62
@@ -3085,13 +3081,13 @@
    {
     "t": 1798638987103,
     "c6": 46
+   },
+   {
+    "t": 1798641690355,
+    "c6": 57
    }
   ],
   "GER40": [
-   {
-    "t": 1798036295165,
-    "c6": 26
-   },
    {
     "t": 1798038984184,
     "c6": 30
@@ -4043,13 +4039,13 @@
    {
     "t": 1798638987103,
     "c6": 18
+   },
+   {
+    "t": 1798641690355,
+    "c6": 22
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1798036295165,
-    "c6": 33
-   },
    {
     "t": 1798038984184,
     "c6": 29
@@ -5001,13 +4997,13 @@
    {
     "t": 1798638987103,
     "c6": 35
+   },
+   {
+    "t": 1798641690355,
+    "c6": 36
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1798036295165,
-    "c6": 44
-   },
    {
     "t": 1798038984184,
     "c6": 47
@@ -5958,6 +5954,10 @@
    },
    {
     "t": 1798638987103,
+    "c6": 12
+   },
+   {
+    "t": 1798641690355,
     "c6": 12
    }
   ]
