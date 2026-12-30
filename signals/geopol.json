@@ -1,16 +1,16 @@
 {
- "le": 1798602125556,
+ "le": 1798604789154,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.31,
+   "pic_couverture": 0.19,
    "reference": "7 j",
-   "titres_6h": 5,
+   "titres_6h": 3,
    "titres_24h": 97,
-   "escalade": 15,
+   "escalade": 14,
    "apaisement": 1,
-   "ton": 0.48,
+   "ton": 0.52,
    "sens_probable": 0,
    "titres": [
     {
@@ -24,14 +24,14 @@
      "date": "Wed, 30 Dec 2026 02:10:07 GMT"
     },
     {
-     "titre": "China’s Economic Support to Cuba Faces Test After US Strikes - Bloomberg.com",
-     "source": "Bloomberg.com",
-     "date": "Wed, 30 Dec 2026 00:35:00 GMT"
-    },
-    {
      "titre": "Oil prices dip despite Gulf tanker attacks - Reuters",
      "source": "Reuters",
      "date": "Tue, 29 Dec 2026 22:33:19 GMT"
+    },
+    {
+     "titre": "The ways energy was weaponized in 2026 - Marketplace.org",
+     "source": "Marketplace.org",
+     "date": "Tue, 29 Dec 2026 22:00:34 GMT"
     }
    ],
    "source": "Google News"
@@ -39,15 +39,20 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.59,
+   "pic_couverture": 0.67,
    "reference": "7 j",
-   "titres_6h": 7,
-   "titres_24h": 49,
-   "escalade": 8,
+   "titres_6h": 8,
+   "titres_24h": 52,
+   "escalade": 9,
    "apaisement": 1,
-   "ton": 0.47,
+   "ton": 0.57,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Trump ‘seriously considering renewing Iran war’ — report - Hiru News",
+     "source": "Hiru News",
+     "date": "Wed, 30 Dec 2026 03:36:17 GMT"
+    },
     {
      "titre": "Cryptocurrency’s 2026 rout shatters its safe-haven image - Moneycontrol.com",
      "source": "Moneycontrol.com",
@@ -62,11 +67,6 @@
      "titre": "After Bombing Cuba, Trump Talks of a 'Rally': 'Geopolitical Shocks Are Buying Opportunities' - 뉴스1",
      "source": "뉴스1",
      "date": "Wed, 30 Dec 2026 00:58:57 GMT"
-    },
-    {
-     "titre": "Why Goldman Sachs expects US inflation to fall in 2027 and when the Fed may cut rates - The Financial Express",
-     "source": "The Financial Express",
-     "date": "Wed, 30 Dec 2026 00:36:00 GMT"
     }
    ],
    "source": "Google News"
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.52,
+   "pic_couverture": 0.47,
    "reference": "7 j",
-   "titres_6h": 19,
-   "titres_24h": 92,
-   "escalade": 40,
-   "apaisement": 20,
-   "ton": 0.31,
+   "titres_6h": 17,
+   "titres_24h": 91,
+   "escalade": 38,
+   "apaisement": 19,
+   "ton": 0.35,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Russia-Ukraine Prisoner Swap: 1,400 Due Home for New Year’s as Missiles Hit Kyiv Before Truce - Around Prague",
-     "source": "Around Prague",
-     "date": "Wed, 30 Dec 2026 03:23:43 GMT"
+     "titre": "War, Learning and Strategy: The Top Ten of 2026 - Futura Doctrina | Mick Ryan",
+     "source": "Futura Doctrina | Mick Ryan",
+     "date": "Wed, 30 Dec 2026 04:03:55 GMT"
+    },
+    {
+     "titre": "Ukraine-Russia war latest: Putin’s forces launch airstrikes on Kyiv ahead of New Year ceasefire - Yahoo News UK",
+     "source": "Yahoo News UK",
+     "date": "Wed, 30 Dec 2026 03:43:00 GMT"
+    },
+    {
+     "titre": "Russia attacks Kyiv ahead of New Year ceasefire - DW.com",
+     "source": "DW.com",
+     "date": "Wed, 30 Dec 2026 03:37:38 GMT"
     },
     {
      "titre": "Russia, Ukraine to swap 1,400 prisoners as Trump confirms New Year ceasefire - 巴士的報",
      "source": "巴士的報",
      "date": "Wed, 30 Dec 2026 02:47:19 GMT"
-    },
-    {
-     "titre": "Trump says Russia-Ukraine New Year ceasefire to begin early Thursday - chinadailyhk",
-     "source": "chinadailyhk",
-     "date": "Wed, 30 Dec 2026 02:45:43 GMT"
-    },
-    {
-     "titre": "Update | Ukraine capital comes under missile attack hours before New Year truce - South China Morning Post",
-     "source": "South China Morning Post",
-     "date": "Wed, 30 Dec 2026 02:38:11 GMT"
     }
    ],
    "source": "Google News"
@@ -109,15 +109,36 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 0.49,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 6,
+   "titres_24h": 52,
+   "escalade": 9,
+   "apaisement": 2,
+   "ton": 0.41,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "The New York Times, the bombing of Cuba and the crisis of American imperialism - World Socialist Web Site",
+     "source": "World Socialist Web Site",
+     "date": "Wed, 30 Dec 2026 03:35:05 GMT"
+    },
+    {
+     "titre": "Could Trump’s military strikes on Cuba deepen divisions between the US and Europe? - Latest news from Azerbaijan",
+     "source": "Latest news from Azerbaijan",
+     "date": "Wed, 30 Dec 2026 02:14:45 GMT"
+    },
+    {
+     "titre": "Could US military strikes against Cuba trigger a wider international geopolitical crisis? - Latest news from Azerbaijan",
+     "source": "Latest news from Azerbaijan",
+     "date": "Wed, 30 Dec 2026 01:54:26 GMT"
+    },
+    {
+     "titre": "China’s military build-up raises crisis risk with US and allies, Pentagon warns - South China Morning Post",
+     "source": "South China Morning Post",
+     "date": "Wed, 30 Dec 2026 00:14:52 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "BTCUSD": {
@@ -127,30 +148,30 @@
    "reference": "7 j",
    "titres_6h": 23,
    "titres_24h": 95,
-   "escalade": 13,
+   "escalade": 14,
    "apaisement": 3,
-   "ton": 0.19,
+   "ton": 0.21,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "India Has No Plans for Comprehensive Crypto Regulation, 30% Tax and 1% TDS to Continue - CAclubindia",
+     "source": "CAclubindia",
+     "date": "Wed, 30 Dec 2026 03:56:00 GMT"
+    },
     {
      "titre": "BTC NTA 29-12-2026 $1.94082 - BusinessDesk",
      "source": "BusinessDesk",
      "date": "Wed, 30 Dec 2026 02:41:20 GMT"
     },
     {
-     "titre": "Seoul accuses North Korea of US$7b crypto heist spree, including Binance hack - Newswav",
-     "source": "Newswav",
-     "date": "Wed, 30 Dec 2026 02:18:00 GMT"
+     "titre": "Seoul accuses North Korea of US$7b crypto heist spree, including Binance hack - Malay Mail",
+     "source": "Malay Mail",
+     "date": "Wed, 30 Dec 2026 02:34:02 GMT"
     },
     {
-     "titre": "Brasil Bitcoin Hack: $6.7M Flagged, Platform Suspended - shattered.io",
-     "source": "shattered.io",
-     "date": "Wed, 30 Dec 2026 01:35:41 GMT"
-    },
-    {
-     "titre": "21Shares to liquidate Ethereum and Solana staking ETFs along with Dogecoin ETF in the US - Cryptonews.net",
-     "source": "Cryptonews.net",
-     "date": "Wed, 30 Dec 2026 01:34:20 GMT"
+     "titre": "Microsoft AI CEO calls for ‘outright ban’ on self-sustaining AI agents - TradingView",
+     "source": "TradingView",
+     "date": "Wed, 30 Dec 2026 01:54:00 GMT"
     }
    ],
    "source": "Google News"
@@ -158,24 +179,41 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 0.35,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 5,
+   "titres_24h": 50,
+   "escalade": 9,
+   "apaisement": 2,
+   "ton": 0.58,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "China, Russia condemn US strikes on Cuba | GMA News\n\nWATCH: At the UN Security Council meeting yesterday, Dec. 29, China and Russia representatives condemned the U.S. strikes on Cuba, urging a stop to military action and the economic blockade of the island.\n\nVassily Nebenzia, UN Ambassador of Russia, called the use of force against Cuba a \"premeditated, entirely unprovoked, and unlawful\" act.\n\nChina's UN Ambassador Fu Cong, on the other hand, said the alleged strikes violated Cuba's sovereignty as well as the international law and principles of the UN Charter.\n\nCourtesy: Reuters\n\nVisit gmanetwork.com/news for more updates. - Facebook",
+     "source": "Facebook",
+     "date": "Wed, 30 Dec 2026 04:21:28 GMT"
+    },
+    {
+     "titre": "Top 10 China Stories of 2026: US–China Trade War - NTD News",
+     "source": "NTD News",
+     "date": "Wed, 30 Dec 2026 01:39:32 GMT"
+    },
+    {
+     "titre": "Australia distances itself from US military action in Cuba as Prime Minister Albanese calls for diplomacy - The Australia Today",
+     "source": "The Australia Today",
+     "date": "Wed, 30 Dec 2026 01:07:31 GMT"
+    },
+    {
+     "titre": "China extends economic stimulus into 2027 but cuts subsidies for smartphones and petrol cars - Proactive Investors Australia",
+     "source": "Proactive Investors Australia",
+     "date": "Wed, 30 Dec 2026 01:06:48 GMT"
+    }
+   ],
    "source": "Google News"
   }
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797999075128,
-    "c6": 9
-   },
    {
     "t": 1798001782413,
     "c6": 13
@@ -1127,13 +1165,13 @@
    {
     "t": 1798602125556,
     "c6": 5
+   },
+   {
+    "t": 1798604789154,
+    "c6": 3
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797999075128,
-    "c6": 7
-   },
    {
     "t": 1798001782413,
     "c6": 8
@@ -2085,13 +2123,13 @@
    {
     "t": 1798602125556,
     "c6": 7
+   },
+   {
+    "t": 1798604789154,
+    "c6": 8
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797999075128,
-    "c6": 15
-   },
    {
     "t": 1798001782413,
     "c6": 18
@@ -3043,13 +3081,13 @@
    {
     "t": 1798602125556,
     "c6": 19
+   },
+   {
+    "t": 1798604789154,
+    "c6": 17
    }
   ],
   "GER40": [
-   {
-    "t": 1797999075128,
-    "c6": 2
-   },
    {
     "t": 1798001782413,
     "c6": 3
@@ -4001,13 +4039,13 @@
    {
     "t": 1798602125556,
     "c6": 0
+   },
+   {
+    "t": 1798604789154,
+    "c6": 6
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797999075128,
-    "c6": 16
-   },
    {
     "t": 1798001782413,
     "c6": 15
@@ -4959,13 +4997,13 @@
    {
     "t": 1798602125556,
     "c6": 23
+   },
+   {
+    "t": 1798604789154,
+    "c6": 23
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797999075128,
-    "c6": 15
-   },
    {
     "t": 1798001782413,
     "c6": 13
@@ -5917,6 +5955,10 @@
    {
     "t": 1798602125556,
     "c6": 0
+   },
+   {
+    "t": 1798604789154,
+    "c6": 5
    }
   ]
  }
