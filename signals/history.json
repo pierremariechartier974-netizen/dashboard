@@ -7714,7 +7714,7 @@
    "m5": false
   },
   "statut": "ouvert",
-  "etapes": 0,
+  "etapes": 1,
   "stop_initial": 26364.9,
   "tp1_pris": false,
   "tp2_pris": false,
@@ -7725,7 +7725,8 @@
     "tf": "H1"
    }
   ],
-  "stop_courant": 26364.9
+  "stop_courant": 26465,
+  "kz_be_t": 1798615825180
  },
  {
   "cle": "EURUSD|-1|1.06686",
