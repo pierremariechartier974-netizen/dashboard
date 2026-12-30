@@ -1,37 +1,37 @@
 {
- "le": 1798652495318,
+ "le": 1798655194812,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 1.23,
+   "pic_couverture": 1.17,
    "reference": "7 j",
-   "titres_6h": 19,
-   "titres_24h": 84,
-   "escalade": 12,
-   "apaisement": 1,
-   "ton": 0.28,
+   "titres_6h": 18,
+   "titres_24h": 79,
+   "escalade": 11,
+   "apaisement": 0,
+   "ton": 0.29,
    "sens_probable": 0,
    "titres": [
     {
      "titre": "Opinion | The oil shock that didn’t shock the economy - The Washington Post",
      "source": "The Washington Post",
-     "date": "Wed, 30 Dec 2026 16:47:38 GMT"
+     "date": "Wed, 30 Dec 2026 18:17:38 GMT"
     },
     {
-     "titre": "Iran Effectively Closed the Strait of Hormuz. Wall Street Warned of $200 Oil. Brent Crude Is Trading Below $90 - National Security Journal",
-     "source": "National Security Journal",
-     "date": "Wed, 30 Dec 2026 16:44:12 GMT"
+     "titre": "Iran Claims 6 Oil Tankers Caught Fire In Strait Of Hormuz, Issues Fresh Warning To International Shipping - Free Press Journal",
+     "source": "Free Press Journal",
+     "date": "Wed, 30 Dec 2026 17:37:19 GMT"
     },
     {
-     "titre": "Saudis Continue to Focus on Oil Targets in Houthi Ports - The Maritime Executive",
-     "source": "The Maritime Executive",
-     "date": "Wed, 30 Dec 2026 16:40:35 GMT"
+     "titre": "Oil Tanker Catches Fire East of Strait of Hormuz - WANA News Agency",
+     "source": "WANA News Agency",
+     "date": "Wed, 30 Dec 2026 17:34:40 GMT"
     },
     {
-     "titre": "How Trump is wielding Venezuela's oil to push for regime change in Cuba - CNBC",
-     "source": "CNBC",
-     "date": "Wed, 30 Dec 2026 16:35:48 GMT"
+     "titre": "Cuba: Trump’s strike on Havana condemned as ‘flagrant violation’ of United Nations charter - Channel 4",
+     "source": "Channel 4",
+     "date": "Wed, 30 Dec 2026 17:17:39 GMT"
     }
    ],
    "source": "Google News"
@@ -39,15 +39,20 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.96,
+   "pic_couverture": 0.88,
    "reference": "7 j",
-   "titres_6h": 11,
-   "titres_24h": 53,
-   "escalade": 12,
-   "apaisement": 2,
-   "ton": 0.36,
+   "titres_6h": 10,
+   "titres_24h": 49,
+   "escalade": 11,
+   "apaisement": 1,
+   "ton": 0.45,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Egypt’s Intervention in Sudan and the Making of a Confrontation with Ethiopia - horn review",
+     "source": "horn review",
+     "date": "Wed, 30 Dec 2026 18:08:03 GMT"
+    },
     {
      "titre": "Markets in 2026: Bombs, bonds and bots - Reuters",
      "source": "Reuters",
@@ -62,62 +67,67 @@
      "titre": "Anfield Energy bets on US uranium revival as global competition for nuclear fuel intensifies - Mining.com",
      "source": "Mining.com",
      "date": "Wed, 30 Dec 2026 15:59:01 GMT"
-    },
-    {
-     "titre": "Arab League’s Resolution Undermines Peace, Emboldens Forces Seeking to Destabilize the Horn of Africa - ENA English",
-     "source": "ENA English",
-     "date": "Wed, 30 Dec 2026 15:34:40 GMT"
     }
    ],
    "source": "Google News"
   },
   "EURUSD": {
    "nom": "EUR/USD",
-   "niveau": "normal",
-   "pic_couverture": 1.72,
+   "niveau": "élevé",
+   "pic_couverture": 1.81,
    "reference": "7 j",
-   "titres_6h": 61,
-   "titres_24h": 76,
+   "titres_6h": 64,
+   "titres_24h": 82,
    "escalade": 48,
-   "apaisement": 28,
-   "ton": 0.29,
-   "sens_probable": 0,
+   "apaisement": 31,
+   "ton": 0.22,
+   "sens_probable": -1,
    "titres": [
     {
-     "titre": "President Has \"Strong Feeling\" About End To Ukraine War - NewsRadio 740 KTRH",
-     "source": "NewsRadio 740 KTRH",
-     "date": "Wed, 30 Dec 2026 17:39:18 GMT"
+     "titre": "Trump praises Erdoğan alongside Eisenkot as Ankara binds itself more closely to Washington’s plans - World Socialist Web Site",
+     "source": "World Socialist Web Site",
+     "date": "Wed, 30 Dec 2026 18:15:26 GMT"
     },
     {
-     "titre": "Russia, Ukraine start swap of prisoners after exchanging deadly strikes ahead of 48-hour truce - CBC",
-     "source": "CBC",
-     "date": "Wed, 30 Dec 2026 17:35:26 GMT"
+     "titre": "Trump says he spoke to Putin and has a 'strong feeling' the Russian leader wants to end Ukraine war - DW.com",
+     "source": "DW.com",
+     "date": "Wed, 30 Dec 2026 18:11:15 GMT"
     },
     {
-     "titre": "Crucifix Made From 20,000 Russian Shell Shards Installed in Riga’s Historic Dome Cathedral - UNITED24 Media",
-     "source": "UNITED24 Media",
-     "date": "Wed, 30 Dec 2026 17:34:02 GMT"
+     "titre": "Russia and Ukraine Are on the Eve of a New Ceasefire. Moscow Launched a New Barrage. - Yahoo",
+     "source": "Yahoo",
+     "date": "Wed, 30 Dec 2026 18:00:51 GMT"
     },
     {
-     "titre": "Trump speaks with Putin as Russia and Ukraine begin massive New Year prisoner swap - Fox News",
-     "source": "Fox News",
-     "date": "Wed, 30 Dec 2026 17:30:37 GMT"
+     "titre": "Zelensky rebukes Trump for saying Putin wants peace - The Times",
+     "source": "The Times",
+     "date": "Wed, 30 Dec 2026 17:55:00 GMT"
     }
    ],
    "source": "Google News"
   },
   "GER40": {
    "nom": "DAX",
-   "niveau": "élevé",
-   "pic_couverture": 1.82,
+   "niveau": "normal",
+   "pic_couverture": 1.73,
    "reference": "7 j",
-   "titres_6h": 21,
-   "titres_24h": 52,
-   "escalade": 16,
-   "apaisement": 3,
-   "ton": 0.36,
-   "sens_probable": -1,
+   "titres_6h": 20,
+   "titres_24h": 51,
+   "escalade": 18,
+   "apaisement": 4,
+   "ton": 0.38,
+   "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Weaponizing winter is a crime against humanity that Russia must answer for - The Kyiv Independent",
+     "source": "The Kyiv Independent",
+     "date": "Wed, 30 Dec 2026 18:02:20 GMT"
+    },
+    {
+     "titre": "An attack on Cuba could work in Ukraine's favor: why Trump will have to answer to the Senate - 24 Канал",
+     "source": "24 Канал",
+     "date": "Wed, 30 Dec 2026 18:00:00 GMT"
+    },
     {
      "titre": "Ukraine Crisis: Hundreds of Miners Trapped Underground After Russian Strikes Before New Year - International Business Times, Singapore Edition",
      "source": "International Business Times, Singapore Edition",
@@ -127,16 +137,6 @@
      "titre": "Russian Strikes Leave Eight Ukrainian Regions Facing Mass Blackouts Ahead of New Year Truce - EU Today",
      "source": "EU Today",
      "date": "Wed, 30 Dec 2026 17:21:08 GMT"
-    },
-    {
-     "titre": "Putin and Trump discuss Ukraine peace efforts and Cuba in 40-minute call, Moscow says - Türkiye Today",
-     "source": "Türkiye Today",
-     "date": "Wed, 30 Dec 2026 17:09:33 GMT"
-    },
-    {
-     "titre": "Putin Faces Crisis as Heating Fails in Russian Arctic Town - Newsweek",
-     "source": "Newsweek",
-     "date": "Wed, 30 Dec 2026 15:58:00 GMT"
     }
    ],
    "source": "Google News"
@@ -148,30 +148,30 @@
    "reference": "7 j",
    "titres_6h": 34,
    "titres_24h": 99,
-   "escalade": 21,
+   "escalade": 22,
    "apaisement": 1,
    "ton": 0.3,
    "sens_probable": 0,
    "titres": [
     {
+     "titre": "When Coinbase Could Need a New Bitcoin Perps Clearer - The Defiant",
+     "source": "The Defiant",
+     "date": "Wed, 30 Dec 2026 17:57:59 GMT"
+    },
+    {
+     "titre": "Sentiment Washout For Bitcoin? - Seeking Alpha",
+     "source": "Seeking Alpha",
+     "date": "Wed, 30 Dec 2026 17:40:00 GMT"
+    },
+    {
+     "titre": "The Trillion-Dollar Haircut - The Block",
+     "source": "The Block",
+     "date": "Wed, 30 Dec 2026 17:35:00 GMT"
+    },
+    {
      "titre": "2026 crypto hacks set a new record with $9B in losses - Cryptopolitan",
      "source": "Cryptopolitan",
      "date": "Wed, 30 Dec 2026 17:30:02 GMT"
-    },
-    {
-     "titre": "We Asked ChatGPT What Could Make XRP Lose Another Half of Its Value - 24/7 Wall St.",
-     "source": "24/7 Wall St.",
-     "date": "Wed, 30 Dec 2026 17:30:00 GMT"
-    },
-    {
-     "titre": "New York regulator aligns stablecoin rules with GENIUS Act ahead of January rollout - The Block",
-     "source": "The Block",
-     "date": "Wed, 30 Dec 2026 17:22:18 GMT"
-    },
-    {
-     "titre": "Brasil Bitcoin hack: stolen 29 BTC and 3,289 ETH still sit unmoved a day later - 99Bitcoins",
-     "source": "99Bitcoins",
-     "date": "Wed, 30 Dec 2026 16:13:08 GMT"
     }
    ],
    "source": "Google News"
@@ -179,34 +179,34 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.99,
+   "pic_couverture": 0.77,
    "reference": "7 j",
-   "titres_6h": 13,
+   "titres_6h": 10,
    "titres_24h": 59,
    "escalade": 20,
    "apaisement": 2,
-   "ton": 0.67,
+   "ton": 0.69,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Sanctions failed, so Congress voted for more - Struggle-La Lucha",
+     "source": "Struggle-La Lucha",
+     "date": "Wed, 30 Dec 2026 18:21:29 GMT"
+    },
+    {
+     "titre": "US and China secure trade truce extension, staving off damaging tariff war - Shipping Telegraph",
+     "source": "Shipping Telegraph",
+     "date": "Wed, 30 Dec 2026 17:23:23 GMT"
+    },
     {
      "titre": "Gold heads for worst year in more than a decade as rate hike fears mount - Proactive Investors Australia",
      "source": "Proactive Investors Australia",
      "date": "Wed, 30 Dec 2026 17:17:40 GMT"
     },
     {
-     "titre": "Oil heads for strongest annual gain in five years despite mounting oversupply fears - www.proactiveinvestors.com.au",
-     "source": "www.proactiveinvestors.com.au",
+     "titre": "Oil heads for strongest annual gain in five years despite mounting oversupply fears - Proactive Investors Australia",
+     "source": "Proactive Investors Australia",
      "date": "Wed, 30 Dec 2026 17:17:38 GMT"
-    },
-    {
-     "titre": "Nikki Haley Breaks With Trump Over Cuba Strikes, Calls For GOP To Rebuild Ahead Of 2028 - Foreign Policy Journal",
-     "source": "Foreign Policy Journal",
-     "date": "Wed, 30 Dec 2026 14:54:05 GMT"
-    },
-    {
-     "titre": "Trump’s tariffs have been ‘abject failure’ in achieving any goals: Experts - Al Jazeera",
-     "source": "Al Jazeera",
-     "date": "Wed, 30 Dec 2026 14:31:11 GMT"
     }
    ],
    "source": "Google News"
@@ -214,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1798048596402,
-    "c6": 31
-   },
    {
     "t": 1798051293393,
     "c6": 31
@@ -1169,13 +1165,13 @@
    {
     "t": 1798652495318,
     "c6": 19
+   },
+   {
+    "t": 1798655194812,
+    "c6": 18
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1798048596402,
-    "c6": 22
-   },
    {
     "t": 1798051293393,
     "c6": 19
@@ -2127,13 +2123,13 @@
    {
     "t": 1798652495318,
     "c6": 11
+   },
+   {
+    "t": 1798655194812,
+    "c6": 10
    }
   ],
   "EURUSD": [
-   {
-    "t": 1798048596402,
-    "c6": 60
-   },
    {
     "t": 1798051293393,
     "c6": 50
@@ -3085,13 +3081,13 @@
    {
     "t": 1798652495318,
     "c6": 61
+   },
+   {
+    "t": 1798655194812,
+    "c6": 64
    }
   ],
   "GER40": [
-   {
-    "t": 1798048596402,
-    "c6": 22
-   },
    {
     "t": 1798051293393,
     "c6": 21
@@ -4043,13 +4039,13 @@
    {
     "t": 1798652495318,
     "c6": 21
+   },
+   {
+    "t": 1798655194812,
+    "c6": 20
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1798048596402,
-    "c6": 29
-   },
    {
     "t": 1798051293393,
     "c6": 26
@@ -5001,13 +4997,13 @@
    {
     "t": 1798652495318,
     "c6": 34
+   },
+   {
+    "t": 1798655194812,
+    "c6": 34
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1798048596402,
-    "c6": 40
-   },
    {
     "t": 1798051293393,
     "c6": 33
@@ -5959,6 +5955,10 @@
    {
     "t": 1798652495318,
     "c6": 13
+   },
+   {
+    "t": 1798655194812,
+    "c6": 10
    }
   ]
  }
