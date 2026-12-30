@@ -1,16 +1,16 @@
 {
- "le": 1798586751780,
+ "le": 1798589191062,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 1.27,
+   "pic_couverture": 1.01,
    "reference": "7 j",
-   "titres_6h": 20,
-   "titres_24h": 100,
-   "escalade": 21,
+   "titres_6h": 16,
+   "titres_24h": 99,
+   "escalade": 19,
    "apaisement": 2,
-   "ton": 0.44,
+   "ton": 0.42,
    "sens_probable": 0,
    "titres": [
     {
@@ -42,12 +42,17 @@
    "pic_couverture": 0.51,
    "reference": "7 j",
    "titres_6h": 6,
-   "titres_24h": 55,
+   "titres_24h": 49,
    "escalade": 7,
    "apaisement": 0,
-   "ton": 0.44,
+   "ton": 0.5,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "‘Blood gold’ is hiding in Indian lockers: How does war-zone gold get fake papers? Is your wedding jewellery tainted? - Bhaskar English",
+     "source": "Bhaskar English",
+     "date": "Tue, 29 Dec 2026 23:30:00 GMT"
+    },
     {
      "titre": "North Korea's Kim Pledges Full Military Support To Russia In Ukraine War - Sahi",
      "source": "Sahi",
@@ -62,11 +67,6 @@
      "titre": "Dubai's Safe-Haven Reputation: Can It Ever Fully Recover? - International Relations Review",
      "source": "International Relations Review",
      "date": "Tue, 29 Dec 2026 20:57:37 GMT"
-    },
-    {
-     "titre": "Gold, Cuba and the Hidden Cost of U.S. Sanctions - U.S. Gold Bureau",
-     "source": "U.S. Gold Bureau",
-     "date": "Tue, 29 Dec 2026 20:36:01 GMT"
     }
    ],
    "source": "Google News"
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.16,
+   "pic_couverture": 1.12,
    "reference": "7 j",
-   "titres_6h": 41,
-   "titres_24h": 93,
-   "escalade": 50,
-   "apaisement": 19,
-   "ton": 0.38,
+   "titres_6h": 40,
+   "titres_24h": 92,
+   "escalade": 52,
+   "apaisement": 17,
+   "ton": 0.45,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "News Wrap: Russia intensifies attacks ahead of ceasefire - Thirteen.org",
+     "source": "Thirteen.org",
+     "date": "Tue, 29 Dec 2026 23:38:54 GMT"
+    },
+    {
+     "titre": "Zelenskyy warns Russia planning significant New Year’s Eve missile attack - Al Jazeera",
+     "source": "Al Jazeera",
+     "date": "Tue, 29 Dec 2026 23:33:49 GMT"
+    },
     {
      "titre": "Russia attacks Kyiv with ballistic missiles, strikes building - The Kyiv Independent",
      "source": "The Kyiv Independent",
      "date": "Tue, 29 Dec 2026 23:18:46 GMT"
     },
     {
-     "titre": "Russia, Ukraine to swap POWs, Zelenskiy issues warning - InDaily South Australia",
-     "source": "InDaily South Australia",
-     "date": "Tue, 29 Dec 2026 22:59:10 GMT"
-    },
-    {
-     "titre": "Explosions Rock Kyiv as Russia Launches Massive Pre-Truce Missile Attack - Kyiv Post",
-     "source": "Kyiv Post",
-     "date": "Tue, 29 Dec 2026 22:54:44 GMT"
-    },
-    {
-     "titre": "Heated UN Debate Over Cuba Strikes as Zelensky Calls Out Moscow’s Hypocrisy - Kyiv Post",
-     "source": "Kyiv Post",
-     "date": "Tue, 29 Dec 2026 22:34:43 GMT"
+     "titre": "Russia fires missiles on Kyiv, hours before New Year truce - Arab News",
+     "source": "Arab News",
+     "date": "Tue, 29 Dec 2026 23:08:06 GMT"
     }
    ],
    "source": "Google News"
@@ -109,13 +109,13 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.41,
+   "pic_couverture": 0.33,
    "reference": "7 j",
-   "titres_6h": 5,
-   "titres_24h": 53,
-   "escalade": 13,
+   "titres_6h": 4,
+   "titres_24h": 52,
+   "escalade": 12,
    "apaisement": 2,
-   "ton": 0.52,
+   "ton": 0.56,
    "sens_probable": 0,
    "titres": [
     {
@@ -144,34 +144,34 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.53,
+   "pic_couverture": 1.33,
    "reference": "7 j",
-   "titres_6h": 32,
+   "titres_6h": 28,
    "titres_24h": 96,
-   "escalade": 17,
-   "apaisement": 4,
-   "ton": 0.18,
+   "escalade": 15,
+   "apaisement": 3,
+   "ton": 0.17,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "21shares to Close Ethereum, Solana and Dogecoin ETFs, Bringing January Closures to Nine - Yahoo Finance",
+     "source": "Yahoo Finance",
+     "date": "Tue, 29 Dec 2026 23:48:00 GMT"
+    },
+    {
+     "titre": "21Shares to Liquidate 9 US Digital-Asset ETFs by January as It Reshuffles Product Lineup - bloomingbit",
+     "source": "bloomingbit",
+     "date": "Tue, 29 Dec 2026 23:24:44 GMT"
+    },
     {
      "titre": "Inside XRP ETFs’ 2026: $585M Inflows, Record Outflows and Blackrock’s Criteria - Bitcoin News",
      "source": "Bitcoin News",
      "date": "Tue, 29 Dec 2026 23:24:35 GMT"
     },
     {
-     "titre": "Musk, Zuckerberg Among Big Tech CEOs Set for U.S. House Hearing on AI Safety - bloomingbit",
-     "source": "bloomingbit",
-     "date": "Tue, 29 Dec 2026 23:03:08 GMT"
-    },
-    {
-     "titre": "21Shares to shutter 9 US crypto ETFs in January - TradingView",
-     "source": "TradingView",
-     "date": "Tue, 29 Dec 2026 23:02:40 GMT"
-    },
-    {
-     "titre": "SEC Rounds Out Crypto Custody Rule Push with Broker-Dealer Proposal - JD Supra",
-     "source": "JD Supra",
-     "date": "Tue, 29 Dec 2026 22:58:28 GMT"
+     "titre": "Coinbase Suffers Christmas Day Hack, $80 Million in Crypto Suspected Stolen - THE ELEC, Korea Electronics Industry Media",
+     "source": "THE ELEC, Korea Electronics Industry Media",
+     "date": "Tue, 29 Dec 2026 23:21:12 GMT"
     }
    ],
    "source": "Google News"
@@ -179,13 +179,13 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.41,
+   "pic_couverture": 0.34,
    "reference": "7 j",
-   "titres_6h": 6,
-   "titres_24h": 55,
-   "escalade": 18,
+   "titres_6h": 5,
+   "titres_24h": 53,
+   "escalade": 17,
    "apaisement": 2,
-   "ton": 0.73,
+   "ton": 0.79,
    "sens_probable": 0,
    "titres": [
     {
@@ -214,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797983195882,
-    "c6": 19
-   },
    {
     "t": 1797985879726,
     "c6": 18
@@ -1169,13 +1165,13 @@
    {
     "t": 1798586751780,
     "c6": 20
+   },
+   {
+    "t": 1798589191062,
+    "c6": 16
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797983195882,
-    "c6": 5
-   },
    {
     "t": 1797985879726,
     "c6": 5
@@ -2127,13 +2123,13 @@
    {
     "t": 1798586751780,
     "c6": 6
+   },
+   {
+    "t": 1798589191062,
+    "c6": 6
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797983195882,
-    "c6": 36
-   },
    {
     "t": 1797985879726,
     "c6": 37
@@ -3085,13 +3081,13 @@
    {
     "t": 1798586751780,
     "c6": 41
+   },
+   {
+    "t": 1798589191062,
+    "c6": 40
    }
   ],
   "GER40": [
-   {
-    "t": 1797983195882,
-    "c6": 8
-   },
    {
     "t": 1797985879726,
     "c6": 6
@@ -4043,13 +4039,13 @@
    {
     "t": 1798586751780,
     "c6": 5
+   },
+   {
+    "t": 1798589191062,
+    "c6": 4
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797983195882,
-    "c6": 26
-   },
    {
     "t": 1797985879726,
     "c6": 0
@@ -5001,13 +4997,13 @@
    {
     "t": 1798586751780,
     "c6": 32
+   },
+   {
+    "t": 1798589191062,
+    "c6": 28
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797983195882,
-    "c6": 11
-   },
    {
     "t": 1797985879726,
     "c6": 11
@@ -5959,6 +5955,10 @@
    {
     "t": 1798586751780,
     "c6": 6
+   },
+   {
+    "t": 1798589191062,
+    "c6": 5
    }
   ]
  }
