@@ -1040,15 +1040,16 @@
   "devise": "USD",
   "solde": 48495.41,
   "notes": [],
-  "stop_actuel": 26464,
+  "stop_actuel": 26464.1,
   "be": 1798615850461,
   "be_couts": {
-   "lvl": 26464,
-   "spread": 2,
+   "lvl": 26464.1,
+   "spread": 1.7999999999992724,
    "prime": 0,
    "nuits": 1,
    "frais_nuit": 4.9629936873
-  }
+  },
+  "tp1_marche": 1798639250193
  },
  {
   "cle": "BTCUSD|-1|48237",
@@ -1102,7 +1103,16 @@
   "risque": 242,
   "devise": "USD",
   "solde": 49769.68,
-  "notes": []
+  "notes": [],
+  "stop_actuel": 3564.85,
+  "be": 1798639251361,
+  "be_couts": {
+   "lvl": 3564.85,
+   "spread": 0.5,
+   "prime": 0,
+   "nuits": 0,
+   "frais_nuit": 0
+  }
  },
  {
   "cle": "GER40|1|26459.9",
