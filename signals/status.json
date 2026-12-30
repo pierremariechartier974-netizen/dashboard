@@ -1,21 +1,16 @@
 {
- "le": 1798668925073,
+ "le": 1798669224861,
  "fenetre": null,
  "setups": false,
  "actifs": {},
  "sources": {
-  "BTCUSD": "Capital.com",
   "GER40": "Capital.com",
   "XAUUSD": "Capital.com"
  },
  "bougies": {
-  "BTCUSD": {
-   "source": "Alpine (recalées sur Capital.com)",
-   "ecart": -34
-  },
   "GER40": {
-   "source": "Alpine (recalées sur Capital.com)",
-   "ecart": 9.4
+   "source": "Capital.com",
+   "ecart": null
   },
   "XAUUSD": {
    "source": "Alpine (recalées sur Capital.com)",
