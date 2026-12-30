@@ -1,5 +1,68 @@
 {
- "ouverts": [],
+ "ouverts": [
+  {
+   "id": "1798611900000|VENTE",
+   "t": 1798611976541,
+   "sens": "VENTE",
+   "dir": -1,
+   "e": 3570.73,
+   "sl": 3575.73,
+   "r1": 3565.73,
+   "r5": 3551.18,
+   "tp2R": 3.91,
+   "mur": 3547.935,
+   "fin": 1798640776541,
+   "jambes": [
+    {
+     "nom": "1R",
+     "part": 0.2,
+     "taille": 18.39,
+     "tp": 3565.73,
+     "dealId": "00000000-7d95-1a29-04a5-00050055311e",
+     "niveau": 3570.73,
+     "garanti": true
+    },
+    {
+     "nom": "5R",
+     "part": 0.5,
+     "taille": 45.99,
+     "tp": 3551.18,
+     "dealId": "00000000-7d95-1a3a-04a5-00050055311e",
+     "niveau": 3570.52,
+     "garanti": true
+    },
+    {
+     "nom": "mur",
+     "part": 0.30000000000000004,
+     "taille": 27.6,
+     "tp": 3547.93,
+     "dealId": "00000000-7d95-1a50-04a5-00050055311e",
+     "niveau": 3570.58,
+     "garanti": true
+    }
+   ],
+   "be": false,
+   "tp5": false,
+   "maxFav": 0,
+   "zone": {
+    "type": "supply",
+    "tf": "M15",
+    "lo": 3572.16,
+    "hi": 3582.94,
+    "ne": 1798558200000,
+    "flip": true,
+    "bos": 943,
+    "touch": null,
+    "casse": null,
+    "maxAge": 1798817400000
+   },
+   "nconf": 3,
+   "risque": 459.95,
+   "taille": 91.98,
+   "spread": 0.5,
+   "R": 5
+  }
+ ],
  "zones_prises": {
   "M15|3698.27|3705.94": 1797336005900,
   "M15|3668.07|3677.49": 1797343567694,
@@ -30,10 +93,11 @@
   "M15|3596.96|3602.38": 1798461376079,
   "M15|3602.92|3606.16": 1798538057136,
   "M30|3583.38|3590.69": 1798540930874,
-  "M30|3558.30|3567.01": 1798564625181
+  "M30|3558.30|3567.01": 1798564625181,
+  "M15|3572.16|3582.94": 1798611976541
  },
- "derniere_entree": 1798564625181,
- "derniere_bougie": 1798570680000,
+ "derniere_entree": 1798611976541,
+ "derniere_bougie": 1798611900000,
  "annonce_demarrage": 1797270835903,
  "diag": [
   {
@@ -12580,6 +12644,78 @@
    "t": 1798567080000,
    "sens": "VENTE",
    "e": 3549.52,
+   "raison": "aucune zone sur le plus haut / bas des 10 min"
+  },
+  {
+   "t": 1798610400000,
+   "sens": "VENTE",
+   "e": 3564.34,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (2 unité(s) de temps)"
+  },
+  {
+   "t": 1798610520000,
+   "sens": "ACHAT",
+   "e": 3566.23,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (1 unité(s) de temps)"
+  },
+  {
+   "t": 1798610580000,
+   "sens": "ACHAT",
+   "e": 3567.87,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (1 unité(s) de temps)"
+  },
+  {
+   "t": 1798610700000,
+   "sens": "VENTE",
+   "e": 3566.82,
+   "raison": "confluence 2/3 unités de temps"
+  },
+  {
+   "t": 1798610760000,
+   "sens": "ACHAT",
+   "e": 3567.32,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (1 unité(s) de temps)"
+  },
+  {
+   "t": 1798611120000,
+   "sens": "ACHAT",
+   "e": 3569.64,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (1 unité(s) de temps)"
+  },
+  {
+   "t": 1798611240000,
+   "sens": "VENTE",
+   "e": 3569.23,
+   "raison": "confluence 2/3 unités de temps"
+  },
+  {
+   "t": 1798611300000,
+   "sens": "VENTE",
+   "e": 3568.75,
+   "raison": "confluence 2/3 unités de temps"
+  },
+  {
+   "t": 1798611600000,
+   "sens": "ACHAT",
+   "e": 3570.02,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (1 unité(s) de temps)"
+  },
+  {
+   "t": 1798611660000,
+   "sens": "ACHAT",
+   "e": 3571.16,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (1 unité(s) de temps)"
+  },
+  {
+   "t": 1798611720000,
+   "sens": "ACHAT",
+   "e": 3571.67,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (1 unité(s) de temps)"
+  },
+  {
+   "t": 1798611780000,
+   "sens": "ACHAT",
+   "e": 3572.25,
    "raison": "aucune zone sur le plus haut / bas des 10 min"
   }
  ],
