@@ -1,37 +1,37 @@
 {
- "le": 1798655194812,
+ "le": 1798657890225,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 1.17,
+   "pic_couverture": 1.18,
    "reference": "7 j",
    "titres_6h": 18,
-   "titres_24h": 79,
-   "escalade": 11,
+   "titres_24h": 73,
+   "escalade": 9,
    "apaisement": 0,
-   "ton": 0.29,
+   "ton": 0.25,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Shafaq News..IRGC reports fire on oil tanker east of Hormuz - شفق نيوز",
+     "source": "شفق نيوز",
+     "date": "Wed, 30 Dec 2026 18:39:17 GMT"
+    },
     {
      "titre": "Opinion | The oil shock that didn’t shock the economy - The Washington Post",
      "source": "The Washington Post",
      "date": "Wed, 30 Dec 2026 18:17:38 GMT"
     },
     {
+     "titre": "Fifth oil tanker burns near Strait of Hormuz: Iranian Navy - Howl.Link",
+     "source": "Howl.Link",
+     "date": "Wed, 30 Dec 2026 18:13:38 GMT"
+    },
+    {
      "titre": "Iran Claims 6 Oil Tankers Caught Fire In Strait Of Hormuz, Issues Fresh Warning To International Shipping - Free Press Journal",
      "source": "Free Press Journal",
      "date": "Wed, 30 Dec 2026 17:37:19 GMT"
-    },
-    {
-     "titre": "Oil Tanker Catches Fire East of Strait of Hormuz - WANA News Agency",
-     "source": "WANA News Agency",
-     "date": "Wed, 30 Dec 2026 17:34:40 GMT"
-    },
-    {
-     "titre": "Cuba: Trump’s strike on Havana condemned as ‘flagrant violation’ of United Nations charter - Channel 4",
-     "source": "Channel 4",
-     "date": "Wed, 30 Dec 2026 17:17:39 GMT"
     }
    ],
    "source": "Google News"
@@ -39,15 +39,20 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.88,
+   "pic_couverture": 1.05,
    "reference": "7 j",
-   "titres_6h": 10,
-   "titres_24h": 49,
+   "titres_6h": 12,
+   "titres_24h": 53,
    "escalade": 11,
-   "apaisement": 1,
-   "ton": 0.45,
+   "apaisement": 3,
+   "ton": 0.31,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "The Balance Sheet of Sudan’s War: Ethiopia Seeks Peace, Cairo Extracts Leverage - The Times of Israel",
+     "source": "The Times of Israel",
+     "date": "Wed, 30 Dec 2026 18:34:00 GMT"
+    },
     {
      "titre": "Egypt’s Intervention in Sudan and the Making of a Confrontation with Ethiopia - horn review",
      "source": "horn review",
@@ -56,68 +61,73 @@
     {
      "titre": "Markets in 2026: Bombs, bonds and bots - Reuters",
      "source": "Reuters",
-     "date": "Wed, 30 Dec 2026 17:03:44 GMT"
+     "date": "Wed, 30 Dec 2026 17:47:26 GMT"
     },
     {
-     "titre": "Gold price nears one-month low as dollar firms ahead of Fed minutes - Mining.com",
+     "titre": "Fennell group eyes $69 million for Nunavut gold hunt - Mining.com",
      "source": "Mining.com",
-     "date": "Wed, 30 Dec 2026 15:59:35 GMT"
-    },
-    {
-     "titre": "Anfield Energy bets on US uranium revival as global competition for nuclear fuel intensifies - Mining.com",
-     "source": "Mining.com",
-     "date": "Wed, 30 Dec 2026 15:59:01 GMT"
+     "date": "Wed, 30 Dec 2026 16:03:05 GMT"
     }
    ],
    "source": "Google News"
   },
   "EURUSD": {
    "nom": "EUR/USD",
-   "niveau": "élevé",
-   "pic_couverture": 1.81,
+   "niveau": "normal",
+   "pic_couverture": 1.73,
    "reference": "7 j",
-   "titres_6h": 64,
+   "titres_6h": 61,
    "titres_24h": 82,
-   "escalade": 48,
-   "apaisement": 31,
+   "escalade": 49,
+   "apaisement": 32,
    "ton": 0.22,
-   "sens_probable": -1,
+   "sens_probable": 0,
    "titres": [
     {
-     "titre": "Trump praises Erdoğan alongside Eisenkot as Ankara binds itself more closely to Washington’s plans - World Socialist Web Site",
-     "source": "World Socialist Web Site",
-     "date": "Wed, 30 Dec 2026 18:15:26 GMT"
+     "titre": "12/30/26 National Security and Korean News and Commentary - Small Wars Journal",
+     "source": "Small Wars Journal",
+     "date": "Wed, 30 Dec 2026 19:04:03 GMT"
     },
     {
-     "titre": "Trump says he spoke to Putin and has a 'strong feeling' the Russian leader wants to end Ukraine war - DW.com",
-     "source": "DW.com",
-     "date": "Wed, 30 Dec 2026 18:11:15 GMT"
+     "titre": "Ukraine’s Drone Forces Chief Has a “Borshch Recipe” for Fighting Russia in 2027 - UNITED24 Media",
+     "source": "UNITED24 Media",
+     "date": "Wed, 30 Dec 2026 18:59:10 GMT"
     },
     {
-     "titre": "Russia and Ukraine Are on the Eve of a New Ceasefire. Moscow Launched a New Barrage. - Yahoo",
-     "source": "Yahoo",
-     "date": "Wed, 30 Dec 2026 18:00:51 GMT"
+     "titre": "Russia Plans to Send Thousands More Troops to NATO’s Doorstep - Kyiv Post",
+     "source": "Kyiv Post",
+     "date": "Wed, 30 Dec 2026 18:42:59 GMT"
     },
     {
-     "titre": "Zelensky rebukes Trump for saying Putin wants peace - The Times",
-     "source": "The Times",
-     "date": "Wed, 30 Dec 2026 17:55:00 GMT"
+     "titre": "Russia Ukraine War Prisoners - The Herald Journal",
+     "source": "The Herald Journal",
+     "date": "Wed, 30 Dec 2026 18:28:02 GMT"
     }
    ],
    "source": "Google News"
   },
   "GER40": {
    "nom": "DAX",
-   "niveau": "normal",
-   "pic_couverture": 1.73,
+   "niveau": "élevé",
+   "pic_couverture": 1.83,
    "reference": "7 j",
-   "titres_6h": 20,
-   "titres_24h": 51,
+   "titres_6h": 21,
+   "titres_24h": 57,
    "escalade": 18,
-   "apaisement": 4,
+   "apaisement": 3,
    "ton": 0.38,
-   "sens_probable": 0,
+   "sens_probable": -1,
    "titres": [
+    {
+     "titre": "80yo alliance faces brutal wipe out - Adelaide Now",
+     "source": "Adelaide Now",
+     "date": "Wed, 30 Dec 2026 18:49:35 GMT"
+    },
+    {
+     "titre": "'America's Nostradamus' makes prediction that the death of Crown Prince of Saudi Arabia in 2027 will spark 27-year war - UNILAD",
+     "source": "UNILAD",
+     "date": "Wed, 30 Dec 2026 18:48:56 GMT"
+    },
     {
      "titre": "Weaponizing winter is a crime against humanity that Russia must answer for - The Kyiv Independent",
      "source": "The Kyiv Independent",
@@ -127,16 +137,6 @@
      "titre": "An attack on Cuba could work in Ukraine's favor: why Trump will have to answer to the Senate - 24 Канал",
      "source": "24 Канал",
      "date": "Wed, 30 Dec 2026 18:00:00 GMT"
-    },
-    {
-     "titre": "Ukraine Crisis: Hundreds of Miners Trapped Underground After Russian Strikes Before New Year - International Business Times, Singapore Edition",
-     "source": "International Business Times, Singapore Edition",
-     "date": "Wed, 30 Dec 2026 17:27:12 GMT"
-    },
-    {
-     "titre": "Russian Strikes Leave Eight Ukrainian Regions Facing Mass Blackouts Ahead of New Year Truce - EU Today",
-     "source": "EU Today",
-     "date": "Wed, 30 Dec 2026 17:21:08 GMT"
     }
    ],
    "source": "Google News"
@@ -144,15 +144,25 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.58,
+   "pic_couverture": 1.4,
    "reference": "7 j",
-   "titres_6h": 34,
+   "titres_6h": 30,
    "titres_24h": 99,
-   "escalade": 22,
+   "escalade": 21,
    "apaisement": 1,
-   "ton": 0.3,
+   "ton": 0.32,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "China wants to ban all Bitcoin mining, hardware production and sales — which could be huge news for some of the world's biggest builders - TechRadar",
+     "source": "TechRadar",
+     "date": "Wed, 30 Dec 2026 19:05:00 GMT"
+    },
+    {
+     "titre": "Wall Street's Crypto ETF Push in 2026 - Briefs Finance",
+     "source": "Briefs Finance",
+     "date": "Wed, 30 Dec 2026 18:30:00 GMT"
+    },
     {
      "titre": "When Coinbase Could Need a New Bitcoin Perps Clearer - The Defiant",
      "source": "The Defiant",
@@ -162,16 +172,6 @@
      "titre": "Sentiment Washout For Bitcoin? - Seeking Alpha",
      "source": "Seeking Alpha",
      "date": "Wed, 30 Dec 2026 17:40:00 GMT"
-    },
-    {
-     "titre": "The Trillion-Dollar Haircut - The Block",
-     "source": "The Block",
-     "date": "Wed, 30 Dec 2026 17:35:00 GMT"
-    },
-    {
-     "titre": "2026 crypto hacks set a new record with $9B in losses - Cryptopolitan",
-     "source": "Cryptopolitan",
-     "date": "Wed, 30 Dec 2026 17:30:02 GMT"
     }
    ],
    "source": "Google News"
@@ -179,13 +179,13 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.77,
+   "pic_couverture": 0.86,
    "reference": "7 j",
-   "titres_6h": 10,
+   "titres_6h": 11,
    "titres_24h": 59,
-   "escalade": 20,
-   "apaisement": 2,
-   "ton": 0.69,
+   "escalade": 21,
+   "apaisement": 3,
+   "ton": 0.67,
    "sens_probable": 0,
    "titres": [
     {
@@ -214,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1798051293393,
-    "c6": 31
-   },
    {
     "t": 1798053988545,
     "c6": 28
@@ -1169,13 +1165,13 @@
    {
     "t": 1798655194812,
     "c6": 18
+   },
+   {
+    "t": 1798657890225,
+    "c6": 18
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1798051293393,
-    "c6": 19
-   },
    {
     "t": 1798053988545,
     "c6": 17
@@ -2127,13 +2123,13 @@
    {
     "t": 1798655194812,
     "c6": 10
+   },
+   {
+    "t": 1798657890225,
+    "c6": 12
    }
   ],
   "EURUSD": [
-   {
-    "t": 1798051293393,
-    "c6": 50
-   },
    {
     "t": 1798053988545,
     "c6": 47
@@ -3085,13 +3081,13 @@
    {
     "t": 1798655194812,
     "c6": 64
+   },
+   {
+    "t": 1798657890225,
+    "c6": 61
    }
   ],
   "GER40": [
-   {
-    "t": 1798051293393,
-    "c6": 21
-   },
    {
     "t": 1798053988545,
     "c6": 22
@@ -4043,13 +4039,13 @@
    {
     "t": 1798655194812,
     "c6": 20
+   },
+   {
+    "t": 1798657890225,
+    "c6": 21
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1798051293393,
-    "c6": 26
-   },
    {
     "t": 1798053988545,
     "c6": 24
@@ -5001,13 +4997,13 @@
    {
     "t": 1798655194812,
     "c6": 34
+   },
+   {
+    "t": 1798657890225,
+    "c6": 30
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1798051293393,
-    "c6": 33
-   },
    {
     "t": 1798053988545,
     "c6": 34
@@ -5959,6 +5955,10 @@
    {
     "t": 1798655194812,
     "c6": 10
+   },
+   {
+    "t": 1798657890225,
+    "c6": 11
    }
   ]
  }
