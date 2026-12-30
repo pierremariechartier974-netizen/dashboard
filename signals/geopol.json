@@ -1,18 +1,28 @@
 {
- "le": 1798610188245,
+ "le": 1798612885324,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.37,
+   "pic_couverture": 0.44,
    "reference": "7 j",
-   "titres_6h": 6,
+   "titres_6h": 7,
    "titres_24h": 97,
-   "escalade": 14,
+   "escalade": 12,
    "apaisement": 1,
    "ton": 0.52,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "IRGC Reports Explosion of Two Tankers Smuggling Oil through Hormuz Strait - Tasnim",
+     "source": "Tasnim",
+     "date": "Wed, 30 Dec 2026 06:08:15 GMT"
+    },
+    {
+     "titre": "Finder Energy (ASX:FDR) Sanctions the KTJ Oil Project Off Timor-Leste - Kalkine",
+     "source": "Kalkine",
+     "date": "Wed, 30 Dec 2026 05:32:00 GMT"
+    },
     {
      "titre": "Explosions aboard 2 oil tankers in Strait of Hormuz - IRGC Navy - Report.az",
      "source": "Report.az",
@@ -22,16 +32,6 @@
      "titre": "Brent settles below $90 despite shipping attacks near Hormuz - Goa Chronicle",
      "source": "Goa Chronicle",
      "date": "Wed, 30 Dec 2026 04:57:55 GMT"
-    },
-    {
-     "titre": "Two Oil Tankers Catch Fire in Explosions East and West of Strait of Hormuz - WANA News Agency",
-     "source": "WANA News Agency",
-     "date": "Wed, 30 Dec 2026 04:29:29 GMT"
-    },
-    {
-     "titre": "Oil prices dip despite fresh Houthi strikes on Saudi energy facilities - CNBC",
-     "source": "CNBC",
-     "date": "Wed, 30 Dec 2026 02:42:00 GMT"
     }
    ],
    "source": "Google News"
@@ -39,15 +39,25 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.68,
+   "pic_couverture": 0.59,
    "reference": "7 j",
-   "titres_6h": 8,
-   "titres_24h": 52,
-   "escalade": 8,
+   "titres_6h": 7,
+   "titres_24h": 55,
+   "escalade": 7,
    "apaisement": 1,
-   "ton": 0.54,
+   "ton": 0.43,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Gold prices crash over 36% from Jan 2026 record high: Can rates bounce back in 2027? Forecast by expert - IndiaIPO",
+     "source": "IndiaIPO",
+     "date": "Wed, 30 Dec 2026 06:35:17 GMT"
+    },
+    {
+     "titre": "The Geopolitical Entanglements of Trans-Boundary Water Conflicts in South Asia - E-International Relations",
+     "source": "E-International Relations",
+     "date": "Wed, 30 Dec 2026 06:19:31 GMT"
+    },
     {
      "titre": "Shafaq News..Gold steadies near one-month low - شفق نيوز",
      "source": "شفق نيوز",
@@ -57,16 +67,6 @@
      "titre": "Gold lost about 18% of its value over the year — why even the escalation of international conflicts is not saving the metal - Українські Національні Новини (УНН)",
      "source": "Українські Національні Новини (УНН)",
      "date": "Wed, 30 Dec 2026 04:47:54 GMT"
-    },
-    {
-     "titre": "Trump ‘seriously considering renewing Iran war’ — report - Hiru News",
-     "source": "Hiru News",
-     "date": "Wed, 30 Dec 2026 03:36:17 GMT"
-    },
-    {
-     "titre": "Cryptocurrency’s 2026 rout shatters its safe-haven image - Moneycontrol.com",
-     "source": "Moneycontrol.com",
-     "date": "Wed, 30 Dec 2026 02:51:49 GMT"
     }
    ],
    "source": "Google News"
@@ -74,13 +74,13 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.57,
+   "pic_couverture": 0.6,
    "reference": "7 j",
-   "titres_6h": 21,
-   "titres_24h": 91,
-   "escalade": 35,
+   "titres_6h": 22,
+   "titres_24h": 90,
+   "escalade": 31,
    "apaisement": 19,
-   "ton": 0.33,
+   "ton": 0.27,
    "sens_probable": 0,
    "titres": [
     {
@@ -101,7 +101,7 @@
     {
      "titre": "Europe struggles to secure place at talks on Russia-Ukraine war - Financial Times",
      "source": "Financial Times",
-     "date": "Wed, 30 Dec 2026 05:03:45 GMT"
+     "date": "Wed, 30 Dec 2026 05:00:04 GMT"
     }
    ],
    "source": "Google News"
@@ -109,29 +109,55 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 0.82,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 10,
+   "titres_24h": 55,
+   "escalade": 6,
+   "apaisement": 1,
+   "ton": 0.31,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Non-Contact Warfare and the Future of Land Power in South Asia - South Asian Voices",
+     "source": "South Asian Voices",
+     "date": "Wed, 30 Dec 2026 06:32:53 GMT"
+    },
+    {
+     "titre": "Russian attacks in Ukraine: 223 miners trapped underground in Kryvyi Rih following attacks on the power grid - Informat.ro",
+     "source": "Informat.ro",
+     "date": "Wed, 30 Dec 2026 05:31:02 GMT"
+    },
+    {
+     "titre": "Energy crisis 2.0: European steelmakers are once again fighting to save the industry - GMK Center",
+     "source": "GMK Center",
+     "date": "Wed, 30 Dec 2026 05:00:25 GMT"
+    },
+    {
+     "titre": "Cuba Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Leaders in Havana - The New York Times",
+     "source": "The New York Times",
+     "date": "Wed, 30 Dec 2026 03:56:00 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.98,
+   "pic_couverture": 0.93,
    "reference": "7 j",
-   "titres_6h": 21,
-   "titres_24h": 96,
-   "escalade": 9,
-   "apaisement": 3,
-   "ton": 0.13,
+   "titres_6h": 20,
+   "titres_24h": 97,
+   "escalade": 8,
+   "apaisement": 2,
+   "ton": 0.15,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Binance Announces Payout Support for 13 ETF bStocks - Cryptonews.net",
+     "source": "Cryptonews.net",
+     "date": "Wed, 30 Dec 2026 06:13:50 GMT"
+    },
     {
      "titre": "21Shares shuts dogecoin, ether and SOL ETFs as it cuts most of its U.S. lineup - CoinDesk",
      "source": "CoinDesk",
@@ -143,14 +169,9 @@
      "date": "Wed, 30 Dec 2026 04:53:02 GMT"
     },
     {
-     "titre": "Inside XRP ETFs’ 2026: $585M Inflows, Record Outflows and Blackrock’s Criteria - Bitcoin News",
-     "source": "Bitcoin News",
-     "date": "Wed, 30 Dec 2026 04:00:00 GMT"
-    },
-    {
-     "titre": "India Has No Plans for Comprehensive Crypto Regulation, 30% Tax and 1% TDS to Continue - CAclubindia",
-     "source": "CAclubindia",
-     "date": "Wed, 30 Dec 2026 03:56:00 GMT"
+     "titre": "21Shares to Liquidate Ethereum, Solana and Dogecoin ETFs - Cryptonews.net",
+     "source": "Cryptonews.net",
+     "date": "Wed, 30 Dec 2026 04:34:11 GMT"
     }
    ],
    "source": "Google News"
@@ -158,13 +179,13 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.62,
+   "pic_couverture": 0.7,
    "reference": "7 j",
-   "titres_6h": 9,
-   "titres_24h": 49,
-   "escalade": 10,
-   "apaisement": 2,
-   "ton": 0.5,
+   "titres_6h": 10,
+   "titres_24h": 47,
+   "escalade": 9,
+   "apaisement": 1,
+   "ton": 0.57,
    "sens_probable": 0,
    "titres": [
     {
@@ -193,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1798007185994,
-    "c6": 7
-   },
    {
     "t": 1798009878098,
     "c6": 8
@@ -1148,13 +1165,13 @@
    {
     "t": 1798610188245,
     "c6": 6
+   },
+   {
+    "t": 1798612885324,
+    "c6": 7
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1798007185994,
-    "c6": 10
-   },
    {
     "t": 1798009878098,
     "c6": 10
@@ -2106,13 +2123,13 @@
    {
     "t": 1798610188245,
     "c6": 8
+   },
+   {
+    "t": 1798612885324,
+    "c6": 7
    }
   ],
   "EURUSD": [
-   {
-    "t": 1798007185994,
-    "c6": 26
-   },
    {
     "t": 1798009878098,
     "c6": 25
@@ -3064,13 +3081,13 @@
    {
     "t": 1798610188245,
     "c6": 21
+   },
+   {
+    "t": 1798612885324,
+    "c6": 22
    }
   ],
   "GER40": [
-   {
-    "t": 1798007185994,
-    "c6": 6
-   },
    {
     "t": 1798009878098,
     "c6": 8
@@ -4022,13 +4039,13 @@
    {
     "t": 1798610188245,
     "c6": 0
+   },
+   {
+    "t": 1798612885324,
+    "c6": 10
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1798007185994,
-    "c6": 15
-   },
    {
     "t": 1798009878098,
     "c6": 12
@@ -4980,13 +4997,13 @@
    {
     "t": 1798610188245,
     "c6": 21
+   },
+   {
+    "t": 1798612885324,
+    "c6": 20
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1798007185994,
-    "c6": 16
-   },
    {
     "t": 1798009878098,
     "c6": 19
@@ -5938,6 +5955,10 @@
    {
     "t": 1798610188245,
     "c6": 9
+   },
+   {
+    "t": 1798612885324,
+    "c6": 10
    }
   ]
  }
