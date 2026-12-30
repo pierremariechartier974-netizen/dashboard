@@ -20,7 +20,9 @@
      "tp": 3556.68,
      "dealId": "00000000-7d95-f0ed-04a5-00050055311e",
      "niveau": 3551.71,
-     "garanti": true
+     "garanti": true,
+     "ferme": 1798622547538,
+     "prix_sortie": 3551.32
     },
     {
      "nom": "5R",
@@ -43,7 +45,7 @@
    ],
    "be": false,
    "tp5": false,
-   "maxFav": 0,
+   "maxFav": 0.11800000000002911,
    "zone": {
     "type": "demand",
     "tf": "M15",
@@ -97,7 +99,7 @@
   "M15|3548.04|3550.69": 1798622525453
  },
  "derniere_entree": 1798622525453,
- "derniere_bougie": 1798622460000,
+ "derniere_bougie": 1798623300000,
  "annonce_demarrage": 1797270835903,
  "diag": [
   {
@@ -13245,6 +13247,48 @@
    "sens": "VENTE",
    "e": 3550.07,
    "raison": "aucune zone sur le plus haut / bas des 10 min"
+  },
+  {
+   "t": 1798622520000,
+   "sens": "ACHAT",
+   "e": 3551.12,
+   "raison": "zone déjà jouée"
+  },
+  {
+   "t": 1798622640000,
+   "sens": "VENTE",
+   "e": 3550.61,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (1 unité(s) de temps)"
+  },
+  {
+   "t": 1798622820000,
+   "sens": "VENTE",
+   "e": 3549.9,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (1 unité(s) de temps)"
+  },
+  {
+   "t": 1798623060000,
+   "sens": "ACHAT",
+   "e": 3551.35,
+   "raison": "zone déjà jouée"
+  },
+  {
+   "t": 1798623180000,
+   "sens": "VENTE",
+   "e": 3549.89,
+   "raison": "aucune zone sur le plus haut / bas des 10 min"
+  },
+  {
+   "t": 1798623240000,
+   "sens": "VENTE",
+   "e": 3549.72,
+   "raison": "aucune zone sur le plus haut / bas des 10 min"
+  },
+  {
+   "t": 1798623300000,
+   "sens": "ACHAT",
+   "e": 3550.47,
+   "raison": "zone déjà jouée"
   }
  ],
  "alertes": [
