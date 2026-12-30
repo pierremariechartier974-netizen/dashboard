@@ -1,16 +1,16 @@
 {
- "le": 1798589191062,
+ "le": 1798591884195,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 1.01,
+   "pic_couverture": 0.7,
    "reference": "7 j",
-   "titres_6h": 16,
+   "titres_6h": 11,
    "titres_24h": 99,
-   "escalade": 19,
+   "escalade": 16,
    "apaisement": 2,
-   "ton": 0.42,
+   "ton": 0.4,
    "sens_probable": 0,
    "titres": [
     {
@@ -45,11 +45,16 @@
    "titres_24h": 49,
    "escalade": 7,
    "apaisement": 0,
-   "ton": 0.5,
+   "ton": 0.54,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "‘Blood gold’ is hiding in Indian lockers: How does war-zone gold get fake papers? Is your wedding jewellery tainted? - Bhaskar English",
+     "titre": "US President Obliged to Conduct Strikes to Eliminate Cuban Missile Capability: Geopolitical Analyst - NTD News",
+     "source": "NTD News",
+     "date": "Wed, 30 Dec 2026 00:24:32 GMT"
+    },
+    {
+     "titre": "‘Blood gold’ is hiding in Indian lockers: How does war-zone gold get fake papers? Is your wedding jewellery... - Bhaskar English",
      "source": "Bhaskar English",
      "date": "Tue, 29 Dec 2026 23:30:00 GMT"
     },
@@ -62,11 +67,6 @@
      "titre": "Iran war adds $680B to energy importers’ fuel costs this year: OilPrice.com - Crypto Briefing",
      "source": "Crypto Briefing",
      "date": "Tue, 29 Dec 2026 21:04:34 GMT"
-    },
-    {
-     "titre": "Dubai's Safe-Haven Reputation: Can It Ever Fully Recover? - International Relations Review",
-     "source": "International Relations Review",
-     "date": "Tue, 29 Dec 2026 20:57:37 GMT"
     }
    ],
    "source": "Google News"
@@ -74,15 +74,20 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.12,
+   "pic_couverture": 0.98,
    "reference": "7 j",
-   "titres_6h": 40,
+   "titres_6h": 35,
    "titres_24h": 92,
-   "escalade": 52,
-   "apaisement": 17,
-   "ton": 0.45,
+   "escalade": 46,
+   "apaisement": 20,
+   "ton": 0.35,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Trump hails final stages of Ukraine-Russia prisoner swap, holiday ceasefire - The Washington Post",
+     "source": "The Washington Post",
+     "date": "Wed, 30 Dec 2026 00:36:01 GMT"
+    },
     {
      "titre": "News Wrap: Russia intensifies attacks ahead of ceasefire - Thirteen.org",
      "source": "Thirteen.org",
@@ -94,14 +99,9 @@
      "date": "Tue, 29 Dec 2026 23:33:49 GMT"
     },
     {
-     "titre": "Russia attacks Kyiv with ballistic missiles, strikes building - The Kyiv Independent",
+     "titre": "Russia injures 3 in ballistic missile attack on Kyiv hours before New Year's ceasefire begins - The Kyiv Independent",
      "source": "The Kyiv Independent",
      "date": "Tue, 29 Dec 2026 23:18:46 GMT"
-    },
-    {
-     "titre": "Russia fires missiles on Kyiv, hours before New Year truce - Arab News",
-     "source": "Arab News",
-     "date": "Tue, 29 Dec 2026 23:08:06 GMT"
     }
    ],
    "source": "Google News"
@@ -112,12 +112,17 @@
    "pic_couverture": 0.33,
    "reference": "7 j",
    "titres_6h": 4,
-   "titres_24h": 52,
+   "titres_24h": 50,
    "escalade": 12,
    "apaisement": 2,
    "ton": 0.56,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "U.N. chief, U.S. allies and rivals criticize Cuba strikes at emergency meeting - The Washington Post",
+     "source": "The Washington Post",
+     "date": "Wed, 30 Dec 2026 00:19:14 GMT"
+    },
     {
      "titre": "Black Days of Green Continent; Countdown to End of European Dream! - ABNA English",
      "source": "ABNA English",
@@ -132,11 +137,6 @@
      "titre": "Why has the US struck Cuba and what do we know so far? - BBC",
      "source": "BBC",
      "date": "Tue, 29 Dec 2026 19:26:38 GMT"
-    },
-    {
-     "titre": "Cuban Missile Crisis: How close America came to nuclear war with Russia - Military Times",
-     "source": "Military Times",
-     "date": "Tue, 29 Dec 2026 18:27:38 GMT"
     }
    ],
    "source": "Google News"
@@ -144,15 +144,20 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.33,
+   "pic_couverture": 1.13,
    "reference": "7 j",
-   "titres_6h": 28,
+   "titres_6h": 24,
    "titres_24h": 96,
    "escalade": 15,
    "apaisement": 3,
-   "ton": 0.17,
+   "ton": 0.18,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Brasil Bitcoin hack hits $6.7M as deposits kept flowing after first alert - Cryptopolitan",
+     "source": "Cryptopolitan",
+     "date": "Wed, 30 Dec 2026 00:15:25 GMT"
+    },
     {
      "titre": "21shares to Close Ethereum, Solana and Dogecoin ETFs, Bringing January Closures to Nine - Yahoo Finance",
      "source": "Yahoo Finance",
@@ -167,11 +172,6 @@
      "titre": "Inside XRP ETFs’ 2026: $585M Inflows, Record Outflows and Blackrock’s Criteria - Bitcoin News",
      "source": "Bitcoin News",
      "date": "Tue, 29 Dec 2026 23:24:35 GMT"
-    },
-    {
-     "titre": "Coinbase Suffers Christmas Day Hack, $80 Million in Crypto Suspected Stolen - THE ELEC, Korea Electronics Industry Media",
-     "source": "THE ELEC, Korea Electronics Industry Media",
-     "date": "Tue, 29 Dec 2026 23:21:12 GMT"
     }
    ],
    "source": "Google News"
@@ -179,13 +179,13 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.34,
+   "pic_couverture": 0.21,
    "reference": "7 j",
-   "titres_6h": 5,
-   "titres_24h": 53,
-   "escalade": 17,
+   "titres_6h": 3,
+   "titres_24h": 50,
+   "escalade": 14,
    "apaisement": 2,
-   "ton": 0.79,
+   "ton": 0.8,
    "sens_probable": 0,
    "titres": [
     {
@@ -214,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1797985879726,
-    "c6": 18
-   },
    {
     "t": 1797988458413,
     "c6": 10
@@ -1169,13 +1165,13 @@
    {
     "t": 1798589191062,
     "c6": 16
+   },
+   {
+    "t": 1798591884195,
+    "c6": 11
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1797985879726,
-    "c6": 5
-   },
    {
     "t": 1797988458413,
     "c6": 8
@@ -2127,13 +2123,13 @@
    {
     "t": 1798589191062,
     "c6": 6
+   },
+   {
+    "t": 1798591884195,
+    "c6": 6
    }
   ],
   "EURUSD": [
-   {
-    "t": 1797985879726,
-    "c6": 37
-   },
    {
     "t": 1797988458413,
     "c6": 28
@@ -3085,13 +3081,13 @@
    {
     "t": 1798589191062,
     "c6": 40
+   },
+   {
+    "t": 1798591884195,
+    "c6": 35
    }
   ],
   "GER40": [
-   {
-    "t": 1797985879726,
-    "c6": 6
-   },
    {
     "t": 1797988458413,
     "c6": 7
@@ -4043,13 +4039,13 @@
    {
     "t": 1798589191062,
     "c6": 4
+   },
+   {
+    "t": 1798591884195,
+    "c6": 4
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1797985879726,
-    "c6": 0
-   },
    {
     "t": 1797988458413,
     "c6": 26
@@ -5001,13 +4997,13 @@
    {
     "t": 1798589191062,
     "c6": 28
+   },
+   {
+    "t": 1798591884195,
+    "c6": 24
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1797985879726,
-    "c6": 11
-   },
    {
     "t": 1797988458413,
     "c6": 10
@@ -5959,6 +5955,10 @@
    {
     "t": 1798589191062,
     "c6": 5
+   },
+   {
+    "t": 1798591884195,
+    "c6": 3
    }
   ]
  }
