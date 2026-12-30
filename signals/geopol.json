@@ -1,113 +1,8 @@
 {
- "le": 1798669271485,
+ "le": 1798671973052,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
-   "niveau": "normal",
-   "pic_couverture": 1.13,
-   "reference": "7 j",
-   "titres_6h": 17,
-   "titres_24h": 79,
-   "escalade": 16,
-   "apaisement": 0,
-   "ton": 0.4,
-   "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "How U.S. sanctions and oil restrictions unraveled Cuba's economy long before dropping bombs - CBC",
-     "source": "CBC",
-     "date": "Wed, 30 Dec 2026 21:44:27 GMT"
-    },
-    {
-     "titre": "Oil Tanker Catches Fire East of Strait of Hormuz - WANA News Agency",
-     "source": "WANA News Agency",
-     "date": "Wed, 30 Dec 2026 21:04:15 GMT"
-    },
-    {
-     "titre": "Iran’s Oil Deposit Certificates Offer Limited Relief as Naval Blockade Disrupts Crude Exports - Iran News Update",
-     "source": "Iran News Update",
-     "date": "Wed, 30 Dec 2026 20:49:42 GMT"
-    },
-    {
-     "titre": "Another ‘non-compliant’ oil tanker catches fire in Strait of Hormuz: Iranian navy - Anadolu Ajansı",
-     "source": "Anadolu Ajansı",
-     "date": "Wed, 30 Dec 2026 20:39:41 GMT"
-    }
-   ],
-   "source": "Google News"
-  },
-  "XAUUSD": {
-   "nom": "Or",
-   "niveau": "normal",
-   "pic_couverture": 0.53,
-   "reference": "7 j",
-   "titres_6h": 6,
-   "titres_24h": 53,
-   "escalade": 9,
-   "apaisement": 3,
-   "ton": 0.26,
-   "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "North Platte Canteen volunteers to receive Congressional Gold Medal - Central News Channel Nebraska",
-     "source": "Central News Channel Nebraska",
-     "date": "Wed, 30 Dec 2026 22:04:39 GMT"
-    },
-    {
-     "titre": "Fennell group eyes $69 million for Nunavut gold hunt - Mining.com",
-     "source": "Mining.com",
-     "date": "Wed, 30 Dec 2026 20:37:30 GMT"
-    },
-    {
-     "titre": "Wall Street Expects Gold, Silver To Recover After Crashing To Multi-Year Lows — Why Fed Rate Hike Breather Could Be The Key - TradingView",
-     "source": "TradingView",
-     "date": "Wed, 30 Dec 2026 19:19:39 GMT"
-    },
-    {
-     "titre": "The Balance Sheet of Sudan’s War: Ethiopia Seeks Peace, Cairo Extracts Leverage - The Times of Israel",
-     "source": "The Times of Israel",
-     "date": "Wed, 30 Dec 2026 18:34:00 GMT"
-    }
-   ],
-   "source": "Google News"
-  },
-  "EURUSD": {
-   "nom": "EUR/USD",
-   "niveau": "normal",
-   "pic_couverture": 1.28,
-   "reference": "7 j",
-   "titres_6h": 45,
-   "titres_24h": 86,
-   "escalade": 50,
-   "apaisement": 41,
-   "ton": 0.11,
-   "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Russia-Ukraine New Year Ceasefire Takes Effect: What We Know - Around Prague",
-     "source": "Around Prague",
-     "date": "Wed, 30 Dec 2026 22:17:16 GMT"
-    },
-    {
-     "titre": "Kim Jong Un Pledges Continued Military Support for Russia’s War Against Ukraine in 2027 - UNITED24 Media",
-     "source": "UNITED24 Media",
-     "date": "Wed, 30 Dec 2026 22:03:02 GMT"
-    },
-    {
-     "titre": "Russia Ukraine War Prisoners - TelegraphHerald.com",
-     "source": "TelegraphHerald.com",
-     "date": "Wed, 30 Dec 2026 21:55:14 GMT"
-    },
-    {
-     "titre": "Russia and Ukraine begin 48-hour New Year ceasefire - Euronews.com",
-     "source": "Euronews.com",
-     "date": "Wed, 30 Dec 2026 21:47:42 GMT"
-    }
-   ],
-   "source": "Google News"
-  },
-  "GER40": {
-   "nom": "DAX",
    "niveau": "normal",
    "pic_couverture": 0.0,
    "reference": "7 j",
@@ -120,37 +15,142 @@
    "titres": [],
    "source": "Google News"
   },
+  "XAUUSD": {
+   "nom": "Or",
+   "niveau": "normal",
+   "pic_couverture": 0.53,
+   "reference": "7 j",
+   "titres_6h": 6,
+   "titres_24h": 58,
+   "escalade": 16,
+   "apaisement": 4,
+   "ton": 0.5,
+   "sens_probable": 0,
+   "titres": [
+    {
+     "titre": "War, AI and interest rates shape 2026 markets - New Orleans CityBusiness",
+     "source": "New Orleans CityBusiness",
+     "date": "Wed, 30 Dec 2026 21:38:46 GMT"
+    },
+    {
+     "titre": "Wall Street Expects Gold, Silver To Recover After Crashing To Multi-Year Lows — Why Fed Rate Hike Breather Could Be The Key - TradingView",
+     "source": "TradingView",
+     "date": "Wed, 30 Dec 2026 19:19:39 GMT"
+    },
+    {
+     "titre": "The Balance Sheet of Sudan’s War: Ethiopia Seeks Peace, Cairo Extracts Leverage - The Times of Israel",
+     "source": "The Times of Israel",
+     "date": "Wed, 30 Dec 2026 18:34:00 GMT"
+    },
+    {
+     "titre": "The Iran War Sent Mortgage Rates Back Above 7%. Will U.S. Strikes in Cuba Trigger Another Shock? - Realtor.com",
+     "source": "Realtor.com",
+     "date": "Wed, 30 Dec 2026 18:32:40 GMT"
+    }
+   ],
+   "source": "Google News"
+  },
+  "EURUSD": {
+   "nom": "EUR/USD",
+   "niveau": "normal",
+   "pic_couverture": 1.15,
+   "reference": "7 j",
+   "titres_6h": 41,
+   "titres_24h": 80,
+   "escalade": 43,
+   "apaisement": 36,
+   "ton": 0.1,
+   "sens_probable": 0,
+   "titres": [
+    {
+     "titre": "Ukraine News Today: Breaking Updates & Live Coverage - December 31, 2026 from Kyiv Post - Kyiv Post",
+     "source": "Kyiv Post",
+     "date": "Wed, 30 Dec 2026 23:03:38 GMT"
+    },
+    {
+     "titre": "Ukraine hit by huge missile and drone attack shortly before ceasefire with Russia began - The Guardian",
+     "source": "The Guardian",
+     "date": "Wed, 30 Dec 2026 22:35:02 GMT"
+    },
+    {
+     "titre": "Russia And Ukraine Begin 48-Hour New Year Ceasefire: 34 outlets compared - NewsCord",
+     "source": "NewsCord",
+     "date": "Wed, 30 Dec 2026 22:21:36 GMT"
+    },
+    {
+     "titre": "Russia-Ukraine New Year Ceasefire Takes Effect: What We Know - Around Prague",
+     "source": "Around Prague",
+     "date": "Wed, 30 Dec 2026 22:17:16 GMT"
+    }
+   ],
+   "source": "Google News"
+  },
+  "GER40": {
+   "nom": "DAX",
+   "niveau": "normal",
+   "pic_couverture": 1.3,
+   "reference": "7 j",
+   "titres_6h": 15,
+   "titres_24h": 53,
+   "escalade": 17,
+   "apaisement": 5,
+   "ton": 0.32,
+   "sens_probable": 0,
+   "titres": [
+    {
+     "titre": "Putin and US President Trump hold 40-minute phone talks on Ukraine crisis - Dimsum Daily",
+     "source": "Dimsum Daily",
+     "date": "Wed, 30 Dec 2026 22:36:35 GMT"
+    },
+    {
+     "titre": "UKRAINE-CRISIS/PRISONERS-EXCHANGE - San Mateo Daily Journal",
+     "source": "San Mateo Daily Journal",
+     "date": "Wed, 30 Dec 2026 22:30:12 GMT"
+    },
+    {
+     "titre": "Russia, Ukraine exchange 700 prisoners of war ahead of New Year ceasefire | World News - Hindustan Times",
+     "source": "Hindustan Times",
+     "date": "Wed, 30 Dec 2026 21:47:10 GMT"
+    },
+    {
+     "titre": "Kenya’s diplomatic silence leaves citizens captured in Russia’s war stranded in Ukraine - The Eastleigh Voice",
+     "source": "The Eastleigh Voice",
+     "date": "Wed, 30 Dec 2026 20:34:23 GMT"
+    }
+   ],
+   "source": "Google News"
+  },
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.38,
+   "pic_couverture": 1.39,
    "reference": "7 j",
    "titres_6h": 30,
    "titres_24h": 99,
-   "escalade": 19,
+   "escalade": 18,
    "apaisement": 0,
    "ton": 0.29,
    "sens_probable": 0,
    "titres": [
     {
+     "titre": "Crypto Market Today, Dec. 30: Bitcoin Holds Above $48,000 as the Fed Signals More Pain Ahead - Nasdaq",
+     "source": "Nasdaq",
+     "date": "Wed, 30 Dec 2026 22:37:00 GMT"
+    },
+    {
+     "titre": "Crypto's 2027 outlook: Bitcoin's recovery, quantum security and a $600 billion stablecoin market - The Block",
+     "source": "The Block",
+     "date": "Wed, 30 Dec 2026 22:31:02 GMT"
+    },
+    {
+     "titre": "Major crypto ETF issuer is closing most of its U.S. funds - Yahoo Finance",
+     "source": "Yahoo Finance",
+     "date": "Wed, 30 Dec 2026 22:13:12 GMT"
+    },
+    {
      "titre": "Bitcoin market tips into net unrealized loss, CryptoQuant analyst says - Cryptopolitan",
      "source": "Cryptopolitan",
      "date": "Wed, 30 Dec 2026 21:48:17 GMT"
-    },
-    {
-     "titre": "BTC NTA 30-12-2026 $1.91362 - BusinessDesk",
-     "source": "BusinessDesk",
-     "date": "Wed, 30 Dec 2026 21:39:48 GMT"
-    },
-    {
-     "titre": "‘Capital-Protected’ Bitcoin ETF Faces Higher Rebound Hurdle; Early Investors Need 72.5% Rally to Profit - bloomingbit",
-     "source": "bloomingbit",
-     "date": "Wed, 30 Dec 2026 21:21:36 GMT"
-    },
-    {
-     "titre": "Calamos Bitcoin protection ETF needs a 72.5% benchmark rebound before gains - PrimeXBT",
-     "source": "PrimeXBT",
-     "date": "Wed, 30 Dec 2026 21:02:14 GMT"
     }
    ],
    "source": "Google News"
@@ -158,13 +158,13 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.72,
+   "pic_couverture": 0.64,
    "reference": "7 j",
-   "titres_6h": 9,
-   "titres_24h": 61,
-   "escalade": 22,
+   "titres_6h": 8,
+   "titres_24h": 60,
+   "escalade": 19,
    "apaisement": 3,
-   "ton": 0.76,
+   "ton": 0.73,
    "sens_probable": 0,
    "titres": [
     {
@@ -193,10 +193,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1798065662255,
-    "c6": 20
-   },
    {
     "t": 1798068377175,
     "c6": 20
@@ -1148,13 +1144,13 @@
    {
     "t": 1798669271485,
     "c6": 17
+   },
+   {
+    "t": 1798671973052,
+    "c6": 0
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1798065662255,
-    "c6": 7
-   },
    {
     "t": 1798068377175,
     "c6": 6
@@ -2106,13 +2102,13 @@
    {
     "t": 1798669271485,
     "c6": 6
+   },
+   {
+    "t": 1798671973052,
+    "c6": 6
    }
   ],
   "EURUSD": [
-   {
-    "t": 1798065662255,
-    "c6": 0
-   },
    {
     "t": 1798068377175,
     "c6": 42
@@ -3064,13 +3060,13 @@
    {
     "t": 1798669271485,
     "c6": 45
+   },
+   {
+    "t": 1798671973052,
+    "c6": 41
    }
   ],
   "GER40": [
-   {
-    "t": 1798065662255,
-    "c6": 12
-   },
    {
     "t": 1798068377175,
     "c6": 8
@@ -4022,13 +4018,13 @@
    {
     "t": 1798669271485,
     "c6": 0
+   },
+   {
+    "t": 1798671973052,
+    "c6": 15
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1798065662255,
-    "c6": 29
-   },
    {
     "t": 1798068377175,
     "c6": 29
@@ -4980,13 +4976,13 @@
    {
     "t": 1798669271485,
     "c6": 30
+   },
+   {
+    "t": 1798671973052,
+    "c6": 30
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1798065662255,
-    "c6": 32
-   },
    {
     "t": 1798068377175,
     "c6": 35
@@ -5938,6 +5934,10 @@
    {
     "t": 1798669271485,
     "c6": 9
+   },
+   {
+    "t": 1798671973052,
+    "c6": 8
    }
   ]
  }
