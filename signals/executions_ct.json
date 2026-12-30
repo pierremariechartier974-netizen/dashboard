@@ -854,5 +854,31 @@
   "risque_usd": 253.78,
   "risque_pct": 0.5,
   "solde": 50755.25
+ },
+ {
+  "compte": 50002094,
+  "nom": "Upcomers OR DAX",
+  "gestion_compte": "1R25",
+  "cle": "GER40|1|26459.9",
+  "signal_t": 1798618500000,
+  "t": 1798618537955,
+  "symbole": "GER40",
+  "sens": "ACHAT",
+  "symbole_ct": "GECEUR",
+  "symbolId": 616,
+  "entree": 26591.8,
+  "stop": 26456.6,
+  "label": "SDO-1798618500000",
+  "legs": [
+   {
+    "positionId": 869557,
+    "volume": 300,
+    "role": "reste",
+    "prix": 26581.79
+   }
+  ],
+  "risque_usd": 507.55,
+  "risque_pct": 1,
+  "solde": 50755.25
  }
 ]
