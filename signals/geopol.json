@@ -1,18 +1,28 @@
 {
- "le": 1798661196538,
+ "le": 1798663886092,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 1.38,
+   "pic_couverture": 1.32,
    "reference": "7 j",
-   "titres_6h": 21,
-   "titres_24h": 73,
-   "escalade": 11,
+   "titres_6h": 20,
+   "titres_24h": 78,
+   "escalade": 12,
    "apaisement": 0,
-   "ton": 0.31,
+   "ton": 0.29,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Another ‘non-compliant’ oil tanker catches fire in Strait of Hormuz: Iranian navy - Anadolu Ajansı",
+     "source": "Anadolu Ajansı",
+     "date": "Wed, 30 Dec 2026 20:39:41 GMT"
+    },
+    {
+     "titre": "Middle East crude exports bypassing Hormuz more than double to 5.5M b/d - MLQ.ai",
+     "source": "MLQ.ai",
+     "date": "Wed, 30 Dec 2026 20:05:51 GMT"
+    },
     {
      "titre": "Yemen’s Houthis claim drone attack on oil tanker at Saudi Arabia’s Jazan refinery - Moneycontrol.com",
      "source": "Moneycontrol.com",
@@ -22,16 +32,6 @@
      "titre": "Shafaq News..IRGC reports fire on oil tanker east of Hormuz - شفق نيوز",
      "source": "شفق نيوز",
      "date": "Wed, 30 Dec 2026 18:39:17 GMT"
-    },
-    {
-     "titre": "Opinion | The oil shock that didn’t shock the economy - The Washington Post",
-     "source": "The Washington Post",
-     "date": "Wed, 30 Dec 2026 18:17:38 GMT"
-    },
-    {
-     "titre": "Fifth oil tanker burns near Strait of Hormuz: Iranian Navy - Howl.Link",
-     "source": "Howl.Link",
-     "date": "Wed, 30 Dec 2026 18:13:38 GMT"
     }
    ],
    "source": "Google News"
@@ -39,13 +39,13 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.06,
+   "pic_couverture": 0.88,
    "reference": "7 j",
-   "titres_6h": 12,
-   "titres_24h": 54,
+   "titres_6h": 10,
+   "titres_24h": 55,
    "escalade": 10,
    "apaisement": 3,
-   "ton": 0.28,
+   "ton": 0.26,
    "sens_probable": 0,
    "titres": [
     {
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.64,
+   "pic_couverture": 1.35,
    "reference": "7 j",
-   "titres_6h": 58,
-   "titres_24h": 84,
-   "escalade": 50,
+   "titres_6h": 48,
+   "titres_24h": 87,
+   "escalade": 53,
    "apaisement": 34,
-   "ton": 0.21,
+   "ton": 0.23,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "CBC's Andrew Nichols talks to Marcus Kolga about the Russia-Ukraine war ahead of the 2-day ceasefire. - CBC",
+     "titre": "Russia bombards Kyiv with missiles hours before 2nd holiday ceasefire - ABC News - Breaking News, Latest News and Videos",
+     "source": "ABC News - Breaking News, Latest News and Videos",
+     "date": "Wed, 30 Dec 2026 20:32:33 GMT"
+    },
+    {
+     "titre": "Intense Russian bombardment in Ukraine precedes 2nd ceasefire, prompting questions about peace - CBC",
      "source": "CBC",
-     "date": "Wed, 30 Dec 2026 20:00:02 GMT"
+     "date": "Wed, 30 Dec 2026 20:18:11 GMT"
     },
     {
-     "titre": "‘I didn’t want to join a war’: claims of trafficking as Russian military enlists record numbers of foreign fighters - The Guardian",
-     "source": "The Guardian",
-     "date": "Wed, 30 Dec 2026 19:30:00 GMT"
+     "titre": "Mexico seeks to repatriate citizens enlisted in Ukraine war - upi",
+     "source": "upi",
+     "date": "Wed, 30 Dec 2026 20:12:36 GMT"
     },
     {
-     "titre": "Deadly strikes hit Russia and Ukraine hours before US-brokered ceasefire - SBS",
-     "source": "SBS",
-     "date": "Wed, 30 Dec 2026 19:29:50 GMT"
-    },
-    {
-     "titre": "Trump says Putin gave him 'strong feeling' that he wants to end Ukraine war - The Standard (HK)",
-     "source": "The Standard (HK)",
-     "date": "Wed, 30 Dec 2026 19:26:50 GMT"
+     "titre": "Russian drone attack critically injures 12-day-old baby in Kherson hours before New Year's ceasefire - The Kyiv Independent",
+     "source": "The Kyiv Independent",
+     "date": "Wed, 30 Dec 2026 20:05:19 GMT"
     }
    ],
    "source": "Google News"
@@ -112,12 +112,17 @@
    "pic_couverture": 1.48,
    "reference": "7 j",
    "titres_6h": 17,
-   "titres_24h": 56,
+   "titres_24h": 55,
    "escalade": 17,
    "apaisement": 3,
-   "ton": 0.35,
+   "ton": 0.36,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Germany moved secret defense plan before far-right AfD took power in Saxony: Report - Anadolu Ajansı",
+     "source": "Anadolu Ajansı",
+     "date": "Wed, 30 Dec 2026 20:23:41 GMT"
+    },
     {
      "titre": "Putin, Trump discuss Ukraine crisis in phone conversation: Kremlin - 巴士的報",
      "source": "巴士的報",
@@ -132,11 +137,6 @@
      "titre": "EBRD targets Moldova’s energy crisis, women's firms with €10m EU-backed loans - Howl.Link",
      "source": "Howl.Link",
      "date": "Wed, 30 Dec 2026 19:14:06 GMT"
-    },
-    {
-     "titre": "80yo alliance faces brutal wipe out - Adelaide Now",
-     "source": "Adelaide Now",
-     "date": "Wed, 30 Dec 2026 18:49:35 GMT"
     }
    ],
    "source": "Google News"
@@ -144,34 +144,34 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.76,
+   "pic_couverture": 1.25,
    "reference": "7 j",
-   "titres_6h": 38,
-   "titres_24h": 97,
-   "escalade": 23,
-   "apaisement": 1,
-   "ton": 0.31,
+   "titres_6h": 27,
+   "titres_24h": 99,
+   "escalade": 24,
+   "apaisement": 0,
+   "ton": 0.36,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Trump signs DEATH BETS Act, banning prediction market bets on war and assassination - The Block",
-     "source": "The Block",
-     "date": "Wed, 30 Dec 2026 19:13:50 GMT"
+     "titre": "Zcash Jumps 84% This Year, Nears $1,000 as Bitcoin Weakness Persists - bloomingbit",
+     "source": "bloomingbit",
+     "date": "Wed, 30 Dec 2026 20:41:25 GMT"
     },
     {
-     "titre": "Minnesota crypto ATM ban hits Dec. 31 removal deadline - Crypto News",
-     "source": "Crypto News",
-     "date": "Wed, 30 Dec 2026 19:13:37 GMT"
-    },
-    {
-     "titre": "Major crypto ETF issuer is closing most of its U.S. funds - TheStreet",
+     "titre": "Crypto ATMs must leave the Land of 10,000 Lakes - TheStreet",
      "source": "TheStreet",
-     "date": "Wed, 30 Dec 2026 19:13:12 GMT"
+     "date": "Wed, 30 Dec 2026 20:15:25 GMT"
     },
     {
-     "titre": "China wants to ban all Bitcoin mining, hardware production and sales — which could be huge news for some of the world's biggest builders - TechRadar",
-     "source": "TechRadar",
-     "date": "Wed, 30 Dec 2026 19:05:00 GMT"
+     "titre": "Zcash nears $1K, heads for back-to-back annual gains despite crypto downturn - TradingView",
+     "source": "TradingView",
+     "date": "Wed, 30 Dec 2026 20:04:25 GMT"
+    },
+    {
+     "titre": "Minnesota's Bitcoin (BTC) ATMs Must Vanish From Public View by December 31 - Cryptonews.net",
+     "source": "Cryptonews.net",
+     "date": "Wed, 30 Dec 2026 19:58:50 GMT"
     }
    ],
    "source": "Google News"
@@ -183,30 +183,30 @@
    "reference": "7 j",
    "titres_6h": 8,
    "titres_24h": 60,
-   "escalade": 22,
+   "escalade": 24,
    "apaisement": 3,
-   "ton": 0.68,
+   "ton": 0.72,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Looking back: The lasting effects of Trump's tariff war with China - NPR",
+     "source": "NPR",
+     "date": "Wed, 30 Dec 2026 20:30:00 GMT"
+    },
+    {
+     "titre": "China tariff cuts offer fresh export opportunities for India's chemical sector from January 2027 - ET Chemicals",
+     "source": "ET Chemicals",
+     "date": "Wed, 30 Dec 2026 18:25:20 GMT"
+    },
     {
      "titre": "Sanctions failed, so Congress voted for more - Struggle-La Lucha",
      "source": "Struggle-La Lucha",
      "date": "Wed, 30 Dec 2026 18:21:29 GMT"
     },
     {
-     "titre": "US and China secure trade truce extension, staving off damaging tariff war - Shipping Telegraph",
-     "source": "Shipping Telegraph",
-     "date": "Wed, 30 Dec 2026 17:23:23 GMT"
-    },
-    {
-     "titre": "Gold heads for worst year in more than a decade as rate hike fears mount - Proactive Investors Australia",
-     "source": "Proactive Investors Australia",
-     "date": "Wed, 30 Dec 2026 17:17:40 GMT"
-    },
-    {
-     "titre": "Oil heads for strongest annual gain in five years despite mounting oversupply fears - Proactive Investors Australia",
-     "source": "Proactive Investors Australia",
-     "date": "Wed, 30 Dec 2026 17:17:38 GMT"
+     "titre": "An attack on Cuba could work in Ukraine's favor: why Trump will have to answer to the Senate - 24 Канал",
+     "source": "24 Канал",
+     "date": "Wed, 30 Dec 2026 18:00:00 GMT"
     }
    ],
    "source": "Google News"
@@ -214,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1798056695244,
-    "c6": 27
-   },
    {
     "t": 1798059380800,
     "c6": 28
@@ -1173,13 +1169,13 @@
    {
     "t": 1798661196538,
     "c6": 21
+   },
+   {
+    "t": 1798663886092,
+    "c6": 20
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1798056695244,
-    "c6": 12
-   },
    {
     "t": 1798059380800,
     "c6": 12
@@ -2135,13 +2131,13 @@
    {
     "t": 1798661196538,
     "c6": 12
+   },
+   {
+    "t": 1798663886092,
+    "c6": 10
    }
   ],
   "EURUSD": [
-   {
-    "t": 1798056695244,
-    "c6": 37
-   },
    {
     "t": 1798059380800,
     "c6": 44
@@ -3097,13 +3093,13 @@
    {
     "t": 1798661196538,
     "c6": 58
+   },
+   {
+    "t": 1798663886092,
+    "c6": 48
    }
   ],
   "GER40": [
-   {
-    "t": 1798056695244,
-    "c6": 20
-   },
    {
     "t": 1798059380800,
     "c6": 14
@@ -4059,13 +4055,13 @@
    {
     "t": 1798661196538,
     "c6": 17
+   },
+   {
+    "t": 1798663886092,
+    "c6": 17
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1798056695244,
-    "c6": 26
-   },
    {
     "t": 1798059380800,
     "c6": 26
@@ -5021,13 +5017,13 @@
    {
     "t": 1798661196538,
     "c6": 38
+   },
+   {
+    "t": 1798663886092,
+    "c6": 27
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1798056695244,
-    "c6": 29
-   },
    {
     "t": 1798059380800,
     "c6": 28
@@ -5982,6 +5978,10 @@
    },
    {
     "t": 1798661196538,
+    "c6": 8
+   },
+   {
+    "t": 1798663886092,
     "c6": 8
    }
   ]
