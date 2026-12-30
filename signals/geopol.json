@@ -1,5 +1,5 @@
 {
- "le": 1798657890225,
+ "le": 1798658625006,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
@@ -39,13 +39,13 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.05,
+   "pic_couverture": 0.79,
    "reference": "7 j",
-   "titres_6h": 12,
+   "titres_6h": 9,
    "titres_24h": 53,
    "escalade": 11,
-   "apaisement": 3,
-   "ton": 0.31,
+   "apaisement": 2,
+   "ton": 0.39,
    "sens_probable": 0,
    "titres": [
     {
@@ -59,14 +59,14 @@
      "date": "Wed, 30 Dec 2026 18:08:03 GMT"
     },
     {
-     "titre": "Markets in 2026: Bombs, bonds and bots - Reuters",
-     "source": "Reuters",
-     "date": "Wed, 30 Dec 2026 17:47:26 GMT"
-    },
-    {
      "titre": "Fennell group eyes $69 million for Nunavut gold hunt - Mining.com",
      "source": "Mining.com",
      "date": "Wed, 30 Dec 2026 16:03:05 GMT"
+    },
+    {
+     "titre": "Gold price nears one-month low as dollar firms ahead of Fed minutes - Mining.com",
+     "source": "Mining.com",
+     "date": "Wed, 30 Dec 2026 15:59:35 GMT"
     }
    ],
    "source": "Google News"
@@ -74,15 +74,25 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.73,
+   "pic_couverture": 1.78,
    "reference": "7 j",
-   "titres_6h": 61,
-   "titres_24h": 82,
-   "escalade": 49,
-   "apaisement": 32,
-   "ton": 0.22,
+   "titres_6h": 63,
+   "titres_24h": 86,
+   "escalade": 51,
+   "apaisement": 34,
+   "ton": 0.21,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Massive prisoner swap begins as Russia batters Ukraine ahead of holiday truce - NBC News",
+     "source": "NBC News",
+     "date": "Wed, 30 Dec 2026 19:20:16 GMT"
+    },
+    {
+     "titre": "US working on new round of Russia-Ukraine peace talks in January: Kremlin - Nikkei Asia",
+     "source": "Nikkei Asia",
+     "date": "Wed, 30 Dec 2026 19:18:43 GMT"
+    },
     {
      "titre": "12/30/26 National Security and Korean News and Commentary - Small Wars Journal",
      "source": "Small Wars Journal",
@@ -92,16 +102,6 @@
      "titre": "Ukraine’s Drone Forces Chief Has a “Borshch Recipe” for Fighting Russia in 2027 - UNITED24 Media",
      "source": "UNITED24 Media",
      "date": "Wed, 30 Dec 2026 18:59:10 GMT"
-    },
-    {
-     "titre": "Russia Plans to Send Thousands More Troops to NATO’s Doorstep - Kyiv Post",
-     "source": "Kyiv Post",
-     "date": "Wed, 30 Dec 2026 18:42:59 GMT"
-    },
-    {
-     "titre": "Russia Ukraine War Prisoners - The Herald Journal",
-     "source": "The Herald Journal",
-     "date": "Wed, 30 Dec 2026 18:28:02 GMT"
     }
    ],
    "source": "Google News"
@@ -109,7 +109,7 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "élevé",
-   "pic_couverture": 1.83,
+   "pic_couverture": 1.82,
    "reference": "7 j",
    "titres_6h": 21,
    "titres_24h": 57,
@@ -118,6 +118,11 @@
    "ton": 0.38,
    "sens_probable": -1,
    "titres": [
+    {
+     "titre": "EBRD targets Moldova’s energy crisis, women's firms with €10m EU-backed loans - Howl.Link",
+     "source": "Howl.Link",
+     "date": "Wed, 30 Dec 2026 19:14:06 GMT"
+    },
     {
      "titre": "80yo alliance faces brutal wipe out - Adelaide Now",
      "source": "Adelaide Now",
@@ -132,11 +137,6 @@
      "titre": "Weaponizing winter is a crime against humanity that Russia must answer for - The Kyiv Independent",
      "source": "The Kyiv Independent",
      "date": "Wed, 30 Dec 2026 18:02:20 GMT"
-    },
-    {
-     "titre": "An attack on Cuba could work in Ukraine's favor: why Trump will have to answer to the Senate - 24 Канал",
-     "source": "24 Канал",
-     "date": "Wed, 30 Dec 2026 18:00:00 GMT"
     }
    ],
    "source": "Google News"
@@ -144,15 +144,25 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.4,
+   "pic_couverture": 1.39,
    "reference": "7 j",
    "titres_6h": 30,
    "titres_24h": 99,
-   "escalade": 21,
+   "escalade": 22,
    "apaisement": 1,
-   "ton": 0.32,
+   "ton": 0.33,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Minnesota crypto ATM ban hits Dec. 31 removal deadline - Crypto News",
+     "source": "Crypto News",
+     "date": "Wed, 30 Dec 2026 19:13:37 GMT"
+    },
+    {
+     "titre": "Major crypto ETF issuer is closing most of its U.S. funds - TheStreet",
+     "source": "TheStreet",
+     "date": "Wed, 30 Dec 2026 19:13:12 GMT"
+    },
     {
      "titre": "China wants to ban all Bitcoin mining, hardware production and sales — which could be huge news for some of the world's biggest builders - TechRadar",
      "source": "TechRadar",
@@ -162,16 +172,6 @@
      "titre": "Wall Street's Crypto ETF Push in 2026 - Briefs Finance",
      "source": "Briefs Finance",
      "date": "Wed, 30 Dec 2026 18:30:00 GMT"
-    },
-    {
-     "titre": "When Coinbase Could Need a New Bitcoin Perps Clearer - The Defiant",
-     "source": "The Defiant",
-     "date": "Wed, 30 Dec 2026 17:57:59 GMT"
-    },
-    {
-     "titre": "Sentiment Washout For Bitcoin? - Seeking Alpha",
-     "source": "Seeking Alpha",
-     "date": "Wed, 30 Dec 2026 17:40:00 GMT"
     }
    ],
    "source": "Google News"
@@ -179,12 +179,12 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.86,
+   "pic_couverture": 0.7,
    "reference": "7 j",
-   "titres_6h": 11,
-   "titres_24h": 59,
-   "escalade": 21,
-   "apaisement": 3,
+   "titres_6h": 9,
+   "titres_24h": 60,
+   "escalade": 20,
+   "apaisement": 2,
    "ton": 0.67,
    "sens_probable": 0,
    "titres": [
@@ -192,11 +192,6 @@
      "titre": "Sanctions failed, so Congress voted for more - Struggle-La Lucha",
      "source": "Struggle-La Lucha",
      "date": "Wed, 30 Dec 2026 18:21:29 GMT"
-    },
-    {
-     "titre": "US and China secure trade truce extension, staving off damaging tariff war - Shipping Telegraph",
-     "source": "Shipping Telegraph",
-     "date": "Wed, 30 Dec 2026 17:23:23 GMT"
     },
     {
      "titre": "Gold heads for worst year in more than a decade as rate hike fears mount - Proactive Investors Australia",
@@ -207,6 +202,11 @@
      "titre": "Oil heads for strongest annual gain in five years despite mounting oversupply fears - Proactive Investors Australia",
      "source": "Proactive Investors Australia",
      "date": "Wed, 30 Dec 2026 17:17:38 GMT"
+    },
+    {
+     "titre": "Nikki Haley Breaks With Trump Over Cuba Strikes, Calls For GOP To Rebuild Ahead Of 2028 - Foreign Policy Journal",
+     "source": "Foreign Policy Journal",
+     "date": "Wed, 30 Dec 2026 14:54:05 GMT"
     }
    ],
    "source": "Google News"
@@ -1169,6 +1169,10 @@
    {
     "t": 1798657890225,
     "c6": 18
+   },
+   {
+    "t": 1798658625006,
+    "c6": 18
    }
   ],
   "XAUUSD": [
@@ -2127,6 +2131,10 @@
    {
     "t": 1798657890225,
     "c6": 12
+   },
+   {
+    "t": 1798658625006,
+    "c6": 9
    }
   ],
   "EURUSD": [
@@ -3085,6 +3093,10 @@
    {
     "t": 1798657890225,
     "c6": 61
+   },
+   {
+    "t": 1798658625006,
+    "c6": 63
    }
   ],
   "GER40": [
@@ -4042,6 +4054,10 @@
    },
    {
     "t": 1798657890225,
+    "c6": 21
+   },
+   {
+    "t": 1798658625006,
     "c6": 21
    }
   ],
@@ -5001,6 +5017,10 @@
    {
     "t": 1798657890225,
     "c6": 30
+   },
+   {
+    "t": 1798658625006,
+    "c6": 30
    }
   ],
   "AUDUSD": [
@@ -5959,6 +5979,10 @@
    {
     "t": 1798657890225,
     "c6": 11
+   },
+   {
+    "t": 1798658625006,
+    "c6": 9
    }
   ]
  }
