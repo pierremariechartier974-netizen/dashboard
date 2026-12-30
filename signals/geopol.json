@@ -1,18 +1,28 @@
 {
- "le": 1798620987183,
+ "le": 1798623680741,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.81,
+   "pic_couverture": 1.0,
    "reference": "7 j",
-   "titres_6h": 13,
-   "titres_24h": 86,
+   "titres_6h": 16,
+   "titres_24h": 85,
    "escalade": 13,
    "apaisement": 0,
-   "ton": 0.62,
+   "ton": 0.59,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Iran Says Two More Oil Tankers Explode Near the Strait of Hormuz - Crude Oil Prices Today | OilPrice.com",
+     "source": "Crude Oil Prices Today | OilPrice.com",
+     "date": "Wed, 30 Dec 2026 09:30:00 GMT"
+    },
+    {
+     "titre": "US pressed Cuba to give up ports, oil, land before Havana strike - IntelliNews",
+     "source": "IntelliNews",
+     "date": "Wed, 30 Dec 2026 09:29:27 GMT"
+    },
     {
      "titre": "Two Oil Tankers Catch Fire After Explosions in Strait of Hormuz: IRGC - UrduPoint",
      "source": "UrduPoint",
@@ -22,16 +32,6 @@
      "titre": "Iran claims oil tankers hit mines near Strait of Hormuz, warns shipping firms - Lokmat Times",
      "source": "Lokmat Times",
      "date": "Wed, 30 Dec 2026 07:59:58 GMT"
-    },
-    {
-     "titre": "Iran's Revolutionary Guard Claims Oil Tanker Blasts in Strait of Hormuz - Daily Beirut",
-     "source": "Daily Beirut",
-     "date": "Wed, 30 Dec 2026 07:24:11 GMT"
-    },
-    {
-     "titre": "Iran: Three oil tankers caught fire east of Hormuz - Breakingthenews.net",
-     "source": "Breakingthenews.net",
-     "date": "Wed, 30 Dec 2026 06:47:00 GMT"
     }
    ],
    "source": "Google News"
@@ -39,13 +39,13 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.42,
+   "pic_couverture": 0.51,
    "reference": "7 j",
-   "titres_6h": 5,
-   "titres_24h": 53,
+   "titres_6h": 6,
+   "titres_24h": 50,
    "escalade": 8,
    "apaisement": 1,
-   "ton": 0.47,
+   "ton": 0.5,
    "sens_probable": 0,
    "titres": [
     {
@@ -59,14 +59,14 @@
      "date": "Wed, 30 Dec 2026 06:33:51 GMT"
     },
     {
+     "titre": "Hormuz attacks rekindle geopolitical risk premium in global oil market - Businessamlive",
+     "source": "Businessamlive",
+     "date": "Wed, 30 Dec 2026 06:33:45 GMT"
+    },
+    {
      "titre": "The Geopolitical Entanglements of Trans-Boundary Water Conflicts in South Asia - E-International Relations",
      "source": "E-International Relations",
      "date": "Wed, 30 Dec 2026 06:19:31 GMT"
-    },
-    {
-     "titre": "Gold lost about 18% of its value over the year — why even the escalation of international conflicts is not saving the metal - Українські Національні Новини (УНН)",
-     "source": "Українські Національні Новини (УНН)",
-     "date": "Wed, 30 Dec 2026 04:47:54 GMT"
     }
    ],
    "source": "Google News"
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.9,
+   "pic_couverture": 0.96,
    "reference": "7 j",
-   "titres_6h": 33,
-   "titres_24h": 91,
+   "titres_6h": 35,
+   "titres_24h": 90,
    "escalade": 37,
-   "apaisement": 20,
-   "ton": 0.35,
+   "apaisement": 21,
+   "ton": 0.33,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Wassily Kandinsky’s Ukrainian Descendant on Fleeing War, Motherhood and Finding Her Own Artistic Language - Kyiv Post",
-     "source": "Kyiv Post",
-     "date": "Wed, 30 Dec 2026 08:49:46 GMT"
+     "titre": "Russia hits Ukraine’s power and water supply hours before two-day ceasefire - Financial Times",
+     "source": "Financial Times",
+     "date": "Wed, 30 Dec 2026 09:39:41 GMT"
     },
     {
-     "titre": "Russia hits Ukrainian military and energy sites ahead of POW swap and brief ceasefire - The Sun Chronicle",
-     "source": "The Sun Chronicle",
-     "date": "Wed, 30 Dec 2026 08:49:45 GMT"
+     "titre": "Russian attacks on Ukraine kill at least one, trap miners underground - Al Jazeera",
+     "source": "Al Jazeera",
+     "date": "Wed, 30 Dec 2026 09:11:15 GMT"
     },
     {
-     "titre": "Five updates from the Ukraine-Russia war ahead of 48-hour truce - The Independent",
-     "source": "The Independent",
-     "date": "Wed, 30 Dec 2026 08:15:00 GMT"
+     "titre": "Latest news on the war in Ukraine. Russian air strikes on Kyiv ahead of the New Year’s Eve ceasefire. Lavrov: ‘Bellicose European rhetoric’ - Il Sole 24 ORE",
+     "source": "Il Sole 24 ORE",
+     "date": "Wed, 30 Dec 2026 09:07:39 GMT"
     },
     {
-     "titre": "1771 Days of russia-Ukraine War – russian Casualties in Ukraine - Defense Express",
-     "source": "Defense Express",
-     "date": "Wed, 30 Dec 2026 08:05:35 GMT"
+     "titre": "Russia strikes Ukrainian sites hours before POW swap, brief truce | Daily Sabah - Daily Sabah",
+     "source": "Daily Sabah",
+     "date": "Wed, 30 Dec 2026 08:56:00 GMT"
     }
    ],
    "source": "Google News"
@@ -109,15 +109,25 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.65,
+   "pic_couverture": 0.74,
    "reference": "7 j",
-   "titres_6h": 8,
-   "titres_24h": 53,
+   "titres_6h": 9,
+   "titres_24h": 51,
    "escalade": 5,
    "apaisement": 0,
-   "ton": 0.29,
+   "ton": 0.26,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "From Taiwan to Ukraine: China’s foreign policy agenda for 2027 - Latest news from Azerbaijan",
+     "source": "Latest news from Azerbaijan",
+     "date": "Wed, 30 Dec 2026 09:16:37 GMT"
+    },
+    {
+     "titre": "Tajani calls for a revival of multilateralism in 2027 - Decode39",
+     "source": "Decode39",
+     "date": "Wed, 30 Dec 2026 09:00:13 GMT"
+    },
     {
      "titre": "Russia prepares to launch mass production of LNG carrier containment systems - Anadolu Ajansı",
      "source": "Anadolu Ajansı",
@@ -126,17 +136,7 @@
     {
      "titre": "Putin will 'weaponise' cost of living crisis & make UK food prices soar - The Irish Sun",
      "source": "The Irish Sun",
-     "date": "Wed, 30 Dec 2026 07:27:50 GMT"
-    },
-    {
-     "titre": "Ukraine power crisis deepens as Russian attacks trigger blackouts across Kyiv and nine regions - Business Upturn",
-     "source": "Business Upturn",
-     "date": "Wed, 30 Dec 2026 07:26:02 GMT"
-    },
-    {
-     "titre": "Russian Combat Losses in Ukraine as of 30 December 2026 - Oj - Odessa Journal",
-     "source": "Odessa Journal",
-     "date": "Wed, 30 Dec 2026 07:24:06 GMT"
+     "date": "Wed, 30 Dec 2026 08:18:53 GMT"
     }
    ],
    "source": "Google News"
@@ -147,31 +147,31 @@
    "pic_couverture": 1.01,
    "reference": "7 j",
    "titres_6h": 22,
-   "titres_24h": 98,
-   "escalade": 9,
+   "titres_24h": 97,
+   "escalade": 11,
    "apaisement": 1,
-   "ton": 0.16,
+   "ton": 0.2,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Vietnam’s First Licensed Crypto Exchange to Open Jan. 5 - The Defiant",
-     "source": "The Defiant",
-     "date": "Wed, 30 Dec 2026 08:48:43 GMT"
+     "titre": "Coinbase says Christmas Day hack didn't affect customer funds - BleepingComputer",
+     "source": "BleepingComputer",
+     "date": "Wed, 30 Dec 2026 09:16:32 GMT"
     },
     {
-     "titre": "Vietnam Signs Oversight Pact for Its Crypto Market Pilot - The Defiant",
-     "source": "The Defiant",
-     "date": "Wed, 30 Dec 2026 08:43:41 GMT"
+     "titre": "Bitcoin ETFs Lose $12.7 Million as Institutional Demand Falters Before 2027 - Coinpaper",
+     "source": "Coinpaper",
+     "date": "Wed, 30 Dec 2026 09:15:55 GMT"
     },
     {
-     "titre": "CASE STUDY | A $5 Billion Investigation Reveals How Money Moves Through Indian Crypto Exchanges - BitKE",
-     "source": "BitKE",
-     "date": "Wed, 30 Dec 2026 08:00:00 GMT"
+     "titre": "Crypto hack losses hit a record $9 billion in 2026, more than tripling 2025 levels: DefiLlama - The Block",
+     "source": "The Block",
+     "date": "Wed, 30 Dec 2026 09:01:02 GMT"
     },
     {
-     "titre": "Govt Has No Plans For Comprehensive Crypto Regulation, Minister Tells Rajya Sabha - Outlook Money",
-     "source": "Outlook Money",
-     "date": "Wed, 30 Dec 2026 07:43:45 GMT"
+     "titre": "India not ready for comprehensive crypto regulation, says Parliamentary panel - The Pioneer",
+     "source": "The Pioneer",
+     "date": "Wed, 30 Dec 2026 09:01:02 GMT"
     }
    ],
    "source": "Google News"
@@ -182,31 +182,31 @@
    "pic_couverture": 0.7,
    "reference": "7 j",
    "titres_6h": 10,
-   "titres_24h": 50,
-   "escalade": 12,
+   "titres_24h": 49,
+   "escalade": 13,
    "apaisement": 1,
-   "ton": 0.58,
+   "ton": 0.57,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Chinese exporters face choice as India tariffs phone cases: relocate or lose out? - South China Morning Post",
+     "source": "South China Morning Post",
+     "date": "Wed, 30 Dec 2026 09:30:08 GMT"
+    },
+    {
+     "titre": "China urges US to heed international calls to prevent escalation of Cuba situation - CGTN",
+     "source": "CGTN",
+     "date": "Wed, 30 Dec 2026 09:08:33 GMT"
+    },
+    {
+     "titre": "China's 2027 Trade Rules: Which Indian Stocks Stand To Gain And Lose? Dixon, Tata Motors, Waaree In Focus - NDTV Profit",
+     "source": "NDTV Profit",
+     "date": "Wed, 30 Dec 2026 09:00:22 GMT"
+    },
     {
      "titre": "China warns US against ‘rule of the jungle’ after Cuba strikes, backs Havana at UN Security Council - Business Upturn",
      "source": "Business Upturn",
      "date": "Wed, 30 Dec 2026 07:26:02 GMT"
-    },
-    {
-     "titre": "China Reduces Import Tariffs Across Wide Range of Goods - Mena FN",
-     "source": "Mena FN",
-     "date": "Wed, 30 Dec 2026 06:25:43 GMT"
-    },
-    {
-     "titre": "China curbs consumer subsidy programme, showing stimulus limits - The Business Times",
-     "source": "The Business Times",
-     "date": "Wed, 30 Dec 2026 06:20:00 GMT"
-    },
-    {
-     "titre": "US and China secure trade truce extension, staving off damaging tariff war - Shipping Telegraph",
-     "source": "Shipping Telegraph",
-     "date": "Wed, 30 Dec 2026 05:48:48 GMT"
     }
    ],
    "source": "Google News"
@@ -214,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1798017378852,
-    "c6": 18
-   },
    {
     "t": 1798020076496,
     "c6": 23
@@ -1169,13 +1165,13 @@
    {
     "t": 1798620987183,
     "c6": 13
+   },
+   {
+    "t": 1798623680741,
+    "c6": 16
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1798017378852,
-    "c6": 9
-   },
    {
     "t": 1798020076496,
     "c6": 7
@@ -2127,13 +2123,13 @@
    {
     "t": 1798620987183,
     "c6": 5
+   },
+   {
+    "t": 1798623680741,
+    "c6": 6
    }
   ],
   "EURUSD": [
-   {
-    "t": 1798017378852,
-    "c6": 47
-   },
    {
     "t": 1798020076496,
     "c6": 0
@@ -3085,13 +3081,13 @@
    {
     "t": 1798620987183,
     "c6": 33
+   },
+   {
+    "t": 1798623680741,
+    "c6": 35
    }
   ],
   "GER40": [
-   {
-    "t": 1798017378852,
-    "c6": 14
-   },
    {
     "t": 1798020076496,
     "c6": 13
@@ -4043,13 +4039,13 @@
    {
     "t": 1798620987183,
     "c6": 8
+   },
+   {
+    "t": 1798623680741,
+    "c6": 9
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1798017378852,
-    "c6": 0
-   },
    {
     "t": 1798020076496,
     "c6": 25
@@ -5001,13 +4997,13 @@
    {
     "t": 1798620987183,
     "c6": 22
+   },
+   {
+    "t": 1798623680741,
+    "c6": 22
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1798017378852,
-    "c6": 0
-   },
    {
     "t": 1798020076496,
     "c6": 22
@@ -5958,6 +5954,10 @@
    },
    {
     "t": 1798620987183,
+    "c6": 10
+   },
+   {
+    "t": 1798623680741,
     "c6": 10
    }
   ]
