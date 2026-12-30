@@ -3,9 +3,9 @@
  "S": {
   "BTCUSD|Asie": {
    "jour": 1798588800000,
-   "fait": false,
-   "dir": 0,
-   "ict": null
+   "fait": true,
+   "dir": 1,
+   "ict": 1798589340000
   },
   "BTCUSD|Londres": {
    "jour": 1798588800000,
@@ -53,6 +53,10 @@
   {
    "t": 1798445535129,
    "m": "⚠️ BTCUSD : stop minimum Capital trop large (300 contre 98 prévu), trade écarté."
+  },
+  {
+   "t": 1798589415009,
+   "m": "⚠️ BTCUSD : stop minimum Capital trop large (304 contre 123 prévu), trade écarté."
   }
  ]
 }
