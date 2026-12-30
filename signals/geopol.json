@@ -1,18 +1,28 @@
 {
- "le": 1798612885324,
+ "le": 1798615600870,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.44,
+   "pic_couverture": 0.62,
    "reference": "7 j",
-   "titres_6h": 7,
-   "titres_24h": 97,
-   "escalade": 12,
+   "titres_6h": 10,
+   "titres_24h": 98,
+   "escalade": 13,
    "apaisement": 1,
    "ton": 0.52,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Iran's Revolutionary Guard Claims Oil Tanker Blasts in Strait of Hormuz - Daily Beirut",
+     "source": "Daily Beirut",
+     "date": "Wed, 30 Dec 2026 07:24:11 GMT"
+    },
+    {
+     "titre": "Iran: Three oil tankers caught fire east of Hormuz - Breakingthenews.net",
+     "source": "Breakingthenews.net",
+     "date": "Wed, 30 Dec 2026 06:47:00 GMT"
+    },
     {
      "titre": "IRGC Reports Explosion of Two Tankers Smuggling Oil through Hormuz Strait - Tasnim",
      "source": "Tasnim",
@@ -22,16 +32,6 @@
      "titre": "Finder Energy (ASX:FDR) Sanctions the KTJ Oil Project Off Timor-Leste - Kalkine",
      "source": "Kalkine",
      "date": "Wed, 30 Dec 2026 05:32:00 GMT"
-    },
-    {
-     "titre": "Explosions aboard 2 oil tankers in Strait of Hormuz - IRGC Navy - Report.az",
-     "source": "Report.az",
-     "date": "Wed, 30 Dec 2026 05:08:01 GMT"
-    },
-    {
-     "titre": "Brent settles below $90 despite shipping attacks near Hormuz - Goa Chronicle",
-     "source": "Goa Chronicle",
-     "date": "Wed, 30 Dec 2026 04:57:55 GMT"
     }
    ],
    "source": "Google News"
@@ -39,19 +39,19 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.59,
+   "pic_couverture": 0.34,
    "reference": "7 j",
-   "titres_6h": 7,
-   "titres_24h": 55,
-   "escalade": 7,
+   "titres_6h": 4,
+   "titres_24h": 53,
+   "escalade": 6,
    "apaisement": 1,
-   "ton": 0.43,
+   "ton": 0.42,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Gold prices crash over 36% from Jan 2026 record high: Can rates bounce back in 2027? Forecast by expert - IndiaIPO",
-     "source": "IndiaIPO",
-     "date": "Wed, 30 Dec 2026 06:35:17 GMT"
+     "titre": "Gold ticks up from more than one-month low ahead of Fed minutes - KLSE Screener",
+     "source": "KLSE Screener",
+     "date": "Wed, 30 Dec 2026 06:57:24 GMT"
     },
     {
      "titre": "The Geopolitical Entanglements of Trans-Boundary Water Conflicts in South Asia - E-International Relations",
@@ -59,14 +59,14 @@
      "date": "Wed, 30 Dec 2026 06:19:31 GMT"
     },
     {
-     "titre": "Shafaq News..Gold steadies near one-month low - شفق نيوز",
-     "source": "شفق نيوز",
-     "date": "Wed, 30 Dec 2026 05:36:08 GMT"
-    },
-    {
      "titre": "Gold lost about 18% of its value over the year — why even the escalation of international conflicts is not saving the metal - Українські Національні Новини (УНН)",
      "source": "Українські Національні Новини (УНН)",
      "date": "Wed, 30 Dec 2026 04:47:54 GMT"
+    },
+    {
+     "titre": "Cryptocurrency’s 2026 rout shatters its safe-haven image - Moneycontrol.com",
+     "source": "Moneycontrol.com",
+     "date": "Wed, 30 Dec 2026 02:51:49 GMT"
     }
    ],
    "source": "Google News"
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.6,
+   "pic_couverture": 0.68,
    "reference": "7 j",
-   "titres_6h": 22,
-   "titres_24h": 90,
-   "escalade": 31,
+   "titres_6h": 25,
+   "titres_24h": 91,
+   "escalade": 30,
    "apaisement": 19,
    "ton": 0.27,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "History Unforgotten: Ukraine’s Culture Persevering during Times of War - International Relations Review",
-     "source": "International Relations Review",
-     "date": "Wed, 30 Dec 2026 05:43:46 GMT"
+     "titre": "General Staff: Russia has lost 1,713,144 troops in Ukraine since Feb. 24, 2022 - The Kyiv Independent",
+     "source": "The Kyiv Independent",
+     "date": "Wed, 30 Dec 2026 07:23:12 GMT"
     },
     {
-     "titre": "ASEAN wary of deceptive recruitment linked to Russia-Ukraine war - 毎日新聞",
-     "source": "毎日新聞",
-     "date": "Wed, 30 Dec 2026 05:43:05 GMT"
+     "titre": "Russia Foreign Fighters Hit Record 16,000 Amid Deception Claims - ClashReport",
+     "source": "ClashReport",
+     "date": "Wed, 30 Dec 2026 07:15:00 GMT"
     },
     {
-     "titre": "Ukraine War, Day 1,770: Russia Attacks Civilians Just Before New Year’s Ceasefire - EA WorldView",
-     "source": "EA WorldView",
-     "date": "Wed, 30 Dec 2026 05:25:19 GMT"
+     "titre": "Ukraine war latest: Casualties reported as Russia strikes Kyiv ahead of New Year ceasefire - Latest news from Azerbaijan",
+     "source": "Latest news from Azerbaijan",
+     "date": "Wed, 30 Dec 2026 06:57:01 GMT"
     },
     {
-     "titre": "Europe struggles to secure place at talks on Russia-Ukraine war - Financial Times",
-     "source": "Financial Times",
-     "date": "Wed, 30 Dec 2026 05:00:04 GMT"
+     "titre": "Asean wary of deceptive recruitment linked to Russia-Ukraine war - Bangkok Post",
+     "source": "Bangkok Post",
+     "date": "Wed, 30 Dec 2026 06:34:00 GMT"
     }
    ],
    "source": "Google News"
@@ -109,15 +109,25 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.82,
+   "pic_couverture": 0.98,
    "reference": "7 j",
-   "titres_6h": 10,
-   "titres_24h": 55,
+   "titres_6h": 12,
+   "titres_24h": 54,
    "escalade": 6,
    "apaisement": 1,
-   "ton": 0.31,
+   "ton": 0.29,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Ukraine power crisis deepens as Russian attacks trigger blackouts across Kyiv and nine regions - Business Upturn",
+     "source": "Business Upturn",
+     "date": "Wed, 30 Dec 2026 07:26:02 GMT"
+    },
+    {
+     "titre": "Main - Odessa Journal",
+     "source": "Odessa Journal",
+     "date": "Wed, 30 Dec 2026 07:25:43 GMT"
+    },
     {
      "titre": "Non-Contact Warfare and the Future of Land Power in South Asia - South Asian Voices",
      "source": "South Asian Voices",
@@ -127,16 +137,6 @@
      "titre": "Russian attacks in Ukraine: 223 miners trapped underground in Kryvyi Rih following attacks on the power grid - Informat.ro",
      "source": "Informat.ro",
      "date": "Wed, 30 Dec 2026 05:31:02 GMT"
-    },
-    {
-     "titre": "Energy crisis 2.0: European steelmakers are once again fighting to save the industry - GMK Center",
-     "source": "GMK Center",
-     "date": "Wed, 30 Dec 2026 05:00:25 GMT"
-    },
-    {
-     "titre": "Cuba Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Leaders in Havana - The New York Times",
-     "source": "The New York Times",
-     "date": "Wed, 30 Dec 2026 03:56:00 GMT"
     }
    ],
    "source": "Google News"
@@ -144,34 +144,34 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.93,
+   "pic_couverture": 0.97,
    "reference": "7 j",
-   "titres_6h": 20,
-   "titres_24h": 97,
+   "titres_6h": 21,
+   "titres_24h": 95,
    "escalade": 8,
-   "apaisement": 2,
-   "ton": 0.15,
+   "apaisement": 1,
+   "ton": 0.16,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Binance Announces Payout Support for 13 ETF bStocks - Cryptonews.net",
-     "source": "Cryptonews.net",
-     "date": "Wed, 30 Dec 2026 06:13:50 GMT"
+     "titre": "Parliamentary panel bats for investor safeguards in crypto ecosystem, says India not ready for comprehensive VDA regulation - CNBC TV18 - LinkedIn",
+     "source": "LinkedIn",
+     "date": "Wed, 30 Dec 2026 07:10:55 GMT"
     },
     {
-     "titre": "21Shares shuts dogecoin, ether and SOL ETFs as it cuts most of its U.S. lineup - CoinDesk",
-     "source": "CoinDesk",
-     "date": "Wed, 30 Dec 2026 05:04:37 GMT"
+     "titre": "Bitcoin ETFs end $449m inflow streak as BlackRock’s crypto funds shed $39m - Crypto News",
+     "source": "Crypto News",
+     "date": "Wed, 30 Dec 2026 07:07:00 GMT"
     },
     {
-     "titre": "21Shares Expands US Crypto ETF Closures to Nine With ETH, SOL and DOGE Funds - Cryptopolitan",
-     "source": "Cryptopolitan",
-     "date": "Wed, 30 Dec 2026 04:53:02 GMT"
+     "titre": "Bitcoin holds near $49k as ETF inflows reach $437 million - Invezz",
+     "source": "Invezz",
+     "date": "Wed, 30 Dec 2026 06:55:46 GMT"
     },
     {
-     "titre": "21Shares to Liquidate Ethereum, Solana and Dogecoin ETFs - Cryptonews.net",
-     "source": "Cryptonews.net",
-     "date": "Wed, 30 Dec 2026 04:34:11 GMT"
+     "titre": "Bitcoin slips as Treasury yields top 5%, ETF outflows return - Investing.com",
+     "source": "Investing.com",
+     "date": "Wed, 30 Dec 2026 06:48:10 GMT"
     }
    ],
    "source": "Google News"
@@ -182,12 +182,22 @@
    "pic_couverture": 0.7,
    "reference": "7 j",
    "titres_6h": 10,
-   "titres_24h": 47,
-   "escalade": 9,
+   "titres_24h": 48,
+   "escalade": 8,
    "apaisement": 1,
-   "ton": 0.57,
+   "ton": 0.47,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "China warns US against ‘rule of the jungle’ after Cuba strikes, backs Havana at UN Security Council - Business Upturn",
+     "source": "Business Upturn",
+     "date": "Wed, 30 Dec 2026 07:26:02 GMT"
+    },
+    {
+     "titre": "China curbs consumer subsidy programme, showing stimulus limits - The Business Times",
+     "source": "The Business Times",
+     "date": "Wed, 30 Dec 2026 06:20:00 GMT"
+    },
     {
      "titre": "China Curbs ‘Cash-for-Clunkers’ Subsidy, Showing Stimulus Limits - Bloomberg.com",
      "source": "Bloomberg.com",
@@ -197,16 +207,6 @@
      "titre": "China, Russia condemn US strikes on Cuba | GMA News\n\nWATCH: At the UN Security Council meeting yesterday, Dec. 29, China and Russia representatives condemned the U.S. strikes on Cuba, urging a stop to military action and the economic blockade of the island.\n\nVassily Nebenzia, UN Ambassador of Russia, called the use of force against Cuba a \"premeditated, entirely unprovoked, and unlawful\" act.\n\nChina's UN Ambassador Fu Cong, on the other hand, said the alleged strikes violated Cuba's sovereignty as well as the international law and principles of the UN Charter.\n\nCourtesy: Reuters\n\nVisit gmanetwork.com/news for more updates. - Facebook",
      "source": "Facebook",
      "date": "Wed, 30 Dec 2026 04:21:28 GMT"
-    },
-    {
-     "titre": "China will lower import tariffs on 936 commodit... - Pluang",
-     "source": "Pluang",
-     "date": "Wed, 30 Dec 2026 04:06:12 GMT"
-    },
-    {
-     "titre": "China expands electric vehicle subsidies as car demand slows - PRESS Insider",
-     "source": "PRESS Insider",
-     "date": "Wed, 30 Dec 2026 03:40:00 GMT"
     }
    ],
    "source": "Google News"
@@ -214,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1798009878098,
-    "c6": 8
-   },
    {
     "t": 1798011974041,
     "c6": 14
@@ -1169,13 +1165,13 @@
    {
     "t": 1798612885324,
     "c6": 7
+   },
+   {
+    "t": 1798615600870,
+    "c6": 10
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1798009878098,
-    "c6": 10
-   },
    {
     "t": 1798011974041,
     "c6": 12
@@ -2127,13 +2123,13 @@
    {
     "t": 1798612885324,
     "c6": 7
+   },
+   {
+    "t": 1798615600870,
+    "c6": 4
    }
   ],
   "EURUSD": [
-   {
-    "t": 1798009878098,
-    "c6": 25
-   },
    {
     "t": 1798011974041,
     "c6": 29
@@ -3085,13 +3081,13 @@
    {
     "t": 1798612885324,
     "c6": 22
+   },
+   {
+    "t": 1798615600870,
+    "c6": 25
    }
   ],
   "GER40": [
-   {
-    "t": 1798009878098,
-    "c6": 8
-   },
    {
     "t": 1798011974041,
     "c6": 9
@@ -4043,13 +4039,13 @@
    {
     "t": 1798612885324,
     "c6": 10
+   },
+   {
+    "t": 1798615600870,
+    "c6": 12
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1798009878098,
-    "c6": 12
-   },
    {
     "t": 1798011974041,
     "c6": 17
@@ -5001,13 +4997,13 @@
    {
     "t": 1798612885324,
     "c6": 20
+   },
+   {
+    "t": 1798615600870,
+    "c6": 21
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1798009878098,
-    "c6": 19
-   },
    {
     "t": 1798011974041,
     "c6": 0
@@ -5958,6 +5954,10 @@
    },
    {
     "t": 1798612885324,
+    "c6": 10
+   },
+   {
+    "t": 1798615600870,
     "c6": 10
    }
   ]
