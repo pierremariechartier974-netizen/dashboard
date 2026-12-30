@@ -1,5 +1,5 @@
 {
- "le": 1798666595090,
+ "le": 1798669271485,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
@@ -7,16 +7,16 @@
    "pic_couverture": 1.13,
    "reference": "7 j",
    "titres_6h": 17,
-   "titres_24h": 78,
-   "escalade": 15,
+   "titres_24h": 79,
+   "escalade": 16,
    "apaisement": 0,
-   "ton": 0.37,
+   "ton": 0.4,
    "sens_probable": 0,
    "titres": [
     {
      "titre": "How U.S. sanctions and oil restrictions unraveled Cuba's economy long before dropping bombs - CBC",
      "source": "CBC",
-     "date": "Wed, 30 Dec 2026 21:32:42 GMT"
+     "date": "Wed, 30 Dec 2026 21:44:27 GMT"
     },
     {
      "titre": "Oil Tanker Catches Fire East of Strait of Hormuz - WANA News Agency",
@@ -24,14 +24,14 @@
      "date": "Wed, 30 Dec 2026 21:04:15 GMT"
     },
     {
+     "titre": "Iran’s Oil Deposit Certificates Offer Limited Relief as Naval Blockade Disrupts Crude Exports - Iran News Update",
+     "source": "Iran News Update",
+     "date": "Wed, 30 Dec 2026 20:49:42 GMT"
+    },
+    {
      "titre": "Another ‘non-compliant’ oil tanker catches fire in Strait of Hormuz: Iranian navy - Anadolu Ajansı",
      "source": "Anadolu Ajansı",
      "date": "Wed, 30 Dec 2026 20:39:41 GMT"
-    },
-    {
-     "titre": "Middle East crude exports bypassing Hormuz more than double to 5.5M b/d - MLQ.ai",
-     "source": "MLQ.ai",
-     "date": "Wed, 30 Dec 2026 20:05:51 GMT"
     }
    ],
    "source": "Google News"
@@ -39,15 +39,25 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.62,
+   "pic_couverture": 0.53,
    "reference": "7 j",
-   "titres_6h": 7,
-   "titres_24h": 52,
+   "titres_6h": 6,
+   "titres_24h": 53,
    "escalade": 9,
    "apaisement": 3,
-   "ton": 0.23,
+   "ton": 0.26,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "North Platte Canteen volunteers to receive Congressional Gold Medal - Central News Channel Nebraska",
+     "source": "Central News Channel Nebraska",
+     "date": "Wed, 30 Dec 2026 22:04:39 GMT"
+    },
+    {
+     "titre": "Fennell group eyes $69 million for Nunavut gold hunt - Mining.com",
+     "source": "Mining.com",
+     "date": "Wed, 30 Dec 2026 20:37:30 GMT"
+    },
     {
      "titre": "Wall Street Expects Gold, Silver To Recover After Crashing To Multi-Year Lows — Why Fed Rate Hike Breather Could Be The Key - TradingView",
      "source": "TradingView",
@@ -57,16 +67,6 @@
      "titre": "The Balance Sheet of Sudan’s War: Ethiopia Seeks Peace, Cairo Extracts Leverage - The Times of Israel",
      "source": "The Times of Israel",
      "date": "Wed, 30 Dec 2026 18:34:00 GMT"
-    },
-    {
-     "titre": "Trade and Geopolitical Developments Will Remain a Factor as We Begin 2027 - RealMoney Pro",
-     "source": "RealMoney Pro",
-     "date": "Wed, 30 Dec 2026 18:10:00 GMT"
-    },
-    {
-     "titre": "Egypt’s Intervention in Sudan and the Making of a Confrontation with Ethiopia - horn review",
-     "source": "horn review",
-     "date": "Wed, 30 Dec 2026 18:08:03 GMT"
     }
    ],
    "source": "Google News"
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.27,
+   "pic_couverture": 1.28,
    "reference": "7 j",
    "titres_6h": 45,
-   "titres_24h": 87,
-   "escalade": 53,
-   "apaisement": 35,
-   "ton": 0.23,
+   "titres_24h": 86,
+   "escalade": 50,
+   "apaisement": 41,
+   "ton": 0.11,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Russia, Ukraine hold ceasefire and prisoner exchange - Santa Clarita Valley Signal",
-     "source": "Santa Clarita Valley Signal",
-     "date": "Wed, 30 Dec 2026 21:21:13 GMT"
+     "titre": "Russia-Ukraine New Year Ceasefire Takes Effect: What We Know - Around Prague",
+     "source": "Around Prague",
+     "date": "Wed, 30 Dec 2026 22:17:16 GMT"
     },
     {
-     "titre": "New Year's ceasefire between Russia, Ukraine goes into effect - Anadolu Ajansı",
-     "source": "Anadolu Ajansı",
-     "date": "Wed, 30 Dec 2026 21:18:17 GMT"
+     "titre": "Kim Jong Un Pledges Continued Military Support for Russia’s War Against Ukraine in 2027 - UNITED24 Media",
+     "source": "UNITED24 Media",
+     "date": "Wed, 30 Dec 2026 22:03:02 GMT"
     },
     {
-     "titre": "Russia launches strikes against Ukraine ahead of ceasefire - NBC News",
-     "source": "NBC News",
-     "date": "Wed, 30 Dec 2026 21:06:50 GMT"
+     "titre": "Russia Ukraine War Prisoners - TelegraphHerald.com",
+     "source": "TelegraphHerald.com",
+     "date": "Wed, 30 Dec 2026 21:55:14 GMT"
     },
     {
-     "titre": "Second 48-hour ceasefire between Ukraine and Russia takes effect - BBC",
-     "source": "BBC",
-     "date": "Wed, 30 Dec 2026 21:03:27 GMT"
+     "titre": "Russia and Ukraine begin 48-hour New Year ceasefire - Euronews.com",
+     "source": "Euronews.com",
+     "date": "Wed, 30 Dec 2026 21:47:42 GMT"
     }
    ],
    "source": "Google News"
@@ -109,50 +109,39 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 1.47,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 17,
-   "titres_24h": 54,
-   "escalade": 15,
-   "apaisement": 4,
-   "ton": 0.3,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Russia-Ukraine New Year's ceasefire takes effect - Breakingthenews.net",
-     "source": "Breakingthenews.net",
-     "date": "Wed, 30 Dec 2026 21:07:00 GMT"
-    },
-    {
-     "titre": "Germany moved secret defense plan before far-right AfD took power in Saxony: Report - Anadolu Ajansı",
-     "source": "Anadolu Ajansı",
-     "date": "Wed, 30 Dec 2026 20:23:41 GMT"
-    },
-    {
-     "titre": "10 Things We’re Watching in Maritime Heading Into 2027 - gCaptain",
-     "source": "gCaptain",
-     "date": "Wed, 30 Dec 2026 20:16:30 GMT"
-    },
-    {
-     "titre": "Putin, Trump discuss Ukraine crisis in phone conversation: Kremlin - 巴士的報",
-     "source": "巴士的報",
-     "date": "Wed, 30 Dec 2026 19:27:20 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.11,
+   "pic_couverture": 1.38,
    "reference": "7 j",
-   "titres_6h": 24,
+   "titres_6h": 30,
    "titres_24h": 99,
-   "escalade": 22,
+   "escalade": 19,
    "apaisement": 0,
-   "ton": 0.33,
+   "ton": 0.29,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Bitcoin market tips into net unrealized loss, CryptoQuant analyst says - Cryptopolitan",
+     "source": "Cryptopolitan",
+     "date": "Wed, 30 Dec 2026 21:48:17 GMT"
+    },
+    {
+     "titre": "BTC NTA 30-12-2026 $1.91362 - BusinessDesk",
+     "source": "BusinessDesk",
+     "date": "Wed, 30 Dec 2026 21:39:48 GMT"
+    },
     {
      "titre": "‘Capital-Protected’ Bitcoin ETF Faces Higher Rebound Hurdle; Early Investors Need 72.5% Rally to Profit - bloomingbit",
      "source": "bloomingbit",
@@ -162,16 +151,6 @@
      "titre": "Calamos Bitcoin protection ETF needs a 72.5% benchmark rebound before gains - PrimeXBT",
      "source": "PrimeXBT",
      "date": "Wed, 30 Dec 2026 21:02:14 GMT"
-    },
-    {
-     "titre": "21Shares drops Dogecoin, Ethereum staking, Solana staking ETFs — Demand problem? - AMBCrypto",
-     "source": "AMBCrypto",
-     "date": "Wed, 30 Dec 2026 21:00:15 GMT"
-    },
-    {
-     "titre": "Zcash Jumps 84% This Year, Nears $1,000 as Bitcoin Weakness Persists - bloomingbit",
-     "source": "bloomingbit",
-     "date": "Wed, 30 Dec 2026 20:41:25 GMT"
     }
    ],
    "source": "Google News"
@@ -183,11 +162,16 @@
    "reference": "7 j",
    "titres_6h": 9,
    "titres_24h": 61,
-   "escalade": 23,
+   "escalade": 22,
    "apaisement": 3,
-   "ton": 0.77,
+   "ton": 0.76,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "China tariff cuts offer fresh export opportunities for India's chemical sector from January 2027 - ET Chemicals",
+     "source": "ET Chemicals",
+     "date": "Wed, 30 Dec 2026 22:06:46 GMT"
+    },
     {
      "titre": "Trump Signs Bill to Protect Falun Gong, Sanction Beijing’s Forced Organ Harvesting - NTD News",
      "source": "NTD News",
@@ -202,11 +186,6 @@
      "titre": "US and China secure trade truce extension, staving off damaging tariff war - Shipping Telegraph",
      "source": "Shipping Telegraph",
      "date": "Wed, 30 Dec 2026 20:15:04 GMT"
-    },
-    {
-     "titre": "Grain Futures Climbed As Dry Weather Threatens Crop Yields - TalkMarkets - Howl.Link",
-     "source": "Howl.Link",
-     "date": "Wed, 30 Dec 2026 18:58:00 GMT"
     }
    ],
    "source": "Google News"
@@ -214,10 +193,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1798062984930,
-    "c6": 26
-   },
    {
     "t": 1798065662255,
     "c6": 20
@@ -1169,13 +1144,13 @@
    {
     "t": 1798666595090,
     "c6": 17
+   },
+   {
+    "t": 1798669271485,
+    "c6": 17
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1798062984930,
-    "c6": 11
-   },
    {
     "t": 1798065662255,
     "c6": 7
@@ -2127,13 +2102,13 @@
    {
     "t": 1798666595090,
     "c6": 7
+   },
+   {
+    "t": 1798669271485,
+    "c6": 6
    }
   ],
   "EURUSD": [
-   {
-    "t": 1798062984930,
-    "c6": 47
-   },
    {
     "t": 1798065662255,
     "c6": 0
@@ -3085,13 +3060,13 @@
    {
     "t": 1798666595090,
     "c6": 45
+   },
+   {
+    "t": 1798669271485,
+    "c6": 45
    }
   ],
   "GER40": [
-   {
-    "t": 1798062984930,
-    "c6": 13
-   },
    {
     "t": 1798065662255,
     "c6": 12
@@ -4043,13 +4018,13 @@
    {
     "t": 1798666595090,
     "c6": 17
+   },
+   {
+    "t": 1798669271485,
+    "c6": 0
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1798062984930,
-    "c6": 32
-   },
    {
     "t": 1798065662255,
     "c6": 29
@@ -5001,13 +4976,13 @@
    {
     "t": 1798666595090,
     "c6": 24
+   },
+   {
+    "t": 1798669271485,
+    "c6": 30
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1798062984930,
-    "c6": 20
-   },
    {
     "t": 1798065662255,
     "c6": 32
@@ -5958,6 +5933,10 @@
    },
    {
     "t": 1798666595090,
+    "c6": 9
+   },
+   {
+    "t": 1798669271485,
     "c6": 9
    }
   ]
