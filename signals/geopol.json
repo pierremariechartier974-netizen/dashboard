@@ -1,37 +1,37 @@
 {
- "le": 1798647088129,
+ "le": 1798649792195,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.77,
+   "pic_couverture": 1.16,
    "reference": "7 j",
-   "titres_6h": 12,
-   "titres_24h": 75,
+   "titres_6h": 18,
+   "titres_24h": 87,
    "escalade": 14,
-   "apaisement": 0,
-   "ton": 0.41,
+   "apaisement": 1,
+   "ton": 0.33,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "US-Iran war, Hormuz turmoil, OPEC fractures: 2026 in review - Al-Monitor",
-     "source": "Al-Monitor",
-     "date": "Wed, 30 Dec 2026 15:59:46 GMT"
-    },
-    {
-     "titre": "Oil Tanker Catches Fire East of Strait of Hormuz - WANA News Agency",
-     "source": "WANA News Agency",
-     "date": "Wed, 30 Dec 2026 15:19:38 GMT"
-    },
-    {
      "titre": "Opinion | The oil shock that didn’t shock the economy - The Washington Post",
      "source": "The Washington Post",
-     "date": "Wed, 30 Dec 2026 15:17:38 GMT"
+     "date": "Wed, 30 Dec 2026 16:47:38 GMT"
     },
     {
-     "titre": "UAE Expands Oil Flow Amidst Hormuz Crisis - Investing News Network",
-     "source": "Investing News Network",
-     "date": "Wed, 30 Dec 2026 14:33:47 GMT"
+     "titre": "Iran Effectively Closed the Strait of Hormuz. Wall Street Warned of $200 Oil. Brent Crude Is Trading Below $90 - National Security Journal",
+     "source": "National Security Journal",
+     "date": "Wed, 30 Dec 2026 16:44:12 GMT"
+    },
+    {
+     "titre": "How Trump is wielding Venezuela's oil to push for regime change in Cuba - CNBC",
+     "source": "CNBC",
+     "date": "Wed, 30 Dec 2026 16:35:48 GMT"
+    },
+    {
+     "titre": "Iran says six ‘violating’ oil tankers ablaze in Hormuz Strait - The Hawk",
+     "source": "The Hawk",
+     "date": "Wed, 30 Dec 2026 16:22:33 GMT"
     }
    ],
    "source": "Google News"
@@ -39,13 +39,13 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.04,
+   "pic_couverture": 0.95,
    "reference": "7 j",
-   "titres_6h": 12,
-   "titres_24h": 49,
-   "escalade": 15,
-   "apaisement": 1,
-   "ton": 0.52,
+   "titres_6h": 11,
+   "titres_24h": 50,
+   "escalade": 13,
+   "apaisement": 2,
+   "ton": 0.46,
    "sens_probable": 0,
    "titres": [
     {
@@ -59,14 +59,14 @@
      "date": "Wed, 30 Dec 2026 15:59:01 GMT"
     },
     {
+     "titre": "Arab League’s Resolution Undermines Peace, Emboldens Forces Seeking to Destabilize the Horn of Africa - ENA English",
+     "source": "ENA English",
+     "date": "Wed, 30 Dec 2026 15:34:40 GMT"
+    },
+    {
      "titre": "Sudan’s war is becoming a Mediterranean security challenge - Decode39",
      "source": "Decode39",
      "date": "Wed, 30 Dec 2026 14:43:52 GMT"
-    },
-    {
-     "titre": "India's banks are strong, but RBI warns against complacency as gold loan stress builds - The New Indian Express",
-     "source": "The New Indian Express",
-     "date": "Wed, 30 Dec 2026 14:14:06 GMT"
     }
    ],
    "source": "Google News"
@@ -74,76 +74,97 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 1.57,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 56,
+   "titres_24h": 74,
+   "escalade": 48,
+   "apaisement": 30,
+   "ton": 0.26,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Ukraine and Russia swap hundreds more prisoners after night of deadly airstrikes - CBS News",
+     "source": "CBS News",
+     "date": "Wed, 30 Dec 2026 16:34:22 GMT"
+    },
+    {
+     "titre": "Russia Ukraine War - Idaho State Journal",
+     "source": "Idaho State Journal",
+     "date": "Wed, 30 Dec 2026 16:34:01 GMT"
+    },
+    {
+     "titre": "Mexico asks Russia and Ukraine to release Mexican citizens serving in the war as families seek answers - Latin Times",
+     "source": "Latin Times",
+     "date": "Wed, 30 Dec 2026 16:30:24 GMT"
+    },
+    {
+     "titre": "Ukraine hit by huge missile and drone attack as Trump says Putin wants peace - The Guardian",
+     "source": "The Guardian",
+     "date": "Wed, 30 Dec 2026 16:25:26 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "GER40": {
    "nom": "DAX",
-   "niveau": "normal",
-   "pic_couverture": 0.0,
+   "niveau": "élevé",
+   "pic_couverture": 1.81,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
-   "sens_probable": 0,
-   "titres": [],
+   "titres_6h": 21,
+   "titres_24h": 54,
+   "escalade": 15,
+   "apaisement": 1,
+   "ton": 0.4,
+   "sens_probable": -1,
+   "titres": [
+    {
+     "titre": "Putin Faces Crisis as Heating Fails in Russian Arctic Town - Newsweek",
+     "source": "Newsweek",
+     "date": "Wed, 30 Dec 2026 15:58:00 GMT"
+    },
+    {
+     "titre": "Europe’s cost of living, housing, and migration crises, AI, wildfires and wars set to dominate 2027, Politico warns - ProtoThema English",
+     "source": "ProtoThema English",
+     "date": "Wed, 30 Dec 2026 15:39:23 GMT"
+    },
+    {
+     "titre": "Zelensky accuses Russia of using North Korean ballistic missiles in its attack on Ukraine's energy infrastructure - صوت الإمارات",
+     "source": "صوت الإمارات",
+     "date": "Wed, 30 Dec 2026 15:38:23 GMT"
+    },
+    {
+     "titre": "Russian strike reportedly halts gas flows temporarily, disruption raises fresh energy concerns - Business Upturn",
+     "source": "Business Upturn",
+     "date": "Wed, 30 Dec 2026 15:09:39 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.63,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 35,
-   "titres_24h": 99,
-   "escalade": 18,
-   "apaisement": 1,
-   "ton": 0.28,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Bitcoin nears $49,000, Ether approaches $1,600; analysts flag volatility amid ETF outflows - The Economic Times",
-     "source": "The Economic Times",
-     "date": "Wed, 30 Dec 2026 15:28:18 GMT"
-    },
-    {
-     "titre": "Blackrock 2026 Crypto Recap: ETF Losses vs Tokenization Growth - Bitcoin News",
-     "source": "Bitcoin News",
-     "date": "Wed, 30 Dec 2026 15:27:46 GMT"
-    },
-    {
-     "titre": "Bitcoin (BTC) Faces Skeptical Bettors as Wall Street Banks Keep $100,000 Targets for 2027 - TipRanks",
-     "source": "TipRanks",
-     "date": "Wed, 30 Dec 2026 15:14:41 GMT"
-    },
-    {
-     "titre": "Coinbase says Solana deposit bug behind $87.5 million hack of corporate funds - CoinDesk",
-     "source": "CoinDesk",
-     "date": "Wed, 30 Dec 2026 15:11:40 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.97,
+   "pic_couverture": 0.76,
    "reference": "7 j",
-   "titres_6h": 13,
-   "titres_24h": 58,
-   "escalade": 19,
+   "titres_6h": 10,
+   "titres_24h": 55,
+   "escalade": 18,
    "apaisement": 2,
-   "ton": 0.68,
+   "ton": 0.67,
    "sens_probable": 0,
    "titres": [
     {
@@ -157,14 +178,14 @@
      "date": "Wed, 30 Dec 2026 14:31:11 GMT"
     },
     {
+     "titre": "War games, blockade practice: Pentagon details China’s military build-up around Taiwan - The Financial Express",
+     "source": "The Financial Express",
+     "date": "Wed, 30 Dec 2026 14:16:28 GMT"
+    },
+    {
      "titre": "US Defends Its Cuba Strike At UN As Russia And China Condemn Attack: 155 outlets compared - NewsCord",
      "source": "NewsCord",
      "date": "Wed, 30 Dec 2026 13:37:18 GMT"
-    },
-    {
-     "titre": "Sherritt chief hopes US will lift sanctions on Cuba mine soon, shares soar - Mining.com",
-     "source": "Mining.com",
-     "date": "Wed, 30 Dec 2026 13:35:40 GMT"
     }
    ],
    "source": "Google News"
@@ -172,10 +193,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1798043185966,
-    "c6": 28
-   },
    {
     "t": 1798045883964,
     "c6": 30
@@ -1127,13 +1144,13 @@
    {
     "t": 1798647088129,
     "c6": 12
+   },
+   {
+    "t": 1798649792195,
+    "c6": 18
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1798043185966,
-    "c6": 21
-   },
    {
     "t": 1798045883964,
     "c6": 22
@@ -2085,13 +2102,13 @@
    {
     "t": 1798647088129,
     "c6": 12
+   },
+   {
+    "t": 1798649792195,
+    "c6": 11
    }
   ],
   "EURUSD": [
-   {
-    "t": 1798043185966,
-    "c6": 62
-   },
    {
     "t": 1798045883964,
     "c6": 61
@@ -3043,13 +3060,13 @@
    {
     "t": 1798647088129,
     "c6": 0
+   },
+   {
+    "t": 1798649792195,
+    "c6": 56
    }
   ],
   "GER40": [
-   {
-    "t": 1798043185966,
-    "c6": 29
-   },
    {
     "t": 1798045883964,
     "c6": 24
@@ -4001,13 +4018,13 @@
    {
     "t": 1798647088129,
     "c6": 0
+   },
+   {
+    "t": 1798649792195,
+    "c6": 21
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1798043185966,
-    "c6": 29
-   },
    {
     "t": 1798045883964,
     "c6": 28
@@ -4959,13 +4976,13 @@
    {
     "t": 1798647088129,
     "c6": 35
+   },
+   {
+    "t": 1798649792195,
+    "c6": 0
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1798043185966,
-    "c6": 44
-   },
    {
     "t": 1798045883964,
     "c6": 40
@@ -5917,6 +5934,10 @@
    {
     "t": 1798647088129,
     "c6": 13
+   },
+   {
+    "t": 1798649792195,
+    "c6": 10
    }
   ]
  }
