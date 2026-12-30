@@ -32,7 +32,9 @@
      "dealId": "00000000-7d95-1a3a-04a5-00050055311e",
      "niveau": 3570.52,
      "garanti": true,
-     "stop": 3569.68
+     "stop": 3569.68,
+     "ferme": 1798622366525,
+     "prix_sortie": 3550.81
     },
     {
      "nom": "mur",
@@ -46,8 +48,8 @@
     }
    ],
    "be": 3569.68,
-   "tp5": false,
-   "maxFav": 3.0880000000000107,
+   "tp5": true,
+   "maxFav": 3.9840000000000146,
    "zone": {
     "type": "supply",
     "tf": "M15",
@@ -103,7 +105,7 @@
   "M15|3572.16|3582.94": 1798611976541
  },
  "derniere_entree": 1798611976541,
- "derniere_bougie": 1798620240000,
+ "derniere_bougie": 1798622280000,
  "annonce_demarrage": 1797270835903,
  "diag": [
   {
@@ -13149,6 +13151,102 @@
    "sens": "VENTE",
    "e": 3555.78,
    "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (1 unité(s) de temps)"
+  },
+  {
+   "t": 1798620360000,
+   "sens": "ACHAT",
+   "e": 3556.65,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (1 unité(s) de temps)"
+  },
+  {
+   "t": 1798620540000,
+   "sens": "ACHAT",
+   "e": 3557.83,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (1 unité(s) de temps)"
+  },
+  {
+   "t": 1798620840000,
+   "sens": "VENTE",
+   "e": 3554.54,
+   "raison": "confluence 2/3 unités de temps"
+  },
+  {
+   "t": 1798620900000,
+   "sens": "VENTE",
+   "e": 3554.21,
+   "raison": "confluence 2/3 unités de temps"
+  },
+  {
+   "t": 1798621140000,
+   "sens": "VENTE",
+   "e": 3553.13,
+   "raison": "confluence 2/3 unités de temps"
+  },
+  {
+   "t": 1798621200000,
+   "sens": "ACHAT",
+   "e": 3554.07,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (2 unité(s) de temps)"
+  },
+  {
+   "t": 1798621260000,
+   "sens": "ACHAT",
+   "e": 3555.22,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (2 unité(s) de temps)"
+  },
+  {
+   "t": 1798621320000,
+   "sens": "ACHAT",
+   "e": 3556.21,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (2 unité(s) de temps)"
+  },
+  {
+   "t": 1798621440000,
+   "sens": "VENTE",
+   "e": 3555.53,
+   "raison": "confluence 1/3 unités de temps"
+  },
+  {
+   "t": 1798621620000,
+   "sens": "VENTE",
+   "e": 3555.4,
+   "raison": "confluence 1/3 unités de temps"
+  },
+  {
+   "t": 1798621740000,
+   "sens": "VENTE",
+   "e": 3554.63,
+   "raison": "confluence 1/3 unités de temps"
+  },
+  {
+   "t": 1798621860000,
+   "sens": "VENTE",
+   "e": 3554.22,
+   "raison": "confluence 1/3 unités de temps"
+  },
+  {
+   "t": 1798622040000,
+   "sens": "VENTE",
+   "e": 3554.17,
+   "raison": "confluence 1/3 unités de temps"
+  },
+  {
+   "t": 1798622100000,
+   "sens": "VENTE",
+   "e": 3553.54,
+   "raison": "aucune zone sur le plus haut / bas des 10 min"
+  },
+  {
+   "t": 1798622160000,
+   "sens": "VENTE",
+   "e": 3553.12,
+   "raison": "aucune zone sur le plus haut / bas des 10 min"
+  },
+  {
+   "t": 1798622280000,
+   "sens": "VENTE",
+   "e": 3551.44,
+   "raison": "aucune zone sur le plus haut / bas des 10 min"
   }
  ],
  "alertes": [
