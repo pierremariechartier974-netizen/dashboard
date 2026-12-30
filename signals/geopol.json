@@ -1,18 +1,28 @@
 {
- "le": 1798663886092,
+ "le": 1798666595090,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 1.32,
+   "pic_couverture": 1.13,
    "reference": "7 j",
-   "titres_6h": 20,
+   "titres_6h": 17,
    "titres_24h": 78,
-   "escalade": 12,
+   "escalade": 15,
    "apaisement": 0,
-   "ton": 0.29,
+   "ton": 0.37,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "How U.S. sanctions and oil restrictions unraveled Cuba's economy long before dropping bombs - CBC",
+     "source": "CBC",
+     "date": "Wed, 30 Dec 2026 21:32:42 GMT"
+    },
+    {
+     "titre": "Oil Tanker Catches Fire East of Strait of Hormuz - WANA News Agency",
+     "source": "WANA News Agency",
+     "date": "Wed, 30 Dec 2026 21:04:15 GMT"
+    },
     {
      "titre": "Another ‘non-compliant’ oil tanker catches fire in Strait of Hormuz: Iranian navy - Anadolu Ajansı",
      "source": "Anadolu Ajansı",
@@ -22,16 +32,6 @@
      "titre": "Middle East crude exports bypassing Hormuz more than double to 5.5M b/d - MLQ.ai",
      "source": "MLQ.ai",
      "date": "Wed, 30 Dec 2026 20:05:51 GMT"
-    },
-    {
-     "titre": "Yemen’s Houthis claim drone attack on oil tanker at Saudi Arabia’s Jazan refinery - Moneycontrol.com",
-     "source": "Moneycontrol.com",
-     "date": "Wed, 30 Dec 2026 19:34:37 GMT"
-    },
-    {
-     "titre": "Shafaq News..IRGC reports fire on oil tanker east of Hormuz - شفق نيوز",
-     "source": "شفق نيوز",
-     "date": "Wed, 30 Dec 2026 18:39:17 GMT"
     }
    ],
    "source": "Google News"
@@ -39,13 +39,13 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.88,
+   "pic_couverture": 0.62,
    "reference": "7 j",
-   "titres_6h": 10,
-   "titres_24h": 55,
-   "escalade": 10,
+   "titres_6h": 7,
+   "titres_24h": 52,
+   "escalade": 9,
    "apaisement": 3,
-   "ton": 0.26,
+   "ton": 0.23,
    "sens_probable": 0,
    "titres": [
     {
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.35,
+   "pic_couverture": 1.27,
    "reference": "7 j",
-   "titres_6h": 48,
+   "titres_6h": 45,
    "titres_24h": 87,
    "escalade": 53,
-   "apaisement": 34,
+   "apaisement": 35,
    "ton": 0.23,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Russia bombards Kyiv with missiles hours before 2nd holiday ceasefire - ABC News - Breaking News, Latest News and Videos",
-     "source": "ABC News - Breaking News, Latest News and Videos",
-     "date": "Wed, 30 Dec 2026 20:32:33 GMT"
+     "titre": "Russia, Ukraine hold ceasefire and prisoner exchange - Santa Clarita Valley Signal",
+     "source": "Santa Clarita Valley Signal",
+     "date": "Wed, 30 Dec 2026 21:21:13 GMT"
     },
     {
-     "titre": "Intense Russian bombardment in Ukraine precedes 2nd ceasefire, prompting questions about peace - CBC",
-     "source": "CBC",
-     "date": "Wed, 30 Dec 2026 20:18:11 GMT"
+     "titre": "New Year's ceasefire between Russia, Ukraine goes into effect - Anadolu Ajansı",
+     "source": "Anadolu Ajansı",
+     "date": "Wed, 30 Dec 2026 21:18:17 GMT"
     },
     {
-     "titre": "Mexico seeks to repatriate citizens enlisted in Ukraine war - upi",
-     "source": "upi",
-     "date": "Wed, 30 Dec 2026 20:12:36 GMT"
+     "titre": "Russia launches strikes against Ukraine ahead of ceasefire - NBC News",
+     "source": "NBC News",
+     "date": "Wed, 30 Dec 2026 21:06:50 GMT"
     },
     {
-     "titre": "Russian drone attack critically injures 12-day-old baby in Kherson hours before New Year's ceasefire - The Kyiv Independent",
-     "source": "The Kyiv Independent",
-     "date": "Wed, 30 Dec 2026 20:05:19 GMT"
+     "titre": "Second 48-hour ceasefire between Ukraine and Russia takes effect - BBC",
+     "source": "BBC",
+     "date": "Wed, 30 Dec 2026 21:03:27 GMT"
     }
    ],
    "source": "Google News"
@@ -109,34 +109,34 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 1.48,
+   "pic_couverture": 1.47,
    "reference": "7 j",
    "titres_6h": 17,
-   "titres_24h": 55,
-   "escalade": 17,
-   "apaisement": 3,
-   "ton": 0.36,
+   "titres_24h": 54,
+   "escalade": 15,
+   "apaisement": 4,
+   "ton": 0.3,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Russia-Ukraine New Year's ceasefire takes effect - Breakingthenews.net",
+     "source": "Breakingthenews.net",
+     "date": "Wed, 30 Dec 2026 21:07:00 GMT"
+    },
     {
      "titre": "Germany moved secret defense plan before far-right AfD took power in Saxony: Report - Anadolu Ajansı",
      "source": "Anadolu Ajansı",
      "date": "Wed, 30 Dec 2026 20:23:41 GMT"
     },
     {
+     "titre": "10 Things We’re Watching in Maritime Heading Into 2027 - gCaptain",
+     "source": "gCaptain",
+     "date": "Wed, 30 Dec 2026 20:16:30 GMT"
+    },
+    {
      "titre": "Putin, Trump discuss Ukraine crisis in phone conversation: Kremlin - 巴士的報",
      "source": "巴士的報",
      "date": "Wed, 30 Dec 2026 19:27:20 GMT"
-    },
-    {
-     "titre": "From Washington to Beijing, from Tehran to Kyiv: World politics in 2026 - TodayPress.tv",
-     "source": "TodayPress.tv",
-     "date": "Wed, 30 Dec 2026 19:16:33 GMT"
-    },
-    {
-     "titre": "EBRD targets Moldova’s energy crisis, women's firms with €10m EU-backed loans - Howl.Link",
-     "source": "Howl.Link",
-     "date": "Wed, 30 Dec 2026 19:14:06 GMT"
     }
    ],
    "source": "Google News"
@@ -144,34 +144,34 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.25,
+   "pic_couverture": 1.11,
    "reference": "7 j",
-   "titres_6h": 27,
+   "titres_6h": 24,
    "titres_24h": 99,
-   "escalade": 24,
+   "escalade": 22,
    "apaisement": 0,
-   "ton": 0.36,
+   "ton": 0.33,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "‘Capital-Protected’ Bitcoin ETF Faces Higher Rebound Hurdle; Early Investors Need 72.5% Rally to Profit - bloomingbit",
+     "source": "bloomingbit",
+     "date": "Wed, 30 Dec 2026 21:21:36 GMT"
+    },
+    {
+     "titre": "Calamos Bitcoin protection ETF needs a 72.5% benchmark rebound before gains - PrimeXBT",
+     "source": "PrimeXBT",
+     "date": "Wed, 30 Dec 2026 21:02:14 GMT"
+    },
+    {
+     "titre": "21Shares drops Dogecoin, Ethereum staking, Solana staking ETFs — Demand problem? - AMBCrypto",
+     "source": "AMBCrypto",
+     "date": "Wed, 30 Dec 2026 21:00:15 GMT"
+    },
     {
      "titre": "Zcash Jumps 84% This Year, Nears $1,000 as Bitcoin Weakness Persists - bloomingbit",
      "source": "bloomingbit",
      "date": "Wed, 30 Dec 2026 20:41:25 GMT"
-    },
-    {
-     "titre": "Crypto ATMs must leave the Land of 10,000 Lakes - TheStreet",
-     "source": "TheStreet",
-     "date": "Wed, 30 Dec 2026 20:15:25 GMT"
-    },
-    {
-     "titre": "Zcash nears $1K, heads for back-to-back annual gains despite crypto downturn - TradingView",
-     "source": "TradingView",
-     "date": "Wed, 30 Dec 2026 20:04:25 GMT"
-    },
-    {
-     "titre": "Minnesota's Bitcoin (BTC) ATMs Must Vanish From Public View by December 31 - Cryptonews.net",
-     "source": "Cryptonews.net",
-     "date": "Wed, 30 Dec 2026 19:58:50 GMT"
     }
    ],
    "source": "Google News"
@@ -179,34 +179,34 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.63,
+   "pic_couverture": 0.72,
    "reference": "7 j",
-   "titres_6h": 8,
-   "titres_24h": 60,
-   "escalade": 24,
+   "titres_6h": 9,
+   "titres_24h": 61,
+   "escalade": 23,
    "apaisement": 3,
-   "ton": 0.72,
+   "ton": 0.77,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Trump Signs Bill to Protect Falun Gong, Sanction Beijing’s Forced Organ Harvesting - NTD News",
+     "source": "NTD News",
+     "date": "Wed, 30 Dec 2026 21:12:51 GMT"
+    },
     {
      "titre": "Looking back: The lasting effects of Trump's tariff war with China - NPR",
      "source": "NPR",
      "date": "Wed, 30 Dec 2026 20:30:00 GMT"
     },
     {
-     "titre": "China tariff cuts offer fresh export opportunities for India's chemical sector from January 2027 - ET Chemicals",
-     "source": "ET Chemicals",
-     "date": "Wed, 30 Dec 2026 18:25:20 GMT"
+     "titre": "US and China secure trade truce extension, staving off damaging tariff war - Shipping Telegraph",
+     "source": "Shipping Telegraph",
+     "date": "Wed, 30 Dec 2026 20:15:04 GMT"
     },
     {
-     "titre": "Sanctions failed, so Congress voted for more - Struggle-La Lucha",
-     "source": "Struggle-La Lucha",
-     "date": "Wed, 30 Dec 2026 18:21:29 GMT"
-    },
-    {
-     "titre": "An attack on Cuba could work in Ukraine's favor: why Trump will have to answer to the Senate - 24 Канал",
-     "source": "24 Канал",
-     "date": "Wed, 30 Dec 2026 18:00:00 GMT"
+     "titre": "Grain Futures Climbed As Dry Weather Threatens Crop Yields - TalkMarkets - Howl.Link",
+     "source": "Howl.Link",
+     "date": "Wed, 30 Dec 2026 18:58:00 GMT"
     }
    ],
    "source": "Google News"
@@ -214,14 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1798059380800,
-    "c6": 28
-   },
-   {
-    "t": 1798060446113,
-    "c6": 27
-   },
    {
     "t": 1798062984930,
     "c6": 26
@@ -1173,17 +1165,13 @@
    {
     "t": 1798663886092,
     "c6": 20
+   },
+   {
+    "t": 1798666595090,
+    "c6": 17
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1798059380800,
-    "c6": 12
-   },
-   {
-    "t": 1798060446113,
-    "c6": 9
-   },
    {
     "t": 1798062984930,
     "c6": 11
@@ -2135,17 +2123,13 @@
    {
     "t": 1798663886092,
     "c6": 10
+   },
+   {
+    "t": 1798666595090,
+    "c6": 7
    }
   ],
   "EURUSD": [
-   {
-    "t": 1798059380800,
-    "c6": 44
-   },
-   {
-    "t": 1798060446113,
-    "c6": 43
-   },
    {
     "t": 1798062984930,
     "c6": 47
@@ -3097,17 +3081,13 @@
    {
     "t": 1798663886092,
     "c6": 48
+   },
+   {
+    "t": 1798666595090,
+    "c6": 45
    }
   ],
   "GER40": [
-   {
-    "t": 1798059380800,
-    "c6": 14
-   },
-   {
-    "t": 1798060446113,
-    "c6": 13
-   },
    {
     "t": 1798062984930,
     "c6": 13
@@ -4059,17 +4039,13 @@
    {
     "t": 1798663886092,
     "c6": 17
+   },
+   {
+    "t": 1798666595090,
+    "c6": 17
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1798059380800,
-    "c6": 26
-   },
-   {
-    "t": 1798060446113,
-    "c6": 27
-   },
    {
     "t": 1798062984930,
     "c6": 32
@@ -5021,17 +4997,13 @@
    {
     "t": 1798663886092,
     "c6": 27
+   },
+   {
+    "t": 1798666595090,
+    "c6": 24
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1798059380800,
-    "c6": 28
-   },
-   {
-    "t": 1798060446113,
-    "c6": 22
-   },
    {
     "t": 1798062984930,
     "c6": 20
@@ -5983,6 +5955,10 @@
    {
     "t": 1798663886092,
     "c6": 8
+   },
+   {
+    "t": 1798666595090,
+    "c6": 9
    }
   ]
  }
