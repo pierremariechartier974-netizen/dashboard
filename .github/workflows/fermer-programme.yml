@@ -1,0 +1,28 @@
+name: Fermeture programmée de positions (demande explicite de Pierre)
+on:
+  workflow_dispatch:
+    inputs:
+      compte: { required: true }
+      nom: { required: true }
+      positions: { required: true, description: "identifiants séparés par des virgules" }
+      heure: { required: true, description: "heure UTC ISO, ex. 2026-12-30T20:29:00Z" }
+jobs:
+  f:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - env:
+          CTRADER_CLIENT_ID: ${{ secrets.CTRADER_CLIENT_ID }}
+          CTRADER_CLIENT_SECRET: ${{ secrets.CTRADER_CLIENT_SECRET }}
+          CTRADER_ACCESS_TOKEN: ${{ secrets.CTRADER_ACCESS_TOKEN }}
+          CTRADER_REFRESH_TOKEN: ${{ secrets.CTRADER_REFRESH_TOKEN }}
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          COMPTE: ${{ inputs.compte }}
+          NOM: ${{ inputs.nom }}
+          POSITIONS: ${{ inputs.positions }}
+          HEURE: ${{ inputs.heure }}
+        run: node verif/fermer_programme.js
