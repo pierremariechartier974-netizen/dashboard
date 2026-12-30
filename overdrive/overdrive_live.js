@@ -63,7 +63,7 @@ async function m1ct(sym, de, a) {
     const out = []; for (let t = de; t < a; t += 3 * 864e5) { out.push(...await CT.trendbars(CTS, CT_COMPTE, CTSYM[sym].symbolId, 1, t, Math.min(a, t + 3 * 864e5))); await sleep(260); }
     const vu = new Set(); return out.filter(b => !vu.has(b.t) && vu.add(b.t)).map(b => ({ t: b.t, o: b.o, h: b.h, l: b.l, c: b.c, v: b.v || 1 })).sort((x, y) => x.t - y.t);
   } catch (e) { console.error('[overdrive] cTrader', sym, e.message); try { CTS && CTS.close(); } catch (e2) { } CTS = null; return null; } }
-const DATA = {};
+const DATA = {}, LOGZ = {};
 async function charger(sym, now) { /* 24 jours de M1 au démarrage (14 séances + week-ends), puis les dernières minutes ; uniquement les bougies closes */
   const D = DATA[sym] = DATA[sym] || { B: [] }, de = D.B.length ? D.B[D.B.length - 1].t - 5 * 6e4 : now - 24 * 864e5;
   const n = await m1ct(sym, de, now); if (!n) return null;
@@ -131,7 +131,7 @@ async function gerer(now, ZS) { /* stops touchés chez le courtier, stop suiveur
     try {
       const m = Math.floor(now / 6e4) * 6e4;
       if (m !== derniere && now - m >= 8e3) { derniere = m; const ZS = {};
-        for (const sym of C.actifs) { try { const D = await charger(sym, now); if (!D) continue; const Z = zone(sym, D.B, now); if (Z && now - (Z.b.t + 6e4) <= 3 * 6e4) ZS[sym] = Z; } catch (e) { console.error('[overdrive]', sym, e.message); } }
+        for (const sym of C.actifs) { try { const D = await charger(sym, now); if (!D) continue; const Z = zone(sym, D.B, now); if (Z && now - (Z.b.t + 6e4) <= 3 * 6e4) ZS[sym] = Z; if (Z && Z.controle) console.log(`[overdrive] ${sym} contrôle : prix ${fmt(Z.b.c, sym)} · zone ${fmt(Z.lo, sym)} – ${fmt(Z.up, sym)} · VWAP ${fmt(Z.vw, sym)}`); if (!Z && !LOGZ[sym]) { LOGZ[sym] = 1; console.log(`[overdrive] ${sym} : zone pas encore calculable (${D.B.length} bougies M1)`); } } catch (e) { console.error('[overdrive]', sym, e.message); } }
         await gerer(now, ZS); /* comme le backtest : d'abord stops et sorties, puis entrées au même point de contrôle */
         for (const [sym, Z] of Object.entries(ZS)) { try { if (!Z.controle || !Z.entreesOk || ETAT.ouverts.some(o => o.symbole === sym)) continue;
             const dir = Z.b.c > Z.up ? 1 : Z.b.c < Z.lo ? -1 : 0, fort = Math.abs(Z.b.c / Z.a0 - 1) >= 1.2 * Z.s;
