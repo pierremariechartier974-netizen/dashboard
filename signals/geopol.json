@@ -1,18 +1,23 @@
 {
- "le": 1798658625006,
+ "le": 1798661196538,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 1.18,
+   "pic_couverture": 1.38,
    "reference": "7 j",
-   "titres_6h": 18,
+   "titres_6h": 21,
    "titres_24h": 73,
-   "escalade": 9,
+   "escalade": 11,
    "apaisement": 0,
-   "ton": 0.25,
+   "ton": 0.31,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Yemen’s Houthis claim drone attack on oil tanker at Saudi Arabia’s Jazan refinery - Moneycontrol.com",
+     "source": "Moneycontrol.com",
+     "date": "Wed, 30 Dec 2026 19:34:37 GMT"
+    },
     {
      "titre": "Shafaq News..IRGC reports fire on oil tanker east of Hormuz - شفق نيوز",
      "source": "شفق نيوز",
@@ -27,11 +32,6 @@
      "titre": "Fifth oil tanker burns near Strait of Hormuz: Iranian Navy - Howl.Link",
      "source": "Howl.Link",
      "date": "Wed, 30 Dec 2026 18:13:38 GMT"
-    },
-    {
-     "titre": "Iran Claims 6 Oil Tankers Caught Fire In Strait Of Hormuz, Issues Fresh Warning To International Shipping - Free Press Journal",
-     "source": "Free Press Journal",
-     "date": "Wed, 30 Dec 2026 17:37:19 GMT"
     }
    ],
    "source": "Google News"
@@ -39,34 +39,34 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.79,
+   "pic_couverture": 1.06,
    "reference": "7 j",
-   "titres_6h": 9,
-   "titres_24h": 53,
-   "escalade": 11,
-   "apaisement": 2,
-   "ton": 0.39,
+   "titres_6h": 12,
+   "titres_24h": 54,
+   "escalade": 10,
+   "apaisement": 3,
+   "ton": 0.28,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Wall Street Expects Gold, Silver To Recover After Crashing To Multi-Year Lows — Why Fed Rate Hike Breather Could Be The Key - TradingView",
+     "source": "TradingView",
+     "date": "Wed, 30 Dec 2026 19:19:39 GMT"
+    },
     {
      "titre": "The Balance Sheet of Sudan’s War: Ethiopia Seeks Peace, Cairo Extracts Leverage - The Times of Israel",
      "source": "The Times of Israel",
      "date": "Wed, 30 Dec 2026 18:34:00 GMT"
     },
     {
+     "titre": "Trade and Geopolitical Developments Will Remain a Factor as We Begin 2027 - RealMoney Pro",
+     "source": "RealMoney Pro",
+     "date": "Wed, 30 Dec 2026 18:10:00 GMT"
+    },
+    {
      "titre": "Egypt’s Intervention in Sudan and the Making of a Confrontation with Ethiopia - horn review",
      "source": "horn review",
      "date": "Wed, 30 Dec 2026 18:08:03 GMT"
-    },
-    {
-     "titre": "Fennell group eyes $69 million for Nunavut gold hunt - Mining.com",
-     "source": "Mining.com",
-     "date": "Wed, 30 Dec 2026 16:03:05 GMT"
-    },
-    {
-     "titre": "Gold price nears one-month low as dollar firms ahead of Fed minutes - Mining.com",
-     "source": "Mining.com",
-     "date": "Wed, 30 Dec 2026 15:59:35 GMT"
     }
    ],
    "source": "Google News"
@@ -74,50 +74,60 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.78,
+   "pic_couverture": 1.64,
    "reference": "7 j",
-   "titres_6h": 63,
-   "titres_24h": 86,
-   "escalade": 51,
+   "titres_6h": 58,
+   "titres_24h": 84,
+   "escalade": 50,
    "apaisement": 34,
    "ton": 0.21,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Massive prisoner swap begins as Russia batters Ukraine ahead of holiday truce - NBC News",
-     "source": "NBC News",
-     "date": "Wed, 30 Dec 2026 19:20:16 GMT"
+     "titre": "CBC's Andrew Nichols talks to Marcus Kolga about the Russia-Ukraine war ahead of the 2-day ceasefire. - CBC",
+     "source": "CBC",
+     "date": "Wed, 30 Dec 2026 20:00:02 GMT"
     },
     {
-     "titre": "US working on new round of Russia-Ukraine peace talks in January: Kremlin - Nikkei Asia",
-     "source": "Nikkei Asia",
-     "date": "Wed, 30 Dec 2026 19:18:43 GMT"
+     "titre": "‘I didn’t want to join a war’: claims of trafficking as Russian military enlists record numbers of foreign fighters - The Guardian",
+     "source": "The Guardian",
+     "date": "Wed, 30 Dec 2026 19:30:00 GMT"
     },
     {
-     "titre": "12/30/26 National Security and Korean News and Commentary - Small Wars Journal",
-     "source": "Small Wars Journal",
-     "date": "Wed, 30 Dec 2026 19:04:03 GMT"
+     "titre": "Deadly strikes hit Russia and Ukraine hours before US-brokered ceasefire - SBS",
+     "source": "SBS",
+     "date": "Wed, 30 Dec 2026 19:29:50 GMT"
     },
     {
-     "titre": "Ukraine’s Drone Forces Chief Has a “Borshch Recipe” for Fighting Russia in 2027 - UNITED24 Media",
-     "source": "UNITED24 Media",
-     "date": "Wed, 30 Dec 2026 18:59:10 GMT"
+     "titre": "Trump says Putin gave him 'strong feeling' that he wants to end Ukraine war - The Standard (HK)",
+     "source": "The Standard (HK)",
+     "date": "Wed, 30 Dec 2026 19:26:50 GMT"
     }
    ],
    "source": "Google News"
   },
   "GER40": {
    "nom": "DAX",
-   "niveau": "élevé",
-   "pic_couverture": 1.82,
+   "niveau": "normal",
+   "pic_couverture": 1.48,
    "reference": "7 j",
-   "titres_6h": 21,
-   "titres_24h": 57,
-   "escalade": 18,
+   "titres_6h": 17,
+   "titres_24h": 56,
+   "escalade": 17,
    "apaisement": 3,
-   "ton": 0.38,
-   "sens_probable": -1,
+   "ton": 0.35,
+   "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Putin, Trump discuss Ukraine crisis in phone conversation: Kremlin - 巴士的報",
+     "source": "巴士的報",
+     "date": "Wed, 30 Dec 2026 19:27:20 GMT"
+    },
+    {
+     "titre": "From Washington to Beijing, from Tehran to Kyiv: World politics in 2026 - TodayPress.tv",
+     "source": "TodayPress.tv",
+     "date": "Wed, 30 Dec 2026 19:16:33 GMT"
+    },
     {
      "titre": "EBRD targets Moldova’s energy crisis, women's firms with €10m EU-backed loans - Howl.Link",
      "source": "Howl.Link",
@@ -127,16 +137,6 @@
      "titre": "80yo alliance faces brutal wipe out - Adelaide Now",
      "source": "Adelaide Now",
      "date": "Wed, 30 Dec 2026 18:49:35 GMT"
-    },
-    {
-     "titre": "'America's Nostradamus' makes prediction that the death of Crown Prince of Saudi Arabia in 2027 will spark 27-year war - UNILAD",
-     "source": "UNILAD",
-     "date": "Wed, 30 Dec 2026 18:48:56 GMT"
-    },
-    {
-     "titre": "Weaponizing winter is a crime against humanity that Russia must answer for - The Kyiv Independent",
-     "source": "The Kyiv Independent",
-     "date": "Wed, 30 Dec 2026 18:02:20 GMT"
     }
    ],
    "source": "Google News"
@@ -144,15 +144,20 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.39,
+   "pic_couverture": 1.76,
    "reference": "7 j",
-   "titres_6h": 30,
-   "titres_24h": 99,
-   "escalade": 22,
+   "titres_6h": 38,
+   "titres_24h": 97,
+   "escalade": 23,
    "apaisement": 1,
-   "ton": 0.33,
+   "ton": 0.31,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Trump signs DEATH BETS Act, banning prediction market bets on war and assassination - The Block",
+     "source": "The Block",
+     "date": "Wed, 30 Dec 2026 19:13:50 GMT"
+    },
     {
      "titre": "Minnesota crypto ATM ban hits Dec. 31 removal deadline - Crypto News",
      "source": "Crypto News",
@@ -167,11 +172,6 @@
      "titre": "China wants to ban all Bitcoin mining, hardware production and sales — which could be huge news for some of the world's biggest builders - TechRadar",
      "source": "TechRadar",
      "date": "Wed, 30 Dec 2026 19:05:00 GMT"
-    },
-    {
-     "titre": "Wall Street's Crypto ETF Push in 2026 - Briefs Finance",
-     "source": "Briefs Finance",
-     "date": "Wed, 30 Dec 2026 18:30:00 GMT"
     }
    ],
    "source": "Google News"
@@ -179,19 +179,24 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.7,
+   "pic_couverture": 0.63,
    "reference": "7 j",
-   "titres_6h": 9,
+   "titres_6h": 8,
    "titres_24h": 60,
-   "escalade": 20,
-   "apaisement": 2,
-   "ton": 0.67,
+   "escalade": 22,
+   "apaisement": 3,
+   "ton": 0.68,
    "sens_probable": 0,
    "titres": [
     {
      "titre": "Sanctions failed, so Congress voted for more - Struggle-La Lucha",
      "source": "Struggle-La Lucha",
      "date": "Wed, 30 Dec 2026 18:21:29 GMT"
+    },
+    {
+     "titre": "US and China secure trade truce extension, staving off damaging tariff war - Shipping Telegraph",
+     "source": "Shipping Telegraph",
+     "date": "Wed, 30 Dec 2026 17:23:23 GMT"
     },
     {
      "titre": "Gold heads for worst year in more than a decade as rate hike fears mount - Proactive Investors Australia",
@@ -202,11 +207,6 @@
      "titre": "Oil heads for strongest annual gain in five years despite mounting oversupply fears - Proactive Investors Australia",
      "source": "Proactive Investors Australia",
      "date": "Wed, 30 Dec 2026 17:17:38 GMT"
-    },
-    {
-     "titre": "Nikki Haley Breaks With Trump Over Cuba Strikes, Calls For GOP To Rebuild Ahead Of 2028 - Foreign Policy Journal",
-     "source": "Foreign Policy Journal",
-     "date": "Wed, 30 Dec 2026 14:54:05 GMT"
     }
    ],
    "source": "Google News"
@@ -214,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1798053988545,
-    "c6": 28
-   },
    {
     "t": 1798056695244,
     "c6": 27
@@ -1173,13 +1169,13 @@
    {
     "t": 1798658625006,
     "c6": 18
+   },
+   {
+    "t": 1798661196538,
+    "c6": 21
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1798053988545,
-    "c6": 17
-   },
    {
     "t": 1798056695244,
     "c6": 12
@@ -2135,13 +2131,13 @@
    {
     "t": 1798658625006,
     "c6": 9
+   },
+   {
+    "t": 1798661196538,
+    "c6": 12
    }
   ],
   "EURUSD": [
-   {
-    "t": 1798053988545,
-    "c6": 47
-   },
    {
     "t": 1798056695244,
     "c6": 37
@@ -3097,13 +3093,13 @@
    {
     "t": 1798658625006,
     "c6": 63
+   },
+   {
+    "t": 1798661196538,
+    "c6": 58
    }
   ],
   "GER40": [
-   {
-    "t": 1798053988545,
-    "c6": 22
-   },
    {
     "t": 1798056695244,
     "c6": 20
@@ -4059,13 +4055,13 @@
    {
     "t": 1798658625006,
     "c6": 21
+   },
+   {
+    "t": 1798661196538,
+    "c6": 17
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1798053988545,
-    "c6": 24
-   },
    {
     "t": 1798056695244,
     "c6": 26
@@ -5021,13 +5017,13 @@
    {
     "t": 1798658625006,
     "c6": 30
+   },
+   {
+    "t": 1798661196538,
+    "c6": 38
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1798053988545,
-    "c6": 34
-   },
    {
     "t": 1798056695244,
     "c6": 29
@@ -5983,6 +5979,10 @@
    {
     "t": 1798658625006,
     "c6": 9
+   },
+   {
+    "t": 1798661196538,
+    "c6": 8
    }
   ]
  }
