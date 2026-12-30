@@ -32,7 +32,7 @@
      "dealId": "00000000-7d95-1a3a-04a5-00050055311e",
      "niveau": 3570.52,
      "garanti": true,
-     "stop": 3570.67
+     "stop": 3569.68
     },
     {
      "nom": "mur",
@@ -42,12 +42,12 @@
      "dealId": "00000000-7d95-1a50-04a5-00050055311e",
      "niveau": 3570.58,
      "garanti": true,
-     "stop": 3570.67
+     "stop": 3569.68
     }
    ],
-   "be": false,
+   "be": 3569.68,
    "tp5": false,
-   "maxFav": 1.0699999999999819,
+   "maxFav": 1.2020000000000437,
    "zone": {
     "type": "supply",
     "tf": "M15",
@@ -102,7 +102,7 @@
   "M15|3572.16|3582.94": 1798611976541
  },
  "derniere_entree": 1798611976541,
- "derniere_bougie": 1798614120000,
+ "derniere_bougie": 1798614240000,
  "annonce_demarrage": 1797270835903,
  "diag": [
   {
@@ -12835,6 +12835,12 @@
    "t": 1798613940000,
    "sens": "VENTE",
    "e": 3567.01,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (2 unité(s) de temps)"
+  },
+  {
+   "t": 1798614180000,
+   "sens": "VENTE",
+   "e": 3565.86,
    "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (2 unité(s) de temps)"
   }
  ],
