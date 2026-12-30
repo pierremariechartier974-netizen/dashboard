@@ -20,7 +20,7 @@ for (const [sym, X] of Object.entries(D.symboles)) {
   for (const d of jours) {
     const I = J.get(d); if (I.length < 120) continue; const a0 = m1[I[0]].o, t0 = d * 864e5 + hDeb * 36e5, N = Math.round((hSortie - hDeb) * 60);
     const mv = new Float64Array(N).fill(NaN); for (const i of I) { const k = Math.floor((m1[i].t - t0) / 6e4); if (k >= 0 && k < N) mv[k] = Math.abs(m1[i].c / a0 - 1); }
-    for (let k = 1; k < N; k++) if (isNaN(mv[k])) mv[k] = mv[k - 1]; if (isNaN(mv[0])) mv[0] = 0;
+    if (isNaN(mv[0])) mv[0] = 0; for (let k = 1; k < N; k++) if (isNaN(mv[k])) mv[k] = mv[k - 1]; /* 30/12 : correctif — la 1re minute manquante ne doit pas propager de valeurs vides */
     if (HIST.length >= 14) {
       const sig = k => { let s = 0; for (const H of HIST) s += H[k]; return s / HIST.length; };
       let sv = 0, spv = 0; const VW = new Float64Array(I.length); I.forEach((i, j) => { const b = m1[i], tp = (b.h + b.l + b.c) / 3; sv += b.v; spv += b.v * tp; VW[j] = spv / sv; });

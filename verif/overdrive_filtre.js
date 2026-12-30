@@ -10,7 +10,7 @@ for (const [sym, X] of Object.entries(D.symboles)) {
   const Z = new Map(), HIST = [];
   for (const d of [...J.keys()].sort((a, b) => a - b)) { const I = J.get(d); if (I.length < 120) continue; const a0 = m1[I[0]].o, t0 = d * 864e5 + hDeb * 36e5, N = Math.round((hFin - hDeb) * 60);
     const mv = new Float64Array(N).fill(NaN); for (const i of I) { const k = Math.floor((m1[i].t - t0) / 6e4); if (k >= 0 && k < N) mv[k] = Math.abs(m1[i].c / a0 - 1); }
-    for (let k = 1; k < N; k++) if (isNaN(mv[k])) mv[k] = mv[k - 1]; if (isNaN(mv[0])) mv[0] = 0;
+    if (isNaN(mv[0])) mv[0] = 0; for (let k = 1; k < N; k++) if (isNaN(mv[k])) mv[k] = mv[k - 1]; /* 30/12 : correctif — la 1re minute manquante ne doit pas propager de valeurs vides */
     if (HIST.length >= 14) for (const i of I) { const k = Math.min(N - 1, Math.floor((m1[i].t - t0) / 6e4)); let s = 0; for (const H of HIST) s += H[k]; s /= HIST.length; if (s > 0) Z.set(m1[i].t, (m1[i].c / a0 - 1) / s); }
     HIST.push(mv); if (HIST.length > 14) HIST.shift(); }
   for (const dd of fs.readdirSync(DIR).filter(x => x.startsWith(`r-${sym}-`))) {
