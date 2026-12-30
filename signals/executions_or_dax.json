@@ -446,5 +446,32 @@
   "devise": "USD",
   "solde": 50709.91,
   "notes": []
+ },
+ {
+  "cle": "2026-12-30|francfort|GER40",
+  "signal_t": 1798622100000,
+  "t": 1798622151933,
+  "symbole": "GER40",
+  "sens": "ACHAT",
+  "broker": "capital",
+  "compte": "334895509360947486",
+  "epic": "DE40",
+  "entree_prevue": 26621.6,
+  "prix": 26617.4,
+  "stop": 26526.5,
+  "stop_signal": 26526.5,
+  "tp": 27097.1,
+  "taille": 4.96,
+  "dealId": "00000000-7dd0-820d-04a5-c9b10055311e",
+  "dealReference": "o_314d1abc-e0ee-4ad5-bb90-1884dab0ff4a",
+  "garanti": true,
+  "dealIdTP1": "00000000-7dd0-8233-04a5-c9b10055311e",
+  "tailleTP1": 0.992,
+  "dealIdTP2": "00000000-7dd0-821c-04a5-c9b10055311e",
+  "tailleTP2": 2.48,
+  "risque": 479.71,
+  "devise": "USD",
+  "solde": 50975.88,
+  "notes": []
  }
 ]

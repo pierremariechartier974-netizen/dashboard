@@ -880,6 +880,38 @@
   "risque_usd": 507.55,
   "risque_pct": 1,
   "solde": 50755.25,
-  "max_fav": 0.23883136094675073
+  "max_fav": 0.18646449704141266
+ },
+ {
+  "compte": 50002094,
+  "nom": "Upcomers OR DAX",
+  "gestion_compte": "1R25",
+  "cle": "2026-12-30|francfort|GER40",
+  "signal_t": 1798622100000,
+  "t": 1798622157170,
+  "symbole": "GER40",
+  "sens": "ACHAT",
+  "symbole_ct": "GECEUR",
+  "symbolId": 616,
+  "entree": 26621.6,
+  "stop": 26526.5,
+  "label": "SDO-1798622100000",
+  "legs": [
+   {
+    "positionId": 869955,
+    "volume": 400,
+    "role": "reste",
+    "prix": 26614.58
+   },
+   {
+    "positionId": 869956,
+    "volume": 100,
+    "role": "tp1",
+    "prix": 26614.6
+   }
+  ],
+  "risque_usd": 507.55,
+  "risque_pct": 1,
+  "solde": 50755.25
  }
 ]
