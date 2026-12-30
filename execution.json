@@ -492,5 +492,23 @@
    ]
   },
   "_note": "29/12 (Pierre) : EUR/USD — ordres limite : stop ramené entre 10 et 20 pips ; stratégie principale : stop d'au moins 10 pips, sans plafond. Risque en $ inchangé (lot recalculé). Backtest 2 ans : limite +61R → +76R, principale +30R → +63R, positifs les deux années."
+ },
+ "overdrive": {
+  "actif": true,
+  "capital_compte_id": "334751129740325150",
+  "actifs": [
+   "NDX",
+   "BTCUSD",
+   "GER40",
+   "XAUUSD",
+   "USDJPY"
+  ],
+  "forts_seulement": [
+   "NDX",
+   "XAUUSD"
+  ],
+  "risque_pct": 0.25,
+  "perte_max_jour_pct": 1.5,
+  "_note": "30/12 (Pierre) : module Overdrive en test sur le compte démo « Test indicateur », journal (signals/overdrive_trades.json) et limite du jour séparés de l'indicateur VWAP. Backtest 2 ans (variante papier30) : Nasdaq fort +171R PF 1,43, BTC +319R PF 1,14, DAX +110R PF 1,13, USD/JPY +123R PF 1,08, or fort +85R PF 1,11 ; EUR/USD exclu (perdant). Frais de stop garanti Capital.com non compris."
  }
 }
