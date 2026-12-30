@@ -1,37 +1,37 @@
 {
- "le": 1798641690355,
+ "le": 1798644391652,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.89,
+   "pic_couverture": 0.9,
    "reference": "7 j",
    "titres_6h": 14,
-   "titres_24h": 79,
-   "escalade": 13,
+   "titres_24h": 81,
+   "escalade": 14,
    "apaisement": 0,
-   "ton": 0.38,
+   "ton": 0.4,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Oil Tanker Catches Fire East of Strait of Hormuz - WANA News Agency",
+     "source": "WANA News Agency",
+     "date": "Wed, 30 Dec 2026 15:19:38 GMT"
+    },
+    {
+     "titre": "Opinion | The oil shock that didn’t shock the economy - The Washington Post",
+     "source": "The Washington Post",
+     "date": "Wed, 30 Dec 2026 15:17:38 GMT"
+    },
     {
      "titre": "UAE Expands Oil Flow Amidst Hormuz Crisis - Investing News Network",
      "source": "Investing News Network",
      "date": "Wed, 30 Dec 2026 14:33:47 GMT"
     },
     {
-     "titre": "Iran claims five more oil tankers hit naval mines in Strait of Hormuz - Dunya News",
-     "source": "Dunya News",
-     "date": "Wed, 30 Dec 2026 14:30:01 GMT"
-    },
-    {
      "titre": "Pipelines bypassing Strait of Hormuz provide critical outlets for Middle East crude oil - U.S. Energy Information Administration (EIA) (.gov)",
      "source": "U.S. Energy Information Administration (EIA) (.gov)",
-     "date": "Wed, 30 Dec 2026 14:03:04 GMT"
-    },
-    {
-     "titre": "Opinion | The oil shock that didn’t shock the economy - The Washington Post",
-     "source": "The Washington Post",
-     "date": "Wed, 30 Dec 2026 13:47:38 GMT"
+     "date": "Wed, 30 Dec 2026 14:04:53 GMT"
     }
    ],
    "source": "Google News"
@@ -39,9 +39,9 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.77,
+   "pic_couverture": 0.95,
    "reference": "7 j",
-   "titres_6h": 9,
+   "titres_6h": 11,
    "titres_24h": 51,
    "escalade": 13,
    "apaisement": 1,
@@ -49,24 +49,24 @@
    "sens_probable": 0,
    "titres": [
     {
+     "titre": "Sudan’s war is becoming a Mediterranean security challenge - Decode39",
+     "source": "Decode39",
+     "date": "Wed, 30 Dec 2026 14:43:52 GMT"
+    },
+    {
      "titre": "India's banks are strong, but RBI warns against complacency as gold loan stress builds - The New Indian Express",
      "source": "The New Indian Express",
      "date": "Wed, 30 Dec 2026 14:14:06 GMT"
     },
     {
+     "titre": "Aluminum price carves out fresh lows after Middle East smelter returns - Mining.com",
+     "source": "Mining.com",
+     "date": "Wed, 30 Dec 2026 13:51:24 GMT"
+    },
+    {
      "titre": "Sherritt chief hopes US will lift sanctions on Cuba mine soon, shares soar - Mining.com",
      "source": "Mining.com",
      "date": "Wed, 30 Dec 2026 13:35:40 GMT"
-    },
-    {
-     "titre": "The end of the American umbrella? How the Iran war redrew the Gulf’s geopolitical map - Middle East Online",
-     "source": "Middle East Online",
-     "date": "Wed, 30 Dec 2026 12:39:56 GMT"
-    },
-    {
-     "titre": "Markets in 2026: Bombs, bonds and bots - The State",
-     "source": "The State",
-     "date": "Wed, 30 Dec 2026 12:37:11 GMT"
     }
    ],
    "source": "Google News"
@@ -74,54 +74,59 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.58,
+   "pic_couverture": 1.48,
    "reference": "7 j",
-   "titres_6h": 57,
-   "titres_24h": 80,
-   "escalade": 52,
-   "apaisement": 34,
-   "ton": 0.26,
+   "titres_6h": 53,
+   "titres_24h": 69,
+   "escalade": 49,
+   "apaisement": 26,
+   "ton": 0.37,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Trump and Putin Discuss Ukraine War in Phone Call as POW Exchange Continues - The Moscow Times",
-     "source": "The Moscow Times",
-     "date": "Wed, 30 Dec 2026 14:37:38 GMT"
+     "titre": "Trump and Putin discuss final steps of fragile holiday truce - Axios",
+     "source": "Axios",
+     "date": "Wed, 30 Dec 2026 15:17:04 GMT"
     },
     {
-     "titre": "Russia, Ukraine exchange 700 prisoners amid fresh attacks ahead of New Year ceasefire - Firstpost",
-     "source": "Firstpost",
-     "date": "Wed, 30 Dec 2026 14:23:00 GMT"
+     "titre": "Trump speaks with Putin before latest holiday ceasefire in Russia’s war on Ukraine - Yahoo",
+     "source": "Yahoo",
+     "date": "Wed, 30 Dec 2026 15:16:18 GMT"
     },
     {
-     "titre": "Trump says Putin wants to end Russia-Ukraine war, announces major prisoner swap - Anadolu Ajansı",
+     "titre": "War costs Ukraine $190 million a day. Can it keep up? - The Kyiv Independent",
+     "source": "The Kyiv Independent",
+     "date": "Wed, 30 Dec 2026 15:04:59 GMT"
+    },
+    {
+     "titre": "Russia, Ukraine exchange 700 prisoners of war in phase one of latest swap - Anadolu Ajansı",
      "source": "Anadolu Ajansı",
-     "date": "Wed, 30 Dec 2026 14:21:59 GMT"
-    },
-    {
-     "titre": "Russia-Ukraine ceasefire and prisoner swap set - FOX 9 Minneapolis-St. Paul",
-     "source": "FOX 9 Minneapolis-St. Paul",
-     "date": "Wed, 30 Dec 2026 14:21:15 GMT"
+     "date": "Wed, 30 Dec 2026 15:03:46 GMT"
     }
    ],
    "source": "Google News"
   },
   "GER40": {
    "nom": "DAX",
-   "niveau": "élevé",
-   "pic_couverture": 1.86,
+   "niveau": "normal",
+   "pic_couverture": 1.62,
    "reference": "7 j",
-   "titres_6h": 22,
+   "titres_6h": 19,
    "titres_24h": 53,
-   "escalade": 12,
+   "escalade": 14,
    "apaisement": 1,
-   "ton": 0.37,
-   "sens_probable": -1,
+   "ton": 0.41,
+   "sens_probable": 0,
    "titres": [
     {
      "titre": "Russian strike reportedly halts gas flows temporarily, disruption raises fresh energy concerns - Business Upturn",
      "source": "Business Upturn",
-     "date": "Wed, 30 Dec 2026 14:09:50 GMT"
+     "date": "Wed, 30 Dec 2026 15:09:39 GMT"
+    },
+    {
+     "titre": "China Identifies the Main Obstacle to Ending Russia's War Against Ukraine - UA.NEWS",
+     "source": "UA.NEWS",
+     "date": "Wed, 30 Dec 2026 14:14:06 GMT"
     },
     {
      "titre": "Russian strikes hit Ukraine's power grid, leaving hundreds of thousands without electricity - Business Upturn",
@@ -132,11 +137,6 @@
      "titre": "Fico tells Putin the EU and Russia need each other as Slovakia challenges Brussels over energy and sanctions - Latin Times",
      "source": "Latin Times",
      "date": "Wed, 30 Dec 2026 13:57:26 GMT"
-    },
-    {
-     "titre": "IANS Year Ender: UN pulled back from precipitous leadership chaos, but underlying UNSC faultlines persist - Social News XYZ",
-     "source": "Social News XYZ",
-     "date": "Wed, 30 Dec 2026 13:40:13 GMT"
     }
    ],
    "source": "Google News"
@@ -144,34 +144,34 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.67,
+   "pic_couverture": 1.72,
    "reference": "7 j",
-   "titres_6h": 36,
-   "titres_24h": 97,
-   "escalade": 17,
+   "titres_6h": 37,
+   "titres_24h": 99,
+   "escalade": 18,
    "apaisement": 1,
-   "ton": 0.3,
+   "ton": 0.28,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Minnesota’s Crypto ATM Removal Deadline Is Dec. 31 - The Defiant",
-     "source": "The Defiant",
-     "date": "Wed, 30 Dec 2026 14:28:43 GMT"
+     "titre": "Coinbase says Solana deposit bug behind $87.5 million hack of corporate funds - CoinDesk",
+     "source": "CoinDesk",
+     "date": "Wed, 30 Dec 2026 15:11:40 GMT"
     },
     {
-     "titre": "Bitcoin ETFs Lose $12.7 Million as Institutional Demand Falters Before 2027 - CryptoRank",
-     "source": "CryptoRank",
-     "date": "Wed, 30 Dec 2026 14:19:06 GMT"
+     "titre": "Blackrock 2026 Crypto Recap: ETF Losses vs Tokenization Growth - Bitcoin News",
+     "source": "Bitcoin News",
+     "date": "Wed, 30 Dec 2026 15:04:28 GMT"
     },
     {
-     "titre": "Crypto Hack Losses Hit Record $9.05B in 2026: DefiLlama - FinanceFeeds",
-     "source": "FinanceFeeds",
-     "date": "Wed, 30 Dec 2026 14:11:00 GMT"
+     "titre": "Bitcoin Price Eyes $51K Breakout as US Buyers Absorb Pullback, Glassnode Says - CoinCodex",
+     "source": "CoinCodex",
+     "date": "Wed, 30 Dec 2026 14:54:00 GMT"
     },
     {
-     "titre": "U.S. Spot Bitcoin ETFs Lose $7 Billion This Year, Headed for First Annual Net Outflow Since 2024 Launch - bloomingbit",
-     "source": "bloomingbit",
-     "date": "Wed, 30 Dec 2026 13:53:06 GMT"
+     "titre": "Crypto investor protection and innovation can go hand in hand: Mudrex CEO Edul Patel - Deccan Herald",
+     "source": "Deccan Herald",
+     "date": "Wed, 30 Dec 2026 14:51:35 GMT"
     }
    ],
    "source": "Google News"
@@ -179,34 +179,34 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.88,
+   "pic_couverture": 0.89,
    "reference": "7 j",
    "titres_6h": 12,
-   "titres_24h": 57,
-   "escalade": 17,
-   "apaisement": 2,
-   "ton": 0.62,
+   "titres_24h": 56,
+   "escalade": 19,
+   "apaisement": 3,
+   "ton": 0.64,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Nikki Haley Breaks With Trump Over Cuba Strikes, Calls For GOP To Rebuild Ahead Of 2028 - Foreign Policy Journal",
+     "source": "Foreign Policy Journal",
+     "date": "Wed, 30 Dec 2026 14:54:05 GMT"
+    },
+    {
+     "titre": "US Defends Its Cuba Strike At UN As Russia And China Condemn Attack: 155 outlets compared - NewsCord",
+     "source": "NewsCord",
+     "date": "Wed, 30 Dec 2026 13:37:18 GMT"
+    },
     {
      "titre": "Sherritt chief hopes US will lift sanctions on Cuba mine soon, shares soar - Mining.com",
      "source": "Mining.com",
      "date": "Wed, 30 Dec 2026 13:35:40 GMT"
     },
     {
-     "titre": "China expected to start with measured retaliation over US chip curbs - The Edge Malaysia",
-     "source": "The Edge Malaysia",
-     "date": "Wed, 30 Dec 2026 12:24:30 GMT"
-    },
-    {
-     "titre": "No panic over US chip ban as it may spur China’s breakthrough: state media - South China Morning Post",
+     "titre": "Is China’s return to US coal a demand rebound, or just a chip in trade bargaining? - South China Morning Post",
      "source": "South China Morning Post",
-     "date": "Wed, 30 Dec 2026 12:00:06 GMT"
-    },
-    {
-     "titre": "China and North Korea criticise US attack on Cuba as US allies hold back condemnation - AOL.co.uk",
-     "source": "AOL.co.uk",
-     "date": "Wed, 30 Dec 2026 11:46:27 GMT"
+     "date": "Wed, 30 Dec 2026 13:30:12 GMT"
     }
    ],
    "source": "Google News"
@@ -214,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1798038984184,
-    "c6": 35
-   },
    {
     "t": 1798040507415,
     "c6": 30
@@ -1169,13 +1165,13 @@
    {
     "t": 1798641690355,
     "c6": 14
+   },
+   {
+    "t": 1798644391652,
+    "c6": 14
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1798038984184,
-    "c6": 17
-   },
    {
     "t": 1798040507415,
     "c6": 22
@@ -2127,13 +2123,13 @@
    {
     "t": 1798641690355,
     "c6": 9
+   },
+   {
+    "t": 1798644391652,
+    "c6": 11
    }
   ],
   "EURUSD": [
-   {
-    "t": 1798038984184,
-    "c6": 62
-   },
    {
     "t": 1798040507415,
     "c6": 58
@@ -3085,13 +3081,13 @@
    {
     "t": 1798641690355,
     "c6": 57
+   },
+   {
+    "t": 1798644391652,
+    "c6": 53
    }
   ],
   "GER40": [
-   {
-    "t": 1798038984184,
-    "c6": 30
-   },
    {
     "t": 1798040507415,
     "c6": 24
@@ -4043,13 +4039,13 @@
    {
     "t": 1798641690355,
     "c6": 22
+   },
+   {
+    "t": 1798644391652,
+    "c6": 19
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1798038984184,
-    "c6": 29
-   },
    {
     "t": 1798040507415,
     "c6": 27
@@ -5001,13 +4997,13 @@
    {
     "t": 1798641690355,
     "c6": 36
+   },
+   {
+    "t": 1798644391652,
+    "c6": 37
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1798038984184,
-    "c6": 47
-   },
    {
     "t": 1798040507415,
     "c6": 46
@@ -5958,6 +5954,10 @@
    },
    {
     "t": 1798641690355,
+    "c6": 12
+   },
+   {
+    "t": 1798644391652,
     "c6": 12
    }
   ]
