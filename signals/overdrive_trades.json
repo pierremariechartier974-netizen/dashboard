@@ -343,5 +343,28 @@
   "raison": "stop touché",
   "r": 0.03,
   "usd": 4.12
+ },
+ {
+  "id": "USDJPY|1798729140000|1",
+  "symbole": "USDJPY",
+  "epic": "USDJPY",
+  "sens": "ACHAT",
+  "dir": 1,
+  "t": 1798729208416,
+  "e": 162.803,
+  "sl": 162.7039199097201,
+  "R": 0.09908009027989806,
+  "off": 0.01099999999999568,
+  "dealId": "00000000-7e09-aa1d-04a5-46610055311e",
+  "garanti": true,
+  "taille": 1200,
+  "risque": 122.27,
+  "fin": 1798750380000,
+  "fort": true,
+  "clos": 1798731008198,
+  "sortie": 162.718,
+  "raison": "retour dans la zone de bruit (sous le stop suiveur)",
+  "r": -0.86,
+  "usd": -104.89
  }
 ]
