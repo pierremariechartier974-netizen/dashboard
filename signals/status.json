@@ -1,12 +1,12 @@
 {
- "le": 1798698924999,
+ "le": 1798699225148,
  "fenetre": "session asiatique",
  "setups": true,
  "actifs": {
-  "XAUUSD": "dans la zone VENTE 3 546,79 – 3 572,70 : veille M1 lancée",
+  "XAUUSD": "demand H1 touchée, CHoCH M5 pas encore validé ; CHoCH M5 trop ancien (plus de 30 min)",
   "EURUSD": "aucune demand touchée ; supply H1 touchée, CHoCH M5 pas encore validé",
-  "GER40": "aucune demand touchée ; supply H1 touchée, CHoCH M5 pas encore validé",
-  "BTCUSD": "aucune demand touchée ; setup vente écarté par les règles apprises : pas de : Zone dans l'OTE Fibonacci 61,8–78,6 %",
+  "GER40": "aucune demand touchée ; obstacle majeur avant 2R",
+  "BTCUSD": "aucune demand touchée ; obstacle majeur avant 2R",
   "USOIL": "aucune demand touchée ; supply H1 touchée, CHoCH M5 pas encore validé"
  },
  "sources": {
@@ -23,7 +23,7 @@
   },
   "EURUSD": {
    "source": "Alpine (recalées sur Capital.com)",
-   "ecart": 0
+   "ecart": 0.00001
   },
   "GER40": {
    "source": "Capital.com",
