@@ -950,5 +950,69 @@
   "risque_usd": 122.49,
   "risque_pct": 0.25,
   "solde": 48995.84
+ },
+ {
+  "compte": 49822512,
+  "nom": "Alpine Standard 5k",
+  "gestion_compte": "1R25",
+  "cle": "EURUSD|-1|1.05952",
+  "signal_t": 1798715700000,
+  "t": 1798715716144,
+  "symbole": "EURUSD",
+  "sens": "VENTE",
+  "symbole_ct": "EURUSD",
+  "symbolId": 1,
+  "entree": 1.05903,
+  "stop": 1.06066,
+  "label": "SDO-1798715700000",
+  "legs": [
+   {
+    "positionId": 460295,
+    "volume": 1200000,
+    "role": "reste",
+    "prix": 1.05903
+   },
+   {
+    "positionId": 460296,
+    "volume": 300000,
+    "role": "tp1",
+    "prix": 1.05903
+   }
+  ],
+  "risque_usd": 25.42,
+  "risque_pct": 0.5,
+  "solde": 5084.56
+ },
+ {
+  "compte": 50002093,
+  "nom": "Upcomers EUR BTC",
+  "gestion_compte": "1R25",
+  "cle": "EURUSD|-1|1.05952",
+  "signal_t": 1798715700000,
+  "t": 1798715716144,
+  "symbole": "EURUSD",
+  "sens": "VENTE",
+  "symbole_ct": "EURUSD",
+  "symbolId": 1,
+  "entree": 1.05903,
+  "stop": 1.06066,
+  "label": "SDO-1798715700000",
+  "legs": [
+   {
+    "positionId": 875869,
+    "volume": 11300000,
+    "role": "reste",
+    "prix": 1.05898
+   },
+   {
+    "positionId": 875870,
+    "volume": 3700000,
+    "role": "tp1",
+    "prix": 1.05897
+   }
+  ],
+  "risque_usd": 244.98,
+  "risque_pct": 0.5,
+  "solde": 48995.84
  }
 ]
