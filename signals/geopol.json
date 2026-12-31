@@ -1,16 +1,16 @@
 {
- "le": 1798725081523,
+ "le": 1798727783605,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "élevé",
-   "pic_couverture": 2.13,
+   "pic_couverture": 2.14,
    "reference": "7 j",
    "titres_6h": 31,
-   "titres_24h": 99,
-   "escalade": 27,
+   "titres_24h": 94,
+   "escalade": 25,
    "apaisement": 0,
-   "ton": 0.51,
+   "ton": 0.48,
    "sens_probable": 1,
    "titres": [
     {
@@ -24,14 +24,14 @@
      "date": "Thu, 31 Dec 2026 13:19:43 GMT"
     },
     {
+     "titre": "Iranian Oil Exports Fall to Lowest Level in Six Years, Data Shows - EnergyNow.com",
+     "source": "EnergyNow.com",
+     "date": "Thu, 31 Dec 2026 12:51:32 GMT"
+    },
+    {
      "titre": "Oil prices up 6% after report that US is weighing new Iran strikes - The Straits Times",
      "source": "The Straits Times",
      "date": "Thu, 31 Dec 2026 12:50:00 GMT"
-    },
-    {
-     "titre": "Iranian navy claims seven oil tankers caught fire after hitting mines in Strait of Hormuz - The Economic Times",
-     "source": "The Economic Times",
-     "date": "Thu, 31 Dec 2026 12:47:08 GMT"
     }
    ],
    "source": "Google News"
@@ -39,15 +39,20 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.41,
+   "pic_couverture": 1.33,
    "reference": "7 j",
-   "titres_6h": 16,
-   "titres_24h": 37,
+   "titres_6h": 15,
+   "titres_24h": 38,
    "escalade": 18,
    "apaisement": 0,
-   "ton": 0.6,
+   "ton": 0.62,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "The Ukraine War Is Spreading Faster Than Diplomacy Can Follow - Geopolitical Monitor",
+     "source": "Geopolitical Monitor",
+     "date": "Thu, 31 Dec 2026 14:08:53 GMT"
+    },
     {
      "titre": "Gold is headed for its worst year since 2013 as rate hikes and the Iran war bite - Quartz",
      "source": "Quartz",
@@ -62,11 +67,6 @@
      "titre": "Which Funds With Metals And Mining Exposure Fit Trump Copper Tariffs? - Simply Wall St",
      "source": "Simply Wall St",
      "date": "Thu, 31 Dec 2026 12:10:36 GMT"
-    },
-    {
-     "titre": "R.I.P. Santa Rally, killed by drama from Washington in the form of copper tariffs, war, and hawks at the Fed - Fortune",
-     "source": "Fortune",
-     "date": "Thu, 31 Dec 2026 10:57:00 GMT"
     }
    ],
    "source": "Google News"
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.52,
+   "pic_couverture": 1.56,
    "reference": "7 j",
-   "titres_6h": 54,
+   "titres_6h": 55,
    "titres_24h": 85,
-   "escalade": 26,
-   "apaisement": 42,
-   "ton": -0.25,
+   "escalade": 25,
+   "apaisement": 40,
+   "ton": -0.22,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Child killed, 2 other people injured in Kharkiv as Russia violates New Year's ceasefire - The Kyiv Independent",
+     "titre": "‘Literally a matter of life and death’: Ukraine’s budget chief on why EU support is crucial in 2027 - The Kyiv Independent",
      "source": "The Kyiv Independent",
-     "date": "Thu, 31 Dec 2026 13:34:51 GMT"
+     "date": "Thu, 31 Dec 2026 14:17:08 GMT"
     },
     {
-     "titre": "Sudan: Ukraine helped genocidal paramilitaries capture el-Fasher, report reveals - Middle East Eye",
-     "source": "Middle East Eye",
-     "date": "Thu, 31 Dec 2026 13:34:00 GMT"
+     "titre": "How Hard Did Ukraine Hit Russia’s War Machine in 2026? A Year of Deep Strikes in Numbers - UNITED24 Media",
+     "source": "UNITED24 Media",
+     "date": "Thu, 31 Dec 2026 14:16:28 GMT"
     },
     {
-     "titre": "Russia, Ukraine trade accusations of breaking New Year truce as 700 POWs are exchanged - Reuters",
-     "source": "Reuters",
-     "date": "Thu, 31 Dec 2026 13:33:34 GMT"
+     "titre": "A Year Under Unprecedented Fire: Ukraine’s Air Defense in Numbers - UNITED24 Media",
+     "source": "UNITED24 Media",
+     "date": "Thu, 31 Dec 2026 14:15:29 GMT"
     },
     {
-     "titre": "Kremlin-linked tech is Putin’s secret weapon in Russia’s shadow war - Atlantic Council",
-     "source": "Atlantic Council",
-     "date": "Thu, 31 Dec 2026 13:28:00 GMT"
+     "titre": "The Ukraine War Is Spreading Faster Than Diplomacy Can Follow - Geopolitical Monitor",
+     "source": "Geopolitical Monitor",
+     "date": "Thu, 31 Dec 2026 14:08:53 GMT"
     }
    ],
    "source": "Google News"
@@ -109,13 +109,13 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.51,
+   "pic_couverture": 0.6,
    "reference": "7 j",
-   "titres_6h": 6,
-   "titres_24h": 51,
-   "escalade": 9,
+   "titres_6h": 7,
+   "titres_24h": 50,
+   "escalade": 10,
    "apaisement": 2,
-   "ton": 0.37,
+   "ton": 0.38,
    "sens_probable": 0,
    "titres": [
     {
@@ -124,19 +124,19 @@
      "date": "Thu, 31 Dec 2026 13:44:45 GMT"
     },
     {
-     "titre": "Strait of Hormuz traffic remains 81% below pre-war levels amid war, blockades in 2026 - Anadolu Ajansı",
-     "source": "Anadolu Ajansı",
-     "date": "Thu, 31 Dec 2026 10:19:08 GMT"
+     "titre": "New Year ceasefire between Russia and Ukraine takes effect - after two sides exchange hundreds of prisoners of war - MKFM",
+     "source": "MKFM",
+     "date": "Thu, 31 Dec 2026 12:09:19 GMT"
     },
     {
-     "titre": "Bank of France Official Urges Economists to Test Models Against Past Policies - TOKENPOST",
-     "source": "TOKENPOST",
-     "date": "Thu, 31 Dec 2026 09:13:01 GMT"
+     "titre": "2026: A Year of Wars, Political Crises and Defining Global Events - TOLOnews",
+     "source": "TOLOnews",
+     "date": "Thu, 31 Dec 2026 11:58:48 GMT"
     },
     {
-     "titre": "Trump and Putin speak by phone ahead of New Year ceasefire - Crisis Monitor",
-     "source": "Crisis Monitor",
-     "date": "Thu, 31 Dec 2026 08:27:08 GMT"
+     "titre": "Cuba and Russian Sabotage in Europe: ADASTRA & Militarnyi Identify Most Likely Escalations in 2027 - Мілітарний",
+     "source": "Мілітарний",
+     "date": "Thu, 31 Dec 2026 11:14:03 GMT"
     }
    ],
    "source": "Google News"
@@ -144,34 +144,34 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.33,
+   "pic_couverture": 1.49,
    "reference": "7 j",
-   "titres_6h": 28,
+   "titres_6h": 31,
    "titres_24h": 99,
-   "escalade": 14,
-   "apaisement": 0,
-   "ton": 0.29,
+   "escalade": 17,
+   "apaisement": 1,
+   "ton": 0.3,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "The 10 Biggest US Crypto Regulatory Advances of 2026 - Bitcoin News",
-     "source": "Bitcoin News",
-     "date": "Thu, 31 Dec 2026 13:40:47 GMT"
+     "titre": "Crypto ETF explained: A guide to how cryptocurrency funds work | The Moon Show - Howl.Link",
+     "source": "Howl.Link",
+     "date": "Thu, 31 Dec 2026 14:16:38 GMT"
     },
     {
-     "titre": "South Korean courts seek power to search debtors’ crypto exchange accounts - Cryptopolitan",
+     "titre": "FinCEN delays MEXC transfer ban to February 8 in second extension - Cryptopolitan",
      "source": "Cryptopolitan",
-     "date": "Thu, 31 Dec 2026 13:25:06 GMT"
+     "date": "Thu, 31 Dec 2026 14:12:38 GMT"
     },
     {
-     "titre": "Saylor's 2140 Bitcoin Prediction: Satoshi's Stash Intact, Last Coin Mined, Network Stronger - Bitcoin News",
-     "source": "Bitcoin News",
-     "date": "Thu, 31 Dec 2026 13:07:20 GMT"
+     "titre": "FinCEN delays ban on MEXC fund transfers to February 2027 for a second time - Crypto Briefing",
+     "source": "Crypto Briefing",
+     "date": "Thu, 31 Dec 2026 14:06:44 GMT"
     },
     {
-     "titre": "Latvia draws Polish firms seeking crypto licenses amid MiCA deadlock - TradingView",
-     "source": "TradingView",
-     "date": "Thu, 31 Dec 2026 12:30:00 GMT"
+     "titre": "Zcash price prediction — How $27.7M in ETF inflows, short liquidations are testing $1,082 - AMBCrypto",
+     "source": "AMBCrypto",
+     "date": "Thu, 31 Dec 2026 14:00:51 GMT"
     }
    ],
    "source": "Google News"
@@ -179,34 +179,34 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 1.48,
+   "pic_couverture": 1.3,
    "reference": "7 j",
-   "titres_6h": 16,
+   "titres_6h": 14,
    "titres_24h": 45,
-   "escalade": 31,
+   "escalade": 29,
    "apaisement": 4,
-   "ton": 0.73,
+   "ton": 0.69,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "US to Impose 15% Tariff on Refined Copper Imports Jan. 1 - Bloomberg",
+     "source": "Bloomberg",
+     "date": "Thu, 31 Dec 2026 13:45:47 GMT"
+    },
     {
      "titre": "China extends tariff relief on Canadian farm goods, seafood to 2028 - Quartz",
      "source": "Quartz",
      "date": "Thu, 31 Dec 2026 12:58:44 GMT"
     },
     {
+     "titre": "‘Explosive’ Trump tariffs take effect with 104% hike on China as Don says countries are ‘kissing my a**’ to make deals - www.the-sun.com",
+     "source": "www.the-sun.com",
+     "date": "Thu, 31 Dec 2026 11:52:45 GMT"
+    },
+    {
      "titre": "China Extends Tariff Suspension On Certain Canadian Imports Through 2028 - Bernama",
      "source": "Bernama",
      "date": "Thu, 31 Dec 2026 11:41:10 GMT"
-    },
-    {
-     "titre": "China extends tariff exemptions for some Canadian goods by two years - Report.az",
-     "source": "Report.az",
-     "date": "Thu, 31 Dec 2026 11:05:20 GMT"
-    },
-    {
-     "titre": "Reaction to US imposing import tariffs on refined copper - Bilyonaryo Business",
-     "source": "Bilyonaryo Business",
-     "date": "Thu, 31 Dec 2026 11:03:36 GMT"
     }
    ],
    "source": "Google News"
@@ -214,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1798120289142,
-    "c6": 17
-   },
    {
     "t": 1798122995115,
     "c6": 0
@@ -1169,13 +1165,13 @@
    {
     "t": 1798725081523,
     "c6": 31
+   },
+   {
+    "t": 1798727783605,
+    "c6": 31
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1798120289142,
-    "c6": 8
-   },
    {
     "t": 1798122995115,
     "c6": 0
@@ -2127,13 +2123,13 @@
    {
     "t": 1798725081523,
     "c6": 16
+   },
+   {
+    "t": 1798727783605,
+    "c6": 15
    }
   ],
   "EURUSD": [
-   {
-    "t": 1798120289142,
-    "c6": 62
-   },
    {
     "t": 1798122995115,
     "c6": 0
@@ -3085,13 +3081,13 @@
    {
     "t": 1798725081523,
     "c6": 54
+   },
+   {
+    "t": 1798727783605,
+    "c6": 55
    }
   ],
   "GER40": [
-   {
-    "t": 1798120289142,
-    "c6": 20
-   },
    {
     "t": 1798122995115,
     "c6": 0
@@ -4043,13 +4039,13 @@
    {
     "t": 1798725081523,
     "c6": 6
+   },
+   {
+    "t": 1798727783605,
+    "c6": 7
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1798120289142,
-    "c6": 39
-   },
    {
     "t": 1798122995115,
     "c6": 0
@@ -5001,13 +4997,13 @@
    {
     "t": 1798725081523,
     "c6": 28
+   },
+   {
+    "t": 1798727783605,
+    "c6": 31
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1798120289142,
-    "c6": 27
-   },
    {
     "t": 1798122995115,
     "c6": 0
@@ -5959,6 +5955,10 @@
    {
     "t": 1798725081523,
     "c6": 16
+   },
+   {
+    "t": 1798727783605,
+    "c6": 14
    }
   ]
  }
