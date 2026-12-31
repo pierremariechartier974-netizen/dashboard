@@ -1,61 +1,5 @@
 {
- "ouverts": [
-  {
-   "id": "1798734840000|VENTE",
-   "t": 1798734906579,
-   "sens": "VENTE",
-   "dir": -1,
-   "e": 3578.24,
-   "sl": 3583.36,
-   "r1": 3573.36,
-   "r5": 3567.21,
-   "tp2R": 2.23,
-   "mur": 3559.19,
-   "fin": 1798763706579,
-   "jambes": [
-    {
-     "nom": "1R",
-     "part": 0.2,
-     "taille": 18.49,
-     "tp": 3573.36,
-     "dealId": "00000000-7deb-a07e-04a5-00050055311e",
-     "niveau": 3578.24,
-     "garanti": true,
-     "stop": 3578.84
-    },
-    {
-     "nom": "mur",
-     "part": 0.30000000000000004,
-     "taille": 27.74,
-     "tp": 3559.19,
-     "dealId": "00000000-7deb-a09b-04a5-00050055311e",
-     "niveau": 3578.07,
-     "garanti": true,
-     "stop": 3578.87
-    }
-   ],
-   "be": false,
-   "tp5": false,
-   "maxFav": 1.0159999999999854,
-   "zone": {
-    "type": "supply",
-    "tf": "M15",
-    "lo": 3580.61,
-    "hi": 3594.09,
-    "ne": 1798732800000,
-    "bos": 996,
-    "touch": null,
-    "casse": null,
-    "maxAge": 1798992000000
-   },
-   "nconf": 4,
-   "risque": 462.32,
-   "taille": 92.46,
-   "spread": 0.5,
-   "R": 5,
-   "be_partiel": true
-  }
- ],
+ "ouverts": [],
  "zones_prises": {
   "M15|3698.27|3705.94": 1797336005900,
   "M15|3668.07|3677.49": 1797343567694,
@@ -96,27 +40,9 @@
   "M15|3580.61|3594.09": 1798734906579
  },
  "derniere_entree": 1798734906579,
- "derniere_bougie": 1798735200000,
+ "derniere_bougie": 1798735440000,
  "annonce_demarrage": 1797270835903,
  "diag": [
-  {
-   "t": 1797871200000,
-   "sens": "VENTE",
-   "e": 3626.24,
-   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (1 unité(s) de temps)"
-  },
-  {
-   "t": 1797871320000,
-   "sens": "VENTE",
-   "e": 3626.1,
-   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (1 unité(s) de temps)"
-  },
-  {
-   "t": 1797871380000,
-   "sens": "VENTE",
-   "e": 3625.78,
-   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (1 unité(s) de temps)"
-  },
   {
    "t": 1797871500000,
    "sens": "ACHAT",
@@ -14821,6 +14747,18 @@
    "t": 1798735080000,
    "sens": "ACHAT",
    "e": 3575.16,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (2 unité(s) de temps)"
+  },
+  {
+   "t": 1798735260000,
+   "sens": "VENTE",
+   "e": 3573.9,
+   "raison": "zone déjà jouée"
+  },
+  {
+   "t": 1798735380000,
+   "sens": "ACHAT",
+   "e": 3575.78,
    "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (2 unité(s) de temps)"
   }
  ],
