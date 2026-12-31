@@ -1,39 +1,18 @@
 {
- "le": 1798754796132,
+ "le": 1798757462153,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.8,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 12,
-   "titres_24h": 85,
-   "escalade": 23,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
    "apaisement": 0,
-   "ton": 0.55,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Two Indian Seafarers Missing After Oil Tanker Attacked In Strait Of Hormuz - ETV Bharat",
-     "source": "ETV Bharat",
-     "date": "Thu, 31 Dec 2026 21:28:52 GMT"
-    },
-    {
-     "titre": "How oil stayed below $100 despite two wars - The $240bn plan to reduce reliance on Hormuz - ProtoThema English",
-     "source": "ProtoThema English",
-     "date": "Thu, 31 Dec 2026 20:30:09 GMT"
-    },
-    {
-     "titre": "Stocks Fall as Oil, Treasury Yields Jump on Prospect of Attack on Iran - WSJ",
-     "source": "WSJ",
-     "date": "Thu, 31 Dec 2026 20:09:00 GMT"
-    },
-    {
-     "titre": "Iran navy says two more oil tankers explode in Strait of Hormuz - İlke Haber Ajansı",
-     "source": "İlke Haber Ajansı",
-     "date": "Thu, 31 Dec 2026 19:53:34 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "XAUUSD": {
@@ -42,31 +21,31 @@
    "pic_couverture": 0.62,
    "reference": "7 j",
    "titres_6h": 7,
-   "titres_24h": 36,
-   "escalade": 16,
+   "titres_24h": 37,
+   "escalade": 15,
    "apaisement": 0,
-   "ton": 0.8,
+   "ton": 0.79,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Precious metals rally on final trading day of 2026 as copper tariffs and geopolitical tensions roil markets – Kitco PM Report - Kitco",
+     "source": "Kitco",
+     "date": "Thu, 31 Dec 2026 22:31:37 GMT"
+    },
+    {
+     "titre": "Space, Nuclear Giant Triples In 2026 - Business Today",
+     "source": "Business Today",
+     "date": "Thu, 31 Dec 2026 21:18:49 GMT"
+    },
     {
      "titre": "Gold set for worst year since 2013 as the Iran war, rate hikes bite - The Star",
      "source": "The Star",
      "date": "Thu, 31 Dec 2026 21:04:48 GMT"
     },
     {
-     "titre": "Space, Nuclear Giant Triples In 2026 - Business Today",
-     "source": "Business Today",
-     "date": "Thu, 31 Dec 2026 19:48:49 GMT"
-    },
-    {
      "titre": "U.S. copper tariffs ignite fresh inflation fears, creating another headwind for gold in 2027 - Kitco",
      "source": "Kitco",
      "date": "Thu, 31 Dec 2026 18:17:22 GMT"
-    },
-    {
-     "titre": "Investors Flag War, Hacks and AI as Top Geopolitical Risks for 2027 - PrimeXBT",
-     "source": "PrimeXBT",
-     "date": "Thu, 31 Dec 2026 18:02:12 GMT"
     }
    ],
    "source": "Google News"
@@ -74,34 +53,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.0,
+   "pic_couverture": 1.02,
    "reference": "7 j",
-   "titres_6h": 35,
-   "titres_24h": 82,
-   "escalade": 29,
-   "apaisement": 39,
-   "ton": -0.15,
+   "titres_6h": 36,
+   "titres_24h": 83,
+   "escalade": 30,
+   "apaisement": 35,
+   "ton": -0.08,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Ukraine hails 2026 as the year it regained more territory from Russia than war's previous 3 years combined - New York Post",
+     "source": "New York Post",
+     "date": "Thu, 31 Dec 2026 22:28:00 GMT"
+    },
+    {
+     "titre": "Russia, Ukraine accuse each other of truce breaches, swap 700 prisoners - Al Jazeera",
+     "source": "Al Jazeera",
+     "date": "Thu, 31 Dec 2026 22:27:31 GMT"
+    },
+    {
+     "titre": "Peace “Through Diplomacy” or “Through Strength”: Zelenskyy’s New Year’s Address - UNITED24 Media",
+     "source": "UNITED24 Media",
+     "date": "Thu, 31 Dec 2026 22:03:47 GMT"
+    },
     {
      "titre": "The 13 Hottest Ukraine War Stories Of 2026 - Trench Art | David Axe",
      "source": "Trench Art | David Axe",
      "date": "Thu, 31 Dec 2026 21:46:34 GMT"
-    },
-    {
-     "titre": "Russia-Ukraine New Year ceasefire largely holding despite accusations of violations - KWWL",
-     "source": "KWWL",
-     "date": "Thu, 31 Dec 2026 21:38:42 GMT"
-    },
-    {
-     "titre": "Putin says Russia will prevail in Ukraine war in New Year address - Modern Ghana",
-     "source": "Modern Ghana",
-     "date": "Thu, 31 Dec 2026 20:40:00 GMT"
-    },
-    {
-     "titre": "Who benefits most from the holiday ceasefires between Russia and Ukraine? - RFI",
-     "source": "RFI",
-     "date": "Thu, 31 Dec 2026 20:34:36 GMT"
     }
    ],
    "source": "Google News"
@@ -109,19 +88,19 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 1.26,
+   "pic_couverture": 1.08,
    "reference": "7 j",
-   "titres_6h": 14,
-   "titres_24h": 50,
-   "escalade": 11,
-   "apaisement": 3,
-   "ton": 0.28,
+   "titres_6h": 12,
+   "titres_24h": 48,
+   "escalade": 8,
+   "apaisement": 1,
+   "ton": 0.25,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Iran War Drives Oil and Fuel Prices Higher in 2026 - bsinews.id",
-     "source": "bsinews.id",
-     "date": "Thu, 31 Dec 2026 21:23:00 GMT"
+     "titre": "Matt Towery’s 2027 predictions: AI crisis, summer interest rate cut and growing risks in Ukraine - FOX 13 Tampa Bay",
+     "source": "FOX 13 Tampa Bay",
+     "date": "Thu, 31 Dec 2026 22:16:34 GMT"
     },
     {
      "titre": "Oil Crisis Drives Volatile US Fuel Prices Through 2026 - Peradaban.id",
@@ -144,9 +123,9 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.87,
+   "pic_couverture": 0.83,
    "reference": "7 j",
-   "titres_6h": 18,
+   "titres_6h": 17,
    "titres_24h": 97,
    "escalade": 13,
    "apaisement": 0,
@@ -154,24 +133,24 @@
    "sens_probable": 0,
    "titres": [
     {
+     "titre": "Wallets linked to the 3iQ Bitcoin ETF moved 2,0... - Pluang",
+     "source": "Pluang",
+     "date": "Thu, 31 Dec 2026 22:43:34 GMT"
+    },
+    {
+     "titre": "Crypto Market Today, Dec. 31: Bitcoin's Rally Fizzles as Prices Slip Below $50,000. Can Crypto Rebound in 2027? - Nasdaq",
+     "source": "Nasdaq",
+     "date": "Thu, 31 Dec 2026 22:14:00 GMT"
+    },
+    {
+     "titre": "Japan's SMBC to Use Three-Megabank Joint Stablecoin for Securities Settlement; Crypto ETF Offering Also in Sight - BigGo Finance",
+     "source": "BigGo Finance",
+     "date": "Thu, 31 Dec 2026 22:05:00 GMT"
+    },
+    {
      "titre": "Man Faces Sentencing In $2.9M 'Remarkable And Chaotic' Crypto Laundering Hack - Patch",
      "source": "Patch",
      "date": "Thu, 31 Dec 2026 22:01:42 GMT"
-    },
-    {
-     "titre": "Bitcoin Fell Below $50,000. I Still Think It Will Top $100K by the End of 2027. - The Globe and Mail",
-     "source": "The Globe and Mail",
-     "date": "Thu, 31 Dec 2026 21:38:55 GMT"
-    },
-    {
-     "titre": "South Korea's proposed law would bring crypto services under regulation - Chosunbiz",
-     "source": "Chosunbiz",
-     "date": "Thu, 31 Dec 2026 21:00:00 GMT"
-    },
-    {
-     "titre": "Claude Predicts How Much Bitcoin Could Gain in the Next Halving Cycle - 24/7 Wall St.",
-     "source": "24/7 Wall St.",
-     "date": "Thu, 31 Dec 2026 20:56:00 GMT"
     }
    ],
    "source": "Google News"
@@ -179,15 +158,25 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.65,
+   "pic_couverture": 0.74,
    "reference": "7 j",
-   "titres_6h": 7,
-   "titres_24h": 51,
-   "escalade": 17,
+   "titres_6h": 8,
+   "titres_24h": 54,
+   "escalade": 16,
    "apaisement": 2,
-   "ton": 0.71,
+   "ton": 0.7,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Trade agreements are gifts that keep on giving: thousands of tariffs fall for Australian exporters - Minister for Trade and Tourism",
+     "source": "Minister for Trade and Tourism",
+     "date": "Thu, 31 Dec 2026 22:44:54 GMT"
+    },
+    {
+     "titre": "China revises trade measures against Canada following exemptions for aluminium and steel products - AL Circle",
+     "source": "AL Circle",
+     "date": "Thu, 31 Dec 2026 22:20:00 GMT"
+    },
     {
      "titre": "Trump signs law targeting forced organ harvesting in China - Christian Post",
      "source": "Christian Post",
@@ -197,16 +186,6 @@
      "titre": "China approves powers to counter foreign financial sanctions - Traders Union",
      "source": "Traders Union",
      "date": "Thu, 31 Dec 2026 21:41:41 GMT"
-    },
-    {
-     "titre": "China Hits Back at US Over New Law Targeting Chinese Vehicles - newsnote",
-     "source": "newsnote",
-     "date": "Thu, 31 Dec 2026 21:32:22 GMT"
-    },
-    {
-     "titre": "China Sets Framework for Retaliation Against Financial Sanctions - Bloomberg",
-     "source": "Bloomberg",
-     "date": "Thu, 31 Dec 2026 21:19:08 GMT"
     }
    ],
    "source": "Google News"
@@ -214,10 +193,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1798150270119,
-    "c6": 17
-   },
    {
     "t": 1798152972641,
     "c6": 13
@@ -1169,13 +1144,13 @@
    {
     "t": 1798754796132,
     "c6": 12
+   },
+   {
+    "t": 1798757462153,
+    "c6": 0
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1798150270119,
-    "c6": 12
-   },
    {
     "t": 1798152972641,
     "c6": 10
@@ -2127,13 +2102,13 @@
    {
     "t": 1798754796132,
     "c6": 7
+   },
+   {
+    "t": 1798757462153,
+    "c6": 7
    }
   ],
   "EURUSD": [
-   {
-    "t": 1798150270119,
-    "c6": 29
-   },
    {
     "t": 1798152972641,
     "c6": 31
@@ -3085,13 +3060,13 @@
    {
     "t": 1798754796132,
     "c6": 35
+   },
+   {
+    "t": 1798757462153,
+    "c6": 36
    }
   ],
   "GER40": [
-   {
-    "t": 1798150270119,
-    "c6": 16
-   },
    {
     "t": 1798152972641,
     "c6": 12
@@ -4043,13 +4018,13 @@
    {
     "t": 1798754796132,
     "c6": 14
+   },
+   {
+    "t": 1798757462153,
+    "c6": 12
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1798150270119,
-    "c6": 27
-   },
    {
     "t": 1798152972641,
     "c6": 28
@@ -5001,13 +4976,13 @@
    {
     "t": 1798754796132,
     "c6": 18
+   },
+   {
+    "t": 1798757462153,
+    "c6": 17
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1798150270119,
-    "c6": 0
-   },
    {
     "t": 1798152972641,
     "c6": 18
@@ -5959,6 +5934,10 @@
    {
     "t": 1798754796132,
     "c6": 7
+   },
+   {
+    "t": 1798757462153,
+    "c6": 8
    }
   ]
  }
