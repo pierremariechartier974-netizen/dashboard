@@ -1,5 +1,53 @@
 {
- "ouverts": [],
+ "ouverts": [
+  {
+   "reprise": false,
+   "id": "GER40|1|26460.6|1798702824377",
+   "symbole": "GER40",
+   "epic": "DE40",
+   "sens": "ACHAT",
+   "dir": 1,
+   "t": 1798702915121,
+   "e": 26489.9,
+   "sl": 26457.05,
+   "stop": 26457.05,
+   "R": 32.85000000000218,
+   "cibles": [
+    26619.3,
+    26672.3,
+    26837.2
+   ],
+   "k": 0,
+   "gestion": "normale",
+   "be": false,
+   "maxFav": 0,
+   "fin": 1798962115121,
+   "jambes": [
+    {
+     "nom": "TP1",
+     "taille": 3.346,
+     "tp": 26555.6,
+     "dealId": "00000000-7df9-0fe9-04a5-24780055311e",
+     "niveau": 26489.9,
+     "garanti": true
+    },
+    {
+     "nom": "reste",
+     "taille": 10.04,
+     "tp": 26837.2,
+     "dealId": "00000000-7df9-0ffe-04a5-24780055311e",
+     "niveau": 26489.9,
+     "garanti": true
+    }
+   ],
+   "risque": 465.74,
+   "zone": [
+    26460.6,
+    26496.1
+   ],
+   "raisons": []
+  }
+ ],
  "zones": {
   "USOIL|-1|80.23|1798428623950": {
    "t": 1798428704093,
@@ -100,6 +148,10 @@
   "XAUUSD|-1|3546.79|1798698924999": {
    "t": 1798698996451,
    "issue": "contact en session asiatique"
+  },
+  "GER40|1|26460.6|1798702824377": {
+   "t": 1798702915121,
+   "issue": "trade"
   }
  },
  "annonce_demarrage": 1797342617099,
