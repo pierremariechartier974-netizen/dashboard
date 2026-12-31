@@ -1,37 +1,37 @@
 {
- "le": 1798698995031,
+ "le": 1798701696546,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 1.22,
+   "pic_couverture": 1.29,
    "reference": "7 j",
-   "titres_6h": 18,
+   "titres_6h": 19,
    "titres_24h": 99,
-   "escalade": 16,
+   "escalade": 14,
    "apaisement": 0,
-   "ton": 0.57,
+   "ton": 0.52,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Seven oil tankers catch fire after hitting mines in Strait of Hormuz, Iran says - Operativ Məlumat Mərkəzi",
+     "source": "Operativ Məlumat Mərkəzi",
+     "date": "Thu, 31 Dec 2026 06:55:15 GMT"
+    },
+    {
+     "titre": "7 oil tankers catch fire after striking naval mines in Strait of Hormuz, Iran says - Anadolu Ajansı",
+     "source": "Anadolu Ajansı",
+     "date": "Thu, 31 Dec 2026 06:51:32 GMT"
+    },
+    {
+     "titre": "Seven Oil Tankers Catch Fire After Striking Naval Mines in Strait of Hormuz - WANA News Agency",
+     "source": "WANA News Agency",
+     "date": "Thu, 31 Dec 2026 06:39:48 GMT"
+    },
     {
      "titre": "Iran: Seven oil tankers hit mines and caught fire in Hormuz - Breakingthenews.net",
      "source": "Breakingthenews.net",
      "date": "Thu, 31 Dec 2026 06:18:00 GMT"
-    },
-    {
-     "titre": "Yet another oil tanker hits mine in Strait of Hormuz - Mehr News Agency",
-     "source": "Mehr News Agency",
-     "date": "Thu, 31 Dec 2026 05:50:00 GMT"
-    },
-    {
-     "titre": "Shafaq News..Oil prices increase 4% after US Iran attack reports - شفق نيوز",
-     "source": "شفق نيوز",
-     "date": "Thu, 31 Dec 2026 05:26:17 GMT"
-    },
-    {
-     "titre": "Oil prices jump 4% as Houthi threats and Iran strike risk revive supply fears - Investing.com Canada",
-     "source": "Investing.com Canada",
-     "date": "Thu, 31 Dec 2026 05:03:53 GMT"
     }
    ],
    "source": "Google News"
@@ -39,15 +39,20 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.88,
+   "pic_couverture": 0.97,
    "reference": "7 j",
-   "titres_6h": 10,
+   "titres_6h": 11,
    "titres_24h": 39,
-   "escalade": 7,
+   "escalade": 8,
    "apaisement": 1,
-   "ton": 0.4,
+   "ton": 0.41,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Gold heads for biggest annual loss since 2013 as prices plunge 18% in 2026 - Times Kuwait",
+     "source": "Times Kuwait",
+     "date": "Thu, 31 Dec 2026 06:38:25 GMT"
+    },
     {
      "titre": "Could War, Cyberattacks and the AI Race Trigger Another Market Shock in 2027? - Modern Diplomacy",
      "source": "Modern Diplomacy",
@@ -59,14 +64,9 @@
      "date": "Thu, 31 Dec 2026 06:09:10 GMT"
     },
     {
-     "titre": "Copper surges over 9% on Trump tariffs, wiping out annual losses - Investify",
-     "source": "Investify",
-     "date": "Thu, 31 Dec 2026 05:14:56 GMT"
-    },
-    {
-     "titre": "Gold set for worst year since 2013 as war and rate hikes bite - TradingView",
-     "source": "TradingView",
-     "date": "Thu, 31 Dec 2026 04:26:00 GMT"
+     "titre": "Tug-of-War across the Atlantic: Pulling Apart or Pulling Together? - CIDOB",
+     "source": "CIDOB",
+     "date": "Thu, 31 Dec 2026 06:04:54 GMT"
     }
    ],
    "source": "Google News"
@@ -74,13 +74,13 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.69,
+   "pic_couverture": 0.63,
    "reference": "7 j",
-   "titres_6h": 25,
-   "titres_24h": 90,
-   "escalade": 35,
+   "titres_6h": 23,
+   "titres_24h": 89,
+   "escalade": 32,
    "apaisement": 39,
-   "ton": -0.07,
+   "ton": -0.12,
    "sens_probable": 0,
    "titres": [
     {
@@ -94,14 +94,14 @@
      "date": "Thu, 31 Dec 2026 06:00:00 GMT"
     },
     {
+     "titre": "US European Command says it is helping monitor ceasefire between Ukraine and Russia - Українська правда",
+     "source": "Українська правда",
+     "date": "Thu, 31 Dec 2026 05:59:00 GMT"
+    },
+    {
      "titre": "US monitors New Year ceasefire as 2nd Russia-Ukraine holiday truce underway - The Kyiv Independent",
      "source": "The Kyiv Independent",
      "date": "Thu, 31 Dec 2026 05:46:13 GMT"
-    },
-    {
-     "titre": "Ukrainian prisoner of war proposes to girlfriend on camera after 2 years in captivity - New York Post",
-     "source": "New York Post",
-     "date": "Thu, 31 Dec 2026 05:45:00 GMT"
     }
    ],
    "source": "Google News"
@@ -115,7 +115,7 @@
    "titres_24h": 52,
    "escalade": 6,
    "apaisement": 1,
-   "ton": 0.29,
+   "ton": 0.38,
    "sens_probable": 0,
    "titres": [
     {
@@ -144,34 +144,34 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.74,
+   "pic_couverture": 0.84,
    "reference": "7 j",
-   "titres_6h": 16,
-   "titres_24h": 100,
-   "escalade": 12,
+   "titres_6h": 18,
+   "titres_24h": 99,
+   "escalade": 8,
    "apaisement": 0,
-   "ton": 0.27,
+   "ton": 0.17,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "India investigates CoinSwitch over $5 billion crypto transactions - grafa.com",
+     "source": "grafa.com",
+     "date": "Thu, 31 Dec 2026 06:43:10 GMT"
+    },
+    {
+     "titre": "BlackRock’s staked Ethereum ETF sees record $41.8m outflow as spot funds rebound - Crypto News",
+     "source": "Crypto News",
+     "date": "Thu, 31 Dec 2026 06:21:00 GMT"
+    },
     {
      "titre": "Iran crypto regulation: major reform ends legal uncertainty - Crypto News",
      "source": "Crypto News",
      "date": "Thu, 31 Dec 2026 06:03:00 GMT"
     },
     {
-     "titre": "Bitcoin tops $51,000 as proposed security upgrade lifts market sentiment - Business Standard",
-     "source": "Business Standard",
-     "date": "Thu, 31 Dec 2026 05:31:47 GMT"
-    },
-    {
-     "titre": "US Spot Bitcoin ETFs Flip to Net Inflows in a Day; Fidelity's FBTC Draws $56.7 Million - BigGo Finance",
-     "source": "BigGo Finance",
-     "date": "Thu, 31 Dec 2026 05:25:00 GMT"
-    },
-    {
-     "titre": "US Spot Bitcoin ETFs Draw $53.2 Million in Net Inflows, Led by Fidelity - bloomingbit",
-     "source": "bloomingbit",
-     "date": "Thu, 31 Dec 2026 05:08:03 GMT"
+     "titre": "REGULATION | Ghana Created a Bitcoin Mining Licence in 2025. No One Has Been Licensed by End of 2026 - BitKE",
+     "source": "BitKE",
+     "date": "Thu, 31 Dec 2026 06:00:00 GMT"
     }
    ],
    "source": "Google News"
@@ -179,15 +179,20 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "élevé",
-   "pic_couverture": 1.84,
+   "pic_couverture": 1.94,
    "reference": "7 j",
-   "titres_6h": 21,
-   "titres_24h": 50,
-   "escalade": 19,
+   "titres_6h": 22,
+   "titres_24h": 48,
+   "escalade": 20,
    "apaisement": 4,
-   "ton": 0.58,
+   "ton": 0.62,
    "sens_probable": -1,
    "titres": [
+    {
+     "titre": "China extends tariff suspension on certain Canadian imports through 2028 - China Daily",
+     "source": "China Daily",
+     "date": "Thu, 31 Dec 2026 07:13:50 GMT"
+    },
     {
      "titre": "Trump’s surprise copper tariffs send mining stocks soaring - Invezz",
      "source": "Invezz",
@@ -196,17 +201,12 @@
     {
      "titre": "Trump imposes 15% tariff on refined copper imports from January 1 - Reuters",
      "source": "Reuters",
-     "date": "Thu, 31 Dec 2026 06:00:53 GMT"
+     "date": "Thu, 31 Dec 2026 06:10:46 GMT"
     },
     {
      "titre": "China keeps tariff relief on Canadian agricultural, seafood goods for two more years - Firstpost",
      "source": "Firstpost",
      "date": "Thu, 31 Dec 2026 05:53:16 GMT"
-    },
-    {
-     "titre": "US and China secure trade truce extension, staving off damaging tariff war - Shipping Telegraph",
-     "source": "Shipping Telegraph",
-     "date": "Thu, 31 Dec 2026 05:23:53 GMT"
     }
    ],
    "source": "Google News"
@@ -214,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1798095447828,
-    "c6": 8
-   },
    {
     "t": 1798098085073,
     "c6": 9
@@ -1169,13 +1165,13 @@
    {
     "t": 1798698995031,
     "c6": 18
+   },
+   {
+    "t": 1798701696546,
+    "c6": 19
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1798095447828,
-    "c6": 12
-   },
    {
     "t": 1798098085073,
     "c6": 11
@@ -2127,13 +2123,13 @@
    {
     "t": 1798698995031,
     "c6": 10
+   },
+   {
+    "t": 1798701696546,
+    "c6": 11
    }
   ],
   "EURUSD": [
-   {
-    "t": 1798095447828,
-    "c6": 28
-   },
    {
     "t": 1798098085073,
     "c6": 32
@@ -3085,13 +3081,13 @@
    {
     "t": 1798698995031,
     "c6": 25
+   },
+   {
+    "t": 1798701696546,
+    "c6": 23
    }
   ],
   "GER40": [
-   {
-    "t": 1798095447828,
-    "c6": 5
-   },
    {
     "t": 1798098085073,
     "c6": 5
@@ -4043,13 +4039,13 @@
    {
     "t": 1798698995031,
     "c6": 7
+   },
+   {
+    "t": 1798701696546,
+    "c6": 7
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1798095447828,
-    "c6": 32
-   },
    {
     "t": 1798098085073,
     "c6": 26
@@ -5001,13 +4997,13 @@
    {
     "t": 1798698995031,
     "c6": 16
+   },
+   {
+    "t": 1798701696546,
+    "c6": 18
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1798095447828,
-    "c6": 28
-   },
    {
     "t": 1798098085073,
     "c6": 27
@@ -5959,6 +5955,10 @@
    {
     "t": 1798698995031,
     "c6": 21
+   },
+   {
+    "t": 1798701696546,
+    "c6": 22
    }
   ]
  }
