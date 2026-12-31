@@ -20,7 +20,8 @@
      "tp": 3573.36,
      "dealId": "00000000-7deb-a07e-04a5-00050055311e",
      "niveau": 3578.24,
-     "garanti": true
+     "garanti": true,
+     "stop": 3578.84
     },
     {
      "nom": "mur",
@@ -29,12 +30,13 @@
      "tp": 3559.19,
      "dealId": "00000000-7deb-a09b-04a5-00050055311e",
      "niveau": 3578.07,
-     "garanti": true
+     "garanti": true,
+     "stop": 3578.87
     }
    ],
    "be": false,
    "tp5": false,
-   "maxFav": 0,
+   "maxFav": 1.0159999999999854,
    "zone": {
     "type": "supply",
     "tf": "M15",
@@ -50,7 +52,8 @@
    "risque": 462.32,
    "taille": 92.46,
    "spread": 0.5,
-   "R": 5
+   "R": 5,
+   "be_partiel": true
   }
  ],
  "zones_prises": {
@@ -93,15 +96,9 @@
   "M15|3580.61|3594.09": 1798734906579
  },
  "derniere_entree": 1798734906579,
- "derniere_bougie": 1798734840000,
+ "derniere_bougie": 1798735200000,
  "annonce_demarrage": 1797270835903,
  "diag": [
-  {
-   "t": 1797871020000,
-   "sens": "ACHAT",
-   "e": 3627.12,
-   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (2 unité(s) de temps)"
-  },
   {
    "t": 1797871200000,
    "sens": "VENTE",
@@ -14800,6 +14797,30 @@
    "t": 1798734720000,
    "sens": "ACHAT",
    "e": 3580.79,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (2 unité(s) de temps)"
+  },
+  {
+   "t": 1798734900000,
+   "sens": "VENTE",
+   "e": 3576.91,
+   "raison": "zone déjà jouée"
+  },
+  {
+   "t": 1798734960000,
+   "sens": "VENTE",
+   "e": 3574.03,
+   "raison": "zone déjà jouée"
+  },
+  {
+   "t": 1798735020000,
+   "sens": "VENTE",
+   "e": 3574.21,
+   "raison": "zone déjà jouée"
+  },
+  {
+   "t": 1798735080000,
+   "sens": "ACHAT",
+   "e": 3575.16,
    "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (2 unité(s) de temps)"
   }
  ],
