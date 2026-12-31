@@ -1,9 +1,9 @@
 {
- "le": 1798695923682,
+ "le": 1798696224273,
  "fenetre": "session asiatique",
  "setups": true,
  "actifs": {
-  "XAUUSD": "aucune demand touchée ; setup vente écarté par les règles apprises : pas de : Zone dans l'OTE Fibonacci 61,8–78,6 %",
+  "XAUUSD": "demand H1 touchée, CHoCH M5 pas encore validé ; setup vente écarté par les règles apprises : pas de : Zone dans l'OTE Fibonacci 61,8–78,6 %",
   "EURUSD": "setup vente 3/5 non envoyé (minimum 4/5) : tendance alignée, biais macro",
   "GER40": "aucune demand touchée ; aucune supply touchée",
   "BTCUSD": "CHoCH M5 trop ancien (plus de 30 min) ; supply H1 touchée, CHoCH M5 pas encore validé",
@@ -23,7 +23,7 @@
   },
   "EURUSD": {
    "source": "Alpine (recalées sur Capital.com)",
-   "ecart": 0
+   "ecart": 0.00001
   },
   "GER40": {
    "source": "Capital.com",
