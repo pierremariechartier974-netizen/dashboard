@@ -8700,7 +8700,7 @@
   "t": 1798712498316,
   "type": "ZONE",
   "statut": "ouvert",
-  "etapes": 0,
+  "etapes": 1,
   "source": "ordre limite (bord de zone)",
   "limite": true,
   "symbole": "EURUSD",
@@ -8786,7 +8786,8 @@
     "tf": "H1"
    }
   ],
-  "stop_courant": 1.06092
+  "stop_courant": 1.05992,
+  "nouveau_stop": 1.05992
  },
  {
   "cle": "EURUSD|-1|1.05952",
