@@ -20,7 +20,9 @@
      "tp": 3560.29,
      "dealId": "00000000-7de9-26f5-04a5-00050055311e",
      "niveau": 3565.29,
-     "garanti": true
+     "garanti": true,
+     "ferme": 1798706373942,
+     "prix_sortie": 3559.99
     },
     {
      "nom": "5R",
@@ -29,12 +31,13 @@
      "tp": 3545.29,
      "dealId": "00000000-7de9-270a-04a5-00050055311e",
      "niveau": 3565.27,
-     "garanti": true
+     "garanti": true,
+     "stop": 3564.49
     }
    ],
    "be": false,
    "tp5": false,
-   "maxFav": 0,
+   "maxFav": 1.0600000000000365,
    "zone": {
     "type": "supply",
     "tf": "M15",
@@ -50,7 +53,8 @@
    "risque": 465.84,
    "taille": 93.16,
    "spread": 0.5,
-   "R": 5
+   "R": 5,
+   "be_partiel": true
   }
  ],
  "zones_prises": {
@@ -91,27 +95,9 @@
   "M15|3568.28|3572.19": 1798706111952
  },
  "derniere_entree": 1798706111952,
- "derniere_bougie": 1798706040000,
+ "derniere_bougie": 1798706280000,
  "annonce_demarrage": 1797270835903,
  "diag": [
-  {
-   "t": 1797841860000,
-   "sens": "VENTE",
-   "e": 3643.03,
-   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (1 unité(s) de temps)"
-  },
-  {
-   "t": 1797842100000,
-   "sens": "VENTE",
-   "e": 3642.36,
-   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (1 unité(s) de temps)"
-  },
-  {
-   "t": 1797842220000,
-   "sens": "VENTE",
-   "e": 3640.95,
-   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (1 unité(s) de temps)"
-  },
   {
    "t": 1797842460000,
    "sens": "VENTE",
@@ -14709,6 +14695,30 @@
    "sens": "ACHAT",
    "e": 3567.14,
    "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (2 unité(s) de temps)"
+  },
+  {
+   "t": 1798706100000,
+   "sens": "VENTE",
+   "e": 3565.48,
+   "raison": "zone déjà jouée"
+  },
+  {
+   "t": 1798706160000,
+   "sens": "VENTE",
+   "e": 3563.44,
+   "raison": "zone déjà jouée"
+  },
+  {
+   "t": 1798706220000,
+   "sens": "VENTE",
+   "e": 3563,
+   "raison": "zone déjà jouée"
+  },
+  {
+   "t": 1798706280000,
+   "sens": "VENTE",
+   "e": 3561.78,
+   "raison": "zone déjà jouée"
   }
  ],
  "alertes": [
