@@ -1,43 +1,8 @@
 {
- "le": 1798749990357,
+ "le": 1798752689281,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
-   "niveau": "normal",
-   "pic_couverture": 1.28,
-   "reference": "7 j",
-   "titres_6h": 19,
-   "titres_24h": 93,
-   "escalade": 31,
-   "apaisement": 0,
-   "ton": 0.52,
-   "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Two Indian seafarers missing after oil tanker attacked in Strait of Hormuz - Dailyhunt",
-     "source": "Dailyhunt",
-     "date": "Thu, 31 Dec 2026 20:45:39 GMT"
-    },
-    {
-     "titre": "How oil stayed below $100 despite two wars - The $240bn plan to reduce reliance on Hormuz - ProtoThema English",
-     "source": "ProtoThema English",
-     "date": "Thu, 31 Dec 2026 20:30:09 GMT"
-    },
-    {
-     "titre": "Stocks Fall as Oil, Treasury Yields Jump on Prospect of Attack on Iran - WSJ",
-     "source": "WSJ",
-     "date": "Thu, 31 Dec 2026 20:09:00 GMT"
-    },
-    {
-     "titre": "Iran navy says two more oil tankers explode in Strait of Hormuz - İlke Haber Ajansı",
-     "source": "İlke Haber Ajansı",
-     "date": "Thu, 31 Dec 2026 19:53:34 GMT"
-    }
-   ],
-   "source": "Google News"
-  },
-  "XAUUSD": {
-   "nom": "Or",
    "niveau": "normal",
    "pic_couverture": 0.0,
    "reference": "7 j",
@@ -50,18 +15,58 @@
    "titres": [],
    "source": "Google News"
   },
+  "XAUUSD": {
+   "nom": "Or",
+   "niveau": "normal",
+   "pic_couverture": 0.88,
+   "reference": "7 j",
+   "titres_6h": 10,
+   "titres_24h": 36,
+   "escalade": 16,
+   "apaisement": 0,
+   "ton": 0.76,
+   "sens_probable": 0,
+   "titres": [
+    {
+     "titre": "Gold set for worst year since 2013 as the Iran war, rate hikes bite - The Star",
+     "source": "The Star",
+     "date": "Thu, 31 Dec 2026 21:04:48 GMT"
+    },
+    {
+     "titre": "Space, Nuclear Giant Triples In 2026 - Business Today",
+     "source": "Business Today",
+     "date": "Thu, 31 Dec 2026 18:18:49 GMT"
+    },
+    {
+     "titre": "U.S. copper tariffs ignite fresh inflation fears, creating another headwind for gold in 2027 - Kitco",
+     "source": "Kitco",
+     "date": "Thu, 31 Dec 2026 18:17:22 GMT"
+    },
+    {
+     "titre": "Investors Flag War, Hacks and AI as Top Geopolitical Risks for 2027 - PrimeXBT",
+     "source": "PrimeXBT",
+     "date": "Thu, 31 Dec 2026 18:02:12 GMT"
+    }
+   ],
+   "source": "Google News"
+  },
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.23,
+   "pic_couverture": 1.11,
    "reference": "7 j",
-   "titres_6h": 43,
+   "titres_6h": 39,
    "titres_24h": 84,
-   "escalade": 30,
+   "escalade": 29,
    "apaisement": 40,
-   "ton": -0.14,
+   "ton": -0.15,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Putin says Russia will prevail in Ukraine war in New Year address - Modern Ghana",
+     "source": "Modern Ghana",
+     "date": "Thu, 31 Dec 2026 20:40:00 GMT"
+    },
     {
      "titre": "Who benefits most from the holiday ceasefires between Russia and Ukraine? - RFI",
      "source": "RFI",
@@ -76,11 +81,6 @@
      "titre": "Ukraine war: Is there any hope for peace in 2027? | DW News - Modern Ghana",
      "source": "Modern Ghana",
      "date": "Thu, 31 Dec 2026 20:20:00 GMT"
-    },
-    {
-     "titre": "Russia, Ukraine trade ceasefire violation accusations - Washington Times",
-     "source": "Washington Times",
-     "date": "Thu, 31 Dec 2026 20:13:38 GMT"
     }
    ],
    "source": "Google News"
@@ -88,15 +88,25 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 1.61,
+   "pic_couverture": 1.62,
    "reference": "7 j",
    "titres_6h": 18,
    "titres_24h": 50,
-   "escalade": 14,
-   "apaisement": 3,
-   "ton": 0.39,
+   "escalade": 12,
+   "apaisement": 2,
+   "ton": 0.34,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Iran War Drives Oil and Fuel Prices Higher in 2026 - bsinews.id",
+     "source": "bsinews.id",
+     "date": "Thu, 31 Dec 2026 21:23:00 GMT"
+    },
+    {
+     "titre": "Oil Crisis Drives Volatile US Fuel Prices Through 2026 - Peradaban.id",
+     "source": "Peradaban.id",
+     "date": "Thu, 31 Dec 2026 21:22:00 GMT"
+    },
     {
      "titre": "How oil stayed below $100 despite two wars - The $240bn plan to reduce reliance on Hormuz - ProtoThema English",
      "source": "ProtoThema English",
@@ -106,16 +116,6 @@
      "titre": "Trump Wants to Topple Iran Regime, Aides Warn of Crisis: Israeli TV - ClashReport",
      "source": "ClashReport",
      "date": "Thu, 31 Dec 2026 19:29:00 GMT"
-    },
-    {
-     "titre": "2026 Recap: A look back at the year’s key events - The Informant247",
-     "source": "The Informant247",
-     "date": "Thu, 31 Dec 2026 19:20:02 GMT"
-    },
-    {
-     "titre": "In rare move, Trump administration continues TPS legal status for Ukraine - Al Jazeera",
-     "source": "Al Jazeera",
-     "date": "Thu, 31 Dec 2026 19:18:47 GMT"
     }
    ],
    "source": "Google News"
@@ -123,34 +123,34 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.97,
+   "pic_couverture": 0.93,
    "reference": "7 j",
-   "titres_6h": 20,
+   "titres_6h": 19,
    "titres_24h": 97,
-   "escalade": 11,
+   "escalade": 12,
    "apaisement": 0,
-   "ton": 0.22,
+   "ton": 0.24,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "South Korea's proposed law would bring crypto services under regulation - Chosunbiz",
+     "source": "Chosunbiz",
+     "date": "Thu, 31 Dec 2026 21:00:00 GMT"
+    },
+    {
+     "titre": "Claude Predicts How Much Bitcoin Could Gain in the Next Halving Cycle - 24/7 Wall St.",
+     "source": "24/7 Wall St.",
+     "date": "Thu, 31 Dec 2026 20:56:00 GMT"
+    },
+    {
+     "titre": "The Biggest Crypto Heists of 2026, Led by Binance's Record $6.3B Loss - Bitcoin News",
+     "source": "Bitcoin News",
+     "date": "Thu, 31 Dec 2026 20:00:00 GMT"
+    },
     {
      "titre": "Gemini Predicts How Much of XRP’s Lost Value It Could Recover by 2028 - 24/7 Wall St.",
      "source": "24/7 Wall St.",
      "date": "Thu, 31 Dec 2026 19:51:00 GMT"
-    },
-    {
-     "titre": "Best and worst crypto stocks of 2026: Riot Platforms bucks trend as Coinbase, Strategy and more slide - The Block",
-     "source": "The Block",
-     "date": "Thu, 31 Dec 2026 19:31:02 GMT"
-    },
-    {
-     "titre": "Crypto Hack Losses Tripled to Record $10 Billion in 2026 - PYMNTS.com",
-     "source": "PYMNTS.com",
-     "date": "Thu, 31 Dec 2026 19:09:54 GMT"
-    },
-    {
-     "titre": "CryptoQuant says bitcoin price could hit $99,000 in 2027 depending on Fed and quantum developments - The Block",
-     "source": "The Block",
-     "date": "Thu, 31 Dec 2026 19:01:38 GMT"
     }
    ],
    "source": "Google News"
@@ -158,34 +158,34 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.28,
+   "pic_couverture": 0.37,
    "reference": "7 j",
-   "titres_6h": 3,
-   "titres_24h": 46,
+   "titres_6h": 4,
+   "titres_24h": 49,
    "escalade": 17,
    "apaisement": 1,
    "ton": 0.84,
    "sens_probable": 0,
    "titres": [
     {
+     "titre": "China Sets Framework for Retaliation Against Financial Sanctions - Bloomberg",
+     "source": "Bloomberg",
+     "date": "Thu, 31 Dec 2026 21:19:08 GMT"
+    },
+    {
+     "titre": "Trump signs two key bills targeting China, as Beijing condemns move - South China Morning Post",
+     "source": "South China Morning Post",
+     "date": "Thu, 31 Dec 2026 20:39:45 GMT"
+    },
+    {
+     "titre": "Given No Choice by Trump – Canada Embraces Asia to Save Auto Heartland Squeezed by U.S. Tariffs - EnergyNow.com",
+     "source": "EnergyNow.com",
+     "date": "Thu, 31 Dec 2026 17:54:54 GMT"
+    },
+    {
      "titre": "Chile vows to raise concerns with US over Trump’s copper tariffs - Mining.com",
      "source": "Mining.com",
      "date": "Thu, 31 Dec 2026 15:52:30 GMT"
-    },
-    {
-     "titre": "China Concludes Investigations Into US Trade Practices - WWD",
-     "source": "WWD",
-     "date": "Thu, 31 Dec 2026 15:01:41 GMT"
-    },
-    {
-     "titre": "‘Immediate squeeze’: why China is exposed to the impact of new US copper tariffs - South China Morning Post",
-     "source": "South China Morning Post",
-     "date": "Thu, 31 Dec 2026 15:00:11 GMT"
-    },
-    {
-     "titre": "Is the China-US Trade War About to Restart? - The Diplomat – Asia-Pacific Current Affairs Magazine",
-     "source": "The Diplomat – Asia-Pacific Current Affairs Magazine",
-     "date": "Thu, 31 Dec 2026 14:43:22 GMT"
     }
    ],
    "source": "Google News"
@@ -193,14 +193,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1798145479803,
-    "c6": 19
-   },
-   {
-    "t": 1798147593869,
-    "c6": 22
-   },
    {
     "t": 1798150270119,
     "c6": 17
@@ -1148,17 +1140,13 @@
    {
     "t": 1798749990357,
     "c6": 19
+   },
+   {
+    "t": 1798752689281,
+    "c6": 0
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1798145479803,
-    "c6": 13
-   },
-   {
-    "t": 1798147593869,
-    "c6": 11
-   },
    {
     "t": 1798150270119,
     "c6": 12
@@ -2106,17 +2094,13 @@
    {
     "t": 1798749990357,
     "c6": 0
+   },
+   {
+    "t": 1798752689281,
+    "c6": 10
    }
   ],
   "EURUSD": [
-   {
-    "t": 1798145479803,
-    "c6": 39
-   },
-   {
-    "t": 1798147593869,
-    "c6": 31
-   },
    {
     "t": 1798150270119,
     "c6": 29
@@ -3064,17 +3048,13 @@
    {
     "t": 1798749990357,
     "c6": 43
+   },
+   {
+    "t": 1798752689281,
+    "c6": 39
    }
   ],
   "GER40": [
-   {
-    "t": 1798145479803,
-    "c6": 19
-   },
-   {
-    "t": 1798147593869,
-    "c6": 19
-   },
    {
     "t": 1798150270119,
     "c6": 16
@@ -4022,17 +4002,13 @@
    {
     "t": 1798749990357,
     "c6": 18
+   },
+   {
+    "t": 1798752689281,
+    "c6": 18
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1798145479803,
-    "c6": 34
-   },
-   {
-    "t": 1798147593869,
-    "c6": 28
-   },
    {
     "t": 1798150270119,
     "c6": 27
@@ -4980,17 +4956,13 @@
    {
     "t": 1798749990357,
     "c6": 20
+   },
+   {
+    "t": 1798752689281,
+    "c6": 19
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1798145479803,
-    "c6": 19
-   },
-   {
-    "t": 1798147593869,
-    "c6": 18
-   },
    {
     "t": 1798150270119,
     "c6": 0
@@ -5938,6 +5910,10 @@
    {
     "t": 1798749990357,
     "c6": 3
+   },
+   {
+    "t": 1798752689281,
+    "c6": 4
    }
   ]
  }
