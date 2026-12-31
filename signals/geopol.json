@@ -1,30 +1,51 @@
 {
- "le": 1798757462153,
+ "le": 1798759888105,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 0.53,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
+   "titres_6h": 8,
+   "titres_24h": 84,
+   "escalade": 18,
    "apaisement": 0,
-   "ton": 0.0,
+   "ton": 0.53,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Two Indian Seafarers Missing After Oil Tanker Attacked In Strait Of Hormuz - ETV Bharat",
+     "source": "ETV Bharat",
+     "date": "Thu, 31 Dec 2026 21:28:52 GMT"
+    },
+    {
+     "titre": "Oil prices surge over 5% on report US may strike Iran again - China Labour Bulletin",
+     "source": "China Labour Bulletin",
+     "date": "Thu, 31 Dec 2026 20:24:36 GMT"
+    },
+    {
+     "titre": "Stocks Fall as Oil, Treasury Yields Jump on Prospect of Attack on Iran - WSJ",
+     "source": "WSJ",
+     "date": "Thu, 31 Dec 2026 20:09:00 GMT"
+    },
+    {
+     "titre": "Iran navy says two more oil tankers explode in Strait of Hormuz - İlke Haber Ajansı",
+     "source": "İlke Haber Ajansı",
+     "date": "Thu, 31 Dec 2026 19:53:34 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.62,
+   "pic_couverture": 0.53,
    "reference": "7 j",
-   "titres_6h": 7,
+   "titres_6h": 6,
    "titres_24h": 37,
-   "escalade": 15,
+   "escalade": 14,
    "apaisement": 0,
-   "ton": 0.79,
+   "ton": 0.78,
    "sens_probable": 0,
    "titres": [
     {
@@ -53,15 +74,20 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.02,
+   "pic_couverture": 0.86,
    "reference": "7 j",
-   "titres_6h": 36,
-   "titres_24h": 83,
-   "escalade": 30,
+   "titres_6h": 30,
+   "titres_24h": 85,
+   "escalade": 29,
    "apaisement": 35,
-   "ton": -0.08,
+   "ton": -0.1,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "‘Feel the silence,’ Zelensky urges Ukrainians, as ceasefire with Russia largely holds - AppleValleyNewsNow.com",
+     "source": "AppleValleyNewsNow.com",
+     "date": "Thu, 31 Dec 2026 23:16:55 GMT"
+    },
     {
      "titre": "Ukraine hails 2026 as the year it regained more territory from Russia than war's previous 3 years combined - New York Post",
      "source": "New York Post",
@@ -76,11 +102,6 @@
      "titre": "Peace “Through Diplomacy” or “Through Strength”: Zelenskyy’s New Year’s Address - UNITED24 Media",
      "source": "UNITED24 Media",
      "date": "Thu, 31 Dec 2026 22:03:47 GMT"
-    },
-    {
-     "titre": "The 13 Hottest Ukraine War Stories Of 2026 - Trench Art | David Axe",
-     "source": "Trench Art | David Axe",
-     "date": "Thu, 31 Dec 2026 21:46:34 GMT"
     }
    ],
    "source": "Google News"
@@ -88,48 +109,27 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 1.08,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 12,
-   "titres_24h": 48,
-   "escalade": 8,
-   "apaisement": 1,
-   "ton": 0.25,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Matt Towery’s 2027 predictions: AI crisis, summer interest rate cut and growing risks in Ukraine - FOX 13 Tampa Bay",
-     "source": "FOX 13 Tampa Bay",
-     "date": "Thu, 31 Dec 2026 22:16:34 GMT"
-    },
-    {
-     "titre": "Oil Crisis Drives Volatile US Fuel Prices Through 2026 - Peradaban.id",
-     "source": "Peradaban.id",
-     "date": "Thu, 31 Dec 2026 21:22:00 GMT"
-    },
-    {
-     "titre": "How oil stayed below $100 despite two wars - The $240bn plan to reduce reliance on Hormuz - ProtoThema English",
-     "source": "ProtoThema English",
-     "date": "Thu, 31 Dec 2026 20:30:09 GMT"
-    },
-    {
-     "titre": "Trump Wants to Topple Iran Regime, Aides Warn of Crisis: Israeli TV - ClashReport",
-     "source": "ClashReport",
-     "date": "Thu, 31 Dec 2026 19:29:00 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.83,
+   "pic_couverture": 0.78,
    "reference": "7 j",
-   "titres_6h": 17,
+   "titres_6h": 16,
    "titres_24h": 97,
    "escalade": 13,
    "apaisement": 0,
-   "ton": 0.25,
+   "ton": 0.27,
    "sens_probable": 0,
    "titres": [
     {
@@ -158,45 +158,20 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.74,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 8,
-   "titres_24h": 54,
-   "escalade": 16,
-   "apaisement": 2,
-   "ton": 0.7,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Trade agreements are gifts that keep on giving: thousands of tariffs fall for Australian exporters - Minister for Trade and Tourism",
-     "source": "Minister for Trade and Tourism",
-     "date": "Thu, 31 Dec 2026 22:44:54 GMT"
-    },
-    {
-     "titre": "China revises trade measures against Canada following exemptions for aluminium and steel products - AL Circle",
-     "source": "AL Circle",
-     "date": "Thu, 31 Dec 2026 22:20:00 GMT"
-    },
-    {
-     "titre": "Trump signs law targeting forced organ harvesting in China - Christian Post",
-     "source": "Christian Post",
-     "date": "Thu, 31 Dec 2026 21:43:00 GMT"
-    },
-    {
-     "titre": "China approves powers to counter foreign financial sanctions - Traders Union",
-     "source": "Traders Union",
-     "date": "Thu, 31 Dec 2026 21:41:41 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   }
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1798152972641,
-    "c6": 13
-   },
    {
     "t": 1798155752145,
     "c6": 14
@@ -1148,13 +1123,13 @@
    {
     "t": 1798757462153,
     "c6": 0
+   },
+   {
+    "t": 1798759888105,
+    "c6": 8
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1798152972641,
-    "c6": 10
-   },
    {
     "t": 1798155752145,
     "c6": 10
@@ -2106,13 +2081,13 @@
    {
     "t": 1798757462153,
     "c6": 7
+   },
+   {
+    "t": 1798759888105,
+    "c6": 6
    }
   ],
   "EURUSD": [
-   {
-    "t": 1798152972641,
-    "c6": 31
-   },
    {
     "t": 1798155752145,
     "c6": 28
@@ -3064,13 +3039,13 @@
    {
     "t": 1798757462153,
     "c6": 36
+   },
+   {
+    "t": 1798759888105,
+    "c6": 30
    }
   ],
   "GER40": [
-   {
-    "t": 1798152972641,
-    "c6": 12
-   },
    {
     "t": 1798155752145,
     "c6": 11
@@ -4022,13 +3997,13 @@
    {
     "t": 1798757462153,
     "c6": 12
+   },
+   {
+    "t": 1798759888105,
+    "c6": 0
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1798152972641,
-    "c6": 28
-   },
    {
     "t": 1798155752145,
     "c6": 26
@@ -4980,13 +4955,13 @@
    {
     "t": 1798757462153,
     "c6": 17
+   },
+   {
+    "t": 1798759888105,
+    "c6": 16
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1798152972641,
-    "c6": 18
-   },
    {
     "t": 1798155752145,
     "c6": 19
@@ -5938,6 +5913,10 @@
    {
     "t": 1798757462153,
     "c6": 8
+   },
+   {
+    "t": 1798759888105,
+    "c6": 0
    }
   ]
  }
