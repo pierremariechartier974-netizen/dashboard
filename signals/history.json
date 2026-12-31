@@ -8705,8 +8705,8 @@
   "cle": "EURUSD|-1|1.05952",
   "t": 1798712498316,
   "type": "ZONE",
-  "statut": "ouvert",
-  "etapes": 2,
+  "statut": "clos",
+  "etapes": 3,
   "source": "ordre limite (bord de zone)",
   "limite": true,
   "symbole": "EURUSD",
@@ -8794,7 +8794,10 @@
   ],
   "stop_courant": 1.0589199999999999,
   "nouveau_stop": 1.0589199999999999,
-  "tp1_annonce": true
+  "tp1_annonce": true,
+  "issue": "dernière cible atteinte (cible)",
+  "r": 2.6,
+  "clos_le": 1798727424795
  },
  {
   "cle": "EURUSD|-1|1.05952",
