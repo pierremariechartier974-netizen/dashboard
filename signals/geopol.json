@@ -1,14 +1,14 @@
 {
- "le": 1798674703986,
+ "le": 1798677385827,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.73,
+   "pic_couverture": 0.67,
    "reference": "7 j",
-   "titres_6h": 11,
-   "titres_24h": 77,
-   "escalade": 13,
+   "titres_6h": 10,
+   "titres_24h": 74,
+   "escalade": 12,
    "apaisement": 0,
    "ton": 0.36,
    "sens_probable": 0,
@@ -39,15 +39,25 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.53,
+   "pic_couverture": 0.44,
    "reference": "7 j",
-   "titres_6h": 6,
-   "titres_24h": 52,
-   "escalade": 10,
+   "titres_6h": 5,
+   "titres_24h": 53,
+   "escalade": 11,
    "apaisement": 3,
-   "ton": 0.32,
+   "ton": 0.35,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Gold set for worst year since 2013 amid war, rate hikes - Crypto Briefing",
+     "source": "Crypto Briefing",
+     "date": "Thu, 31 Dec 2026 00:34:25 GMT"
+    },
+    {
+     "titre": "Gold Set for Worst Year Since 2013 as War and Rate Hikes Bite - Bloomberg",
+     "source": "Bloomberg",
+     "date": "Thu, 31 Dec 2026 00:22:00 GMT"
+    },
     {
      "titre": "North Platte Canteen volunteers to receive Congressional Gold Medal - Southeast News Channel Nebraska",
      "source": "Southeast News Channel Nebraska",
@@ -57,16 +67,6 @@
      "titre": "Fennell group eyes $69 million for Nunavut gold hunt - Mining.com",
      "source": "Mining.com",
      "date": "Wed, 30 Dec 2026 21:36:12 GMT"
-    },
-    {
-     "titre": "Wall Street Expects Gold, Silver To Recover After Crashing To Multi-Year Lows — Why Fed Rate Hike Breather Could Be The Key - TradingView",
-     "source": "TradingView",
-     "date": "Wed, 30 Dec 2026 19:19:39 GMT"
-    },
-    {
-     "titre": "The Balance Sheet of Sudan’s War: Ethiopia Seeks Peace, Cairo Extracts Leverage - The Times of Israel",
-     "source": "The Times of Israel",
-     "date": "Wed, 30 Dec 2026 18:34:00 GMT"
     }
    ],
    "source": "Google News"
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.01,
+   "pic_couverture": 1.06,
    "reference": "7 j",
-   "titres_6h": 36,
-   "titres_24h": 83,
+   "titres_6h": 38,
+   "titres_24h": 85,
    "escalade": 44,
-   "apaisement": 37,
-   "ton": 0.1,
+   "apaisement": 36,
+   "ton": 0.11,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "18 killed in Ukrainian attack on town of Lgov in Russia's Kursk region - Anadolu Ajansı",
+     "source": "Anadolu Ajansı",
+     "date": "Thu, 31 Dec 2026 00:13:57 GMT"
+    },
+    {
+     "titre": "Trump meets with advisers on war with Iran's future, days after attacking Cuba - CBS News",
+     "source": "CBS News",
+     "date": "Thu, 31 Dec 2026 00:05:00 GMT"
+    },
+    {
+     "titre": "News Wrap: Ukraine, Russia swap prisoners ahead of ceasefire - Thirteen.org",
+     "source": "Thirteen.org",
+     "date": "Wed, 30 Dec 2026 23:54:22 GMT"
+    },
     {
      "titre": "New Year ceasefire between Russia and Ukraine begins after deadly strikes - Canadian Affairs",
      "source": "Canadian Affairs",
      "date": "Wed, 30 Dec 2026 23:39:28 GMT"
-    },
-    {
-     "titre": "Russia, Ukraine exchange 700 prisoners of war in US-brokered deal - cbs19.tv",
-     "source": "cbs19.tv",
-     "date": "Wed, 30 Dec 2026 23:15:50 GMT"
-    },
-    {
-     "titre": "Putin wants to end Russia-Ukraine war, says Trump, announces major prisoner swap | The Daily Guardian - newspaper - Magzter",
-     "source": "Magzter",
-     "date": "Wed, 30 Dec 2026 23:13:04 GMT"
-    },
-    {
-     "titre": "Ukraine News Today: Breaking Updates & Live Coverage - December 31, 2026 from Kyiv Post - Kyiv Post",
-     "source": "Kyiv Post",
-     "date": "Wed, 30 Dec 2026 23:03:38 GMT"
     }
    ],
    "source": "Google News"
@@ -109,13 +109,13 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.78,
+   "pic_couverture": 0.69,
    "reference": "7 j",
-   "titres_6h": 9,
+   "titres_6h": 8,
    "titres_24h": 55,
    "escalade": 13,
-   "apaisement": 3,
-   "ton": 0.3,
+   "apaisement": 5,
+   "ton": 0.24,
    "sens_probable": 0,
    "titres": [
     {
@@ -124,19 +124,19 @@
      "date": "Wed, 30 Dec 2026 22:57:39 GMT"
     },
     {
-     "titre": "Germany secured defense plan before far-right AfD came to power — Anadolu Agency - UA.NEWS",
-     "source": "UA.NEWS",
-     "date": "Wed, 30 Dec 2026 20:54:33 GMT"
+     "titre": "Russia, Ukraine exchange 700 prisoners of war ahead of New Year ceasefire | World News - Hindustan Times",
+     "source": "Hindustan Times",
+     "date": "Wed, 30 Dec 2026 21:47:10 GMT"
+    },
+    {
+     "titre": "Russia-Ukraine New Year's ceasefire takes effect - Breakingthenews.net",
+     "source": "Breakingthenews.net",
+     "date": "Wed, 30 Dec 2026 21:07:00 GMT"
     },
     {
      "titre": "Kenya’s diplomatic silence leaves citizens captured in Russia’s war stranded in Ukraine - The Eastleigh Voice",
      "source": "The Eastleigh Voice",
      "date": "Wed, 30 Dec 2026 20:34:23 GMT"
-    },
-    {
-     "titre": "Germany moved secret defense plan before far-right AfD took power in Saxony: Report - Anadolu Ajansı",
-     "source": "Anadolu Ajansı",
-     "date": "Wed, 30 Dec 2026 20:23:41 GMT"
     }
    ],
    "source": "Google News"
@@ -144,34 +144,34 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.25,
+   "pic_couverture": 1.2,
    "reference": "7 j",
-   "titres_6h": 27,
+   "titres_6h": 26,
    "titres_24h": 99,
-   "escalade": 17,
+   "escalade": 19,
    "apaisement": 0,
-   "ton": 0.27,
+   "ton": 0.31,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Ethereum ETF outflows fell 85% in December but BlackRock accounted for the entire improvement - CryptoSlate",
-     "source": "CryptoSlate",
-     "date": "Wed, 30 Dec 2026 22:50:11 GMT"
+     "titre": "Bittensor co-founder pledges repayments after $39 million hack - grafa.com",
+     "source": "grafa.com",
+     "date": "Thu, 31 Dec 2026 00:35:11 GMT"
     },
     {
-     "titre": "Crypto Market Today, Dec. 30: Bitcoin Holds Above $48,000 as the Fed Signals More Pain Ahead - Nasdaq",
-     "source": "Nasdaq",
-     "date": "Wed, 30 Dec 2026 22:37:00 GMT"
+     "titre": "Trump signs federal ban on prediction market death bets - grafa.com",
+     "source": "grafa.com",
+     "date": "Thu, 31 Dec 2026 00:07:09 GMT"
     },
     {
-     "titre": "Crypto's 2027 outlook: Bitcoin's recovery, quantum security and a $600 billion stablecoin market - The Block",
-     "source": "The Block",
-     "date": "Wed, 30 Dec 2026 22:31:02 GMT"
+     "titre": "Coinbase’s 2026 Highlights: Stock Trading, 700 Job Cuts, and a $719M Profit Rebound - Bitcoin News",
+     "source": "Bitcoin News",
+     "date": "Wed, 30 Dec 2026 23:56:14 GMT"
     },
     {
-     "titre": "Major crypto ETF issuer is closing most of its U.S. funds - Yahoo Finance",
-     "source": "Yahoo Finance",
-     "date": "Wed, 30 Dec 2026 22:13:12 GMT"
+     "titre": "How Israel Seizes Crypto Wallets Linked To Terror Financing - Howl.Link",
+     "source": "Howl.Link",
+     "date": "Wed, 30 Dec 2026 23:35:00 GMT"
     }
    ],
    "source": "Google News"
@@ -183,15 +183,20 @@
    "reference": "7 j",
    "titres_6h": 8,
    "titres_24h": 60,
-   "escalade": 17,
+   "escalade": 18,
    "apaisement": 3,
-   "ton": 0.67,
+   "ton": 0.65,
    "sens_probable": 0,
    "titres": [
     {
      "titre": "US-China Chip War: Beijing Bets on Self-Reliance to Beat New Ban - Times Now",
      "source": "Times Now",
      "date": "Wed, 30 Dec 2026 23:01:28 GMT"
+    },
+    {
+     "titre": "Gold heads for worst year in more than a decade as rate hike fears mount - Proactive Investors Australia",
+     "source": "Proactive Investors Australia",
+     "date": "Wed, 30 Dec 2026 22:11:00 GMT"
     },
     {
      "titre": "China tariff cuts offer fresh export opportunities for India's chemical sector from January 2027 - ET Chemicals",
@@ -202,11 +207,6 @@
      "titre": "Trump Signs Bill to Protect Falun Gong, Sanction Beijing’s Forced Organ Harvesting - NTD News",
      "source": "NTD News",
      "date": "Wed, 30 Dec 2026 21:12:51 GMT"
-    },
-    {
-     "titre": "Looking back: The lasting effects of Trump's tariff war with China - NPR",
-     "source": "NPR",
-     "date": "Wed, 30 Dec 2026 20:30:00 GMT"
     }
    ],
    "source": "Google News"
@@ -214,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1798071077893,
-    "c6": 21
-   },
    {
     "t": 1798073774013,
     "c6": 22
@@ -1169,13 +1165,13 @@
    {
     "t": 1798674703986,
     "c6": 11
+   },
+   {
+    "t": 1798677385827,
+    "c6": 10
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1798071077893,
-    "c6": 7
-   },
    {
     "t": 1798073774013,
     "c6": 6
@@ -2127,13 +2123,13 @@
    {
     "t": 1798674703986,
     "c6": 6
+   },
+   {
+    "t": 1798677385827,
+    "c6": 5
    }
   ],
   "EURUSD": [
-   {
-    "t": 1798071077893,
-    "c6": 43
-   },
    {
     "t": 1798073774013,
     "c6": 45
@@ -3085,13 +3081,13 @@
    {
     "t": 1798674703986,
     "c6": 36
+   },
+   {
+    "t": 1798677385827,
+    "c6": 38
    }
   ],
   "GER40": [
-   {
-    "t": 1798071077893,
-    "c6": 10
-   },
    {
     "t": 1798073774013,
     "c6": 7
@@ -4043,13 +4039,13 @@
    {
     "t": 1798674703986,
     "c6": 9
+   },
+   {
+    "t": 1798677385827,
+    "c6": 8
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1798071077893,
-    "c6": 32
-   },
    {
     "t": 1798073774013,
     "c6": 31
@@ -5001,13 +4997,13 @@
    {
     "t": 1798674703986,
     "c6": 27
+   },
+   {
+    "t": 1798677385827,
+    "c6": 26
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1798071077893,
-    "c6": 39
-   },
    {
     "t": 1798073774013,
     "c6": 43
@@ -5958,6 +5954,10 @@
    },
    {
     "t": 1798674703986,
+    "c6": 8
+   },
+   {
+    "t": 1798677385827,
     "c6": 8
    }
   ]
