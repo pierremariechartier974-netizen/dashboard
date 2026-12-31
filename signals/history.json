@@ -8946,7 +8946,7 @@
    "m5": true
   },
   "statut": "ouvert",
-  "etapes": 1,
+  "etapes": 2,
   "stop_initial": 1.06066,
   "tp1_pris": true,
   "tp2_pris": false,
@@ -8957,10 +8957,10 @@
     "tf": "H1"
    }
   ],
-  "stop_courant": 1.05903,
+  "stop_courant": 1.0574,
   "kz_be_t": 1798725624054,
   "tp1_annonce": true,
-  "nouveau_stop": 1.05903
+  "nouveau_stop": 1.0574
  },
  {
   "cle": "EURUSD|-1|1.05712",
@@ -9054,10 +9054,11 @@
   ],
   "risque_facteur": 0.25,
   "stop_initial": 1.05893,
-  "tp1_pris": false,
+  "tp1_pris": true,
   "tp2_pris": false,
   "zones_opp": [],
   "stop_courant": 1.05751,
-  "nouveau_stop": 1.05751
+  "nouveau_stop": 1.05751,
+  "tp1_annonce": true
  }
 ]
