@@ -1,60 +1,144 @@
 {
- "le": 1798714290570,
+ "le": 1798717025790,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 1.72,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
+   "titres_6h": 25,
+   "titres_24h": 100,
+   "escalade": 22,
    "apaisement": 0,
-   "ton": 0.0,
+   "ton": 0.58,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Middle East Tensions: Iran strike fears send oil prices soaring - Israel National News",
+     "source": "Israel National News",
+     "date": "Thu, 31 Dec 2026 10:44:06 GMT"
+    },
+    {
+     "titre": "Europe’s New Russia Sanctions Reveal a Deeper Security Fear - Crude Oil Prices Today | OilPrice.com",
+     "source": "Crude Oil Prices Today | OilPrice.com",
+     "date": "Thu, 31 Dec 2026 10:36:51 GMT"
+    },
+    {
+     "titre": "Oil prices extend gains to over 5% as Iran reports 7 tanker fires in Strait of Hormuz - Anadolu Ajansı",
+     "source": "Anadolu Ajansı",
+     "date": "Thu, 31 Dec 2026 10:27:00 GMT"
+    },
+    {
+     "titre": "Iran Takes New Step to Counter Oil Blockade - WANA News Agency",
+     "source": "WANA News Agency",
+     "date": "Thu, 31 Dec 2026 10:08:41 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 1.41,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
+   "titres_6h": 16,
+   "titres_24h": 37,
+   "escalade": 15,
    "apaisement": 0,
-   "ton": 0.0,
+   "ton": 0.58,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Stocks: R.I.P. Santa Rally, killed by drama from Washington via copper tariffs, war, and the Fed - Fortune",
+     "source": "Fortune",
+     "date": "Thu, 31 Dec 2026 10:57:00 GMT"
+    },
+    {
+     "titre": "How US expulsion from region could weaken sanctions against Iran - Parstoday English",
+     "source": "Parstoday English",
+     "date": "Thu, 31 Dec 2026 10:08:42 GMT"
+    },
+    {
+     "titre": "What I Got Right and Wrong in 2026 - Robin J Brooks | Substack",
+     "source": "Robin J Brooks | Substack",
+     "date": "Thu, 31 Dec 2026 10:01:57 GMT"
+    },
+    {
+     "titre": "European stocks set for fourth straight annual gain - KLSE Screener",
+     "source": "KLSE Screener",
+     "date": "Thu, 31 Dec 2026 09:59:21 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 1.17,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 42,
+   "titres_24h": 86,
+   "escalade": 30,
+   "apaisement": 41,
+   "ton": -0.18,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "48-Hour Ceasefire Begins on NYE for Ukraine, Russia - Newser",
+     "source": "Newser",
+     "date": "Thu, 31 Dec 2026 11:29:00 GMT"
+    },
+    {
+     "titre": "Russia’s 2026 Federal Spending Exceeds Budget by 4.5 Trillion Rubles - ClashReport",
+     "source": "ClashReport",
+     "date": "Thu, 31 Dec 2026 11:29:00 GMT"
+    },
+    {
+     "titre": "Russia and Ukraine free hundreds more prisoners in largest swap of the war - Brussels Signal",
+     "source": "Brussels Signal",
+     "date": "Thu, 31 Dec 2026 11:18:11 GMT"
+    },
+    {
+     "titre": "Drapaty: Ukraine Reclaimed More Territory in 2026 Than in Previous 3 Years Combined - Kyiv Post",
+     "source": "Kyiv Post",
+     "date": "Thu, 31 Dec 2026 11:17:25 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 0.77,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 9,
+   "titres_24h": 55,
+   "escalade": 8,
+   "apaisement": 1,
+   "ton": 0.41,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Cuba and Russian Sabotage in Europe: ADASTRA & Militarnyi Identify Most Likely Escalations in 2027 - Мілітарний",
+     "source": "Мілітарний",
+     "date": "Thu, 31 Dec 2026 11:14:03 GMT"
+    },
+    {
+     "titre": "Russia accuses Ukraine of violating ceasefire 420 times - Breakingthenews.net",
+     "source": "Breakingthenews.net",
+     "date": "Thu, 31 Dec 2026 09:50:00 GMT"
+    },
+    {
+     "titre": "Bank of France Official Urges Economists to Test Models Against Past Policies - TOKENPOST",
+     "source": "TOKENPOST",
+     "date": "Thu, 31 Dec 2026 09:13:01 GMT"
+    },
+    {
+     "titre": "Weaponising Crude: Trump’s Venezuela oil squeeze on Cuba tests China, Russia & global norms - The Financial Express",
+     "source": "The Financial Express",
+     "date": "Thu, 31 Dec 2026 08:01:50 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "BTCUSD": {
@@ -74,24 +158,41 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 1.75,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 19,
+   "titres_24h": 51,
+   "escalade": 29,
+   "apaisement": 5,
+   "ton": 0.67,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "China Extends Tariff Suspension on Certain Canadian Imports Through 2028 - Malaysia-China Insight",
+     "source": "Malaysia-China Insight",
+     "date": "Thu, 31 Dec 2026 11:14:48 GMT"
+    },
+    {
+     "titre": "China extends tariff exemptions for some Canadian goods by two years - Report.az",
+     "source": "Report.az",
+     "date": "Thu, 31 Dec 2026 11:05:20 GMT"
+    },
+    {
+     "titre": "Reaction to US imposing import tariffs on refined copper - Bilyonaryo Business",
+     "source": "Bilyonaryo Business",
+     "date": "Thu, 31 Dec 2026 11:03:36 GMT"
+    },
+    {
+     "titre": "Facing US tariff threats, Beijing and Ottawa deepen trade truce through 2028 - South China Morning Post",
+     "source": "South China Morning Post",
+     "date": "Thu, 31 Dec 2026 11:00:10 GMT"
+    }
+   ],
    "source": "Google News"
   }
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1798112185651,
-    "c6": 22
-   },
    {
     "t": 1798114882297,
     "c6": 18
@@ -1039,13 +1140,13 @@
    {
     "t": 1798714290570,
     "c6": 0
+   },
+   {
+    "t": 1798717025790,
+    "c6": 25
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1798112185651,
-    "c6": 8
-   },
    {
     "t": 1798114882297,
     "c6": 11
@@ -1993,13 +2094,13 @@
    {
     "t": 1798714290570,
     "c6": 0
+   },
+   {
+    "t": 1798717025790,
+    "c6": 16
    }
   ],
   "EURUSD": [
-   {
-    "t": 1798112185651,
-    "c6": 55
-   },
    {
     "t": 1798114882297,
     "c6": 60
@@ -2947,13 +3048,13 @@
    {
     "t": 1798714290570,
     "c6": 0
+   },
+   {
+    "t": 1798717025790,
+    "c6": 42
    }
   ],
   "GER40": [
-   {
-    "t": 1798112185651,
-    "c6": 19
-   },
    {
     "t": 1798114882297,
     "c6": 0
@@ -3901,13 +4002,13 @@
    {
     "t": 1798714290570,
     "c6": 0
+   },
+   {
+    "t": 1798717025790,
+    "c6": 9
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1798112185651,
-    "c6": 31
-   },
    {
     "t": 1798114882297,
     "c6": 31
@@ -4855,13 +4956,13 @@
    {
     "t": 1798714290570,
     "c6": 0
+   },
+   {
+    "t": 1798717025790,
+    "c6": 0
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1798112185651,
-    "c6": 31
-   },
    {
     "t": 1798114882297,
     "c6": 32
@@ -5809,6 +5910,10 @@
    {
     "t": 1798714290570,
     "c6": 0
+   },
+   {
+    "t": 1798717025790,
+    "c6": 19
    }
   ]
  }
