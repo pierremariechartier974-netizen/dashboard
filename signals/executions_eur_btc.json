@@ -418,5 +418,32 @@
   "solde": 49324.71,
   "notes": [],
   "ferme": true
+ },
+ {
+  "cle": "EURUSD|-1|1.05952",
+  "signal_t": 1798689600000,
+  "t": 1798689624465,
+  "symbole": "EURUSD",
+  "sens": "VENTE",
+  "broker": "capital",
+  "compte": "334895517950882078",
+  "epic": "EURUSD",
+  "entree_prevue": 1.0592,
+  "prix": 1.0592,
+  "stop": 1.06063,
+  "stop_signal": 1.06063,
+  "tp": 1.05205,
+  "taille": 315800,
+  "dealId": "00000000-7e15-d5e0-04a5-c9b30055311e",
+  "dealReference": "o_677aeee6-7fae-4c46-b60e-eb8b5e32fed1",
+  "garanti": true,
+  "dealIdTP1": "00000000-7e15-d629-04a5-c9b30055311e",
+  "tailleTP1": 63100,
+  "dealIdTP2": "00000000-7e15-d60c-04a5-c9b30055311e",
+  "tailleTP2": 157900,
+  "risque": 451.59,
+  "devise": "USD",
+  "solde": 50183,
+  "notes": []
  }
 ]
