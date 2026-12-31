@@ -1,51 +1,5 @@
 {
- "ouverts": [
-  {
-   "reprise": false,
-   "id": "EURUSD|-1|1.05952|1798712424972",
-   "symbole": "EURUSD",
-   "epic": "EURUSD",
-   "sens": "VENTE",
-   "dir": -1,
-   "t": 1798712498316,
-   "e": 1.05992,
-   "sl": 1.0609199999999999,
-   "stop": 1.0598429999999999,
-   "R": 0.0009999999999998899,
-   "cibles": [
-    1.05737
-   ],
-   "k": 0,
-   "gestion": "normale",
-   "be": true,
-   "maxFav": 1.550000000000111,
-   "fin": 1798971698316,
-   "jambes": [
-    {
-     "nom": "TP1",
-     "taille": 115000,
-     "tp": 1.05792,
-     "dealId": "00000000-7dfa-2f3b-04a5-24780055311e",
-     "niveau": 1.05992,
-     "garanti": true
-    },
-    {
-     "nom": "reste",
-     "taille": 345200,
-     "tp": 1.05737,
-     "dealId": "00000000-7dfa-2f4d-04a5-24780055311e",
-     "niveau": 1.05994,
-     "garanti": true
-    }
-   ],
-   "risque": 460.22,
-   "zone": [
-    1.05952,
-    1.06054
-   ],
-   "raisons": []
-  }
- ],
+ "ouverts": [],
  "zones": {
   "EURUSD|1|1.06686|1798461325113": {
    "t": 1798461382013,
