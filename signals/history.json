@@ -8291,13 +8291,16 @@
    "m3": true,
    "m5": true
   },
-  "statut": "ouvert",
+  "statut": "clos",
   "etapes": 0,
   "stop_initial": 26456.6,
   "tp1_pris": false,
   "tp2_pris": false,
   "zones_opp": [],
-  "stop_courant": 26456.6
+  "stop_courant": 26456.6,
+  "issue": "stop",
+  "r": -1,
+  "clos_le": 1798721424557
  },
  {
   "cle": "2026-12-30|francfort|GER40",
@@ -8559,7 +8562,7 @@
   "cle": "GER40|1|26460.6",
   "t": 1798702915121,
   "type": "ZONE",
-  "statut": "ouvert",
+  "statut": "clos",
   "etapes": 0,
   "source": "ordre limite (bord de zone)",
   "limite": true,
@@ -8693,7 +8696,10 @@
     "tf": "H4"
    }
   ],
-  "stop_courant": 26457
+  "stop_courant": 26457,
+  "issue": "stop",
+  "r": -1,
+  "clos_le": 1798721424557
  },
  {
   "cle": "EURUSD|-1|1.05952",
