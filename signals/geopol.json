@@ -1,18 +1,23 @@
 {
- "le": 1798677469643,
+ "le": 1798680087177,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.67,
+   "pic_couverture": 0.6,
    "reference": "7 j",
-   "titres_6h": 10,
-   "titres_24h": 79,
+   "titres_6h": 9,
+   "titres_24h": 76,
    "escalade": 13,
-   "apaisement": 1,
-   "ton": 0.33,
+   "apaisement": 0,
+   "ton": 0.39,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Hormuz Bypass Pipelines Lift Oil Shipments to 5.5M b/d - JournalArta",
+     "source": "JournalArta",
+     "date": "Thu, 31 Dec 2026 01:01:00 GMT"
+    },
     {
      "titre": "IRGC claims 2 more oil tankers exploded after striking naval mines near Strait of Hormuz - News On AIR",
      "source": "News On AIR",
@@ -27,11 +32,6 @@
      "titre": "Oil Tanker Catches Fire East of Strait of Hormuz - WANA News Agency",
      "source": "WANA News Agency",
      "date": "Wed, 30 Dec 2026 21:04:15 GMT"
-    },
-    {
-     "titre": "Iran’s Oil Deposit Certificates Offer Limited Relief as Naval Blockade Disrupts Crude Exports - Iran News Update",
-     "source": "Iran News Update",
-     "date": "Wed, 30 Dec 2026 20:49:42 GMT"
     }
    ],
    "source": "Google News"
@@ -42,10 +42,10 @@
    "pic_couverture": 0.61,
    "reference": "7 j",
    "titres_6h": 7,
-   "titres_24h": 55,
-   "escalade": 12,
+   "titres_24h": 52,
+   "escalade": 8,
    "apaisement": 3,
-   "ton": 0.36,
+   "ton": 0.23,
    "sens_probable": 0,
    "titres": [
     {
@@ -54,19 +54,19 @@
      "date": "Thu, 31 Dec 2026 00:34:25 GMT"
     },
     {
-     "titre": "Gold Set for Worst Year Since 2013 as War and Rate Hikes Bite - Bloomberg",
-     "source": "Bloomberg",
+     "titre": "Gold Set for Worst Year Since 2013 as War and Rate Hikes Bite - Bloomberg.com",
+     "source": "Bloomberg.com",
      "date": "Thu, 31 Dec 2026 00:22:00 GMT"
     },
     {
      "titre": "Sherritt and Antilles Gold Stocks Surge Amid Potential Political Shift in Cuba - CubaHeadlines",
      "source": "CubaHeadlines",
-     "date": "Wed, 30 Dec 2026 23:04:59 GMT"
+     "date": "Wed, 30 Dec 2026 23:04:29 GMT"
     },
     {
-     "titre": "North Platte Canteen volunteers to receive Congressional Gold Medal - Southeast News Channel Nebraska",
-     "source": "Southeast News Channel Nebraska",
-     "date": "Wed, 30 Dec 2026 22:48:48 GMT"
+     "titre": "Cronulla Women vs Gold Coast Women - Women's Premiership, Round 7 | Match Centre - Fox Sports",
+     "source": "Fox Sports",
+     "date": "Wed, 30 Dec 2026 22:17:06 GMT"
     }
    ],
    "source": "Google News"
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.09,
+   "pic_couverture": 1.2,
    "reference": "7 j",
-   "titres_6h": 39,
-   "titres_24h": 85,
-   "escalade": 43,
-   "apaisement": 37,
-   "ton": 0.08,
+   "titres_6h": 43,
+   "titres_24h": 87,
+   "escalade": 45,
+   "apaisement": 40,
+   "ton": 0.07,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "18 killed in Ukrainian attack on town of Lgov in Russia's Kursk region - Anadolu Ajansı",
-     "source": "Anadolu Ajansı",
-     "date": "Thu, 31 Dec 2026 00:13:57 GMT"
+     "titre": "US-backed 48-hour ceasefire between Russia and Ukraine comes into effect - The Times of India",
+     "source": "The Times of India",
+     "date": "Thu, 31 Dec 2026 01:10:00 GMT"
     },
     {
-     "titre": "Trump meets with advisers on war with Iran's future, days after attacking Cuba - CBS News",
-     "source": "CBS News",
-     "date": "Thu, 31 Dec 2026 00:05:00 GMT"
+     "titre": "Ukraine war briefing: New Year truce begins after prisoner exchange and deadly strikes - The Guardian",
+     "source": "The Guardian",
+     "date": "Thu, 31 Dec 2026 01:08:00 GMT"
     },
     {
-     "titre": "News Wrap: Ukraine, Russia swap prisoners ahead of ceasefire - Thirteen.org",
-     "source": "Thirteen.org",
-     "date": "Wed, 30 Dec 2026 23:54:22 GMT"
+     "titre": "Editors' picks for 2026: 'The war in Ukraine has dramatically changed special forces operations' - The Strategist | ASPI's analysis and commentary site",
+     "source": "The Strategist | ASPI's analysis and commentary site",
+     "date": "Thu, 31 Dec 2026 01:04:16 GMT"
     },
     {
-     "titre": "New Year ceasefire between Russia and Ukraine begins after deadly strikes - Canadian Affairs",
-     "source": "Canadian Affairs",
-     "date": "Wed, 30 Dec 2026 23:39:28 GMT"
+     "titre": "New Year ceasefire between Russia and Ukraine begins after deadly strikes - AFP.com",
+     "source": "AFP.com",
+     "date": "Thu, 31 Dec 2026 00:50:35 GMT"
     }
    ],
    "source": "Google News"
@@ -109,24 +109,24 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.95,
+   "pic_couverture": 0.51,
    "reference": "7 j",
-   "titres_6h": 11,
-   "titres_24h": 53,
-   "escalade": 14,
-   "apaisement": 5,
-   "ton": 0.28,
+   "titres_6h": 6,
+   "titres_24h": 55,
+   "escalade": 13,
+   "apaisement": 4,
+   "ton": 0.31,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Running on empty: Malawi's fuel crisis - DW.com",
+     "source": "DW.com",
+     "date": "Wed, 30 Dec 2026 23:19:15 GMT"
+    },
     {
      "titre": "UKRAINE-CRISIS/PRISONERS-EXCHANGE - San Mateo Daily Journal",
      "source": "San Mateo Daily Journal",
      "date": "Wed, 30 Dec 2026 22:57:39 GMT"
-    },
-    {
-     "titre": "Putin and US President Trump hold 40-minute phone talks on Ukraine crisis - Dimsum Daily",
-     "source": "Dimsum Daily",
-     "date": "Wed, 30 Dec 2026 22:36:35 GMT"
     },
     {
      "titre": "Russia, Ukraine exchange 700 prisoners of war ahead of New Year ceasefire | World News - Hindustan Times",
@@ -134,9 +134,9 @@
      "date": "Wed, 30 Dec 2026 21:47:10 GMT"
     },
     {
-     "titre": "Germany secured defense plan before far-right AfD came to power — Anadolu Agency - UA.NEWS",
-     "source": "UA.NEWS",
-     "date": "Wed, 30 Dec 2026 20:54:33 GMT"
+     "titre": "Russia-Ukraine New Year's ceasefire takes effect - Breakingthenews.net",
+     "source": "Breakingthenews.net",
+     "date": "Wed, 30 Dec 2026 21:07:00 GMT"
     }
    ],
    "source": "Google News"
@@ -144,15 +144,25 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.2,
+   "pic_couverture": 1.3,
    "reference": "7 j",
-   "titres_6h": 26,
+   "titres_6h": 28,
    "titres_24h": 99,
-   "escalade": 18,
+   "escalade": 15,
    "apaisement": 0,
-   "ton": 0.29,
+   "ton": 0.25,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "India panel pushes cautious path for crypto regulation - grafa.com",
+     "source": "grafa.com",
+     "date": "Thu, 31 Dec 2026 01:19:23 GMT"
+    },
+    {
+     "titre": "3 Cryptocurrencies That Could Double Without Returning to Their 2025 Highs - 24/7 Wall St.",
+     "source": "24/7 Wall St.",
+     "date": "Thu, 31 Dec 2026 00:42:00 GMT"
+    },
     {
      "titre": "Bittensor co-founder pledges repayments after $39 million hack - grafa.com",
      "source": "grafa.com",
@@ -162,16 +172,6 @@
      "titre": "Trump signs federal ban on prediction market death bets - grafa.com",
      "source": "grafa.com",
      "date": "Thu, 31 Dec 2026 00:07:09 GMT"
-    },
-    {
-     "titre": "Coinbase’s 2026 Highlights: Stock Trading, 700 Job Cuts, and a $719M Profit Rebound - Bitcoin News",
-     "source": "Bitcoin News",
-     "date": "Wed, 30 Dec 2026 23:56:14 GMT"
-    },
-    {
-     "titre": "How Israel Seizes Crypto Wallets Linked To Terror Financing - Howl.Link",
-     "source": "Howl.Link",
-     "date": "Wed, 30 Dec 2026 23:35:00 GMT"
     }
    ],
    "source": "Google News"
@@ -179,13 +179,13 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.74,
+   "pic_couverture": 0.58,
    "reference": "7 j",
-   "titres_6h": 9,
+   "titres_6h": 7,
    "titres_24h": 60,
    "escalade": 18,
-   "apaisement": 3,
-   "ton": 0.62,
+   "apaisement": 2,
+   "ton": 0.7,
    "sens_probable": 0,
    "titres": [
     {
@@ -204,9 +204,9 @@
      "date": "Wed, 30 Dec 2026 22:06:46 GMT"
     },
     {
-     "titre": "Trump Signs Bill to Protect Falun Gong, Sanction Beijing’s Forced Organ Harvesting - NTD News",
-     "source": "NTD News",
-     "date": "Wed, 30 Dec 2026 21:12:51 GMT"
+     "titre": "On the Brink: Regional Deterrence, Escalation Risks, and Lebanon’s Internal Fault Lines | Opinion | 360LiveNews - Howl.Link",
+     "source": "Howl.Link",
+     "date": "Wed, 30 Dec 2026 21:18:59 GMT"
     }
    ],
    "source": "Google News"
@@ -214,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1798073774013,
-    "c6": 22
-   },
    {
     "t": 1798076488008,
     "c6": 31
@@ -1173,13 +1169,13 @@
    {
     "t": 1798677469643,
     "c6": 10
+   },
+   {
+    "t": 1798680087177,
+    "c6": 9
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1798073774013,
-    "c6": 6
-   },
    {
     "t": 1798076488008,
     "c6": 7
@@ -2135,13 +2131,13 @@
    {
     "t": 1798677469643,
     "c6": 7
+   },
+   {
+    "t": 1798680087177,
+    "c6": 7
    }
   ],
   "EURUSD": [
-   {
-    "t": 1798073774013,
-    "c6": 45
-   },
    {
     "t": 1798076488008,
     "c6": 45
@@ -3097,13 +3093,13 @@
    {
     "t": 1798677469643,
     "c6": 39
+   },
+   {
+    "t": 1798680087177,
+    "c6": 43
    }
   ],
   "GER40": [
-   {
-    "t": 1798073774013,
-    "c6": 7
-   },
    {
     "t": 1798076488008,
     "c6": 12
@@ -4059,13 +4055,13 @@
    {
     "t": 1798677469643,
     "c6": 11
+   },
+   {
+    "t": 1798680087177,
+    "c6": 6
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1798073774013,
-    "c6": 31
-   },
    {
     "t": 1798076488008,
     "c6": 33
@@ -5021,13 +5017,13 @@
    {
     "t": 1798677469643,
     "c6": 26
+   },
+   {
+    "t": 1798680087177,
+    "c6": 28
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1798073774013,
-    "c6": 43
-   },
    {
     "t": 1798076488008,
     "c6": 46
@@ -5983,6 +5979,10 @@
    {
     "t": 1798677469643,
     "c6": 9
+   },
+   {
+    "t": 1798680087177,
+    "c6": 7
    }
   ]
  }
