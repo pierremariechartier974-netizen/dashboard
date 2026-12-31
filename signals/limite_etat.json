@@ -19,7 +19,7 @@
    "k": 0,
    "gestion": "normale",
    "be": true,
-   "maxFav": 1.9087719298245875,
+   "maxFav": 2.399999999999969,
    "fin": 1798991455220,
    "jambes": [
     {
@@ -28,7 +28,9 @@
      "tp": 1.05457,
      "dealId": "00000000-7dfc-e19e-04a5-24780055311e",
      "niveau": 1.05751,
-     "garanti": true
+     "garanti": true,
+     "ferme": 1798738524110,
+     "sortie": 1.05457
     },
     {
      "nom": "reste",
@@ -45,6 +47,56 @@
     1.05877
    ],
    "raisons": []
+  },
+  {
+   "reprise": false,
+   "id": "XAUUSD|1|3546.82|1798738825157",
+   "symbole": "XAUUSD",
+   "epic": "GOLD",
+   "sens": "ACHAT",
+   "dir": 1,
+   "t": 1798738949934,
+   "e": 3572.4,
+   "sl": 3544.2290000000003,
+   "stop": 3544.2290000000003,
+   "R": 28.17099999999982,
+   "cibles": [
+    3648.38,
+    3690.29,
+    3713.67,
+    3822.89
+   ],
+   "k": 0,
+   "gestion": "normale",
+   "be": false,
+   "maxFav": 0,
+   "fin": 1798998149934,
+   "jambes": [
+    {
+     "nom": "TP1",
+     "taille": 2.09,
+     "tp": 3629.01,
+     "dealId": "00000000-7dfd-c883-04a5-24780055311e",
+     "niveau": 3572.4,
+     "garanti": true
+    },
+    {
+     "nom": "reste",
+     "taille": 6.3,
+     "tp": 3822.89,
+     "dealId": "00000000-7dfd-c8f1-04a5-24780055311e",
+     "niveau": 3572.37,
+     "garanti": true
+    }
+   ],
+   "risque": 237.24,
+   "zone": [
+    3546.82,
+    3572.73
+   ],
+   "raisons": [
+    "contre EMA200 H1"
+   ]
   }
  ],
  "zones": {
@@ -151,6 +203,10 @@
   "BTCUSD|1|49054|1798737924378": {
    "t": 1798738017858,
    "issue": "volatilité implicite haute : aucun avantage sur 2 ans (−0,01R/trade sur 354 contacts)"
+  },
+  "XAUUSD|1|3546.82|1798738825157": {
+   "t": 1798738949934,
+   "issue": "trade"
   }
  },
  "annonce_demarrage": 1797342617099,
