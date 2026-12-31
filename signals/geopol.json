@@ -1,18 +1,28 @@
 {
- "le": 1798693588371,
+ "le": 1798696285256,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.81,
+   "pic_couverture": 1.01,
    "reference": "7 j",
-   "titres_6h": 12,
-   "titres_24h": 94,
-   "escalade": 13,
+   "titres_6h": 15,
+   "titres_24h": 90,
+   "escalade": 16,
    "apaisement": 0,
-   "ton": 0.52,
+   "ton": 0.62,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Shafaq News..Oil prices increase 4% after US Iran attack reports - شفق نيوز",
+     "source": "شفق نيوز",
+     "date": "Thu, 31 Dec 2026 05:26:17 GMT"
+    },
+    {
+     "titre": "Oil prices jump 4% as Houthi threats and Iran strike risk revive supply fears By Investing.com - Investing.com South Africa",
+     "source": "Investing.com South Africa",
+     "date": "Thu, 31 Dec 2026 05:20:28 GMT"
+    },
     {
      "titre": "Hormuz, Ukraine and India's demand put $100 oil back on the table - AzerNews",
      "source": "AzerNews",
@@ -22,16 +32,6 @@
      "titre": "Oil rises on fears of fresh Iran attack - Financial Times",
      "source": "Financial Times",
      "date": "Thu, 31 Dec 2026 04:49:02 GMT"
-    },
-    {
-     "titre": "Oil prices rise more than 2% after fresh Houthi strikes on Riyadh - CNBC",
-     "source": "CNBC",
-     "date": "Thu, 31 Dec 2026 04:02:00 GMT"
-    },
-    {
-     "titre": "Four oil tankers catch fire near Strait of Hormuz, claims Iran - Mid-Day",
-     "source": "Mid-Day",
-     "date": "Thu, 31 Dec 2026 03:22:00 GMT"
     }
    ],
    "source": "Google News"
@@ -43,11 +43,16 @@
    "reference": "7 j",
    "titres_6h": 9,
    "titres_24h": 46,
-   "escalade": 5,
+   "escalade": 6,
    "apaisement": 2,
-   "ton": 0.19,
+   "ton": 0.22,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "US President Donald Trump imposes 15% tariff on refined copper imports from January 1 - www.tmgm.com",
+     "source": "www.tmgm.com",
+     "date": "Thu, 31 Dec 2026 05:10:23 GMT"
+    },
     {
      "titre": "Gold heads for worst year since 2013 as rate hikes dim its shine - NST Online",
      "source": "NST Online",
@@ -62,11 +67,6 @@
      "titre": "Indian markets in 2026: How war, rising oil prices and interest rates affected your money - Moneycontrol.com",
      "source": "Moneycontrol.com",
      "date": "Thu, 31 Dec 2026 02:30:50 GMT"
-    },
-    {
-     "titre": "US airlines urge Trump not to impose 10% tariffs on imports of Brazilian airplanes - The Economic Times",
-     "source": "The Economic Times",
-     "date": "Thu, 31 Dec 2026 02:02:30 GMT"
     }
    ],
    "source": "Google News"
@@ -74,15 +74,20 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.72,
+   "pic_couverture": 0.66,
    "reference": "7 j",
-   "titres_6h": 26,
-   "titres_24h": 90,
-   "escalade": 37,
-   "apaisement": 38,
-   "ton": -0.02,
+   "titres_6h": 24,
+   "titres_24h": 89,
+   "escalade": 34,
+   "apaisement": 36,
+   "ton": -0.04,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "US monitors New Year ceasefire as 2nd Russia-Ukraine holiday truce underway - The Kyiv Independent",
+     "source": "The Kyiv Independent",
+     "date": "Thu, 31 Dec 2026 05:46:13 GMT"
+    },
     {
      "titre": "Ukraine News Today: Breaking Updates & Live Coverage - December 31, 2026 from Kyiv Post - Kyiv Post",
      "source": "Kyiv Post",
@@ -97,11 +102,6 @@
      "titre": "Portrait of the week: Trump attacks Cuba, Russia agrees a ceasefire and Poundland is sold - The Spectator",
      "source": "The Spectator",
      "date": "Thu, 31 Dec 2026 04:41:14 GMT"
-    },
-    {
-     "titre": "Russia Warned Musk Starlink Could Be Targeted Over Ukraine Strikes, Ex-Officials Say - The SOFX Report",
-     "source": "The SOFX Report",
-     "date": "Thu, 31 Dec 2026 04:35:58 GMT"
     }
    ],
    "source": "Google News"
@@ -109,13 +109,13 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.59,
+   "pic_couverture": 0.51,
    "reference": "7 j",
-   "titres_6h": 7,
+   "titres_6h": 6,
    "titres_24h": 52,
-   "escalade": 8,
-   "apaisement": 3,
-   "ton": 0.25,
+   "escalade": 7,
+   "apaisement": 1,
+   "ton": 0.33,
    "sens_probable": 0,
    "titres": [
     {
@@ -144,15 +144,25 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.7,
+   "pic_couverture": 0.74,
    "reference": "7 j",
-   "titres_6h": 15,
-   "titres_24h": 99,
+   "titres_6h": 16,
+   "titres_24h": 100,
    "escalade": 13,
    "apaisement": 0,
-   "ton": 0.27,
+   "ton": 0.3,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Bitcoin tops $51,000 as proposed security upgrade lifts market sentiment - Business Standard",
+     "source": "Business Standard",
+     "date": "Thu, 31 Dec 2026 05:31:47 GMT"
+    },
+    {
+     "titre": "China Moves to Ban Bitcoin Mining Rig Manufacturing and Sales; Could It Be Bullish for Bitcoin? - 매일경제",
+     "source": "매일경제",
+     "date": "Thu, 31 Dec 2026 05:04:39 GMT"
+    },
     {
      "titre": "Chainalysis links Bittensor’s $37M TAO hack to at least six DeFi exploits - Cryptopolitan",
      "source": "Cryptopolitan",
@@ -162,51 +172,41 @@
      "titre": "Crypto hack losses hit record $9.06 billion in 2026 - Traders Union",
      "source": "Traders Union",
      "date": "Thu, 31 Dec 2026 03:54:30 GMT"
-    },
-    {
-     "titre": "Binance theft drives crypto hack losses to record $9.06 billion - NewsBreak: Local News & Alerts",
-     "source": "NewsBreak: Local News & Alerts",
-     "date": "Thu, 31 Dec 2026 03:40:01 GMT"
-    },
-    {
-     "titre": "Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion - CNBC",
-     "source": "CNBC",
-     "date": "Thu, 31 Dec 2026 03:22:00 GMT"
     }
    ],
    "source": "Google News"
   },
   "AUDUSD": {
    "nom": "AUD/USD",
-   "niveau": "normal",
-   "pic_couverture": 1.73,
+   "niveau": "élevé",
+   "pic_couverture": 1.82,
    "reference": "7 j",
-   "titres_6h": 20,
-   "titres_24h": 54,
+   "titres_6h": 21,
+   "titres_24h": 52,
    "escalade": 20,
    "apaisement": 4,
-   "ton": 0.57,
-   "sens_probable": 0,
+   "ton": 0.55,
+   "sens_probable": -1,
    "titres": [
+    {
+     "titre": "China keeps additional tariffs off Canadian farm, seafood goods until 2028 - CNBC TV18",
+     "source": "CNBC TV18",
+     "date": "Thu, 31 Dec 2026 05:22:11 GMT"
+    },
     {
      "titre": "China Extends Tariff Relief on Canada Under Deal With Carney - Bloomberg.com",
      "source": "Bloomberg.com",
      "date": "Thu, 31 Dec 2026 04:52:00 GMT"
     },
     {
+     "titre": "Developers warn Chinese steel tariffs will push up new home prices - AFR",
+     "source": "AFR",
+     "date": "Thu, 31 Dec 2026 04:24:00 GMT"
+    },
+    {
      "titre": "China adjusts anti-discrimination measures against Canada after Ottawa expands steel, aluminum tariff exemptions - Global Times",
      "source": "Global Times",
      "date": "Thu, 31 Dec 2026 04:21:00 GMT"
-    },
-    {
-     "titre": "National security or trade war? Trump signs US ban on Chinese cars until 2042 - Firstpost",
-     "source": "Firstpost",
-     "date": "Thu, 31 Dec 2026 04:13:47 GMT"
-    },
-    {
-     "titre": "Australian Dollar Rises As US Copper Tariffs Lift Metals Prices - Finimize",
-     "source": "Finimize",
-     "date": "Thu, 31 Dec 2026 04:02:07 GMT"
     }
    ],
    "source": "Google News"
@@ -214,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1798090290019,
-    "c6": 9
-   },
    {
     "t": 1798092999483,
     "c6": 11
@@ -1169,13 +1165,13 @@
    {
     "t": 1798693588371,
     "c6": 12
+   },
+   {
+    "t": 1798696285256,
+    "c6": 15
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1798090290019,
-    "c6": 12
-   },
    {
     "t": 1798092999483,
     "c6": 11
@@ -2127,13 +2123,13 @@
    {
     "t": 1798693588371,
     "c6": 9
+   },
+   {
+    "t": 1798696285256,
+    "c6": 9
    }
   ],
   "EURUSD": [
-   {
-    "t": 1798090290019,
-    "c6": 0
-   },
    {
     "t": 1798092999483,
     "c6": 31
@@ -3085,13 +3081,13 @@
    {
     "t": 1798693588371,
     "c6": 26
+   },
+   {
+    "t": 1798696285256,
+    "c6": 24
    }
   ],
   "GER40": [
-   {
-    "t": 1798090290019,
-    "c6": 6
-   },
    {
     "t": 1798092999483,
     "c6": 5
@@ -4043,13 +4039,13 @@
    {
     "t": 1798693588371,
     "c6": 7
+   },
+   {
+    "t": 1798696285256,
+    "c6": 6
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1798090290019,
-    "c6": 31
-   },
    {
     "t": 1798092999483,
     "c6": 31
@@ -5001,13 +4997,13 @@
    {
     "t": 1798693588371,
     "c6": 15
+   },
+   {
+    "t": 1798696285256,
+    "c6": 16
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1798090290019,
-    "c6": 24
-   },
    {
     "t": 1798092999483,
     "c6": 27
@@ -5959,6 +5955,10 @@
    {
     "t": 1798693588371,
     "c6": 20
+   },
+   {
+    "t": 1798696285256,
+    "c6": 21
    }
   ]
  }
