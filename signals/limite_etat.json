@@ -1,5 +1,52 @@
 {
- "ouverts": [],
+ "ouverts": [
+  {
+   "reprise": false,
+   "id": "EURUSD|-1|1.05712|1798732224116",
+   "symbole": "EURUSD",
+   "epic": "EURUSD",
+   "sens": "VENTE",
+   "dir": -1,
+   "t": 1798732255220,
+   "e": 1.05751,
+   "sl": 1.058935,
+   "stop": 1.058935,
+   "R": 0.0014250000000000096,
+   "cibles": [
+    1.053115,
+    1.050205
+   ],
+   "k": 0,
+   "gestion": "normale",
+   "be": false,
+   "maxFav": 0,
+   "fin": 1798991455220,
+   "jambes": [
+    {
+     "nom": "TP1",
+     "taille": 80200,
+     "tp": 1.05457,
+     "dealId": "00000000-7dfc-e19e-04a5-24780055311e",
+     "niveau": 1.05751,
+     "garanti": true
+    },
+    {
+     "nom": "reste",
+     "taille": 240900,
+     "tp": 1.05021,
+     "dealId": "00000000-7dfc-e1ae-04a5-24780055311e",
+     "niveau": 1.05746,
+     "garanti": true
+    }
+   ],
+   "risque": 467.26,
+   "zone": [
+    1.05712,
+    1.05877
+   ],
+   "raisons": []
+  }
+ ],
  "zones": {
   "EURUSD|1|1.06686|1798461325113": {
    "t": 1798461382013,
@@ -92,6 +139,10 @@
   "BTCUSD|1|49767|1798729823924": {
    "t": 1798730361051,
    "issue": "volatilité implicite haute : aucun avantage sur 2 ans (−0,01R/trade sur 354 contacts)"
+  },
+  "EURUSD|-1|1.05712|1798732224116": {
+   "t": 1798732255220,
+   "issue": "trade"
   }
  },
  "annonce_demarrage": 1797342617099,
