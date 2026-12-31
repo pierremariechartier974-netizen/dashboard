@@ -1,97 +1,219 @@
 {
- "le": 1798703561717,
+ "le": 1798706186025,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 1.22,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
+   "titres_6h": 18,
+   "titres_24h": 100,
+   "escalade": 15,
    "apaisement": 0,
-   "ton": 0.0,
+   "ton": 0.48,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Oil prices jump 4% as Iran attack concerns grow - grafa.com",
+     "source": "grafa.com",
+     "date": "Thu, 31 Dec 2026 08:09:10 GMT"
+    },
+    {
+     "titre": "Weaponising Crude: Trump’s Venezuela oil squeeze on Cuba tests China, Russia & global norms - Financial Express",
+     "source": "Financial Express",
+     "date": "Thu, 31 Dec 2026 08:01:50 GMT"
+    },
+    {
+     "titre": "US Bonds Drop as Oil Jumps on Report Trump May Strike Iran Again - Bloomberg.com",
+     "source": "Bloomberg.com",
+     "date": "Thu, 31 Dec 2026 07:50:00 GMT"
+    },
+    {
+     "titre": "Iran military: 7 oil tankers hit mines and catch fire in Strait of Hormuz - Cyprus Inform",
+     "source": "Cyprus Inform",
+     "date": "Thu, 31 Dec 2026 07:45:19 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 1.06,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 12,
+   "titres_24h": 35,
+   "escalade": 9,
+   "apaisement": 1,
+   "ton": 0.4,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Of fog, war, gold and oranges: British ships and aircraft lost off the western Algarve - Portugal Resident",
+     "source": "Portugal Resident",
+     "date": "Thu, 31 Dec 2026 07:54:43 GMT"
+    },
+    {
+     "titre": "Gold heads for worst year since 2013 as rate hikes dim shine - Reuters",
+     "source": "Reuters",
+     "date": "Thu, 31 Dec 2026 07:26:07 GMT"
+    },
+    {
+     "titre": "Wall Street Flags Three Major Geopolitical Risks for Next Year: War, Cyberattacks, U.S.-China AI Race - 뉴스1",
+     "source": "뉴스1",
+     "date": "Thu, 31 Dec 2026 07:09:01 GMT"
+    },
+    {
+     "titre": "Gold heads for worst year since 2013. Will prices rebound in 2027? - Gulf News",
+     "source": "Gulf News",
+     "date": "Thu, 31 Dec 2026 07:06:13 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 0.72,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 26,
+   "titres_24h": 82,
+   "escalade": 27,
+   "apaisement": 34,
+   "ton": -0.13,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "At Least 19 Dead After Ukraine Strikes Kursk Region - The Moscow Times",
+     "source": "The Moscow Times",
+     "date": "Thu, 31 Dec 2026 08:23:04 GMT"
+    },
+    {
+     "titre": "Daily Update: Russia Loses 1,933 Troops, 40 Cruise Missiles and 1,276 Drones in One Day - UNITED24 Media",
+     "source": "UNITED24 Media",
+     "date": "Thu, 31 Dec 2026 07:50:20 GMT"
+    },
+    {
+     "titre": "Russia-Ukraine ceasefire holds as prisoner swap continues - Somoy News",
+     "source": "Somoy News",
+     "date": "Thu, 31 Dec 2026 07:48:29 GMT"
+    },
+    {
+     "titre": "1772 Days of russia-Ukraine War – russian Casualties in Ukraine - Defense Express",
+     "source": "Defense Express",
+     "date": "Thu, 31 Dec 2026 07:46:51 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 0.93,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 11,
+   "titres_24h": 57,
+   "escalade": 6,
+   "apaisement": 1,
+   "ton": 0.31,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Weaponising Crude: Trump’s Venezuela oil squeeze on Cuba tests China, Russia & global norms - Financial Express",
+     "source": "Financial Express",
+     "date": "Thu, 31 Dec 2026 08:01:50 GMT"
+    },
+    {
+     "titre": "European Power Prices Ending Year at Highest Since Energy Crisis - Bloomberg.com",
+     "source": "Bloomberg.com",
+     "date": "Thu, 31 Dec 2026 07:59:01 GMT"
+    },
+    {
+     "titre": "A year marine war risk insurance will never forget - Lloyd's List",
+     "source": "Lloyd's List",
+     "date": "Thu, 31 Dec 2026 07:42:48 GMT"
+    },
+    {
+     "titre": "Susanne Gratius: EU unlikely to risk confrontation with Washington over Cuba – EXCLUSIVE - Latest news from Azerbaijan",
+     "source": "Latest news from Azerbaijan",
+     "date": "Thu, 31 Dec 2026 06:22:11 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 0.7,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
+   "titres_6h": 15,
+   "titres_24h": 97,
+   "escalade": 9,
    "apaisement": 0,
-   "ton": 0.0,
+   "ton": 0.24,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Bitcoin's wild ride, ETF outflows to stablecoin boom: Big crypto trends that shaped 2026 - CNBC TV18 - LinkedIn",
+     "source": "LinkedIn",
+     "date": "Thu, 31 Dec 2026 07:54:44 GMT"
+    },
+    {
+     "titre": "Bittensor hack linked to 19 incidents across at least 12 blockchains - Crypto News",
+     "source": "Crypto News",
+     "date": "Thu, 31 Dec 2026 07:53:00 GMT"
+    },
+    {
+     "titre": "Binance Hack Drove About 70% of Record 2026 Crypto Hack Losses; Million-Dollar Hacks Nearly Doubled - Tech Times",
+     "source": "Tech Times",
+     "date": "Thu, 31 Dec 2026 07:31:00 GMT"
+    },
+    {
+     "titre": "BlackRock's staked Ethereum ETF posts record $41.8 million outflow as spot funds rebound - PrimeXBT",
+     "source": "PrimeXBT",
+     "date": "Thu, 31 Dec 2026 07:03:24 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "AUDUSD": {
    "nom": "AUD/USD",
-   "niveau": "normal",
-   "pic_couverture": 0.0,
+   "niveau": "élevé",
+   "pic_couverture": 1.97,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
-   "sens_probable": 0,
-   "titres": [],
+   "titres_6h": 22,
+   "titres_24h": 48,
+   "escalade": 19,
+   "apaisement": 4,
+   "ton": 0.58,
+   "sens_probable": -1,
+   "titres": [
+    {
+     "titre": "China Extends Suspension Of Tariffs On Some Canadian Imports For Another Two Years - BusinessToday Malaysia",
+     "source": "BusinessToday Malaysia",
+     "date": "Thu, 31 Dec 2026 08:22:29 GMT"
+    },
+    {
+     "titre": "Trump China vehicles ban: Why US President sign law wey ban Chinese cars from US market until at least 2042 - BBC",
+     "source": "BBC",
+     "date": "Thu, 31 Dec 2026 08:14:47 GMT"
+    },
+    {
+     "titre": "China vows to defend domestic industry after Trump signs law banning Chinese cars - Business Upturn",
+     "source": "Business Upturn",
+     "date": "Thu, 31 Dec 2026 07:36:58 GMT"
+    },
+    {
+     "titre": "US-China trade war escalates: US bans Chinese cars till 2042 - The Hindu",
+     "source": "The Hindu",
+     "date": "Thu, 31 Dec 2026 07:34:15 GMT"
+    }
+   ],
    "source": "Google News"
   }
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1798100785735,
-    "c6": 15
-   },
    {
     "t": 1798101646580,
     "c6": 11
@@ -1043,13 +1165,13 @@
    {
     "t": 1798703561717,
     "c6": 0
+   },
+   {
+    "t": 1798706186025,
+    "c6": 18
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1798100785735,
-    "c6": 9
-   },
    {
     "t": 1798101646580,
     "c6": 12
@@ -2001,13 +2123,13 @@
    {
     "t": 1798703561717,
     "c6": 0
+   },
+   {
+    "t": 1798706186025,
+    "c6": 12
    }
   ],
   "EURUSD": [
-   {
-    "t": 1798100785735,
-    "c6": 36
-   },
    {
     "t": 1798101646580,
     "c6": 38
@@ -2959,13 +3081,13 @@
    {
     "t": 1798703561717,
     "c6": 0
+   },
+   {
+    "t": 1798706186025,
+    "c6": 26
    }
   ],
   "GER40": [
-   {
-    "t": 1798100785735,
-    "c6": 5
-   },
    {
     "t": 1798101646580,
     "c6": 5
@@ -3917,13 +4039,13 @@
    {
     "t": 1798703561717,
     "c6": 0
+   },
+   {
+    "t": 1798706186025,
+    "c6": 11
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1798100785735,
-    "c6": 25
-   },
    {
     "t": 1798101646580,
     "c6": 27
@@ -4875,13 +4997,13 @@
    {
     "t": 1798703561717,
     "c6": 0
+   },
+   {
+    "t": 1798706186025,
+    "c6": 15
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1798100785735,
-    "c6": 26
-   },
    {
     "t": 1798101646580,
     "c6": 27
@@ -5833,6 +5955,10 @@
    {
     "t": 1798703561717,
     "c6": 0
+   },
+   {
+    "t": 1798706186025,
+    "c6": 22
    }
   ]
  }
