@@ -9185,5 +9185,215 @@
    "n": "supply H4"
   },
   "reprise_limite": true
+ },
+ {
+  "cle": "XAUUSD|1|3546.82",
+  "t": 1798740000000,
+  "symbole": "XAUUSD",
+  "sens": "ACHAT",
+  "entree": 3575.73,
+  "stop": 3545.25,
+  "tp1": 3606.21,
+  "tp2": 3648.38,
+  "tp3": 3822.89,
+  "cible3": "liquidité",
+  "lots": 0.016,
+  "zone": [
+   3546.82,
+   3572.73
+  ],
+  "fib": {
+   "tf": "H1",
+   "f618": 3565.78,
+   "f764": 3559.1,
+   "f786": 3558.1,
+   "f886": 3553.52
+  },
+  "fvg": null,
+  "decalage": 0,
+  "confirmations": [
+   "Zone flip H4 3 546,82 – 3 572,73 (4/5)",
+   "zone de qualité",
+   "Fibonacci",
+   "tendance alignée",
+   "gamma",
+   "intermarché contre (−1)"
+  ],
+  "indicateurs": [
+   "DXY +0,08 % sur 1 h, corrélation -0,20 : défavorable",
+   "S&P 500 -0,22 % sur 1 h, corrélation 0,19 : lien faible en ce moment"
+  ],
+  "v": 10,
+  "variables": {
+   "vpin_eleve": 0,
+   "flux_aligne": 0,
+   "flux_contre": 0,
+   "zone_h4": 1,
+   "zone_h1_h4": 1,
+   "zone_fraiche": 1,
+   "zone_fvg": 0,
+   "zone_fib": 1,
+   "htf_aligne": 1,
+   "htf_contre": 0,
+   "ema50_h1_aligne": 1,
+   "ema200_h1_aligne": 0,
+   "inter_aligne": 0,
+   "inter_contre": 1,
+   "biais_macro_aligne": 0,
+   "gamma_confluence": 1,
+   "achat": 1,
+   "zone_flip": 1
+  },
+  "etoiles": 4,
+  "fenetre": "session de New York",
+  "compte": "Alpine 5 000 $",
+  "usd": 50,
+  "fin_veille": 1798754400000,
+  "type": "ZONE",
+  "source": "Capital.com",
+  "epic": "GOLD",
+  "liq": [
+   {
+    "name": "PDH",
+    "p": 3572.73
+   },
+   {
+    "name": "PDL",
+    "p": 3513.75
+   },
+   {
+    "name": "PWH",
+    "p": 3690.29
+   },
+   {
+    "name": "PWL",
+    "p": 3567.98
+   },
+   {
+    "name": "AH",
+    "p": 3579.37
+   },
+   {
+    "name": "AL",
+    "p": 3509.25
+   },
+   {
+    "name": "EQH",
+    "p": 3624.14
+   }
+  ],
+  "atr": 15.733217399526595,
+  "obstacles": [
+   {
+    "p": 3602.95,
+    "n": "supply H4",
+    "zone": 1,
+    "majeur": true
+   },
+   {
+    "p": 3648.38,
+    "n": "supply H1",
+    "zone": 1,
+    "majeur": true
+   },
+   {
+    "p": 3690.29,
+    "n": "PWH"
+   },
+   {
+    "p": 3579.37,
+    "n": "AH"
+   },
+   {
+    "p": 3624.14,
+    "n": "EQH"
+   },
+   {
+    "p": 3598.58,
+    "n": "mur gamma R1"
+   },
+   {
+    "p": 3713.67,
+    "n": "mur gamma R2"
+   },
+   {
+    "p": 3822.89,
+    "n": "mur gamma R3"
+   },
+   {
+    "p": 3585.73,
+    "n": "supply M15",
+    "zone": 1,
+    "majeur": false
+   },
+   {
+    "p": 3591.67,
+    "n": "supply M15",
+    "zone": 1,
+    "majeur": false
+   }
+  ],
+  "eurusd": 1.0553,
+  "gestion": "suivi",
+  "be_r": 1,
+  "tp1_r": 1,
+  "tp1_part": 0.5,
+  "cibles": [
+   {
+    "p": 3648.38,
+    "n": "supply H1",
+    "rr": 2.4
+   },
+   {
+    "p": 3690.29,
+    "n": "plus haut de la semaine dernière",
+    "rr": 3.8
+   },
+   {
+    "p": 3713.67,
+    "n": "mur gamma R2",
+    "rr": 4.5
+   },
+   {
+    "p": 3822.89,
+    "n": "mur gamma R3",
+    "rr": 8.1
+   }
+  ],
+  "risque_facteur": 0.5,
+  "frais": {
+   "spread": 0.5,
+   "prime": 1.073,
+   "r": 0.035
+  },
+  "obstacle_test": {
+   "n": "supply H4",
+   "p": 3602.95,
+   "rr": 0.89
+  },
+  "t_potentiel": 1798738825157,
+  "confirme": {
+   "m1": true,
+   "m3": false,
+   "m5": false
+  },
+  "statut": "ouvert",
+  "etapes": 0,
+  "stop_initial": 3545.25,
+  "tp1_pris": false,
+  "tp2_pris": false,
+  "zones_opp": [
+   {
+    "lo": 3602.95,
+    "hi": 3621.43,
+    "tf": "H4"
+   },
+   {
+    "lo": 3648.38,
+    "hi": 3657.73,
+    "tf": "H1"
+   }
+  ],
+  "stop_courant": 3545.25
  }
 ]
