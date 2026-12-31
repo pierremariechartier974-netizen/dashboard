@@ -8400,5 +8400,147 @@
   "issue": "stop",
   "r": -1,
   "clos_le": 1798658125548
+ },
+ {
+  "cle": "EURUSD|-1|1.05952",
+  "t": 1798689600000,
+  "symbole": "EURUSD",
+  "sens": "VENTE",
+  "entree": 1.0592,
+  "stop": 1.06063,
+  "tp1": 1.05777,
+  "tp2": 1.05491,
+  "tp3": 1.05205,
+  "cible3": "liquidité",
+  "lots": 0.349,
+  "zone": [
+   1.05952,
+   1.06054
+  ],
+  "fib": {
+   "tf": "H1",
+   "f618": 1.0609,
+   "f764": 1.06145,
+   "f786": 1.06154,
+   "f886": 1.06192
+  },
+  "fvg": null,
+  "decalage": 0,
+  "confirmations": [
+   "Supply H1 1,05952 – 1,06054 (4/5)",
+   "Fibonacci",
+   "tendance alignée",
+   "intermarché"
+  ],
+  "indicateurs": [
+   "DXY +0,04 % sur 1 h, corrélation -0,95 : favorable",
+   "S&P 500 +0,10 % sur 1 h, corrélation 0,03 : lien faible en ce moment"
+  ],
+  "v": 10,
+  "variables": {
+   "vpin_eleve": 0,
+   "flux_aligne": 0,
+   "flux_contre": 0,
+   "zone_h4": 0,
+   "zone_h1_h4": 0,
+   "zone_fraiche": 0,
+   "zone_fvg": 0,
+   "zone_fib": 1,
+   "htf_aligne": 1,
+   "htf_contre": 0,
+   "ema50_h1_aligne": 1,
+   "ema200_h1_aligne": 1,
+   "inter_aligne": 1,
+   "inter_contre": 0,
+   "biais_macro_aligne": 1,
+   "gamma_confluence": 0,
+   "achat": 0,
+   "zone_flip": 0
+  },
+  "etoiles": 4,
+  "fenetre": "session asiatique",
+  "compte": "Alpine 5 000 $",
+  "usd": 50,
+  "fin_veille": 1798704000000,
+  "type": "ZONE",
+  "source": "Capital.com",
+  "epic": "EURUSD",
+  "liq": [
+   {
+    "name": "PDH",
+    "p": 1.06329
+   },
+   {
+    "name": "PDL",
+    "p": 1.05952
+   },
+   {
+    "name": "PWH",
+    "p": 1.07196
+   },
+   {
+    "name": "PWL",
+    "p": 1.06637
+   },
+   {
+    "name": "AH",
+    "p": 1.06017
+   },
+   {
+    "name": "AL",
+    "p": 1.05855
+   },
+   {
+    "name": "EQH",
+    "p": 1.06917
+   }
+  ],
+  "atr": 0.000922265673180631,
+  "obstacles": [
+   {
+    "p": 1.05952,
+    "n": "PDL"
+   },
+   {
+    "p": 1.05855,
+    "n": "AL"
+   }
+  ],
+  "eurusd": 1.05955,
+  "gestion": "suivi",
+  "be_r": 1.5,
+  "tp1_r": 2,
+  "tp1_part": 0.25,
+  "cibles": [
+   {
+    "p": 1.05491,
+    "n": "extension 3R",
+    "rr": 3
+   },
+   {
+    "p": 1.05205,
+    "n": "extension 5R",
+    "rr": 5
+   }
+  ],
+  "risque_facteur": 1,
+  "frais": {
+   "spread": 0.00006999999999979245,
+   "prime": 0.0001589,
+   "r": 0.111
+  },
+  "t_potentiel": 1798685424578,
+  "confirme": {
+   "m1": true,
+   "m3": true,
+   "m5": true
+  },
+  "statut": "ouvert",
+  "etapes": 0,
+  "stop_initial": 1.06063,
+  "tp1_pris": false,
+  "tp2_pris": false,
+  "zones_opp": [],
+  "stop_courant": 1.06063
  }
 ]
