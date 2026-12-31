@@ -17,6 +17,24 @@
    "risque": 123.34,
    "fin": 1798726500000,
    "conf": "Londres : cassure du range de 9 h (51295 / 51128) avec déplacement (FVG M1)"
+  },
+  {
+   "id": "XAUUSD|1798704780000|-1",
+   "symbole": "XAUUSD",
+   "epic": "GOLD",
+   "sens": "VENTE",
+   "dir": -1,
+   "t": 1798704851832,
+   "e": 3559.64,
+   "sl": 3564.915,
+   "R": 5.275000000000091,
+   "tp": 3549.3899999999994,
+   "tp_r": 2,
+   "dealId": "00000000-7e17-344e-04a5-e15f0055311e",
+   "taille": 23.83,
+   "risque": 123.33,
+   "fin": 1798726500000,
+   "conf": "Londres : cassure du range de 9 h (3564.70 / 3560.34) avec déplacement (FVG M1)"
   }
  ],
  "S": {
@@ -64,9 +82,9 @@
   },
   "XAUUSD|Londres": {
    "jour": 1798675200000,
-   "fait": false,
-   "dir": 0,
-   "ict": null
+   "fait": true,
+   "dir": -1,
+   "ict": 1798704720000
   },
   "XAUUSD|New York": {
    "jour": 1798675200000,
