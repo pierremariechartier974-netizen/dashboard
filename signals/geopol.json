@@ -1,37 +1,37 @@
 {
- "le": 1798747285707,
+ "le": 1798749990357,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 1.55,
+   "pic_couverture": 1.28,
    "reference": "7 j",
-   "titres_6h": 23,
-   "titres_24h": 90,
-   "escalade": 30,
+   "titres_6h": 19,
+   "titres_24h": 93,
+   "escalade": 31,
    "apaisement": 0,
    "ton": 0.52,
    "sens_probable": 0,
    "titres": [
     {
+     "titre": "Two Indian seafarers missing after oil tanker attacked in Strait of Hormuz - Dailyhunt",
+     "source": "Dailyhunt",
+     "date": "Thu, 31 Dec 2026 20:45:39 GMT"
+    },
+    {
+     "titre": "How oil stayed below $100 despite two wars - The $240bn plan to reduce reliance on Hormuz - ProtoThema English",
+     "source": "ProtoThema English",
+     "date": "Thu, 31 Dec 2026 20:30:09 GMT"
+    },
+    {
+     "titre": "Stocks Fall as Oil, Treasury Yields Jump on Prospect of Attack on Iran - WSJ",
+     "source": "WSJ",
+     "date": "Thu, 31 Dec 2026 20:09:00 GMT"
+    },
+    {
      "titre": "Iran navy says two more oil tankers explode in Strait of Hormuz - İlke Haber Ajansı",
      "source": "İlke Haber Ajansı",
      "date": "Thu, 31 Dec 2026 19:53:34 GMT"
-    },
-    {
-     "titre": "5 oil tankers catch fire in Strait of Hormuz: Media - Qatar Tribune",
-     "source": "Qatar Tribune",
-     "date": "Thu, 31 Dec 2026 19:46:17 GMT"
-    },
-    {
-     "titre": "Oil tanker struck near Strait of Hormuz, 2 Indians missing - NewsBytes",
-     "source": "NewsBytes",
-     "date": "Thu, 31 Dec 2026 19:32:34 GMT"
-    },
-    {
-     "titre": "Red Sea maritime security concerns intensify following Saudi-led coalition warning - Oil & Gas 360",
-     "source": "Oil & Gas 360",
-     "date": "Thu, 31 Dec 2026 19:21:05 GMT"
     }
    ],
    "source": "Google News"
@@ -39,36 +39,15 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.97,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 11,
-   "titres_24h": 36,
-   "escalade": 17,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
    "apaisement": 0,
-   "ton": 0.77,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "U.S. copper tariffs ignite fresh inflation fears, creating another headwind for gold in 2027 - Kitco",
-     "source": "Kitco",
-     "date": "Thu, 31 Dec 2026 18:17:22 GMT"
-    },
-    {
-     "titre": "Fed rate hike fears drag gold towards worst annual loss since 2013 - The Korea Times",
-     "source": "The Korea Times",
-     "date": "Thu, 31 Dec 2026 17:49:00 GMT"
-    },
-    {
-     "titre": "Wars, hacks and the AI race top investors' 2027 geopolitical risk watchlist - Reuters",
-     "source": "Reuters",
-     "date": "Thu, 31 Dec 2026 17:40:49 GMT"
-    },
-    {
-     "titre": "Space, Nuclear Giant Triples In 2026 - Business Today",
-     "source": "Business Today",
-     "date": "Thu, 31 Dec 2026 16:48:49 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "EURUSD": {
@@ -78,30 +57,30 @@
    "reference": "7 j",
    "titres_6h": 43,
    "titres_24h": 84,
-   "escalade": 32,
-   "apaisement": 39,
-   "ton": -0.1,
+   "escalade": 30,
+   "apaisement": 40,
+   "ton": -0.14,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Ukraine Neutralizes 500-Kilogram Russian Bomb in Zaporizhzhia Ahead of New Year - UNITED24 Media",
+     "titre": "Who benefits most from the holiday ceasefires between Russia and Ukraine? - RFI",
+     "source": "RFI",
+     "date": "Thu, 31 Dec 2026 20:34:36 GMT"
+    },
+    {
+     "titre": "Turkmenistan Sends Winter Aid to Children in Ukraine’s Hardest-Hit Regions - UNITED24 Media",
      "source": "UNITED24 Media",
-     "date": "Thu, 31 Dec 2026 19:51:35 GMT"
+     "date": "Thu, 31 Dec 2026 20:31:34 GMT"
     },
     {
-     "titre": "Russia Breaks New Year Truce Nearly 4,000 Times Despite Halting Missile Strikes - Kyiv Post",
-     "source": "Kyiv Post",
-     "date": "Thu, 31 Dec 2026 19:49:47 GMT"
+     "titre": "Ukraine war: Is there any hope for peace in 2027? | DW News - Modern Ghana",
+     "source": "Modern Ghana",
+     "date": "Thu, 31 Dec 2026 20:20:00 GMT"
     },
     {
-     "titre": "In rare move, Trump administration continues TPS legal status for Ukraine - Al Jazeera",
-     "source": "Al Jazeera",
-     "date": "Thu, 31 Dec 2026 19:24:09 GMT"
-    },
-    {
-     "titre": "Russia Violates New Year Ceasefire 3,940 Times in 21 Hours, Ukraine Reports - UNITED24 Media",
-     "source": "UNITED24 Media",
-     "date": "Thu, 31 Dec 2026 19:22:38 GMT"
+     "titre": "Russia, Ukraine trade ceasefire violation accusations - Washington Times",
+     "source": "Washington Times",
+     "date": "Thu, 31 Dec 2026 20:13:38 GMT"
     }
    ],
    "source": "Google News"
@@ -109,24 +88,24 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 1.51,
+   "pic_couverture": 1.61,
    "reference": "7 j",
-   "titres_6h": 17,
+   "titres_6h": 18,
    "titres_24h": 50,
-   "escalade": 12,
+   "escalade": 14,
    "apaisement": 3,
-   "ton": 0.33,
+   "ton": 0.39,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "How oil stayed below $100 despite two wars - The $240bn plan to reduce reliance on Hormuz - ProtoThema English",
+     "source": "ProtoThema English",
+     "date": "Thu, 31 Dec 2026 20:30:09 GMT"
+    },
     {
      "titre": "Trump Wants to Topple Iran Regime, Aides Warn of Crisis: Israeli TV - ClashReport",
      "source": "ClashReport",
      "date": "Thu, 31 Dec 2026 19:29:00 GMT"
-    },
-    {
-     "titre": "In rare move, Trump administration continues TPS legal status for Ukraine - Al Jazeera",
-     "source": "Al Jazeera",
-     "date": "Thu, 31 Dec 2026 19:24:09 GMT"
     },
     {
      "titre": "2026 Recap: A look back at the year’s key events - The Informant247",
@@ -134,9 +113,9 @@
      "date": "Thu, 31 Dec 2026 19:20:02 GMT"
     },
     {
-     "titre": "Abuse crisis will sign 2027 for the Church - Crux: Covering all things Catholic",
-     "source": "Crux: Covering all things Catholic",
-     "date": "Thu, 31 Dec 2026 18:08:15 GMT"
+     "titre": "In rare move, Trump administration continues TPS legal status for Ukraine - Al Jazeera",
+     "source": "Al Jazeera",
+     "date": "Thu, 31 Dec 2026 19:18:47 GMT"
     }
    ],
    "source": "Google News"
@@ -144,13 +123,13 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.22,
+   "pic_couverture": 0.97,
    "reference": "7 j",
-   "titres_6h": 25,
-   "titres_24h": 98,
-   "escalade": 15,
-   "apaisement": 1,
-   "ton": 0.25,
+   "titres_6h": 20,
+   "titres_24h": 97,
+   "escalade": 11,
+   "apaisement": 0,
+   "ton": 0.22,
    "sens_probable": 0,
    "titres": [
     {
@@ -179,20 +158,15 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.74,
+   "pic_couverture": 0.28,
    "reference": "7 j",
-   "titres_6h": 8,
-   "titres_24h": 48,
-   "escalade": 21,
+   "titres_6h": 3,
+   "titres_24h": 46,
+   "escalade": 17,
    "apaisement": 1,
-   "ton": 0.83,
+   "ton": 0.84,
    "sens_probable": 0,
    "titres": [
-    {
-     "titre": "How Chinese Carmakers Are Avoiding Europe’s Tariffs: Building EVs in Spain - WSJ",
-     "source": "WSJ",
-     "date": "Thu, 31 Dec 2026 18:31:39 GMT"
-    },
     {
      "titre": "Chile vows to raise concerns with US over Trump’s copper tariffs - Mining.com",
      "source": "Mining.com",
@@ -207,6 +181,11 @@
      "titre": "‘Immediate squeeze’: why China is exposed to the impact of new US copper tariffs - South China Morning Post",
      "source": "South China Morning Post",
      "date": "Thu, 31 Dec 2026 15:00:11 GMT"
+    },
+    {
+     "titre": "Is the China-US Trade War About to Restart? - The Diplomat – Asia-Pacific Current Affairs Magazine",
+     "source": "The Diplomat – Asia-Pacific Current Affairs Magazine",
+     "date": "Thu, 31 Dec 2026 14:43:22 GMT"
     }
    ],
    "source": "Google News"
@@ -214,10 +193,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1798142804669,
-    "c6": 19
-   },
    {
     "t": 1798145479803,
     "c6": 19
@@ -1169,13 +1144,13 @@
    {
     "t": 1798747285707,
     "c6": 23
+   },
+   {
+    "t": 1798749990357,
+    "c6": 19
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1798142804669,
-    "c6": 13
-   },
    {
     "t": 1798145479803,
     "c6": 13
@@ -2127,13 +2102,13 @@
    {
     "t": 1798747285707,
     "c6": 11
+   },
+   {
+    "t": 1798749990357,
+    "c6": 0
    }
   ],
   "EURUSD": [
-   {
-    "t": 1798142804669,
-    "c6": 43
-   },
    {
     "t": 1798145479803,
     "c6": 39
@@ -3085,13 +3060,13 @@
    {
     "t": 1798747285707,
     "c6": 43
+   },
+   {
+    "t": 1798749990357,
+    "c6": 43
    }
   ],
   "GER40": [
-   {
-    "t": 1798142804669,
-    "c6": 21
-   },
    {
     "t": 1798145479803,
     "c6": 19
@@ -4043,13 +4018,13 @@
    {
     "t": 1798747285707,
     "c6": 17
+   },
+   {
+    "t": 1798749990357,
+    "c6": 18
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1798142804669,
-    "c6": 31
-   },
    {
     "t": 1798145479803,
     "c6": 34
@@ -5001,13 +4976,13 @@
    {
     "t": 1798747285707,
     "c6": 25
+   },
+   {
+    "t": 1798749990357,
+    "c6": 20
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1798142804669,
-    "c6": 18
-   },
    {
     "t": 1798145479803,
     "c6": 19
@@ -5959,6 +5934,10 @@
    {
     "t": 1798747285707,
     "c6": 8
+   },
+   {
+    "t": 1798749990357,
+    "c6": 3
    }
   ]
  }
