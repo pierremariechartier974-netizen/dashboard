@@ -38,7 +38,7 @@
   "M15|3568.28|3572.19": 1798706111952
  },
  "derniere_entree": 1798706111952,
- "derniere_bougie": 1798725420000,
+ "derniere_bougie": 1798725540000,
  "annonce_demarrage": 1797270835903,
  "diag": [
   {
@@ -14762,6 +14762,10 @@
   {
    "t": 1798706118171,
    "m": "⚠️ Ordre mur en échec : POST /api/v1/positions : 400 error.invalid.stoploss.minvalue: 3570.43"
+  },
+  {
+   "t": 1798725623728,
+   "m": "⚠️ Ordre mur en échec : POST /api/v1/positions : 400 error.invalid.stoploss.minvalue: 3574.79"
   }
  ]
 }
