@@ -8540,7 +8540,7 @@
    "m3": true,
    "m5": true
   },
-  "statut": "ouvert",
+  "statut": "clos",
   "etapes": 1,
   "stop_initial": 1.06063,
   "tp1_pris": true,
@@ -8549,7 +8549,11 @@
   "stop_courant": 1.0592,
   "kz_be_t": 1798702224410,
   "tp1_annonce": true,
-  "nouveau_stop": 1.0592
+  "nouveau_stop": 1.0592,
+  "issue": "break-even",
+  "r": 0.5,
+  "clos_le": 1798708524947,
+  "kz_libere": 1798708524947
  },
  {
   "cle": "GER40|1|26460.6",
