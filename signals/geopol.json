@@ -1,5 +1,5 @@
 {
- "le": 1798677385827,
+ "le": 1798677469643,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
@@ -7,10 +7,10 @@
    "pic_couverture": 0.67,
    "reference": "7 j",
    "titres_6h": 10,
-   "titres_24h": 74,
-   "escalade": 12,
-   "apaisement": 0,
-   "ton": 0.36,
+   "titres_24h": 79,
+   "escalade": 13,
+   "apaisement": 1,
+   "ton": 0.33,
    "sens_probable": 0,
    "titres": [
     {
@@ -39,13 +39,13 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.44,
+   "pic_couverture": 0.61,
    "reference": "7 j",
-   "titres_6h": 5,
-   "titres_24h": 53,
-   "escalade": 11,
+   "titres_6h": 7,
+   "titres_24h": 55,
+   "escalade": 12,
    "apaisement": 3,
-   "ton": 0.35,
+   "ton": 0.36,
    "sens_probable": 0,
    "titres": [
     {
@@ -59,14 +59,14 @@
      "date": "Thu, 31 Dec 2026 00:22:00 GMT"
     },
     {
+     "titre": "Sherritt and Antilles Gold Stocks Surge Amid Potential Political Shift in Cuba - CubaHeadlines",
+     "source": "CubaHeadlines",
+     "date": "Wed, 30 Dec 2026 23:04:59 GMT"
+    },
+    {
      "titre": "North Platte Canteen volunteers to receive Congressional Gold Medal - Southeast News Channel Nebraska",
      "source": "Southeast News Channel Nebraska",
      "date": "Wed, 30 Dec 2026 22:48:48 GMT"
-    },
-    {
-     "titre": "Fennell group eyes $69 million for Nunavut gold hunt - Mining.com",
-     "source": "Mining.com",
-     "date": "Wed, 30 Dec 2026 21:36:12 GMT"
     }
    ],
    "source": "Google News"
@@ -74,13 +74,13 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.06,
+   "pic_couverture": 1.09,
    "reference": "7 j",
-   "titres_6h": 38,
+   "titres_6h": 39,
    "titres_24h": 85,
-   "escalade": 44,
-   "apaisement": 36,
-   "ton": 0.11,
+   "escalade": 43,
+   "apaisement": 37,
+   "ton": 0.08,
    "sens_probable": 0,
    "titres": [
     {
@@ -109,13 +109,13 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.69,
+   "pic_couverture": 0.95,
    "reference": "7 j",
-   "titres_6h": 8,
-   "titres_24h": 55,
-   "escalade": 13,
+   "titres_6h": 11,
+   "titres_24h": 53,
+   "escalade": 14,
    "apaisement": 5,
-   "ton": 0.24,
+   "ton": 0.28,
    "sens_probable": 0,
    "titres": [
     {
@@ -124,19 +124,19 @@
      "date": "Wed, 30 Dec 2026 22:57:39 GMT"
     },
     {
+     "titre": "Putin and US President Trump hold 40-minute phone talks on Ukraine crisis - Dimsum Daily",
+     "source": "Dimsum Daily",
+     "date": "Wed, 30 Dec 2026 22:36:35 GMT"
+    },
+    {
      "titre": "Russia, Ukraine exchange 700 prisoners of war ahead of New Year ceasefire | World News - Hindustan Times",
      "source": "Hindustan Times",
      "date": "Wed, 30 Dec 2026 21:47:10 GMT"
     },
     {
-     "titre": "Russia-Ukraine New Year's ceasefire takes effect - Breakingthenews.net",
-     "source": "Breakingthenews.net",
-     "date": "Wed, 30 Dec 2026 21:07:00 GMT"
-    },
-    {
-     "titre": "Kenya’s diplomatic silence leaves citizens captured in Russia’s war stranded in Ukraine - The Eastleigh Voice",
-     "source": "The Eastleigh Voice",
-     "date": "Wed, 30 Dec 2026 20:34:23 GMT"
+     "titre": "Germany secured defense plan before far-right AfD came to power — Anadolu Agency - UA.NEWS",
+     "source": "UA.NEWS",
+     "date": "Wed, 30 Dec 2026 20:54:33 GMT"
     }
    ],
    "source": "Google News"
@@ -148,9 +148,9 @@
    "reference": "7 j",
    "titres_6h": 26,
    "titres_24h": 99,
-   "escalade": 19,
+   "escalade": 18,
    "apaisement": 0,
-   "ton": 0.31,
+   "ton": 0.29,
    "sens_probable": 0,
    "titres": [
     {
@@ -179,13 +179,13 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.65,
+   "pic_couverture": 0.74,
    "reference": "7 j",
-   "titres_6h": 8,
+   "titres_6h": 9,
    "titres_24h": 60,
    "escalade": 18,
    "apaisement": 3,
-   "ton": 0.65,
+   "ton": 0.62,
    "sens_probable": 0,
    "titres": [
     {
@@ -1169,6 +1169,10 @@
    {
     "t": 1798677385827,
     "c6": 10
+   },
+   {
+    "t": 1798677469643,
+    "c6": 10
    }
   ],
   "XAUUSD": [
@@ -2127,6 +2131,10 @@
    {
     "t": 1798677385827,
     "c6": 5
+   },
+   {
+    "t": 1798677469643,
+    "c6": 7
    }
   ],
   "EURUSD": [
@@ -3085,6 +3093,10 @@
    {
     "t": 1798677385827,
     "c6": 38
+   },
+   {
+    "t": 1798677469643,
+    "c6": 39
    }
   ],
   "GER40": [
@@ -4043,6 +4055,10 @@
    {
     "t": 1798677385827,
     "c6": 8
+   },
+   {
+    "t": 1798677469643,
+    "c6": 11
    }
   ],
   "BTCUSD": [
@@ -5000,6 +5016,10 @@
    },
    {
     "t": 1798677385827,
+    "c6": 26
+   },
+   {
+    "t": 1798677469643,
     "c6": 26
    }
   ],
@@ -5959,6 +5979,10 @@
    {
     "t": 1798677385827,
     "c6": 8
+   },
+   {
+    "t": 1798677469643,
+    "c6": 9
    }
   ]
  }
