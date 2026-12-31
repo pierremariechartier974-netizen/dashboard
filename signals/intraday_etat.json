@@ -32,12 +32,12 @@
      "dealId": "00000000-7de9-270a-04a5-00050055311e",
      "niveau": 3565.27,
      "garanti": true,
-     "stop": 3564.49
+     "stop": 3564.24
     }
    ],
-   "be": false,
+   "be": 3564.24,
    "tp5": false,
-   "maxFav": 1.0600000000000365,
+   "maxFav": 1.268000000000029,
    "zone": {
     "type": "supply",
     "tf": "M15",
@@ -95,15 +95,9 @@
   "M15|3568.28|3572.19": 1798706111952
  },
  "derniere_entree": 1798706111952,
- "derniere_bougie": 1798706280000,
+ "derniere_bougie": 1798706820000,
  "annonce_demarrage": 1797270835903,
  "diag": [
-  {
-   "t": 1797842460000,
-   "sens": "VENTE",
-   "e": 3641.73,
-   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (1 unité(s) de temps)"
-  },
   {
    "t": 1797842580000,
    "sens": "VENTE",
@@ -14719,6 +14713,18 @@
    "sens": "VENTE",
    "e": 3561.78,
    "raison": "zone déjà jouée"
+  },
+  {
+   "t": 1798706340000,
+   "sens": "VENTE",
+   "e": 3561.01,
+   "raison": "zone déjà jouée"
+  },
+  {
+   "t": 1798706400000,
+   "sens": "ACHAT",
+   "e": 3561.76,
+   "raison": "zone M15/M30 pas touchée pour la 1re fois dans l'heure (2 unité(s) de temps)"
   }
  ],
  "alertes": [
