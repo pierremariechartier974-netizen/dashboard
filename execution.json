@@ -514,5 +514,16 @@
  "jours_sans_trade_exceptions": [
   "2026-12-31"
  ],
- "_jours_sans_trade_exceptions": "31/12/2026 10h36 (Pierre) : trades autorisés aujourd'hui sur les marchés ouverts ; la règle des 24 et 31 décembre reste pour les années suivantes"
+ "_jours_sans_trade_exceptions": "31/12/2026 10h36 (Pierre) : trades autorisés aujourd'hui sur les marchés ouverts ; la règle des 24 et 31 décembre reste pour les années suivantes",
+ "blocages_reels": [
+  {
+   "de": "2026-12-31T16:00:00Z",
+   "a": "2027-01-03T21:00:00Z",
+   "sauf": [
+    "BTCUSD"
+   ],
+   "raison": "Nouvel An : positions fermées à 20 h, reprise à la réouverture du dimanche soir"
+  }
+ ],
+ "_blocages_reels": "31/12/2026 17h31 (Pierre) : plus de nouveau trade sur les comptes réels à partir de 20 h (heure de La Réunion) le 31/12, sauf BTC ; reprise automatique à la réouverture des marchés (dimanche 3/1 21 h UTC = lundi 1 h Réunion)"
 }

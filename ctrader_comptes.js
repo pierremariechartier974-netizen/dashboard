@@ -16,7 +16,7 @@ function rafraichirComptes() {
   try { const { execSync } = require('child_process'); execSync('git fetch -q origin main', { stdio: 'ignore', timeout: 20000 });
     const N = JSON.parse(execSync('git show origin/main:execution.json', { encoding: 'utf8', timeout: 10000 }));
     const L = (N.comptes_ctrader || []).filter(a => a.actif !== false && a.compte); if (!L.length) return;
-    const avant = COMPTES.map(a => a.compte).join(','); COMPTES.splice(0, COMPTES.length, ...L); CONF.symboles = N.symboles || CONF.symboles; CONF.jours_sans_trade_reel = N.jours_sans_trade_reel || []; CONF.jours_sans_trade_exceptions = N.jours_sans_trade_exceptions || [];
+    const avant = COMPTES.map(a => a.compte).join(','); COMPTES.splice(0, COMPTES.length, ...L); CONF.symboles = N.symboles || CONF.symboles; CONF.jours_sans_trade_reel = N.jours_sans_trade_reel || []; CONF.jours_sans_trade_exceptions = N.jours_sans_trade_exceptions || []; CONF.blocages_reels = N.blocages_reels || [];
     if (avant !== L.map(a => a.compte).join(',')) console.error('[cTrader] comptes mis à jour depuis origin/main :', L.map(a => a.nom).join(', '));
   } catch (e) { /* hors dépôt git ou réseau : on garde la configuration chargée */ }
 }
@@ -47,6 +47,9 @@ function garde(A, sig, plan, now, solde, e, pos) {
   if (!(A.actifs || CONF.actifs_autorises).includes(sig.symbole)) return `${sig.symbole} non autorisé sur ce compte`;
   { /* 26/12 (Pierre) : pas de nouveau trade sur les comptes réels les 24 et 31 décembre (liquidité faible, Francfort fermée) ; date de La Réunion */
     const jj = new Date(now + 4 * 36e5).toISOString().slice(0, 10), j = jj.slice(5); if ((CONF.jours_sans_trade_reel || []).includes(j) && !(CONF.jours_sans_trade_exceptions || []).includes(jj)) /* 31/12/2026 : exception datée, levée par Pierre */ return `pas de nouveau trade le ${j.slice(3)}/${j.slice(0, 2)} sur les comptes réels (veille de fête, liquidité faible)`; }
+  { /* 31/12 (Pierre) : périodes datées sans nouveau trade sur les comptes réels, sauf actifs exclus (ex. BTC) */
+    const B = (CONF.blocages_reels || []).find(b => now >= Date.parse(b.de) && now < Date.parse(b.a) && !(b.sauf || []).includes(sig.symbole));
+    if (B) return `pas de nouveau trade sur les comptes réels jusqu'au ${new Date(Date.parse(B.a)).toLocaleString('fr-FR', { timeZone: 'Indian/Reunion', weekday: 'long', day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit' })} (${B.raison || 'décision de Pierre'})`; }
   if ((sig.exclure_comptes || []).includes(+A.compte)) return 'trade d\'origine déjà pris sur ce compte (pas de reprise en double)';
   if (sig.limite && !(A.limite || []).includes(sig.symbole)) return `ordre limite ${sig.symbole} non prévu sur ce compte`; /* 21/12 : ordres limites par compte (Alpine : or ; Upcomers : leurs actifs) */
   const s = soir(A, now); if (s) return 'fin de journée PTB (positions fermées le soir) : pas de nouveau trade avant 18 h New York';
