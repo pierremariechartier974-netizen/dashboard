@@ -8967,7 +8967,7 @@
   "t": 1798732255220,
   "type": "ZONE",
   "statut": "ouvert",
-  "etapes": 0,
+  "etapes": 1,
   "source": "ordre limite (bord de zone)",
   "limite": true,
   "symbole": "EURUSD",
@@ -9057,6 +9057,7 @@
   "tp1_pris": false,
   "tp2_pris": false,
   "zones_opp": [],
-  "stop_courant": 1.05893
+  "stop_courant": 1.05751,
+  "nouveau_stop": 1.05751
  }
 ]
