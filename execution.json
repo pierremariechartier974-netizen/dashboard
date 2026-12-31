@@ -510,5 +510,9 @@
   "risque_pct": 0.25,
   "perte_max_jour_pct": 1.5,
   "_note": "30/12 (Pierre) : module Overdrive en test sur le compte démo « Test indicateur », journal (signals/overdrive_trades.json) et limite du jour séparés de l'indicateur VWAP. Backtest 2 ans (variante papier30) : Nasdaq fort +171R PF 1,43, BTC +319R PF 1,14, DAX +110R PF 1,13, USD/JPY +123R PF 1,08, or fort +85R PF 1,11 ; EUR/USD exclu (perdant). Frais de stop garanti Capital.com non compris."
- }
+ },
+ "jours_sans_trade_exceptions": [
+  "2026-12-31"
+ ],
+ "_jours_sans_trade_exceptions": "31/12/2026 10h36 (Pierre) : trades autorisés aujourd'hui sur les marchés ouverts ; la règle des 24 et 31 décembre reste pour les années suivantes"
 }
