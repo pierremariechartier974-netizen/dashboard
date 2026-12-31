@@ -1,0 +1,125 @@
+{
+ "cle": "XAUUSD|1|3546.82",
+ "t": 1798738949934,
+ "type": "ZONE",
+ "statut": "non pris (obstacle avant 2R)",
+ "etapes": 0,
+ "source": "ordre limite (bord de zone)",
+ "limite": true,
+ "symbole": "XAUUSD",
+ "sens": "ACHAT",
+ "entree": 3572.4,
+ "stop": 3544.23,
+ "zone": [
+  3546.82,
+  3572.73
+ ],
+ "epic": "GOLD",
+ "eurusd": 1.0553,
+ "etoiles": 4,
+ "variables": {
+  "vpin_eleve": 0,
+  "flux_aligne": 0,
+  "flux_contre": 0,
+  "zone_h4": 1,
+  "zone_h1_h4": 1,
+  "zone_fraiche": 1,
+  "zone_fvg": 0,
+  "zone_fib": 1,
+  "htf_aligne": 1,
+  "htf_contre": 0,
+  "ema50_h1_aligne": 1,
+  "ema200_h1_aligne": 0,
+  "inter_aligne": 0,
+  "inter_contre": 1,
+  "biais_macro_aligne": 0,
+  "gamma_confluence": 1,
+  "achat": 1,
+  "zone_flip": 1
+ },
+ "obstacles": [
+  {
+   "p": 3602.95,
+   "n": "supply H4",
+   "zone": 1,
+   "majeur": true
+  },
+  {
+   "p": 3648.38,
+   "n": "supply H1",
+   "zone": 1,
+   "majeur": true
+  },
+  {
+   "p": 3690.29,
+   "n": "PWH"
+  },
+  {
+   "p": 3579.37,
+   "n": "AH"
+  },
+  {
+   "p": 3624.14,
+   "n": "EQH"
+  },
+  {
+   "p": 3598.58,
+   "n": "mur gamma R1"
+  },
+  {
+   "p": 3713.67,
+   "n": "mur gamma R2"
+  },
+  {
+   "p": 3822.89,
+   "n": "mur gamma R3"
+  },
+  {
+   "p": 3585.73,
+   "n": "supply M15",
+   "zone": 1,
+   "majeur": false
+  },
+  {
+   "p": 3591.67,
+   "n": "supply M15",
+   "zone": 1,
+   "majeur": false
+  }
+ ],
+ "tp1": 3628.74,
+ "tp2": 3822.89,
+ "tp3": 3822.89,
+ "gestion": "suivi",
+ "be_r": 1.5,
+ "tp1_r": 2,
+ "tp1_part": 0.25,
+ "cibles": [
+  {
+   "p": 3648.38,
+   "n": "cible",
+   "rr": 2.7
+  },
+  {
+   "p": 3690.29,
+   "n": "cible",
+   "rr": 4.18
+  },
+  {
+   "p": 3713.67,
+   "n": "cible",
+   "rr": 5.01
+  },
+  {
+   "p": 3822.89,
+   "n": "cible",
+   "rr": 8.89
+  }
+ ],
+ "risque_facteur": 0.125,
+ "obstacle_test": {
+  "p": 3602.95,
+  "n": "supply H4"
+ },
+ "reprise_limite": true
+}
