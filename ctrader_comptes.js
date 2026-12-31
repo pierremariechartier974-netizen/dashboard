@@ -16,7 +16,7 @@ function rafraichirComptes() {
   try { const { execSync } = require('child_process'); execSync('git fetch -q origin main', { stdio: 'ignore', timeout: 20000 });
     const N = JSON.parse(execSync('git show origin/main:execution.json', { encoding: 'utf8', timeout: 10000 }));
     const L = (N.comptes_ctrader || []).filter(a => a.actif !== false && a.compte); if (!L.length) return;
-    const avant = COMPTES.map(a => a.compte).join(','); COMPTES.splice(0, COMPTES.length, ...L); CONF.symboles = N.symboles || CONF.symboles;
+    const avant = COMPTES.map(a => a.compte).join(','); COMPTES.splice(0, COMPTES.length, ...L); CONF.symboles = N.symboles || CONF.symboles; CONF.jours_sans_trade_reel = N.jours_sans_trade_reel || []; CONF.jours_sans_trade_exceptions = N.jours_sans_trade_exceptions || [];
     if (avant !== L.map(a => a.compte).join(',')) console.error('[cTrader] comptes mis à jour depuis origin/main :', L.map(a => a.nom).join(', '));
   } catch (e) { /* hors dépôt git ou réseau : on garde la configuration chargée */ }
 }
