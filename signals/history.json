@@ -7713,7 +7713,7 @@
    "m3": false,
    "m5": false
   },
-  "statut": "ouvert",
+  "statut": "clos",
   "etapes": 1,
   "stop_initial": 26364.9,
   "tp1_pris": true,
@@ -7728,7 +7728,12 @@
   "stop_courant": 26465,
   "kz_be_t": 1798615825180,
   "tp1_annonce": true,
-  "nouveau_stop": 26465
+  "nouveau_stop": 26465,
+  "retournement": true,
+  "issue": "retournement : rejet M15 confirmé sur la zone H1 26 496,0–26 521,5, position fermée",
+  "r": 0.53,
+  "clos_le": 1798701024472,
+  "kz_libere": 1798701024472
  },
  {
   "cle": "EURUSD|-1|1.06686",
