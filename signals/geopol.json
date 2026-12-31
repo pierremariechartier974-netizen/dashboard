@@ -1,227 +1,93 @@
 {
- "le": 1798711582450,
+ "le": 1798714290570,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 1.5,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 22,
-   "titres_24h": 100,
-   "escalade": 20,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
    "apaisement": 0,
-   "ton": 0.59,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Iran waves regional threat, oil prices rise after report about US attack plans - The Arab Weekly",
-     "source": "The Arab Weekly",
-     "date": "Thu, 31 Dec 2026 09:51:40 GMT"
-    },
-    {
-     "titre": "Iran Reports 7 Oil Tankers Hit Naval Mines in Strait of Hormuz as Trump Weighs Renewed Military Strikes A - Benzinga",
-     "source": "Benzinga",
-     "date": "Thu, 31 Dec 2026 09:42:17 GMT"
-    },
-    {
-     "titre": "$80.00; WTI Oil rallies on higher geopolitical risks, escalating Hormuz incidents - FXStreet",
-     "source": "FXStreet",
-     "date": "Thu, 31 Dec 2026 09:35:06 GMT"
-    },
-    {
-     "titre": "Trump is pushing Cuba's economy to the brink. Here's how bad it is. - Fresno Bee",
-     "source": "Fresno Bee",
-     "date": "Thu, 31 Dec 2026 09:34:00 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.41,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 16,
-   "titres_24h": 38,
-   "escalade": 13,
-   "apaisement": 1,
-   "ton": 0.52,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "What I Got Right and Wrong in 2026 - Robin J Brooks | Substack",
-     "source": "Robin J Brooks | Substack",
-     "date": "Thu, 31 Dec 2026 10:01:57 GMT"
-    },
-    {
-     "titre": "Gold heads for biggest annual drop since 2013 amid war and rate hikes - FlipItMoney",
-     "source": "FlipItMoney",
-     "date": "Thu, 31 Dec 2026 09:24:08 GMT"
-    },
-    {
-     "titre": "War Shocks Lift Interest Rates With a Lag and Gold Loses Its Appeal - www.stonex.com",
-     "source": "www.stonex.com",
-     "date": "Thu, 31 Dec 2026 09:14:04 GMT"
-    },
-    {
-     "titre": "Gold's sharpest decline in 13 years - Haberler.com",
-     "source": "Haberler.com",
-     "date": "Thu, 31 Dec 2026 09:00:00 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.91,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 33,
-   "titres_24h": 88,
-   "escalade": 32,
-   "apaisement": 34,
-   "ton": -0.04,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Russia Restores Abandoned Military Airfields Near Estonia - Oj - Odessa Journal",
-     "source": "Odessa Journal",
-     "date": "Thu, 31 Dec 2026 10:00:14 GMT"
-    },
-    {
-     "titre": "Blocked GPS, arrests and cancelled dives: how the Russia-Ukraine war is interfering with scientific work at sea - The Guardian",
-     "source": "The Guardian",
-     "date": "Thu, 31 Dec 2026 10:00:00 GMT"
-    },
-    {
-     "titre": "Ukraine Regained More Territory in 2026 Than Prior Three Years Combined—With Fewer Losses - UNITED24 Media",
-     "source": "UNITED24 Media",
-     "date": "Thu, 31 Dec 2026 09:50:02 GMT"
-    },
-    {
-     "titre": "Merz Reaffirms Germany’s Support for Ukraine - Kyiv Post",
-     "source": "Kyiv Post",
-     "date": "Thu, 31 Dec 2026 09:37:47 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 1.01,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 12,
-   "titres_24h": 55,
-   "escalade": 7,
-   "apaisement": 1,
-   "ton": 0.33,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Russia accuses Ukraine of violating ceasefire 420 times - Breakingthenews.net",
-     "source": "Breakingthenews.net",
-     "date": "Thu, 31 Dec 2026 09:50:00 GMT"
-    },
-    {
-     "titre": "Bank of France Official Urges Economists to Test Models Against Past Policies - TOKENPOST",
-     "source": "TOKENPOST",
-     "date": "Thu, 31 Dec 2026 09:13:01 GMT"
-    },
-    {
-     "titre": "Weaponising Crude: Trump’s Venezuela oil squeeze on Cuba tests China, Russia & global norms - Financial Express",
-     "source": "Financial Express",
-     "date": "Thu, 31 Dec 2026 08:01:50 GMT"
-    },
-    {
-     "titre": "European Power Prices Ending Year at Highest Since Energy Crisis - Bloomberg.com",
-     "source": "Bloomberg.com",
-     "date": "Thu, 31 Dec 2026 07:59:00 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.08,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 23,
-   "titres_24h": 98,
-   "escalade": 10,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
    "apaisement": 0,
-   "ton": 0.24,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Poloniex Announces Daily Crypto Wrap Highlighting Regulatory Focus - Cryptonews.net",
-     "source": "Cryptonews.net",
-     "date": "Thu, 31 Dec 2026 09:27:14 GMT"
-    },
-    {
-     "titre": "Crypto Markets Test Investor Conviction as ETF Outflows and Rates Bite - kalkine.ca",
-     "source": "kalkine.ca",
-     "date": "Thu, 31 Dec 2026 09:21:00 GMT"
-    },
-    {
-     "titre": "Cambodia detains North Korean man over fraud, money laundering charges linked to $1.2 billion in bitcoin transfers: report - The Block",
-     "source": "The Block",
-     "date": "Thu, 31 Dec 2026 09:13:35 GMT"
-    },
-    {
-     "titre": "Bitcoin ETFs Return to Inflows, Fidelity Leads $53 Million Rebound - Coinpaper",
-     "source": "Coinpaper",
-     "date": "Thu, 31 Dec 2026 09:11:13 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "AUDUSD": {
    "nom": "AUD/USD",
-   "niveau": "extrême",
-   "pic_couverture": 3.62,
+   "niveau": "normal",
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 40,
-   "titres_24h": 81,
-   "escalade": 42,
-   "apaisement": 5,
-   "ton": 0.64,
-   "sens_probable": -1,
-   "titres": [
-    {
-     "titre": "How trade, war and bailouts defined 2026 for Minnesota’s farmers - MPR News",
-     "source": "MPR News",
-     "date": "Thu, 31 Dec 2026 10:00:00 GMT"
-    },
-    {
-     "titre": "Stephenson Harwood confirms exit of lawyer facing China spying allegations - Non-Billable",
-     "source": "Non-Billable",
-     "date": "Thu, 31 Dec 2026 10:00:00 GMT"
-    },
-    {
-     "titre": "How Chinese Carmakers Are Avoiding Europe’s Tariffs: Building EVs in Spain - WSJ",
-     "source": "WSJ",
-     "date": "Thu, 31 Dec 2026 09:31:39 GMT"
-    },
-    {
-     "titre": "'You need to join the race': BYD executive Stella Li responds to Ford CEO Jim Farley’s China warning - Fortune",
-     "source": "Fortune",
-     "date": "Thu, 31 Dec 2026 09:20:00 GMT"
-    }
-   ],
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
+   "sens_probable": 0,
+   "titres": [],
    "source": "Google News"
   }
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1798106784552,
-    "c6": 20
-   },
-   {
-    "t": 1798109480756,
-    "c6": 23
-   },
    {
     "t": 1798112185651,
     "c6": 22
@@ -1169,17 +1035,13 @@
    {
     "t": 1798711582450,
     "c6": 22
+   },
+   {
+    "t": 1798714290570,
+    "c6": 0
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1798106784552,
-    "c6": 11
-   },
-   {
-    "t": 1798109480756,
-    "c6": 8
-   },
    {
     "t": 1798112185651,
     "c6": 8
@@ -2127,17 +1989,13 @@
    {
     "t": 1798711582450,
     "c6": 16
+   },
+   {
+    "t": 1798714290570,
+    "c6": 0
    }
   ],
   "EURUSD": [
-   {
-    "t": 1798106784552,
-    "c6": 46
-   },
-   {
-    "t": 1798109480756,
-    "c6": 48
-   },
    {
     "t": 1798112185651,
     "c6": 55
@@ -3085,17 +2943,13 @@
    {
     "t": 1798711582450,
     "c6": 33
+   },
+   {
+    "t": 1798714290570,
+    "c6": 0
    }
   ],
   "GER40": [
-   {
-    "t": 1798106784552,
-    "c6": 12
-   },
-   {
-    "t": 1798109480756,
-    "c6": 16
-   },
    {
     "t": 1798112185651,
     "c6": 19
@@ -4043,17 +3897,13 @@
    {
     "t": 1798711582450,
     "c6": 12
+   },
+   {
+    "t": 1798714290570,
+    "c6": 0
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1798106784552,
-    "c6": 27
-   },
-   {
-    "t": 1798109480756,
-    "c6": 26
-   },
    {
     "t": 1798112185651,
     "c6": 31
@@ -5001,17 +4851,13 @@
    {
     "t": 1798711582450,
     "c6": 23
+   },
+   {
+    "t": 1798714290570,
+    "c6": 0
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1798106784552,
-    "c6": 31
-   },
-   {
-    "t": 1798109480756,
-    "c6": 32
-   },
    {
     "t": 1798112185651,
     "c6": 31
@@ -5959,6 +5805,10 @@
    {
     "t": 1798711582450,
     "c6": 40
+   },
+   {
+    "t": 1798714290570,
+    "c6": 0
    }
   ]
  }
