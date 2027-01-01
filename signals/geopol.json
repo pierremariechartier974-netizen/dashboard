@@ -1,107 +1,65 @@
 {
- "le": 1798834576162,
+ "le": 1798837293156,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.65,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 10,
-   "titres_24h": 74,
-   "escalade": 26,
-   "apaisement": 2,
-   "ton": 0.53,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Oil tanker attacked in the Strait of Hormuz; Two Indian seafarers missing - Dailyhunt",
-     "source": "Dailyhunt",
-     "date": "Fri, 01 Jan 2027 17:24:25 GMT"
-    },
-    {
-     "titre": "Iran reports fires on two supertankers due to naval mines in the Strait of Hormuz - Demócrata",
-     "source": "Demócrata",
-     "date": "Fri, 01 Jan 2027 17:04:29 GMT"
-    },
-    {
-     "titre": "3 Oil Tanker Stocks To Watch If Hormuz Risk Disrupts Shipping - Simply Wall St",
-     "source": "Simply Wall St",
-     "date": "Fri, 01 Jan 2027 16:09:19 GMT"
-    },
-    {
-     "titre": "Iran claims four oil tankers catch fire after hitting naval mines in Strait of Hormuz - Daijiworld",
-     "source": "Daijiworld",
-     "date": "Fri, 01 Jan 2027 16:08:41 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.83,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 9,
-   "titres_24h": 54,
-   "escalade": 11,
-   "apaisement": 1,
-   "ton": 0.48,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Oil demand shrank in 2026. Analysts say it won't make up the loss in 2027. - Marketplace.org",
-     "source": "Marketplace.org",
-     "date": "Fri, 01 Jan 2027 19:25:50 GMT"
-    },
-    {
-     "titre": "Sensex, Nifty end lower as crude oil rally revives US-Iran conflict fears - Dailyhunt",
-     "source": "Dailyhunt",
-     "date": "Fri, 01 Jan 2027 17:41:37 GMT"
-    },
-    {
-     "titre": "Global Technology, Business and Economic Shocks of 2026: The Year AI, War, Trade Tensions and Energy Disruptions Reshaped the World - Techeconomy",
-     "source": "Techeconomy",
-     "date": "Fri, 01 Jan 2027 17:19:21 GMT"
-    },
-    {
-     "titre": "The geopolitical controversy, the absence of women and a functional direction mark the Vienna New Year's Concert - Diari ARA",
-     "source": "Diari ARA",
-     "date": "Fri, 01 Jan 2027 17:17:14 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.96,
+   "pic_couverture": 0.9,
    "reference": "7 j",
-   "titres_6h": 33,
+   "titres_6h": 31,
    "titres_24h": 84,
-   "escalade": 37,
+   "escalade": 36,
    "apaisement": 35,
-   "ton": 0.03,
+   "ton": 0.01,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Latest news on the war in Ukraine. Zelensky: ‘The Russians are losing 50,000 men a month’. Kyiv reports breaches of the New Year’s truce - Il Sole 24 ORE",
-     "source": "Il Sole 24 ORE",
-     "date": "Fri, 01 Jan 2027 20:12:34 GMT"
+     "titre": "King Frederik X of Denmark Calls on Allies to Stand With Ukraine for as Long as It Takes - UNITED24 Media",
+     "source": "UNITED24 Media",
+     "date": "Fri, 01 Jan 2027 20:50:28 GMT"
     },
     {
-     "titre": "Russia accuses Ukraine of 4,007 ceasefire violations - سانا",
-     "source": "سانا",
-     "date": "Fri, 01 Jan 2027 19:44:40 GMT"
+     "titre": "Russia Hit Ukraine's Energy System Over 10,000 Times in 2026. Repair Crews Kept It Running - UNITED24 Media",
+     "source": "UNITED24 Media",
+     "date": "Fri, 01 Jan 2027 20:42:16 GMT"
     },
     {
-     "titre": "Two-day Russia-Ukraine ceasefire largely holds despite frontline attacks - CNN",
-     "source": "CNN",
-     "date": "Fri, 01 Jan 2027 19:28:04 GMT"
+     "titre": "Russian Attacks Killed Six Civilians During New Year Ceasefire, Ukraine’s General Staff Says: 29 outlets compared - NewsCord",
+     "source": "NewsCord",
+     "date": "Fri, 01 Jan 2027 20:32:02 GMT"
     },
     {
-     "titre": "Trump officials say China, possibly Russia are helping Cuba with drones - NBC News",
-     "source": "NBC News",
-     "date": "Fri, 01 Jan 2027 18:43:12 GMT"
+     "titre": "Russia, Ukraine accuse each other of thousands of New Year truce violations - Reuters",
+     "source": "Reuters",
+     "date": "Fri, 01 Jan 2027 20:04:45 GMT"
     }
    ],
    "source": "Google News"
@@ -109,69 +67,48 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.93,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 10,
-   "titres_24h": 52,
-   "escalade": 14,
-   "apaisement": 4,
-   "ton": 0.4,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Declassified US Intelligence Links China and Possibly Russia to Cuba’s Drone Program - UNITED24 Media",
-     "source": "UNITED24 Media",
-     "date": "Fri, 01 Jan 2027 18:59:41 GMT"
-    },
-    {
-     "titre": "Putin will 'weaponise' cost of living crisis & make UK food prices soar - The Irish Sun",
-     "source": "The Irish Sun",
-     "date": "Fri, 01 Jan 2027 18:27:43 GMT"
-    },
-    {
-     "titre": "Russian and Ukrainian prisoners of war regain their freedom through negotiations in Abu Dhabi - Atalayar",
-     "source": "Atalayar",
-     "date": "Fri, 01 Jan 2027 17:48:20 GMT"
-    },
-    {
-     "titre": "Europe shuts the door on Russian gas, with the US emerging as the biggest winner - BGNES",
-     "source": "BGNES",
-     "date": "Fri, 01 Jan 2027 16:06:13 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.45,
+   "pic_couverture": 1.65,
    "reference": "7 j",
-   "titres_6h": 29,
+   "titres_6h": 33,
    "titres_24h": 99,
-   "escalade": 14,
+   "escalade": 12,
    "apaisement": 2,
-   "ton": 0.2,
+   "ton": 0.17,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Spot ETF Flows: Bitcoin, Ether Out; Solana In - Briefs Finance",
+     "source": "Briefs Finance",
+     "date": "Fri, 01 Jan 2027 20:54:00 GMT"
+    },
+    {
+     "titre": "US Spot Bitcoin ETFs Post First Year of Net Outflows - The Defiant",
+     "source": "The Defiant",
+     "date": "Fri, 01 Jan 2027 20:53:53 GMT"
+    },
     {
      "titre": "IRS Eases Withholding on Foreign Crypto Staking Rewards, Lifting Potential Payouts for Ether Staking ETF Investors - bloomingbit",
      "source": "bloomingbit",
      "date": "Fri, 01 Jan 2027 20:12:06 GMT"
     },
     {
-     "titre": "Why IRS relief may leave overseas Ethereum ETF investors with the same staking payout - CryptoSlate",
-     "source": "CryptoSlate",
-     "date": "Fri, 01 Jan 2027 19:30:09 GMT"
-    },
-    {
-     "titre": "BoG, SEC ban crypto firms from using ‘guaranteed’, ‘assured’ in promotions - GBC Ghana Online",
-     "source": "GBC Ghana Online",
-     "date": "Fri, 01 Jan 2027 19:18:00 GMT"
-    },
-    {
-     "titre": "SEC, BoG clamp down on misleading crypto advertisements | Business Live - Modern Ghana",
-     "source": "Modern Ghana",
-     "date": "Fri, 01 Jan 2027 19:10:00 GMT"
+     "titre": "US Justice Department Seeks Forfeiture of $8.06 Million in XRP, Bitcoin and Tether; 89% Seized From Binance - bloomingbit",
+     "source": "bloomingbit",
+     "date": "Fri, 01 Jan 2027 20:10:43 GMT"
     }
    ],
    "source": "Google News"
@@ -179,13 +116,13 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.8,
+   "pic_couverture": 0.4,
    "reference": "7 j",
-   "titres_6h": 8,
-   "titres_24h": 46,
-   "escalade": 17,
-   "apaisement": 1,
-   "ton": 0.84,
+   "titres_6h": 4,
+   "titres_24h": 45,
+   "escalade": 16,
+   "apaisement": 0,
+   "ton": 0.94,
    "sens_probable": 0,
    "titres": [
     {
@@ -214,10 +151,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1798232191106,
-    "c6": 7
-   },
    {
     "t": 1798234222646,
     "c6": 7
@@ -1169,13 +1102,13 @@
    {
     "t": 1798834576162,
     "c6": 10
+   },
+   {
+    "t": 1798837293156,
+    "c6": 0
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1798232191106,
-    "c6": 7
-   },
    {
     "t": 1798234222646,
     "c6": 9
@@ -2127,13 +2060,13 @@
    {
     "t": 1798834576162,
     "c6": 9
+   },
+   {
+    "t": 1798837293156,
+    "c6": 0
    }
   ],
   "EURUSD": [
-   {
-    "t": 1798232191106,
-    "c6": 41
-   },
    {
     "t": 1798234222646,
     "c6": 39
@@ -3085,13 +3018,13 @@
    {
     "t": 1798834576162,
     "c6": 33
+   },
+   {
+    "t": 1798837293156,
+    "c6": 31
    }
   ],
   "GER40": [
-   {
-    "t": 1798232191106,
-    "c6": 12
-   },
    {
     "t": 1798234222646,
     "c6": 10
@@ -4043,13 +3976,13 @@
    {
     "t": 1798834576162,
     "c6": 10
+   },
+   {
+    "t": 1798837293156,
+    "c6": 0
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1798232191106,
-    "c6": 28
-   },
    {
     "t": 1798234222646,
     "c6": 25
@@ -5001,13 +4934,13 @@
    {
     "t": 1798834576162,
     "c6": 29
+   },
+   {
+    "t": 1798837293156,
+    "c6": 33
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1798232191106,
-    "c6": 5
-   },
    {
     "t": 1798234222646,
     "c6": 4
@@ -5959,6 +5892,10 @@
    {
     "t": 1798834576162,
     "c6": 8
+   },
+   {
+    "t": 1798837293156,
+    "c6": 4
    }
   ]
  }
