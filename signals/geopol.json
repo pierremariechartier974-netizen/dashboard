@@ -1,37 +1,37 @@
 {
- "le": 1798767986688,
+ "le": 1798770683422,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.4,
+   "pic_couverture": 0.26,
    "reference": "7 j",
-   "titres_6h": 6,
-   "titres_24h": 94,
-   "escalade": 19,
-   "apaisement": 1,
-   "ton": 0.5,
+   "titres_6h": 4,
+   "titres_24h": 98,
+   "escalade": 20,
+   "apaisement": 3,
+   "ton": 0.41,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Liberia-Flagged Oil Tanker Hit By Projectile Near Hormuz, 2 Indians Among 3 Crew Members Missing - The Daily Jagran",
+     "source": "The Daily Jagran",
+     "date": "Fri, 01 Jan 2027 02:03:00 GMT"
+    },
+    {
+     "titre": "Two Indian seafarers missing after Liberia-flagged oil tanker attacked near Strait of Hormuz: Shipping Min - The Economic Times",
+     "source": "The Economic Times",
+     "date": "Fri, 01 Jan 2027 01:49:34 GMT"
+    },
+    {
+     "titre": "Breaking News Live Updates: Two Indian seafarers missing after oil tanker attacked in Strait of Hormuz - The Times of India",
+     "source": "The Times of India",
+     "date": "Thu, 31 Dec 2026 23:50:16 GMT"
+    },
     {
      "titre": "Two Indian seafarers missing after oil tanker attacked in Strait of Hormuz - The Hindu",
      "source": "The Hindu",
      "date": "Thu, 31 Dec 2026 23:45:03 GMT"
-    },
-    {
-     "titre": "Two Indian seafarers missing after Liberia-flagged oil tanker attacked in Hormuz Strait - The Hans India",
-     "source": "The Hans India",
-     "date": "Thu, 31 Dec 2026 22:32:18 GMT"
-    },
-    {
-     "titre": "Oil prices surge over 5% on report US may strike Iran again - China Labour Bulletin",
-     "source": "China Labour Bulletin",
-     "date": "Thu, 31 Dec 2026 20:24:36 GMT"
-    },
-    {
-     "titre": "Brent Crude Price: $90.33 Close as Trump Weighs Iran Strikes - globaloilshock.com",
-     "source": "globaloilshock.com",
-     "date": "Thu, 31 Dec 2026 20:18:00 GMT"
     }
    ],
    "source": "Google News"
@@ -39,24 +39,19 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.44,
+   "pic_couverture": 0.35,
    "reference": "7 j",
-   "titres_6h": 5,
-   "titres_24h": 36,
-   "escalade": 14,
+   "titres_6h": 4,
+   "titres_24h": 35,
+   "escalade": 12,
    "apaisement": 0,
-   "ton": 0.82,
+   "ton": 0.8,
    "sens_probable": 0,
    "titres": [
     {
      "titre": "Importing Gold? CBIC Revises Tariffs For Yellow Metal, Silver, Other Commodities - NDTV Profit",
      "source": "NDTV Profit",
      "date": "Fri, 01 Jan 2027 01:22:24 GMT"
-    },
-    {
-     "titre": "Space, Nuclear Giant Triples In 2026 - Business Today",
-     "source": "Business Today",
-     "date": "Thu, 31 Dec 2026 22:48:49 GMT"
     },
     {
      "titre": "Precious metals rally on final trading day of 2026 as copper tariffs and geopolitical tensions roil markets – Kitco PM Report - Kitco",
@@ -67,6 +62,11 @@
      "titre": "US Seizes $475M in Iran-Linked Crypto for Gold Star Families, War Victims - Hoodline",
      "source": "Hoodline",
      "date": "Thu, 31 Dec 2026 21:43:52 GMT"
+    },
+    {
+     "titre": "Gold set for worst year since 2013 as the Iran war, rate hikes bite - The Star",
+     "source": "The Star",
+     "date": "Thu, 31 Dec 2026 21:04:48 GMT"
     }
    ],
    "source": "Google News"
@@ -74,19 +74,19 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.68,
+   "pic_couverture": 0.48,
    "reference": "7 j",
-   "titres_6h": 24,
-   "titres_24h": 86,
-   "escalade": 27,
-   "apaisement": 35,
-   "ton": -0.13,
+   "titres_6h": 17,
+   "titres_24h": 85,
+   "escalade": 23,
+   "apaisement": 32,
+   "ton": -0.16,
    "sens_probable": 0,
    "titres": [
     {
      "titre": "European leaders address war, economic challenges in New Year messages - Al Jazeera",
      "source": "Al Jazeera",
-     "date": "Fri, 01 Jan 2027 01:32:25 GMT"
+     "date": "Fri, 01 Jan 2027 01:37:02 GMT"
     },
     {
      "titre": "Ukraine war briefing: Russia made almost no battlefield advances in 2026, analysis shows - The Guardian",
@@ -109,34 +109,34 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.54,
+   "pic_couverture": 0.8,
    "reference": "7 j",
-   "titres_6h": 6,
-   "titres_24h": 53,
+   "titres_6h": 9,
+   "titres_24h": 50,
    "escalade": 8,
    "apaisement": 1,
-   "ton": 0.28,
+   "ton": 0.27,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Our View: Cyprus cannot afford another energy crisis - Cyprus Mail",
+     "source": "Cyprus Mail",
+     "date": "Fri, 01 Jan 2027 02:21:22 GMT"
+    },
+    {
+     "titre": "Electricity in Europe has become more than twice as expensive – what to expect from prices in 2027 - Українські Національні Новини (УНН)",
+     "source": "Українські Національні Новини (УНН)",
+     "date": "Fri, 01 Jan 2027 01:54:25 GMT"
+    },
     {
      "titre": "US: Russia-Ukraine ceasefire remains in effect - Breakingthenews.net",
      "source": "Breakingthenews.net",
      "date": "Fri, 01 Jan 2027 00:46:00 GMT"
     },
     {
-     "titre": "Global Economy 2027: Resilience Under the Pressures of Conflict, Inflation, and AI - Vietnam.vn",
-     "source": "Vietnam.vn",
-     "date": "Thu, 31 Dec 2026 23:49:47 GMT"
-    },
-    {
-     "titre": "The Intensifying Pursuit of Power: Six Forces Shaping the Electricity Era in 2027 - POWER Magazine",
-     "source": "POWER Magazine",
-     "date": "Thu, 31 Dec 2026 23:08:20 GMT"
-    },
-    {
-     "titre": "Russia, Ukraine swap 1,400 prisoners of war in Belarus - The Hans India",
-     "source": "The Hans India",
-     "date": "Thu, 31 Dec 2026 23:07:55 GMT"
+     "titre": "Putin will 'weaponise' cost of living crisis & make UK food prices soar - The Irish Sun",
+     "source": "The Irish Sun",
+     "date": "Thu, 31 Dec 2026 23:56:10 GMT"
     }
    ],
    "source": "Google News"
@@ -144,34 +144,34 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.78,
+   "pic_couverture": 0.49,
    "reference": "7 j",
-   "titres_6h": 16,
-   "titres_24h": 98,
-   "escalade": 9,
+   "titres_6h": 10,
+   "titres_24h": 97,
+   "escalade": 8,
    "apaisement": 0,
-   "ton": 0.22,
+   "ton": 0.24,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Romania Gives Regulator Authority Over Crypto Service Providers - www.tokenpost.com",
-     "source": "www.tokenpost.com",
-     "date": "Fri, 01 Jan 2027 01:39:00 GMT"
-    },
-    {
-     "titre": "Ghana Regulators Require 70% Cold Storage for Crypto Custodians - TOKENPOST",
-     "source": "TOKENPOST",
-     "date": "Fri, 01 Jan 2027 00:12:00 GMT"
-    },
-    {
-     "titre": "Romania Establishes Crypto Licensing Regime Under EU MiCA Rules - TOKENPOST",
-     "source": "TOKENPOST",
-     "date": "Fri, 01 Jan 2027 00:05:00 GMT"
+     "titre": "Bank of Ghana and SEC issue three crypto regulatory guidelines; custodians must hold at least 70% of client assets in cold wallets - WEEX",
+     "source": "WEEX",
+     "date": "Fri, 01 Jan 2027 02:04:23 GMT"
     },
     {
      "titre": "Aave Clears $84M of Kelp DAO Hack Debt on Largest Market - CoinMarketCap",
      "source": "CoinMarketCap",
      "date": "Thu, 31 Dec 2026 22:45:00 GMT"
+    },
+    {
+     "titre": "Wallets linked to the 3iQ Bitcoin ETF moved 2,0... - Pluang",
+     "source": "Pluang",
+     "date": "Thu, 31 Dec 2026 22:43:34 GMT"
+    },
+    {
+     "titre": "3iQ Bitcoin ETF Moves 2,016 BTC to New Wallet in Six Hours; Tracked Address Holds 3,549 BTC Worth $175 Million - TradingView",
+     "source": "TradingView",
+     "date": "Thu, 31 Dec 2026 22:14:48 GMT"
     }
    ],
    "source": "Google News"
@@ -179,45 +179,20 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 1.22,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 13,
-   "titres_24h": 62,
-   "escalade": 18,
-   "apaisement": 1,
-   "ton": 0.68,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Carney denounces US auto tariffs, vows action to protect Canadian interests - Al-Bawaba",
-     "source": "Al-Bawaba",
-     "date": "Fri, 01 Jan 2027 01:00:40 GMT"
-    },
-    {
-     "titre": "US Raises Canadian Auto Tariffs to 35 Percent - cwibc.co.id",
-     "source": "cwibc.co.id",
-     "date": "Fri, 01 Jan 2027 00:07:32 GMT"
-    },
-    {
-     "titre": "Trump raises US auto tariffs on Canada in trade war escalation - BBC",
-     "source": "BBC",
-     "date": "Thu, 31 Dec 2026 23:49:15 GMT"
-    },
-    {
-     "titre": "Beijing's Selective Stimulus: Goldman Sachs on China's Great Consumer Rebalancing - The Dark Side Of The Boom",
-     "source": "The Dark Side Of The Boom",
-     "date": "Thu, 31 Dec 2026 23:09:03 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   }
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1798165602654,
-    "c6": 8
-   },
    {
     "t": 1798168298464,
     "c6": 5
@@ -1165,13 +1140,13 @@
    {
     "t": 1798767986688,
     "c6": 6
+   },
+   {
+    "t": 1798770683422,
+    "c6": 4
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1798165602654,
-    "c6": 9
-   },
    {
     "t": 1798168298464,
     "c6": 12
@@ -2119,13 +2094,13 @@
    {
     "t": 1798767986688,
     "c6": 5
+   },
+   {
+    "t": 1798770683422,
+    "c6": 4
    }
   ],
   "EURUSD": [
-   {
-    "t": 1798165602654,
-    "c6": 24
-   },
    {
     "t": 1798168298464,
     "c6": 24
@@ -3073,13 +3048,13 @@
    {
     "t": 1798767986688,
     "c6": 24
+   },
+   {
+    "t": 1798770683422,
+    "c6": 17
    }
   ],
   "GER40": [
-   {
-    "t": 1798165602654,
-    "c6": 8
-   },
    {
     "t": 1798168298464,
     "c6": 6
@@ -4027,13 +4002,13 @@
    {
     "t": 1798767986688,
     "c6": 6
+   },
+   {
+    "t": 1798770683422,
+    "c6": 9
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1798165602654,
-    "c6": 23
-   },
    {
     "t": 1798168298464,
     "c6": 19
@@ -4981,13 +4956,13 @@
    {
     "t": 1798767986688,
     "c6": 16
+   },
+   {
+    "t": 1798770683422,
+    "c6": 10
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1798165602654,
-    "c6": 11
-   },
    {
     "t": 1798168298464,
     "c6": 10
@@ -5935,6 +5910,10 @@
    {
     "t": 1798767986688,
     "c6": 13
+   },
+   {
+    "t": 1798770683422,
+    "c6": 0
    }
   ]
  }
