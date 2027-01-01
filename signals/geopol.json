@@ -1,18 +1,23 @@
 {
- "le": 1798811493202,
+ "le": 1798814182990,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.92,
+   "pic_couverture": 0.91,
    "reference": "7 j",
    "titres_6h": 14,
-   "titres_24h": 97,
+   "titres_24h": 96,
    "escalade": 15,
    "apaisement": 1,
-   "ton": 0.54,
+   "ton": 0.56,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Iran says 2 oil tankers caught fire after striking naval mine in Strait of Hormuz - Middle East Monitor",
+     "source": "Middle East Monitor",
+     "date": "Fri, 01 Jan 2027 14:05:15 GMT"
+    },
     {
      "titre": "Saudi Arabia Turned To The Red Sea To Escape Iran's Hormuz Threat. Now Tehran's Allies Are Threatening Its Oil Lifeline. - International Business Times",
      "source": "International Business Times",
@@ -27,11 +32,6 @@
      "titre": "Oil Emerges as Top Gainer in 2026 Amidst Strait of Hormuz Crisis; Gold Declines Nearly 37% from Peak - صحيفة مال",
      "source": "صحيفة مال",
      "date": "Fri, 01 Jan 2027 13:26:23 GMT"
-    },
-    {
-     "titre": "IRGC: Two oil tankers explode in Strait of Hormuz - وكالة سبأ",
-     "source": "وكالة سبأ",
-     "date": "Fri, 01 Jan 2027 13:19:14 GMT"
     }
    ],
    "source": "Google News"
@@ -39,34 +39,34 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.55,
+   "pic_couverture": 1.29,
    "reference": "7 j",
-   "titres_6h": 6,
-   "titres_24h": 43,
-   "escalade": 6,
+   "titres_6h": 14,
+   "titres_24h": 48,
+   "escalade": 12,
    "apaisement": 0,
-   "ton": 0.38,
+   "ton": 0.5,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Pakistan economy fails to take off amid Mideast war, energy shocks in 2026 - Investify",
+     "source": "Investify",
+     "date": "Fri, 01 Jan 2027 13:41:25 GMT"
+    },
+    {
+     "titre": "Concerned Families of Westchester (CFOW) Protest the War on Cuba - Yonkers Times",
+     "source": "Yonkers Times",
+     "date": "Fri, 01 Jan 2027 13:33:43 GMT"
+    },
     {
      "titre": "How a Christmas telegram and an unexpected letter triggered decades of pain – and hope – for an Australian family - SMH.com.au",
      "source": "SMH.com.au",
      "date": "Fri, 01 Jan 2027 13:01:00 GMT"
     },
     {
-     "titre": "Gold prices gain Rs1,600 per tola in Pakistan - Aaj English TV",
+     "titre": "Pakistan, India exchange lists of prisoners and nuclear facilities - Aaj English TV",
      "source": "Aaj English TV",
-     "date": "Fri, 01 Jan 2027 10:44:58 GMT"
-    },
-    {
-     "titre": "Pakistan and India Exchange Nuclear Facility and Prisoner Lists - Aaj News - Aaj English TV",
-     "source": "Aaj English TV",
-     "date": "Fri, 01 Jan 2027 10:27:06 GMT"
-    },
-    {
-     "titre": "The Neutrality Test: Putin’s Pause and Beijing’s Geopolitical Price - Modern Ghana",
-     "source": "Modern Ghana",
-     "date": "Fri, 01 Jan 2027 10:17:00 GMT"
+     "date": "Fri, 01 Jan 2027 12:29:33 GMT"
     }
    ],
    "source": "Google News"
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.37,
+   "pic_couverture": 1.38,
    "reference": "7 j",
    "titres_6h": 48,
    "titres_24h": 91,
-   "escalade": 28,
-   "apaisement": 40,
-   "ton": -0.18,
+   "escalade": 32,
+   "apaisement": 43,
+   "ton": -0.15,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Zelensky Says Putin Uses Holiday Truces to Keep Trump, Attacks in Between - ClashReport",
-     "source": "ClashReport",
-     "date": "Fri, 01 Jan 2027 13:37:00 GMT"
+     "titre": "Russian attacks kill six in Ukraine during new year ceasefire, Kyiv says - AOL.com",
+     "source": "AOL.com",
+     "date": "Fri, 01 Jan 2027 14:22:48 GMT"
     },
     {
-     "titre": "Russia violated New Year ceasefire killing six people, says Ukraine - The Guardian",
+     "titre": "From Manicures to Munitions: Ukraine’s Drone Makers Find a Hidden Weapon - The New York Times",
+     "source": "The New York Times",
+     "date": "Fri, 01 Jan 2027 14:22:17 GMT"
+    },
+    {
+     "titre": "Fragile Ukraine-Russia ceasefire continues despite claims of violations - The Mirror",
+     "source": "The Mirror",
+     "date": "Fri, 01 Jan 2027 14:06:00 GMT"
+    },
+    {
+     "titre": "Love, death and money: exiled novelist explores impact of Ukraine war on Russian society - The Guardian",
      "source": "The Guardian",
-     "date": "Fri, 01 Jan 2027 13:28:00 GMT"
-    },
-    {
-     "titre": "Russia Suffers Worst Year of War With Record 500,000 Casualties - Newsweek",
-     "source": "Newsweek",
-     "date": "Fri, 01 Jan 2027 13:26:00 GMT"
-    },
-    {
-     "titre": "Russia, Ukraine accuse each other of thousands of New Year truce violations - Reuters",
-     "source": "Reuters",
-     "date": "Fri, 01 Jan 2027 13:07:20 GMT"
+     "date": "Fri, 01 Jan 2027 14:00:00 GMT"
     }
    ],
    "source": "Google News"
@@ -109,15 +109,25 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.53,
+   "pic_couverture": 0.63,
    "reference": "7 j",
-   "titres_6h": 6,
-   "titres_24h": 45,
-   "escalade": 5,
-   "apaisement": 1,
-   "ton": 0.27,
+   "titres_6h": 7,
+   "titres_24h": 47,
+   "escalade": 7,
+   "apaisement": 2,
+   "ton": 0.31,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "506 Strikes in a Year: Russia More Than Doubled Attacks on Ukraine’s Gas Giant Naftogaz in 2026 - Kyiv Post",
+     "source": "Kyiv Post",
+     "date": "Fri, 01 Jan 2027 14:32:59 GMT"
+    },
+    {
+     "titre": "Why Trump Is Rushing Into Wars and What Congress Fears: How a Domestic Crisis in the US Could Help Ukraine - 24 Канал",
+     "source": "24 Канал",
+     "date": "Fri, 01 Jan 2027 13:03:00 GMT"
+    },
     {
      "titre": "Act of defiance, fierce clash over Ukraine's leadership - They ask for 100 F-16s, Europe completely cuts off Russian LNG - Bankingnews",
      "source": "Bankingnews",
@@ -127,16 +137,6 @@
      "titre": "Full ban on Russian liquefied natural gas imports takes effect in EU - Українська правда",
      "source": "Українська правда",
      "date": "Fri, 01 Jan 2027 12:00:00 GMT"
-    },
-    {
-     "titre": "How Long Can Zelensky Hold On? - tovima.com",
-     "source": "tovima.com",
-     "date": "Fri, 01 Jan 2027 11:24:00 GMT"
-    },
-    {
-     "titre": "Poland buys €71.5 mln Border Guard choppers in ‘crisis’ procedure - TVP World",
-     "source": "TVP World",
-     "date": "Fri, 01 Jan 2027 11:11:00 GMT"
     }
    ],
    "source": "Google News"
@@ -144,34 +144,34 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.04,
+   "pic_couverture": 1.09,
    "reference": "7 j",
-   "titres_6h": 21,
-   "titres_24h": 98,
+   "titres_6h": 22,
+   "titres_24h": 97,
    "escalade": 8,
    "apaisement": 0,
-   "ton": 0.21,
+   "ton": 0.2,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Turkey Raises Crypto Trading Platform Capital Minimum to $6.2 Million - TOKENPOST",
-     "source": "TOKENPOST",
-     "date": "Fri, 01 Jan 2027 12:40:40 GMT"
+     "titre": "Bitcoin ETFs post first annual outflow as investors pull $7.3 billion - Crypto Briefing",
+     "source": "Crypto Briefing",
+     "date": "Fri, 01 Jan 2027 14:12:06 GMT"
     },
     {
-     "titre": "WuBlockchain 2026 Top 10 News: Largest Crypto Hack on Record, Strategy's First Large-Scale Bitcoin Sale, AI and Quantum Threats, etc - Substack",
-     "source": "Substack",
-     "date": "Fri, 01 Jan 2027 12:39:42 GMT"
+     "titre": "U.S. spot Bitcoin ETFs recorded $7.29 billion i... - Pluang",
+     "source": "Pluang",
+     "date": "Fri, 01 Jan 2027 14:07:30 GMT"
     },
     {
-     "titre": "21Shares Is Closing 9 of Its 15 US Crypto ETFs: What Went Wrong? - Coinpaper",
-     "source": "Coinpaper",
-     "date": "Fri, 01 Jan 2027 12:37:51 GMT"
+     "titre": "Bitcoin price struggles below $50,000 after ETF outflows - Crypto News",
+     "source": "Crypto News",
+     "date": "Fri, 01 Jan 2027 13:49:09 GMT"
     },
     {
-     "titre": "Bloomberg Strategist Reveals Selling Levels for Bitcoin, Gold, and Silver! Strong Warning for 2027! - Bitcoin Sistemi",
-     "source": "Bitcoin Sistemi",
-     "date": "Fri, 01 Jan 2027 12:06:12 GMT"
+     "titre": "Bitcoin ETFs See First Year in the Red - TradingView",
+     "source": "TradingView",
+     "date": "Fri, 01 Jan 2027 12:59:58 GMT"
     }
    ],
    "source": "Google News"
@@ -179,19 +179,24 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.68,
+   "pic_couverture": 0.78,
    "reference": "7 j",
-   "titres_6h": 7,
+   "titres_6h": 8,
    "titres_24h": 46,
-   "escalade": 10,
+   "escalade": 13,
    "apaisement": 1,
-   "ton": 0.64,
+   "ton": 0.75,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Trump signs 15-year ban on China-linked connected vehicle technology - TRT World",
-     "source": "TRT World",
-     "date": "Fri, 01 Jan 2027 12:56:31 GMT"
+     "titre": "Australia’s 2027 Gas Pipeline Tariffs: AER Cuts, WA ERA Rates - JournalArta",
+     "source": "JournalArta",
+     "date": "Fri, 01 Jan 2027 14:02:31 GMT"
+    },
+    {
+     "titre": "Trump imposes 15% copper tariffs, sending global prices higher and threatening supply - https://internationalfinance.com/",
+     "source": "https://internationalfinance.com/",
+     "date": "Fri, 01 Jan 2027 12:48:32 GMT"
     },
     {
      "titre": "US raises auto tariffs on Canada to 35 percent amid trade war - TVB",
@@ -199,14 +204,9 @@
      "date": "Fri, 01 Jan 2027 11:48:00 GMT"
     },
     {
-     "titre": "China Implements Lower Tariffs on Selected Olive Oil Imports - Olive Oil Times",
-     "source": "Olive Oil Times",
-     "date": "Fri, 01 Jan 2027 10:46:00 GMT"
-    },
-    {
-     "titre": "China's Economic Support to Cuba Faces Test - Rigzone",
-     "source": "Rigzone",
-     "date": "Fri, 01 Jan 2027 10:00:00 GMT"
+     "titre": "US raises Canada auto tariffs to 35% as China extends trade relief - https://internationalfinance.com/",
+     "source": "https://internationalfinance.com/",
+     "date": "Fri, 01 Jan 2027 10:55:38 GMT"
     }
    ],
    "source": "Google News"
@@ -214,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1798207595202,
-    "c6": 0
-   },
    {
     "t": 1798210291240,
     "c6": 14
@@ -1173,13 +1169,13 @@
    {
     "t": 1798811493202,
     "c6": 14
+   },
+   {
+    "t": 1798814182990,
+    "c6": 14
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1798207595202,
-    "c6": 13
-   },
    {
     "t": 1798210291240,
     "c6": 13
@@ -2135,13 +2131,13 @@
    {
     "t": 1798811493202,
     "c6": 6
+   },
+   {
+    "t": 1798814182990,
+    "c6": 14
    }
   ],
   "EURUSD": [
-   {
-    "t": 1798207595202,
-    "c6": 49
-   },
    {
     "t": 1798210291240,
     "c6": 46
@@ -3097,13 +3093,13 @@
    {
     "t": 1798811493202,
     "c6": 48
+   },
+   {
+    "t": 1798814182990,
+    "c6": 48
    }
   ],
   "GER40": [
-   {
-    "t": 1798207595202,
-    "c6": 19
-   },
    {
     "t": 1798210291240,
     "c6": 18
@@ -4059,13 +4055,13 @@
    {
     "t": 1798811493202,
     "c6": 6
+   },
+   {
+    "t": 1798814182990,
+    "c6": 7
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1798207595202,
-    "c6": 22
-   },
    {
     "t": 1798210291240,
     "c6": 21
@@ -5021,13 +5017,13 @@
    {
     "t": 1798811493202,
     "c6": 21
+   },
+   {
+    "t": 1798814182990,
+    "c6": 22
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1798207595202,
-    "c6": 18
-   },
    {
     "t": 1798210291240,
     "c6": 13
@@ -5983,6 +5979,10 @@
    {
     "t": 1798811493202,
     "c6": 7
+   },
+   {
+    "t": 1798814182990,
+    "c6": 8
    }
   ]
  }
