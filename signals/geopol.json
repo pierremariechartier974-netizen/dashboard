@@ -1,65 +1,107 @@
 {
- "le": 1798837293156,
+ "le": 1798839977033,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 0.45,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 7,
+   "titres_24h": 96,
+   "escalade": 31,
+   "apaisement": 4,
+   "ton": 0.52,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Supertankers Explode in Strait of Hormuz; Trump Faces Weapons and Energy Reserve Crises - نورنیوز",
+     "source": "نورنیوز",
+     "date": "Fri, 01 Jan 2027 17:24:45 GMT"
+    },
+    {
+     "titre": "Iran reports fires on two supertankers due to naval mines in the Strait of Hormuz - Demócrata",
+     "source": "Demócrata",
+     "date": "Fri, 01 Jan 2027 17:04:29 GMT"
+    },
+    {
+     "titre": "3 Oil Tanker Stocks To Watch If Hormuz Risk Disrupts Shipping - Simply Wall St",
+     "source": "Simply Wall St",
+     "date": "Fri, 01 Jan 2027 16:09:19 GMT"
+    },
+    {
+     "titre": "Iran Strike Risk Splits 3 Oil and Gas Funds as Crude Jumps 4.5% - JournalArta",
+     "source": "JournalArta",
+     "date": "Fri, 01 Jan 2027 16:09:06 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 0.83,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 9,
+   "titres_24h": 51,
+   "escalade": 13,
+   "apaisement": 1,
+   "ton": 0.52,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "The New York Times. . With war and conflicts ravaging the globe, Pope Leo XIV celebrated the new year on Friday by calling for peace in a world too often sidetracked by “the worship of power” and “the acceleration of technological progress.” https://nytimes.visitlink.me/IROWty - Facebook",
+     "source": "Facebook",
+     "date": "Fri, 01 Jan 2027 21:40:05 GMT"
+    },
+    {
+     "titre": "Wars, Hacks and the AI race Top 2027 geopolitical risk watchlist - Asia Insurance Post",
+     "source": "Asia Insurance Post",
+     "date": "Fri, 01 Jan 2027 20:50:56 GMT"
+    },
+    {
+     "titre": "Silver faces risk from further escalation in US-Iran relations and shifting safe-haven sentiment - Traders Union",
+     "source": "Traders Union",
+     "date": "Fri, 01 Jan 2027 17:23:38 GMT"
+    },
+    {
+     "titre": "US Strikes Cuba: A Geopolitical Analysis - Ratopati",
+     "source": "Ratopati",
+     "date": "Fri, 01 Jan 2027 17:20:45 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.9,
+   "pic_couverture": 0.87,
    "reference": "7 j",
-   "titres_6h": 31,
+   "titres_6h": 30,
    "titres_24h": 84,
    "escalade": 36,
-   "apaisement": 35,
-   "ton": 0.01,
+   "apaisement": 33,
+   "ton": 0.04,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "King Frederik X of Denmark Calls on Allies to Stand With Ukraine for as Long as It Takes - UNITED24 Media",
-     "source": "UNITED24 Media",
-     "date": "Fri, 01 Jan 2027 20:50:28 GMT"
+     "titre": "New Year's ceasefire between Russia, Ukraine expires - Anadolu Ajansı",
+     "source": "Anadolu Ajansı",
+     "date": "Fri, 01 Jan 2027 21:28:00 GMT"
     },
     {
-     "titre": "Russia Hit Ukraine's Energy System Over 10,000 Times in 2026. Repair Crews Kept It Running - UNITED24 Media",
-     "source": "UNITED24 Media",
-     "date": "Fri, 01 Jan 2027 20:42:16 GMT"
+     "titre": "Missile alerts across Ukraine minutes after U.S.-brokered New Year ceasefire ends - NBC News",
+     "source": "NBC News",
+     "date": "Fri, 01 Jan 2027 21:27:00 GMT"
     },
     {
-     "titre": "Russian Attacks Killed Six Civilians During New Year Ceasefire, Ukraine’s General Staff Says: 29 outlets compared - NewsCord",
-     "source": "NewsCord",
-     "date": "Fri, 01 Jan 2027 20:32:02 GMT"
+     "titre": "New Year's ceasefire between Russia and Ukraine expires - Yahoo",
+     "source": "Yahoo",
+     "date": "Fri, 01 Jan 2027 21:18:23 GMT"
     },
     {
-     "titre": "Russia, Ukraine accuse each other of thousands of New Year truce violations - Reuters",
-     "source": "Reuters",
-     "date": "Fri, 01 Jan 2027 20:04:45 GMT"
+     "titre": "Zelensky Says Ukraine Would Aid Baltic States if Russia Attacked Them - ClashReport",
+     "source": "ClashReport",
+     "date": "Fri, 01 Jan 2027 21:08:00 GMT"
     }
    ],
    "source": "Google News"
@@ -67,15 +109,36 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 0.56,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 6,
+   "titres_24h": 49,
+   "escalade": 11,
+   "apaisement": 2,
+   "ton": 0.41,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "The New Congress Shouldn’t Forget About the Munitions Crisis - The National Interest",
+     "source": "The National Interest",
+     "date": "Fri, 01 Jan 2027 21:40:21 GMT"
+    },
+    {
+     "titre": "Putin will 'weaponise' cost of living crisis & make UK food prices soar - The Irish Sun",
+     "source": "The Irish Sun",
+     "date": "Fri, 01 Jan 2027 20:46:05 GMT"
+    },
+    {
+     "titre": "Declassified US Intelligence Links China and Possibly Russia to Cuba’s Drone Program - UNITED24 Media",
+     "source": "UNITED24 Media",
+     "date": "Fri, 01 Jan 2027 18:59:41 GMT"
+    },
+    {
+     "titre": "Could we fix the climate crisis by 2050? This is what it would take - The Guardian",
+     "source": "The Guardian",
+     "date": "Fri, 01 Jan 2027 17:49:00 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "BTCUSD": {
@@ -87,28 +150,28 @@
    "titres_24h": 99,
    "escalade": 12,
    "apaisement": 2,
-   "ton": 0.17,
+   "ton": 0.18,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "IBIT ETF Price Forecast — IBIT ($27.86) $30.60 Upside Target on $490M Five-Day Bitcoin ETF Inflow - TradingNEWS",
+     "source": "TradingNEWS",
+     "date": "Fri, 01 Jan 2027 21:23:59 GMT"
+    },
+    {
+     "titre": "Brazil’s crypto transfer rule holds certain transfers over $10,000 for 24 hours - The Cryptonomist",
+     "source": "The Cryptonomist",
+     "date": "Fri, 01 Jan 2027 21:06:56 GMT"
+    },
     {
      "titre": "Spot ETF Flows: Bitcoin, Ether Out; Solana In - Briefs Finance",
      "source": "Briefs Finance",
      "date": "Fri, 01 Jan 2027 20:54:00 GMT"
     },
     {
-     "titre": "US Spot Bitcoin ETFs Post First Year of Net Outflows - The Defiant",
-     "source": "The Defiant",
-     "date": "Fri, 01 Jan 2027 20:53:53 GMT"
-    },
-    {
      "titre": "IRS Eases Withholding on Foreign Crypto Staking Rewards, Lifting Potential Payouts for Ether Staking ETF Investors - bloomingbit",
      "source": "bloomingbit",
      "date": "Fri, 01 Jan 2027 20:12:06 GMT"
-    },
-    {
-     "titre": "US Justice Department Seeks Forfeiture of $8.06 Million in XRP, Bitcoin and Tether; 89% Seized From Binance - bloomingbit",
-     "source": "bloomingbit",
-     "date": "Fri, 01 Jan 2027 20:10:43 GMT"
     }
    ],
    "source": "Google News"
@@ -119,12 +182,17 @@
    "pic_couverture": 0.4,
    "reference": "7 j",
    "titres_6h": 4,
-   "titres_24h": 45,
-   "escalade": 16,
+   "titres_24h": 41,
+   "escalade": 15,
    "apaisement": 0,
    "ton": 0.94,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Korea's exports forecast to top $1 trillion amid AI, tariff uncertainties - Chosunbiz",
+     "source": "Chosunbiz",
+     "date": "Fri, 01 Jan 2027 21:00:00 GMT"
+    },
     {
      "titre": "China vows to respond to the ban on its cars in America and amend its financial law - صوت الإمارات",
      "source": "صوت الإمارات",
@@ -139,11 +207,6 @@
      "titre": "Trump raises tariffs on Canadian cars to 35% — one day after signing ban on vehicles from China - New York Post",
      "source": "New York Post",
      "date": "Fri, 01 Jan 2027 16:28:00 GMT"
-    },
-    {
-     "titre": "Steel Import Curbs Give Nucor Pricing Support as Auto Tariffs Rise - JournalArta",
-     "source": "JournalArta",
-     "date": "Fri, 01 Jan 2027 15:15:00 GMT"
     }
    ],
    "source": "Google News"
@@ -151,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1798234222646,
-    "c6": 7
-   },
    {
     "t": 1798236661514,
     "c6": 6
@@ -1106,13 +1165,13 @@
    {
     "t": 1798837293156,
     "c6": 0
+   },
+   {
+    "t": 1798839977033,
+    "c6": 7
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1798234222646,
-    "c6": 9
-   },
    {
     "t": 1798236661514,
     "c6": 8
@@ -2064,13 +2123,13 @@
    {
     "t": 1798837293156,
     "c6": 0
+   },
+   {
+    "t": 1798839977033,
+    "c6": 9
    }
   ],
   "EURUSD": [
-   {
-    "t": 1798234222646,
-    "c6": 39
-   },
    {
     "t": 1798236661514,
     "c6": 38
@@ -3022,13 +3081,13 @@
    {
     "t": 1798837293156,
     "c6": 31
+   },
+   {
+    "t": 1798839977033,
+    "c6": 30
    }
   ],
   "GER40": [
-   {
-    "t": 1798234222646,
-    "c6": 10
-   },
    {
     "t": 1798236661514,
     "c6": 11
@@ -3980,13 +4039,13 @@
    {
     "t": 1798837293156,
     "c6": 0
+   },
+   {
+    "t": 1798839977033,
+    "c6": 6
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1798234222646,
-    "c6": 25
-   },
    {
     "t": 1798236661514,
     "c6": 0
@@ -4938,13 +4997,13 @@
    {
     "t": 1798837293156,
     "c6": 33
+   },
+   {
+    "t": 1798839977033,
+    "c6": 33
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1798234222646,
-    "c6": 4
-   },
    {
     "t": 1798236661514,
     "c6": 6
@@ -5895,6 +5954,10 @@
    },
    {
     "t": 1798837293156,
+    "c6": 4
+   },
+   {
+    "t": 1798839977033,
     "c6": 4
    }
   ]
