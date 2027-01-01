@@ -1,37 +1,37 @@
 {
- "le": 1798781785347,
+ "le": 1798784484590,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.79,
+   "pic_couverture": 0.98,
    "reference": "7 j",
-   "titres_6h": 12,
-   "titres_24h": 99,
-   "escalade": 21,
-   "apaisement": 2,
-   "ton": 0.66,
+   "titres_6h": 15,
+   "titres_24h": 96,
+   "escalade": 12,
+   "apaisement": 1,
+   "ton": 0.39,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Markets Fall, Oil Rises on Iran Strike Concerns - Briefs Finance",
-     "source": "Briefs Finance",
-     "date": "Fri, 01 Jan 2027 04:57:00 GMT"
+     "titre": "Three Crew Members, Including Two Indians, Missing After Projectile Attack on Oil Tanker in Strait of Hormuz - Hindusthan Samachar English",
+     "source": "Hindusthan Samachar English",
+     "date": "Fri, 01 Jan 2027 06:06:33 GMT"
+    },
+    {
+     "titre": "Major Attack on Oil Tanker in Strait of Hormuz: Two Indian Sailors Missing After Liberia-Flagged Vessel Is Hit - Gujarat Samachar",
+     "source": "Gujarat Samachar",
+     "date": "Fri, 01 Jan 2027 04:44:51 GMT"
+    },
+    {
+     "titre": "Hormuz: 2 Indians missing after oil tanker hit by projectile - NewsBytes",
+     "source": "NewsBytes",
+     "date": "Fri, 01 Jan 2027 04:26:36 GMT"
     },
     {
      "titre": "Strait of Hormuz attack: Two Indians among three missing from oil tanker - Mid-Day",
      "source": "Mid-Day",
      "date": "Fri, 01 Jan 2027 04:11:00 GMT"
-    },
-    {
-     "titre": "Two Indian seafarers missing after oil tanker attacked near Strait of Hormuz - The Indian Express",
-     "source": "The Indian Express",
-     "date": "Fri, 01 Jan 2027 03:51:54 GMT"
-    },
-    {
-     "titre": "Iran says it is ready for renewed war as Trump weighs resuming strikes - Business Standard",
-     "source": "Business Standard",
-     "date": "Fri, 01 Jan 2027 03:45:54 GMT"
     }
    ],
    "source": "Google News"
@@ -42,10 +42,10 @@
    "pic_couverture": 0.35,
    "reference": "7 j",
    "titres_6h": 4,
-   "titres_24h": 40,
-   "escalade": 11,
+   "titres_24h": 41,
+   "escalade": 7,
    "apaisement": 0,
-   "ton": 0.85,
+   "ton": 0.78,
    "sens_probable": 0,
    "titres": [
     {
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.36,
+   "pic_couverture": 0.5,
    "reference": "7 j",
-   "titres_6h": 13,
+   "titres_6h": 18,
    "titres_24h": 86,
    "escalade": 16,
-   "apaisement": 25,
-   "ton": -0.22,
+   "apaisement": 23,
+   "ton": -0.17,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Finally home: Ukrainian defenders return from Russian captivity - Mission Network News",
-     "source": "Mission Network News",
-     "date": "Fri, 01 Jan 2027 05:13:10 GMT"
+     "titre": "Hundreds more prisoners swapped in New Year ceasefire - Jamaica Gleaner",
+     "source": "Jamaica Gleaner",
+     "date": "Fri, 01 Jan 2027 06:07:09 GMT"
     },
     {
-     "titre": "Ukraine-Russia war latest: Putin made ‘almost no progress’ on frontline in 2026 as Kyiv touts biggest territorial gain - inkl",
-     "source": "inkl",
-     "date": "Fri, 01 Jan 2027 05:03:45 GMT"
+     "titre": "Ukraine’s Zelenskyy urges country to stand strong against Russia - Al Jazeera",
+     "source": "Al Jazeera",
+     "date": "Fri, 01 Jan 2027 06:04:34 GMT"
     },
     {
-     "titre": "Ceasefire after Russia and Ukraine swap prisoners | Western Mail - newspaper - Magzter",
-     "source": "Magzter",
-     "date": "Fri, 01 Jan 2027 04:48:51 GMT"
+     "titre": "Putin hails war effort as Russians wish for peace - Al Jazeera",
+     "source": "Al Jazeera",
+     "date": "Fri, 01 Jan 2027 06:01:41 GMT"
     },
     {
-     "titre": "‘Feel the silence,’ Zelensky urges Ukrainians, as ceasefire with Russia largely holds - KWWL",
-     "source": "KWWL",
-     "date": "Fri, 01 Jan 2027 04:06:46 GMT"
+     "titre": "Russia and Ukraine enter 2-day New Year's ceasefire - timesdaily.com",
+     "source": "timesdaily.com",
+     "date": "Fri, 01 Jan 2027 06:00:00 GMT"
     }
    ],
    "source": "Google News"
@@ -113,11 +113,21 @@
    "reference": "7 j",
    "titres_6h": 7,
    "titres_24h": 48,
-   "escalade": 6,
+   "escalade": 5,
    "apaisement": 2,
-   "ton": 0.2,
+   "ton": 0.17,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Mauricio Medinaceli: Azerbaijan has an important strategic advantage through the Southern Gas Corridor – EXCLUSIVE INTERVIEW - Latest news from Azerbaijan",
+     "source": "Latest news from Azerbaijan",
+     "date": "Fri, 01 Jan 2027 06:00:52 GMT"
+    },
+    {
+     "titre": "Weary voters, a weakened France, an unpredictable US: How Germany is navigating its foreign policy crisis - DW.com",
+     "source": "DW.com",
+     "date": "Fri, 01 Jan 2027 05:38:15 GMT"
+    },
     {
      "titre": "Global politics and conflicts in 2027: Hopes for peace versus fears of war - Bangladesh Sangbad Sangstha (BSS)",
      "source": "Bangladesh Sangbad Sangstha (BSS)",
@@ -127,16 +137,6 @@
      "titre": "Houthi attacks kill or injure over 1,000 civilians in Yemen’s Taiz over nearly 5 months - Anadolu Ajansı",
      "source": "Anadolu Ajansı",
      "date": "Fri, 01 Jan 2027 02:47:06 GMT"
-    },
-    {
-     "titre": "Our View: Cyprus cannot afford another energy crisis - Cyprus Mail",
-     "source": "Cyprus Mail",
-     "date": "Fri, 01 Jan 2027 02:23:47 GMT"
-    },
-    {
-     "titre": "Electricity in Europe has become more than twice as expensive – what to expect from prices in 2027 - Українські Національні Новини (УНН)",
-     "source": "Українські Національні Новини (УНН)",
-     "date": "Fri, 01 Jan 2027 01:54:25 GMT"
     }
    ],
    "source": "Google News"
@@ -144,50 +144,34 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.34,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 7,
-   "titres_24h": 97,
-   "escalade": 5,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
    "apaisement": 0,
-   "ton": 0.19,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Bitcoin reels from ETF exits, rate fears and quantum jitters in worst year since FTX collapse - Crypto Briefing",
-     "source": "Crypto Briefing",
-     "date": "Fri, 01 Jan 2027 04:12:54 GMT"
-    },
-    {
-     "titre": "Coinbase Derivatives sets December 2036 expiry on 58 stock and ETF perpetual contracts - Crypto Briefing",
-     "source": "Crypto Briefing",
-     "date": "Fri, 01 Jan 2027 04:06:54 GMT"
-    },
-    {
-     "titre": "REVIEW | 7 Stories That Defined Crypto in 2026 - BitKE",
-     "source": "BitKE",
-     "date": "Fri, 01 Jan 2027 04:00:00 GMT"
-    },
-    {
-     "titre": "India not ready for comprehensive crypto regulation, says parliamentary panel; flags lack of safeguards for customer assets and seeks CARF decision for 2027 - PropNewsTime",
-     "source": "PropNewsTime",
-     "date": "Fri, 01 Jan 2027 04:00:00 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.86,
+   "pic_couverture": 0.57,
    "reference": "7 j",
-   "titres_6h": 9,
+   "titres_6h": 6,
    "titres_24h": 57,
-   "escalade": 18,
-   "apaisement": 3,
-   "ton": 0.6,
+   "escalade": 15,
+   "apaisement": 2,
+   "ton": 0.62,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Trump raises US auto tariffs on Canada in trade war escalation - BBC",
+     "source": "BBC",
+     "date": "Fri, 01 Jan 2027 04:10:27 GMT"
+    },
     {
      "titre": "China’s new trade rules from January 1, 2027: Which sectors and stocks could gain or lose? | Full list - Livemint",
      "source": "Livemint",
@@ -202,11 +186,6 @@
      "titre": "Trump raises tariffs on Canadian cars to 35% - The Times",
      "source": "The Times",
      "date": "Fri, 01 Jan 2027 02:21:00 GMT"
-    },
-    {
-     "titre": "Canada-US trade war intensifies as Trump raises tariffs on vehicles and auto parts - The News International",
-     "source": "The News International",
-     "date": "Fri, 01 Jan 2027 01:21:00 GMT"
     }
    ],
    "source": "Google News"
@@ -214,10 +193,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1798179081914,
-    "c6": 4
-   },
    {
     "t": 1798181776677,
     "c6": 3
@@ -1169,13 +1144,13 @@
    {
     "t": 1798781785347,
     "c6": 12
+   },
+   {
+    "t": 1798784484590,
+    "c6": 15
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1798179081914,
-    "c6": 13
-   },
    {
     "t": 1798181776677,
     "c6": 13
@@ -2127,13 +2102,13 @@
    {
     "t": 1798781785347,
     "c6": 4
+   },
+   {
+    "t": 1798784484590,
+    "c6": 4
    }
   ],
   "EURUSD": [
-   {
-    "t": 1798179081914,
-    "c6": 22
-   },
    {
     "t": 1798181776677,
     "c6": 23
@@ -3085,13 +3060,13 @@
    {
     "t": 1798781785347,
     "c6": 13
+   },
+   {
+    "t": 1798784484590,
+    "c6": 18
    }
   ],
   "GER40": [
-   {
-    "t": 1798179081914,
-    "c6": 7
-   },
    {
     "t": 1798181776677,
     "c6": 6
@@ -4043,13 +4018,13 @@
    {
     "t": 1798781785347,
     "c6": 7
+   },
+   {
+    "t": 1798784484590,
+    "c6": 7
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1798179081914,
-    "c6": 10
-   },
    {
     "t": 1798181776677,
     "c6": 10
@@ -5001,13 +4976,13 @@
    {
     "t": 1798781785347,
     "c6": 7
+   },
+   {
+    "t": 1798784484590,
+    "c6": 0
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1798179081914,
-    "c6": 11
-   },
    {
     "t": 1798181776677,
     "c6": 9
@@ -5959,6 +5934,10 @@
    {
     "t": 1798781785347,
     "c6": 9
+   },
+   {
+    "t": 1798784484590,
+    "c6": 6
    }
   ]
  }
