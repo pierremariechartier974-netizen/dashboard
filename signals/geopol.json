@@ -1,16 +1,16 @@
 {
- "le": 1798800684532,
+ "le": 1798800861921,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.66,
+   "pic_couverture": 0.72,
    "reference": "7 j",
-   "titres_6h": 10,
+   "titres_6h": 11,
    "titres_24h": 99,
    "escalade": 11,
    "apaisement": 0,
-   "ton": 0.58,
+   "ton": 0.55,
    "sens_probable": 0,
    "titres": [
     {
@@ -42,10 +42,10 @@
    "pic_couverture": 0.82,
    "reference": "7 j",
    "titres_6h": 9,
-   "titres_24h": 45,
-   "escalade": 7,
+   "titres_24h": 46,
+   "escalade": 9,
    "apaisement": 0,
-   "ton": 0.37,
+   "ton": 0.5,
    "sens_probable": 0,
    "titres": [
     {
@@ -77,10 +77,10 @@
    "pic_couverture": 1.16,
    "reference": "7 j",
    "titres_6h": 41,
-   "titres_24h": 93,
-   "escalade": 23,
+   "titres_24h": 92,
+   "escalade": 22,
    "apaisement": 31,
-   "ton": -0.16,
+   "ton": -0.18,
    "sens_probable": 0,
    "titres": [
     {
@@ -109,13 +109,13 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.62,
+   "pic_couverture": 0.53,
    "reference": "7 j",
-   "titres_6h": 7,
+   "titres_6h": 6,
    "titres_24h": 46,
    "escalade": 6,
    "apaisement": 3,
-   "ton": 0.2,
+   "ton": 0.21,
    "sens_probable": 0,
    "titres": [
     {
@@ -144,13 +144,13 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.88,
+   "pic_couverture": 0.83,
    "reference": "7 j",
-   "titres_6h": 18,
+   "titres_6h": 17,
    "titres_24h": 97,
    "escalade": 5,
    "apaisement": 0,
-   "ton": 0.16,
+   "ton": 0.17,
    "sens_probable": 0,
    "titres": [
     {
@@ -179,13 +179,13 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.57,
+   "pic_couverture": 0.48,
    "reference": "7 j",
-   "titres_6h": 6,
-   "titres_24h": 47,
-   "escalade": 12,
+   "titres_6h": 5,
+   "titres_24h": 49,
+   "escalade": 10,
    "apaisement": 2,
-   "ton": 0.62,
+   "ton": 0.53,
    "sens_probable": 0,
    "titres": [
     {
@@ -204,9 +204,9 @@
      "date": "Fri, 01 Jan 2027 07:59:22 GMT"
     },
     {
-     "titre": "China vows countermeasures over U.S. law banning Chinese cars - Awani International",
-     "source": "Awani International",
-     "date": "Fri, 01 Jan 2027 07:46:57 GMT"
+     "titre": "China cuts import tariffs on 936 goods below MFN rates from Jan. 1 - MLQ.ai",
+     "source": "MLQ.ai",
+     "date": "Fri, 01 Jan 2027 07:21:14 GMT"
     }
    ],
    "source": "Google News"
@@ -1169,6 +1169,10 @@
    {
     "t": 1798800684532,
     "c6": 10
+   },
+   {
+    "t": 1798800861921,
+    "c6": 11
    }
   ],
   "XAUUSD": [
@@ -2126,6 +2130,10 @@
    },
    {
     "t": 1798800684532,
+    "c6": 9
+   },
+   {
+    "t": 1798800861921,
     "c6": 9
    }
   ],
@@ -3085,6 +3093,10 @@
    {
     "t": 1798800684532,
     "c6": 41
+   },
+   {
+    "t": 1798800861921,
+    "c6": 41
    }
   ],
   "GER40": [
@@ -4043,6 +4055,10 @@
    {
     "t": 1798800684532,
     "c6": 7
+   },
+   {
+    "t": 1798800861921,
+    "c6": 6
    }
   ],
   "BTCUSD": [
@@ -5001,6 +5017,10 @@
    {
     "t": 1798800684532,
     "c6": 18
+   },
+   {
+    "t": 1798800861921,
+    "c6": 17
    }
   ],
   "AUDUSD": [
@@ -5959,6 +5979,10 @@
    {
     "t": 1798800684532,
     "c6": 6
+   },
+   {
+    "t": 1798800861921,
+    "c6": 5
    }
   ]
  }
