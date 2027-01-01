@@ -1,16 +1,16 @@
 {
- "le": 1798765283685,
+ "le": 1798767986688,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.73,
+   "pic_couverture": 0.4,
    "reference": "7 j",
-   "titres_6h": 11,
+   "titres_6h": 6,
    "titres_24h": 94,
-   "escalade": 20,
+   "escalade": 19,
    "apaisement": 1,
-   "ton": 0.51,
+   "ton": 0.5,
    "sens_probable": 0,
    "titres": [
     {
@@ -24,14 +24,14 @@
      "date": "Thu, 31 Dec 2026 22:32:18 GMT"
     },
     {
-     "titre": "Middle East oil pipelines face rising security threats amid Houthi warnings - Gulf News",
-     "source": "Gulf News",
-     "date": "Thu, 31 Dec 2026 22:11:00 GMT"
+     "titre": "Oil prices surge over 5% on report US may strike Iran again - China Labour Bulletin",
+     "source": "China Labour Bulletin",
+     "date": "Thu, 31 Dec 2026 20:24:36 GMT"
     },
     {
-     "titre": "How oil stayed below $100 despite two wars - The $240bn plan to reduce reliance on Hormuz - ProtoThema English",
-     "source": "ProtoThema English",
-     "date": "Thu, 31 Dec 2026 20:30:09 GMT"
+     "titre": "Brent Crude Price: $90.33 Close as Trump Weighs Iran Strikes - globaloilshock.com",
+     "source": "globaloilshock.com",
+     "date": "Thu, 31 Dec 2026 20:18:00 GMT"
     }
    ],
    "source": "Google News"
@@ -39,43 +39,106 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 0.44,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
+   "titres_6h": 5,
+   "titres_24h": 36,
+   "escalade": 14,
    "apaisement": 0,
-   "ton": 0.0,
+   "ton": 0.82,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Importing Gold? CBIC Revises Tariffs For Yellow Metal, Silver, Other Commodities - NDTV Profit",
+     "source": "NDTV Profit",
+     "date": "Fri, 01 Jan 2027 01:22:24 GMT"
+    },
+    {
+     "titre": "Space, Nuclear Giant Triples In 2026 - Business Today",
+     "source": "Business Today",
+     "date": "Thu, 31 Dec 2026 22:48:49 GMT"
+    },
+    {
+     "titre": "Precious metals rally on final trading day of 2026 as copper tariffs and geopolitical tensions roil markets – Kitco PM Report - Kitco",
+     "source": "Kitco",
+     "date": "Thu, 31 Dec 2026 22:31:37 GMT"
+    },
+    {
+     "titre": "US Seizes $475M in Iran-Linked Crypto for Gold Star Families, War Victims - Hoodline",
+     "source": "Hoodline",
+     "date": "Thu, 31 Dec 2026 21:43:52 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 0.68,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 24,
+   "titres_24h": 86,
+   "escalade": 27,
+   "apaisement": 35,
+   "ton": -0.13,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "European leaders address war, economic challenges in New Year messages - Al Jazeera",
+     "source": "Al Jazeera",
+     "date": "Fri, 01 Jan 2027 01:32:25 GMT"
+    },
+    {
+     "titre": "Ukraine war briefing: Russia made almost no battlefield advances in 2026, analysis shows - The Guardian",
+     "source": "The Guardian",
+     "date": "Fri, 01 Jan 2027 01:13:00 GMT"
+    },
+    {
+     "titre": "Russia Ukraine War Prisoners - TelegraphHerald.com",
+     "source": "TelegraphHerald.com",
+     "date": "Fri, 01 Jan 2027 01:01:13 GMT"
+    },
+    {
+     "titre": "US: Russia-Ukraine ceasefire remains in effect - Breakingthenews.net",
+     "source": "Breakingthenews.net",
+     "date": "Fri, 01 Jan 2027 00:46:00 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 0.54,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 6,
+   "titres_24h": 53,
+   "escalade": 8,
+   "apaisement": 1,
+   "ton": 0.28,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "US: Russia-Ukraine ceasefire remains in effect - Breakingthenews.net",
+     "source": "Breakingthenews.net",
+     "date": "Fri, 01 Jan 2027 00:46:00 GMT"
+    },
+    {
+     "titre": "Global Economy 2027: Resilience Under the Pressures of Conflict, Inflation, and AI - Vietnam.vn",
+     "source": "Vietnam.vn",
+     "date": "Thu, 31 Dec 2026 23:49:47 GMT"
+    },
+    {
+     "titre": "The Intensifying Pursuit of Power: Six Forces Shaping the Electricity Era in 2027 - POWER Magazine",
+     "source": "POWER Magazine",
+     "date": "Thu, 31 Dec 2026 23:08:20 GMT"
+    },
+    {
+     "titre": "Russia, Ukraine swap 1,400 prisoners of war in Belarus - The Hans India",
+     "source": "The Hans India",
+     "date": "Thu, 31 Dec 2026 23:07:55 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "BTCUSD": {
@@ -87,28 +150,28 @@
    "titres_24h": 98,
    "escalade": 9,
    "apaisement": 0,
-   "ton": 0.23,
+   "ton": 0.22,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Romania Gives Regulator Authority Over Crypto Service Providers - www.tokenpost.com",
+     "source": "www.tokenpost.com",
+     "date": "Fri, 01 Jan 2027 01:39:00 GMT"
+    },
+    {
+     "titre": "Ghana Regulators Require 70% Cold Storage for Crypto Custodians - TOKENPOST",
+     "source": "TOKENPOST",
+     "date": "Fri, 01 Jan 2027 00:12:00 GMT"
+    },
+    {
+     "titre": "Romania Establishes Crypto Licensing Regime Under EU MiCA Rules - TOKENPOST",
+     "source": "TOKENPOST",
+     "date": "Fri, 01 Jan 2027 00:05:00 GMT"
+    },
     {
      "titre": "Aave Clears $84M of Kelp DAO Hack Debt on Largest Market - CoinMarketCap",
      "source": "CoinMarketCap",
      "date": "Thu, 31 Dec 2026 22:45:00 GMT"
-    },
-    {
-     "titre": "Wallets linked to the 3iQ Bitcoin ETF moved 2,0... - Pluang",
-     "source": "Pluang",
-     "date": "Thu, 31 Dec 2026 22:43:34 GMT"
-    },
-    {
-     "titre": "Crypto Market Today, Dec. 31: Bitcoin's Rally Fizzles as Prices Slip Below $50,000. Can Crypto Rebound in 2027? - Nasdaq",
-     "source": "Nasdaq",
-     "date": "Thu, 31 Dec 2026 22:14:00 GMT"
-    },
-    {
-     "titre": "Japan's SMBC to Use Three-Megabank Joint Stablecoin for Securities Settlement; Crypto ETF Offering Also in Sight - BigGo Finance",
-     "source": "BigGo Finance",
-     "date": "Thu, 31 Dec 2026 22:05:00 GMT"
     }
    ],
    "source": "Google News"
@@ -116,34 +179,34 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 1.12,
+   "pic_couverture": 1.22,
    "reference": "7 j",
-   "titres_6h": 12,
-   "titres_24h": 59,
-   "escalade": 16,
+   "titres_6h": 13,
+   "titres_24h": 62,
+   "escalade": 18,
    "apaisement": 1,
-   "ton": 0.65,
+   "ton": 0.68,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Carney denounces US auto tariffs, vows action to protect Canadian interests - Al-Bawaba",
+     "source": "Al-Bawaba",
+     "date": "Fri, 01 Jan 2027 01:00:40 GMT"
+    },
     {
      "titre": "US Raises Canadian Auto Tariffs to 35 Percent - cwibc.co.id",
      "source": "cwibc.co.id",
      "date": "Fri, 01 Jan 2027 00:07:32 GMT"
     },
     {
+     "titre": "Trump raises US auto tariffs on Canada in trade war escalation - BBC",
+     "source": "BBC",
+     "date": "Thu, 31 Dec 2026 23:49:15 GMT"
+    },
+    {
      "titre": "Beijing's Selective Stimulus: Goldman Sachs on China's Great Consumer Rebalancing - The Dark Side Of The Boom",
      "source": "The Dark Side Of The Boom",
      "date": "Thu, 31 Dec 2026 23:09:03 GMT"
-    },
-    {
-     "titre": "Trade agreements are gifts that keep on giving: thousands of tariffs fall for Australian exporters - The National Tribune",
-     "source": "The National Tribune",
-     "date": "Thu, 31 Dec 2026 22:54:47 GMT"
-    },
-    {
-     "titre": "Thousands of Tariffs Fall for Australian Exporters - Mirage News",
-     "source": "Mirage News",
-     "date": "Thu, 31 Dec 2026 22:54:00 GMT"
     }
    ],
    "source": "Google News"
@@ -151,14 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1798161083034,
-    "c6": 12
-   },
-   {
-    "t": 1798162921539,
-    "c6": 12
-   },
    {
     "t": 1798165602654,
     "c6": 8
@@ -1106,17 +1161,13 @@
    {
     "t": 1798765283685,
     "c6": 11
+   },
+   {
+    "t": 1798767986688,
+    "c6": 6
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1798161083034,
-    "c6": 9
-   },
-   {
-    "t": 1798162921539,
-    "c6": 9
-   },
    {
     "t": 1798165602654,
     "c6": 9
@@ -2064,17 +2115,13 @@
    {
     "t": 1798765283685,
     "c6": 0
+   },
+   {
+    "t": 1798767986688,
+    "c6": 5
    }
   ],
   "EURUSD": [
-   {
-    "t": 1798161083034,
-    "c6": 25
-   },
-   {
-    "t": 1798162921539,
-    "c6": 23
-   },
    {
     "t": 1798165602654,
     "c6": 24
@@ -3022,17 +3069,13 @@
    {
     "t": 1798765283685,
     "c6": 0
+   },
+   {
+    "t": 1798767986688,
+    "c6": 24
    }
   ],
   "GER40": [
-   {
-    "t": 1798161083034,
-    "c6": 11
-   },
-   {
-    "t": 1798162921539,
-    "c6": 9
-   },
    {
     "t": 1798165602654,
     "c6": 8
@@ -3980,17 +4023,13 @@
    {
     "t": 1798765283685,
     "c6": 0
+   },
+   {
+    "t": 1798767986688,
+    "c6": 6
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1798161083034,
-    "c6": 22
-   },
-   {
-    "t": 1798162921539,
-    "c6": 24
-   },
    {
     "t": 1798165602654,
     "c6": 23
@@ -4938,17 +4977,13 @@
    {
     "t": 1798765283685,
     "c6": 16
+   },
+   {
+    "t": 1798767986688,
+    "c6": 16
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1798161083034,
-    "c6": 14
-   },
-   {
-    "t": 1798162921539,
-    "c6": 13
-   },
    {
     "t": 1798165602654,
     "c6": 11
@@ -5896,6 +5931,10 @@
    {
     "t": 1798765283685,
     "c6": 12
+   },
+   {
+    "t": 1798767986688,
+    "c6": 13
    }
   ]
  }
