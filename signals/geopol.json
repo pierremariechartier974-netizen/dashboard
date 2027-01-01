@@ -1,22 +1,27 @@
 {
- "le": 1798827684446,
+ "le": 1798829325383,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 1.24,
+   "pic_couverture": 1.37,
    "reference": "7 j",
-   "titres_6h": 19,
-   "titres_24h": 92,
+   "titres_6h": 21,
+   "titres_24h": 73,
    "escalade": 21,
    "apaisement": 2,
-   "ton": 0.54,
+   "ton": 0.49,
    "sens_probable": 0,
    "titres": [
     {
      "titre": "Oil tanker attacked in the Strait of Hormuz; Two Indian seafarers missing - Dailyhunt",
      "source": "Dailyhunt",
      "date": "Fri, 01 Jan 2027 17:24:25 GMT"
+    },
+    {
+     "titre": "Iran reports fires on two supertankers due to naval mines in the Strait of Hormuz - Demócrata",
+     "source": "Demócrata",
+     "date": "Fri, 01 Jan 2027 17:04:29 GMT"
     },
     {
      "titre": "3 Oil Tanker Stocks To Watch If Hormuz Risk Disrupts Shipping - Simply Wall St",
@@ -27,11 +32,6 @@
      "titre": "Iran claims four oil tankers catch fire after hitting naval mines in Strait of Hormuz - Daijiworld",
      "source": "Daijiworld",
      "date": "Fri, 01 Jan 2027 16:08:41 GMT"
-    },
-    {
-     "titre": "Trump says Iran strike not imminent as oil holds near 2027 highs, markets shut for holiday - CEO Economy",
-     "source": "CEO Economy",
-     "date": "Fri, 01 Jan 2027 15:50:04 GMT"
     }
    ],
    "source": "Google News"
@@ -39,13 +39,13 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.29,
+   "pic_couverture": 1.2,
    "reference": "7 j",
-   "titres_6h": 14,
-   "titres_24h": 48,
-   "escalade": 13,
+   "titres_6h": 13,
+   "titres_24h": 46,
+   "escalade": 14,
    "apaisement": 0,
-   "ton": 0.48,
+   "ton": 0.52,
    "sens_probable": 0,
    "titres": [
     {
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.31,
+   "pic_couverture": 1.19,
    "reference": "7 j",
-   "titres_6h": 45,
-   "titres_24h": 91,
-   "escalade": 40,
-   "apaisement": 39,
-   "ton": 0.01,
+   "titres_6h": 41,
+   "titres_24h": 84,
+   "escalade": 34,
+   "apaisement": 36,
+   "ton": -0.03,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Russia Ukraine War - GazetteXtra",
+     "source": "GazetteXtra",
+     "date": "Fri, 01 Jan 2027 18:18:45 GMT"
+    },
     {
      "titre": "EU begins enforcing ban on Russian LNG imports - سانا",
      "source": "سانا",
      "date": "Fri, 01 Jan 2027 17:49:25 GMT"
     },
     {
-     "titre": "Ukraine says Russian attacks killed 6 as both sides trade accusations of ceasefire violations - Ottumwa Courier",
-     "source": "Ottumwa Courier",
-     "date": "Fri, 01 Jan 2027 17:41:21 GMT"
-    },
-    {
-     "titre": "From Sabotage to Sanctions: Top 5 Episodes from 2026 - Irregular Warfare Initiative",
-     "source": "Irregular Warfare Initiative",
-     "date": "Fri, 01 Jan 2027 17:28:27 GMT"
-    },
-    {
      "titre": "Latest news on the war in Ukraine. Zelensky: ‘The Russians are losing 50,000 men a month’. Kyiv reports breaches of the New Year’s truce - Il Sole 24 ORE",
      "source": "Il Sole 24 ORE",
-     "date": "Fri, 01 Jan 2027 17:19:27 GMT"
+     "date": "Fri, 01 Jan 2027 17:47:39 GMT"
+    },
+    {
+     "titre": "Ukraine says Russian attacks killed 6 as both sides trade accusations of ceasefire violations - AP News",
+     "source": "AP News",
+     "date": "Fri, 01 Jan 2027 17:41:00 GMT"
     }
    ],
    "source": "Google News"
@@ -109,15 +109,20 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.73,
+   "pic_couverture": 0.83,
    "reference": "7 j",
-   "titres_6h": 8,
+   "titres_6h": 9,
    "titres_24h": 51,
-   "escalade": 11,
+   "escalade": 13,
    "apaisement": 4,
-   "ton": 0.32,
+   "ton": 0.38,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Russian and Ukrainian prisoners of war regain their freedom through negotiations in Abu Dhabi - Atalayar",
+     "source": "Atalayar",
+     "date": "Fri, 01 Jan 2027 17:48:20 GMT"
+    },
     {
      "titre": "Could we fix the climate crisis by 2050? This is what it would take - The Guardian",
      "source": "The Guardian",
@@ -132,11 +137,6 @@
      "titre": "2026 Year in Review: Military confrontations, global summits, market turmoil, AI and climate challenges - Times Kuwait",
      "source": "Times Kuwait",
      "date": "Fri, 01 Jan 2027 15:55:34 GMT"
-    },
-    {
-     "titre": "Guterres Leaves Behind A Weak, Divided UN – And Few In Israel Will Miss Him - i24NEWS",
-     "source": "i24NEWS",
-     "date": "Fri, 01 Jan 2027 15:07:50 GMT"
     }
    ],
    "source": "Google News"
@@ -144,13 +144,13 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.5,
+   "pic_couverture": 1.45,
    "reference": "7 j",
-   "titres_6h": 30,
+   "titres_6h": 29,
    "titres_24h": 99,
    "escalade": 12,
    "apaisement": 1,
-   "ton": 0.19,
+   "ton": 0.18,
    "sens_probable": 0,
    "titres": [
     {
@@ -179,13 +179,13 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 1.09,
+   "pic_couverture": 0.89,
    "reference": "7 j",
-   "titres_6h": 11,
-   "titres_24h": 52,
+   "titres_6h": 9,
+   "titres_24h": 46,
    "escalade": 19,
-   "apaisement": 1,
-   "ton": 0.78,
+   "apaisement": 2,
+   "ton": 0.74,
    "sens_probable": 0,
    "titres": [
     {
@@ -214,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1798224089732,
-    "c6": 11
-   },
    {
     "t": 1798226801584,
     "c6": 8
@@ -1169,13 +1165,13 @@
    {
     "t": 1798827684446,
     "c6": 19
+   },
+   {
+    "t": 1798829325383,
+    "c6": 21
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1798224089732,
-    "c6": 13
-   },
    {
     "t": 1798226801584,
     "c6": 12
@@ -2127,13 +2123,13 @@
    {
     "t": 1798827684446,
     "c6": 14
+   },
+   {
+    "t": 1798829325383,
+    "c6": 13
    }
   ],
   "EURUSD": [
-   {
-    "t": 1798224089732,
-    "c6": 51
-   },
    {
     "t": 1798226801584,
     "c6": 47
@@ -3085,13 +3081,13 @@
    {
     "t": 1798827684446,
     "c6": 45
+   },
+   {
+    "t": 1798829325383,
+    "c6": 41
    }
   ],
   "GER40": [
-   {
-    "t": 1798224089732,
-    "c6": 16
-   },
    {
     "t": 1798226801584,
     "c6": 15
@@ -4043,13 +4039,13 @@
    {
     "t": 1798827684446,
     "c6": 8
+   },
+   {
+    "t": 1798829325383,
+    "c6": 9
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1798224089732,
-    "c6": 27
-   },
    {
     "t": 1798226801584,
     "c6": 24
@@ -5001,13 +4997,13 @@
    {
     "t": 1798827684446,
     "c6": 30
+   },
+   {
+    "t": 1798829325383,
+    "c6": 29
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1798224089732,
-    "c6": 9
-   },
    {
     "t": 1798226801584,
     "c6": 10
@@ -5959,6 +5955,10 @@
    {
     "t": 1798827684446,
     "c6": 11
+   },
+   {
+    "t": 1798829325383,
+    "c6": 9
    }
   ]
  }
