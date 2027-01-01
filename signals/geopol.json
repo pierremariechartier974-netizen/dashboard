@@ -1,5 +1,5 @@
 {
- "le": 1798759888105,
+ "le": 1798762584697,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
@@ -7,16 +7,16 @@
    "pic_couverture": 0.53,
    "reference": "7 j",
    "titres_6h": 8,
-   "titres_24h": 84,
-   "escalade": 18,
+   "titres_24h": 85,
+   "escalade": 17,
    "apaisement": 0,
-   "ton": 0.53,
+   "ton": 0.55,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Two Indian Seafarers Missing After Oil Tanker Attacked In Strait Of Hormuz - ETV Bharat",
-     "source": "ETV Bharat",
-     "date": "Thu, 31 Dec 2026 21:28:52 GMT"
+     "titre": "Two Indian seafarers missing after oil tanker attacked in Strait of Hormuz - The Hindu",
+     "source": "The Hindu",
+     "date": "Thu, 31 Dec 2026 23:45:03 GMT"
     },
     {
      "titre": "Oil prices surge over 5% on report US may strike Iran again - China Labour Bulletin",
@@ -39,24 +39,24 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.53,
+   "pic_couverture": 0.35,
    "reference": "7 j",
-   "titres_6h": 6,
-   "titres_24h": 37,
-   "escalade": 14,
+   "titres_6h": 4,
+   "titres_24h": 35,
+   "escalade": 13,
    "apaisement": 0,
-   "ton": 0.78,
+   "ton": 0.76,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Space, Nuclear Giant Triples In 2026 - Business Today",
+     "source": "Business Today",
+     "date": "Thu, 31 Dec 2026 22:48:49 GMT"
+    },
     {
      "titre": "Precious metals rally on final trading day of 2026 as copper tariffs and geopolitical tensions roil markets – Kitco PM Report - Kitco",
      "source": "Kitco",
      "date": "Thu, 31 Dec 2026 22:31:37 GMT"
-    },
-    {
-     "titre": "Space, Nuclear Giant Triples In 2026 - Business Today",
-     "source": "Business Today",
-     "date": "Thu, 31 Dec 2026 21:18:49 GMT"
     },
     {
      "titre": "Gold set for worst year since 2013 as the Iran war, rate hikes bite - The Star",
@@ -74,13 +74,13 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.86,
+   "pic_couverture": 0.74,
    "reference": "7 j",
-   "titres_6h": 30,
+   "titres_6h": 26,
    "titres_24h": 85,
-   "escalade": 29,
+   "escalade": 30,
    "apaisement": 35,
-   "ton": -0.1,
+   "ton": -0.08,
    "sens_probable": 0,
    "titres": [
     {
@@ -109,29 +109,55 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 0.9,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 10,
+   "titres_24h": 51,
+   "escalade": 7,
+   "apaisement": 1,
+   "ton": 0.21,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "The Intensifying Pursuit of Power: Six Forces Shaping the Electricity Era in 2027 - POWER Magazine",
+     "source": "POWER Magazine",
+     "date": "Thu, 31 Dec 2026 23:08:20 GMT"
+    },
+    {
+     "titre": "Matt Towery’s 2027 predictions: AI crisis, summer interest rate cut and growing risks in Ukraine - FOX 13 Tampa Bay",
+     "source": "FOX 13 Tampa Bay",
+     "date": "Thu, 31 Dec 2026 22:16:34 GMT"
+    },
+    {
+     "titre": "Oil Crisis Drives Volatile US Fuel Prices Through 2026 - Peradaban.id",
+     "source": "Peradaban.id",
+     "date": "Thu, 31 Dec 2026 21:22:00 GMT"
+    },
+    {
+     "titre": "How oil stayed below $100 despite two wars - The $240bn plan to reduce reliance on Hormuz - ProtoThema English",
+     "source": "ProtoThema English",
+     "date": "Thu, 31 Dec 2026 20:30:09 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.78,
+   "pic_couverture": 0.73,
    "reference": "7 j",
-   "titres_6h": 16,
+   "titres_6h": 15,
    "titres_24h": 97,
-   "escalade": 13,
+   "escalade": 12,
    "apaisement": 0,
    "ton": 0.27,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Aave Clears $84M of Kelp DAO Hack Debt on Largest Market - CoinMarketCap",
+     "source": "CoinMarketCap",
+     "date": "Thu, 31 Dec 2026 22:45:00 GMT"
+    },
     {
      "titre": "Wallets linked to the 3iQ Bitcoin ETF moved 2,0... - Pluang",
      "source": "Pluang",
@@ -146,11 +172,6 @@
      "titre": "Japan's SMBC to Use Three-Megabank Joint Stablecoin for Securities Settlement; Crypto ETF Offering Also in Sight - BigGo Finance",
      "source": "BigGo Finance",
      "date": "Thu, 31 Dec 2026 22:05:00 GMT"
-    },
-    {
-     "titre": "Man Faces Sentencing In $2.9M 'Remarkable And Chaotic' Crypto Laundering Hack - Patch",
-     "source": "Patch",
-     "date": "Thu, 31 Dec 2026 22:01:42 GMT"
     }
    ],
    "source": "Google News"
@@ -158,24 +179,41 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 1.03,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 11,
+   "titres_24h": 59,
+   "escalade": 15,
+   "apaisement": 1,
+   "ton": 0.67,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "US Raises Canadian Auto Tariffs to 35 Percent - cwibc.co.id",
+     "source": "cwibc.co.id",
+     "date": "Fri, 01 Jan 2027 00:07:32 GMT"
+    },
+    {
+     "titre": "Beijing's Selective Stimulus: Goldman Sachs on China's Great Consumer Rebalancing - The Dark Side Of The Boom",
+     "source": "The Dark Side Of The Boom",
+     "date": "Thu, 31 Dec 2026 23:09:03 GMT"
+    },
+    {
+     "titre": "Trade agreements are gifts that keep on giving: thousands of tariffs fall for Australian exporters - The National Tribune",
+     "source": "The National Tribune",
+     "date": "Thu, 31 Dec 2026 22:54:47 GMT"
+    },
+    {
+     "titre": "Thousands of Tariffs Fall for Australian Exporters - Mirage News",
+     "source": "Mirage News",
+     "date": "Thu, 31 Dec 2026 22:54:00 GMT"
+    }
+   ],
    "source": "Google News"
   }
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1798155752145,
-    "c6": 14
-   },
    {
     "t": 1798158385976,
     "c6": 12
@@ -1127,13 +1165,13 @@
    {
     "t": 1798759888105,
     "c6": 8
+   },
+   {
+    "t": 1798762584697,
+    "c6": 8
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1798155752145,
-    "c6": 10
-   },
    {
     "t": 1798158385976,
     "c6": 10
@@ -2085,13 +2123,13 @@
    {
     "t": 1798759888105,
     "c6": 6
+   },
+   {
+    "t": 1798762584697,
+    "c6": 4
    }
   ],
   "EURUSD": [
-   {
-    "t": 1798155752145,
-    "c6": 28
-   },
    {
     "t": 1798158385976,
     "c6": 28
@@ -3043,13 +3081,13 @@
    {
     "t": 1798759888105,
     "c6": 30
+   },
+   {
+    "t": 1798762584697,
+    "c6": 26
    }
   ],
   "GER40": [
-   {
-    "t": 1798155752145,
-    "c6": 11
-   },
    {
     "t": 1798158385976,
     "c6": 10
@@ -4001,13 +4039,13 @@
    {
     "t": 1798759888105,
     "c6": 0
+   },
+   {
+    "t": 1798762584697,
+    "c6": 10
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1798155752145,
-    "c6": 26
-   },
    {
     "t": 1798158385976,
     "c6": 23
@@ -4959,13 +4997,13 @@
    {
     "t": 1798759888105,
     "c6": 16
+   },
+   {
+    "t": 1798762584697,
+    "c6": 15
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1798155752145,
-    "c6": 19
-   },
    {
     "t": 1798158385976,
     "c6": 19
@@ -5917,6 +5955,10 @@
    {
     "t": 1798759888105,
     "c6": 0
+   },
+   {
+    "t": 1798762584697,
+    "c6": 11
    }
   ]
  }
