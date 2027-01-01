@@ -1,27 +1,27 @@
 {
- "le": 1798798004200,
+ "le": 1798800684532,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.85,
+   "pic_couverture": 0.66,
    "reference": "7 j",
-   "titres_6h": 13,
+   "titres_6h": 10,
    "titres_24h": 99,
-   "escalade": 13,
+   "escalade": 11,
    "apaisement": 0,
-   "ton": 0.54,
+   "ton": 0.58,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Despite U.S. Strike, Many Cubans Doubt Their Leaders Will Give In to Trump - The New York Times",
+     "source": "The New York Times",
+     "date": "Fri, 01 Jan 2027 10:02:05 GMT"
+    },
     {
      "titre": "China's Economic Support to Cuba Faces Test - Rigzone",
      "source": "Rigzone",
      "date": "Fri, 01 Jan 2027 10:00:00 GMT"
-    },
-    {
-     "titre": "Crude jumps nearly 7% on strike reports — Bad news for 2027 fuel bills? - The Financial Express",
-     "source": "The Financial Express",
-     "date": "Fri, 01 Jan 2027 09:44:07 GMT"
     },
     {
      "titre": "Hormuz: 3 missing, blast off Sohar - Oil & Gas Middle East",
@@ -39,34 +39,34 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.91,
+   "pic_couverture": 0.82,
    "reference": "7 j",
-   "titres_6h": 10,
-   "titres_24h": 46,
-   "escalade": 8,
+   "titres_6h": 9,
+   "titres_24h": 45,
+   "escalade": 7,
    "apaisement": 0,
-   "ton": 0.47,
+   "ton": 0.37,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "The Neutrality Test: Putin’s Pause and Beijing’s Geopolitical Price - Modern Ghana",
+     "source": "Modern Ghana",
+     "date": "Fri, 01 Jan 2027 10:17:00 GMT"
+    },
+    {
+     "titre": "Gold starts 2027 far cheaper for buyers in the UAE - Gulf News",
+     "source": "Gulf News",
+     "date": "Fri, 01 Jan 2027 10:01:30 GMT"
+    },
+    {
+     "titre": "A geopolitical outlook for 2027 - France 24",
+     "source": "France 24",
+     "date": "Fri, 01 Jan 2027 09:14:56 GMT"
+    },
     {
      "titre": "Copper Tariff Announced Unexpectedly Boosts Precious Metals Market, Hycroft Mining Rides the Rally - NAI500",
      "source": "NAI500",
      "date": "Fri, 01 Jan 2027 09:13:19 GMT"
-    },
-    {
-     "titre": "The Price of Insuring the Unthinkable: Goldman Sachs and the Offshore Yuan - The Dark Side Of The Boom",
-     "source": "The Dark Side Of The Boom",
-     "date": "Fri, 01 Jan 2027 07:30:27 GMT"
-    },
-    {
-     "titre": "Trump, China, Russia and the world: Five geopolitical flashpoints to watch in 2027 - Open Magazine",
-     "source": "Open Magazine",
-     "date": "Fri, 01 Jan 2027 06:30:00 GMT"
-    },
-    {
-     "titre": "US raises tariff on Canadian autos, intensifying trade war - Investify",
-     "source": "Investify",
-     "date": "Fri, 01 Jan 2027 06:21:23 GMT"
     }
    ],
    "source": "Google News"
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.96,
+   "pic_couverture": 1.16,
    "reference": "7 j",
-   "titres_6h": 34,
-   "titres_24h": 91,
-   "escalade": 22,
-   "apaisement": 27,
-   "ton": -0.11,
+   "titres_6h": 41,
+   "titres_24h": 93,
+   "escalade": 23,
+   "apaisement": 31,
+   "ton": -0.16,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "From Manicures to Munitions: Ukraine’s Drone Makers Find a Hidden Weapon - The New York Times",
-     "source": "The New York Times",
-     "date": "Fri, 01 Jan 2027 10:00:38 GMT"
+     "titre": "Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations - Audacy",
+     "source": "Audacy",
+     "date": "Fri, 01 Jan 2027 10:37:00 GMT"
     },
     {
-     "titre": "Moscow violates New Year ceasefire over 5,000 times as Russian attacks kill at least 6, injure 15 across Ukraine over past day - The Kyiv Independent",
-     "source": "The Kyiv Independent",
-     "date": "Fri, 01 Jan 2027 09:48:54 GMT"
+     "titre": "Ukraine Ready to Support Baltic States in Event of Russian Attack, Zelenskyy Says - UNITED24 Media",
+     "source": "UNITED24 Media",
+     "date": "Fri, 01 Jan 2027 10:30:56 GMT"
     },
     {
-     "titre": "‘Feel the silence,’ Zelensky urges Ukrainians, as ceasefire with Russia largely holds - KDRV",
-     "source": "KDRV",
-     "date": "Fri, 01 Jan 2027 09:25:48 GMT"
+     "titre": "Russia accuses Ukraine of 4,007 ceasefire violations - A News",
+     "source": "A News",
+     "date": "Fri, 01 Jan 2027 10:24:08 GMT"
     },
     {
-     "titre": "15 injured since ceasefire began on December 30, Kyiv says - France 24",
-     "source": "France 24",
-     "date": "Fri, 01 Jan 2027 09:23:02 GMT"
+     "titre": "‘Feel the silence,’ Zelensky urges Ukrainians, as ceasefire with Russia largely holds - Egypt Independent",
+     "source": "Egypt Independent",
+     "date": "Fri, 01 Jan 2027 10:22:43 GMT"
     }
    ],
    "source": "Google News"
@@ -109,13 +109,13 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.71,
+   "pic_couverture": 0.62,
    "reference": "7 j",
-   "titres_6h": 8,
+   "titres_6h": 7,
    "titres_24h": 46,
    "escalade": 6,
    "apaisement": 3,
-   "ton": 0.18,
+   "ton": 0.2,
    "sens_probable": 0,
    "titres": [
     {
@@ -144,15 +144,25 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.93,
+   "pic_couverture": 0.88,
    "reference": "7 j",
-   "titres_6h": 19,
+   "titres_6h": 18,
    "titres_24h": 97,
-   "escalade": 6,
+   "escalade": 5,
    "apaisement": 0,
    "ton": 0.16,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Crypto custodians to keep 70% of customers' assets offline under new SEC and BoG rules - GhanaWeb",
+     "source": "GhanaWeb",
+     "date": "Fri, 01 Jan 2027 10:47:38 GMT"
+    },
+    {
+     "titre": "Ghana Requires Consent Before Crypto Custodians Use Client Assets - TOKENPOST",
+     "source": "TOKENPOST",
+     "date": "Fri, 01 Jan 2027 10:10:58 GMT"
+    },
     {
      "titre": "Can Dogecoin price reclaim $0.10 in 2027 as US ETF closures test demand? - Crypto News",
      "source": "Crypto News",
@@ -162,16 +172,6 @@
      "titre": "Grayscale XRP ETF fees cut about 40 XRP per 1,000 shares in nine months - PrimeXBT",
      "source": "PrimeXBT",
      "date": "Fri, 01 Jan 2027 09:02:09 GMT"
-    },
-    {
-     "titre": "XRP ETF investors face a cost that even a doubling in price cannot erase - CryptoSlate",
-     "source": "CryptoSlate",
-     "date": "Fri, 01 Jan 2027 08:30:20 GMT"
-    },
-    {
-     "titre": "Blumenthal Demands Answers From Polymarket CEO Over Cuba-Strike Bets - Cryptonews",
-     "source": "Cryptonews",
-     "date": "Fri, 01 Jan 2027 08:08:21 GMT"
     }
    ],
    "source": "Google News"
@@ -182,21 +182,21 @@
    "pic_couverture": 0.57,
    "reference": "7 j",
    "titres_6h": 6,
-   "titres_24h": 48,
+   "titres_24h": 47,
    "escalade": 12,
    "apaisement": 2,
-   "ton": 0.59,
+   "ton": 0.62,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "China Implements Lower Tariffs on Selected Olive Oil Imports - Olive Oil Times",
+     "source": "Olive Oil Times",
+     "date": "Fri, 01 Jan 2027 10:46:00 GMT"
+    },
     {
      "titre": "China's Economic Support to Cuba Faces Test - Rigzone",
      "source": "Rigzone",
      "date": "Fri, 01 Jan 2027 10:00:00 GMT"
-    },
-    {
-     "titre": "US raises tariff on Canadian autos, intensifying trade war - Reuters",
-     "source": "Reuters",
-     "date": "Fri, 01 Jan 2027 09:47:47 GMT"
     },
     {
      "titre": "Trump’s auto curbs on China and Canada bring opportunity, uncertainty for Korean carmakers - Korea JoongAng Daily",
@@ -204,9 +204,9 @@
      "date": "Fri, 01 Jan 2027 07:59:22 GMT"
     },
     {
-     "titre": "China cuts import tariffs on 936 goods below MFN rates from Jan. 1 - MLQ.ai",
-     "source": "MLQ.ai",
-     "date": "Fri, 01 Jan 2027 07:21:14 GMT"
+     "titre": "China vows countermeasures over U.S. law banning Chinese cars - Awani International",
+     "source": "Awani International",
+     "date": "Fri, 01 Jan 2027 07:46:57 GMT"
     }
    ],
    "source": "Google News"
@@ -214,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1798194093143,
-    "c6": 11
-   },
    {
     "t": 1798196788013,
     "c6": 13
@@ -1169,13 +1165,13 @@
    {
     "t": 1798798004200,
     "c6": 13
+   },
+   {
+    "t": 1798800684532,
+    "c6": 10
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1798194093143,
-    "c6": 13
-   },
    {
     "t": 1798196788013,
     "c6": 7
@@ -2127,13 +2123,13 @@
    {
     "t": 1798798004200,
     "c6": 10
+   },
+   {
+    "t": 1798800684532,
+    "c6": 9
    }
   ],
   "EURUSD": [
-   {
-    "t": 1798194093143,
-    "c6": 34
-   },
    {
     "t": 1798196788013,
     "c6": 41
@@ -3085,13 +3081,13 @@
    {
     "t": 1798798004200,
     "c6": 34
+   },
+   {
+    "t": 1798800684532,
+    "c6": 41
    }
   ],
   "GER40": [
-   {
-    "t": 1798194093143,
-    "c6": 11
-   },
    {
     "t": 1798196788013,
     "c6": 13
@@ -4043,13 +4039,13 @@
    {
     "t": 1798798004200,
     "c6": 8
+   },
+   {
+    "t": 1798800684532,
+    "c6": 7
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1798194093143,
-    "c6": 23
-   },
    {
     "t": 1798196788013,
     "c6": 15
@@ -5001,13 +4997,13 @@
    {
     "t": 1798798004200,
     "c6": 19
+   },
+   {
+    "t": 1798800684532,
+    "c6": 18
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1798194093143,
-    "c6": 13
-   },
    {
     "t": 1798196788013,
     "c6": 11
@@ -5958,6 +5954,10 @@
    },
    {
     "t": 1798798004200,
+    "c6": 6
+   },
+   {
+    "t": 1798800684532,
     "c6": 6
    }
   ]
