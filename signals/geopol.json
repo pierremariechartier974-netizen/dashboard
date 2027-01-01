@@ -1,5 +1,5 @@
 {
- "le": 1798816882339,
+ "le": 1798819583001,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
@@ -7,12 +7,22 @@
    "pic_couverture": 0.98,
    "reference": "7 j",
    "titres_6h": 15,
-   "titres_24h": 97,
-   "escalade": 18,
+   "titres_24h": 96,
+   "escalade": 19,
    "apaisement": 1,
-   "ton": 0.63,
+   "ton": 0.64,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Trump says Iran strike not imminent as oil holds near 2027 highs, markets shut for holiday - CEO Economy",
+     "source": "CEO Economy",
+     "date": "Fri, 01 Jan 2027 15:50:04 GMT"
+    },
+    {
+     "titre": "Brent Crude Oil Price Jumps After Attack on Iran’s South Pars Field - EnergyNow.com",
+     "source": "EnergyNow.com",
+     "date": "Fri, 01 Jan 2027 14:10:39 GMT"
+    },
     {
      "titre": "Iran says 2 oil tankers caught fire after striking naval mine in Strait of Hormuz - Middle East Monitor",
      "source": "Middle East Monitor",
@@ -22,16 +32,6 @@
      "titre": "U.S. Blockade Chokes Off Cash Flow: Iran's Oil Revenue Estimated to Hit Zero for First Time, 43 Million Barrels Stranded in Persian Gulf - BigGo Finance",
      "source": "BigGo Finance",
      "date": "Fri, 01 Jan 2027 14:05:00 GMT"
-    },
-    {
-     "titre": "U.S. Oil Reserve Hits 43-Year Low as Trump Aims to Tame Prices - EnergyNow.com",
-     "source": "EnergyNow.com",
-     "date": "Fri, 01 Jan 2027 13:46:44 GMT"
-    },
-    {
-     "titre": "Saudi Arabia Turned To The Red Sea To Escape Iran's Hormuz Threat. Now Tehran's Allies Are Threatening Its Oil Lifeline. - International Business Times",
-     "source": "International Business Times",
-     "date": "Fri, 01 Jan 2027 13:43:57 GMT"
     }
    ],
    "source": "Google News"
@@ -39,13 +39,13 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.2,
+   "pic_couverture": 0.92,
    "reference": "7 j",
-   "titres_6h": 13,
+   "titres_6h": 10,
    "titres_24h": 45,
-   "escalade": 11,
+   "escalade": 12,
    "apaisement": 0,
-   "ton": 0.46,
+   "ton": 0.48,
    "sens_probable": 0,
    "titres": [
     {
@@ -74,15 +74,25 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.47,
+   "pic_couverture": 1.33,
    "reference": "7 j",
-   "titres_6h": 51,
-   "titres_24h": 91,
-   "escalade": 37,
-   "apaisement": 42,
+   "titres_6h": 46,
+   "titres_24h": 92,
+   "escalade": 36,
+   "apaisement": 41,
    "ton": -0.07,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Russia stages 530 jet-powered drones as holiday ceasefire expires - UkrMedia News",
+     "source": "UkrMedia News",
+     "date": "Fri, 01 Jan 2027 16:02:36 GMT"
+    },
+    {
+     "titre": "Trump officials say China, possibly Russia are helping Cuba with drones - NBC News",
+     "source": "NBC News",
+     "date": "Fri, 01 Jan 2027 15:31:51 GMT"
+    },
     {
      "titre": "Europe enacts ban on Russia’s liquefied natural gas in major blow to Putin’s war effort - Washington Examiner",
      "source": "Washington Examiner",
@@ -92,16 +102,6 @@
      "titre": "Chinese engines fuel Russia's new wave of jet-powered Shaheds - The New Voice of Ukraine",
      "source": "The New Voice of Ukraine",
      "date": "Fri, 01 Jan 2027 15:00:00 GMT"
-    },
-    {
-     "titre": "Russian Soldiers Stage Fake Evacuation to Accuse Ukraine of Ceasefire Violation, Video Shows - UNITED24 Media",
-     "source": "UNITED24 Media",
-     "date": "Fri, 01 Jan 2027 14:43:28 GMT"
-    },
-    {
-     "titre": "Russia Tax Changes 2027: Dividends and Deposits Join 13–22% Scale - ClashReport",
-     "source": "ClashReport",
-     "date": "Fri, 01 Jan 2027 14:31:00 GMT"
     }
    ],
    "source": "Google News"
@@ -109,15 +109,25 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.63,
+   "pic_couverture": 0.81,
    "reference": "7 j",
-   "titres_6h": 7,
-   "titres_24h": 47,
+   "titres_6h": 9,
+   "titres_24h": 46,
    "escalade": 8,
-   "apaisement": 3,
-   "ton": 0.28,
+   "apaisement": 2,
+   "ton": 0.32,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "2026 Year in Review: Military confrontations, global summits, market turmoil, AI and climate challenges - Times Kuwait",
+     "source": "Times Kuwait",
+     "date": "Fri, 01 Jan 2027 15:50:52 GMT"
+    },
+    {
+     "titre": "EU's Russian LNG ban marks a historic break with Moscow - Euronews.com",
+     "source": "Euronews.com",
+     "date": "Fri, 01 Jan 2027 15:26:12 GMT"
+    },
     {
      "titre": "Guterres Leaves Behind A Weak, Divided UN – And Few In Israel Will Miss Him - i24NEWS",
      "source": "i24NEWS",
@@ -127,16 +137,6 @@
      "titre": "506 Strikes in a Year: Russia More Than Doubled Attacks on Ukraine’s Gas Giant Naftogaz in 2026 - Kyiv Post",
      "source": "Kyiv Post",
      "date": "Fri, 01 Jan 2027 14:32:59 GMT"
-    },
-    {
-     "titre": "Why Trump Is Rushing Into Wars and What Congress Fears: How a Domestic Crisis in the US Could Help Ukraine - 24 Канал",
-     "source": "24 Канал",
-     "date": "Fri, 01 Jan 2027 13:03:00 GMT"
-    },
-    {
-     "titre": "Act of defiance, fierce clash over Ukraine's leadership - They ask for 100 F-16s, Europe completely cuts off Russian LNG - Bankingnews",
-     "source": "Bankingnews",
-     "date": "Fri, 01 Jan 2027 12:07:02 GMT"
     }
    ],
    "source": "Google News"
@@ -144,34 +144,34 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.09,
+   "pic_couverture": 1.14,
    "reference": "7 j",
-   "titres_6h": 22,
-   "titres_24h": 97,
-   "escalade": 9,
-   "apaisement": 0,
+   "titres_6h": 23,
+   "titres_24h": 98,
+   "escalade": 10,
+   "apaisement": 1,
    "ton": 0.2,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Turkey Raises Crypto Exchange Capital Requirement to 320 Million Lira - TOKENPOST",
-     "source": "TOKENPOST",
-     "date": "Fri, 01 Jan 2027 14:16:07 GMT"
+     "titre": "Trump Raises Canada’s Auto Tariff on Vehicles From 25% to 35% - The Cryptonomist",
+     "source": "The Cryptonomist",
+     "date": "Fri, 01 Jan 2027 15:53:13 GMT"
     },
     {
-     "titre": "Wall Street Giants Reveal Their 2027 Bitcoin Predictions! Which Bank Expects What Price? - Bitcoin Sistemi",
+     "titre": "U.S. Bitcoin ETFs post $7.29B outflows, erase inflows - The Cryptonomist",
+     "source": "The Cryptonomist",
+     "date": "Fri, 01 Jan 2027 15:49:39 GMT"
+    },
+    {
+     "titre": "Bitcoin Recovery May Wait Until April 2027 as ETF Outflows and Rate Risks Linger - TipRanks",
+     "source": "TipRanks",
+     "date": "Fri, 01 Jan 2027 15:40:20 GMT"
+    },
+    {
+     "titre": "Bitcoin Fell 43.6% in 2026! Here Are the Top 10 Altcoins with the Highest Growth Among the Top 100 Cryptocurrencies! - Bitcoin Sistemi",
      "source": "Bitcoin Sistemi",
-     "date": "Fri, 01 Jan 2027 14:13:17 GMT"
-    },
-    {
-     "titre": "Bitcoin ETFs post first annual outflow as investors pull $7.3 billion - Crypto Briefing",
-     "source": "Crypto Briefing",
-     "date": "Fri, 01 Jan 2027 14:12:06 GMT"
-    },
-    {
-     "titre": "U.S. spot Bitcoin ETFs recorded $7.29 billion i... - Pluang",
-     "source": "Pluang",
-     "date": "Fri, 01 Jan 2027 14:07:30 GMT"
+     "date": "Fri, 01 Jan 2027 15:26:14 GMT"
     }
    ],
    "source": "Google News"
@@ -179,24 +179,41 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 0.78,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 8,
+   "titres_24h": 50,
+   "escalade": 15,
+   "apaisement": 2,
+   "ton": 0.72,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Steel Import Curbs Give Nucor Pricing Support as Auto Tariffs Rise - JournalArta",
+     "source": "JournalArta",
+     "date": "Fri, 01 Jan 2027 15:15:00 GMT"
+    },
+    {
+     "titre": "Australia’s 2027 Gas Pipeline Tariffs: AER Cuts, WA ERA Rates - JournalArta",
+     "source": "JournalArta",
+     "date": "Fri, 01 Jan 2027 14:02:31 GMT"
+    },
+    {
+     "titre": "Trump signs 15-year ban on China-linked connected vehicle technology - TRT World",
+     "source": "TRT World",
+     "date": "Fri, 01 Jan 2027 12:56:31 GMT"
+    },
+    {
+     "titre": "Trump imposes 15% copper tariffs, sending global prices higher and threatening supply - https://internationalfinance.com/",
+     "source": "https://internationalfinance.com/",
+     "date": "Fri, 01 Jan 2027 12:48:32 GMT"
+    }
+   ],
    "source": "Google News"
   }
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1798212982650,
-    "c6": 12
-   },
    {
     "t": 1798215690600,
     "c6": 11
@@ -1152,13 +1169,13 @@
    {
     "t": 1798816882339,
     "c6": 15
+   },
+   {
+    "t": 1798819583001,
+    "c6": 15
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1798212982650,
-    "c6": 0
-   },
    {
     "t": 1798215690600,
     "c6": 0
@@ -2114,13 +2131,13 @@
    {
     "t": 1798816882339,
     "c6": 13
+   },
+   {
+    "t": 1798819583001,
+    "c6": 10
    }
   ],
   "EURUSD": [
-   {
-    "t": 1798212982650,
-    "c6": 52
-   },
    {
     "t": 1798215690600,
     "c6": 54
@@ -3076,13 +3093,13 @@
    {
     "t": 1798816882339,
     "c6": 51
+   },
+   {
+    "t": 1798819583001,
+    "c6": 46
    }
   ],
   "GER40": [
-   {
-    "t": 1798212982650,
-    "c6": 17
-   },
    {
     "t": 1798215690600,
     "c6": 17
@@ -4038,13 +4055,13 @@
    {
     "t": 1798816882339,
     "c6": 7
+   },
+   {
+    "t": 1798819583001,
+    "c6": 9
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1798212982650,
-    "c6": 29
-   },
    {
     "t": 1798215690600,
     "c6": 25
@@ -5000,13 +5017,13 @@
    {
     "t": 1798816882339,
     "c6": 22
+   },
+   {
+    "t": 1798819583001,
+    "c6": 23
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1798212982650,
-    "c6": 15
-   },
    {
     "t": 1798215690600,
     "c6": 16
@@ -5962,6 +5979,10 @@
    {
     "t": 1798816882339,
     "c6": 0
+   },
+   {
+    "t": 1798819583001,
+    "c6": 8
    }
   ]
  }
