@@ -1,12 +1,12 @@
 {
- "le": 1798773624536,
+ "le": 1798773925445,
  "fenetre": "session asiatique",
  "setups": true,
  "actifs": {
   "XAUUSD": "marché fermé ou données en retard",
   "EURUSD": "marché fermé ou données en retard",
   "GER40": "marché fermé ou données en retard",
-  "BTCUSD": "zone flip H1 touchée mais hors retracement Fibonacci ; aucune supply touchée",
+  "BTCUSD": "CHoCH M5 trop ancien (plus de 30 min) ; aucune supply touchée",
   "USOIL": "marché fermé ou données en retard"
  },
  "sources": {
@@ -19,7 +19,7 @@
  "bougies": {
   "BTCUSD": {
    "source": "Alpine (recalées sur Capital.com)",
-   "ecart": -30
+   "ecart": -31
   },
   "EURUSD": {
    "source": "Alpine (recalées sur Capital.com)",
