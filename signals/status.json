@@ -1,12 +1,12 @@
 {
- "le": 1798819824517,
+ "le": 1798820124695,
  "fenetre": "session de New York",
  "setups": true,
  "actifs": {
   "XAUUSD": "marché fermé ou données en retard",
   "EURUSD": "marché fermé ou données en retard",
   "GER40": "marché fermé ou données en retard",
-  "BTCUSD": "aucune demand touchée ; CHoCH M5 trop ancien (plus de 30 min)",
+  "BTCUSD": "aucune demand touchée ; aucune supply touchée",
   "USOIL": "marché fermé ou données en retard"
  },
  "sources": {
@@ -19,7 +19,7 @@
  "bougies": {
   "BTCUSD": {
    "source": "Alpine (recalées sur Capital.com)",
-   "ecart": -36
+   "ecart": -35
   },
   "EURUSD": {
    "source": "Alpine (recalées sur Capital.com)",
