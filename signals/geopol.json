@@ -1,18 +1,23 @@
 {
- "le": 1798789885166,
+ "le": 1798792602216,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 1.18,
+   "pic_couverture": 0.92,
    "reference": "7 j",
-   "titres_6h": 18,
+   "titres_6h": 14,
    "titres_24h": 100,
-   "escalade": 11,
+   "escalade": 10,
    "apaisement": 0,
-   "ton": 0.48,
+   "ton": 0.5,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Brent Jumped 7% to $90 as Trump Weighed New Iran Strikes - Money Morning",
+     "source": "Money Morning",
+     "date": "Fri, 01 Jan 2027 07:58:36 GMT"
+    },
     {
      "titre": "New Export Routes Could Help Iran Bypass US Oil Blockade - WANA News Agency",
      "source": "WANA News Agency",
@@ -27,11 +32,6 @@
      "titre": "Three Crew Members, Including Two Indians, Missing After Projectile Attack on Oil Tanker in Strait of Hormuz - Hindusthan Samachar English",
      "source": "Hindusthan Samachar English",
      "date": "Fri, 01 Jan 2027 06:06:33 GMT"
-    },
-    {
-     "titre": "Major Attack on Oil Tanker in Strait of Hormuz: Two Indian Sailors Missing After Liberia-Flagged Vessel Is Hit - Gujarat Samachar",
-     "source": "Gujarat Samachar",
-     "date": "Fri, 01 Jan 2027 04:44:51 GMT"
     }
    ],
    "source": "Google News"
@@ -39,15 +39,20 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.36,
+   "pic_couverture": 0.45,
    "reference": "7 j",
-   "titres_6h": 4,
-   "titres_24h": 43,
+   "titres_6h": 5,
+   "titres_24h": 42,
    "escalade": 6,
    "apaisement": 0,
    "ton": 0.55,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "The Price of Insuring the Unthinkable: Goldman Sachs and the Offshore Yuan - The Dark Side Of The Boom",
+     "source": "The Dark Side Of The Boom",
+     "date": "Fri, 01 Jan 2027 07:30:27 GMT"
+    },
     {
      "titre": "Trump, China, Russia and the world: Five geopolitical flashpoints to watch in 2027 - Open Magazine",
      "source": "Open Magazine",
@@ -62,11 +67,6 @@
      "titre": "US raises tariffs on Canadian autos from 25 to 35 percent - Hiru News",
      "source": "Hiru News",
      "date": "Fri, 01 Jan 2027 04:25:52 GMT"
-    },
-    {
-     "titre": "Reserve Holding of the Dollar, the Euro, and the Impacts of Sanctions and Tariffs - Econbrowser",
-     "source": "Econbrowser",
-     "date": "Fri, 01 Jan 2027 04:14:20 GMT"
     }
    ],
    "source": "Google News"
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.59,
+   "pic_couverture": 0.56,
    "reference": "7 j",
-   "titres_6h": 21,
+   "titres_6h": 20,
    "titres_24h": 88,
-   "escalade": 14,
-   "apaisement": 22,
-   "ton": -0.21,
+   "escalade": 12,
+   "apaisement": 20,
+   "ton": -0.24,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Russia kills six in violation of ceasefire, Ukraine says - Al Arabiya English",
-     "source": "Al Arabiya English",
-     "date": "Fri, 01 Jan 2027 07:39:00 GMT"
+     "titre": "Russia, Ukraine tread fragile ceasefire threshold - Nepalnews.com",
+     "source": "Nepalnews.com",
+     "date": "Fri, 01 Jan 2027 08:16:15 GMT"
+    },
+    {
+     "titre": "Russia kills six in violation of ceasefire, Ukraine says - Reuters",
+     "source": "Reuters",
+     "date": "Fri, 01 Jan 2027 07:47:45 GMT"
+    },
+    {
+     "titre": "Zelenskyy: Ukraine ready for ceasefire as Putin rejects peace - UkrMedia News",
+     "source": "UkrMedia News",
+     "date": "Fri, 01 Jan 2027 07:42:59 GMT"
     },
     {
      "titre": "Daily Update: Russia Loses 759 Troops, 9 Artillery Systems and 816 Drones in One Day - UNITED24 Media",
      "source": "UNITED24 Media",
      "date": "Fri, 01 Jan 2027 07:31:23 GMT"
-    },
-    {
-     "titre": "Russia and Ukraine enter 2-day New Year's ceasefire and swap hundreds more prisoners - Idaho State Journal",
-     "source": "Idaho State Journal",
-     "date": "Fri, 01 Jan 2027 07:13:17 GMT"
-    },
-    {
-     "titre": "Russia violates New Year ceasefire nearly 4,000 times – General Staff of Armed Forces of Ukraine - Цензор.НЕТ",
-     "source": "Цензор.НЕТ",
-     "date": "Fri, 01 Jan 2027 07:11:55 GMT"
     }
    ],
    "source": "Google News"
@@ -109,15 +109,20 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.62,
+   "pic_couverture": 0.53,
    "reference": "7 j",
-   "titres_6h": 7,
-   "titres_24h": 45,
-   "escalade": 5,
+   "titres_6h": 6,
+   "titres_24h": 46,
+   "escalade": 6,
    "apaisement": 2,
-   "ton": 0.2,
+   "ton": 0.25,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Europe Urges Citizens to Prepare for Crises as Security Threats and Climate Risks Grow - Politics Today",
+     "source": "Politics Today",
+     "date": "Fri, 01 Jan 2027 07:48:00 GMT"
+    },
     {
      "titre": "Mauricio Medinaceli: Azerbaijan has an important strategic advantage through the Southern Gas Corridor – EXCLUSIVE INTERVIEW - Latest news from Azerbaijan",
      "source": "Latest news from Azerbaijan",
@@ -132,11 +137,6 @@
      "titre": "Weary voters, a weakened France, an unpredictable US: How Germany is navigating its foreign policy crisis - DW.com",
      "source": "DW.com",
      "date": "Fri, 01 Jan 2027 05:38:15 GMT"
-    },
-    {
-     "titre": "Global politics and conflicts in 2027: Hopes for peace versus fears of war - Bangladesh Sangbad Sangstha (BSS)",
-     "source": "Bangladesh Sangbad Sangstha (BSS)",
-     "date": "Fri, 01 Jan 2027 04:46:23 GMT"
     }
    ],
    "source": "Google News"
@@ -144,34 +144,34 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.58,
+   "pic_couverture": 0.82,
    "reference": "7 j",
-   "titres_6h": 12,
-   "titres_24h": 99,
-   "escalade": 5,
+   "titres_6h": 17,
+   "titres_24h": 97,
+   "escalade": 6,
    "apaisement": 0,
-   "ton": 0.18,
+   "ton": 0.17,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Crypto Markets Today: Bitcoin developers publish post-quantum drafts a month early - TechBullion",
-     "source": "TechBullion",
-     "date": "Fri, 01 Jan 2027 07:30:00 GMT"
+     "titre": "XRP ETF investors face a cost that even a doubling in price cannot erase - CryptoSlate",
+     "source": "CryptoSlate",
+     "date": "Fri, 01 Jan 2027 08:30:20 GMT"
     },
     {
-     "titre": "Brasil Bitcoin says customers won't lose funds after hot wallet hack - MLQ.ai",
-     "source": "MLQ.ai",
-     "date": "Fri, 01 Jan 2027 07:20:58 GMT"
+     "titre": "Blumenthal Demands Answers From Polymarket CEO Over Cuba-Strike Bets - Cryptonews",
+     "source": "Cryptonews",
+     "date": "Fri, 01 Jan 2027 08:08:21 GMT"
     },
     {
-     "titre": "Ghana Sets 70% Cold Storage Floor for Crypto Custody - The Defiant",
-     "source": "The Defiant",
-     "date": "Fri, 01 Jan 2027 07:07:30 GMT"
+     "titre": "CFTC files appeal of injunction blocking stock perpetuals ahead of Jan. 5 deadline - Cryptonews",
+     "source": "Cryptonews",
+     "date": "Fri, 01 Jan 2027 08:08:04 GMT"
     },
     {
-     "titre": "Brasil Bitcoin Pledges No Customer Losses After Breach - The Defiant",
-     "source": "The Defiant",
-     "date": "Fri, 01 Jan 2027 06:58:47 GMT"
+     "titre": "Brazil’s 24-hour hold on certain crypto transfers above $10,000 takes effect - Crypto News",
+     "source": "Crypto News",
+     "date": "Fri, 01 Jan 2027 07:50:00 GMT"
     }
    ],
    "source": "Google News"
@@ -179,15 +179,20 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.57,
+   "pic_couverture": 0.67,
    "reference": "7 j",
-   "titres_6h": 6,
-   "titres_24h": 54,
-   "escalade": 16,
+   "titres_6h": 7,
+   "titres_24h": 51,
+   "escalade": 15,
    "apaisement": 3,
-   "ton": 0.59,
+   "ton": 0.55,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Trump’s auto curbs on China and Canada bring opportunity, uncertainty for Korean carmakers - Korea JoongAng Daily",
+     "source": "Korea JoongAng Daily",
+     "date": "Fri, 01 Jan 2027 07:59:22 GMT"
+    },
     {
      "titre": "China cuts import tariffs on 936 goods below MFN rates from Jan. 1 - MLQ.ai",
      "source": "MLQ.ai",
@@ -202,11 +207,6 @@
      "titre": "Trump raises US auto tariffs on Canada in trade war escalation - BBC",
      "source": "BBC",
      "date": "Fri, 01 Jan 2027 04:10:27 GMT"
-    },
-    {
-     "titre": "China’s new trade rules from January 1, 2027: Which sectors and stocks could gain or lose? | Full list - Livemint",
-     "source": "Livemint",
-     "date": "Fri, 01 Jan 2027 03:18:06 GMT"
     }
    ],
    "source": "Google News"
@@ -214,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1798187177454,
-    "c6": 6
-   },
    {
     "t": 1798188772585,
     "c6": 9
@@ -1169,13 +1165,13 @@
    {
     "t": 1798789885166,
     "c6": 18
+   },
+   {
+    "t": 1798792602216,
+    "c6": 14
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1798187177454,
-    "c6": 13
-   },
    {
     "t": 1798188772585,
     "c6": 14
@@ -2127,13 +2123,13 @@
    {
     "t": 1798789885166,
     "c6": 4
+   },
+   {
+    "t": 1798792602216,
+    "c6": 5
    }
   ],
   "EURUSD": [
-   {
-    "t": 1798187177454,
-    "c6": 30
-   },
    {
     "t": 1798188772585,
     "c6": 31
@@ -3085,13 +3081,13 @@
    {
     "t": 1798789885166,
     "c6": 21
+   },
+   {
+    "t": 1798792602216,
+    "c6": 20
    }
   ],
   "GER40": [
-   {
-    "t": 1798187177454,
-    "c6": 5
-   },
    {
     "t": 1798188772585,
     "c6": 6
@@ -4043,13 +4039,13 @@
    {
     "t": 1798789885166,
     "c6": 7
+   },
+   {
+    "t": 1798792602216,
+    "c6": 6
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1798187177454,
-    "c6": 11
-   },
    {
     "t": 1798188772585,
     "c6": 14
@@ -5001,13 +4997,13 @@
    {
     "t": 1798789885166,
     "c6": 12
+   },
+   {
+    "t": 1798792602216,
+    "c6": 17
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1798187177454,
-    "c6": 10
-   },
    {
     "t": 1798188772585,
     "c6": 12
@@ -5959,6 +5955,10 @@
    {
     "t": 1798789885166,
     "c6": 6
+   },
+   {
+    "t": 1798792602216,
+    "c6": 7
    }
   ]
  }
