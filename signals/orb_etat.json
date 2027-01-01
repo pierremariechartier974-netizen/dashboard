@@ -14,22 +14,22 @@
    "ict": null
   },
   "BTCUSD|Asie": {
-   "jour": 1798675200000,
+   "jour": 1798761600000,
    "fait": true,
    "dir": 1,
-   "ict": 1798675680000
+   "ict": 1798761960000
   },
   "BTCUSD|Londres": {
-   "jour": 1798675200000,
-   "fait": true,
-   "dir": -1,
-   "ict": 1798704360000
+   "jour": 1798761600000,
+   "fait": false,
+   "dir": 0,
+   "ict": null
   },
   "BTCUSD|New York": {
-   "jour": 1798675200000,
-   "fait": true,
-   "dir": 1,
-   "ict": 1798727880000
+   "jour": 1798761600000,
+   "fait": false,
+   "dir": 0,
+   "ict": null
   },
   "GER40|Londres": {
    "jour": 1798588800000,
@@ -77,6 +77,10 @@
   {
    "t": 1798589412078,
    "m": "⚠️ BTCUSD : stop minimum Capital trop large (310 contre 123 prévu), trade écarté."
+  },
+  {
+   "t": 1798762097855,
+   "m": "⚠️ BTCUSD : stop minimum Capital trop large (304 contre 73 prévu), trade écarté."
   }
  ]
 }
