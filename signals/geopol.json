@@ -1,5 +1,5 @@
 {
- "le": 1798787184804,
+ "le": 1798789885166,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
@@ -7,10 +7,10 @@
    "pic_couverture": 1.18,
    "reference": "7 j",
    "titres_6h": 18,
-   "titres_24h": 97,
+   "titres_24h": 100,
    "escalade": 11,
    "apaisement": 0,
-   "ton": 0.44,
+   "ton": 0.48,
    "sens_probable": 0,
    "titres": [
     {
@@ -39,13 +39,13 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.44,
+   "pic_couverture": 0.36,
    "reference": "7 j",
-   "titres_6h": 5,
-   "titres_24h": 44,
+   "titres_6h": 4,
+   "titres_24h": 43,
    "escalade": 6,
    "apaisement": 0,
-   "ton": 0.6,
+   "ton": 0.55,
    "sens_probable": 0,
    "titres": [
     {
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.45,
+   "pic_couverture": 0.59,
    "reference": "7 j",
-   "titres_6h": 16,
-   "titres_24h": 86,
-   "escalade": 13,
-   "apaisement": 20,
-   "ton": -0.19,
+   "titres_6h": 21,
+   "titres_24h": 88,
+   "escalade": 14,
+   "apaisement": 22,
+   "ton": -0.21,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Ukraine enters 2027 with hopes of peace but no lasting ceasefire - EU Today",
-     "source": "EU Today",
-     "date": "Fri, 01 Jan 2027 07:00:00 GMT"
+     "titre": "Russia kills six in violation of ceasefire, Ukraine says - Al Arabiya English",
+     "source": "Al Arabiya English",
+     "date": "Fri, 01 Jan 2027 07:39:00 GMT"
     },
     {
-     "titre": "Trump, China, Russia and the world: Five geopolitical flashpoints to watch in 2027 - Open Magazine",
-     "source": "Open Magazine",
-     "date": "Fri, 01 Jan 2027 06:30:00 GMT"
+     "titre": "Daily Update: Russia Loses 759 Troops, 9 Artillery Systems and 816 Drones in One Day - UNITED24 Media",
+     "source": "UNITED24 Media",
+     "date": "Fri, 01 Jan 2027 07:31:23 GMT"
     },
     {
-     "titre": "Ukraine’s Zelenskyy urges country to stand strong against Russia - Al Jazeera",
-     "source": "Al Jazeera",
-     "date": "Fri, 01 Jan 2027 06:04:34 GMT"
+     "titre": "Russia and Ukraine enter 2-day New Year's ceasefire and swap hundreds more prisoners - Idaho State Journal",
+     "source": "Idaho State Journal",
+     "date": "Fri, 01 Jan 2027 07:13:17 GMT"
     },
     {
-     "titre": "Putin hails war effort as Russians wish for peace - Al Jazeera",
-     "source": "Al Jazeera",
-     "date": "Fri, 01 Jan 2027 06:01:41 GMT"
+     "titre": "Russia violates New Year ceasefire nearly 4,000 times – General Staff of Armed Forces of Ukraine - Цензор.НЕТ",
+     "source": "Цензор.НЕТ",
+     "date": "Fri, 01 Jan 2027 07:11:55 GMT"
     }
    ],
    "source": "Google News"
@@ -109,15 +109,20 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.53,
+   "pic_couverture": 0.62,
    "reference": "7 j",
-   "titres_6h": 6,
-   "titres_24h": 47,
-   "escalade": 6,
+   "titres_6h": 7,
+   "titres_24h": 45,
+   "escalade": 5,
    "apaisement": 2,
-   "ton": 0.24,
+   "ton": 0.2,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Mauricio Medinaceli: Azerbaijan has an important strategic advantage through the Southern Gas Corridor – EXCLUSIVE INTERVIEW - Latest news from Azerbaijan",
+     "source": "Latest news from Azerbaijan",
+     "date": "Fri, 01 Jan 2027 06:00:52 GMT"
+    },
     {
      "titre": "Ukraine conflict update 1/1: Ukrainian artillery unexpectedly penetrates deep into enemy territory, \"fire and run\". - Vietnam.vn",
      "source": "Vietnam.vn",
@@ -132,11 +137,6 @@
      "titre": "Global politics and conflicts in 2027: Hopes for peace versus fears of war - Bangladesh Sangbad Sangstha (BSS)",
      "source": "Bangladesh Sangbad Sangstha (BSS)",
      "date": "Fri, 01 Jan 2027 04:46:23 GMT"
-    },
-    {
-     "titre": "Houthi attacks kill or injure over 1,000 civilians in Yemen’s Taiz over nearly 5 months - Anadolu Ajansı",
-     "source": "Anadolu Ajansı",
-     "date": "Fri, 01 Jan 2027 02:47:06 GMT"
     }
    ],
    "source": "Google News"
@@ -144,34 +144,34 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.53,
+   "pic_couverture": 0.58,
    "reference": "7 j",
-   "titres_6h": 11,
+   "titres_6h": 12,
    "titres_24h": 99,
-   "escalade": 7,
+   "escalade": 5,
    "apaisement": 0,
-   "ton": 0.23,
+   "ton": 0.18,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Brasil Bitcoin Pledges No Customer Losses After Breach - The Defiant",
-     "source": "The Defiant",
-     "date": "Fri, 01 Jan 2027 06:58:47 GMT"
+     "titre": "Crypto Markets Today: Bitcoin developers publish post-quantum drafts a month early - TechBullion",
+     "source": "TechBullion",
+     "date": "Fri, 01 Jan 2027 07:30:00 GMT"
+    },
+    {
+     "titre": "Brasil Bitcoin says customers won't lose funds after hot wallet hack - MLQ.ai",
+     "source": "MLQ.ai",
+     "date": "Fri, 01 Jan 2027 07:20:58 GMT"
     },
     {
      "titre": "Ghana Sets 70% Cold Storage Floor for Crypto Custody - The Defiant",
      "source": "The Defiant",
-     "date": "Fri, 01 Jan 2027 06:53:47 GMT"
+     "date": "Fri, 01 Jan 2027 07:07:30 GMT"
     },
     {
-     "titre": "Xchanging Italy Hack Hits About 30 Financial Firms - shattered.io",
-     "source": "shattered.io",
-     "date": "Fri, 01 Jan 2027 04:15:54 GMT"
-    },
-    {
-     "titre": "Bitcoin reels from ETF exits, rate fears and quantum jitters in worst year since FTX collapse - Crypto Briefing",
-     "source": "Crypto Briefing",
-     "date": "Fri, 01 Jan 2027 04:12:54 GMT"
+     "titre": "Brasil Bitcoin Pledges No Customer Losses After Breach - The Defiant",
+     "source": "The Defiant",
+     "date": "Fri, 01 Jan 2027 06:58:47 GMT"
     }
    ],
    "source": "Google News"
@@ -179,15 +179,25 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.47,
+   "pic_couverture": 0.57,
    "reference": "7 j",
-   "titres_6h": 5,
-   "titres_24h": 52,
-   "escalade": 15,
-   "apaisement": 2,
-   "ton": 0.65,
+   "titres_6h": 6,
+   "titres_24h": 54,
+   "escalade": 16,
+   "apaisement": 3,
+   "ton": 0.59,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "China cuts import tariffs on 936 goods below MFN rates from Jan. 1 - MLQ.ai",
+     "source": "MLQ.ai",
+     "date": "Fri, 01 Jan 2027 07:19:06 GMT"
+    },
+    {
+     "titre": "Beef Industry Welcomes U.S./China Trade Truce - Southern Farm Network",
+     "source": "Southern Farm Network",
+     "date": "Fri, 01 Jan 2027 07:08:46 GMT"
+    },
     {
      "titre": "Trump raises US auto tariffs on Canada in trade war escalation - BBC",
      "source": "BBC",
@@ -197,16 +207,6 @@
      "titre": "China’s new trade rules from January 1, 2027: Which sectors and stocks could gain or lose? | Full list - Livemint",
      "source": "Livemint",
      "date": "Fri, 01 Jan 2027 03:18:06 GMT"
-    },
-    {
-     "titre": "‘Harder to reverse’: what the US ban on Chinese cars means for the auto industry - South China Morning Post",
-     "source": "South China Morning Post",
-     "date": "Fri, 01 Jan 2027 03:00:12 GMT"
-    },
-    {
-     "titre": "Trump raises tariffs on Canadian cars to 35% - The Times",
-     "source": "The Times",
-     "date": "Fri, 01 Jan 2027 02:21:00 GMT"
     }
    ],
    "source": "Google News"
@@ -214,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1798184475326,
-    "c6": 4
-   },
    {
     "t": 1798187177454,
     "c6": 6
@@ -1169,13 +1165,13 @@
    {
     "t": 1798787184804,
     "c6": 18
+   },
+   {
+    "t": 1798789885166,
+    "c6": 18
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1798184475326,
-    "c6": 15
-   },
    {
     "t": 1798187177454,
     "c6": 13
@@ -2127,13 +2123,13 @@
    {
     "t": 1798787184804,
     "c6": 5
+   },
+   {
+    "t": 1798789885166,
+    "c6": 4
    }
   ],
   "EURUSD": [
-   {
-    "t": 1798184475326,
-    "c6": 28
-   },
    {
     "t": 1798187177454,
     "c6": 30
@@ -3085,13 +3081,13 @@
    {
     "t": 1798787184804,
     "c6": 16
+   },
+   {
+    "t": 1798789885166,
+    "c6": 21
    }
   ],
   "GER40": [
-   {
-    "t": 1798184475326,
-    "c6": 6
-   },
    {
     "t": 1798187177454,
     "c6": 5
@@ -4043,13 +4039,13 @@
    {
     "t": 1798787184804,
     "c6": 6
+   },
+   {
+    "t": 1798789885166,
+    "c6": 7
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1798184475326,
-    "c6": 11
-   },
    {
     "t": 1798187177454,
     "c6": 11
@@ -5001,13 +4997,13 @@
    {
     "t": 1798787184804,
     "c6": 11
+   },
+   {
+    "t": 1798789885166,
+    "c6": 12
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1798184475326,
-    "c6": 10
-   },
    {
     "t": 1798187177454,
     "c6": 10
@@ -5959,6 +5955,10 @@
    {
     "t": 1798787184804,
     "c6": 5
+   },
+   {
+    "t": 1798789885166,
+    "c6": 6
    }
   ]
  }
