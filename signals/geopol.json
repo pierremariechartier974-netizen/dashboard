@@ -1,22 +1,22 @@
 {
- "le": 1798824983222,
+ "le": 1798827684446,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 1.3,
+   "pic_couverture": 1.24,
    "reference": "7 j",
-   "titres_6h": 20,
-   "titres_24h": 96,
-   "escalade": 19,
-   "apaisement": 3,
-   "ton": 0.5,
+   "titres_6h": 19,
+   "titres_24h": 92,
+   "escalade": 21,
+   "apaisement": 2,
+   "ton": 0.54,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Iran reports fires on two supertankers due to naval mines in the Strait of Hormuz - Demócrata",
-     "source": "Demócrata",
-     "date": "Fri, 01 Jan 2027 17:04:29 GMT"
+     "titre": "Oil tanker attacked in the Strait of Hormuz; Two Indian seafarers missing - Dailyhunt",
+     "source": "Dailyhunt",
+     "date": "Fri, 01 Jan 2027 17:24:25 GMT"
     },
     {
      "titre": "3 Oil Tanker Stocks To Watch If Hormuz Risk Disrupts Shipping - Simply Wall St",
@@ -24,14 +24,14 @@
      "date": "Fri, 01 Jan 2027 16:09:19 GMT"
     },
     {
+     "titre": "Iran claims four oil tankers catch fire after hitting naval mines in Strait of Hormuz - Daijiworld",
+     "source": "Daijiworld",
+     "date": "Fri, 01 Jan 2027 16:08:41 GMT"
+    },
+    {
      "titre": "Trump says Iran strike not imminent as oil holds near 2027 highs, markets shut for holiday - CEO Economy",
      "source": "CEO Economy",
      "date": "Fri, 01 Jan 2027 15:50:04 GMT"
-    },
-    {
-     "titre": "Bessent Says US Will Impose Toughest Ever Sanctions on Iran, Urges China to Cooperate - EnergyNow.com",
-     "source": "EnergyNow.com",
-     "date": "Fri, 01 Jan 2027 14:38:41 GMT"
     }
    ],
    "source": "Google News"
@@ -39,15 +39,20 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.1,
+   "pic_couverture": 1.29,
    "reference": "7 j",
-   "titres_6h": 12,
+   "titres_6h": 14,
    "titres_24h": 48,
-   "escalade": 14,
+   "escalade": 13,
    "apaisement": 0,
-   "ton": 0.54,
+   "ton": 0.48,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "US Strikes Cuba: A Geopolitical Analysis - Ratopati",
+     "source": "Ratopati",
+     "date": "Fri, 01 Jan 2027 17:20:45 GMT"
+    },
     {
      "titre": "Global Technology, Business and Economic Shocks of 2026: The Year AI, War, Trade Tensions and Energy Disruptions Reshaped the World - Techeconomy",
      "source": "Techeconomy",
@@ -62,11 +67,6 @@
      "titre": "'Do You Love Me Like A Dog': Netizens React To Alia's Bhow Bhow Chiki Laka' Song From Love & War - NDTV Profit",
      "source": "NDTV Profit",
      "date": "Fri, 01 Jan 2027 17:09:20 GMT"
-    },
-    {
-     "titre": "Bitcoin’s 46% annual loss may be followed by a rebound to at least $60,000 in Q1 2027, the article forecasts. - Pluang",
-     "source": "Pluang",
-     "date": "Fri, 01 Jan 2027 16:23:53 GMT"
     }
    ],
    "source": "Google News"
@@ -74,19 +74,24 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.4,
+   "pic_couverture": 1.31,
    "reference": "7 j",
-   "titres_6h": 48,
+   "titres_6h": 45,
    "titres_24h": 91,
    "escalade": 40,
-   "apaisement": 41,
-   "ton": -0.01,
+   "apaisement": 39,
+   "ton": 0.01,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Latest news on the war in Ukraine. Zelensky: ‘The Russians are losing 50,000 men a month’. Kyiv reports breaches of the New Year’s truce - Il Sole 24 ORE",
-     "source": "Il Sole 24 ORE",
-     "date": "Fri, 01 Jan 2027 17:31:59 GMT"
+     "titre": "EU begins enforcing ban on Russian LNG imports - سانا",
+     "source": "سانا",
+     "date": "Fri, 01 Jan 2027 17:49:25 GMT"
+    },
+    {
+     "titre": "Ukraine says Russian attacks killed 6 as both sides trade accusations of ceasefire violations - Ottumwa Courier",
+     "source": "Ottumwa Courier",
+     "date": "Fri, 01 Jan 2027 17:41:21 GMT"
     },
     {
      "titre": "From Sabotage to Sanctions: Top 5 Episodes from 2026 - Irregular Warfare Initiative",
@@ -94,14 +99,9 @@
      "date": "Fri, 01 Jan 2027 17:28:27 GMT"
     },
     {
-     "titre": "Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations - Los Angeles Times",
-     "source": "Los Angeles Times",
-     "date": "Fri, 01 Jan 2027 17:04:20 GMT"
-    },
-    {
-     "titre": "Finland’s Stubb sees no quick end to Russia’s war in Ukraine but pledges continued support for Kyiv - The New Voice of Ukraine",
-     "source": "The New Voice of Ukraine",
-     "date": "Fri, 01 Jan 2027 17:00:00 GMT"
+     "titre": "Latest news on the war in Ukraine. Zelensky: ‘The Russians are losing 50,000 men a month’. Kyiv reports breaches of the New Year’s truce - Il Sole 24 ORE",
+     "source": "Il Sole 24 ORE",
+     "date": "Fri, 01 Jan 2027 17:19:27 GMT"
     }
    ],
    "source": "Google News"
@@ -109,12 +109,12 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 1.1,
+   "pic_couverture": 0.73,
    "reference": "7 j",
-   "titres_6h": 12,
-   "titres_24h": 46,
-   "escalade": 10,
-   "apaisement": 3,
+   "titres_6h": 8,
+   "titres_24h": 51,
+   "escalade": 11,
+   "apaisement": 4,
    "ton": 0.32,
    "sens_probable": 0,
    "titres": [
@@ -144,9 +144,9 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.64,
+   "pic_couverture": 1.5,
    "reference": "7 j",
-   "titres_6h": 33,
+   "titres_6h": 30,
    "titres_24h": 99,
    "escalade": 12,
    "apaisement": 1,
@@ -154,24 +154,24 @@
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Crypto Outlook 2027: Bitcoin Enters January After Losing 44% in 2026 as Hyperliquid and Zcash Surged | Weekly Market Report - MEXC",
-     "source": "MEXC",
-     "date": "Fri, 01 Jan 2027 17:33:34 GMT"
-    },
-    {
-     "titre": "Bitcoin (BTC) ETF Outflows Hit $1.54B in December, Sealing a $7.29B Loss - Cryptonews.net",
-     "source": "Cryptonews.net",
-     "date": "Fri, 01 Jan 2027 17:29:22 GMT"
-    },
-    {
-     "titre": "Solana Leads XRP in Yearly ETF Flow - Cryptonews.net",
-     "source": "Cryptonews.net",
-     "date": "Fri, 01 Jan 2027 17:28:50 GMT"
+     "titre": "New year, new Congress poised to crash crypto’s party as Warren, Waters and Brown take charge - The Block",
+     "source": "The Block",
+     "date": "Fri, 01 Jan 2027 18:01:02 GMT"
     },
     {
      "titre": "XRP Forecast 2027: Back to the Sideways Consolidation as Crypto Regulation in the U.S. Stalls - FXEmpire",
      "source": "FXEmpire",
-     "date": "Fri, 01 Jan 2027 17:28:31 GMT"
+     "date": "Fri, 01 Jan 2027 17:53:17 GMT"
+    },
+    {
+     "titre": "BoG, SEC issue new crypto guidelines to regulate registration and clamp down on misleading adverts. - Modern Ghana",
+     "source": "Modern Ghana",
+     "date": "Fri, 01 Jan 2027 17:50:00 GMT"
+    },
+    {
+     "titre": "Crypto Outlook 2027: Bitcoin Enters January After Losing 44% in 2026 as Hyperliquid and Zcash Surged | Weekly Market Report - MEXC",
+     "source": "MEXC",
+     "date": "Fri, 01 Jan 2027 17:33:34 GMT"
     }
    ],
    "source": "Google News"
@@ -182,10 +182,10 @@
    "pic_couverture": 1.09,
    "reference": "7 j",
    "titres_6h": 11,
-   "titres_24h": 53,
-   "escalade": 17,
+   "titres_24h": 52,
+   "escalade": 19,
    "apaisement": 1,
-   "ton": 0.76,
+   "ton": 0.78,
    "sens_probable": 0,
    "titres": [
     {
@@ -214,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1798221387638,
-    "c6": 13
-   },
    {
     "t": 1798224089732,
     "c6": 11
@@ -1169,13 +1165,13 @@
    {
     "t": 1798824983222,
     "c6": 20
+   },
+   {
+    "t": 1798827684446,
+    "c6": 19
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1798221387638,
-    "c6": 12
-   },
    {
     "t": 1798224089732,
     "c6": 13
@@ -2127,13 +2123,13 @@
    {
     "t": 1798824983222,
     "c6": 12
+   },
+   {
+    "t": 1798827684446,
+    "c6": 14
    }
   ],
   "EURUSD": [
-   {
-    "t": 1798221387638,
-    "c6": 50
-   },
    {
     "t": 1798224089732,
     "c6": 51
@@ -3085,13 +3081,13 @@
    {
     "t": 1798824983222,
     "c6": 48
+   },
+   {
+    "t": 1798827684446,
+    "c6": 45
    }
   ],
   "GER40": [
-   {
-    "t": 1798221387638,
-    "c6": 17
-   },
    {
     "t": 1798224089732,
     "c6": 16
@@ -4043,13 +4039,13 @@
    {
     "t": 1798824983222,
     "c6": 12
+   },
+   {
+    "t": 1798827684446,
+    "c6": 8
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1798221387638,
-    "c6": 27
-   },
    {
     "t": 1798224089732,
     "c6": 27
@@ -5001,13 +4997,13 @@
    {
     "t": 1798824983222,
     "c6": 33
+   },
+   {
+    "t": 1798827684446,
+    "c6": 30
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1798221387638,
-    "c6": 12
-   },
    {
     "t": 1798224089732,
     "c6": 9
@@ -5958,6 +5954,10 @@
    },
    {
     "t": 1798824983222,
+    "c6": 11
+   },
+   {
+    "t": 1798827684446,
     "c6": 11
    }
   ]
