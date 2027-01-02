@@ -1,52 +1,52 @@
 {
- "le": 1798875675538,
+ "le": 1798878362603,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.9,
+   "pic_couverture": 0.84,
    "reference": "7 j",
-   "titres_6h": 14,
-   "titres_24h": 98,
-   "escalade": 16,
+   "titres_6h": 13,
+   "titres_24h": 99,
+   "escalade": 17,
    "apaisement": 0,
-   "ton": 0.8,
+   "ton": 0.77,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Iran threatens Gulf oil ports after renewed US-Israel attack - The Star",
-     "source": "The Star",
-     "date": "Sat, 02 Jan 2027 07:21:00 GMT"
+     "titre": "US suspends Hormuz transit support after Iran halts Gulf oil pipeline - The Economic Times",
+     "source": "The Economic Times",
+     "date": "Sat, 02 Jan 2027 08:15:17 GMT"
     },
     {
-     "titre": "IRGC Bans Oil Tanker Berthing at Persian Gulf and Gulf of Oman Terminals - WANA News Agency",
-     "source": "WANA News Agency",
-     "date": "Sat, 02 Jan 2027 05:43:52 GMT"
+     "titre": "US and Israel attack Iran again: What we know so far - Al Jazeera",
+     "source": "Al Jazeera",
+     "date": "Sat, 02 Jan 2027 07:50:13 GMT"
     },
     {
-     "titre": "Oil Prices May Exceed $100 as U.S. and Israel Strike Iran - 조선일보",
-     "source": "조선일보",
-     "date": "Sat, 02 Jan 2027 05:34:36 GMT"
+     "titre": "Iran Says Will Target Gulf Oil Terminals If Ships Dock After 5pm - Bloomberg",
+     "source": "Bloomberg",
+     "date": "Sat, 02 Jan 2027 06:18:00 GMT"
     },
     {
-     "titre": "Iran threatens to strike Gulf oil terminals as US-Israeli attacks intensify - Rudaw",
-     "source": "Rudaw",
-     "date": "Sat, 02 Jan 2027 05:26:48 GMT"
+     "titre": "Iran to 'ban' oil tankers from docking at Gulf and Sea of Oman terminals, ignite fresh crude tensions - The Economic Times",
+     "source": "The Economic Times",
+     "date": "Sat, 02 Jan 2027 06:04:38 GMT"
     }
    ],
    "source": "Google News"
   },
   "XAUUSD": {
    "nom": "Or",
-   "niveau": "élevé",
-   "pic_couverture": 1.85,
+   "niveau": "normal",
+   "pic_couverture": 1.76,
    "reference": "7 j",
-   "titres_6h": 20,
-   "titres_24h": 50,
-   "escalade": 20,
+   "titres_6h": 19,
+   "titres_24h": 51,
+   "escalade": 19,
    "apaisement": 2,
-   "ton": 0.78,
-   "sens_probable": 1,
+   "ton": 0.74,
+   "sens_probable": 0,
    "titres": [
     {
      "titre": "Modi urges all sides to protect civilians and prevent further escalation - Hiru News",
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.61,
+   "pic_couverture": 0.67,
    "reference": "7 j",
-   "titres_6h": 21,
-   "titres_24h": 91,
-   "escalade": 20,
-   "apaisement": 28,
-   "ton": -0.18,
+   "titres_6h": 23,
+   "titres_24h": 90,
+   "escalade": 24,
+   "apaisement": 31,
+   "ton": -0.15,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "DeepState Reports Russian Infiltration Near Dobropillia and Wider Gray Zone - ClashReport",
-     "source": "ClashReport",
-     "date": "Sat, 02 Jan 2027 07:37:00 GMT"
-    },
-    {
-     "titre": "​1774 Days of russia-Ukraine War – russian Casualties in Ukraine - Defense Express",
-     "source": "Defense Express",
-     "date": "Sat, 02 Jan 2027 07:23:34 GMT"
+     "titre": "Ukraine says Russian attacks killed 16 during New Year ceasefire - Euronews.com",
+     "source": "Euronews.com",
+     "date": "Sat, 02 Jan 2027 08:18:11 GMT"
     },
     {
      "titre": "Inside Ukraine’s Largest Counteroffensive of the Year - The New York Times",
      "source": "The New York Times",
-     "date": "Sat, 02 Jan 2027 07:10:28 GMT"
+     "date": "Sat, 02 Jan 2027 07:53:31 GMT"
     },
     {
-     "titre": "Ukraine-Russia war latest: Kyiv and Moscow accuse each other of thousands of ceasefire violations over New Year - Yahoo News UK",
-     "source": "Yahoo News UK",
-     "date": "Sat, 02 Jan 2027 07:08:00 GMT"
+     "titre": "Brussels and IOC pull in opposite directions over Moscow - Inside The Games",
+     "source": "Inside The Games",
+     "date": "Sat, 02 Jan 2027 07:52:31 GMT"
+    },
+    {
+     "titre": "DeepState Reports Russian Infiltration Near Dobropillia and Wider Gray Zone - ClashReport",
+     "source": "ClashReport",
+     "date": "Sat, 02 Jan 2027 07:37:00 GMT"
     }
    ],
    "source": "Google News"
@@ -109,34 +109,34 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.47,
+   "pic_couverture": 0.66,
    "reference": "7 j",
-   "titres_6h": 5,
+   "titres_6h": 7,
    "titres_24h": 43,
-   "escalade": 3,
+   "escalade": 4,
    "apaisement": 0,
-   "ton": 0.3,
+   "ton": 0.33,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "US halts support for Strait of Hormuz shipping as Iran conflict escalates - Business Upturn",
+     "source": "Business Upturn",
+     "date": "Sat, 02 Jan 2027 08:15:35 GMT"
+    },
     {
      "titre": "South Korea weighs fuel price caps as Iran war threatens prolonged energy crisis - Business Upturn",
      "source": "Business Upturn",
      "date": "Sat, 02 Jan 2027 07:25:13 GMT"
     },
     {
+     "titre": "India’s Unemployment Crisis: Millions of Youth Struggle for Jobs | Rising Joblessness - Tatsat Chronicle",
+     "source": "Tatsat Chronicle",
+     "date": "Sat, 02 Jan 2027 04:53:59 GMT"
+    },
+    {
      "titre": "2026: How wars, political drama, global crises defined the year - Vanguard News",
      "source": "Vanguard News",
      "date": "Sat, 02 Jan 2027 04:39:25 GMT"
-    },
-    {
-     "titre": "Putin will 'weaponise' cost of living crisis & make UK food prices soar - The Irish Sun",
-     "source": "The Irish Sun",
-     "date": "Sat, 02 Jan 2027 04:31:35 GMT"
-    },
-    {
-     "titre": "Europe Stopped Buying Russia’s Arctic Gas. It Can Still Help Ship It - Modern Diplomacy",
-     "source": "Modern Diplomacy",
-     "date": "Sat, 02 Jan 2027 03:00:08 GMT"
     }
    ],
    "source": "Google News"
@@ -144,15 +144,20 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.53,
+   "pic_couverture": 0.43,
    "reference": "7 j",
-   "titres_6h": 11,
-   "titres_24h": 98,
+   "titres_6h": 9,
+   "titres_24h": 97,
    "escalade": 7,
-   "apaisement": 2,
-   "ton": 0.19,
+   "apaisement": 1,
+   "ton": 0.23,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Bitcoin ETFs draw $156m in final week as December losses top $1.5b - Crypto News",
+     "source": "Crypto News",
+     "date": "Sat, 02 Jan 2027 08:00:25 GMT"
+    },
     {
      "titre": "Alby Hub hack drains bitcoin and puts Lightning node owners on alert - Startup Fortune",
      "source": "Startup Fortune",
@@ -167,11 +172,6 @@
      "titre": "XRP Forecast 2027: Back to the Sideways Consolidation as Crypto Regulation in the U.S. Stalls - FXEmpire",
      "source": "FXEmpire",
      "date": "Sat, 02 Jan 2027 06:03:20 GMT"
-    },
-    {
-     "titre": "House members may vote to ban themselves from prediction markets - Crypto Briefing",
-     "source": "Crypto Briefing",
-     "date": "Sat, 02 Jan 2027 05:09:23 GMT"
     }
    ],
    "source": "Google News"
@@ -179,15 +179,20 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.69,
+   "pic_couverture": 0.49,
    "reference": "7 j",
-   "titres_6h": 7,
-   "titres_24h": 42,
-   "escalade": 13,
-   "apaisement": 2,
-   "ton": 0.65,
+   "titres_6h": 5,
+   "titres_24h": 38,
+   "escalade": 11,
+   "apaisement": 3,
+   "ton": 0.5,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "US and China agree to extend trade truce for six months through July 2027 - The Insight International",
+     "source": "The Insight International",
+     "date": "Sat, 02 Jan 2027 07:03:02 GMT"
+    },
     {
      "titre": "Special Article: Chinese President Xi Jinping pushes the building of a China-Arab community with a shared future toward tangible progress - جريدة القدس",
      "source": "جريدة القدس",
@@ -202,11 +207,6 @@
      "titre": "Canada Pushes Back on Trump Tariffs - Oz Arab Media",
      "source": "Oz Arab Media",
      "date": "Sat, 02 Jan 2027 03:00:36 GMT"
-    },
-    {
-     "titre": "Biden will keep Trump's China tariffs... at first - The Straits Times",
-     "source": "The Straits Times",
-     "date": "Sat, 02 Jan 2027 02:54:05 GMT"
     }
    ],
    "source": "Google News"
@@ -214,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1798271240376,
-    "c6": 9
-   },
    {
     "t": 1798273874343,
     "c6": 8
@@ -1169,13 +1165,13 @@
    {
     "t": 1798875675538,
     "c6": 14
+   },
+   {
+    "t": 1798878362603,
+    "c6": 13
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1798271240376,
-    "c6": 13
-   },
    {
     "t": 1798273874343,
     "c6": 15
@@ -2127,13 +2123,13 @@
    {
     "t": 1798875675538,
     "c6": 20
+   },
+   {
+    "t": 1798878362603,
+    "c6": 19
    }
   ],
   "EURUSD": [
-   {
-    "t": 1798271240376,
-    "c6": 46
-   },
    {
     "t": 1798273874343,
     "c6": 46
@@ -3085,13 +3081,13 @@
    {
     "t": 1798875675538,
     "c6": 21
+   },
+   {
+    "t": 1798878362603,
+    "c6": 23
    }
   ],
   "GER40": [
-   {
-    "t": 1798271240376,
-    "c6": 9
-   },
    {
     "t": 1798273874343,
     "c6": 9
@@ -4043,13 +4039,13 @@
    {
     "t": 1798875675538,
     "c6": 5
+   },
+   {
+    "t": 1798878362603,
+    "c6": 7
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1798271240376,
-    "c6": 5
-   },
    {
     "t": 1798273874343,
     "c6": 3
@@ -5001,13 +4997,13 @@
    {
     "t": 1798875675538,
     "c6": 11
+   },
+   {
+    "t": 1798878362603,
+    "c6": 9
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1798271240376,
-    "c6": 7
-   },
    {
     "t": 1798273874343,
     "c6": 12
@@ -5959,6 +5955,10 @@
    {
     "t": 1798875675538,
     "c6": 7
+   },
+   {
+    "t": 1798878362603,
+    "c6": 5
    }
   ]
  }
