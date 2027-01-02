@@ -1,37 +1,37 @@
 {
- "le": 1798860374506,
+ "le": 1798863074798,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.51,
+   "pic_couverture": 0.64,
    "reference": "7 j",
-   "titres_6h": 8,
+   "titres_6h": 10,
    "titres_24h": 97,
-   "escalade": 8,
+   "escalade": 9,
    "apaisement": 0,
-   "ton": 0.67,
+   "ton": 0.69,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Malliotakis: The Oil Blockade Is Making Cuban People Suffer More - Breitbart",
+     "source": "Breitbart",
+     "date": "Sat, 02 Jan 2027 03:50:08 GMT"
+    },
+    {
+     "titre": "Why Is Bitcoin Down Today? Trump’s Iran Strike Deliberations Lift Oil and Push BTC Below $47,000 - Around Prague",
+     "source": "Around Prague",
+     "date": "Sat, 02 Jan 2027 02:12:37 GMT"
+    },
+    {
+     "titre": "How Russian discounts, Hormuz attacks reshaped India’s crude import basket in December - The Indian Express",
+     "source": "The Indian Express",
+     "date": "Sat, 02 Jan 2027 02:10:41 GMT"
+    },
     {
      "titre": "Iran says two more oil tankers exploded after hitting mines in Hormuz - Buttondown",
      "source": "Buttondown",
      "date": "Sat, 02 Jan 2027 01:56:56 GMT"
-    },
-    {
-     "titre": "How Much Will “Hot” War Spike Oil Prices? - Robin J Brooks | Substack",
-     "source": "Robin J Brooks | Substack",
-     "date": "Sat, 02 Jan 2027 01:32:44 GMT"
-    },
-    {
-     "titre": "Iran says 7 oil tankers hit mines, caught fire in Strait of Hormuz - Inquisitr",
-     "source": "Inquisitr",
-     "date": "Sat, 02 Jan 2027 01:19:51 GMT"
-    },
-    {
-     "titre": "Oil prices set to rise on renewed Iran strikes, analysts say - Politico",
-     "source": "Politico",
-     "date": "Sat, 02 Jan 2027 00:57:00 GMT"
     }
    ],
    "source": "Google News"
@@ -42,16 +42,21 @@
    "pic_couverture": 0.27,
    "reference": "7 j",
    "titres_6h": 3,
-   "titres_24h": 48,
-   "escalade": 8,
-   "apaisement": 2,
-   "ton": 0.43,
+   "titres_24h": 47,
+   "escalade": 7,
+   "apaisement": 1,
+   "ton": 0.46,
    "sens_probable": 0,
    "titres": [
     {
      "titre": "Buy Gold Now Or Wait? What The Latest Iran Strikes Could Mean For Your Wallet - NDTV Profit",
      "source": "NDTV Profit",
      "date": "Sat, 02 Jan 2027 03:14:29 GMT"
+    },
+    {
+     "titre": "US Democrats pledge to vote to end war - Hiru News",
+     "source": "Hiru News",
+     "date": "Sat, 02 Jan 2027 03:00:37 GMT"
     },
     {
      "titre": "Shanghai and Hong Kong expand efforts on cross-border gold trading ecosystem - South China Morning Post",
@@ -62,11 +67,6 @@
      "titre": "The New York Times. . With war and conflicts ravaging the globe, Pope Leo XIV celebrated the new year on Friday by calling for peace in a world too often sidetracked by “the worship of power” and “the acceleration of technological progress.” https://nytimes.visitlink.me/IROWty - Facebook",
      "source": "Facebook",
      "date": "Fri, 01 Jan 2027 21:40:05 GMT"
-    },
-    {
-     "titre": "US Strikes Cuba: A Geopolitical Analysis - Ratopati",
-     "source": "Ratopati",
-     "date": "Fri, 01 Jan 2027 19:55:49 GMT"
     }
    ],
    "source": "Google News"
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.81,
+   "pic_couverture": 0.66,
    "reference": "7 j",
-   "titres_6h": 28,
-   "titres_24h": 87,
-   "escalade": 23,
-   "apaisement": 27,
-   "ton": -0.08,
+   "titres_6h": 23,
+   "titres_24h": 88,
+   "escalade": 21,
+   "apaisement": 26,
+   "ton": -0.11,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Six civilians killed in Ukraine as Russia violates New Year's ceasefire - The Brussels Times",
+     "source": "The Brussels Times",
+     "date": "Sat, 02 Jan 2027 04:04:12 GMT"
+    },
     {
      "titre": "New Year truce between Ukraine and Russia comes to an end - Inquirer.net",
      "source": "Inquirer.net",
      "date": "Sat, 02 Jan 2027 02:37:00 GMT"
     },
     {
-     "titre": "Russia violated new year ceasefire killing six people, says Ukraine - The Guardian",
+     "titre": "Love, death and money: exiled novelist explores impact of Ukraine war on Russian society - The Guardian",
      "source": "The Guardian",
      "date": "Sat, 02 Jan 2027 02:30:00 GMT"
     },
     {
-     "titre": "New Year ceasefire ends: air raid alert in Kyiv and other regions - Around Prague",
-     "source": "Around Prague",
-     "date": "Sat, 02 Jan 2027 02:06:46 GMT"
-    },
-    {
-     "titre": "Inside Ukraine’s Largest Counteroffensive of the Year - The New York Times",
-     "source": "The New York Times",
-     "date": "Sat, 02 Jan 2027 01:53:00 GMT"
+     "titre": "Russia violated new year ceasefire killing six people, says Ukraine - The Guardian",
+     "source": "The Guardian",
+     "date": "Sat, 02 Jan 2027 02:30:00 GMT"
     }
    ],
    "source": "Google News"
@@ -109,13 +109,13 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.65,
+   "pic_couverture": 0.47,
    "reference": "7 j",
-   "titres_6h": 7,
-   "titres_24h": 48,
+   "titres_6h": 5,
+   "titres_24h": 47,
    "escalade": 4,
    "apaisement": 0,
-   "ton": 0.29,
+   "ton": 0.36,
    "sens_probable": 0,
    "titres": [
     {
@@ -124,9 +124,9 @@
      "date": "Sat, 02 Jan 2027 03:00:08 GMT"
     },
     {
-     "titre": "Could we fix the climate crisis by 2050? This is what it would take - The Guardian",
-     "source": "The Guardian",
-     "date": "Sat, 02 Jan 2027 02:31:00 GMT"
+     "titre": "Putin will 'weaponise' cost of living crisis & make UK food prices soar - The Irish Sun",
+     "source": "The Irish Sun",
+     "date": "Sat, 02 Jan 2027 01:43:32 GMT"
     },
     {
      "titre": "Iran warns of 'global economic crisis' after US and Israeli airstrikes - The Mirror",
@@ -144,15 +144,20 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.78,
+   "pic_couverture": 0.68,
    "reference": "7 j",
-   "titres_6h": 16,
+   "titres_6h": 14,
    "titres_24h": 99,
    "escalade": 11,
    "apaisement": 2,
    "ton": 0.2,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Bitcoin exchange reserves up by 198K BTC as whales accumulate 130K BTC — Meaning? - AMBCrypto",
+     "source": "AMBCrypto",
+     "date": "Sat, 02 Jan 2027 04:00:29 GMT"
+    },
     {
      "titre": "Relay bridge hack takes $10.9M from deposit contract and solver wallet - Cryptopolitan",
      "source": "Cryptopolitan",
@@ -167,11 +172,6 @@
      "titre": "Bitcoin Slides as US and Israel Strike Iran - cwibc.co.id",
      "source": "cwibc.co.id",
      "date": "Sat, 02 Jan 2027 01:37:30 GMT"
-    },
-    {
-     "titre": "Bitcoin Falls Below 50000 Dollars as Crypto Markets Open 2027 - Peradaban.id",
-     "source": "Peradaban.id",
-     "date": "Sat, 02 Jan 2027 01:34:47 GMT"
     }
    ],
    "source": "Google News"
@@ -179,10 +179,10 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 1.38,
+   "pic_couverture": 1.08,
    "reference": "7 j",
-   "titres_6h": 14,
-   "titres_24h": 46,
+   "titres_6h": 11,
+   "titres_24h": 44,
    "escalade": 15,
    "apaisement": 2,
    "ton": 0.72,
@@ -214,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1798257077323,
-    "c6": 10
-   },
    {
     "t": 1798259785363,
     "c6": 8
@@ -1169,13 +1165,13 @@
    {
     "t": 1798860374506,
     "c6": 8
+   },
+   {
+    "t": 1798863074798,
+    "c6": 10
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1798257077323,
-    "c6": 12
-   },
    {
     "t": 1798259785363,
     "c6": 11
@@ -2127,13 +2123,13 @@
    {
     "t": 1798860374506,
     "c6": 3
+   },
+   {
+    "t": 1798863074798,
+    "c6": 3
    }
   ],
   "EURUSD": [
-   {
-    "t": 1798257077323,
-    "c6": 44
-   },
    {
     "t": 1798259785363,
     "c6": 42
@@ -3085,13 +3081,13 @@
    {
     "t": 1798860374506,
     "c6": 28
+   },
+   {
+    "t": 1798863074798,
+    "c6": 23
    }
   ],
   "GER40": [
-   {
-    "t": 1798257077323,
-    "c6": 7
-   },
    {
     "t": 1798259785363,
     "c6": 7
@@ -4043,13 +4039,13 @@
    {
     "t": 1798860374506,
     "c6": 7
+   },
+   {
+    "t": 1798863074798,
+    "c6": 5
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1798257077323,
-    "c6": 9
-   },
    {
     "t": 1798259785363,
     "c6": 9
@@ -5001,13 +4997,13 @@
    {
     "t": 1798860374506,
     "c6": 16
+   },
+   {
+    "t": 1798863074798,
+    "c6": 14
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1798257077323,
-    "c6": 5
-   },
    {
     "t": 1798259785363,
     "c6": 4
@@ -5959,6 +5955,10 @@
    {
     "t": 1798860374506,
     "c6": 14
+   },
+   {
+    "t": 1798863074798,
+    "c6": 11
    }
   ]
  }
