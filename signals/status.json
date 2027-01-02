@@ -1,9 +1,9 @@
 {
- "le": 1798874725009,
+ "le": 1798875024023,
  "fenetre": "session asiatique",
  "setups": true,
  "actifs": {
-  "BTCUSD": "marché fermé ou données en retard"
+  "BTCUSD": "aucune demand touchée ; aucune supply touchée"
  },
  "sources": {
   "BTCUSD": "Capital.com",
@@ -12,16 +12,16 @@
  },
  "bougies": {
   "BTCUSD": {
-   "source": "Capital.com",
-   "ecart": null
+   "source": "Alpine (recalées sur Capital.com)",
+   "ecart": -42
   },
   "EURUSD": {
-   "source": "Capital.com",
-   "ecart": null
+   "source": "Alpine (recalées sur Capital.com)",
+   "ecart": 0.00001
   },
   "XAUUSD": {
-   "source": "Capital.com",
-   "ecart": null
+   "source": "Alpine (recalées sur Capital.com)",
+   "ecart": 0.04
   }
  },
  "stats": {
