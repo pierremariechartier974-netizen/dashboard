@@ -1,16 +1,16 @@
 {
- "le": 1798848070106,
+ "le": 1798850098974,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.39,
+   "pic_couverture": 0.32,
    "reference": "7 j",
-   "titres_6h": 6,
+   "titres_6h": 5,
    "titres_24h": 95,
-   "escalade": 28,
-   "apaisement": 9,
-   "ton": 0.34,
+   "escalade": 32,
+   "apaisement": 12,
+   "ton": 0.36,
    "sens_probable": 0,
    "titres": [
     {
@@ -43,20 +43,20 @@
    "reference": "7 j",
    "titres_6h": 4,
    "titres_24h": 50,
-   "escalade": 15,
+   "escalade": 14,
    "apaisement": 1,
-   "ton": 0.67,
+   "ton": 0.65,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Shanghai and Hong Kong expand efforts on cross-border gold trading ecosystem - South China Morning Post",
+     "source": "South China Morning Post",
+     "date": "Sat, 02 Jan 2027 00:00:15 GMT"
+    },
     {
      "titre": "The New York Times. . With war and conflicts ravaging the globe, Pope Leo XIV celebrated the new year on Friday by calling for peace in a world too often sidetracked by “the worship of power” and “the acceleration of technological progress.” https://nytimes.visitlink.me/IROWty - Facebook",
      "source": "Facebook",
      "date": "Fri, 01 Jan 2027 21:40:05 GMT"
-    },
-    {
-     "titre": "Wars, Hacks and the AI race Top 2027 geopolitical risk watchlist - Asia Insurance Post",
-     "source": "Asia Insurance Post",
-     "date": "Fri, 01 Jan 2027 20:50:56 GMT"
     },
     {
      "titre": "US Strikes Cuba: A Geopolitical Analysis - Ratopati",
@@ -74,76 +74,139 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 0.86,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 30,
+   "titres_24h": 87,
+   "escalade": 34,
+   "apaisement": 29,
+   "ton": 0.08,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Ukraine News Today: Breaking Updates & Live Coverage - January 2, 2027 from Kyiv Post - Kyiv Post",
+     "source": "Kyiv Post",
+     "date": "Sat, 02 Jan 2027 00:33:38 GMT"
+    },
+    {
+     "titre": "Russia, Ukraine enter two-day New Year's ceasefire - China Daily",
+     "source": "China Daily",
+     "date": "Sat, 02 Jan 2027 00:13:10 GMT"
+    },
+    {
+     "titre": "Ukraine war briefing: Kyiv and Moscow accuse each other of multiple ceasefire violations as New Year’s truce ends - The Guardian",
+     "source": "The Guardian",
+     "date": "Sat, 02 Jan 2027 00:12:00 GMT"
+    },
+    {
+     "titre": "Schumer Says He Told Rubio the Iran War Must End Immediately - ClashReport",
+     "source": "ClashReport",
+     "date": "Sat, 02 Jan 2027 00:09:00 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 0.56,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 6,
+   "titres_24h": 52,
+   "escalade": 8,
+   "apaisement": 1,
+   "ton": 0.35,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Iran: Tajani Speaks with Meloni; Meeting with Ambassadors at the Farnesina on Saturday - jiji press",
+     "source": "jiji press",
+     "date": "Sat, 02 Jan 2027 00:32:53 GMT"
+    },
+    {
+     "titre": "SEO Title: Trump Launches New Iran Strikes After Months of Military Stalemate - finchannel",
+     "source": "finchannel",
+     "date": "Sat, 02 Jan 2027 00:00:38 GMT"
+    },
+    {
+     "titre": "The New Congress Shouldn’t Forget About the Munitions Crisis - The National Interest",
+     "source": "The National Interest",
+     "date": "Fri, 01 Jan 2027 21:40:21 GMT"
+    },
+    {
+     "titre": "Putin will 'weaponise' cost of living crisis & make UK food prices soar - The Irish Sun",
+     "source": "The Irish Sun",
+     "date": "Fri, 01 Jan 2027 20:46:05 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 1.09,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 22,
+   "titres_24h": 100,
+   "escalade": 11,
+   "apaisement": 2,
+   "ton": 0.17,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "The CLARITY Act Failed in 2026—What It Means and What Comes Next - Bitcoin News",
+     "source": "Bitcoin News",
+     "date": "Fri, 01 Jan 2027 23:04:59 GMT"
+    },
+    {
+     "titre": "South Korea's landmark crypto bill stuck in limbo over two major sticking points - The Block",
+     "source": "The Block",
+     "date": "Fri, 01 Jan 2027 23:01:02 GMT"
+    },
+    {
+     "titre": "Trump Tariffs, Chinese Auto Ban, and Iran Tensions Trigger Bond Sell-Off and Bitcoin Volatility - Crowdfund Insider",
+     "source": "Crowdfund Insider",
+     "date": "Fri, 01 Jan 2027 22:36:02 GMT"
+    },
+    {
+     "titre": "XRP Forecast 2027: Back to the Sideways Consolidation as Crypto Regulation in the U.S. Stalls - FXEmpire",
+     "source": "FXEmpire",
+     "date": "Fri, 01 Jan 2027 22:12:36 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.69,
+   "pic_couverture": 0.89,
    "reference": "7 j",
-   "titres_6h": 7,
-   "titres_24h": 50,
-   "escalade": 16,
-   "apaisement": 2,
-   "ton": 0.7,
+   "titres_6h": 9,
+   "titres_24h": 51,
+   "escalade": 21,
+   "apaisement": 1,
+   "ton": 0.83,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Carney vows action against US tariffs - China Daily Global Edition",
+     "source": "China Daily Global Edition",
+     "date": "Sat, 02 Jan 2027 00:09:36 GMT"
+    },
+    {
+     "titre": "China vows countermeasures after Trump signs 15-year ban on Chinese cars - CarNewsChina.com",
+     "source": "CarNewsChina.com",
+     "date": "Sat, 02 Jan 2027 00:04:00 GMT"
+    },
+    {
+     "titre": "China vows retaliation over 15-year US car ban – are Thai-made EVs at risk? - Nation Thailand",
+     "source": "Nation Thailand",
+     "date": "Fri, 01 Jan 2027 23:48:00 GMT"
+    },
     {
      "titre": "US chip curbs on China set to become law, risking renewed trade tensions - The Straits Times",
      "source": "The Straits Times",
      "date": "Fri, 01 Jan 2027 22:36:00 GMT"
-    },
-    {
-     "titre": "Chinese engines power most of Russia's new jet drones, experts say. Telefly, maker of some, is on none of the four sanctions lists - Euromaidan Press",
-     "source": "Euromaidan Press",
-     "date": "Fri, 01 Jan 2027 22:31:44 GMT"
-    },
-    {
-     "titre": "China vows to retaliate after U.S. bans Chinese cars for at least 15 years - CBS News",
-     "source": "CBS News",
-     "date": "Fri, 01 Jan 2027 21:54:00 GMT"
-    },
-    {
-     "titre": "China-US trade truce extended, Beijing repeats warnings on chip curbs - AFP.com",
-     "source": "AFP.com",
-     "date": "Fri, 01 Jan 2027 21:28:40 GMT"
     }
    ],
    "source": "Google News"
@@ -151,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1798244772943,
-    "c6": 7
-   },
    {
     "t": 1798247471404,
     "c6": 9
@@ -1106,13 +1165,13 @@
    {
     "t": 1798848070106,
     "c6": 6
+   },
+   {
+    "t": 1798850098974,
+    "c6": 5
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1798244772943,
-    "c6": 8
-   },
    {
     "t": 1798247471404,
     "c6": 10
@@ -2064,13 +2123,13 @@
    {
     "t": 1798848070106,
     "c6": 4
+   },
+   {
+    "t": 1798850098974,
+    "c6": 4
    }
   ],
   "EURUSD": [
-   {
-    "t": 1798244772943,
-    "c6": 38
-   },
    {
     "t": 1798247471404,
     "c6": 35
@@ -3022,13 +3081,13 @@
    {
     "t": 1798848070106,
     "c6": 0
+   },
+   {
+    "t": 1798850098974,
+    "c6": 30
    }
   ],
   "GER40": [
-   {
-    "t": 1798244772943,
-    "c6": 8
-   },
    {
     "t": 1798247471404,
     "c6": 8
@@ -3980,13 +4039,13 @@
    {
     "t": 1798848070106,
     "c6": 0
+   },
+   {
+    "t": 1798850098974,
+    "c6": 6
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1798244772943,
-    "c6": 19
-   },
    {
     "t": 1798247471404,
     "c6": 15
@@ -4938,13 +4997,13 @@
    {
     "t": 1798848070106,
     "c6": 0
+   },
+   {
+    "t": 1798850098974,
+    "c6": 22
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1798244772943,
-    "c6": 5
-   },
    {
     "t": 1798247471404,
     "c6": 4
@@ -5896,6 +5955,10 @@
    {
     "t": 1798848070106,
     "c6": 7
+   },
+   {
+    "t": 1798850098974,
+    "c6": 9
    }
   ]
  }
