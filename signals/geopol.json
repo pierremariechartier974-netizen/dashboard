@@ -1,27 +1,22 @@
 {
- "le": 1798850098974,
+ "le": 1798852568097,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.32,
+   "pic_couverture": 0.19,
    "reference": "7 j",
-   "titres_6h": 5,
-   "titres_24h": 95,
-   "escalade": 32,
-   "apaisement": 12,
-   "ton": 0.36,
+   "titres_6h": 3,
+   "titres_24h": 97,
+   "escalade": 28,
+   "apaisement": 5,
+   "ton": 0.45,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Iran launches retaliatory strike against Israel as emergency declared and regional airspace closes - UkrMedia News",
+     "titre": "US warns of Iranian oil strikes after Mashhad bunker attack - UkrMedia News",
      "source": "UkrMedia News",
-     "date": "Fri, 01 Jan 2027 23:32:12 GMT"
-    },
-    {
-     "titre": "Malliotakis: The Oil Blockade Is Making Cuban People Suffer More - Breitbart",
-     "source": "Breitbart",
-     "date": "Fri, 01 Jan 2027 23:21:49 GMT"
+     "date": "Sat, 02 Jan 2027 00:40:54 GMT"
     },
     {
      "titre": "Cuba's Critical Minerals Come Under Scrutiny After U.S. Strike - Crude Oil Prices Today | OilPrice.com",
@@ -29,9 +24,14 @@
      "date": "Fri, 01 Jan 2027 23:00:00 GMT"
     },
     {
-     "titre": "Oil Price Today: Brent Slips Back to $90 After Topping $91 as Hormuz Attack Kills Sailor and Iran Sets Terms - BBN Times",
-     "source": "BBN Times",
-     "date": "Fri, 01 Jan 2027 21:38:47 GMT"
+     "titre": "In Cuba, solar power drive accelerates in face of US oil blockade - AFP.com",
+     "source": "AFP.com",
+     "date": "Fri, 01 Jan 2027 21:29:03 GMT"
+    },
+    {
+     "titre": "Trump Waives Russia Energy Tariffs, Sanctions A Week After Diesel Deal As Crude Oil Prices Soar To A 5-Month High - Stocktwits",
+     "source": "Stocktwits",
+     "date": "Fri, 01 Jan 2027 17:09:55 GMT"
     }
    ],
    "source": "Google News"
@@ -39,54 +39,33 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.37,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 4,
-   "titres_24h": 50,
-   "escalade": 14,
-   "apaisement": 1,
-   "ton": 0.65,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Shanghai and Hong Kong expand efforts on cross-border gold trading ecosystem - South China Morning Post",
-     "source": "South China Morning Post",
-     "date": "Sat, 02 Jan 2027 00:00:15 GMT"
-    },
-    {
-     "titre": "The New York Times. . With war and conflicts ravaging the globe, Pope Leo XIV celebrated the new year on Friday by calling for peace in a world too often sidetracked by “the worship of power” and “the acceleration of technological progress.” https://nytimes.visitlink.me/IROWty - Facebook",
-     "source": "Facebook",
-     "date": "Fri, 01 Jan 2027 21:40:05 GMT"
-    },
-    {
-     "titre": "US Strikes Cuba: A Geopolitical Analysis - Ratopati",
-     "source": "Ratopati",
-     "date": "Fri, 01 Jan 2027 19:55:49 GMT"
-    },
-    {
-     "titre": "Gold Price Canada Today | Live Gold Price in CAD - Kitco",
-     "source": "Kitco",
-     "date": "Fri, 01 Jan 2027 19:00:04 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   },
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.86,
+   "pic_couverture": 0.83,
    "reference": "7 j",
-   "titres_6h": 30,
-   "titres_24h": 87,
-   "escalade": 34,
-   "apaisement": 29,
-   "ton": 0.08,
+   "titres_6h": 29,
+   "titres_24h": 86,
+   "escalade": 33,
+   "apaisement": 28,
+   "ton": 0.09,
    "sens_probable": 0,
    "titres": [
     {
      "titre": "Ukraine News Today: Breaking Updates & Live Coverage - January 2, 2027 from Kyiv Post - Kyiv Post",
      "source": "Kyiv Post",
-     "date": "Sat, 02 Jan 2027 00:33:38 GMT"
+     "date": "Sat, 02 Jan 2027 00:35:39 GMT"
     },
     {
      "titre": "Russia, Ukraine enter two-day New Year's ceasefire - China Daily",
@@ -109,15 +88,20 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.56,
+   "pic_couverture": 0.65,
    "reference": "7 j",
-   "titres_6h": 6,
-   "titres_24h": 52,
-   "escalade": 8,
+   "titres_6h": 7,
+   "titres_24h": 50,
+   "escalade": 7,
    "apaisement": 1,
-   "ton": 0.35,
+   "ton": 0.33,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "The failures of Emmanuel Macron's presidency - Le Monde.fr",
+     "source": "Le Monde.fr",
+     "date": "Sat, 02 Jan 2027 00:36:22 GMT"
+    },
     {
      "titre": "Iran: Tajani Speaks with Meloni; Meeting with Ambassadors at the Farnesina on Saturday - jiji press",
      "source": "jiji press",
@@ -132,11 +116,6 @@
      "titre": "The New Congress Shouldn’t Forget About the Munitions Crisis - The National Interest",
      "source": "The National Interest",
      "date": "Fri, 01 Jan 2027 21:40:21 GMT"
-    },
-    {
-     "titre": "Putin will 'weaponise' cost of living crisis & make UK food prices soar - The Irish Sun",
-     "source": "The Irish Sun",
-     "date": "Fri, 01 Jan 2027 20:46:05 GMT"
     }
    ],
    "source": "Google News"
@@ -144,34 +123,34 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 1.09,
+   "pic_couverture": 0.93,
    "reference": "7 j",
-   "titres_6h": 22,
-   "titres_24h": 100,
+   "titres_6h": 19,
+   "titres_24h": 99,
    "escalade": 11,
    "apaisement": 2,
    "ton": 0.17,
    "sens_probable": 0,
    "titres": [
     {
+     "titre": "Grok clarifies terms to allow building AI models, keeps distillation ban - Crypto Briefing",
+     "source": "Crypto Briefing",
+     "date": "Sat, 02 Jan 2027 01:05:59 GMT"
+    },
+    {
      "titre": "The CLARITY Act Failed in 2026—What It Means and What Comes Next - Bitcoin News",
      "source": "Bitcoin News",
-     "date": "Fri, 01 Jan 2027 23:04:59 GMT"
+     "date": "Sat, 02 Jan 2027 00:41:10 GMT"
     },
     {
-     "titre": "South Korea's landmark crypto bill stuck in limbo over two major sticking points - The Block",
-     "source": "The Block",
-     "date": "Fri, 01 Jan 2027 23:01:02 GMT"
+     "titre": "CLARITY Act Expires Jan 3: Crypto Bill Dies After 49-50 Senate Vote - www.mcgoo.com.au",
+     "source": "www.mcgoo.com.au",
+     "date": "Sat, 02 Jan 2027 00:40:13 GMT"
     },
     {
-     "titre": "Trump Tariffs, Chinese Auto Ban, and Iran Tensions Trigger Bond Sell-Off and Bitcoin Volatility - Crowdfund Insider",
-     "source": "Crowdfund Insider",
-     "date": "Fri, 01 Jan 2027 22:36:02 GMT"
-    },
-    {
-     "titre": "XRP Forecast 2027: Back to the Sideways Consolidation as Crypto Regulation in the U.S. Stalls - FXEmpire",
-     "source": "FXEmpire",
-     "date": "Fri, 01 Jan 2027 22:12:36 GMT"
+     "titre": "Bitcoin ETFs Lost $7.3 Billion in 2026, Their First Year of Net Outflows - Startup Fortune",
+     "source": "Startup Fortune",
+     "date": "Sat, 02 Jan 2027 00:37:39 GMT"
     }
    ],
    "source": "Google News"
@@ -179,45 +158,20 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.89,
+   "pic_couverture": 0.0,
    "reference": "7 j",
-   "titres_6h": 9,
-   "titres_24h": 51,
-   "escalade": 21,
-   "apaisement": 1,
-   "ton": 0.83,
+   "titres_6h": 0,
+   "titres_24h": 0,
+   "escalade": 0,
+   "apaisement": 0,
+   "ton": 0.0,
    "sens_probable": 0,
-   "titres": [
-    {
-     "titre": "Carney vows action against US tariffs - China Daily Global Edition",
-     "source": "China Daily Global Edition",
-     "date": "Sat, 02 Jan 2027 00:09:36 GMT"
-    },
-    {
-     "titre": "China vows countermeasures after Trump signs 15-year ban on Chinese cars - CarNewsChina.com",
-     "source": "CarNewsChina.com",
-     "date": "Sat, 02 Jan 2027 00:04:00 GMT"
-    },
-    {
-     "titre": "China vows retaliation over 15-year US car ban – are Thai-made EVs at risk? - Nation Thailand",
-     "source": "Nation Thailand",
-     "date": "Fri, 01 Jan 2027 23:48:00 GMT"
-    },
-    {
-     "titre": "US chip curbs on China set to become law, risking renewed trade tensions - The Straits Times",
-     "source": "The Straits Times",
-     "date": "Fri, 01 Jan 2027 22:36:00 GMT"
-    }
-   ],
+   "titres": [],
    "source": "Google News"
   }
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1798247471404,
-    "c6": 9
-   },
    {
     "t": 1798248969722,
     "c6": 9
@@ -1169,13 +1123,13 @@
    {
     "t": 1798850098974,
     "c6": 5
+   },
+   {
+    "t": 1798852568097,
+    "c6": 3
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1798247471404,
-    "c6": 10
-   },
    {
     "t": 1798248969722,
     "c6": 10
@@ -2127,13 +2081,13 @@
    {
     "t": 1798850098974,
     "c6": 4
+   },
+   {
+    "t": 1798852568097,
+    "c6": 0
    }
   ],
   "EURUSD": [
-   {
-    "t": 1798247471404,
-    "c6": 35
-   },
    {
     "t": 1798248969722,
     "c6": 44
@@ -3085,13 +3039,13 @@
    {
     "t": 1798850098974,
     "c6": 30
+   },
+   {
+    "t": 1798852568097,
+    "c6": 29
    }
   ],
   "GER40": [
-   {
-    "t": 1798247471404,
-    "c6": 8
-   },
    {
     "t": 1798248969722,
     "c6": 7
@@ -4043,13 +3997,13 @@
    {
     "t": 1798850098974,
     "c6": 6
+   },
+   {
+    "t": 1798852568097,
+    "c6": 7
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1798247471404,
-    "c6": 15
-   },
    {
     "t": 1798248969722,
     "c6": 15
@@ -5001,13 +4955,13 @@
    {
     "t": 1798850098974,
     "c6": 22
+   },
+   {
+    "t": 1798852568097,
+    "c6": 19
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1798247471404,
-    "c6": 4
-   },
    {
     "t": 1798248969722,
     "c6": 6
@@ -5959,6 +5913,10 @@
    {
     "t": 1798850098974,
     "c6": 9
+   },
+   {
+    "t": 1798852568097,
+    "c6": 0
    }
   ]
  }
