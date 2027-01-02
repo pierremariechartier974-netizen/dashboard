@@ -1,32 +1,58 @@
 {
- "le": 1798889167268,
+ "le": 1798891866185,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 1.36,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
+   "titres_6h": 21,
+   "titres_24h": 99,
+   "escalade": 28,
    "apaisement": 0,
-   "ton": 0.0,
+   "ton": 0.76,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Oil prices expected to surge further after latest strikes on Iran - The National",
+     "source": "The National",
+     "date": "Sat, 02 Jan 2027 11:00:05 GMT"
+    },
+    {
+     "titre": "Iran Threatens to Control Strait of Hormuz Following US-Israeli Reinvasion, Raising Oil Crisis Fears - SBS 뉴스",
+     "source": "SBS 뉴스",
+     "date": "Sat, 02 Jan 2027 10:55:00 GMT"
+    },
+    {
+     "titre": "China condemns fresh US-Israeli strikes on Iran, calls for immediate halt - Business Standard",
+     "source": "Business Standard",
+     "date": "Sat, 02 Jan 2027 10:39:45 GMT"
+    },
+    {
+     "titre": "US suspends Hormuz transit support as Iran threatens Gulf oil terminals - Lloyd's List",
+     "source": "Lloyd's List",
+     "date": "Sat, 02 Jan 2027 10:31:20 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "XAUUSD": {
    "nom": "Or",
    "niveau": "élevé",
-   "pic_couverture": 2.08,
+   "pic_couverture": 1.9,
    "reference": "7 j",
-   "titres_6h": 22,
+   "titres_6h": 20,
    "titres_24h": 58,
-   "escalade": 31,
-   "apaisement": 4,
-   "ton": 0.75,
+   "escalade": 34,
+   "apaisement": 3,
+   "ton": 0.84,
    "sens_probable": 1,
    "titres": [
+    {
+     "titre": "Flight cancellations and diversions escalate as Iran missile attacks disrupt west Asia airspace amid geopolitical crisis - India Today - India Today",
+     "source": "India Today",
+     "date": "Sat, 02 Jan 2027 12:01:58 GMT"
+    },
     {
      "titre": "US-Iran war, Dubai strikes rattle oil markets: Will higher crude prices hurt OMC stocks? What do experts say? - Livemint",
      "source": "Livemint",
@@ -41,11 +67,6 @@
      "titre": "Does Gold Always Rise During War? Three Historical Sessions for OANDA:XAUUSD by Dr_Quant_Ai - TradingView",
      "source": "TradingView",
      "date": "Sat, 02 Jan 2027 10:43:44 GMT"
-    },
-    {
-     "titre": "EU says escalation in the Middle East threatens global peace, urges return to diplomacy - Moneycontrol.com",
-     "source": "Moneycontrol.com",
-     "date": "Sat, 02 Jan 2027 10:43:06 GMT"
     }
    ],
    "source": "Google News"
@@ -53,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 1.01,
+   "pic_couverture": 1.04,
    "reference": "7 j",
-   "titres_6h": 34,
+   "titres_6h": 35,
    "titres_24h": 92,
-   "escalade": 26,
-   "apaisement": 27,
-   "ton": -0.02,
+   "escalade": 23,
+   "apaisement": 26,
+   "ton": -0.07,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Ukraine-Russia war latest: Putin’s forces strike ‘ship carrying military cargo’ in Black Sea after New Year truce ends - Yahoo News UK",
-     "source": "Yahoo News UK",
-     "date": "Sat, 02 Jan 2027 11:03:28 GMT"
+     "titre": "Iran, Houthis, Russia: which conflicts affect oil, gas and fuel prices - globaloilshock.com",
+     "source": "globaloilshock.com",
+     "date": "Sat, 02 Jan 2027 12:06:46 GMT"
     },
     {
-     "titre": "Ukraine News Today: Breaking Updates & Live Coverage - January 2, 2027 from Kyiv Post - Kyiv Post",
-     "source": "Kyiv Post",
-     "date": "Sat, 02 Jan 2027 11:01:18 GMT"
+     "titre": "The Ministry of Defense issued a statement on the “New Year’s” ceasefire - Українські Національні Новини (УНН)",
+     "source": "Українські Національні Новини (УНН)",
+     "date": "Sat, 02 Jan 2027 11:58:28 GMT"
     },
     {
-     "titre": "Russian Drones, Bombers Attack Ukraine as Ceasefire Ends - Kyiv Post",
-     "source": "Kyiv Post",
-     "date": "Sat, 02 Jan 2027 10:57:11 GMT"
+     "titre": "Putin and Trump squeeze Ukraine - Workers' Liberty",
+     "source": "Workers' Liberty",
+     "date": "Sat, 02 Jan 2027 11:52:54 GMT"
     },
     {
      "titre": "Inside Ukraine’s Largest Counteroffensive of the Year - The New York Times",
      "source": "The New York Times",
-     "date": "Sat, 02 Jan 2027 10:55:57 GMT"
+     "date": "Sat, 02 Jan 2027 11:40:28 GMT"
     }
    ],
    "source": "Google News"
@@ -88,34 +109,34 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.75,
+   "pic_couverture": 0.85,
    "reference": "7 j",
-   "titres_6h": 8,
-   "titres_24h": 45,
-   "escalade": 7,
+   "titres_6h": 9,
+   "titres_24h": 47,
+   "escalade": 8,
    "apaisement": 1,
-   "ton": 0.38,
+   "ton": 0.37,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Iran, Houthis, Russia: which conflicts affect oil, gas and fuel prices - globaloilshock.com",
+     "source": "globaloilshock.com",
+     "date": "Sat, 02 Jan 2027 12:06:46 GMT"
+    },
+    {
+     "titre": "World reacts to renewed US-Israeli attacks on Iran - Al Jazeera",
+     "source": "Al Jazeera",
+     "date": "Sat, 02 Jan 2027 11:47:27 GMT"
+    },
     {
      "titre": "Meloni Calls for Extraordinary EU Meeting on Iran and Cuba Crisis - ClashReport",
      "source": "ClashReport",
      "date": "Sat, 02 Jan 2027 11:20:00 GMT"
     },
     {
-     "titre": "Putin will 'weaponise' cost of living crisis & make UK food prices soar - The Irish Sun",
-     "source": "The Irish Sun",
-     "date": "Sat, 02 Jan 2027 10:00:30 GMT"
-    },
-    {
-     "titre": "Vladimir Putin begs Russians to make more babies as six killed during Ukraine ceasefire - GB News",
-     "source": "GB News",
-     "date": "Sat, 02 Jan 2027 09:39:40 GMT"
-    },
-    {
-     "titre": "IAEA seeks information from Iran following reported attack on nuclear facility - Anadolu Ajansı",
-     "source": "Anadolu Ajansı",
-     "date": "Sat, 02 Jan 2027 09:24:01 GMT"
+     "titre": "Russia Bans Aviation Fuel Exports Until November 30 Amid Falling Refinery Output and Attacks on Energy Infrastructure - Avi-Go",
+     "source": "Avi-Go",
+     "date": "Sat, 02 Jan 2027 10:41:23 GMT"
     }
    ],
    "source": "Google News"
@@ -123,15 +144,25 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.71,
+   "pic_couverture": 0.81,
    "reference": "7 j",
-   "titres_6h": 15,
-   "titres_24h": 98,
-   "escalade": 11,
+   "titres_6h": 17,
+   "titres_24h": 99,
+   "escalade": 13,
    "apaisement": 0,
-   "ton": 0.33,
+   "ton": 0.36,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Researcher Links Satoshi's First Bitcoin to 5-GPU Nvidia Rig - Bitcoin News",
+     "source": "Bitcoin News",
+     "date": "Sat, 02 Jan 2027 12:05:54 GMT"
+    },
+    {
+     "titre": "AML Crypto helps freeze $170K after $1.6M exchange hack - Crypto News",
+     "source": "Crypto News",
+     "date": "Sat, 02 Jan 2027 11:30:00 GMT"
+    },
     {
      "titre": "What to Expect From US Crypto Regulation in 2027 as Democrats Take Over Congress - Bitcoin News",
      "source": "Bitcoin News",
@@ -141,16 +172,6 @@
      "titre": "Warden warns users to delete old deposit addresses after $12M Relay hack - Crypto News",
      "source": "Crypto News",
      "date": "Sat, 02 Jan 2027 10:56:30 GMT"
-    },
-    {
-     "titre": "Crypto Hack Losses Drop 25% To $206M In December: Peckshield - MenaFN",
-     "source": "MenaFN",
-     "date": "Sat, 02 Jan 2027 10:30:14 GMT"
-    },
-    {
-     "titre": "Romania Makes Unlicensed Crypto Services a Crime Starting Jan. 30 - TOKENPOST",
-     "source": "TOKENPOST",
-     "date": "Sat, 02 Jan 2027 10:14:36 GMT"
     }
    ],
    "source": "Google News"
@@ -161,31 +182,31 @@
    "pic_couverture": 0.98,
    "reference": "7 j",
    "titres_6h": 10,
-   "titres_24h": 38,
+   "titres_24h": 39,
    "escalade": 14,
-   "apaisement": 4,
-   "ton": 0.62,
+   "apaisement": 3,
+   "ton": 0.69,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "US-Iran war: How India, China, UAE and other countries reacted to fresh escalation - CNBC TV18",
+     "source": "CNBC TV18",
+     "date": "Sat, 02 Jan 2027 11:37:55 GMT"
+    },
+    {
+     "titre": "China condemns fresh US-Israel strikes on Iran, calls for immediate cessation of military action - ANI News",
+     "source": "ANI News",
+     "date": "Sat, 02 Jan 2027 11:18:00 GMT"
+    },
     {
      "titre": "China condemns US and Israeli strikes on Iran and demands immediate halt - Daily Times",
      "source": "Daily Times",
      "date": "Sat, 02 Jan 2027 10:44:49 GMT"
     },
     {
-     "titre": "Dar and Saudi Foreign Minister Call for De-escalation Amid Regional Tensions - UrduPoint",
-     "source": "UrduPoint",
-     "date": "Sat, 02 Jan 2027 10:35:38 GMT"
-    },
-    {
      "titre": "Lithuania EU Presidency Seeks 23rd Russia Sanctions, Tighter Visas - ClashReport",
      "source": "ClashReport",
      "date": "Sat, 02 Jan 2027 10:35:00 GMT"
-    },
-    {
-     "titre": "China condemns US and Israeli strikes on Iran and demands halt to military operations - UkrMedia News",
-     "source": "UkrMedia News",
-     "date": "Sat, 02 Jan 2027 10:05:34 GMT"
     }
    ],
    "source": "Google News"
@@ -193,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1798284372671,
-    "c6": 27
-   },
    {
     "t": 1798287068450,
     "c6": 27
@@ -1148,13 +1165,13 @@
    {
     "t": 1798889167268,
     "c6": 0
+   },
+   {
+    "t": 1798891866185,
+    "c6": 21
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1798284372671,
-    "c6": 20
-   },
    {
     "t": 1798287068450,
     "c6": 15
@@ -2106,13 +2123,13 @@
    {
     "t": 1798889167268,
     "c6": 22
+   },
+   {
+    "t": 1798891866185,
+    "c6": 20
    }
   ],
   "EURUSD": [
-   {
-    "t": 1798284372671,
-    "c6": 54
-   },
    {
     "t": 1798287068450,
     "c6": 55
@@ -3064,13 +3081,13 @@
    {
     "t": 1798889167268,
     "c6": 34
+   },
+   {
+    "t": 1798891866185,
+    "c6": 35
    }
   ],
   "GER40": [
-   {
-    "t": 1798284372671,
-    "c6": 14
-   },
    {
     "t": 1798287068450,
     "c6": 18
@@ -4022,13 +4039,13 @@
    {
     "t": 1798889167268,
     "c6": 8
+   },
+   {
+    "t": 1798891866185,
+    "c6": 9
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1798284372671,
-    "c6": 23
-   },
    {
     "t": 1798287068450,
     "c6": 25
@@ -4980,13 +4997,13 @@
    {
     "t": 1798889167268,
     "c6": 15
+   },
+   {
+    "t": 1798891866185,
+    "c6": 17
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1798284372671,
-    "c6": 7
-   },
    {
     "t": 1798287068450,
     "c6": 8
@@ -5937,6 +5954,10 @@
    },
    {
     "t": 1798889167268,
+    "c6": 10
+   },
+   {
+    "t": 1798891866185,
     "c6": 10
    }
   ]
