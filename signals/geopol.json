@@ -1,22 +1,27 @@
 {
- "le": 1798863074798,
+ "le": 1798865781835,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.64,
+   "pic_couverture": 0.77,
    "reference": "7 j",
-   "titres_6h": 10,
+   "titres_6h": 12,
    "titres_24h": 97,
    "escalade": 9,
    "apaisement": 0,
-   "ton": 0.69,
+   "ton": 0.64,
    "sens_probable": 0,
    "titres": [
     {
      "titre": "Malliotakis: The Oil Blockade Is Making Cuban People Suffer More - Breitbart",
      "source": "Breitbart",
      "date": "Sat, 02 Jan 2027 03:50:08 GMT"
+    },
+    {
+     "titre": "Americans enter 2027 facing a costly double squeeze: oil near $90 and mortgage rates above 7% - Latin Times",
+     "source": "Latin Times",
+     "date": "Sat, 02 Jan 2027 02:40:43 GMT"
     },
     {
      "titre": "Why Is Bitcoin Down Today? Trump’s Iran Strike Deliberations Lift Oil and Push BTC Below $47,000 - Around Prague",
@@ -27,11 +32,6 @@
      "titre": "How Russian discounts, Hormuz attacks reshaped India’s crude import basket in December - The Indian Express",
      "source": "The Indian Express",
      "date": "Sat, 02 Jan 2027 02:10:41 GMT"
-    },
-    {
-     "titre": "Iran says two more oil tankers exploded after hitting mines in Hormuz - Buttondown",
-     "source": "Buttondown",
-     "date": "Sat, 02 Jan 2027 01:56:56 GMT"
     }
    ],
    "source": "Google News"
@@ -39,34 +39,34 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.27,
+   "pic_couverture": 0.73,
    "reference": "7 j",
-   "titres_6h": 3,
-   "titres_24h": 47,
-   "escalade": 7,
-   "apaisement": 1,
-   "ton": 0.46,
+   "titres_6h": 8,
+   "titres_24h": 49,
+   "escalade": 11,
+   "apaisement": 2,
+   "ton": 0.53,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Buy Gold Now Or Wait? What The Latest Iran Strikes Could Mean For Your Wallet - NDTV Profit",
-     "source": "NDTV Profit",
-     "date": "Sat, 02 Jan 2027 03:14:29 GMT"
+     "titre": "Iran’s former nuclear negotiator Saeed Jalili killed in US-Israel strikes, state media says - Moneycontrol.com",
+     "source": "Moneycontrol.com",
+     "date": "Sat, 02 Jan 2027 04:50:24 GMT"
     },
     {
-     "titre": "US Democrats pledge to vote to end war - Hiru News",
+     "titre": "Iran's Fordo nuclear facility targeted - Hiru News",
      "source": "Hiru News",
-     "date": "Sat, 02 Jan 2027 03:00:37 GMT"
+     "date": "Sat, 02 Jan 2027 04:40:59 GMT"
     },
     {
-     "titre": "Shanghai and Hong Kong expand efforts on cross-border gold trading ecosystem - South China Morning Post",
-     "source": "South China Morning Post",
-     "date": "Sat, 02 Jan 2027 00:00:15 GMT"
+     "titre": "Six-Year Winning Streak Cements FTSE 100 (^FTSE) As Global Safe Haven Despite Year Of War And Volatility - londoninsider.co.uk",
+     "source": "londoninsider.co.uk",
+     "date": "Sat, 02 Jan 2027 04:27:31 GMT"
     },
     {
-     "titre": "The New York Times. . With war and conflicts ravaging the globe, Pope Leo XIV celebrated the new year on Friday by calling for peace in a world too often sidetracked by “the worship of power” and “the acceleration of technological progress.” https://nytimes.visitlink.me/IROWty - Facebook",
-     "source": "Facebook",
-     "date": "Fri, 01 Jan 2027 21:40:05 GMT"
+     "titre": "RBI caution, price fall slow bank gold loans - The New Indian Express",
+     "source": "The New Indian Express",
+     "date": "Sat, 02 Jan 2027 04:22:13 GMT"
     }
    ],
    "source": "Google News"
@@ -74,13 +74,13 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.66,
+   "pic_couverture": 0.55,
    "reference": "7 j",
-   "titres_6h": 23,
+   "titres_6h": 19,
    "titres_24h": 88,
-   "escalade": 21,
-   "apaisement": 26,
-   "ton": -0.11,
+   "escalade": 19,
+   "apaisement": 22,
+   "ton": -0.07,
    "sens_probable": 0,
    "titres": [
     {
@@ -109,15 +109,20 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.47,
+   "pic_couverture": 0.56,
    "reference": "7 j",
-   "titres_6h": 5,
-   "titres_24h": 47,
+   "titres_6h": 6,
+   "titres_24h": 46,
    "escalade": 4,
    "apaisement": 0,
-   "ton": 0.36,
+   "ton": 0.33,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "2026: How wars, political drama, global crises defined the year - Vanguard News",
+     "source": "Vanguard News",
+     "date": "Sat, 02 Jan 2027 04:39:25 GMT"
+    },
     {
      "titre": "Europe Stopped Buying Russia’s Arctic Gas. It Can Still Help Ship It - Modern Diplomacy",
      "source": "Modern Diplomacy",
@@ -132,11 +137,6 @@
      "titre": "Iran warns of 'global economic crisis' after US and Israeli airstrikes - The Mirror",
      "source": "The Mirror",
      "date": "Sat, 02 Jan 2027 01:36:00 GMT"
-    },
-    {
-     "titre": "The failures of Emmanuel Macron's presidency - Le Monde.fr",
-     "source": "Le Monde.fr",
-     "date": "Sat, 02 Jan 2027 00:36:22 GMT"
     }
    ],
    "source": "Google News"
@@ -144,15 +144,20 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.68,
+   "pic_couverture": 0.63,
    "reference": "7 j",
-   "titres_6h": 14,
-   "titres_24h": 99,
-   "escalade": 11,
+   "titres_6h": 13,
+   "titres_24h": 98,
+   "escalade": 9,
    "apaisement": 2,
-   "ton": 0.2,
+   "ton": 0.17,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "#dogefundtdogexpectedtostoptradingjan28 Community Insights & Market Sentiment | Binance Square - Binance",
+     "source": "Binance",
+     "date": "Sat, 02 Jan 2027 04:47:19 GMT"
+    },
     {
      "titre": "Bitcoin exchange reserves up by 198K BTC as whales accumulate 130K BTC — Meaning? - AMBCrypto",
      "source": "AMBCrypto",
@@ -167,11 +172,6 @@
      "titre": "Compliance without a rulebook: How OKX is preparing for crypto regulation - Compliance Week",
      "source": "Compliance Week",
      "date": "Sat, 02 Jan 2027 01:55:01 GMT"
-    },
-    {
-     "titre": "Bitcoin Slides as US and Israel Strike Iran - cwibc.co.id",
-     "source": "cwibc.co.id",
-     "date": "Sat, 02 Jan 2027 01:37:30 GMT"
     }
    ],
    "source": "Google News"
@@ -179,34 +179,34 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 1.08,
+   "pic_couverture": 0.98,
    "reference": "7 j",
-   "titres_6h": 11,
-   "titres_24h": 44,
-   "escalade": 15,
+   "titres_6h": 10,
+   "titres_24h": 43,
+   "escalade": 14,
    "apaisement": 2,
-   "ton": 0.72,
+   "ton": 0.71,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "PM urges de-escalation after US and Israel strike Iran - Neos Kosmos",
+     "source": "Neos Kosmos",
+     "date": "Sat, 02 Jan 2027 04:45:59 GMT"
+    },
     {
      "titre": "Canada Pushes Back on Trump Tariffs - Oz Arab Media",
      "source": "Oz Arab Media",
      "date": "Sat, 02 Jan 2027 03:00:36 GMT"
     },
     {
+     "titre": "Biden will keep Trump's China tariffs... at first - The Straits Times",
+     "source": "The Straits Times",
+     "date": "Sat, 02 Jan 2027 02:54:05 GMT"
+    },
+    {
      "titre": "Fact Check: Did Xi Jinping announce China’s exit from the UN over Trump’s strike on Cuba? - MEAWW News",
      "source": "MEAWW News",
      "date": "Sat, 02 Jan 2027 02:31:22 GMT"
-    },
-    {
-     "titre": "Albo speaks out in wake of Trump’s fresh attack on Iran - The Nightly",
-     "source": "The Nightly",
-     "date": "Sat, 02 Jan 2027 02:24:28 GMT"
-    },
-    {
-     "titre": "PM urges de-escalation after US and Israel strike Iran - https://aapnews.aap.com.au/",
-     "source": "https://aapnews.aap.com.au/",
-     "date": "Sat, 02 Jan 2027 02:06:48 GMT"
     }
    ],
    "source": "Google News"
@@ -214,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1798259785363,
-    "c6": 8
-   },
    {
     "t": 1798262476784,
     "c6": 8
@@ -1169,13 +1165,13 @@
    {
     "t": 1798863074798,
     "c6": 10
+   },
+   {
+    "t": 1798865781835,
+    "c6": 12
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1798259785363,
-    "c6": 11
-   },
    {
     "t": 1798262476784,
     "c6": 11
@@ -2127,13 +2123,13 @@
    {
     "t": 1798863074798,
     "c6": 3
+   },
+   {
+    "t": 1798865781835,
+    "c6": 8
    }
   ],
   "EURUSD": [
-   {
-    "t": 1798259785363,
-    "c6": 42
-   },
    {
     "t": 1798262476784,
     "c6": 39
@@ -3085,13 +3081,13 @@
    {
     "t": 1798863074798,
     "c6": 23
+   },
+   {
+    "t": 1798865781835,
+    "c6": 19
    }
   ],
   "GER40": [
-   {
-    "t": 1798259785363,
-    "c6": 7
-   },
    {
     "t": 1798262476784,
     "c6": 0
@@ -4043,13 +4039,13 @@
    {
     "t": 1798863074798,
     "c6": 5
+   },
+   {
+    "t": 1798865781835,
+    "c6": 6
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1798259785363,
-    "c6": 9
-   },
    {
     "t": 1798262476784,
     "c6": 7
@@ -5001,13 +4997,13 @@
    {
     "t": 1798863074798,
     "c6": 14
+   },
+   {
+    "t": 1798865781835,
+    "c6": 13
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1798259785363,
-    "c6": 4
-   },
    {
     "t": 1798262476784,
     "c6": 5
@@ -5959,6 +5955,10 @@
    {
     "t": 1798863074798,
     "c6": 11
+   },
+   {
+    "t": 1798865781835,
+    "c6": 10
    }
   ]
  }
