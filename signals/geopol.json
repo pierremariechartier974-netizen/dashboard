@@ -1,16 +1,16 @@
 {
- "le": 1798871173138,
+ "le": 1798873220610,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.9,
+   "pic_couverture": 0.96,
    "reference": "7 j",
-   "titres_6h": 14,
+   "titres_6h": 15,
    "titres_24h": 98,
-   "escalade": 13,
+   "escalade": 16,
    "apaisement": 0,
-   "ton": 0.81,
+   "ton": 0.84,
    "sens_probable": 0,
    "titres": [
     {
@@ -39,34 +39,34 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 1.38,
+   "pic_couverture": 1.48,
    "reference": "7 j",
-   "titres_6h": 15,
-   "titres_24h": 55,
-   "escalade": 15,
-   "apaisement": 1,
-   "ton": 0.7,
+   "titres_6h": 16,
+   "titres_24h": 51,
+   "escalade": 17,
+   "apaisement": 2,
+   "ton": 0.71,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Gold Price Today $3,579: Iran Strikes Before Sunday Open - FinanceFeeds",
+     "source": "FinanceFeeds",
+     "date": "Sat, 02 Jan 2027 06:53:29 GMT"
+    },
     {
      "titre": "Oil Rises 48% in 2026 as New Iran Attacks Raise Concerns - International Business Times",
      "source": "International Business Times",
      "date": "Sat, 02 Jan 2027 05:44:46 GMT"
     },
     {
-     "titre": "US-Iran War: Sensex, Nifty Crashed 11% When The Conflict Began In 2026. Will History Repeat In 2027? - NDTV Profit",
-     "source": "NDTV Profit",
-     "date": "Sat, 02 Jan 2027 05:34:51 GMT"
+     "titre": "Government Seeks Unchanged Power Tariffs With Rs249bn Subsidy Requirement - UrduPoint",
+     "source": "UrduPoint",
+     "date": "Sat, 02 Jan 2027 05:36:05 GMT"
     },
     {
-     "titre": "Trump escalates US-Iran war again with fresh strikes: What it means for India - The Times of India",
-     "source": "The Times of India",
-     "date": "Sat, 02 Jan 2027 05:15:00 GMT"
-    },
-    {
-     "titre": "US-Iran War: Weak Rupee, War Premium? Why Gold In India Could Cost More - NDTV Profit",
-     "source": "NDTV Profit",
-     "date": "Sat, 02 Jan 2027 05:01:34 GMT"
+     "titre": "What is ‘Mother of All Bombs’? All about the powerful non-nuclear weapon reportedly used by US against Iran - Livemint",
+     "source": "Livemint",
+     "date": "Sat, 02 Jan 2027 05:27:58 GMT"
     }
    ],
    "source": "Google News"
@@ -74,34 +74,34 @@
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.41,
+   "pic_couverture": 0.47,
    "reference": "7 j",
-   "titres_6h": 14,
+   "titres_6h": 16,
    "titres_24h": 90,
-   "escalade": 18,
-   "apaisement": 25,
-   "ton": -0.17,
+   "escalade": 17,
+   "apaisement": 28,
+   "ton": -0.26,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Ukraine News Today: Breaking Updates & Live Coverage - January 2, 2027 from Kyiv Post - Kyiv Post",
+     "source": "Kyiv Post",
+     "date": "Sat, 02 Jan 2027 06:50:35 GMT"
+    },
+    {
+     "titre": "Russia violated New Year's truce nearly 10,000 times and killed 16 people, Ukraine says - RBC-Ukraine",
+     "source": "RBC-Ukraine",
+     "date": "Sat, 02 Jan 2027 06:45:07 GMT"
+    },
+    {
+     "titre": "The ceasefire is over: Russia attacked Ukraine with missiles and a hundred drones — how many were destroyed - Українські Національні Новини (УНН)",
+     "source": "Українські Національні Новини (УНН)",
+     "date": "Sat, 02 Jan 2027 06:32:09 GMT"
+    },
     {
      "titre": "Russia-Ukraine New Year Truce Ends Amid Thousands of Alleged Breaches - ClashReport",
      "source": "ClashReport",
      "date": "Sat, 02 Jan 2027 06:21:00 GMT"
-    },
-    {
-     "titre": "Ukraine-Russia New Year truce ends amid fears of renewed missile strikes - South China Morning Post",
-     "source": "South China Morning Post",
-     "date": "Sat, 02 Jan 2027 05:53:52 GMT"
-    },
-    {
-     "titre": "Russia Wants to Crush Ukraine’s Economy. Businesses Are Putting Up a Fight. - WSJ",
-     "source": "WSJ",
-     "date": "Sat, 02 Jan 2027 05:27:44 GMT"
-    },
-    {
-     "titre": "New Year passes without mass Russian attack, despite Moscow's 9,775 ceasefire violations, military says - The Kyiv Independent",
-     "source": "The Kyiv Independent",
-     "date": "Sat, 02 Jan 2027 05:08:41 GMT"
     }
    ],
    "source": "Google News"
@@ -109,13 +109,13 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.47,
+   "pic_couverture": 0.37,
    "reference": "7 j",
-   "titres_6h": 5,
-   "titres_24h": 42,
-   "escalade": 3,
+   "titres_6h": 4,
+   "titres_24h": 44,
+   "escalade": 2,
    "apaisement": 0,
-   "ton": 0.33,
+   "ton": 0.25,
    "sens_probable": 0,
    "titres": [
     {
@@ -144,15 +144,25 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.62,
+   "pic_couverture": 0.57,
    "reference": "7 j",
-   "titres_6h": 13,
+   "titres_6h": 12,
    "titres_24h": 98,
    "escalade": 8,
    "apaisement": 2,
-   "ton": 0.18,
+   "ton": 0.2,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Alby Hub hack drains bitcoin and puts Lightning node owners on alert - Startup Fortune",
+     "source": "Startup Fortune",
+     "date": "Sat, 02 Jan 2027 06:41:41 GMT"
+    },
+    {
+     "titre": "What Iran’s Tanker Ban Means For India’s Oil Imports - Coinpedia",
+     "source": "Coinpedia",
+     "date": "Sat, 02 Jan 2027 06:14:20 GMT"
+    },
     {
      "titre": "House members may vote to ban themselves from prediction markets - Crypto Briefing",
      "source": "Crypto Briefing",
@@ -162,16 +172,6 @@
      "titre": "#dogefundtdogexpectedtostoptradingjan28 Community Insights & Market Sentiment | Binance Square - Binance",
      "source": "Binance",
      "date": "Sat, 02 Jan 2027 04:47:19 GMT"
-    },
-    {
-     "titre": "Bitcoin exchange reserves up by 198K BTC as whales accumulate 130K BTC — Meaning? - AMBCrypto",
-     "source": "AMBCrypto",
-     "date": "Sat, 02 Jan 2027 04:00:29 GMT"
-    },
-    {
-     "titre": "The CLARITY Act Failed in 2026—What It Means and What Comes Next - Bitcoin News",
-     "source": "Bitcoin News",
-     "date": "Sat, 02 Jan 2027 04:00:00 GMT"
     }
    ],
    "source": "Google News"
@@ -179,15 +179,20 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.69,
+   "pic_couverture": 0.79,
    "reference": "7 j",
-   "titres_6h": 7,
+   "titres_6h": 8,
    "titres_24h": 44,
    "escalade": 13,
    "apaisement": 2,
-   "ton": 0.69,
+   "ton": 0.65,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Special Article: Chinese President Xi Jinping pushes the building of a China-Arab community with a shared future toward tangible progress - جريدة القدس",
+     "source": "جريدة القدس",
+     "date": "Sat, 02 Jan 2027 06:22:44 GMT"
+    },
     {
      "titre": "Escalation ‘upended outlook’: oil surges, bitcoin tumbles after strikes on Iran - South China Morning Post",
      "source": "South China Morning Post",
@@ -202,11 +207,6 @@
      "titre": "Biden will keep Trump's China tariffs... at first - The Straits Times",
      "source": "The Straits Times",
      "date": "Sat, 02 Jan 2027 02:54:05 GMT"
-    },
-    {
-     "titre": "Albo speaks out in wake of Trump’s fresh attack on Iran - The Nightly",
-     "source": "The Nightly",
-     "date": "Sat, 02 Jan 2027 02:24:28 GMT"
     }
    ],
    "source": "Google News"
@@ -214,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1798267872686,
-    "c6": 10
-   },
    {
     "t": 1798270572495,
     "c6": 9
@@ -1169,13 +1165,13 @@
    {
     "t": 1798871173138,
     "c6": 14
+   },
+   {
+    "t": 1798873220610,
+    "c6": 15
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1798267872686,
-    "c6": 11
-   },
    {
     "t": 1798270572495,
     "c6": 0
@@ -2127,13 +2123,13 @@
    {
     "t": 1798871173138,
     "c6": 15
+   },
+   {
+    "t": 1798873220610,
+    "c6": 16
    }
   ],
   "EURUSD": [
-   {
-    "t": 1798267872686,
-    "c6": 45
-   },
    {
     "t": 1798270572495,
     "c6": 45
@@ -3085,13 +3081,13 @@
    {
     "t": 1798871173138,
     "c6": 14
+   },
+   {
+    "t": 1798873220610,
+    "c6": 16
    }
   ],
   "GER40": [
-   {
-    "t": 1798267872686,
-    "c6": 8
-   },
    {
     "t": 1798270572495,
     "c6": 8
@@ -4043,13 +4039,13 @@
    {
     "t": 1798871173138,
     "c6": 5
+   },
+   {
+    "t": 1798873220610,
+    "c6": 4
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1798267872686,
-    "c6": 4
-   },
    {
     "t": 1798270572495,
     "c6": 4
@@ -5001,13 +4997,13 @@
    {
     "t": 1798871173138,
     "c6": 13
+   },
+   {
+    "t": 1798873220610,
+    "c6": 12
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1798267872686,
-    "c6": 6
-   },
    {
     "t": 1798270572495,
     "c6": 6
@@ -5959,6 +5955,10 @@
    {
     "t": 1798871173138,
     "c6": 7
+   },
+   {
+    "t": 1798873220610,
+    "c6": 8
    }
   ]
  }
