@@ -1,18 +1,28 @@
 {
- "le": 1798852568097,
+ "le": 1798855272934,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.19,
+   "pic_couverture": 0.32,
    "reference": "7 j",
-   "titres_6h": 3,
-   "titres_24h": 97,
-   "escalade": 28,
-   "apaisement": 5,
-   "ton": 0.45,
+   "titres_6h": 5,
+   "titres_24h": 96,
+   "escalade": 23,
+   "apaisement": 2,
+   "ton": 0.54,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Iran says two more oil tankers exploded after hitting mines in Hormuz - Buttondown",
+     "source": "Buttondown",
+     "date": "Sat, 02 Jan 2027 01:56:56 GMT"
+    },
+    {
+     "titre": "Japan to support oil imports bypassing Strait of Hormuz under new law – PM - Trend News Agency",
+     "source": "Trend News Agency",
+     "date": "Sat, 02 Jan 2027 01:17:00 GMT"
+    },
     {
      "titre": "US warns of Iranian oil strikes after Mashhad bunker attack - UkrMedia News",
      "source": "UkrMedia News",
@@ -22,16 +32,6 @@
      "titre": "Cuba's Critical Minerals Come Under Scrutiny After U.S. Strike - Crude Oil Prices Today | OilPrice.com",
      "source": "Crude Oil Prices Today | OilPrice.com",
      "date": "Fri, 01 Jan 2027 23:00:00 GMT"
-    },
-    {
-     "titre": "In Cuba, solar power drive accelerates in face of US oil blockade - AFP.com",
-     "source": "AFP.com",
-     "date": "Fri, 01 Jan 2027 21:29:03 GMT"
-    },
-    {
-     "titre": "Trump Waives Russia Energy Tariffs, Sanctions A Week After Diesel Deal As Crude Oil Prices Soar To A 5-Month High - Stocktwits",
-     "source": "Stocktwits",
-     "date": "Fri, 01 Jan 2027 17:09:55 GMT"
     }
    ],
    "source": "Google News"
@@ -39,29 +39,55 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 0.18,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 2,
+   "titres_24h": 47,
+   "escalade": 10,
+   "apaisement": 1,
+   "ton": 0.5,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Shanghai and Hong Kong expand efforts on cross-border gold trading ecosystem - South China Morning Post",
+     "source": "South China Morning Post",
+     "date": "Sat, 02 Jan 2027 00:00:15 GMT"
+    },
+    {
+     "titre": "The New York Times. . With war and conflicts ravaging the globe, Pope Leo XIV celebrated the new year on Friday by calling for peace in a world too often sidetracked by “the worship of power” and “the acceleration of technological progress.” https://nytimes.visitlink.me/IROWty - Facebook",
+     "source": "Facebook",
+     "date": "Fri, 01 Jan 2027 21:40:05 GMT"
+    },
+    {
+     "titre": "US Strikes Cuba: A Geopolitical Analysis - Ratopati",
+     "source": "Ratopati",
+     "date": "Fri, 01 Jan 2027 19:55:49 GMT"
+    },
+    {
+     "titre": "Oil demand shrank in 2026. Analysts say it won't make up the loss in 2027. - Marketplace.org",
+     "source": "Marketplace.org",
+     "date": "Fri, 01 Jan 2027 19:25:50 GMT"
+    }
+   ],
    "source": "Google News"
   },
   "EURUSD": {
    "nom": "EUR/USD",
    "niveau": "normal",
-   "pic_couverture": 0.83,
+   "pic_couverture": 0.81,
    "reference": "7 j",
-   "titres_6h": 29,
-   "titres_24h": 86,
-   "escalade": 33,
-   "apaisement": 28,
+   "titres_6h": 28,
+   "titres_24h": 83,
+   "escalade": 31,
+   "apaisement": 26,
    "ton": 0.09,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Ukraine war briefing: Kyiv and Moscow accuse each other of multiple ceasefire violations as New Year’s truce ends - The Guardian",
+     "source": "The Guardian",
+     "date": "Sat, 02 Jan 2027 00:39:00 GMT"
+    },
     {
      "titre": "Ukraine News Today: Breaking Updates & Live Coverage - January 2, 2027 from Kyiv Post - Kyiv Post",
      "source": "Kyiv Post",
@@ -71,11 +97,6 @@
      "titre": "Russia, Ukraine enter two-day New Year's ceasefire - China Daily",
      "source": "China Daily",
      "date": "Sat, 02 Jan 2027 00:13:10 GMT"
-    },
-    {
-     "titre": "Ukraine war briefing: Kyiv and Moscow accuse each other of multiple ceasefire violations as New Year’s truce ends - The Guardian",
-     "source": "The Guardian",
-     "date": "Sat, 02 Jan 2027 00:12:00 GMT"
     },
     {
      "titre": "Schumer Says He Told Rubio the Iran War Must End Immediately - ClashReport",
@@ -88,15 +109,20 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.65,
+   "pic_couverture": 0.74,
    "reference": "7 j",
-   "titres_6h": 7,
+   "titres_6h": 8,
    "titres_24h": 50,
-   "escalade": 7,
-   "apaisement": 1,
-   "ton": 0.33,
+   "escalade": 8,
+   "apaisement": 0,
+   "ton": 0.42,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Iran warns of 'global economic crisis' after US and Israeli airstrikes - The Mirror",
+     "source": "The Mirror",
+     "date": "Sat, 02 Jan 2027 01:36:00 GMT"
+    },
     {
      "titre": "The failures of Emmanuel Macron's presidency - Le Monde.fr",
      "source": "Le Monde.fr",
@@ -108,14 +134,9 @@
      "date": "Sat, 02 Jan 2027 00:32:53 GMT"
     },
     {
-     "titre": "SEO Title: Trump Launches New Iran Strikes After Months of Military Stalemate - finchannel",
-     "source": "finchannel",
-     "date": "Sat, 02 Jan 2027 00:00:38 GMT"
-    },
-    {
-     "titre": "The New Congress Shouldn’t Forget About the Munitions Crisis - The National Interest",
-     "source": "The National Interest",
-     "date": "Fri, 01 Jan 2027 21:40:21 GMT"
+     "titre": "Putin will 'weaponise' cost of living crisis & make UK food prices soar - The Irish Sun",
+     "source": "The Irish Sun",
+     "date": "Sat, 02 Jan 2027 00:21:06 GMT"
     }
    ],
    "source": "Google News"
@@ -123,15 +144,25 @@
   "BTCUSD": {
    "nom": "BTC",
    "niveau": "normal",
-   "pic_couverture": 0.93,
+   "pic_couverture": 0.78,
    "reference": "7 j",
-   "titres_6h": 19,
+   "titres_6h": 16,
    "titres_24h": 99,
-   "escalade": 11,
+   "escalade": 12,
    "apaisement": 2,
-   "ton": 0.17,
+   "ton": 0.19,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Compliance without a rulebook: How OKX is preparing for crypto regulation - Compliance Week",
+     "source": "Compliance Week",
+     "date": "Sat, 02 Jan 2027 01:55:01 GMT"
+    },
+    {
+     "titre": "Bitcoin Slides as US and Israel Strike Iran - cwibc.co.id",
+     "source": "cwibc.co.id",
+     "date": "Sat, 02 Jan 2027 01:37:30 GMT"
+    },
     {
      "titre": "Grok clarifies terms to allow building AI models, keeps distillation ban - Crypto Briefing",
      "source": "Crypto Briefing",
@@ -141,16 +172,6 @@
      "titre": "The CLARITY Act Failed in 2026—What It Means and What Comes Next - Bitcoin News",
      "source": "Bitcoin News",
      "date": "Sat, 02 Jan 2027 00:41:10 GMT"
-    },
-    {
-     "titre": "CLARITY Act Expires Jan 3: Crypto Bill Dies After 49-50 Senate Vote - www.mcgoo.com.au",
-     "source": "www.mcgoo.com.au",
-     "date": "Sat, 02 Jan 2027 00:40:13 GMT"
-    },
-    {
-     "titre": "Bitcoin ETFs Lost $7.3 Billion in 2026, Their First Year of Net Outflows - Startup Fortune",
-     "source": "Startup Fortune",
-     "date": "Sat, 02 Jan 2027 00:37:39 GMT"
     }
    ],
    "source": "Google News"
@@ -158,24 +179,41 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 0.0,
+   "pic_couverture": 1.08,
    "reference": "7 j",
-   "titres_6h": 0,
-   "titres_24h": 0,
-   "escalade": 0,
-   "apaisement": 0,
-   "ton": 0.0,
+   "titres_6h": 11,
+   "titres_24h": 53,
+   "escalade": 22,
+   "apaisement": 1,
+   "ton": 0.81,
    "sens_probable": 0,
-   "titres": [],
+   "titres": [
+    {
+     "titre": "Prime Minister Albanese warns Iran conflict will affect Australians as US and Israel launch fresh strikes - The Australia Today",
+     "source": "The Australia Today",
+     "date": "Sat, 02 Jan 2027 01:26:20 GMT"
+    },
+    {
+     "titre": "North Korean economy supported by Russia and China ties, but gains are uneven - The Straits Times",
+     "source": "The Straits Times",
+     "date": "Sat, 02 Jan 2027 01:17:00 GMT"
+    },
+    {
+     "titre": "Carney vows action against US tariffs - China Daily",
+     "source": "China Daily",
+     "date": "Sat, 02 Jan 2027 00:09:36 GMT"
+    },
+    {
+     "titre": "China vows countermeasures after Trump signs 15-year ban on Chinese cars - CarNewsChina.com",
+     "source": "CarNewsChina.com",
+     "date": "Sat, 02 Jan 2027 00:04:00 GMT"
+    }
+   ],
    "source": "Google News"
   }
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1798248969722,
-    "c6": 9
-   },
    {
     "t": 1798251671216,
     "c6": 9
@@ -1127,13 +1165,13 @@
    {
     "t": 1798852568097,
     "c6": 3
+   },
+   {
+    "t": 1798855272934,
+    "c6": 5
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1798248969722,
-    "c6": 10
-   },
    {
     "t": 1798251671216,
     "c6": 0
@@ -2085,13 +2123,13 @@
    {
     "t": 1798852568097,
     "c6": 0
+   },
+   {
+    "t": 1798855272934,
+    "c6": 2
    }
   ],
   "EURUSD": [
-   {
-    "t": 1798248969722,
-    "c6": 44
-   },
    {
     "t": 1798251671216,
     "c6": 40
@@ -3043,13 +3081,13 @@
    {
     "t": 1798852568097,
     "c6": 29
+   },
+   {
+    "t": 1798855272934,
+    "c6": 28
    }
   ],
   "GER40": [
-   {
-    "t": 1798248969722,
-    "c6": 7
-   },
    {
     "t": 1798251671216,
     "c6": 7
@@ -4001,13 +4039,13 @@
    {
     "t": 1798852568097,
     "c6": 7
+   },
+   {
+    "t": 1798855272934,
+    "c6": 8
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1798248969722,
-    "c6": 15
-   },
    {
     "t": 1798251671216,
     "c6": 12
@@ -4959,13 +4997,13 @@
    {
     "t": 1798852568097,
     "c6": 19
+   },
+   {
+    "t": 1798855272934,
+    "c6": 16
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1798248969722,
-    "c6": 6
-   },
    {
     "t": 1798251671216,
     "c6": 5
@@ -5917,6 +5955,10 @@
    {
     "t": 1798852568097,
     "c6": 0
+   },
+   {
+    "t": 1798855272934,
+    "c6": 11
    }
   ]
  }
