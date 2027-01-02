@@ -1,16 +1,16 @@
 {
- "le": 1798857707254,
+ "le": 1798860374506,
  "actifs": {
   "USOIL": {
    "nom": "Pétrole",
    "niveau": "normal",
-   "pic_couverture": 0.38,
+   "pic_couverture": 0.51,
    "reference": "7 j",
-   "titres_6h": 6,
+   "titres_6h": 8,
    "titres_24h": 97,
-   "escalade": 7,
+   "escalade": 8,
    "apaisement": 0,
-   "ton": 0.7,
+   "ton": 0.67,
    "sens_probable": 0,
    "titres": [
     {
@@ -24,14 +24,14 @@
      "date": "Sat, 02 Jan 2027 01:32:44 GMT"
     },
     {
+     "titre": "Iran says 7 oil tankers hit mines, caught fire in Strait of Hormuz - Inquisitr",
+     "source": "Inquisitr",
+     "date": "Sat, 02 Jan 2027 01:19:51 GMT"
+    },
+    {
      "titre": "Oil prices set to rise on renewed Iran strikes, analysts say - Politico",
      "source": "Politico",
      "date": "Sat, 02 Jan 2027 00:57:00 GMT"
-    },
-    {
-     "titre": "US warns of Iranian oil strikes after Mashhad bunker attack - UkrMedia News",
-     "source": "UkrMedia News",
-     "date": "Sat, 02 Jan 2027 00:40:54 GMT"
     }
    ],
    "source": "Google News"
@@ -39,15 +39,20 @@
   "XAUUSD": {
    "nom": "Or",
    "niveau": "normal",
-   "pic_couverture": 0.18,
+   "pic_couverture": 0.27,
    "reference": "7 j",
-   "titres_6h": 2,
-   "titres_24h": 45,
+   "titres_6h": 3,
+   "titres_24h": 48,
    "escalade": 8,
-   "apaisement": 1,
-   "ton": 0.47,
+   "apaisement": 2,
+   "ton": 0.43,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Buy Gold Now Or Wait? What The Latest Iran Strikes Could Mean For Your Wallet - NDTV Profit",
+     "source": "NDTV Profit",
+     "date": "Sat, 02 Jan 2027 03:14:29 GMT"
+    },
     {
      "titre": "Shanghai and Hong Kong expand efforts on cross-border gold trading ecosystem - South China Morning Post",
      "source": "South China Morning Post",
@@ -62,11 +67,6 @@
      "titre": "US Strikes Cuba: A Geopolitical Analysis - Ratopati",
      "source": "Ratopati",
      "date": "Fri, 01 Jan 2027 19:55:49 GMT"
-    },
-    {
-     "titre": "Oil demand shrank in 2026. Analysts say it won't make up the loss in 2027. - Marketplace.org",
-     "source": "Marketplace.org",
-     "date": "Fri, 01 Jan 2027 19:25:50 GMT"
     }
    ],
    "source": "Google News"
@@ -77,12 +77,22 @@
    "pic_couverture": 0.81,
    "reference": "7 j",
    "titres_6h": 28,
-   "titres_24h": 86,
-   "escalade": 26,
-   "apaisement": 26,
-   "ton": 0.0,
+   "titres_24h": 87,
+   "escalade": 23,
+   "apaisement": 27,
+   "ton": -0.08,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "New Year truce between Ukraine and Russia comes to an end - Inquirer.net",
+     "source": "Inquirer.net",
+     "date": "Sat, 02 Jan 2027 02:37:00 GMT"
+    },
+    {
+     "titre": "Russia violated new year ceasefire killing six people, says Ukraine - The Guardian",
+     "source": "The Guardian",
+     "date": "Sat, 02 Jan 2027 02:30:00 GMT"
+    },
     {
      "titre": "New Year ceasefire ends: air raid alert in Kyiv and other regions - Around Prague",
      "source": "Around Prague",
@@ -92,16 +102,6 @@
      "titre": "Inside Ukraine’s Largest Counteroffensive of the Year - The New York Times",
      "source": "The New York Times",
      "date": "Sat, 02 Jan 2027 01:53:00 GMT"
-    },
-    {
-     "titre": "Ukraine war briefing: Kyiv and Moscow accuse each other of multiple ceasefire violations as New Year’s truce ends - The Guardian",
-     "source": "The Guardian",
-     "date": "Sat, 02 Jan 2027 00:39:00 GMT"
-    },
-    {
-     "titre": "Ukraine News Today: Breaking Updates & Live Coverage - January 2, 2027 from Kyiv Post - Kyiv Post",
-     "source": "Kyiv Post",
-     "date": "Sat, 02 Jan 2027 00:35:39 GMT"
     }
    ],
    "source": "Google News"
@@ -109,19 +109,19 @@
   "GER40": {
    "nom": "DAX",
    "niveau": "normal",
-   "pic_couverture": 0.84,
+   "pic_couverture": 0.65,
    "reference": "7 j",
-   "titres_6h": 9,
-   "titres_24h": 51,
-   "escalade": 6,
+   "titres_6h": 7,
+   "titres_24h": 48,
+   "escalade": 4,
    "apaisement": 0,
-   "ton": 0.33,
+   "ton": 0.29,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "Israeli Prime Minister Gadi Eisenkot - Anadolu Ajansı",
-     "source": "Anadolu Ajansı",
-     "date": "Sat, 02 Jan 2027 02:40:40 GMT"
+     "titre": "Europe Stopped Buying Russia’s Arctic Gas. It Can Still Help Ship It - Modern Diplomacy",
+     "source": "Modern Diplomacy",
+     "date": "Sat, 02 Jan 2027 03:00:08 GMT"
     },
     {
      "titre": "Could we fix the climate crisis by 2050? This is what it would take - The Guardian",
@@ -148,11 +148,16 @@
    "reference": "7 j",
    "titres_6h": 16,
    "titres_24h": 99,
-   "escalade": 12,
-   "apaisement": 3,
-   "ton": 0.18,
+   "escalade": 11,
+   "apaisement": 2,
+   "ton": 0.2,
    "sens_probable": 0,
    "titres": [
+    {
+     "titre": "Relay bridge hack takes $10.9M from deposit contract and solver wallet - Cryptopolitan",
+     "source": "Cryptopolitan",
+     "date": "Sat, 02 Jan 2027 02:52:24 GMT"
+    },
     {
      "titre": "Compliance without a rulebook: How OKX is preparing for crypto regulation - Compliance Week",
      "source": "Compliance Week",
@@ -164,14 +169,9 @@
      "date": "Sat, 02 Jan 2027 01:37:30 GMT"
     },
     {
-     "titre": "Grok clarifies terms to allow building AI models, keeps distillation ban - Crypto Briefing",
-     "source": "Crypto Briefing",
-     "date": "Sat, 02 Jan 2027 01:05:59 GMT"
-    },
-    {
-     "titre": "Revoke.cash Warns Users to Revoke Relay Approvals After $10.9M Hack - KuCoin",
-     "source": "KuCoin",
-     "date": "Sat, 02 Jan 2027 00:42:28 GMT"
+     "titre": "Bitcoin Falls Below 50000 Dollars as Crypto Markets Open 2027 - Peradaban.id",
+     "source": "Peradaban.id",
+     "date": "Sat, 02 Jan 2027 01:34:47 GMT"
     }
    ],
    "source": "Google News"
@@ -179,34 +179,34 @@
   "AUDUSD": {
    "nom": "AUD/USD",
    "niveau": "normal",
-   "pic_couverture": 1.18,
+   "pic_couverture": 1.38,
    "reference": "7 j",
-   "titres_6h": 12,
+   "titres_6h": 14,
    "titres_24h": 46,
-   "escalade": 14,
+   "escalade": 15,
    "apaisement": 2,
-   "ton": 0.71,
+   "ton": 0.72,
    "sens_probable": 0,
    "titres": [
     {
-     "titre": "PM urges de-escalation after US and Israel strike Iran - Lismore City News",
-     "source": "Lismore City News",
-     "date": "Sat, 02 Jan 2027 02:15:10 GMT"
+     "titre": "Canada Pushes Back on Trump Tariffs - Oz Arab Media",
+     "source": "Oz Arab Media",
+     "date": "Sat, 02 Jan 2027 03:00:36 GMT"
     },
     {
-     "titre": "Prime Minister Albanese warns Iran conflict will affect Australians as US and Israel launch fresh strikes - The Australia Today",
-     "source": "The Australia Today",
-     "date": "Sat, 02 Jan 2027 01:26:20 GMT"
+     "titre": "Fact Check: Did Xi Jinping announce China’s exit from the UN over Trump’s strike on Cuba? - MEAWW News",
+     "source": "MEAWW News",
+     "date": "Sat, 02 Jan 2027 02:31:22 GMT"
     },
     {
-     "titre": "North Korean economy supported by Russia and China ties, but gains are uneven - The Straits Times",
-     "source": "The Straits Times",
-     "date": "Sat, 02 Jan 2027 01:17:00 GMT"
+     "titre": "Albo speaks out in wake of Trump’s fresh attack on Iran - The Nightly",
+     "source": "The Nightly",
+     "date": "Sat, 02 Jan 2027 02:24:28 GMT"
     },
     {
-     "titre": "Carney vows action against US tariffs - China Daily Global Edition",
-     "source": "China Daily Global Edition",
-     "date": "Sat, 02 Jan 2027 00:09:36 GMT"
+     "titre": "PM urges de-escalation after US and Israel strike Iran - https://aapnews.aap.com.au/",
+     "source": "https://aapnews.aap.com.au/",
+     "date": "Sat, 02 Jan 2027 02:06:48 GMT"
     }
    ],
    "source": "Google News"
@@ -214,10 +214,6 @@
  },
  "historique": {
   "USOIL": [
-   {
-    "t": 1798254373692,
-    "c6": 9
-   },
    {
     "t": 1798257077323,
     "c6": 10
@@ -1169,13 +1165,13 @@
    {
     "t": 1798857707254,
     "c6": 6
+   },
+   {
+    "t": 1798860374506,
+    "c6": 8
    }
   ],
   "XAUUSD": [
-   {
-    "t": 1798254373692,
-    "c6": 11
-   },
    {
     "t": 1798257077323,
     "c6": 12
@@ -2127,13 +2123,13 @@
    {
     "t": 1798857707254,
     "c6": 2
+   },
+   {
+    "t": 1798860374506,
+    "c6": 3
    }
   ],
   "EURUSD": [
-   {
-    "t": 1798254373692,
-    "c6": 47
-   },
    {
     "t": 1798257077323,
     "c6": 44
@@ -3085,13 +3081,13 @@
    {
     "t": 1798857707254,
     "c6": 28
+   },
+   {
+    "t": 1798860374506,
+    "c6": 28
    }
   ],
   "GER40": [
-   {
-    "t": 1798254373692,
-    "c6": 8
-   },
    {
     "t": 1798257077323,
     "c6": 7
@@ -4043,13 +4039,13 @@
    {
     "t": 1798857707254,
     "c6": 9
+   },
+   {
+    "t": 1798860374506,
+    "c6": 7
    }
   ],
   "BTCUSD": [
-   {
-    "t": 1798254373692,
-    "c6": 10
-   },
    {
     "t": 1798257077323,
     "c6": 9
@@ -5001,13 +4997,13 @@
    {
     "t": 1798857707254,
     "c6": 16
+   },
+   {
+    "t": 1798860374506,
+    "c6": 16
    }
   ],
   "AUDUSD": [
-   {
-    "t": 1798254373692,
-    "c6": 5
-   },
    {
     "t": 1798257077323,
     "c6": 5
@@ -5959,6 +5955,10 @@
    {
     "t": 1798857707254,
     "c6": 12
+   },
+   {
+    "t": 1798860374506,
+    "c6": 14
    }
   ]
  }
